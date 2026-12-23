@@ -1235,7 +1235,9 @@ test('Village scope in combined mode reports coverage for each ballot independen
 for(const co of ['09020','10001','10005','10008','10009','10010','10015'])test('2002 regional council '+co+' new whole-village reference actually colors and opens original results',{timeout:90000},async t=>{
  const proof=JSON.parse(await readFile('reports/research-handoffs/20261223-2002-council-same-day-map-candidate.json','utf8')),shard=JSON.parse(await readFile('assets/village-elections/2002-council-regional/'+co+'.json','utf8')),sample=proof.counties[co].towns[0].rows[0],u=shard.units.find(x=>x.id===sample[0]),mapped=Object.keys(shard.historicalReferenceScope.unitCodes).length;
  const p=await page(t,route('council',2002,shard.county,'regional'),co==='10009'?{width:430,height:850}:undefined);
- await p.waitForFunction(({co,mapped})=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode===co&&s.year===2002)&&d.matches.size===mapped&&document.querySelectorAll('#villageMap path[data-unit]').length===mapped},{co,mapped});
+ const extra=({"09020":0,10001:303,10005:99,10008:56,10009:175,10010:105,10015:46})[co];
+ await p.waitForFunction(({co,mapped,extra})=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode===co&&s.year===2002)&&d.matches.size===mapped&&d.displayOnly.size===extra&&document.querySelectorAll('#villageMap path[data-unit]').length===mapped+extra&&document.querySelectorAll('#villageMap path[data-location-only=true]').length===extra},{co,mapped,extra});
+ assert.ok(await p.evaluate(()=>[...HistoryVillages.getData().displayOnly.keys()].every(id=>!HistoryVillages.getData().matches.has(id)&&!HistoryVillages.getData().combined.has(id))));
  const d=await p.evaluate(({co,id})=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get(co);return [d.matches.get(id)?.id,g.status,g.exactElectionDayBoundary]}, {co,id:u.id});assert.deepEqual(d,[sample[2],'historical_reference',false]);
  await p.selectOption('#villageTownFilter',u.townCode);const target=p.locator('#villageMap path[data-unit="'+u.id+'"]');await target.waitFor();await target.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
  // Candidate popup contains vote rows, not the regional statistics overview.
@@ -1244,7 +1246,7 @@ for(const co of ['09020','10001','10005','10008','10009','10010','10015'])test('
 });
 test('2005 Jinshan township all 15 newly mapped villages and original vote popup',{timeout:90000},async t=>{
  const proof=JSON.parse(await readFile('reports/research-handoffs/20261223-2005-jinshan-same-day-town-map.json','utf8')),s=JSON.parse(await readFile('assets/village-elections/2005-township-regional/10001.json','utf8')),p=await page(t,route('township',2005,s.county));
- await p.waitForFunction(()=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode==='10001'&&s.year===2005)&&d.matches.size===266&&document.querySelectorAll('#villageMap path[data-unit]').length===266});
+ await p.waitForFunction(()=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode==='10001'&&s.year===2005)&&d.matches.size===266&&d.displayOnly.size===580&&document.querySelectorAll('#villageMap path[data-unit]').length===846&&document.querySelectorAll('#villageMap path[data-location-only=true]').length===580});
  await p.selectOption('#villageTownFilter',proof.townCode);await p.waitForFunction(()=>document.querySelectorAll('#villageMap path[data-unit]').length===15);const u=s.units.find(x=>x.id===proof.rows[0].townshipId),target=p.locator('#villageMap path[data-unit="'+u.id+'"]');await target.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const detail=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));for(const v of u.votes)assert.ok(detail.includes(String(v[1])),detail);
 });
 
@@ -1282,3 +1284,10 @@ test('1997 and 2001 mayor partial verified village scopes color only supported c
  }
 });
 
+
+test('Taichung 2005 display-only locations never count as verified historical matches',{timeout:90000},async t=>{
+ const p=await page(t,route('mayor',2005,'台中市'));
+ await p.waitForFunction(()=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode==='10019'&&s.year===2005)&&d.matches.size===185&&d.displayOnly.size===24&&document.querySelectorAll('#villageMap path[data-unit]').length===209&&document.querySelectorAll('#villageMap path[data-location-only=true]').length===24});
+ const u=await p.evaluate(()=>{const d=HistoryVillages.getData();return d.units.find(x=>x.town==='西区'&&x.name==='三民里'&&d.displayOnly.has(x.id)&&!d.matches.has(x.id))});assert.ok(u);
+ await p.selectOption('#villageTownFilter',u.townCode);const el=p.locator('#villageMap path[data-unit="'+u.id+'"][data-location-only=true]');await el.waitFor();assert.match(await el.getAttribute('aria-label'),/当届边界未核实/);await el.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
+});
