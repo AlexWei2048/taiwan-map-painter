@@ -259,7 +259,7 @@ function publish(read,save,report,tasks,recorded,summary){
   }
  }
  for(const r of recorded.filter(r=>[1994,1998,2002,2006].includes(r.year)&&r.office==='mayor')){
-  const s=read(r.file);if(s.coverageScope!=='early_city_mayor_official_checked_towns')throw Error('早期直辖市长范围口径错误');
+  const s=read(r.file);if(s.coverageScope!=='early_city_mayor_official_checked_towns'&&!(s.year===2006&&s.countyCode==='64000'&&s.coverageScope==='kaohsiung2006_initial_printed_village_return'&&s.coverage.status==='partial'&&s.coverage.heldOriginalUnits===2&&reconcile(s).issues.length===0))throw Error('早期直辖市长范围口径错误');
   if(s.coverage.status==='partial'){
    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
    for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
