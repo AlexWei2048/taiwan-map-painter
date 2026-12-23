@@ -943,6 +943,22 @@ test('Hsinchu City verified indigenous whole groups render without allocating vo
  }
 });
 
+test('New Taipei verified partial indigenous whole groups render without allocating the held scope',{timeout:120000},async t=>{
+ const p=await page(t,route('council',2026,'新北市','plains'));
+ for(const [ballot,count,singles,whole,town,id] of [['plains',1050,975,21,'石门区','乾華里、茂林里、草里里'],['mountain',1071,940,39,'淡水区','義山里、忠山里']]){
+  if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
+  await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
+  const note=p.locator('#villageNewTaipeiWholeGroupScope');await note.waitFor();
+  assert.match(await note.innerText(),/平地975个单村里及21组合报，山地940个单村里及39组合报.*12组合报范围待核.*2026-11-26.*非投票日法定边界/);
+  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size]}),[count,singles,whole]);
+  const townKey=await p.evaluate(n=>HistoryVillages.getData().units.find(u=>u.town===n&&u.unitType==='combined').townCode,town);
+  await p.selectOption('#villageTownFilter',townKey);
+  const group=p.locator('#villageMap path[data-combined-members][data-unit*="'+id+'"]');await group.waitFor();await group.focus();await p.keyboard.press('Enter');
+  await p.locator('#historyResultDialog').waitFor();assert.match(await p.locator('#historyResultDialog').innerText(),/整组显示|合并统计/);
+  await p.locator('#closeHistoryResult').click();
+ }
+});
+
 test('Hualien mountain two original reporting groups color without allocating the four member villages',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'花莲县','mountain'));
  await p.waitForFunction(()=>HistoryVillages.getData()?.d?.ballot==='mountain');

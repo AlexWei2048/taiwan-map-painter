@@ -382,6 +382,8 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
   const scope=note('嘉义县山地少数民族议员：这里只列42个已核实的村里，不是全乡或全选区合计。着色仅用 2026-11-26 参考图资，非投票日法定边界；口径不明与合报不分配给单里。');
   scope.id='villageChiayi772Scope';host.append(scope);
  }
+ const ntpGroups=[loaded,...(loaded.panels||[]).map(p=>p.data).filter(Boolean)].some(d=>d.shards?.some(s=>s.year===2026&&s.office==='council'&&s.countyCode==='65000'&&['plains','mountain'].includes(s.ballot))&&[...(d.combined||new Map()).keys()].some(id=>id.startsWith('2026-11-28:council:65000:')));
+ if(ntpGroups){const scope=note('新北市少数民族议员：平地975个单村里及21组合报，山地940个单村里及39组合报。其余12组合报范围待核，零控制不单独着色；使用2026-11-26参考图资，非投票日法定边界；整组显示，不拆票。');scope.id='villageNewTaipeiWholeGroupScope';host.append(scope);}
  const hualienWholeGroups=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='hl808_mountain_reviewed_whole_reporting_units');
  if(hualienWholeGroups){const scope=note('花莲县山地少数民族议员：174个单村里及2组合报。使用2026-11-26参考图资，非投票日法定边界；合报整组展示，不拆票。');scope.id='villageHualien808Scope';host.append(scope);}
  const hsinchuCityWholeGroups=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^hc761_(plains|mountain)_reviewed_whole_reporting_units$/.test(s.coverageScope||''));
