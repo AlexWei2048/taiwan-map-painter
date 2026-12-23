@@ -51,7 +51,7 @@ function backActions(){
  back.id='villageReturnParent';all.id='villageReturnAll';bar.append(back);if(parent.county)bar.append(all);return bar;
 }
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261223-taipei-pre2002-reference-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
+async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261223-chiayi-a001-party-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
 function ballotOptions(office=context.office){if(office==='national-assembly'&&context.year===2005)return [['party','名单票（政党或联盟）']];if(office==='township'&&[2014,2018,2022,2026].includes(context.year))return [['regional','乡镇市长'],['mountain','山地少数民族区长']];if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
 function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);const selected=ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':ids[0]||'regional';if(context.office==='township'&&context.county&&selected==='regional'&&typeof manifest!=='undefined'&&manifest){const ordinary=datasetFor('regional'),indigenous=datasetFor('mountain');if(indigenous?.counties.some(x=>x.name===context.county)&&!ordinary?.counties.some(x=>x.name===context.county))return 'mountain';}return selected}
 function cycleDataset(m,office,year,ballot){
@@ -154,12 +154,12 @@ async function loadDataset(d,run,registry,geometryRunCache){
  }
  for(const s of shards){
   if(run!==request)return;
-  const raster=s.countyCode==='10020'&&s.ballot==='regional'&&((s.year===2008&&['president','legislative'].includes(s.office))||(s.year===2009&&['mayor','council'].includes(s.office)));
+  const raster=(s.countyCode==='10020'&&s.year===2008&&s.office==='legislative'&&s.ballot==='party')||s.countyCode==='10020'&&s.ballot==='regional'&&((s.year===2008&&['president','legislative'].includes(s.office))||(s.year===2009&&['mayor','council'].includes(s.office)));
   const archive=s.countyCode==='10019'&&s.ballot==='regional'&&['1992-legislative','1994-governor','1994-provincial-council','1995-legislative','1996-national-assembly','1996-president','1998-council','1998-legislative','2000-president','2001-legislative'].includes(s.year+'-'+s.office);
   if((!raster&&!archive&&(s.year>2005||(s.ballot!=='regional'&&s.office!=='council')||!['10003','10018','10019','10021','09007','10017','10005'].includes(s.countyCode)))||
      geometryByCounty.get(s.countyCode)?.status!=='boundary_pending')continue;
   try{
-   const url=archive?'assets/taichung-1996-archive-reference.json?v=20261222-tc85-archive1':raster?'assets/chiayi-pre2010-reference.json?v=20261222-chiayi-raster1':'assets/reverse-split-references.json?v=20261222-rebuild1';
+   const url=archive?'assets/taichung-1996-archive-reference.json?v=20261222-tc85-archive1':raster?'assets/chiayi-pre2010-reference.json?v=20261223-chiayi-a001-party-v1':'assets/reverse-split-references.json?v=20261222-rebuild1';
    if(!geometryRunCache.has(url))geometryRunCache.set(url,json(url));
    const joined=C.reconstructedReferences(s,await geometryRunCache.get(url));
    if(!joined)continue;

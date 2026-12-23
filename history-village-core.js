@@ -1922,6 +1922,40 @@ function earlyCityMayorMatches(s,features){
  for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(u.unitType==='village'&&x&&x.id===u.historicalHouseholdVillageCode&&x.county===s.county&&x.townId===u.townCode&&x.townOfficial===u.townOfficial&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);}
  return out;
 }
+// 2016 CEC A001 lists all members of each district. Never allocate votes to members.
+function chiayi2016Districts(s){
+ if(s?.year!==2016||s.electionDate!=='2016-01-16'||s.office!=='legislative'||s.nature!=='regular'||
+    s.countyCode!=='10020'||s.county!=='嘉义市'||!['plains','mountain'].includes(s.ballot)||
+    s.coverageScope!=='cec2016_direct_indigenous_village_returns'||s.mapRenderable!==false||s.units?.length!==2)return false;
+ return ['東區','西區'].every((town,i)=>s.units.some(u=>{
+  const code='100200'+(i+1)+'0',suffix=':0'+(i+1)+'0:A001';
+  return u.townOfficial===town&&u.town===['东区','西区'][i]&&u.townCode===code&&u.originalCECRISTownCode===code&&
+   u.county===s.county&&u.countyCode===s.countyCode&&u.id==='10:020:01'+suffix&&u.originalReportingKey==='10:020:00'+suffix&&
+   u.unitType==='combined'&&u.originalReportingCode==='A001'&&u.sourceCode===null&&u.verification==='source_and_parent_reconciled';
+ }));
+}
+function chiayi2016Plan(registry){
+ const v=registry.versions?.find(x=>x.version==='atlas-10412-local-2016'&&x.date==='2015-10-01'&&
+   x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ const file='assets/village-history/2015-10-01/10020.json',sha256='173f80f61fa791fdfb3b54916ad9889db102b7f5117dca3038d94e2be53b6f36';
+ if(v?.countyFiles?.['10020']!==file||v.renderSHA256ByCounty?.['10020']!==sha256)
+  return {status:'boundary_pending',version:null,date:null,files:[]};
+ return {status:v.status,version:v.version,date:v.date,displayDate:v.displayDate,files:[file],sha256,source:v.source,attribution:v.attribution,exactElectionDayBoundary:false,reportingLevel:'town'};
+}
+function chiayi2016Groups(s,features){
+ for(const u of s.units){
+  const names=u.nameOfficial?.split('、')||[],remaining=new Set(names);
+  if(names.length!==(u.townCode==='10020010'?39:45)||remaining.size!==names.length)return new Map();
+  for(const f of features.filter(f=>f.townId===u.townCode)){
+   // The same-day party ballot pins the single damaged atlas character to code 018.
+   const alias=party2016Aliases['10:020:01:020:0018'];
+   const name=f.id===alias[1]&&f.nameOfficial===alias[3]?alias[2]:f.nameOfficial;
+   if(!remaining.delete(name))return new Map();
+  }
+  if(remaining.size)return new Map();
+ }
+ return chiayiDistrictGroups(s,features);
+}
 // CEC 0999 is one whole-district return, never a village winner.
 function chiayiDistrictReturns(s){
  if(s?.year!==2020||s.electionDate!=='2020-01-11'||s.office!=='legislative'||!['plains','mountain'].includes(s.ballot)||
@@ -2183,6 +2217,7 @@ function president2004InitialMatches(s,features){
 }
 
 function shardGeometrySelectionBase(registry,s){
+ if(chiayi2016Districts(s))return chiayi2016Plan(registry);
  if(s?.coverageScope==='president2004_initial_three_source_towns')return president2004InitialPlan(registry,s);
  if(s?.coverageScope==='taipei2001_indigenous_official_scope')return taipei2001IndPlan(registry,s);
  if(s?.coverageScope==='matsu1991_contemporary_village_group_returns')return matsu1991Plan(registry,s);
@@ -2290,6 +2325,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){if(taipeiPre2002Target(s))return taipeiPre2002Matches(s,features);return taipeiPre2010SupplementMatches(s,features,penghuHistoricalSupplementMatches(s,features,shardReferenceMatchesBase(s,features)));}
 function shardReferenceMatchesBase(s,features){
+ if(chiayi2016Districts(s))return new Map();
  if(s?.coverageScope==='president2004_initial_three_source_towns')return president2004InitialMatches(s,features);
  if(s?.coverageScope==='taipei2001_indigenous_official_scope')return taipei2001IndMatches(s,features);
  if(s?.coverageScope==='matsu1991_contemporary_village_group_returns')return matsu1991Matches(s,features);
@@ -2400,6 +2436,7 @@ function combinedDisplayUnits(s,features){
  return units.filter(u=>!omitted.has(u));
 }
 function shardCombinedReferencesBase(s,features){
+ if(chiayi2016Districts(s))return chiayi2016Groups(s,features);
  if(s?.coverageScope==='taipei2001_indigenous_official_scope')return taipei2001IndMatches(s,features,true);
  if(s?.coverageScope==='cec2016_direct_indigenous_village_returns'&&indigenous2016Offshore[s.ballot+'-'+s.countyCode])return directIndigenousOffshoreCombined(s,features);
  if(s?.coverageScope==='matsu1991_contemporary_village_group_returns')return matsu1991Combined(s,features);
@@ -2419,7 +2456,7 @@ function reconstructedReferences(s,pack){
  const key=[s.year,s.office,s.ballot,s.countyCode].join('-'),spec=pack.cases[key];
  const raster=pack.schemaVersion===1&&pack.source?.figure==='2.2',archive=pack.schemaVersion===1&&pack.source?.kind==='taichung-1996-official-archive';
  if(archive&&(s.countyCode!=='10019'||s.ballot!=='regional'||!['1992-legislative','1994-governor','1994-provincial-council','1995-legislative','1996-national-assembly','1996-president','1998-council','1998-legislative','2000-president','2001-legislative'].includes(s.year+'-'+s.office)))return null;
- if(raster&&(!['2008-president-regional-10020','2008-legislative-regional-10020','2009-mayor-regional-10020','2009-council-regional-10020'].includes(key)||pack.source.boundaryDescription!=='2010-02-01前行政里界; historical raster reference, not election-day legal boundary'))return null;
+ if(raster&&(!['2008-president-regional-10020','2008-legislative-regional-10020','2008-legislative-party-10020','2009-mayor-regional-10020','2009-council-regional-10020'].includes(key)||pack.source.boundaryDescription!=='2010-02-01前行政里界; historical raster reference, not election-day legal boundary'))return null;
  if(!spec)return null;
  const rows=new Map(s.units.map(u=>[u.id,u])),used=new Set(),single=new Map(),combined=new Map();
  if(s.electionDate!==spec.date||s.units.length!==spec.count||rows.size!==spec.count)throw Error('历史票表范围已变');
