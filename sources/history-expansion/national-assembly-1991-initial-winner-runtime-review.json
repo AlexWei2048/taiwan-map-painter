@@ -1568,5 +1568,37 @@
         }
       ]
     }
+  },
+  "cityVariantAdjudication170": {
+    "researchHead": "ee2b4bef683662308167a1b47c11c11053070f6a",
+    "noticeSha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+    "originalImageReopened": true,
+    "registrationDownloadedSHA256": "93834a56d9c7525edfc040675e17d414b226a99e4ef0b160b1a0e613da32f32f",
+    "entries": [
+      {
+        "county": "臺北市",
+        "district": 1,
+        "number": 2,
+        "name": "曾憲棨",
+        "votes": 38611,
+        "elected": true,
+        "announcementName": "曾憲棨",
+        "pdfPage": 1,
+        "printedPage": 47,
+        "sourcePath": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+        "proofPath": "sources/history-expansion/national-assembly-1991-city-winner-review.json",
+        "registrationPath": "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json",
+        "registrationSource": {
+          "type": "official_pre_election_bulletin",
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/01臺北市/01台北市第1選區選舉國大代表.pdf",
+          "pdfPages": [
+            1
+          ],
+          "sha256": "93834a56d9c7525edfc040675e17d414b226a99e4ef0b160b1a0e613da32f32f"
+        },
+        "registrationOriginalImageReopened": true,
+        "decision": "原公告印47及CEC台北第1区登记公报放大字形均为棨（上戶攵下木），不是榮；候选人名不改，首次当选由null补为true。原错误识读留档。"
+      }
+    ]
   }
 }

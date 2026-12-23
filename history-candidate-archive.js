@@ -209,6 +209,13 @@ function annotateAssembly1991Central169Variants(rows,s){
  }
  return out;
 }
+function annotateAssembly1991CityVariant170(rows,proof){
+ const v=proof?.cityVariantAdjudication170,x=v?.entries?.[0];
+ if(v?.researchHead!=='ee2b4bef683662308167a1b47c11c11053070f6a'||v?.noticeSha256!=='a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb'||v.originalImageReopened!==true||v.entries?.length!==1||v.registrationDownloadedSHA256!=='93834a56d9c7525edfc040675e17d414b226a99e4ef0b160b1a0e613da32f32f'||!x||JSON.stringify([x.county,x.district,x.number,x.name,x.votes,x.announcementName,x.pdfPage,x.printedPage,x.sourcePath,x.proofPath,x.registrationPath,x.registrationSource?.sha256])!=="[\"臺北市\",1,2,\"曾憲棨\",38611,\"曾憲棨\",1,47,\"sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json\",\"sources/history-expansion/national-assembly-1991-city-winner-review.json\",\"sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json\",\"93834a56d9c7525edfc040675e17d414b226a99e4ef0b160b1a0e613da32f32f\"]"||x.elected!==true||x.registrationOriginalImageReopened!==true)throw Error('1991台北首次当选异文核验键错误');
+ const out=rows.map(r=>({...r})),hit=out.filter(r=>r.ballot==='regional'&&r.county===x.county&&r.district==='第1选区'&&r.number===x.number&&r.name===x.name&&r.votes===x.votes&&r.sourcePath===x.sourcePath);
+ if(hit.length!==1||hit[0].elected!==null||hit[0].reportedElected!==true||!hit[0].sourceStatus.startsWith('二手票表'))throw Error('1991台北首次当选异文核验不符');
+ const r=hit[0];r.elected=true;r.initialElectedEvidence=x.proofPath;r.initialElectedNotice=proof.noticeNumber;r.sourceStatus=r.sourceStatus.replace('正式当选及推荐待核','首次当选公告逐人核验；正式推荐仍待核');return out;
+}
 const lienchiangInitialWinner1991='reports/research-handoffs/20261223-lienchiang1991-original-winners.json';
 function annotateAssembly1991Lienchiang(rows,p){
  const expected=[[1,'劉秋貴',309,'男','無',false],[2,'楊綏生',1276,'男','中國國民黨推薦',true],[3,'王慈官',830,'男','中國國民黨推薦',true]];
@@ -228,7 +235,7 @@ async function load1991(fetcher=root.fetch){
  const files=Object.fromEntries(await Promise.all(paths.map(async p=>[p,await read(p)])));
  const rows=annotateAssembly1991(assemble1991(inventory,files),await Promise.all(bulletins1991.map(read)));
  const proof=await read(initialWinnerReview1991), certified=annotateAssembly1991InitialWinners(rows,proof);
- return annotateAssembly1991Lienchiang(proof.centralSupplement169?annotateAssembly1991Central169Variants(annotateAssembly1991Central169(certified,proof.centralSupplement169),proof.centralSupplement169):certified,await read(lienchiangInitialWinner1991));
+ return annotateAssembly1991Lienchiang(proof.centralSupplement169?annotateAssembly1991CityVariant170(annotateAssembly1991Central169Variants(annotateAssembly1991Central169(certified,proof.centralSupplement169),proof.centralSupplement169),proof):certified,await read(lienchiangInitialWinner1991));
 }
 function years(office,published2026=false){const base=catalog.mapYears(office,published2026);return office==='council'?[1989,1990,...base]:office==='township'?[1990,...base]:office==='national-assembly'?[1991,...base]:office==='mayor'||Object.hasOwn(stagePaths,office+'|1989')?[1989,...base]:base}
 async function snapshot(office,year){
