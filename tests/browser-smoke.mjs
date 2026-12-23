@@ -5999,7 +5999,7 @@ test('Taipei pre-2010 historical reference completes unaffected villages and pre
  const s=JSON.parse(await readFile(new URL('../assets/village-elections/2002-mayor-regional/63000.json',import.meta.url),'utf8'));
  const p=await pageFor(t,{width:1200,height:840},false);
  await p.goto(base+'#/history/mayor/2002/'+encodeURIComponent('台北市')+'?level=village&villageBallot=regional');
- await p.waitForFunction(()=>HistoryVillages.getData()?.geometryByCounty?.get('63000')?.taipeiPre2010ReferenceSupplement===true);
+ await p.waitForFunction(()=>window.HistoryVillages?.getData()?.geometryByCounty?.get('63000')?.taipeiPre2010ReferenceSupplement===true);
  const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('63000');return [d.units.length,d.matches.size,g.exactElectionDayBoundary]});
  assert.deepEqual(d,[449,442,false]);
  const u=s.units.find(x=>x.nameOfficial==='萬興里');await p.selectOption('#villageTownFilter',u.townCode);
