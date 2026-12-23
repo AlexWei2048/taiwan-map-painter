@@ -8,5 +8,6 @@ test('Prepared audit carries exactly seven original 1993 Matsu groups into the 1
  a.ok(!queue.discovery.some(x=>x.office==='mayor'&&x.cycle===1994&&x.countyScope.split('／').includes('连江县')));
  const tasks=queue.tasks.filter(x=>x.dataFile===row.file);
  a.equal(tasks.length,4);a.deepEqual(tasks.flatMap(x=>x.combinedReferenceUnits).sort(),shard.units.map(x=>x.id).sort());
- a.equal(issues.length,14);a.ok(issues.every(x=>x.unitType==='combined'&&x.sourceCode===null));
+ const matsuIssues=issues.filter(x=>x.county==='连江县');a.equal(matsuIssues.length,14);a.ok(matsuIssues.every(x=>x.unitType==='combined'&&x.sourceCode===null));
+ a.equal(issues.length,5761);a.ok(issues.some(x=>x.county!=='连江县'&&x.unitType==='village'&&x.sourceCode===null));
 });
