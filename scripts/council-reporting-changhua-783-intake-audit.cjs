@@ -54,7 +54,7 @@ function auditPrior(read,s,h) {
 }
 
 const directProof='reports/research-handoffs/20261223-changhua-783-direct/proof.json';
-function audit(read,s,h){
+function auditDirect(read,s,h){
  if(!s.acceptance?.directExtensionUnits)return auditPrior(read,s,h);
  const b=s.ballot, rows=read(directProof).groups.filter(x=>x.ballot===b), direct=s.units.filter(u=>u.sourceId==='783-direct-20261223'),old=s.units.filter(u=>u.sourceId!=='783-direct-20261223'), prior=auditPrior(read,{...s,units:old,acceptance:{researchPR:s.acceptance.researchPR,sourceCommit:s.acceptance.sourceCommit,sourceEvidence:s.acceptance.sourceEvidence}},h);
  A.deepEqual([direct.length,rows.length,s.acceptance.directExtensionUnits],Array(3).fill(b==='plains'?213:158));
@@ -77,6 +77,41 @@ function audit(read,s,h){
  return {checks,issues:[]};
 }
 
+const noticeRoot='reports/research-handoffs/20261224-changhua-combined-notice/';
+const noticeSource='783-original-notice-covered-20261224';
+function audit(read,s,h){
+ if(!s.acceptance?.noticeExtensionUnits)return auditDirect(read,s,h);
+ const b=s.ballot,cid='council:10007:'+spec[b][0];
+ const added=s.units.filter(u=>u.sourceId===noticeSource),old=s.units.filter(u=>u.sourceId!==noticeSource),prior=auditDirect(read,{...s,units:old},h);
+ const proof=read(noticeRoot+'geometry-proof.json'),scope=read(noticeRoot+'notice-scope-all.json'),prepared=read(noticeRoot+'scope-candidate.json');
+ A.deepEqual([prepared.noticePdf,prepared.noticeOds,proof.sourceSHA256,proof.originalWorkbookSHA256,proof.referenceDate,proof.electionDayLegalBoundary,proof.features],['4b9454fe0eedeae3fa14c6a2534b86031ea3f75ba699230542ef43efe0decaf5','4e567864a79e25b04e7861a673e72dc106d3d33bb845298651a7536271f8a8f7','892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d','3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10','2026-11-26',false,7986]);
+ const selected=proof.accepted[b];A.equal(Object.keys(scope).length,1087);A.deepEqual([selected.length,added.length,s.acceptance.noticeExtensionUnits],Array(3).fill(b==='plains'?29:27));A.equal(selected.filter(x=>x.members.length>1).length,b==='plains'?26:25);
+ const ctrl=read('assets/village-precincts/2026-council-'+b+'.json').stations.filter(x=>x.countyCode==='10007'&&x.contestId===cid),by=new Map(ctrl.map(u=>[u.station,u])),arch=read(oldFile(b)).units;
+ const used=new Set(old.flatMap(u=>u.stationIds)),ids=new Set(old.map(u=>u.id)),membersSeen=new Set(old.map(u=>key(u.townOfficial,u.nameOfficial))),mapSeen=new Set(old.map(u=>s.scopedReference.unitCodes[u.id][0]));
+ const same=(x,y)=>A.deepEqual([...x].sort(),[...y].sort());
+ let checks=prior.checks;
+ for(const q of selected){
+  const id='2026-11-28:'+cid+':'+q.town+':'+q.members.join('、'),u=added.find(x=>x.id===id);A.ok(u&&!ids.has(id));ids.add(id);
+  A.deepEqual([u.contestId,u.countyCode,u.townOfficial,u.nameOfficial,u.unitType,u.sourceCode,u.boundaryStatus],[cid,'10007',q.town,q.members.join('、'),q.members.length>1?'combined':'village',null,'missing']);
+  for(const name of q.members){const k=key(q.town,name);A.ok(!membersSeen.has(k));membersSeen.add(k)}
+  const base=prepared.candidate[b].filter(x=>x.town===q.town&&JSON.stringify(x.members)===JSON.stringify(q.members));A.equal(base.length,1);A.deepEqual([base[0].stations,base[0].statistics,base[0].votes],[q.stations,q.statistics,q.votes]);
+  const a=arch.filter(x=>x.townOfficial===q.town&&JSON.stringify(x.originalMembers)===JSON.stringify(q.members));A.equal(a.length,1);same(a[0].stationEvidence.map(x=>x.station),q.stations);A.deepEqual([a[0].statisticsAfter,a[0].candidateVotesControlOnly],[q.statistics,q.votes]);
+  A.deepEqual([u.stationIds,u.statistics,Object.fromEntries(u.votes)],[q.stations,q.statistics,q.votes]);
+  const actual=q.stations.map((n,i)=>{const z=by.get(n),nScope=scope[n];A.ok(z&&nScope&&!used.has(n));used.add(n);A.equal(z.townOfficial,q.town);
+   A.deepEqual([z.sourceRow,...z.continuationRows],q.sourceRows[i]);
+   if(z.statistics.registered_voters>0){A.equal(nScope.town,q.town);same(nScope[b],q.members);}
+   A.deepEqual(nScope,q.scope[i]);return z;});
+  A.ok(ctrl.filter(z=>z.statistics.registered_voters>0&&scope[z.station].town===q.town&&scope[z.station][b].some(m=>q.members.includes(m))).every(z=>q.stations.includes(z.station)));
+  for(const k of K)A.equal(actual.reduce((n,z)=>n+z.statistics[k],0),u.statistics[k]);
+  for(const [id,v] of u.votes)A.equal(actual.reduce((n,z)=>n+z.votes.find(t=>t[0]===id)[2],0),v);
+  for(let i=0;i<q.mapCodes.length;i++){const code=q.mapCodes[i],g=proof.geometry[code];A.ok(g&&!mapSeen.has(code));mapSeen.add(code);A.deepEqual([g.officialTown,g.officialVillage],[q.town,q.members[i]]);A.ok(g.sourceValid&&g.renderValid&&g.projectionDifference<1e-7&&!g.rawOverlap.length&&!g.invalidNeighbors.length&&!g.renderOverlap.length)}
+  if(q.members.length===1)A.deepEqual(s.scopedReference.unitCodes[u.id],[q.mapCodes[0],q.mapNames[0]]);
+  else {A.ok(!s.scopedReference.unitCodes[u.id]);A.deepEqual(u.printedVillageLabels,q.members);A.deepEqual(s.wholeGroupReference2026.unitCodes[u.id],q.mapCodes.map((c,i)=>[c,q.mapNames[i],q.members[i]]));}
+  checks+=(actual.length+1)*(K.length+u.votes.length);
+ }
+ return {checks,issues:[]};
+}
+
 function archiveOverlap(read,s,printedPath){
  const b=s.ballot;
  A.equal(printedPath,oldFile(b));
@@ -84,13 +119,14 @@ function archiveOverlap(read,s,printedPath){
  A.equal(printed.length,spec[b][5]);
  const used=new Set(s.units.flatMap(u=>u.stationIds));
  for(const row of printed){
-  const id=key(row.townOfficial,row.originalMembers.length===1?row.originalMembers[0]:'');
+  const id=key(row.townOfficial,row.originalMembers.join('、'));
   const u=form.get(id);
   if(!u){A.ok(!row.stationEvidence.some(e=>used.has(e.station)));continue;}
   A.ok(!linked.has(id));linked.add(id);
   A.deepEqual(u.statistics,row.statisticsAfter);
   A.deepEqual(pairs(Object.fromEntries(u.votes)),pairs(row.candidateVotesControlOnly));
   A.ok(u.stationIds.every(n=>row.stationEvidence.some(e=>e.station===n)));
+  if(u.sourceId===noticeSource) A.deepEqual([...u.stationIds].sort(),row.stationEvidence.map(e=>e.station).sort());
  }
  A.equal(linked.size,form.size);
  return {linked:linked.size,archiveOnly:printed.length-linked.size,statisticsAlreadyPublished:linked.size*4};
