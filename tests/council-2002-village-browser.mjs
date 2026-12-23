@@ -26,3 +26,18 @@ for(const office of ['council','township'])test('2002 Lienchiang '+office+' eigh
  const text=await detail.innerText();assert.match(text,/福沃/);assert.ok(text.includes(String(u.statistics.valid_votes)));assert.ok(text.includes(String(u.votes[0][1])));assert.equal(await detail.locator('a[href*="2002_01.pdf#page=52"]').count(),1);
  assert.deepEqual(errs,[]);
 });
+
+test('Changhua 2002 regional village table and dated reference map preserve source limitations',{timeout:90000},async t=>{
+ const s=read('../assets/village-elections/2002-council-regional/10007.json'),b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH});t.after(()=>b.close());
+ const p=await b.newPage({viewport:{width:1280,height:920}}),errs=[];p.on('pageerror',e=>errs.push(e.message));
+ await p.goto(base+'#/history/council/2002/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');
+ await p.locator('#villageChanghua2002Scope').waitFor({timeout:25000});
+ assert.match(await p.locator('#villageChanghua2002Scope').innerText(),/中选会未提供本县直接村里票表/);
+ assert.match(await p.locator('#villageCoverage').innerText(),/326\/586/);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),326);
+ const u=s.units.find(u=>s.historicalReferenceScope.unitCodes[u.id]);
+ await p.selectOption('#villageTownFilter',u.townCode);
+ await p.selectOption('#villageFilter',u.id);
+ const detail=p.locator('#villageDetail');await detail.waitFor();
+ const txt=await detail.innerText();assert.ok(txt.includes(u.name));assert.ok(txt.includes(String(u.statistics.valid_votes)));assert.ok(txt.includes(String(u.votes[0][1])));assert.deepEqual(errs,[]);
+});
