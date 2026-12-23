@@ -9,3 +9,9 @@ for(const y of [1996])for(const co of ['63000','10010','10002','10016','09007'])
  if(co==='09007'){assert.match(await p.locator('#villageMatsu1996Scope').innerText(),/7组合报整组着色不拆票/);assert.equal(await p.locator('#villageMap path[data-combined-members]').count(),7);}
  assert.deepEqual(errs,[]);
 });
+
+for(const [co,town] of [['10005','10005090'],['10008','10008100'],['10013','10013040'],['10014','10014120'],['10015','10015110']])test('1996 same-day historical reference map '+town,{timeout:90000},async t=>{
+ const s=JSON.parse(await readFile(new URL('../assets/village-elections/1996-national-assembly-regional/'+co+'.json',import.meta.url)));
+ const units=s.units.filter(u=>u.townCode===town&&u.historicalHouseholdVillageCodeEvidence?.startsWith('1996-03-23同日')); assert.ok(units.length);const u=units.find(u=>u.statistics.valid_votes>0);assert.ok(u);
+ const p=await b.newPage({viewport:{width:1200,height:840}});t.after(()=>p.close());const errs=[];p.on('pageerror',e=>errs.push(e.message));await p.goto(base+'#/history/national-assembly/1996/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(()=>HistoryVillages.getData()?.shards?.[0]?.year===1996);await p.selectOption('#villageTownFilter',town);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"][tabindex="0"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));assert.equal(await p.evaluate(()=>HistoryVillages.getData().geometryByCounty.values().next().value.exactElectionDayBoundary),false);assert.deepEqual(errs,[]);
+});

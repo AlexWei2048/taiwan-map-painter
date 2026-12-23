@@ -1,0 +1,10 @@
+const test=require('node:test'),a=require('node:assert/strict'),C=require('../history-village-core.js'),G=require('../assets/village-geography.json'),R=require('../scripts/village-reconciliation.cjs'),P=require('../reports/research-handoffs/20261223-2005-township-same-day-map-extension/proof.json');
+for(const [co,p] of Object.entries(P.counties))test(co+' new same-election-day mayor-township references preserve all votes, scoped dates and names',()=>{
+ const t=require('../assets/village-elections/2005-township-regional/'+co+'.json'),m=require('../assets/village-elections/2005-mayor-regional/'+co+'.json');a.deepEqual(C.validate(t),[]);a.deepEqual(R.reconcile(t).issues,[]);
+ const plan=C.shardGeometrySelection(G,t),geo=plan.files.flatMap(x=>require('../'+x)),map=C.shardReferenceMatches(t,geo);
+ a.equal(plan.status,'historical_reference');a.equal(plan.date,'2011-01-01');a.equal(plan.exactElectionDayBoundary,false);a.equal(map.size,p.newMapCount);a.equal(p.newMapCount-p.previousMapCount,p.towns.reduce((n,x)=>n+x.new,0));
+ for(const x of p.towns){const all=t.units.filter(u=>u.townCode===x.town),allm=m.units.filter(u=>u.townCode===x.town);a.equal(all.length,x.total);a.equal(allm.length,x.total);a.deepEqual(all.map(u=>u.nameOfficial).sort(),Object.values(x.risRoster).sort());a.deepEqual(allm.map(u=>u.nameOfficial).sort(),Object.values(x.risRoster).sort());
+  for(const [id,mid,g,n] of x.pairs){const u=all.find(z=>z.id===id),v=allm.find(z=>z.id===mid);a.equal(v.archiveReportingKey,id);a.equal(u.unitType,'village');a.equal(u.boundaryStatus,'missing');a.equal(u.nameOfficial,n);a.equal(v.nameOfficial,n);a.equal(u.originalReportingCode,v.originalReportingCode);a.equal(m.historicalReferenceScope.unitCodes[mid],g);a.equal(x.risRoster[g],n);a.equal(map.get(id).id,g);a.equal(u.statistics.valid_votes,u.votes.reduce((n,v)=>n+v[1],0));}
+ }
+ const bad=structuredClone(t);delete bad.historicalReferenceScope.unitCodes[p.towns[0].pairs[0][0]];a.equal(C.shardGeometrySelection(G,bad).status,'boundary_pending');
+});

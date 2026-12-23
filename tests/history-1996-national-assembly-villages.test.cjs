@@ -5,5 +5,5 @@ test('1996 assembly regional village source retains 56 contest rosters, exact 36
  for(const e of d.counties){const s=read(e.file);assert.deepEqual(C.validate(s),[]);groups+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);towns+=new Set(s.units.map(u=>u.townCode)).size;for(const u of s.units){ids.add(u.contestId);assert.ok(u.votes.every(([id])=>id.startsWith(u.contestId+':')));derived+=Number(u.invalidVotesBasis!=='printed');zeros+=u.derivedVoteZeros.length;if(u.sourceTownAlias)assert.ok(!s.historicalReferenceScope.unitCodes[u.id]);}
  const expected=Object.keys(s.historicalReferenceScope.unitCodes).length,plan=C.shardGeometrySelection(reg,s);if(expected){assert.equal(plan.status,'historical_reference');assert.equal(plan.exactElectionDayBoundary,false);const matches=C.shardReferenceMatches(s,plan.files.flatMap(read));assert.equal(matches.size,expected);maps+=matches.size;}else if(e.code==='09007'){assert.equal(plan.status,'historical_reference');assert.equal(C.shardCombinedReferences(s,plan.files.flatMap(read)).size,7);}else assert.equal(plan.status,'boundary_pending');
  }
- assert.deepEqual([d.counties.length,groups,votes,maps,towns,ids.size,derived,zeros],[25,7501,60521,2682,369,56,74,18]);
+ assert.deepEqual([d.counties.length,groups,votes,maps,towns,ids.size,derived,zeros],[25,7501,60521,2751,369,56,74,18]);
 });
