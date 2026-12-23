@@ -531,7 +531,7 @@ test('Village 2026 general returns use distinct contests and never substitute re
  assert.equal(await p.locator('#villageDistrictFilter option').count(),7);
  await p.selectOption('#villageDistrictFilter','01');
  assert.ok(await p.locator('#villageMap path[data-unit]').count()<277);
- for(const [value,singles,merged,partial] of [['plains',225,21,7],['mountain',214,18,25]]){
+ for(const [value,singles,merged,partial] of [['plains',226,21,6],['mountain',216,18,23]]){
   await p.selectOption('#villageBallot',value);
   await p.waitForFunction(b=>window.HistoryVillages.getData()?.d.ballot===b,value);
   assert.deepEqual(await p.evaluate(()=>{
@@ -543,6 +543,7 @@ test('Village 2026 general returns use distinct contests and never substitute re
    const d=HistoryVillages.getData(),added=d.units.filter(u=>u.sourceId==='833-direct-zero-20261223');
    return [added.length,added.filter(u=>d.features.has(u.id)).length,added.every(u=>Object.values(u.statistics).every(v=>v===0)&&u.votes.every(v=>v[1]===0))];
   }),value==='plains'?[41,41,true]:[46,46,true]);
+  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),rows=d.units.filter(u=>u.verifiedScopeAlias);return [rows.length,rows.filter(u=>d.matches.has(u.id)).length]}),value==='plains'?[1,1]:[2,2]);
  }
  // Pingtung now has independently verified, partial returns for both ballots.
  const pt=await page(t,route('council',2026,'屏东县'));
@@ -912,12 +913,12 @@ test('Keelung mountain and plains show only the validated partial village maps',
 
 test('Changhua verified plains and mountain villages appear on the reference map and in results',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'彰化县','plains'));
- for(const [ballot,count,valid] of [['plains',405,982],['mountain',423,1219]]){
+ for(const [ballot,count,valid,singles,whole] of [['plains',434,1055,408,26],['mountain',450,1290,425,25]]){
    if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
    await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
    const note=p.locator('#villageChanghua783Scope');await note.waitFor();
-   assert.match(await note.innerText(),/平地405里和山地423里.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界/);
-   assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.units.reduce((a,u)=>a+u.statistics.valid_votes,0)]}),[count,count,valid]);
+   assert.match(await note.innerText(),/平地408个单村里及26组合报，山地425个单村里及25组合报.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界/);
+   assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size,d.units.reduce((a,u)=>a+u.statistics.valid_votes,0)]}),[count,singles,whole,valid]);
    const town=await p.evaluate(()=>HistoryVillages.getData().units[0].townCode);
    await p.selectOption('#villageTownFilter',town);
    const first=p.locator('#villageMap path[data-unit][tabindex="0"]').first();await first.waitFor();await first.focus();await p.keyboard.press('Enter');

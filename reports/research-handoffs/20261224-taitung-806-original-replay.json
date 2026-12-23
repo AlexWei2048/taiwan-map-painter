@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 806,
+  "fixedHead": "65c5692c3902049fa936c4e6ec173a6e0a34f4b8",
+  "verifiedProductionMain": "34927d260f69d5cc2e2a1d636108c77cd5d5bf36",
+  "originalResearchReplay": {
+    "inputs": "Pinned source package, independently fetched missing main history input and checked all source fingerprints.",
+    "outputs": [
+      "metrics.json",
+      "station-scope-evidence.json.gz",
+      "village-original-votes-and-evidence.json.gz",
+      "differences.json.gz"
+    ],
+    "allEqual": true,
+    "originalUnits": 278,
+    "candidateVoteCells": 799,
+    "stationBallotRows": 472
+  },
+  "formalComparison": {
+    "singleVillageBallotUnits": 278,
+    "candidateVoteCells": 799,
+    "mismatched": 0,
+    "referenceMaps": 278,
+    "existingPublicDataNoNewVotes": true
+  },
+  "archiveFiles": [
+    [
+      "reports/research-handoffs/2026-taitung-indigenous-council-village-reconciliation.md",
+      "a80edfc3e10aea76b16a8f373c50edb15c313ca4"
+    ],
+    [
+      "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/ballot-scope-and-original-rows.tar.gz",
+      "d5532589f2486f8e6e658c675f8f42f88712b613"
+    ],
+    [
+      "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/differences.json.gz",
+      "c338c772da6f836ab5b6052000b1564b9cc5c08d"
+    ],
+    [
+      "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/metrics.json",
+      "c1d615e0457acdd5fbb0139c14d102cfb0c5b677"
+    ],
+    [
+      "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/research-record.json",
+      "87c91b039df11d6ebff57771fcb92176966760a1"
+    ],
+    [
+      "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/sources.json",
+      "fbb328c6f8411148cf8ab17e9decc0387b371e99"
+    ],
+    [
+      "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/station-scope-evidence.json.gz",
+      "fe14b062fff66edeae1617621c328b87a08c0092"
+    ],
+    [
+      "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/verify.py",
+      "f2e6f1f835261e3ee4f569dd220a5d80a2276adf"
+    ],
+    [
+      "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/village-original-votes-and-evidence.json.gz",
+      "50ff31aa8482956981ce0bf7c89ca4dd80c7f8c8"
+    ]
+  ],
+  "closureApproved": false,
+  "remaining": "美農／北源 original station-specific mountain district proof and election-day legal geometry not confirmed; map reference accepted, no votes inferred. Preserved research PR pending controlled closure review."
+}
