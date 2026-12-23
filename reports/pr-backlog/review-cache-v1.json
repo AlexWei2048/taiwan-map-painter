@@ -9524,13 +9524,13 @@
       "number": 786,
       "head": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
       "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（正式发布执行者）",
-      "reviewedAtMain": "d4f93301740c4e6c19abcc1b146c086972b834ef",
-      "reviewId": "20261221-keelung-scope-equivalence-786",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "f6a39a116757fe16711694a08507f51dc38f83df",
+      "reviewId": "20261223-pr786-complete-formal-and-live-verified",
       "scope": "data",
       "disposition": "verified",
-      "closureApproved": false,
-      "freezeApproved": false,
+      "closureApproved": true,
+      "freezeApproved": true,
       "taskKeys": [
         "village:2026-council-mountain:63000:source:2026-council:63000:中山區",
         "village:2026-council-mountain:63000:source:2026-council:63000:中正區",
@@ -9557,10 +9557,7 @@
         "village:2026-council-plains:63000:source:2026-council:63000:松山區",
         "village:2026-council-plains:63000:source:2026-council:63000:萬華區"
       ],
-      "remaining": [
-        "覆盖已正式上线的885组和436＋430票种×单里参考图；19组合报不着色，8组仅旧原档留存。",
-        "当届确切法定边界、村里代码及跨年可比性不按参考图认证；不结案。"
-      ],
+      "remaining": [],
       "dependencies": [
         {
           "kind": "rule",
@@ -9590,7 +9587,7 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
         },
         {
           "kind": "rule",
@@ -9598,59 +9595,173 @@
           "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
         },
         {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-taipei-special-council-village-returns.md",
+          "blob": "ad14173fab9fae785d748d0f7dba64f840fd53e8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/bulletin.py",
+          "blob": "930865d8927380c0381a16cdbd307f88d93eb266"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/bundle-00.tar.gz",
+          "blob": "f225e41533855acaedde2119694ead7dd8092052"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/bundle-01.tar.gz",
+          "blob": "affe04ee2fca7e0563440109f833d761b7f550d3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/bundle-02.tar.gz",
+          "blob": "ce57f9c2b7df2b43839615ecb3f5495090ffa68a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/bundle-03.tar.gz",
+          "blob": "293e6da5554cea29c42dbaf0f3b1fe034faf2ef6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/html-files.txt",
+          "blob": "98e80485f4e31b1e06b3b58b7ce133a33ce97383"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/metrics.json",
+          "blob": "2b0db470f089c11285247c792055316068f375c7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/official-page-index.json.gz",
+          "blob": "697af892ef163fc90fdf22e4009650a97cdaac55"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/original-village-units.json.gz",
+          "blob": "bae622a05f74b052d9435e28eb24a8c9ebb4f658"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/reconciliation.json.gz",
+          "blob": "7d287e3db959af5c13ed3ae7ea9bae0637f31791"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/research-record.json",
+          "blob": "0e3756d826213ae8166a1230f909ccf04b348a52"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/scope-and-original-village-csv.tar.gz",
+          "blob": "e518b1a25414fd5e6d11d92b1274123cd66b4ca2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/sources.json",
+          "blob": "22d34b4972f9eabeb694f455aef443ad78aaed42"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/station-ballot-statistics.json.gz",
+          "blob": "104eb0bc058d46d9b76164f9c5f086d238efd211"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/verify.py",
+          "blob": "4c1c6a0be332be1e09e464f91b1102dbfa5bce56"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+        },
+        {
           "kind": "production",
           "path": "assets/village-elections/2026-council-plains/63000.json",
-          "blob": "b7b3a316731f6a6ab2945d1f7ce63383e901b8e3"
+          "blob": "3f32bb96af346c66b787cb3ca34a8b44987eb6f5"
         },
         {
           "kind": "production",
           "path": "assets/village-elections/2026-council-mountain/63000.json",
-          "blob": "f5e5ca34e2ccaf1addb05bb332ce23881bf3d21c"
+          "blob": "994ccd1f19988bb768cf33af71ac2f535d16550a"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains.json",
+          "blob": "f7af696e4f17acad8227fcef6578ca215ecb9f8f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain.json",
+          "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/63000.json",
+          "blob": "2940eac77d6cd523937f156fd0a8bcc36e06d05b"
         },
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8"
+          "blob": "1b835f9686d416566bd68c840032ae420302fb3f"
         },
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "738067c093b3a61887d2982e7d39f92982737f3b"
+          "blob": "26e8ab78390542f8b4cec7d2207715a99aaad5d1"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "85a5583c77a6e4f1fbc9b2cf2edcf6607c1f9a70"
         },
         {
           "kind": "runtime",
           "path": "scripts/village-reconciliation.cjs",
-          "blob": "21c221b62ac418d44ea23c36518cbbb61991df0d"
+          "blob": "bf943cd72db350de314d61470638408bbd709211"
         },
         {
           "kind": "audit",
-          "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
-          "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/villages/taipei-2026-indigenous/nlsc-reference-proof.json",
-          "blob": "f8aab15d425280a69a50a277d0bef2ed17116494"
+          "path": "reports/research-handoffs/20261223-taipei-786-zero-groups/proof.json",
+          "blob": "6b1be2985b50a05404903ee877101e0257837b30"
         },
         {
           "kind": "audit",
-          "path": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
-          "blob": "4387acbe92bb35dcc5a80336c5d0dffeb458c4e0"
+          "path": "reports/pr-backlog/20261223-pr786-formal-scope-proof.json",
+          "blob": "886a46c4b70888b1dc9c454ef08e30414aa6696c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261223-pr786-complete-formal-replay.py",
+          "blob": "9c85a246c0d2b7f9ce7c8382b5d5209934cf84c3"
         }
       ],
       "release": {
-        "releasePR": 1193,
-        "releaseHead": "8011f2d21d29e93fe5cc996a1053966e6cfeaeb7",
-        "mergeSha": "95c7c6627f861b3c7cbdd3566fb7ccb0ea475d1f",
-        "regressionRun": 50684023430,
-        "visualRun": 50684023499,
-        "pagesRun": 50685084715,
-        "verifyLiveRun": 50685085843
+        "releasePR": 1321,
+        "releaseHead": "476268cbb6aea4f4bf7fd19c33eb4c20066c118b",
+        "mergeSha": "f6a39a116757fe16711694a08507f51dc38f83df",
+        "regressionRun": 51348390401,
+        "visualRun": 51348390538,
+        "pagesRun": 51353852087,
+        "verifyLiveRun": 51353854107
       },
       "review": {
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
+        "scopeProof": "reports/pr-backlog/20261223-pr786-formal-scope-proof.json",
+        "matchedOriginalVillageUnits": 893,
+        "matchedCandidateCells": 2231,
+        "matchedFourStatisticsFields": 3572,
+        "matchedPrecinctFields": 14320,
+        "wholeGroups": 19,
         "netNew": 0
-      }
+      },
+      "exclusions": [
+        "精确投票日法定边界、跨年可比性及统一村里代码仍在各自任务库追踪；#786交付范围仅原列票、统计、原所范围与参考码。",
+        "投开票所核验仅作证据，不计目标补齐。19组原列合报仅整组范围，不拆票。"
+      ]
     },
     {
       "number": 790,

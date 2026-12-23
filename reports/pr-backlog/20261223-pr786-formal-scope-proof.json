@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "pr": 786,
+  "fixedHead": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
+  "main": "f6a39a116757fe16711694a08507f51dc38f83df",
+  "results": [
+    {
+      "ballot": "plains",
+      "units": 448,
+      "singleVillages": 440,
+      "combined": 8,
+      "candidateCells": 896,
+      "statisticsFields": 1792,
+      "priorMatchedStatisticsUnits": 444,
+      "independentlyPrintedZeroUnits": 4,
+      "precinctRows": 1790,
+      "precinctFields": 7160,
+      "parents": {
+        "registered_voters": 7969,
+        "ballots_cast": 5099,
+        "valid_votes": 4945,
+        "invalid_votes": 154
+      },
+      "winner": "李芳儒",
+      "winnerVotes": 3382
+    },
+    {
+      "ballot": "mountain",
+      "units": 445,
+      "singleVillages": 434,
+      "combined": 11,
+      "candidateCells": 1335,
+      "statisticsFields": 1780,
+      "priorMatchedStatisticsUnits": 441,
+      "independentlyPrintedZeroUnits": 4,
+      "precinctRows": 1790,
+      "precinctFields": 7160,
+      "parents": {
+        "registered_voters": 5630,
+        "ballots_cast": 3806,
+        "valid_votes": 3755,
+        "invalid_votes": 51
+      },
+      "winner": "李傅鈺婷",
+      "winnerVotes": 2083
+    }
+  ],
+  "blobs": {
+    "sources/history-expansion/research/2026-taipei-special-council-village-returns/original-village-units.json.gz": "bae622a05f74b052d9435e28eb24a8c9ebb4f658",
+    "sources/history-expansion/research/2026-taipei-special-council-village-returns/station-ballot-statistics.json.gz": "104eb0bc058d46d9b76164f9c5f086d238efd211",
+    "reports/research-handoffs/20261223-taipei-786-zero-groups/proof.json": "6b1be2985b50a05404903ee877101e0257837b30",
+    "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+    "assets/village-elections/2026-council-plains/63000.json": "3f32bb96af346c66b787cb3ca34a8b44987eb6f5",
+    "assets/village-precincts/2026-council-plains.json": "f7af696e4f17acad8227fcef6578ca215ecb9f8f",
+    "assets/village-elections/2026-council-mountain/63000.json": "994ccd1f19988bb768cf33af71ac2f535d16550a",
+    "assets/village-precincts/2026-council-mountain.json": "dbe70d913b94d3e96cc98af3c53a2599b007a71d"
+  },
+  "netNew": 0,
+  "exactElectionDayBoundaryClaim": false,
+  "archiveFilesVerified": 16,
+  "online": {
+    "releasePR": 1321,
+    "main": "f6a39a116757fe16711694a08507f51dc38f83df",
+    "regressionRun": 51348390401,
+    "visualRun": 51348390538,
+    "pagesRun": 51353852087,
+    "verifyLiveRun": 51353854107,
+    "byteMatchedTargetShards": 2,
+    "browser": [
+      {
+        "ballot": "plains",
+        "units": 448,
+        "individualMatches": 440,
+        "wholeGroups": 8,
+        "pathCount": 448
+      },
+      {
+        "ballot": "mountain",
+        "units": 445,
+        "individualMatches": 434,
+        "wholeGroups": 11,
+        "pathCount": 445
+      }
+    ],
+    "noPageErrors": true
+  },
+  "exclusions": [
+    "精确投票日法定边界、跨年可比性及统一村里代码仍在各自任务库追踪；#786交付范围仅原列票、统计、原所范围与参考码。",
+    "投开票所核验仅作证据，不计目标补齐。19组原列合报仅整组范围，不拆票。"
+  ]
+}
