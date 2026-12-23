@@ -11,7 +11,7 @@ test('Printed pre-reorganization Chiayi map is an explicitly dated partial refer
   for(const [id,code,town,name,type,key,level] of spec.links){A.equal(pack.geos[key].printedName,name);A.ok(single.get(id).boundaryApproximate);A.equal(level,'village');A.equal(type,'village');A.ok(key.startsWith(code+':TREIF-fig2.2-component-'));}
   A.equal(JSON.stringify(s),old);count+=single.size;
  }
- A.equal(count,208);
+ A.equal(count,260);
  const k='2009-mayor-regional-10020',s=shard(k),p=structuredClone(pack);p.geos[p.cases[k].links[0][5]].printedName='错误里';A.throws(()=>C.reconstructedReferences(s,p));
  A.equal(C.reconstructedReferences(shard('2008-legislative-plains-10020'),pack),null);
 });
@@ -20,5 +20,21 @@ test('Chiayi raster matches appear in the regenerated map audit but exact legal 
  for(const d of a.datasets)for(const c of d.counties)if(c.geometryVersion==='chiayi-pre2010-raster'){
   A.equal(c.geometryStatus,'reconstructed');A.equal(c.geometryDate,'2010-02-01之前');A.equal(c.towns.reduce((n,t)=>n+t.referenceMatched,0),52);A.equal(c.towns.reduce((n,t)=>n+t.exactBoundaryCount,0),0);count++;
  }
- A.equal(count,4);
+ A.equal(count,5);
+});
+test('2008 Chiayi party returns match the same-day district roster and printed shapes only',()=>{
+ const s=shard('2008-legislative-party-10020'),regional=shard('2008-legislative-regional-10020');
+ A.deepEqual(C.validate(s),[]);A.deepEqual(R.reconcile(s).issues,[]);
+ A.equal(s.electionDate,regional.electionDate);
+ const index=new Map(regional.units.map(u=>[u.id,u])),{single}=C.reconstructedReferences(s,pack);
+ const original=C.reconstructedReferences(regional,pack).single;
+ for(const u of s.units){
+  const v=index.get(u.id.replace(':00:',':01:'));
+  for(const k of ['townCode','townOfficial','nameOfficial','unitType','originalReportingCode'])A.equal(u[k],v[k]);
+  A.equal(single.get(u.id)?.d,original.get(v.id)?.d);
+  if(u.nameOfficial.includes('各里'))A.ok(!single.has(u.id));
+ }
+ const bad=structuredClone(s);
+ bad.units.find(u=>single.has(u.id)).nameOfficial='错误';
+ A.throws(()=>C.reconstructedReferences(bad,pack));
 });
