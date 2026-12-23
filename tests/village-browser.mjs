@@ -773,7 +773,7 @@ test('Tainan plains formal village table keeps combined results separate from da
  const note=p.locator('#villageTainan798PlainsRefScope');
  await note.waitFor();
  assert.match(await note.textContent(),/2026-11-26.*非投票日法定边界/);
- assert.match(await note.textContent(),/47\s*组合报[^。]*(?:列|保留)票表/);
+ assert.match(await note.textContent(),/47\s*组合报整组着色，不拆票；仍保留原票表/);
 });
 
 test('Kaohsiung 2026 mountain reference maps paint only checked single villages',{timeout:90000},async t=>{
