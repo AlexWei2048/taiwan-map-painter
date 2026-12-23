@@ -18101,6 +18101,146 @@
         "其他地理层级、完整票表、当届边界和非本公告身份字段仍分别追踪",
         "不把首次当选公告等同所有候选字段或补选"
       ]
+    },
+    {
+      "number": 121,
+      "head": "3fb29b7ddfb77d790a70b17f802ddd8feaf7a361",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261223-pr121-lienchiang1991-research-scope-closure",
+      "reviewedAtMain": "d8087b022705d07930535d4fadf7fdb39f602b64",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:1991-12-21:national-assembly:regional:lienchiang:research-pr121-contemporary-town-return-archive"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "2df673317128d2cb766673584047a0111210bbb6"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+          "blob": "c1e6593358cdcbbd1444bcc4eff5e012fb1be226"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/newspaper-replay.json",
+          "blob": "7924df9aea48230e0e43bee4c316eaabbd3d525b"
+        },
+        {
+          "kind": "production",
+          "path": "reports/research-handoffs/20261223-lienchiang1991-page45-electorates.json",
+          "blob": "42326ba5d2ff68d8f67600d9d936bcedc05aa50d"
+        },
+        {
+          "kind": "production",
+          "path": "reports/research-handoffs/20261223-lienchiang1991-original-scope.json",
+          "blob": "01d916bdea16acf58f73b5f515cac3990a8ef68e"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/lienchiang-1991-assembly-town-evidence.md",
+          "blob": "1078bae9964f937195cf30acb0b8e364e374fdcc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/ORIGINAL-REPLAY.md",
+          "blob": "6a9fa92383d7ac4405c9f0ef81225827ec45f0be"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/registered-voters-candidate.json",
+          "blob": "86d283f923e42a8ac5aa1972f2911b55c5a62f3c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/replay-candidate.py",
+          "blob": "a3fe095ddfee3d104f98b976716b61f149f3760a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/returns.json",
+          "blob": "b5016fd0d1d4346e07cfd88edc8ab8651e5c5cfd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/verify.py",
+          "blob": "dab7d2d113967ee06e988231048f21153bf4308f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261223-pr121-lienchiang1991-archive-closure-proof.json",
+          "blob": "44c422e037753cae6758c1b81a4bfb68d4ebe9ba"
+        }
+      ],
+      "release": {
+        "releasePR": 1304,
+        "releaseHead": "f43d838bb435572a4c70a799806fa3df345260bf",
+        "mergeSha": "d8087b022705d07930535d4fadf7fdb39f602b64",
+        "regressionRun": 51244558633,
+        "visualRun": 51244558663,
+        "pagesRun": 51246921210,
+        "verifyLiveRun": 51246923149
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261223-pr121-lienchiang1991-archive-closure-proof.json",
+        "sourceArchiveFiles": 6,
+        "priorClosure": 456,
+        "netNew": 0,
+        "existingCandidateVoteCells": 12,
+        "existingRegisteredVoters": 4,
+        "derivedValidVotes": 4
+      },
+      "exclusions": [
+        "同期报道不是签章清册，实际四乡实投及无效票未填；保留2475与2445差30及南竿差1。",
+        "159c53f3721271d143cb2155、ccc46a7910614ce66a6a7d1b、e5c840f6219e37e97b87e7fd仍存在；不销正式目标缺口，不把研究归档结案计入数据增量。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"

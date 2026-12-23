@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "analysisBase": "31bb8d6dd36d71f307dbf1d8f5fa4362b3ed0113",
+  "auditBase": "40e97e45e8c717c120b1a55b7c80ff09e2095026",
+  "office": "national-assembly",
+  "nature": "regular",
+  "date": "1991-12-21",
+  "county": "連江縣",
+  "ballot": "regional",
+  "source": {
+    "newspaper": "馬祖日報",
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1991_12.pdf",
+    "sha256": "f89b332b4a4944d1aef64264a5ee0b2e285c1ce5785d177fb39bf9a9709e9890",
+    "candidateReturns": {"issue":"1991-12-22","pdfPage":43,"printedPage":2,"basis":"據連江縣選委會統計刊載"},
+    "registrationAndTurnout": {"issue":"1991-12-23","pdfPage":45,"printedPage":2,"basis":"同期逐鄉統計報導；實投數未閉合"}
+  },
+  "countyStatistics": {
+    "registered_voters": 3162,
+    "ballots_cast": 2445,
+    "valid_votes": 2415,
+    "invalid_votes": 30,
+    "validVotesBasis": "sum of complete county candidate total or published ballots minus invalid"
+  },
+  "candidates": [
+    {"number":1,"name":"劉秋貴","votes":309,"elected":false,"reportedPartyStatus":"無黨籍","incumbent":null,"gender":null},
+    {"number":2,"name":"楊綏生","votes":1276,"elected":true,"reportedNomination":"中國國民黨","incumbent":null,"gender":null},
+    {"number":3,"name":"王慈官","votes":830,"elected":true,"reportedNomination":"中國國民黨","incumbent":null,"gender":null}
+  ],
+  "towns": [
+    {"town":"南竿鄉","votesByNumber":[223,854,256],"registered_voters":1727,"publishedBallotsPending":1365,"valid_votes_derived":1333},
+    {"town":"北竿鄉","votesByNumber":[33,117,347],"registered_voters":670,"publishedBallotsPending":501,"valid_votes_derived":497},
+    {"town":"莒光鄉","votesByNumber":[34,107,101],"registered_voters":316,"publishedBallotsPending":248,"valid_votes_derived":242},
+    {"town":"東引鄉","votesByNumber":[19,198,126],"registered_voters":449,"publishedBallotsPending":361,"valid_votes_derived":343}
+  ],
+  "verification": {
+    "townVotes": "同期報導逐鄉數、候選人縣級數及現有縣級候選表相符",
+    "townRegistered": "原文四鄉合計與現有縣級名冊數相符；原件為同期報導而非簽章清冊",
+    "townBallotsDiscrepancy": {"reportedTownSum":2475,"publishedCounty":2445,"difference":30,"southPublishedStationSum":1364,"southPublishedTownCast":1365,"action":"不將任何鄉別實投或無效票標作已核；不把縣級差額分配到單一鄉。"},
+    "taskIds": ["159c53f3721271d143cb2155","ccc46a7910614ce66a6a7d1b","e5c840f6219e37e97b87e7fd"]
+  }
+}

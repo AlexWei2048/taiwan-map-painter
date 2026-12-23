@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "pr": 121,
+  "fixedHead": "3fb29b7ddfb77d790a70b17f802ddd8feaf7a361",
+  "baseline": "d8087b022705d07930535d4fadf7fdb39f602b64",
+  "releasePR": 1304,
+  "releaseHead": "f43d838bb435572a4c70a799806fa3df345260bf",
+  "pagesRun": 51246921210,
+  "verifyLiveRun": 51246923149,
+  "source": {
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1991_12.pdf",
+    "sha256": "f89b332b4a4944d1aef64264a5ee0b2e285c1ce5785d177fb39bf9a9709e9890",
+    "pdfPages": [
+      43,
+      45
+    ],
+    "printedPage": 2,
+    "independentOriginalImageReopened": true
+  },
+  "towns": [
+    [
+      "南竿鄉",
+      223,
+      854,
+      256,
+      1333,
+      1727,
+      1365
+    ],
+    [
+      "北竿鄉",
+      33,
+      117,
+      347,
+      497,
+      670,
+      501
+    ],
+    [
+      "莒光鄉",
+      34,
+      107,
+      101,
+      242,
+      316,
+      248
+    ],
+    [
+      "東引鄉",
+      19,
+      198,
+      126,
+      343,
+      449,
+      361
+    ]
+  ],
+  "columns": [
+    "town",
+    "candidate1",
+    "candidate2",
+    "candidate3",
+    "derivedValidVotes",
+    "printedRegisteredVoters",
+    "printedBallotsCastNotAdopted"
+  ],
+  "publicationEvidence": "history-coverage.js appendAssembly1991Lienchiang and published source evidence already display 12 votes, 4 derived valid, 4 contemporary reported electorate values, not formal signed original; county totals unchanged",
+  "onlinePublicGitBlobs": {
+    "history-coverage.js": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e",
+    "history-loader.js": "2df673317128d2cb766673584047a0111210bbb6",
+    "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json": "c1e6593358cdcbbd1444bcc4eff5e012fb1be226",
+    "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/newspaper-replay.json": "7924df9aea48230e0e43bee4c316eaabbd3d525b",
+    "reports/research-handoffs/20261223-lienchiang1991-page45-electorates.json": "42326ba5d2ff68d8f67600d9d936bcedc05aa50d",
+    "reports/research-handoffs/20261223-lienchiang1991-original-scope.json": "01d916bdea16acf58f73b5f515cac3990a8ef68e"
+  },
+  "sourceArchive": {
+    "reports/research-handoffs/lienchiang-1991-assembly-town-evidence.md": "1078bae9964f937195cf30acb0b8e364e374fdcc",
+    "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/ORIGINAL-REPLAY.md": "6a9fa92383d7ac4405c9f0ef81225827ec45f0be",
+    "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/registered-voters-candidate.json": "86d283f923e42a8ac5aa1972f2911b55c5a62f3c",
+    "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/replay-candidate.py": "a3fe095ddfee3d104f98b976716b61f149f3760a",
+    "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/returns.json": "b5016fd0d1d4346e07cfd88edc8ab8651e5c5cfd",
+    "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/verify.py": "dab7d2d113967ee06e988231048f21153bf4308f"
+  },
+  "remainingTaskIds": [
+    "159c53f3721271d143cb2155",
+    "ccc46a7910614ce66a6a7d1b",
+    "e5c840f6219e37e97b87e7fd"
+  ],
+  "remainingOfficialScope": "Original reported sum 2475 vs county 2445; all four official ballots cast and invalid votes remain null. Official signed election return, boundaries and independent confirmation remain tracked; closure ONLY of delivered research archive, not geographic task.",
+  "netNewData": 0,
+  "checked": "2026-12-23T04:34:25.727Z"
+}
