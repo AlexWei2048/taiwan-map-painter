@@ -170,6 +170,7 @@
  versions['history-local.js']='20261223-mayor-town-label-v1';
  versions['history-candidate-archive.js']='20261223-assembly169-variants-v1';
  Object.assign(versions,{'history-presidential.js':'20261223-president2004-initial-v1','history-2022.js':'20261223-president2004-initial-v1'});
+ versions['history-2022.js']='20261223-archive-observer-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
