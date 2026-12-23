@@ -109,6 +109,50 @@ function reconcileMatsu1991(s){
  return {checks,issues};
 }
 function reconcile(s){
+ if(s?.coverageScope==='council2002_changhua_nccu_tv_parent_checked'){
+  // One documented source-scope exception: direct CEC village L/T is unavailable.
+  // Keep the ordinary CEC original-key gate for every other regional shard.
+  const fail=(scope,field)=>({checks:0,issues:[{scope,field,state:'conflict'}]});
+  const readJson=p=>read(p,f=>JSON.parse(fs.readFileSync(f)));
+  const p=readJson('reports/research-handoffs/20261223-changhua2002-regional/proof.json');
+  const ds=readJson('assets/history-local-2002.json'),local=readJson('assets/history-council-town-2002.json');
+  const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),ks=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  if(s.year!==2002||s.office!=='council'||s.ballot!=='regional'||s.electionDate!=='2002-01-26'||s.countyCode!=='10007'||s.county!=='彰化县'||s.nature!=='regular'||s.mapRenderable!==false||
+   s.units?.length!==586||Object.keys(p.units).length!==586||!same(s.provenance,p.sourcePins)||s.verification?.cec?.directVillageVotesCrosschecked!==false||s.verification?.cec?.directTownParentsCrosschecked!==true||s.verification?.taiwanvotes?.villageVotesCrosschecked!==true||
+   s.historicalReferenceScope?.version!==p.geometry.version||s.historicalReferenceScope?.date!=='2011-01-01'||Object.keys(s.historicalReferenceScope.unitCodes||{}).length!==326||s.coverage?.includedOriginalUnits!==586||s.coverage?.remainingTowns?.length!==0)return fail(s.county,'changhua2002_identity');
+  const ids=new Map(s.candidates.map(c=>[c.id,c.number])),seen=new Set,refs=new Set,m=s.historicalReferenceScope.unitCodes;
+  const cands=ds.candidacies.filter(c=>c.contest_id.startsWith('2002-council:彰化县:regional:'));
+  if(cands.length!==s.candidates.length||ids.size!==cands.length||cands.some(c=>!s.candidates.some(a=>a.id===c.candidacy_id&&a.contestId===c.contest_id&&a.candidacyRef===c.candidacy_id&&a.number===c.ballot_number&&a.nameOfficial===c.candidate_name_official&&a.party===c.party_name&&a.officialElected===c.elected_official)))return fail(s.county,'changhua2002_roster');
+  const plains=readJson(p.geometry.plainsFile),township=readJson(p.geometry.townshipFile),geom=readJson(p.geometry.path),pi=new Map(plains.units.map(u=>[u.id,u])),ti=new Map(township.units.map(u=>[u.id,u])),gi=new Map(geom.map(x=>[x.id,x]));
+  let checks=0;
+  for(const u of s.units){
+   const q=p.units[u.id],a=q&&pi.get(q[10]),b=q&&ti.get(q[11]),mid=m[u.id]??null,f=gi.get(mid);
+   if(!q||seen.has(u.id)||u.unitType!=='village'||u.sourceCode!==null||u.originalReportingKey!==null||u.originalReportingCode!==null||u.directCECOriginalVillageVotesCrosschecked!==false||u.taiwanVotesVillageVotesCrosschecked!==true||u.originalCECRISTownCode!==u.townCode||u.boundaryStatus!=='missing'||u.sourceGrain!=='nccu_aggregate_village_record'||
+    !same([u.nameOfficial,u.townCode,u.town,u.townOfficial,u.contestId,u.districtCode,mid,ks.map(k=>u.statistics[k]),u.votes,u.originalTownKey],q.slice(0,10))||
+    !a||a.nameOfficial!==u.nameOfficial||a.townCode!==u.townCode||a.name!==u.name)return fail(u.id,'changhua2002_original_scope');
+   seen.add(u.id);
+   if(mid){if(refs.has(mid)||u.historicalHouseholdVillageCode!==mid||!b||b.nameOfficial!==u.nameOfficial||b.townCode!==u.townCode||plains.historicalReferenceScope.unitCodes[a.id]!==mid||township.historicalReferenceScope.unitCodes[b.id]!==mid||f?.nameOfficial!==u.nameOfficial||f?.townId!==u.townCode||!f?.d)return fail(u.id,'changhua2002_historical_reference');refs.add(mid)}
+   else if(u.historicalHouseholdVillageCode!==undefined)return fail(u.id,'changhua2002_unsupported_reference');
+   checks+=3;
+  }
+  if(seen.size!==586||refs.size!==326)return fail(s.county,'changhua2002_reference_count');
+  const groups=new Set(s.units.map(u=>u.contestId+'|'+u.townCode));
+  if(groups.size!==26||Object.keys(p.parents).length!==26)return fail(s.county,'changhua2002_town_count');
+  const issues=[];
+  for(const k of groups){
+   const a=p.parents[k],rows=s.units.filter(u=>u.contestId+'|'+u.townCode===k),c=local.contests.find(x=>x.contest_id===rows[0].contestId);
+   if(!a||!c||rows.some(u=>u.townOfficial!==a.town||!same(u.originalTownKey,a.code)))return fail(k,'changhua2002_town_scope');
+   const official=Object.fromEntries(c.rows.filter(x=>x.town_official===a.town).map(x=>[String(x.ballot_number),x.votes]));
+   if(!Object.keys(official).length||!Object.entries(a.votes).every(([no,v])=>official[no]===v)||!Object.entries(official).every(([no,v])=>a.votes[no]===v))return fail(k,'changhua2002_formal_town_parent');
+   const stats=Object.fromEntries(ks.map((f,i)=>[f,a.statistics[i]])),r=compare(rows,ids,stats,a.votes);checks+=r.checks;issues.push(...r.issues.map(x=>({...x,scope:k})));
+  }
+  for(const cid of new Set(s.units.map(u=>u.contestId))){
+   const con=ds.contests.find(x=>x.contest_id===cid),votes=Object.fromEntries(cands.filter(c=>c.contest_id===cid).map(c=>[c.ballot_number,c.votes]));
+   if(!con||con.county_name!=='彰化县'||con.electorate!=='regional'||con.election_date!=='2002-01-26')return fail(cid,'changhua2002_district');
+   const r=compare(s.units.filter(u=>u.contestId===cid),ids,con,votes);checks+=r.checks;issues.push(...r.issues.map(x=>({...x,scope:cid})));
+  }
+  return {checks,issues};
+ }
  if(s?.coverageScope==='matsu1993_mayor_official_combined_scope'){
   const fail=(scope,field)=>({checks:0,issues:[{scope,field,state:'conflict'}]});
   const raw=read('assets/historical-election-returns/1993-lienchiang-mayor.json',p=>JSON.parse(fs.readFileSync(p))),p=read('reports/research-handoffs/20261223-lienchiang1993-mayor-group-intake.json',p=>JSON.parse(fs.readFileSync(p))),ds=read('assets/history-local-1993.json',p=>JSON.parse(fs.readFileSync(p)));
