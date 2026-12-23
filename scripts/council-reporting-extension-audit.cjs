@@ -60,7 +60,8 @@ function audit(read,old){
   }else if(c.countyCode==='10017'){
    assert.equal(county.length,1);
    const spec=require('./council-reporting-keelung-762-intake-audit.cjs');
-   assert.deepEqual([county[0].file,county[0].units],[spec.dataFile(c.ballot),c.ballot==='plains'?73:59]);
+   // Counts include independently admitted whole-group reporting units; earlier annex rows remain disjoint.
+   assert.deepEqual([county[0].file,county[0].units],[spec.dataFile(c.ballot),c.ballot==='plains'?76:64]);
    spec.audit(read,read(county[0].file),history);
   }else assert.equal(county.length,Number(c.countyCode==='10005'));
   mapped.set(k,county.length?read(county[0].file).units:[]);
@@ -119,4 +120,5 @@ function audit(read,old){
  return {file:FILE,grain:GRAIN,groups:output,...totals,heldRows:1,controlStationRows:nrows,heldMappedOverlap:{countyCode:h.unit.countyCode,ballot:h.unit.ballot,contestId:h.unit.contestId,townOfficial:h.unit.townOfficial,originalMembers:h.unit.originalMembers,stationIds:h.unit.stationEvidence.map(e=>e.station),existingMappedIds:h.existingMappedIds}};
 }
 module.exports={audit};
+
 
