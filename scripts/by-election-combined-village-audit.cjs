@@ -7,7 +7,7 @@ const slugs={[F]:'2010-hualien',[M]:'2015-miaoli-d2',[P]:'2015-pingtung-d3','by:
 const fingerprint='43ce4d99eb3ea478f02f6f2344daa014146cbf10749f07628e0dd9055244a33f';
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b), check=(v,why)=>{if(!v)throw new Error('补选原表合报：'+why)};
 function audit(read, by){
- const pack=read(file),id='by:council:2024-04-13:台中市:15',old={...pack,cases:{...pack.cases}};delete old.cases[id];
+ const pack=read(file),id='by:council:2024-04-13:台中市:15',old={...pack,cases:{...pack.cases}};delete old.cases[id];for(const k of Object.keys(slugs)){old.cases[k]={...old.cases[k]};delete old.cases[k].groupReference;}
  check(Object.keys(pack.cases).length===Object.keys(slugs).length+1,'场次数');
  check(crypto.createHash('sha256').update(JSON.stringify(old)).digest('hex')===fingerprint,'固定中选会历史合报原值指纹');
  const prior=Object.entries(slugs).map(([id,slug])=>{
@@ -25,7 +25,22 @@ function audit(read, by){
    check(same(g.ballotVotes,v.ballotOrder.map((_,i)=>rows.reduce((n,r)=>n+r.ballotVotes[i],0))),'候选票格原表 '+g.printedGroup);
    for(const f of ['electorate','ballots','valid','invalid'])check(g.turnout[f]===rows.reduce((n,r)=>n+r[f],0),'四项统计原表 '+g.printedGroup);
   }
-  return {contestId:id,date:c.date,file,units:v.groups.length,voteCells:v.groups.length*v.ballotOrder.length,statisticsFields:v.groups.length*4,grain:'original_combined_village_units_not_individual',mapRenderable:false};
+  const proof=read('reports/research-handoffs/20261224-four-by-election-whole-group-maps/whole-group-reference-proof.json')[id],ref=v.groupReference,m=read(ref.file),geo=C.combinedVillageReferenceRows(v,m),hash=f=>crypto.createHash('sha256').update(fs.readFileSync(path.resolve(__dirname,'..',f))).digest('hex');
+  check(proof&&!proof.held.length&&hash(ref.file)===ref.sha256&&proof.sourceGeometrySHA256===ref.sourceSHA256&&proof.officialForm8SHA256===v.form8SHA256&&hash(prefix+'-legislative.json')===proof.formalSourceArchiveSHA256&&hash(prefix+'-village-results.json')===proof.formalSinglesSHA256&&geo&&geo.length===v.groups.length&&geo.flatMap(x=>x.memberIds).length===ref.memberCount,'整组参考原件及指纹 '+id);
+  const fields=['valid','invalid','ballots','electorate'],memberIds=new Set(),seen=new Set();let expanded=0,additionalStations=0,derivedVotes=0,derivedStats=0;
+  const coveredTowns=new Set();
+  for(let i=0;i<m.groups.length;i++){
+   const g=m.groups[i],p=proof.accepted[i],orig=v.groups[i];
+   check(same([g.town,g.printedGroup,g.members,g.stations,g.originalGroupStations,g.derivedWholeGroup],[p.town,p.printedGroup,p.mapCodes.map((k,j)=>[k,p.members[j]]),p.stations,p.originalGroupStations,p.derivedWholeGroup])&&same(g.originalGroupStations,orig.stations)&&g.stations.every(k=>!independentlyPublished.has(k)&&!seen.has(k)&&seen.add(k))&&g.members.every(([k])=>!memberIds.has(k)&&memberIds.add(k)),'范围完整且与单村及其他组合不重叠 '+g.printedGroup);
+   const rows=g.stations.map(k=>station.get(k));check(rows.every((x,j)=>x&&x.townAsPrinted===g.town&&p.sourceRows[j].independentPDFNumericCheck===true&&same([x.station,x.ballotVotes,...fields.map(k=>x[k])],[p.sourceRows[j].station,p.sourceRows[j].ballotVotes,...fields.map(k=>p.sourceRows[j][k])])),'逐所原表独立复放 '+g.printedGroup);
+   check(same(g.ballotVotes,v.ballotOrder.map((_,i)=>rows.reduce((n,r)=>n+r.ballotVotes[i],0)))&&fields.every(k=>g.turnout[k]===rows.reduce((n,r)=>n+r[k],0)),'整组数值 '+g.printedGroup);
+   check(same([g.shape.d,g.shape.box,g.shape.center,g.shape.labelAnchor],[p.render.d,p.render.box,p.render.center,p.render.labelAnchor]),'同图资原始并集 '+g.printedGroup);
+   coveredTowns.add(g.town);
+   if(g.derivedWholeGroup){expanded++;additionalStations+=g.stations.length-g.originalGroupStations.length;derivedVotes+=g.ballotVotes.length;derivedStats+=4;}
+  }
+  for(const town of coveredTowns){const expected=raw.rows.filter(r=>r.townAsPrinted===town).map(r=>r.station),covered=[...single.units.filter(u=>u.townNameAsPrinted===town).flatMap(u=>u.originalRowReferences.map(r=>r.id)),...m.groups.filter(r=>r.town===town).flatMap(r=>r.stations)];check(same([...covered].sort(),[...expected].sort()),'该乡镇完整合计 '+town);}
+  const parentTotals=[...c.candidates.map(x=>x.votes),...fields.map(k=>c.turnout[k])];check(same(parentTotals,proof.parentTotals),'全选区独立对账 '+id);
+  return {contestId:id,date:c.date,file,units:v.groups.length,voteCells:v.groups.length*v.ballotOrder.length,statisticsFields:v.groups.length*4,grain:'original_combined_village_units_not_individual',mapRenderable:true,referenceGroups:geo.length,referenceMemberCount:memberIds.size,referenceFile:ref.file,exactElectionDayBoundary:false,derivedWholeGroupReturns:expanded,derivedWholeGroupVoteCells:derivedVotes,derivedWholeGroupStatisticsFields:derivedStats,additionalOriginalStationRowsUsed:additionalStations};
  });
  const c=by.contests.find(r=>r.id===id),v=C.combinedVillageCase(pack,c),p=read('reports/research-handoffs/20261221-taichung-d15-original-scope-and-statistics.json'),single=read('assets/historical-by-election-returns/2024-04-13-taichung-verified-village-results.json');
  check(v&&p.contest===id&&single.contestId===id&&same(single.ballotOrder,v.ballotOrder),'台中补选同届原件及候选次序');

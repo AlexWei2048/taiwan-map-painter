@@ -104,7 +104,7 @@
   let labelFrame=0;const scheduleReferenceNames=()=>{if(!labelFrame)labelFrame=requestAnimationFrame(()=>{labelFrame=0;updateReferenceNames()})};
   scheduleReferenceNames();if(typeof ResizeObserver!=='undefined'){const observer=new ResizeObserver(()=>{if(!mapGroup.isConnected){observer.disconnect();return}scheduleReferenceNames()});observer.observe(mapGroup)}
   for(const [k,count] of tallies){const li=el('li'),swatch=el('span');swatch.style.backgroundColor=colorFor(k);swatch.setAttribute('aria-hidden','true');li.append(swatch,el('span',labelFor(k)+'：'+fmt(count)+(grouped?' 组':' 里')));legend.append(li)}
-  const source=el('p','历史参考边界 '+reference.version+'。仅供定位，非投票日法定界线。'+(grouped?'按当届设所公告合并同组参考地图；色彩表示整组合报领先，不代表组内任何单里独立得票或正式当选。':'色彩表示村里领先，不代表正式当选。'),'data-help');
+  const source=el('p','历史参考边界 '+reference.version+'。仅供定位，非投票日法定界线。'+(grouped?(reference.scopeBasis==='official-form8'?'依据当届开票原表，使用整组完整统计；色彩仅表示合报范围领先，不代表组内单村里得票或正式当选。':'按当届设所公告合并同组参考地图；色彩表示整组合报领先，不代表组内任何单里独立得票或正式当选。'):'色彩表示村里领先，不代表正式当选。'),'data-help');
   if(reference.sourceUrl==='https://github.com/g0v/twgeojson/blob/85212c5cff73b706730e624024120b134c15f861/json/twVillage1982.topo.json'){
    source.append(' 图资：',link('运研所旧制村里图（g0v 开放镜像）',reference.sourceUrl),'。');
   }else if(reference.separateTownReference){
@@ -183,7 +183,7 @@
     }
     if(core.combinedVillageCount(contest.id)){
      try{
-      const response=await fetch('assets/by-election-combined-village-returns.json?v=20261224-taichung-groups-v2');
+      const response=await fetch('assets/by-election-combined-village-returns.json?v=20261224-four-whole-groups-v1');
       if(!response.ok)throw Error('合报资料读取失败');
       const grouped=core.combinedVillageCase(await response.json(),contest);
       if(!grouped)throw Error('合报资料与场次不符');
@@ -191,7 +191,7 @@
       if(!block.isConnected)return;
       if(selected.length){
        const heading=el('h3','原表跨村里合报');
-       const info=el('p',grouped.groupReference?'以下是原表合报，票数与统计不拆分。不计入上方单村里行数；只按整组合报范围着色，不用于单村里着色。':'以下是原表合报，票数与统计不拆分。不计入上方单村里行数，不用于地图着色。','data-help');
+       const info=el('p',grouped.groupReference?.derivedGroupCount?'以下原表合报仅是该合报所的统计，不代表整个跨村里范围的完整得票；下方另列完整合计及参考地图，票数与统计不拆分。':grouped.groupReference?'以下是原表合报，票数与统计不拆分。不计入上方单村里行数；只按整组合报范围着色，不用于单村里着色。':'以下是原表合报，票数与统计不拆分。不计入上方单村里行数，不用于地图着色。','data-help');
        info.append(' · ',official(grouped.scopeNotice?'当届设所范围公告':'当届开票原表',grouped.scopeNotice||grouped.form8),' · ',official('官方选举资料库','https://data.gov.tw/dataset/13119'));
        const result=table(['乡镇市区','原表合报范围',...grouped.ballotOrder.map(b=>n(b.name)+'（票）'),'选举人数','实投人数','有效票','无效票'],selected.map(r=>[n(r.town),n(r.printedGroup),...r.ballotVotes.map(v=>fmt(v)),...[r.turnout.electorate,r.turnout.ballots,r.turnout.valid,r.turnout.invalid].map(v=>fmt(v))]));
        result.setAttribute('aria-label','跨村里合报得票与投票统计');
@@ -203,7 +203,11 @@
          const joined=core.combinedVillageReferenceRows(grouped,await response.json());
          if(!joined)throw Error('合报成员核验失败');
          const visible=town?joined.filter(r=>n(r.unit.townNameAsPrinted)===n(town.name)):joined;
-         if(block.isConnected&&visible.length)content.append(drawVillageReference(visible,contest.candidates,ref,contest.id,true));
+         if(block.isConnected&&visible.length){
+          const expanded=visible.filter(r=>r.unit.derivedWholeGroup);
+          if(expanded.length){const h=el('h3','跨村里完整合计（不拆票）'),p=el('p','纳入同一范围的原表合报及其他原报投开票所，完整覆盖该组。原印合报数保留在上表；完整合计不重复加计原印合报，也不推算任何单村票数。','data-help'),t=table(['乡镇市区','完整组范围',...grouped.ballotOrder.map(b=>n(b.name)+'（票）'),'选举人数','实投人数','有效票','无效票'],expanded.map(({unit:r})=>[n(r.townNameAsPrinted),n(r.villageNameAsPrinted),...r.ballotVotes.map(v=>fmt(v)),...[r.turnout.electorate,r.turnout.ballots,r.turnout.valid,r.turnout.invalid].map(v=>fmt(v))]));t.setAttribute('aria-label','跨村里完整合计得票与投票统计');content.append(h,p,t);}
+          content.append(drawVillageReference(visible,contest.candidates,ref,contest.id,true));
+         }
         }catch{if(block.isConnected)content.append(el('p','跨里合报参考图暂未载入；合报原表及单村里地图不受影响。','data-help'))}
        }
       }
@@ -223,14 +227,14 @@
        if(reference.partialCoverage)note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个已核独立村里；下图为历史参考，不是投票日法定边界。没有独立票表的范围不着色，不推算票数。';
        if(reference.combinedOnlyTown){
         const limited=!town||n(town.name)===n(reference.combinedOnlyTown);
-        note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(limited?' '+n(reference.combinedOnlyTown)+'的'+reference.combinedOnlyVillages.map(n).join('、')+'有原表合报，分别的完整票数未核实，不着色。':'');
+        note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(limited?' '+n(reference.combinedOnlyTown)+'的'+reference.combinedOnlyVillages.map(n).join('、')+'有原表合报，分别的完整票数未核实，不作独立村里着色；整组地图另列。':'');
        }
        if(reference.uncoloredTowns){
-        note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(!town?' '+reference.uncoloredTowns.map(n).join('、')+'缺完整的独立村里票表，不着色；原表合报另列。':'');
+        note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(!town?' '+reference.uncoloredTowns.map(n).join('、')+'缺完整的独立村里票表，不作单村里着色；整组地图另列。':'');
        }
        if(reference.withheldVillages){
         const pending=reference.withheldVillages.filter(([t])=>!town||n(t)===n(town.name));
-        note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(pending.length?' '+pending.map(([t,v])=>n(t)+n(v)).join('、')+'尚无可核对的独立票表，不着色；不根据参考地名拆分或归票。':'');
+        note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(pending.length?' '+pending.map(([t,v])=>n(t)+n(v)).join('、')+(core.combinedVillageCount(contest.id)?'尚无可核对的独立票表，不作独立村里着色；整组地图另列，不拆票。':'尚无可核对的独立票表，不着色；不根据参考地名拆分或归票。'):'');
        }
        if(reference.withheldSourceRows){
         note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。仅显示已经按原表名称及代码核实的独立票表，原表合报或范围未确定部分不着色、不拆票。';
@@ -239,7 +243,7 @@
        if(tableOnly?.length)note.append(' '+tableOnly.map(([t,v])=>n(t)+n(v)).join('、')+'尚无可对应的旧界，仅列票表，不着色。');
        content.insertBefore(panel,view);
       }else if(town&&reference.uncoloredTowns?.some(x=>n(x)===n(town.name))){
-       note.firstChild.textContent=n(town.name)+'缺完整的独立村里票表，不绘制村里着色；可查看乡镇总计及下方原表合报。';
+       note.firstChild.textContent=n(town.name)+'缺完整的独立村里票表，不绘制单村里着色；可查看乡镇总计、原表合报及整组地图。';
       }else if(reference.withheldTown&&town&&n(town.name)===n(reference.withheldTown)){
        note.firstChild.textContent='官方原表村里统计。当前范围 '+fmt(rows.length)+' 个村里；历史范围待核，'+n(reference.withheldTown)+'仅列票表，暂不着色。';
       }

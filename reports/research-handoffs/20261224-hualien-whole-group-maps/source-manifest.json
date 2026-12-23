@@ -1,0 +1,34 @@
+{
+  "source": {
+    "scope02.json": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10015/0210015.json",
+      "sha256": "d326d68111f07f6e4949edc85b659d50276ce5d8a643070618fd14df5c154e27"
+    },
+    "722-station-voting-statistics.csv.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/b35373cfc4186709828292b59ad291899849bfe8/sources/history-expansion/research/2026-hualien-precinct-turnout/station-voting-statistics.csv.gz",
+      "sha256": "4aa0a44dacbff40e0d3516c7b1b2b22f540da1e397625aedae3250df81d53c22"
+    },
+    "727-station-candidate-votes.csv.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/b4755dd4300755c0e584c7b324ed33b5b4b3687e/sources/history-expansion/research/2026-hualien-indigenous-council-precinct-votes/station-candidate-votes.csv.gz",
+      "sha256": "6a32abf0a2c361bc1cb4302ac21455a6eb3352f5ab0db8246abc915d1eee4db5"
+    },
+    "山地.csv": {
+      "url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv",
+      "sha256": "54fd7d7942513b3d6143f791c4e84f0b1efa1ea9a7b48f14dd4269bd597fc820"
+    },
+    "deptLi.json": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10015_deptLi.json",
+      "sha256": "f33ce234e861b7919d76899b0620a3e3239e2a19deea361c7815ccdf708bd7a9"
+    }
+  },
+  "referenceDate": "2026-11-26",
+  "electionDate": "2026-11-28",
+  "exactElectionDayBoundary": false,
+  "formalVotesChanged": 0,
+  "formalStatisticsChanged": 0,
+  "nlsc": {
+    "url": "https://maps.nlsc.gov.tw/download/%E6%9D%91%28%E9%87%8C%29%E7%95%8C%28TWD97%E7%B6%93%E7%B7%AF%E5%BA%A6%29.zip",
+    "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d"
+  },
+  "canonicalSHA256": "b90fb11f0d084856d2a4a6b94001306ea7246cb9179110fdcef88c8986389053"
+}

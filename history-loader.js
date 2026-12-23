@@ -165,14 +165,14 @@
  Object.assign(versions,{'history-coverage.js':'20261221-chiayi639-v1','history-2022.js':'20261221-legacy-recount-chiayi1','history-workspace.js':'20261221-legacy-recount-chiayi1'});
  Object.assign(versions,{'history-coverage.js':'20261222-taipei1989-original-review1','history-village-core.js':'20261222-pingtung04-indigenous-v1','history-villages.js':'20261222-pingtung04-indigenous-v1'});
  Object.assign(versions,{'history-2022.js':'20261222-pingtung04-indigenous-v1','history-provincial-council.js':'20261222-kh94-minority-report-v1'});
- Object.assign(versions,{'history-village-core.js':'20261224-verified-indigenous-v7','history-villages.js':'20261224-verified-indigenous-v7','history-coverage.js':'20261224-verified-indigenous-v7','history-early-workspace.js':'20261223-official-town-v1','history-early-local-archive.js':'20261223-early-fields-v1','history-early-mayor-map.js':'20261223-early-fields-v1'});
+ Object.assign(versions,{'history-village-core.js':'20261224-verified-indigenous-v8','history-villages.js':'20261224-verified-indigenous-v8','history-coverage.js':'20261224-verified-indigenous-v8','history-early-workspace.js':'20261223-official-town-v1','history-early-local-archive.js':'20261223-early-fields-v1','history-early-mayor-map.js':'20261223-early-fields-v1'});
  Object.assign(versions,{'history-by-election-core.js':'20261223-kaohsiung2020-full-v1','history-by-election-ui.js':'20261223-kaohsiung2020-full-v1'});
  versions['history-local.js']='20261223-mayor-town-label-v1';
  versions['history-candidate-archive.js']='20261223-assembly169-variants-v1';
  Object.assign(versions,{'history-presidential.js':'20261223-president2004-initial-v1','history-2022.js':'20261223-president2004-initial-v1'});
  versions['history-2022.js']='20261223-archive-observer-v1';
  Object.assign(versions,{'history-early-workspace.js':'20261223-all-map-layout-v1','history-by-election-ui.js':'20261223-history-scope-fit1','history-villages.css':'20261223-all-map-layout-v1'});
- Object.assign(versions,{'history-by-election-core.js':'20261224-taichung-groups-v2','history-by-election-ui.js':'20261224-taichung-groups-v2'});
+ Object.assign(versions,{'history-by-election-core.js':'20261224-four-whole-groups-v1','history-by-election-ui.js':'20261224-four-whole-groups-v1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

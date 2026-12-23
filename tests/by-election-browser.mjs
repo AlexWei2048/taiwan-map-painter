@@ -715,25 +715,29 @@ test('Partial official village results never claim complete village or map cover
    assert.equal(await combined.locator('tbody tr').count(),expected);
    assert.match(await panel.textContent(),/票数与统计不拆分/);
    if(id==='by:legislative:2009-12-05:南投县:1'){assert.match(await combined.textContent(),/共和村、新城村/);assert.match(await combined.textContent(),/354/);}
+   const group=panel.locator('[data-reference-group]');await group.nth(expected-1).waitFor();assert.equal(await group.count(),expected);
+   const expanded=panel.getByRole('region',{name:'跨村里完整合计得票与投票统计'});
+   if(id==='by:legislative:2009-12-05:南投县:1'){assert.match(await expanded.textContent(),/1,483/);await group.first().press('Enter');assert.match(await panel.locator('[data-by-combined-detail]').textContent(),/847 票.*636 票.*1,483/);}
+   if(id==='by:legislative:2015-02-07:苗栗县:2'){assert.match(await expanded.textContent(),/828/);await group.first().press('Enter');assert.match(await panel.locator('[data-by-combined-detail]').textContent(),/335 票.*486 票.*7 票.*828/);}
   }else assert.equal(await combined.count(),0);
   const refs=panel.locator('[data-reference-village]');
   if(id==='by:legislative:2015-02-07:苗栗县:2'){
    await refs.nth(139).waitFor();assert.equal(await refs.count(),140);
    assert.equal(await panel.locator('[data-reference-village="10005070011"],[data-reference-village="10005070005"]').count(),0);
-   assert.match(await panel.textContent(),/坪林里、西坪里.*不着色/);
+   assert.match(await panel.textContent(),/坪林里、西坪里.*不作独立村里着色/);
    assert.match(await combined.textContent(),/259/);
   }else if(id==='by:legislative:2009-12-05:南投县:1'){
    await refs.nth(116).waitFor();assert.equal(await refs.count(),117);
    assert.equal(await panel.locator('[data-reference-village="10008090007"],[data-reference-village="10008090004"]').count(),0);
-   assert.match(await panel.textContent(),/共和村、新城村.*不着色/);
+   assert.match(await panel.textContent(),/共和村、新城村.*不作独立村里着色/);
   }else if(id==='by:legislative:2015-02-07:屏东县:3'){
    await refs.nth(147).waitFor();assert.equal(await refs.count(),148);
-   assert.match(await panel.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不着色/);
+   assert.match(await panel.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不作单村里着色/);
    assert.match(await panel.textContent(),/下图为历史参考，不是投票日法定边界/);
   }else if(id==='by:legislative:2010-02-27:花蓮县:all'){
    await refs.nth(170).waitFor();assert.equal(await refs.count(),171);
    for(const id of ['10015010003','10015010005','10015010011','10015010012','10015010027','10015010035'])assert.equal(await panel.locator(`[data-reference-village="${id}"]`).count(),0);
-   assert.match(await panel.textContent(),/尚无可核对的独立票表，不着色/);
+   assert.match(await panel.textContent(),/尚无可核对的独立票表，不作独立村里着色/);
   }else if(id==='by:legislative:2010-02-27:新竹县:all'){
    await refs.nth(183).waitFor();assert.equal(await refs.count(),184);
    assert.equal(await panel.locator('[data-reference-village="10004020006"],[data-reference-village="10004020012"],[data-reference-village="10004090004"]').count(),0);
@@ -954,11 +958,11 @@ test('Official Miaoli 2015 Zhuolan renders only its nine verifiable village shap
  const s=b.locator('[data-reference-village]');await s.nth(8).waitFor();assert.equal(await s.count(),9);
  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计'}).locator('tbody tr').count(),9);
  const g=b.getByRole('region',{name:'跨村里合报得票与投票统计'});assert.equal(await g.locator('tbody tr').count(),1);assert.match(await g.textContent(),/259/);
- assert.match(await b.textContent(),/坪林里、西坪里.*不着色/);assert.match(await b.textContent(),/非投票日法定界线/);
+ assert.match(await b.textContent(),/坪林里、西坪里.*不作独立村里着色/);assert.match(await b.textContent(),/非投票日法定界线/);
  assert.deepEqual(errors,[]);
 });
 
-test('Official Pingtung 2015 colors only supported villages and shows held township returns without a map',{timeout:85000},async t=>{
+test('Official Pingtung 2015 shows 148 independent villages and six whole reporting areas',{timeout:85000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
  const id='by:legislative:2015-02-07:屏东县:3';
@@ -966,10 +970,10 @@ test('Official Pingtung 2015 colors only supported villages and shows held towns
  const b=page.locator('#byElectionPrintedVillageReturns'),s=b.locator('[data-reference-village]');
  const open=async()=>{await b.waitFor();if(!await b.evaluate(n=>n.open))await b.locator('summary').click();};
  await open();await s.nth(147).waitFor();assert.equal(await s.count(),148);
- assert.match(await b.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不着色/);
- const g=b.getByRole('region',{name:'跨村里合报得票与投票统计'});assert.equal(await g.locator('tbody tr').count(),6);
+ assert.match(await b.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不作单村里着色/);
+ const g=b.getByRole('region',{name:'跨村里合报得票与投票统计'});assert.equal(await g.locator('tbody tr').count(),6);const groups=b.locator('[data-reference-group]');await groups.nth(5).waitFor();assert.equal(await groups.count(),6);
  await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionTown').selectOption('來義鄉');await open();
- await g.locator('tbody tr').first().waitFor();assert.match(await b.textContent(),/来义乡缺完整的独立村里票表/);assert.equal(await s.count(),0);
+ await g.locator('tbody tr').first().waitFor();assert.match(await b.textContent(),/来义乡缺完整的独立村里票表/);assert.equal(await s.count(),0);await groups.nth(1).waitFor();assert.equal(await groups.count(),2);
  await page.locator('#byElectionTown').selectOption('新園鄉');await open();
  await s.nth(14).waitFor();assert.equal(await s.count(),15);
  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计'}).locator('tbody tr').count(),15);
