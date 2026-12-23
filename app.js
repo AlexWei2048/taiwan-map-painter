@@ -1718,7 +1718,7 @@ function drawLabels(group,items,t,font=15,interactive=false,countyNamesOnly=fals
  const named=rendered.filter(f=>uniformCounty?state.labels&&shownLabel(f):mapFeatureLabel(f));
  if(exportLabelExpected!==null)exportLabelExpected.push(...named);
  const area=t.area||contentArea(sceneSpec()),reserve=state.legend.show?legendBox(sceneSpec()):null;
- const placements=customLayout?customLayout(named,t,font,area,reserve):uniformCounty?uniformHistoricalCountyLayout(named,t,font,area,reserve):labelLayout(named,t,font,compactArchiveMap()&&state.level==='towns'&&!!state.county);
+ const placements=customLayout?customLayout(named,t,font,area,reserve):uniformCounty?uniformHistoricalCountyLayout(named,t,font,area,reserve):labelLayout(named,t,font,typeof compactArchiveMap==='function'&&compactArchiveMap()&&state.level==='towns'&&!!state.county);
  if(interactive&&mapAdminIndexAllowed())recordUnplacedMapLabels(named,placements);
  for(const q of placements){
   const g=svgEl('g',{'class':'map-label'});group.append(g);
