@@ -2079,7 +2079,7 @@ test('2022 mayor legend shows candidate name only in a specific county and stays
  assert.doesNotMatch(await page.locator('#legend').textContent(),/蒋万安/,'nationwide county mayor party map remains party-only');
  await page.locator('#historyCounty').selectOption({label:'台北市'});
  let legend=await page.locator('#legend').textContent();
- assert.match(legend,/蒋万安｜中国国民党\s*✓\s*当选（1席）（42\.29%）/);
+ assert.match(legend,/蒋万安｜中国国民党\s*✓\s*当选\s*1席\s*·\s*42\.29%/);
  assert.match(await exportSvg(page),/蒋万安｜中国国民党/);
  await openHistoryMapSettings(page);await page.locator('#historyMetric').selectOption('share');
  legend=await page.locator('#legend').textContent();
