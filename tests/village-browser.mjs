@@ -1226,3 +1226,29 @@ test('Village scope in combined mode reports coverage for each ballot independen
  const mountain=p.locator('.village-ballot-panel[data-village-ballot="mountain"]');
  assert.match(await mountain.innerText(),/7\/22 县市，其他县市待核/);
 });
+
+for(const co of ['09020','10001','10005','10008','10009','10010','10015'])test('2002 regional council '+co+' new whole-village reference actually colors and opens original results',{timeout:90000},async t=>{
+ const proof=JSON.parse(await readFile('reports/research-handoffs/20261223-2002-council-same-day-map-candidate.json','utf8')),shard=JSON.parse(await readFile('assets/village-elections/2002-council-regional/'+co+'.json','utf8')),sample=proof.counties[co].towns[0].rows[0],u=shard.units.find(x=>x.id===sample[0]),mapped=Object.keys(shard.historicalReferenceScope.unitCodes).length;
+ const p=await page(t,route('council',2002,shard.county,'regional'),co==='10009'?{width:430,height:850}:undefined);
+ await p.waitForFunction(({co,mapped})=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode===co&&s.year===2002)&&d.matches.size===mapped&&document.querySelectorAll('#villageMap path[data-unit]').length===mapped},{co,mapped});
+ const d=await p.evaluate(({co,id})=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get(co);return [d.matches.get(id)?.id,g.status,g.exactElectionDayBoundary]}, {co,id:u.id});assert.deepEqual(d,[sample[2],'historical_reference',false]);
+ await p.selectOption('#villageTownFilter',u.townCode);const target=p.locator('#villageMap path[data-unit="'+u.id+'"]');await target.waitFor();await target.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
+ const detail=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');assert.ok(detail.includes(String(u.statistics.valid_votes)),detail);assert.ok(detail.includes(String(Math.max(...u.votes.map(x=>x[1])))),detail);
+});
+test('2005 Jinshan township all 15 newly mapped villages and original vote popup',{timeout:90000},async t=>{
+ const proof=JSON.parse(await readFile('reports/research-handoffs/20261223-2005-jinshan-same-day-town-map.json','utf8')),s=JSON.parse(await readFile('assets/village-elections/2005-township-regional/10001.json','utf8')),p=await page(t,route('township',2005,s.county));
+ await p.waitForFunction(()=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode==='10001'&&s.year===2005)&&d.matches.size===266&&document.querySelectorAll('#villageMap path[data-unit]').length===266});
+ await p.selectOption('#villageTownFilter',proof.townCode);await p.waitForFunction(()=>document.querySelectorAll('#villageMap path[data-unit]').length===15);const u=s.units.find(x=>x.id===proof.rows[0].townshipId),target=p.locator('#villageMap path[data-unit="'+u.id+'"]');await target.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const detail=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));for(const v of u.votes)assert.ok(detail.includes(String(v[1])),detail);
+});
+
+test('2016 newly verified indigenous direct returns show scoped historic reference colors',{timeout:90000},async t=>{
+ for(const [county,ballot,count] of [['新竹县','plains',184],['高雄市','mountain',332]]){
+  const p=await page(t,route('legislative',2016,county,ballot),{width:390,height:844});
+  await p.locator('#villageMap path[data-unit]').first().waitFor();
+  assert.equal(await p.evaluate(()=>HistoryVillages.getData().matches.size),count);
+  assert.match(await p.locator('#villageBoundaryVersion').textContent(),/2015-10/);
+  const id=await p.evaluate(()=>{const a=HistoryVillages.getData();return a.units.find(u=>u.statistics.valid_votes>0&&a.matches.has(u.id)).id});
+  const shape=p.locator('#villageMap path[data-unit="'+id+'"]');await shape.focus();await p.keyboard.press('Enter');
+  await p.locator('#historyResultDialog[open]').waitFor({timeout:6000});await p.close();
+ }
+});
