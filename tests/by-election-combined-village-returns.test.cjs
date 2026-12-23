@@ -3,7 +3,7 @@ const C=require('../history-by-election-core.js'),pack=require('../assets/by-ele
 const F='by:legislative:2010-02-27:花蓮县:all',M='by:legislative:2015-02-07:苗栗县:2',P='by:legislative:2015-02-07:屏东县:3';
 const N='by:legislative:2009-12-05:南投县:1';
 const get=id=>manifest.contests.find(x=>x.id===id);
-t('only the four audited elections get separately labelled original combined returns',()=>{
+t('the original four audited elections get separately labelled original combined returns',()=>{
  const v=[F,M,P,N].map(id=>C.combinedVillageCase(pack,get(id)));
  a.deepEqual(v.map(c=>c.groups.length),[3,1,6,1]);
  a.equal(v.flatMap(c=>c.groups).reduce((n,g)=>n+g.ballotVotes.length,0),38);
@@ -23,7 +23,7 @@ t('combined results replay against formal Form 8 archives, without overlapping a
  const {audit}=require('../scripts/by-election-combined-village-audit.cjs');
  const read=f=>require('../'+f);
  const rows=audit(read,manifest);
- a.deepEqual(rows.map(x=>[x.units,x.voteCells,x.statisticsFields,x.mapRenderable]),[[3,9,12,false],[1,3,4,false],[6,24,24,false],[1,2,4,false]]);
+ a.deepEqual(rows.map(x=>[x.units,x.voteCells,x.statisticsFields,x.mapRenderable]),[[3,9,12,false],[1,3,4,false],[6,24,24,false],[1,2,4,false],[9,45,36,true]]);
 });
 
 t('Nantou station 326 stays one official multi-village group separate from 117 partial village returns',()=>{

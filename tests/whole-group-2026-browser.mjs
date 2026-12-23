@@ -2,7 +2,7 @@ import {test,before,after} from 'node:test';import assert from 'node:assert/stri
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8936/';let browser;
 before(async()=>browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH,args:['--no-sandbox','--disable-dev-shm-usage']}));after(()=>browser?.close());
 const root=n=>new URL('../'+n,import.meta.url),read=async n=>JSON.parse(await readFile(root(n)));
-for(const [county,co,ballot,n,singles,mobile]of [['高雄市','64000','plains',34,484,false],['高雄市','64000','mountain',40,480,false],['台南市','67000','plains',47,421,false],['台南市','67000','mountain',43,420,true],['桃园市','68000','mountain',1,357,false],['台北市','63000','plains',8,440,false],['台北市','63000','mountain',11,434,true]]){
+for(const [county,co,ballot,n,singles,mobile]of [['高雄市','64000','plains',34,635,false],['高雄市','64000','mountain',40,586,false],['台南市','67000','plains',47,421,false],['台南市','67000','mountain',43,422,true],['桃园市','68000','mountain',1,378,false],['台北市','63000','plains',8,440,false],['台北市','63000','mountain',11,434,true]]){
  test('Whole group 2026 '+county+' '+ballot+' exact scope and no split',{timeout:120000},async t=>{
  const proof=await read(co==='63000'?'reports/research-handoffs/20261223-taipei-786-zero-groups/proof.json':'reports/research-handoffs/20261223-three-city-combined-map/proof.json'),x=proof.groups.find(x=>x.county===co&&x.ballot===ballot&&x.stats.valid_votes>0);assert.ok(x);
  const p=await browser.newPage({viewport:{width:mobile?430:1200,height:840}});t.after(()=>p.close());

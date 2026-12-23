@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "base": "204ef93b5efeaeead34f79695e96f17e61c86b2a",
+  "researchPR": 362,
+  "researchHead": "d286d67482148e6c216e9a062c49686f250452e1",
+  "scope": "exact replay of legal text and seats crosswalk; not legal vector mapping or vote allocation",
+  "sources": [
+    {
+      "filename": "2022.pdf",
+      "url": "https://web.cec.gov.tw/api/file/72529fa8-25c6-4260-bcbc-7de268017766.pdf",
+      "documentNumber": "1113150255",
+      "sha256": "becab69e962574306eb572633e72a820d9f1bbf58b33d66fdc03c0d40aaa3bfb"
+    },
+    {
+      "filename": "2025.pdf",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031185/ch02/type3/gov15/num2/Eg.pdf",
+      "documentNumber": "1143150729",
+      "sha256": "2cb3caf5372190e13b38ee7137c76b2004a47c1bedad37dcfc13f01bd1d87ca6"
+    },
+    {
+      "filename": "2026.pdf",
+      "url": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+      "documentNumber": "1153150253",
+      "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629"
+    }
+  ],
+  "originalReplay": {
+    "allThreeBinaryHashesMatch": true,
+    "amendmentBinaryReplayed": true,
+    "completeResearchProgramStructuralEquality": true,
+    "amendmentLiteralPageMatches": 48,
+    "oldDistricts": 42,
+    "newDistricts": 48,
+    "oldSeats": 199,
+    "newSeats": 204,
+    "zhubeiVillages": 31,
+    "hsinchuCityVillages": 122,
+    "conditionalPopulationThreshold": 1500
+  },
+  "productionMatches": [
+    "reports/2026-council-district-notice.json",
+    "assets/history-council-districts-2022.json",
+    "assets/history-2026.json",
+    "reports/backfill-task-library.json",
+    "assets/history-hsinchu-geography-2022.json"
+  ],
+  "publicByteMatches": [
+    "assets/history-council-districts-2022.json",
+    "assets/history-2026.json",
+    "assets/history-hsinchu-geography-2022.json"
+  ],
+  "priorReceipt": "reports/research-handoffs/20261220-362-council-legal-crosswalk-replay.json",
+  "closureApproved": false,
+  "remaining": [
+    "Research source 3/3 will be archived byte-identically in next compatible release; verify public cross-year comparison use and protected acceptance before closing. Accurate election-day vector borders are separate and remain in formal task library."
+  ],
+  "newDataCells": 0,
+  "newLegalBoundaries": 0
+}

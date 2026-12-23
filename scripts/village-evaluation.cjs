@@ -549,16 +549,20 @@ function publish(read,save,report,tasks,recorded,summary){
    else if(r.countyCode==='67000'&&r.ballot==='mountain'){
     const spec=require('./council-reporting-tainan-798-mountain-audit.cjs');
     if(g.file!==spec.oldFile)throw Error('台南山地既有原印分片变化');
-    r.reportingArchiveRowsIncludedInFormal=0;
-    r.reportingArchiveOnlyRows=125;
-    r.reportingArchiveStatisticsAlreadyPublished=0;
+    const direct=read(r.file).units.filter(u=>u.sourceId==='828-830-direct-20261224');
+    if(direct.length!==2||read(r.file).acceptance.directExtensionUnits!==2||g.rows!==125)throw Error('台南原印严格辖里接入数量不符 '+r.id);
+    r.reportingArchiveRowsIncludedInFormal=2;
+    r.reportingArchiveOnlyRows=123;
+    r.reportingArchiveStatisticsAlreadyPublished=8;
    }
    else if(r.countyCode==='68000'&&['plains','mountain'].includes(r.ballot)){
     const spec=require('./council-reporting-taoyuan-790-audit.cjs');
     if(g.file!==spec.oldFile(r.ballot))throw Error('桃园既有原印分片变化');
-    r.reportingArchiveRowsIncludedInFormal=0;
-    r.reportingArchiveOnlyRows=g.rows;
-    r.reportingArchiveStatisticsAlreadyPublished=0;
+    const n=r.ballot==='plains'?7:21,expected=r.ballot==='plains'?99:170,direct=read(r.file).units.filter(u=>u.sourceId==='828-830-direct-20261224');
+    if(direct.length!==n||read(r.file).acceptance.directExtensionUnits!==n||g.rows!==expected)throw Error('桃园原印严格辖里接入数量不符 '+r.id);
+    r.reportingArchiveRowsIncludedInFormal=n;
+    r.reportingArchiveOnlyRows=g.rows-n;
+    r.reportingArchiveStatisticsAlreadyPublished=n*4;
    }
    else if(r.countyCode==='10004'&&['plains','mountain'].includes(r.ballot)&&read(r.file).coverageScope==='hc811_'+r.ballot+'_verified_partial_villages'){
     const spec=require('./council-reporting-hsinchu-811-amendment-intake.cjs');
@@ -659,7 +663,7 @@ function publish(read,save,report,tasks,recorded,summary){
  const combinedUnitTotal=byElectionCombinedVillageReturns.reduce((n,x)=>n+x.units,0);
 
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
-  summary:{regular:counts(regular),byElection:counts(special),byElectionReferenceMaps:byElectionReferenceMaps.length,byElectionReferenceUnits,byElectionCombinedVillageUnits:combinedUnitTotal,byElectionCombinedVillageVoteCells:combinedVoteTotal,byElectionCombinedVillageStatisticsFields:combinedStatsTotal,parentChecks:sum('checks'),mappedStations:sum('stations'),
+  summary:{regular:counts(regular),byElection:counts(special),byElectionReferenceMaps:byElectionReferenceMaps.length,byElectionReferenceUnits,byElectionCombinedVillageUnits:combinedUnitTotal,byElectionCombinedVillageVoteCells:combinedVoteTotal,byElectionCombinedVillageStatisticsFields:combinedStatsTotal,byElectionCombinedReferenceGroups:byElectionCombinedVillageReturns.reduce((n,x)=>n+(x.referenceGroups||0),0),byElectionCombinedReferenceMembers:byElectionCombinedVillageReturns.reduce((n,x)=>n+(x.referenceMemberCount||0),0),parentChecks:sum('checks'),mappedStations:sum('stations'),
    partialStatisticsUnits:sum('partialStatisticsUnits'),missingStatisticsCells:sum('missingStatisticsCells'),knownStatisticsCellsInPartialScopes:sum('knownStatisticsCells'),referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
    noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows,indigenous2026PrecinctVoteCells:indigenousIntake.voteCells,indigenous2026PrecinctStationRows:indigenousIntake.stationRows,indigenous2026PrecinctStatisticsFields:indigenousIntake.statisticsFields,mayor2026PrecinctVoteCells:mayorIntake.voteCells,mayor2026PrecinctStationRows:mayorIntake.stationRows,miaoli2026ExecutivePrecinctVoteCells:miaoliExecutive.voteCells,miaoli2026ExecutivePrecinctStationRows:miaoliExecutive.stationRows,miaoli2026ExecutiveStatisticsFields:miaoliExecutive.statisticsFields,kinmen2026LocalPrecinctVoteCells:kinmen.voteCells,kinmen2026LocalPrecinctStationRows:kinmen.stationRows,kinmen2026LocalStatisticsFields:kinmen.statisticsFields,changhua2026ExecutivePrecinctVoteCells:changhua.voteCells,changhua2026ExecutivePrecinctStationRows:changhua.stationRows,changhua2026ExecutiveStatisticsFields:changhua.statisticsFields,yunlin2026RegionalPrecinctVoteCells:yunlinRegional.voteCells,yunlin2026RegionalPrecinctStationRows:yunlinRegional.stationRows,yunlin2026RegionalStatisticsFields:yunlinRegional.statisticsFields,council2026PrintedReportingUnits:printed.rows,council2026PrintedStatisticsFields:printed.statisticsFields,council2026PrintedNoPriorPartialGroups:printed.noPriorPartial,council2026PrintedSamePriorPartialGroups:printed.samePriorPartial,council2026PrintedHeldGroups:printed.heldRows,council2026PrintedScopeResolvedGroups:originalPrinted.scopeResolvedRows},
   regular,byElection:special,byElectionReferenceMaps,byElectionCombinedVillageReturns};

@@ -269,7 +269,7 @@ function geometrySelection(registry,date,countyCode,scope=null,scopedOnly=false)
  if(scopedOnly)return {status:'boundary_pending',version:null,date:null,files:[]};
  const v=registry.reference||{};return {version:v.version||'unknown',date:v.date||'',status:'current_reference',files:(v.countyParts?.[countyCode]||[]).filter(n=>Number.isInteger(n)&&n>0).map(n=>'assets/map-villages-current-'+n+'.json'),source:v.source||''};
 }
-const tainanMountainDatedReference=Object.freeze({kind:'tn798-mountain-nlsc-single-village',units:420,unitPrefix:/^2026-11-28:council:67000:13:/,idPattern:/^67000[0-9]{6}$/});
+const tainanMountainDatedReference=Object.freeze({kind:'tn798-mountain-nlsc-single-village',units:422,unitPrefix:/^2026-11-28:council:67000:13:/,idPattern:/^67000[0-9]{6}$/});
 const kaohsiungDatedReferenceScopes=Object.freeze({
  mountain:Object.freeze({kind:'kh803-mountain-nlsc-single-village',units:586,idPattern:/^64000[0-9]{6}$/,unitPrefix:/^2026-11-28:council:64000:(13|14|15):/}),
  plains:Object.freeze({kind:'kh803-plains-nlsc-single-village',units:635,idPattern:/^64000[0-9]{6}$/,unitPrefix:/^2026-11-28:council:64000:12:/})
@@ -279,8 +279,8 @@ const taipeiDatedReferenceScopes=Object.freeze({
  mountain:Object.freeze({kind:'tp786-mountain-nlsc-single-village',units:434,unitPrefix:/^council:63000:08:/,idPattern:/^63000[0-9]{6}$/})
 });
 const taoyuanDatedReferenceScopes=Object.freeze({
- plains:Object.freeze({kind:'ty790-plains-nlsc-single-village',units:430,unitPrefix:/^2026-11-28:council:68000:13:/,idPattern:/^68000[0-9]{6}$/}),
- mountain:Object.freeze({kind:'ty790-mountain-nlsc-single-village',units:357,unitPrefix:/^2026-11-28:council:68000:14:/,idPattern:/^68000[0-9]{6}$/})
+ plains:Object.freeze({kind:'ty790-plains-nlsc-single-village',units:437,canonicalCountyGeometry:true,unitPrefix:/^2026-11-28:council:68000:13:/,idPattern:/^68000[0-9]{6}$/}),
+ mountain:Object.freeze({kind:'ty790-mountain-nlsc-single-village',units:378,unitPrefix:/^2026-11-28:council:68000:14:/,idPattern:/^68000[0-9]{6}$/})
 });
 const matchedCountyMountainReference=Object.freeze({
  '10004':Object.freeze({coverage:'hc777_ten_disjoint_source_villages',kind:'hc777-mountain-nlsc-single-village',units:10,unitPrefix:/^2026-11-28:council:10004:(13|14):/,idPattern:/^10004[0-9]{6}$/}),
