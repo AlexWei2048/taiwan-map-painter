@@ -39,7 +39,7 @@ function auditPrior(read,s,h){
 
 
 const directProof='reports/research-handoffs/20261223-keelung-direct/proof.json';
-function audit(read,s,h){
+function auditDirect(read,s,h){
  if(!s.acceptance?.directExtensionUnits)return auditPrior(read,s,h);
  const b=s.ballot, p=read(directProof), rows=p.groups.filter(x=>x.ballot===b), direct=s.units.filter(u=>u.sourceId==='762-direct-20261223'), old=s.units.filter(u=>u.sourceId!=='762-direct-20261223');
  const prev=auditPrior(read,{...s,units:old,acceptance:{researchPR:s.acceptance.researchPR,sourceCommit:s.acceptance.sourceCommit,sourceEvidence:s.acceptance.sourceEvidence}},h);
@@ -65,6 +65,44 @@ function audit(read,s,h){
  A.deepEqual([seen.size,s.units.reduce((n,u)=>n+u.statistics.valid_votes,0)],b==='plains'?[73,1567]:[59,93]);return {checks,issues:[]};
 }
 
+// Whole groups remain original reporting units: never apportion to members.
+const groupProof='reports/research-handoffs/20261224-keelung-whole-groups/geometry-proof.json';
+const scopeProof='reports/research-handoffs/20261224-keelung-whole-groups/scope-candidate.json';
+function audit(read,s,h){
+ if(!s.acceptance?.wholeGroupExtensionUnits)return auditDirect(read,s,h);
+ const b=s.ballot,groups=s.units.filter(u=>u.sourceId==='762-combined-20261224'),old=s.units.filter(u=>u.sourceId!=='762-combined-20261224'),
+  p=read(groupProof), q=read(scopeProof), proof=p.accepted[b], rows=read(oldPaths(b)[2]).units;
+ const {wholeGroupExtensionUnits,wholeGroupExtensionEvidence,...priorAcceptance}=s.acceptance;
+ const prev=auditDirect(read,{...s,units:old,acceptance:priorAcceptance},h);
+ A.equal(wholeGroupExtensionEvidence,groupProof);
+ A.deepEqual([groups.length,proof.length,wholeGroupExtensionUnits],Array(3).fill(b==='plains'?3:5));
+ A.equal(p.originalWorkbookSHA256,'3501be01e534a674af312f87d65c20806d9d2ca1ecb9fc673da39a245a060a03');
+ A.equal(p.sourceSHA256,s.scopedReference.sha256);A.equal(p.electionDayLegalBoundary,false);
+ A.deepEqual(q.candidate[b].map(x=>x.reportingKey),proof.map(x=>x.reportingKey));
+ const raw=read('assets/village-precincts/2026-council-'+b+'-10017.json'),by=new Map(raw.stations.map(x=>[x.station,x]));
+ const used=new Set(old.flatMap(x=>x.stationIds)),memberClaims=new Set(old.map(x=>x.townOfficial+'|'+x.nameOfficial)),ids=new Set();
+ let checks=prev.checks;
+ for(const a of proof){
+  const u=groups.find(x=>x.townOfficial===a.town&&JSON.stringify(S(x.printedVillageLabels))===JSON.stringify(S(a.members))), archive=rows.filter(x=>x.reportingKey===a.reportingKey);
+  A.ok(u&&!ids.has(u.id));ids.add(u.id);A.equal(archive.length,1);const r=archive[0];
+  A.deepEqual([u.unitType,u.sourceGrain,u.sourceCode,u.boundaryStatus,u.verification],['combined','original_combined_village_reporting_unit',null,'missing','source_and_parent_reconciled']);
+  A.deepEqual([S(u.printedVillageLabels),u.stationIds,u.statistics,Object.fromEntries(u.votes)],[S(a.members),a.stations,a.statistics,a.votes]);
+  A.deepEqual([r.originalMembers,r.stationEvidence.map(x=>x.station),r.statisticsAfter,r.candidateVotesControlOnly],[a.members,a.stations,a.statistics,a.votes]);
+  A.deepEqual(s.wholeGroupReference2026.unitCodes[u.id],u.printedVillageLabels.map(n=>{const i=a.members.indexOf(n);return [a.mapCodes[i],a.mapNames[i],n]}));
+  A.ok(a.unionArea>0);for(let i=0;i<a.members.length;i++){const k=a.town+'|'+a.members[i],g=p.geometry[a.mapCodes[i]];A.ok(!memberClaims.has(k)&&g?.sourceValid&&g.renderValid&&g.projectionDifference===0&&!g.rawOverlap.length&&!g.renderOverlap.length&&g.officialVillage===a.members[i]&&g.officialTown===a.town);memberClaims.add(k);}
+  A.ok(!oldPaths(b).slice(0,2).flatMap(read).flatMap(x=>x.units).some(x=>x.stationEvidence.some(e=>a.stations.includes(e.station))));
+  for(let i=0;i<a.stations.length;i++){const st=a.stations[i],z=by.get(st),v=a.scope[i],e=u.stationEvidence[i];A.ok(z&&!used.has(st)&&z.unitId===null);used.add(st);
+   A.deepEqual([z.townOfficial,z.statistics,Object.fromEntries(z.votes.map(x=>[x[0],x[2]])),[z.sourceLocator.row,...z.sourceLocator.continuationRows]],[a.town,v.statistics,v.candidateVotes,a.sourceRows[i]]);
+   A.deepEqual(S(v.members.map(x=>x.name)),S(a.members));A.equal(v.scopeState,'combined_villages');A.deepEqual([e.id,e.originalWorkbookSha256,e.workbookRows],[st,p.originalWorkbookSHA256,a.sourceRows[i]]);
+   A.deepEqual(z.originalLabels.join('').split('、'),u.printedVillageLabels);
+   checks+=K.length+u.votes.length;
+  }
+  for(const k of K)A.equal(a.scope.reduce((n,x)=>n+x.statistics[k],0),u.statistics[k]);for(const [id,v] of u.votes)A.equal(a.scope.reduce((n,x)=>n+x.candidateVotes[id],0),v);
+  checks+=K.length+u.votes.length;
+ }
+ A.deepEqual([groups.length,groups.reduce((n,u)=>n+u.statistics.valid_votes,0)],b==='plains'?[3,26]:[5,13]);
+ return {checks,issues:[]};
+}
 function archiveOverlap(read,s,file){
  const b=s.ballot;A.equal(file,oldPaths(b)[1]);const archive=read(file).units;
  const form=new Map(s.units.filter(u=>u.sourceId==='762-direct-20261223').map(u=>[u.townOfficial+'|'+u.nameOfficial,u])),linked=new Set();
