@@ -177,6 +177,11 @@ function reconcilePresident2004Initial(s){
  const pcScopes=Object.values(pc||{}).filter(x=>Object.hasOwn(pc,s.countyCode+':'+x.town));
  const pcRows=new Map(pcScopes.flatMap(x=>x.good.map(r=>[x.town+':'+r.code,r])));
  if(pc){const u=s.units.filter(u=>u.pengChiayiOriginalEvidence);ok(u.length===pcRows.size&&pcRows.size===(s.countyCode==='10016'?46:53)&&pcScopes.length===(s.countyCode==='10016'?3:1)&&pcScopes.every(x=>x.held.length===0),s.county,'peng_chiayi_full_original_scope');}
+ const nttSpec=proof.nantouTainanTaitungOriginalAdjudication;
+ const ntt=nttSpec&&['10008','10011','10014'].includes(s.countyCode)?read(nttSpec.proofFile,p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==nttSpec.sha256)throw Error('Nantou Tainan Taitung original proof hash mismatch');return JSON.parse(b)}).scopes:null;
+ const nttScopes=Object.values(ntt||{}).filter(x=>Object.hasOwn(ntt,s.countyCode+':'+x.town));
+ const nttRows=new Map(nttScopes.flatMap(x=>x.good.map(r=>[x.town+':'+r.code,r])));
+ if(ntt){const u=s.units.filter(u=>u.nantouTainanTaitungOriginalEvidence);ok(u.length===nttRows.size&&nttRows.size===({'10008':47,'10011':28,'10014':11})[s.countyCode]&&nttScopes.every(x=>x.held.length===0),s.county,'ntt_full_original_scope');}
  const westProof=s.countyCode==='10019'?read('reports/research-handoffs/20261223-2004-taichung-west-partial/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==proof.taichungWestPartialAdjudication.sha256)throw Error('West partial original proof source hash mismatch');return JSON.parse(b)}):null;
  if(westProof){
   const codes=['0039','0050'],h=westProof.held,values=r=>[...r.votes,...r.stats];
@@ -215,6 +220,10 @@ function reconcilePresident2004Initial(s){
    const z=pcRows.get(u.townOfficial+':'+u.originalReportingCode),d=decUnits.get(z.decRosterId),e=u.pengChiayiOriginalEvidence;
    ok(same(e,{decRosterId:z.decRosterId,nccuName:z.nccuName,nccuStats:z.nccuStats})&&z.name===u.nameOfficial&&d?.nameOfficial===z.nccuName&&d?.townCode===u.townCode&&d?.townOfficial===u.townOfficial&&same(z.votes,r.votes)&&same(z.stats,r.stats)&&same(z.tvRows.map(x=>x[1]),r.votes)&&z.nccuStats.every((v,i)=>v===r.stats[i]||(i===3&&v===null&&r.stats[i]===0))&&(!z.penghuSupplementMapId||s.penghuHistoricReferenceSupplement?.unitCodes?.[u.id]===z.penghuSupplementMapId),scope,'peng_chiayi_independent_roster_and_statistics');
   }else if(u.pengChiayiOriginalEvidence!==undefined)ok(false,scope,'unexpected_peng_chiayi_evidence');
+  if(nttRows.has(u.townOfficial+':'+u.originalReportingCode)){
+   const z=nttRows.get(u.townOfficial+':'+u.originalReportingCode),d=decUnits.get(z.decRosterId),e=u.nantouTainanTaitungOriginalEvidence;
+   ok(same(e,{decRosterId:z.decRosterId,decRosterName:z.decRosterName,nccuName:z.nccuName,nccuStats:z.nccuStats})&&z.name===u.nameOfficial&&d?.nameOfficial===z.decRosterName&&d?.townCode===u.townCode&&d?.townOfficial===u.townOfficial&&same(z.votes,r.votes)&&same(z.stats,r.stats)&&same(z.tvRows.map(x=>x[1]),r.votes)&&z.nccuStats.every((v,i)=>v===r.stats[i]||(i===3&&v===null&&r.stats[i]===0))&&(!z.mapId||map[u.id]===z.mapId)&& (z.nccuName===z.name||!Object.hasOwn(map,u.id)),scope,'ntt_independent_roster_and_statistics');
+  }else if(u.nantouTainanTaitungOriginalEvidence!==undefined)ok(false,scope,'unexpected_ntt_evidence');
   ok(expectedStats.every((k,i)=>u.statistics[k]===r.stats[i]),scope,'original_statistics');
   ok(same(u.votes,ca.map((c,i)=>[c.candidacy_id,r.votes[i]])),scope,'original_votes');
   if(ref){
@@ -240,6 +249,8 @@ function reconcilePresident2004Initial(s){
   }
   const pcTown=pcScopes.find(x=>x.town===units[0]?.townOfficial);
   if(pcTown)ok(units.length===pcTown.good.length&&same(pcTown.parent,[votes[1],votes[2],p.registered_voters,p.ballots_cast,p.valid_votes,p.invalid_votes]),town,'peng_chiayi_original_parent');
+  const nttTown=nttScopes.find(x=>x.town===units[0]?.townOfficial);
+  if(nttTown)ok(units.length===nttTown.good.length&&same(nttTown.parent,[votes[1],votes[2],p.registered_voters,p.ballots_cast,p.valid_votes,p.invalid_votes]),town,'ntt_original_parent');
   const result=compare(auditUnits,new Map(ca.map(c=>[c.candidacy_id,c.ballot_number])),p,votes);
   checks+=result.checks;issues.push(...result.issues.map(i=>({scope:town,...i})));
  }
