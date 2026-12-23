@@ -10,7 +10,7 @@ const spec={
 };
 const oldFile=b=>'assets/village-precincts/2026-council-reporting-68000-'+b+'.json';
 const dataFile=b=>'assets/village-elections/2026-council-'+b+'/68000.json';
-function audit(read,s,main){
+function auditPrior(read,s,main){
  const ballot=s.ballot,c=spec[ballot];A.ok(c);
  const cid='council:68000:'+c.district,w=read(readProof),p=w.ballots[ballot],old=read(oldFile(ballot));
  const full=read('assets/village-precincts/2026-council-'+ballot+'.json'),stations=new Map(full.stations.filter(x=>x.contestId===cid).map(x=>[x.station,x]));
@@ -67,4 +67,5 @@ function audit(read,s,main){
  for(const x of roster){A.equal([...totals.values()].reduce((n,t)=>n+t.votes[x.candidacy_id],0),x.votes);checks++;}
  return {checks,issues:[],groups:c.rows,archiveOnly:c.archive,unallocatedToLegalVillages:c.unresolved.reduce((n,z)=>n+z[1],0)};
 }
+function audit(read,s,main){return require('./council-reporting-tainan-taoyuan-828-830-direct-audit.cjs').auditDirect(read,s,main,auditPrior);}
 module.exports={audit,oldFile,dataFile};

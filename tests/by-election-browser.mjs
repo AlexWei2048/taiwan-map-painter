@@ -1122,6 +1122,13 @@ test('Taichung two independent villages and Mailiao Caotun full villages match o
   const all=b.locator('[data-reference-village]'),shape=code?b.locator('[data-reference-village="'+code+'"]'):all.first();
   await shape.waitFor();
   assert.equal(await all.count(),count);
+  if(id==='by:council:2024-04-13:台中市:15'){
+   const groups=b.getByRole('region',{name:'跨村里合报得票与投票统计'});await groups.locator('tbody tr').first().waitFor();assert.equal(await groups.locator('tbody tr').count(),9);
+   const shapes=b.locator('[data-reference-group]');await shapes.first().waitFor();assert.equal(await shapes.count(),9);
+   assert.match(await b.textContent(),/只按整组合报范围着色，不用于单村里着色/);assert.equal(await all.count(),2);
+   const group=b.locator('[data-reference-group="taichung-d15-group-8"]');await group.focus();await page.keyboard.press('Enter');
+   assert.match(await b.locator('[data-by-combined-detail]').textContent(),/大肚区.*16里.*75 票.*82 票.*599/);
+  }
   assert.equal(await b.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),count);
   assert.match(await b.textContent(),/非投票日法定界线/);
   await shape.focus();await page.keyboard.press('Enter');

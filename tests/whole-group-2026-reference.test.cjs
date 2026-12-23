@@ -1,7 +1,7 @@
 'use strict';
 const {test}=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs'),C=require('../history-village-core.js');
 const read=p=>JSON.parse(fs.readFileSync(p)),reg=read('assets/village-geography.json');
-const cases=[['64000','plains',635,34],['64000','mountain',586,40],['67000','plains',421,47],['67000','mountain',420,43],['68000','mountain',357,1],['63000','plains',440,8],['63000','mountain',434,11]];
+const cases=[['64000','plains',635,34],['64000','mountain',586,40],['67000','plains',421,47],['67000','mountain',422,43],['68000','mountain',378,1],['63000','plains',440,8],['63000','mountain',434,11]];
 const mainProof=read('reports/research-handoffs/20261223-three-city-combined-map/proof.json'),tp=read('reports/research-handoffs/20261223-taipei-786-zero-groups/proof.json');
 for(const [c,b,ns,ng] of cases)test(c+' '+b+' whole original groups display without allocating individual votes',()=>{
  const s=read('assets/village-elections/2026-council-'+b+'/'+c+'.json'),p=C.shardGeometrySelection(reg,s),g=p.files.flatMap(read),single=C.shardReferenceMatches(s,g),combined=C.shardCombinedReferences(s,g),proof=(c==='63000'?tp:mainProof).groups.filter(x=>x.county===c&&x.ballot===b);

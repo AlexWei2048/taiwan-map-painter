@@ -50,18 +50,18 @@
   for(const rr of records){const tr=el('tr');for(const x of rr){const td=el('td');if(x instanceof Node)td.append(x);else td.textContent=x??'—';tr.append(td)}tb.append(tr)}
   t.append(thead,tb);box.append(t);return box;
  }
- function drawVillageReference(rows,candidates,reference,contestId){
-  const wrap=el('section','','by-village-reference'),detail=el('p','选择村里可查看各候选人得票与投票统计。','data-help');
+ function drawVillageReference(rows,candidates,reference,contestId,grouped=false){
+  const wrap=el('section','','by-village-reference'),detail=el('p',grouped?'选择整组合报范围查看整组候选人得票与投票统计。':'选择村里可查看各候选人得票与投票统计。','data-help');
   const panels=core.villageReferencePanels(contestId,rows),mapGroup=el('div','','by-village-reference-panes'),mapById=new Map();
   mapGroup.classList.toggle('is-split',panels.length>1);
   for(const panel of panels){
    const bounds=[Math.min(...panel.rows.map(r=>r.shape.box[0])),Math.min(...panel.rows.map(r=>r.shape.box[1])),Math.max(...panel.rows.map(r=>r.shape.box[2])),Math.max(...panel.rows.map(r=>r.shape.box[3]))],w=bounds[2]-bounds[0],h=bounds[3]-bounds[1],pad=Math.max(w,h)*.04;
-   const map=svg('svg',{viewBox:[bounds[0]-pad,bounds[1]-pad,w+2*pad,h+2*pad].join(' '),role:'group','aria-label':(panel.title?panel.title+' · ':'')+'补选村里领先候选人历史参考地图','data-by-village-reference':'','data-reference-pane':panel.id});
+   const map=svg('svg',{viewBox:[bounds[0]-pad,bounds[1]-pad,w+2*pad,h+2*pad].join(' '),role:'group','aria-label':(panel.title?panel.title+' · ':'')+(grouped?'补选整组合报历史参考地图':'补选村里领先候选人历史参考地图'),[grouped?'data-by-combined-reference':'data-by-village-reference']:'','data-reference-pane':panel.id});
    const pane=el('section');if(panel.title)pane.append(el('h4',panel.title));pane.append(map);mapGroup.append(pane);
    for(const row of panel.rows)mapById.set(row.shape.id,map);
   }
   const legend=el('ul','','by-village-reference-key'),tallies=new Map(),paths=[];
-  detail.dataset.byVillageDetail='';detail.setAttribute('role','status');
+  detail.dataset[grouped?'byCombinedDetail':'byVillageDetail']='';detail.setAttribute('role','status');
   let current=0;
   const colorFor=k=>k==='tie'?'#a9a0af':k==='zero'?'#e3e7e4':party(candidates[k].party).color;
   const labelFor=k=>k==='tie'?'并列领先':k==='zero'?'无有效票':n(candidates[k].name)+'（'+partyName(candidates[k].party)+'）';
@@ -74,7 +74,7 @@
   rows.forEach((r,i)=>{
    const k=r.leaders.length===1?r.leaders[0]:r.leaders.length?'tie':'zero',text=n(r.unit.townNameAsPrinted)+' · '+n(r.unit.villageNameAsPrinted)+'：'+labelFor(k);
    tallies.set(k,(tallies.get(k)||0)+1);
-   const p=svg('path',{d:r.shape.d,fill:colorFor(k),'fill-rule':'evenodd',stroke:'#f8faf7','stroke-width':'.8','vector-effect':'non-scaling-stroke',role:'button',tabindex:i===0?0:-1,'aria-label':text,'data-reference-village':r.shape.id});
+   const p=svg('path',{d:r.shape.d,fill:colorFor(k),'fill-rule':'evenodd',stroke:'#f8faf7','stroke-width':'.8','vector-effect':'non-scaling-stroke',role:'button',tabindex:i===0?0:-1,'aria-label':text,[grouped?'data-reference-group':'data-reference-village']:r.shape.id});
    p.append(svg('title',{},text));p.onclick=()=>activate(i,true);p.onfocus=()=>{if(current!==i||!p.classList.contains('is-active'))activate(i)};
    p.onkeydown=e=>{const k=e.key;if(['Enter',' ','ArrowRight','ArrowDown','ArrowLeft','ArrowUp','Home','End'].includes(k)){e.preventDefault();activate(k==='Home'?0:k==='End'?rows.length-1:k.startsWith('Arrow')?(i+(k==='ArrowRight'||k==='ArrowDown'?1:rows.length-1))%rows.length:i,true)}};
    paths.push(p);mapById.get(r.shape.id).append(p);
@@ -92,7 +92,7 @@
     const layer=svg('g',{'data-by-village-labels':'','pointer-events':'none'}),font=11/scale,used=[];
     const ordered=[...panel.rows].sort((a,b)=>(a.shape.box[2]-a.shape.box[0])*(a.shape.box[3]-a.shape.box[1])-(b.shape.box[2]-b.shape.box[0])*(b.shape.box[3]-b.shape.box[1]));
     for(const row of ordered){
-     const f=row.shape,text=n(row.unit.villageNameAsPrinted),[x,y]=geometryLabel(f),w=(Array.from(text).length+.6)*font,h=font*1.45;
+     const f=row.shape,text=n(grouped?f.name:row.unit.villageNameAsPrinted),[x,y]=geometryLabel(f),w=(Array.from(text).length+.6)*font,h=font*1.45;
      if(!text||f.box[2]-f.box[0]<w*.75||f.box[3]-f.box[1]<h*.75)continue;
      const b=[x-w/2,y-h/2,x+w/2,y+h/2];
      if(b[0]<box[0]||b[1]<box[1]||b[2]>box[0]+box[2]||b[3]>box[1]+box[3]||used.some(a=>leaderOverlap(a,b)))continue;
@@ -103,14 +103,14 @@
   };
   let labelFrame=0;const scheduleReferenceNames=()=>{if(!labelFrame)labelFrame=requestAnimationFrame(()=>{labelFrame=0;updateReferenceNames()})};
   scheduleReferenceNames();if(typeof ResizeObserver!=='undefined'){const observer=new ResizeObserver(()=>{if(!mapGroup.isConnected){observer.disconnect();return}scheduleReferenceNames()});observer.observe(mapGroup)}
-  for(const [k,count] of tallies){const li=el('li'),swatch=el('span');swatch.style.backgroundColor=colorFor(k);swatch.setAttribute('aria-hidden','true');li.append(swatch,el('span',labelFor(k)+'：'+fmt(count)+' 里'));legend.append(li)}
-  const source=el('p','历史参考边界 '+reference.version+'。仅供定位，非投票日法定界线。色彩表示村里领先，不代表正式当选。','data-help');
+  for(const [k,count] of tallies){const li=el('li'),swatch=el('span');swatch.style.backgroundColor=colorFor(k);swatch.setAttribute('aria-hidden','true');li.append(swatch,el('span',labelFor(k)+'：'+fmt(count)+(grouped?' 组':' 里')));legend.append(li)}
+  const source=el('p','历史参考边界 '+reference.version+'。仅供定位，非投票日法定界线。'+(grouped?'按当届设所公告合并同组参考地图；色彩表示整组合报领先，不代表组内任何单里独立得票或正式当选。':'色彩表示村里领先，不代表正式当选。'),'data-help');
   if(reference.sourceUrl==='https://github.com/g0v/twgeojson/blob/85212c5cff73b706730e624024120b134c15f861/json/twVillage1982.topo.json'){
    source.append(' 图资：',link('运研所旧制村里图（g0v 开放镜像）',reference.sourceUrl),'。');
   }else if(reference.separateTownReference){
    source.append(' 竹南镇：',link('运研所旧制村里图（g0v 开放镜像）','https://github.com/g0v/twgeojson/blob/85212c5cff73b706730e624024120b134c15f861/json/twVillage1982.topo.json'),'；其余乡镇：',official('内政部历史村里界','https://data.gov.tw/dataset/130549'),'。两个版本不叠合。');
   }else source.append(' 图资：',official(reference.sourceLabel||'内政部地政司',reference.sourceUrl||'https://data.gov.tw/dataset/130549'),'；Kaz9487/tw-election-atlas 简化转制，',official('政府资料开放授权条款第1版','https://data.gov.tw/license'),'。');
-  wrap.append(el('h3','村里得票参考地图'),source,mapGroup,legend,detail);return wrap;
+  wrap.append(el('h3',grouped?'跨村里合报参考地图':'村里得票参考地图'),source,mapGroup,legend,detail);return wrap;
  }
  function printedVillageTable(contest,town){
   const options={"by:legislative:2013-01-26:台中市:2":{"file":"assets/historical-by-election-returns/2013-taichung-d2-village-results.json","count":92},"by:legislative:2010-02-27:嘉義县:2":{"file":"assets/historical-by-election-returns/2010-chiayi-d2-village-results.json","count":178},"by:legislative:2023-01-08:台北市:3":{"file":"assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json","count":62},"by:legislative:2015-02-07:南投县:2":{"file":"assets/historical-by-election-returns/2015-nantou-d2-village-results.json","count":142},"by:legislative:2015-02-07:台中市:6":{"file":"assets/historical-by-election-returns/2015-taichung-d6-village-results.json","count":72},"by:legislative:2015-02-07:彰化县:4":{"file":"assets/historical-by-election-returns/2015-changhua-d4-village-results.json","count":164},"by:legislative:2019-03-16:新北市:3":{"file":"assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json","count":103},"by:legislative:2019-03-16:彰化县:1":{"file":"assets/historical-by-election-returns/2019-changhua-d1-village-results.json","count":119},"by:legislative:2019-03-16:台南市:2":{"file":"assets/historical-by-election-returns/2019-tainan-d2-village-results.json","count":179},"by:legislative:2019-03-16:金门县:all":{"file":"assets/historical-by-election-returns/2019-kinmen-village-results.json","count":37},"by:legislative:2019-01-27:台北市:2":{"file":"assets/historical-by-election-returns/2019-taipei-d2-village-results.json","count":63},"by:legislative:2011-03-05:台南市:4":{"file":"assets/historical-by-election-returns/2011-tainan-d4-village-results.json","count":99},"by:legislative:2011-03-05:高雄市:4":{"file":"assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json","count":72},"by:legislative:2009-09-26:云林县:2":{"file":"assets/historical-by-election-returns/2009-yunlin-d2-village-results.json","count":178},"by:legislative:2022-01-09:台中市:2":{"file":"assets/historical-by-election-returns/2022-taichung-d2-village-results.json","count":90},"by:legislative:2023-03-04:南投县:2":{"file":"assets/historical-by-election-returns/2023-nantou-d2-village-results.json","count":143}};
@@ -183,7 +183,7 @@
     }
     if(core.combinedVillageCount(contest.id)){
      try{
-      const response=await fetch('assets/by-election-combined-village-returns.json?v=20261220-initial');
+      const response=await fetch('assets/by-election-combined-village-returns.json?v=20261224-taichung-groups-v2');
       if(!response.ok)throw Error('合报资料读取失败');
       const grouped=core.combinedVillageCase(await response.json(),contest);
       if(!grouped)throw Error('合报资料与场次不符');
@@ -191,11 +191,21 @@
       if(!block.isConnected)return;
       if(selected.length){
        const heading=el('h3','原表跨村里合报');
-       const info=el('p','以下是原表合报，票数与统计不拆分。不计入上方单村里行数，不用于地图着色。','data-help');
-       info.append(' · ',official('当届开票原表',grouped.form8),' · ',official('官方选举资料库','https://data.gov.tw/dataset/13119'));
+       const info=el('p',grouped.groupReference?'以下是原表合报，票数与统计不拆分。不计入上方单村里行数；只按整组合报范围着色，不用于单村里着色。':'以下是原表合报，票数与统计不拆分。不计入上方单村里行数，不用于地图着色。','data-help');
+       info.append(' · ',official(grouped.scopeNotice?'当届设所范围公告':'当届开票原表',grouped.scopeNotice||grouped.form8),' · ',official('官方选举资料库','https://data.gov.tw/dataset/13119'));
        const result=table(['乡镇市区','原表合报范围',...grouped.ballotOrder.map(b=>n(b.name)+'（票）'),'选举人数','实投人数','有效票','无效票'],selected.map(r=>[n(r.town),n(r.printedGroup),...r.ballotVotes.map(v=>fmt(v)),...[r.turnout.electorate,r.turnout.ballots,r.turnout.valid,r.turnout.invalid].map(v=>fmt(v))]));
        result.setAttribute('aria-label','跨村里合报得票与投票统计');
        content.append(heading,info,result);
+       if(grouped.groupReference){
+        try{
+         const ref=grouped.groupReference,response=await fetch(ref.file+'?v='+ref.sha256.slice(0,12));
+         if(!response.ok)throw Error('合报参考图读取失败');
+         const joined=core.combinedVillageReferenceRows(grouped,await response.json());
+         if(!joined)throw Error('合报成员核验失败');
+         const visible=town?joined.filter(r=>n(r.unit.townNameAsPrinted)===n(town.name)):joined;
+         if(block.isConnected&&visible.length)content.append(drawVillageReference(visible,contest.candidates,ref,contest.id,true));
+        }catch{if(block.isConnected)content.append(el('p','跨里合报参考图暂未载入；合报原表及单村里地图不受影响。','data-help'))}
+       }
       }
      }catch{if(block.isConnected)content.append(el('p','跨村里合报暂未载入；单村里票表不受影响。','data-help'))}
     }

@@ -8,7 +8,7 @@ const cid='council:67000:13',fields=['registered_voters','ballots_cast','valid_v
 const dig=f=>createHash('sha256').update(fs.readFileSync(path.resolve(__dirname,'..',f))).digest('hex');
 const K=(t,m)=>JSON.stringify([t,m.map(n=>n.normalize('NFC')).sort()]);
 const same=(a,b)=>assert.deepEqual(a,b);
-function auditScopedReference(read,s){
+function auditScopedReference(read,s,full=s){
  if(!s.scopedReference)return;
  const f='sources/villages/tainan-2026-indigenous-mountain/nlsc-reference-proof.json';
  const r=read(f),p=s.scopedReference,registry=read('assets/village-geography.json'),core=require('../history-village-core.js');
@@ -16,12 +16,12 @@ function auditScopedReference(read,s){
  same([r.schemaVersion,r.nlscDate,r.sourceSha256,r.legalElectionDayBoundary,r.countyOfficialFeatures,r.exceptions.length],
   [1,'2026-11-26','892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d',false,650,0]);
  same([p.version,p.date,p.sha256,p.electionDayLegalBoundary],['nlsc-2026-11-26',r.nlscDate,r.sourceSha256,false]);
- const plan=core.shardGeometrySelection(registry,s);same([plan.status,plan.date,plan.exactElectionDayBoundary],['current_reference',r.nlscDate,false]);
+ const plan=core.shardGeometrySelection(registry,full);same([plan.status,plan.date,plan.exactElectionDayBoundary],['current_reference',r.nlscDate,false]);
  const list=plan.files.flatMap(read).filter(x=>x.county===s.county),features=new Map(list.map(x=>[x.id,x]));
  assert.equal(features.size,650);
  assert.ok(r.units.every(x=>x.contestId===cid));const proof=new Map(r.units.map(x=>[K(x.town,[x.unitLabel]),x.members]));
  same([proof.size,s.units.length,Object.keys(p.unitCodes).length],[463,463,420]);
- const checked=new Set(),map=core.shardReferenceMatches(s,list);
+ const checked=new Set(),map=core.shardReferenceMatches(full,list);
  for(const u of s.units){
   const leg=proof.get(K(u.townOfficial,[u.nameOfficial]));
   const members=u.printedVillageLabels??[u.nameOfficial];
@@ -37,8 +37,8 @@ function auditScopedReference(read,s){
   same([geom.county,geom.town,geom.name.normalize('NFC')],[u.county,u.town,convert(v.villageRaw).normalize('NFC')]);
   same(p.unitCodes[u.id],[v.code,geom.name]);same(map.get(u.id),geom);
  }
- const combined=core.shardCombinedReferences(s,list);
- same([checked.size,map.size],[420,420]);
+ const combined=core.shardCombinedReferences(full,list);
+ same([checked.size,map.size],[420,full.units.length-s.units.length+420]);
  if(!s.wholeGroupReference2026)assert.equal(combined.size,0);
  else {
   const proof=read('reports/research-handoffs/20261223-three-city-combined-map/proof.json').groups.filter(q=>q.county===s.countyCode&&q.ballot===s.ballot);
@@ -49,7 +49,7 @@ function auditScopedReference(read,s){
   }
  }
 }
-function audit(read,s,parent){
+function auditPrior(read,s,parent,full=s){
  same([s.year,s.electionDate,s.office,s.ballot,s.countyCode,s.mapRenderable,s.coverageScope],[2026,'2026-11-28','council','mountain','67000',false,'tn798_mountain_disjoint_from_original_reporting']);
  const sha='e08697edf977cb6fadb77389332c78cff54d39b0d5a4b3dda2fa3cd29d559047';
  const p=read(witnesses),pkg=read(oldFile),raw=read(rawFile);
@@ -121,8 +121,9 @@ function audit(read,s,parent){
  const district=parent.contests.find(c=>c.contest_id===cid);assert.ok(district&&district.electorate==='mountain');
  for(const k of fields){assert.equal(tot[k],district[k]);checks++;}
  for(const c of candidates){assert.equal(cv[c.candidacy_id],c.votes);checks++;}
- auditScopedReference(read,s);
+ auditScopedReference(read,s,full);
  return {checks,issues:[],newGroups:463,archiveOnlyGroups:125,unallocatedToLegalVillages:37};
 }
+function audit(read,s,parent){return require('./council-reporting-tainan-taoyuan-828-830-direct-audit.cjs').auditDirect(read,s,parent,auditPrior);}
 module.exports={audit,dataFile,oldFile,witnesses};
 

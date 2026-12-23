@@ -4,7 +4,7 @@ const {audit,dataFile}=require('../scripts/council-reporting-taoyuan-790-audit.c
 const read=f=>JSON.parse(fs.readFileSync(f)), main=read('assets/history-2026.json');
 test('Taoyuan #790 disjoint two-ballot worksheet and archive close parents without attributing held scopes',()=>{
  for(const [b,checks,groups,archive,held] of [['plains',140,430,99,67],['mountain',168,358,170,53]]){
-  const s=read(dataFile(b));A.deepEqual(audit(read,s,main),{checks,issues:[],groups,archiveOnly:archive,unallocatedToLegalVillages:held});
+  const s=read(dataFile(b));A.deepEqual(audit(read,s,main),{checks,issues:[],groups,archiveOnly:archive,unallocatedToLegalVillages:held,directExtensionGroups:b==='plains'?7:21,formalGroups:groups+(b==='plains'?7:21)});
   const bad=structuredClone(s);bad.units[0].votes[0][1]++;
   A.throws(()=>audit(read,bad,main));
   const leak=structuredClone(s);leak.units[0].stationIds[0]='0483';
