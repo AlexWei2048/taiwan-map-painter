@@ -1,13 +1,13 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),V=require('../history-village-core.js');
 const bytes=f=>fs.readFileSync(path.join(__dirname,'..',f)), read=f=>JSON.parse(bytes(f)),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
-const R=read('assets/village-geography.json'),P=read('reports/research-handoffs/20261223-penghu-huxi-magong-reference-supplement/proof.json'),D=P.geometry;
+const R=read('assets/village-geography.json'),P=read('reports/research-handoffs/20261223-penghu-huxi-magong-reference-supplement/proof.json'),D=P.geometry;delete R.penghuShiliReferenceSupplement;
 test('Penghu historic supplement uses only existing dated shapes, exact whole rosters, and preserves all source votes',()=>{
  const old=read(D.old),later=read(D.source2012),extended=read(D.extended);assert.equal(sha(bytes(D.old)),D.oldSHA256);assert.equal(sha(bytes(D.source2012)),D.source2012SHA256);assert.equal(sha(bytes(D.extended)),D.extendedSHA256);
  assert.deepEqual(extended.slice(0,63),old);assert.equal(extended.length,93);
  for(const g of extended.slice(63)){const f=later.find(f=>f.id===g.id);assert.deepEqual(g,{...f,townOfficial:'馬公市'});assert.ok(!P.heldMagongNames.includes(g.nameOfficial))}
  let n=0,positive=0,gray=0;
  for(const [ds,x] of Object.entries(P.datasets)){
-  const s=read('assets/village-elections/'+ds+'/10016.json');const is2004=ds==='2004-president-regional',originalUnits=is2004?s.units.filter(u=>!u.pengChiayiOriginalEvidence):s.units;assert.equal(sha(JSON.stringify(originalUnits)),x.unitsSHA256);assert.equal(sha(JSON.stringify(s.candidates)),x.candidatesSHA256);assert.deepEqual(V.validate(s),[]);
+  const s=read('assets/village-elections/'+ds+'/10016.json');delete s.penghuShiliReferenceSupplement;const is2004=ds==='2004-president-regional',originalUnits=is2004?s.units.filter(u=>!u.pengChiayiOriginalEvidence):s.units;assert.equal(sha(JSON.stringify(originalUnits)),x.unitsSHA256);assert.equal(sha(JSON.stringify(s.candidates)),x.candidatesSHA256);assert.deepEqual(V.validate(s),[]);
   const prior={...s};delete prior.penghuHistoricReferenceSupplement;
   const before=V.shardGeometrySelection(R,prior),previous=V.shardReferenceMatches(prior,before.files.flatMap(read)),plan=V.shardGeometrySelection(R,s);
   assert.equal(plan.penghuHistoricReferenceSupplement,true);assert.equal(plan.date,'2011-01-01');assert.equal(plan.exactElectionDayBoundary,false);assert.deepEqual(plan.files,[D.extended]);
