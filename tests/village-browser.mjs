@@ -767,21 +767,21 @@ test('Tainan plains formal village table keeps combined results separate from da
  const got=await p.evaluate(()=>{
   const {units,features,shards,combined}=HistoryVillages.getData();
   const joint=units.filter(u=>u.unitType==='combined');
-  return [units.filter(u=>u.unitType==='village').length,joint.length,units.reduce((s,u)=>s+u.statistics.valid_votes,0),features.size,shards[0].mapRenderable,units.some(u=>u.nameOfficial==='三股里'),joint.every(u=>!features.has(u.id)&&!combined.has(u.id))];
+  return [units.filter(u=>u.unitType==='village').length,joint.length,units.reduce((s,u)=>s+u.statistics.valid_votes,0),features.size,shards[0].mapRenderable,units.some(u=>u.nameOfficial==='三股里'),joint.every(u=>features.has(u.id)&&combined.has(u.id))];
  });
- assert.deepEqual(got,[421,47,1898,421,false,false,true]);
+ assert.deepEqual(got,[421,47,1898,468,false,false,true]);
  const note=p.locator('#villageTainan798PlainsRefScope');
  await note.waitFor();
  assert.match(await note.textContent(),/2026-11-26.*非投票日法定边界/);
- assert.match(await note.textContent(),/47\s*组合报[^。]*(?:列|保留)票表/);
+ assert.match(await note.textContent(),/47\s*组合报整组着色，不拆票；仍保留原票表/);
 });
 
 test('Kaohsiung 2026 mountain reference maps paint only checked single villages',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'高雄市','mountain'));
  await p.locator('#villageKhMountain803Scope').waitFor();
- assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/520.*294.*不着色/);
+ assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/520.*294.*40组合报整组.*不拆票/);
  const counts=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,[...new Set(d.units.map(x=>x.districtCode))].sort(),d.features.size]});
- assert.deepEqual(counts,['mountain',520,['13','14','15'],480]);
+ assert.deepEqual(counts,['mountain',520,['13','14','15'],520]);
  const picked=await p.evaluate(()=>{const d=HistoryVillages.getData();return d.units.find(u=>u.townOfficial==='桃源區'&&u.unitType==='village'&&d.features.has(u.id));});
  assert.ok(picked);
  await p.selectOption('#villageTownFilter',picked.townCode);
@@ -789,7 +789,7 @@ test('Kaohsiung 2026 mountain reference maps paint only checked single villages'
  const shape=p.locator(selector);await shape.waitFor();
  const shapes=await p.locator('#villageMap path[data-unit]').evaluateAll(nodes=>nodes.map(x=>x.dataset.unit));
  const combinedInTown=await p.evaluate(t=>HistoryVillages.getData().units.filter(u=>u.townCode===t&&u.unitType==='combined').map(u=>u.id),picked.townCode);
- assert.ok(combinedInTown.every(id=>!shapes.includes(id)));
+ assert.ok(combinedInTown.every(id=>shapes.includes(id)));
  await shape.focus();await p.keyboard.press('Enter');
  const work=p.locator('#villageWorkspace');assert.match(await work.innerText(),/2026-11-26.*非投票日法定边界/);
 
@@ -803,17 +803,17 @@ test('Kaohsiung 2026 mountain reference maps paint only checked single villages'
 test('Kaohsiung plains reference maps draw 484 checked single villages without pooling the 0635 ballots',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'高雄市','plains'));
  await p.locator('#villageKhPlains803Scope').waitFor();
- assert.match(await p.locator('#villageKhPlains803Scope').textContent(),/518.*296.*不着色/);
+ assert.match(await p.locator('#villageKhPlains803Scope').textContent(),/518.*296.*34组合报整组.*不拆票/);
  const id='2026-11-28:council:64000:12:左營區:廍後里';
  const proof=await p.evaluate(i=>{const d=HistoryVillages.getData(),x=d.units.find(u=>u.id===i);return [d.d.ballot,d.units.length,d.features.size,x.votes,x.statistics]},id);
- assert.deepEqual(proof,['plains',518,484,[['council:64000:12:001',0],['council:64000:12:002',0],['council:64000:12:003',3]],{registered_voters:4,ballots_cast:3,valid_votes:3,invalid_votes:0}]);
+ assert.deepEqual(proof,['plains',518,518,[['council:64000:12:001',0],['council:64000:12:002',0],['council:64000:12:003',3]],{registered_voters:4,ballots_cast:3,valid_votes:3,invalid_votes:0}]);
  await p.selectOption('#villageTownFilter','source:2026-mayor:64000:左營區');
  const shape=p.locator('#villageMap path[data-unit="'+id+'"]');await shape.waitFor();
  await shape.focus();await p.keyboard.press('Enter');
  assert.match(await p.locator('#villageWorkspace').innerText(),/2026-11-26.*非投票日法定边界/);
  const painted=await p.locator('#villageMap path[data-unit]').evaluateAll(n=>n.map(x=>x.dataset.unit));
- const joint=await p.evaluate(()=>HistoryVillages.getData().units.filter(x=>x.unitType==='combined').map(x=>x.id));
- assert.ok(joint.every(k=>!painted.includes(k)));
+ const joint=await p.evaluate(()=>HistoryVillages.getData().units.filter(x=>x.unitType==='combined'&&x.townOfficial==='左營區').map(x=>x.id));
+ assert.ok(joint.every(k=>painted.includes(k)));
  await p.selectOption('#villageFilter',id);
  assert.match(await p.locator('#villageResultsSection').textContent(),/廍后里|廍後里/);
 });
@@ -823,9 +823,9 @@ test('Tainan mountain draws 420 reviewed village references and leaves Madou sta
  const note=p.locator('#villageTainanMountain798Scope');await note.waitFor();
  const scope=await note.textContent();
  assert.match(scope,/463.*125.*0423.*不将 3 张有效票分给中兴里或兴农里/);
- assert.match(scope,/420.*参考着色.*非投票日法定边界.*43 组合报仍只列票表/);
+ assert.match(scope,/420.*参考着色.*非投票日法定边界.*43 组合报整组着色、不拆票/);
  const info=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,d.features.size,d.units.some(u=>u.stationIds.includes('0423'))]});
- assert.deepEqual(info,['mountain',463,420,false]);await p.locator('#villageResultsSection tbody tr').first().waitFor();
+ assert.deepEqual(info,['mountain',463,463,false]);await p.locator('#villageResultsSection tbody tr').first().waitFor();
  const one=await p.evaluate(()=>{const d=HistoryVillages.getData();return d.units.find(x=>x.unitType==='village'&&d.features.has(x.id));});
  await p.selectOption('#villageTownFilter',one.townCode);const shape=p.locator('#villageMap path[data-unit="'+one.id+'"]');await shape.waitFor();
  await shape.focus();await p.keyboard.press('Enter');assert.match(await p.locator('#villageWorkspace').innerText(),/2026-11-26.*非投票日法定边界/);
@@ -834,13 +834,13 @@ test('Tainan mountain draws 420 reviewed village references and leaves Madou sta
 
 test('Taipei 2026 Indigenous village maps keep both ballots and do not color combined groups',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'台北市','plains'));
- for(const [ballot,total,shapes,combined] of [['plains',444,436,8],['mountain',441,430,11]]){
+ for(const [ballot,total,shapes,combined] of [['plains',448,440,8],['mountain',445,434,11]]){
   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
   const scope=p.locator('#villageTaipei786ReferenceScope');await scope.waitFor();
-  assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界.*不拆分票数、不着色/);
-  const info=await p.evaluate(()=>{const z=HistoryVillages.getData();return [z.units.length,z.matches.size,z.units.filter(x=>x.unitType==='combined').length,z.units.filter(x=>x.unitType==='combined'&&z.matches.has(x.id)).length]});
-  assert.deepEqual(info,[total,shapes,combined,0]);
+  assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界.*整组着色.*不拆分票数/);
+  const info=await p.evaluate(()=>{const z=HistoryVillages.getData();return [z.units.length,z.matches.size,z.units.filter(x=>x.unitType==='combined').length,z.units.filter(x=>x.unitType==='combined'&&z.matches.has(x.id)).length,z.combined.size]});
+  assert.deepEqual(info,[total,shapes,combined,0,combined]);
   await p.locator('#villageMap path[data-unit]').first().waitFor();
  }
 });
@@ -851,7 +851,7 @@ test('Taoyuan 2026 Indigenous village tables keep the original Ta-yuan joint res
   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
   const scope=p.locator('#villageTaoyuan790Scope');await scope.waitFor();
-  assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界；合报只列票表/);
+  assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界；合报整组显示，不拆票/);
   await p.locator('#villageResultsSection tbody tr').first().waitFor();
   const actual=await p.evaluate(()=>{const x=HistoryVillages.getData(),u=x.units.find(q=>q.unitType==='combined');return [x.units.length,x.matches.size,x.units.filter(y=>y.unitType==='combined').length,u?.statistics.valid_votes??null,u?.stationIds??null]});
   assert.deepEqual(actual,[total,shapes,combined,combined?10:null,combined?['0673']:null]);
@@ -860,11 +860,11 @@ test('Taoyuan 2026 Indigenous village tables keep the original Ta-yuan joint res
 
 test('Hsinchu County 2026 maps show only amendment-qualified partial scopes',{timeout:120000},async t=>{
  const p=await page(t,route('council',2026,'新竹县','plains'));
- for(const [b,n,total] of [['plains',5,19],['mountain',20,7101]]){
+ for(const [b,n,total] of [['plains',94,621],['mountain',104,8700]]){
   await p.selectOption('#villageBallot',b);
   await p.waitForFunction(([b,n])=>HistoryVillages.getData()?.d?.ballot===b&&HistoryVillages.getData().matches.size===n,[b,n]);
   const scope=p.locator('#villageHsinchu811Scope');await scope.waitFor();
-  assert.match(await scope.innerText(),/5个单村.*20个单村.*不是全乡或全选区合计/);
+  assert.match(await scope.innerText(),/94个单村.*104个单村.*不是全乡或全选区合计/);
   assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界/);
   const x=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,d.matches.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]});
   assert.deepEqual(x,[b,n,n,total]);
@@ -1277,3 +1277,4 @@ test('1997 and 2001 mayor partial verified village scopes color only supported c
   const sample=await p.evaluate(()=>{const a=HistoryVillages.getData();return a.units.find(u=>u.statistics.valid_votes>0&&a.matches.has(u.id))});await p.selectOption('#villageTownFilter',sample.townCode);const shape=p.locator('#villageMap path[data-unit="'+sample.id+'"][tabindex="0"]');await shape.waitFor();await shape.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor({timeout:6000});assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(sample.name));await p.close();
  }
 });
+

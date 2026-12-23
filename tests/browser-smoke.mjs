@@ -2079,7 +2079,7 @@ test('2022 mayor legend shows candidate name only in a specific county and stays
  assert.doesNotMatch(await page.locator('#legend').textContent(),/蒋万安/,'nationwide county mayor party map remains party-only');
  await page.locator('#historyCounty').selectOption({label:'台北市'});
  let legend=await page.locator('#legend').textContent();
- assert.match(legend,/蒋万安｜中国国民党\s*✓\s*当选（1席）（42\.29%）/);
+ assert.match(legend,/蒋万安｜中国国民党\s*✓\s*当选\s*1席\s*·\s*42\.29%/);
  assert.match(await exportSvg(page),/蒋万安｜中国国民党/);
  await openHistoryMapSettings(page);await page.locator('#historyMetric').selectOption('share');
  legend=await page.locator('#legend').textContent();
@@ -5227,7 +5227,7 @@ test('Mobile canvas legend is readable below the map, with no duplicate or chang
   await page.evaluate(()=>{state.legend.show=true;renderLegend()});
   await page.waitForFunction(()=>document.querySelector('#mapRailLegend>#legend')&&!document.getElementById('mapDataRail').hidden);
   await openHistory2022Fixture(page);
-  await page.waitForFunction(()=>window.SiteWorkspaceCategories?.group()==='history'&&!document.getElementById('mapWithKey').classList.contains('map-legend-below'),null,{timeout:60000});
+  await page.waitForFunction(()=>window.SiteWorkspaceCategories?.group()==='history'&&document.querySelector('#mapWithKey.map-legend-below>#mapDataRail:not([hidden]) #mapRailLegend>#legend'),null,{timeout:60000});
   assert.equal(await page.locator('#legend').count(),1);
  }
 });
@@ -5448,7 +5448,11 @@ test('Village canvas label hierarchy matches geographic scope',{timeout:180000},
  await page.waitForFunction(()=>state.villageTown&&document.querySelectorAll('#regions path[data-region]').length===data.villages.filter(f=>f.townId===state.villageTown).length);
  await check('village',1,true);
  const labelsBefore=await page.locator('#labels [data-number-key]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.label,n.dataset.numberKey]));await page.locator('#zoomIn').click();await page.waitForTimeout(250);assert.deepEqual(await page.locator('#labels [data-number-key]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.label,n.dataset.numberKey])),labelsBefore);await page.locator('#fit').click();
- const numbered=page.locator('#mapNumberKeyRows tr:not([data-unplaced-label])').first();assert.ok(await numbered.count(),'Dense township has numbered index');const numberId=await numbered.getAttribute('data-region');await numbered.locator('button').click();assert.ok(await page.evaluate(id=>state.fills.villages[id],numberId),'Index selects exact village');
+ const locatable=await page.evaluate(()=>{const ids=new Set([...document.querySelectorAll('#labels text[data-label]')].map(n=>n.dataset.label).concat([...document.querySelectorAll('#mapNumberKeyRows tr[data-region]')].map(n=>n.dataset.region)));return [...document.querySelectorAll('#regions path[data-region]')].every(n=>ids.has(n.dataset.region));});
+ assert.ok(locatable,'Every actual village must be locatable by map label or index');
+ const numbered=page.locator('#mapNumberKeyRows tr:not([data-unplaced-label])').first(),unplaced=page.locator('#mapNumberKeyRows tr[data-unplaced-label]').first(),index=await numbered.count()?numbered:unplaced;
+ if(await index.count()){const id=await index.getAttribute('data-region');await index.locator('button').click();assert.ok(await page.evaluate(id=>state.fills.villages[id],id),'Index selects exact village');}
+ else{const label=page.locator('#labels text[data-label]').first(),id=await label.getAttribute('data-label');await label.dispatchEvent('click');assert.ok(await page.evaluate(id=>state.fills.villages[id],id),'Full name selects exact village when all names fit');}
  await page.locator('#undo').click();assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.villages)),initial);
  await page.locator('#villageTown').selectOption('');await check('town',9);
  await page.locator('#county').selectOption('');await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length===7780,{},{timeout:90000});await check('county',18);
@@ -6048,4 +6052,56 @@ test('Presidential 2004 north Taipei original town reconciliation preserves Wugu
  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size,d.geometryByCounty.get('10001').exactElectionDayBoundary]}),[1013,115,0,false]);
  const u=s.units.find(x=>x.nameOfficial==='八賢村'&&x.townOfficial==='三芝鄉');await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));assert.deepEqual(await p.evaluate(id=>HistoryVillages.getData().units.find(u=>u.id===id).votes,u.id),u.votes);
  await p.locator('#closeHistoryResult').click();const a=s.units.find(x=>x.originalReportingCode==='0852'),b=s.units.find(x=>x.originalReportingCode==='0853');await p.selectOption('#villageTownFilter',a.townCode);assert.equal(await p.locator('#villageMap path[data-unit="'+a.id+'"]').count(),0);assert.equal(await p.locator('#villageMap path[data-unit="'+b.id+'"]').count(),0);assert.ok((await p.locator('#villageResultsSection').innerText()).includes(a.name));assert.ok((await p.locator('#villageResultsSection').innerText()).includes(b.name));
+});
+
+
+// Regression: same historical county extent must have the same on-screen size
+// at county and township granularity; labels, legend, zoom and exports stay functional.
+test('Archive geographic maps share a compact frame and prefer full township names',{timeout:180000},async t=>{
+ for(const viewport of [{width:1920,height:911},{width:390,height:844}]){
+  const p=await pageFor(t,viewport,false),route=base+'#/history/president/2024/'+encodeURIComponent('高雄市');
+  await p.goto(route+'?level=county');
+  await p.waitForFunction(()=>window.History2022View?.routeSelection().level==='county'&&state.county==='高雄市'&&document.querySelectorAll('#regions path[data-region]').length===1);
+  const measure=()=>p.evaluate(()=>{
+   const svg=document.getElementById('map'),layer=document.getElementById('regions'),r=svg.getBoundingClientRect(),b=layer.getBBox(),m=layer.getScreenCTM(),a=new DOMPoint(b.x,b.y).matrixTransform(m),z=new DOMPoint(b.x+b.width,b.y+b.height).matrixTransform(m);
+   const labels=[...svg.querySelectorAll('#labels text[data-label]')],indexed=[...document.querySelectorAll('#mapNumberKeyRows tr[data-region]')].map(n=>n.dataset.region);
+   return {width:z.x-a.x,height:z.y-a.y,frameWidth:r.width,frameHeight:r.height,geometry:svg.getAttribute('viewBox'),names:labels.filter(n=>!n.hasAttribute('data-number-key')).length,ids:new Set([...labels.map(n=>n.dataset.label),...indexed]).size,official:layer.querySelectorAll('path[data-region]').length,legend:document.querySelectorAll('#legend').length,legendDocked:!!document.querySelector('#mapRailLegend>#legend'),overflow:document.documentElement.scrollWidth>innerWidth+1};
+  });
+  const county=await measure();assert.ok(county.legendDocked&&county.legend===1&&!county.overflow);
+  await p.locator('#historyScale').selectOption('town');
+  await p.waitForFunction(()=>window.History2022View?.routeSelection().level==='town'&&document.querySelectorAll('#regions path[data-region]').length===38);
+  const town=await measure();assert.ok(Math.abs(county.height-town.height)<2&&Math.abs(county.width-town.width)<2,'Same geographic outline should retain its fitted size');
+  assert.ok(town.names>=(viewport.width>700?29:18),'Prefer actual names to index numbers');
+  assert.equal(town.ids,38,'Every township remains locatable by name, number or index');
+  assert.ok(town.legendDocked&&town.legend===1&&!town.overflow);
+  if(viewport.width>700)assert.ok(town.height/town.frameHeight>.82);else assert.ok(town.width/town.frameWidth>.76);
+  await p.locator('#zoomIn').click();await p.locator('#fit').click();assert.ok((await measure()).geometry.split(/\s+/).map(Number).every((n,i)=>Math.abs(n-Number(town.geometry.split(/\s+/)[i]))<.01));
+  const exported=await p.evaluate(()=>{const d=new DOMParser().parseFromString(preparedExportSvg(),'image/svg+xml');return{legend:!!d.querySelector('[data-export-map-legend]'),regions:d.querySelectorAll('[data-region]').length}});
+  assert.ok(exported.legend&&exported.regions>=38);
+  if(viewport.width>700){
+   await p.locator('.map-rail-toggle').first().click();
+   await p.waitForFunction(()=>document.querySelector('#mapWithKey.map-legend-below #mapRailLegend>#legend'));
+   assert.equal(await p.locator('#legend').count(),1);
+  }
+ }
+});
+
+
+test('Archive all twenty-two counties retain fitted extent and every township remains locatable',{timeout:180000},async t=>{
+ const p=await pageFor(t,{width:1440,height:900},false);
+ await p.goto(base+'#/history/president/2024');
+ await p.waitForFunction(()=>window.History2022View?.office()==='president'&&document.querySelectorAll('#regions path[data-region]').length===22);
+ const counties=await p.locator('#historyCounty option').evaluateAll(nodes=>nodes.map(x=>x.value).filter(Boolean));assert.equal(counties.length,22);
+ const measure=()=>p.evaluate(()=>{const l=document.querySelector('#regions'),b=l.getBBox(),m=l.getScreenCTM(),a=new DOMPoint(b.x,b.y).matrixTransform(m),z=new DOMPoint(b.x+b.width,b.y+b.height).matrixTransform(m),labels=[...document.querySelectorAll('#labels text[data-label]')],ids=new Set([...labels.map(x=>x.dataset.label),...document.querySelectorAll('#mapNumberKeyRows tr[data-region]')].map(x=>typeof x==='string'?x:x.dataset.region));return {extent:Math.max(z.x-a.x,z.y-a.y),names:labels.filter(n=>!n.hasAttribute('data-number-key')).length,ids:ids.size,paths:l.querySelectorAll('path[data-region]').length,overflow:document.documentElement.scrollWidth>innerWidth+1};});
+ let zones=0,printed=0;
+ for(const county of counties){
+  await p.locator('#historyScale').selectOption('district');await p.locator('#historyCounty').selectOption(county);
+  await p.waitForFunction(c=>state.county===c&&state.level==='counties'&&document.querySelectorAll('#regions path[data-region]').length===1,county);
+  const c=await measure();await p.locator('#historyScale').selectOption('town');
+  await p.waitForFunction(c=>state.county===c&&state.level==='towns'&&document.querySelectorAll('#regions path[data-region]').length>=1,county);
+  const town=await measure();assert.ok(!c.overflow&&!town.overflow,county);
+  assert.equal(town.ids,town.paths,county+' every township has a name, number or clickable index entry');
+  assert.ok(c.extent/town.extent>.82&&c.extent/town.extent<1.18,county+' no drastic default extent change');zones+=town.paths;printed+=town.names;
+ }
+ assert.equal(zones,368);assert.ok(printed>=340,'full place names should dominate reference indices');
 });

@@ -275,8 +275,8 @@ const kaohsiungDatedReferenceScopes=Object.freeze({
  plains:Object.freeze({kind:'kh803-plains-nlsc-single-village',units:484,idPattern:/^64000[0-9]{6}$/,unitPrefix:/^2026-11-28:council:64000:12:/})
 });
 const taipeiDatedReferenceScopes=Object.freeze({
- plains:Object.freeze({kind:'tp786-plains-nlsc-single-village',units:436,unitPrefix:/^council:63000:07:/,idPattern:/^63000[0-9]{6}$/}),
- mountain:Object.freeze({kind:'tp786-mountain-nlsc-single-village',units:430,unitPrefix:/^council:63000:08:/,idPattern:/^63000[0-9]{6}$/})
+ plains:Object.freeze({kind:'tp786-plains-nlsc-single-village',units:440,unitPrefix:/^council:63000:07:/,idPattern:/^63000[0-9]{6}$/}),
+ mountain:Object.freeze({kind:'tp786-mountain-nlsc-single-village',units:434,unitPrefix:/^council:63000:08:/,idPattern:/^63000[0-9]{6}$/})
 });
 const taoyuanDatedReferenceScopes=Object.freeze({
  plains:Object.freeze({kind:'ty790-plains-nlsc-single-village',units:430,unitPrefix:/^2026-11-28:council:68000:13:/,idPattern:/^68000[0-9]{6}$/}),
@@ -312,8 +312,8 @@ const yunlinDatedReferenceScopes=Object.freeze({
  mountain:Object.freeze({kind:'yl873-mountain-nlsc-single-village',units:139,unitPrefix:/^2026-11-28:council:10009:08:/,idPattern:/^10009[0-9]{6}$/})
 });
 const hsinchu811DatedReferenceScopes=Object.freeze({
- plains:Object.freeze({kind:'hc811-plains-nlsc-single-village',units:5,idPattern:/^10004[0-9]{6}$/,unitPrefix:/^2026-11-28:council:10004:12:/}),
- mountain:Object.freeze({kind:'hc811-mountain-nlsc-single-village',units:20,idPattern:/^10004[0-9]{6}$/,unitPrefix:/^2026-11-28:council:10004:(13|14):/})
+ plains:Object.freeze({kind:'hc811-plains-nlsc-single-village',units:94,canonicalCountyGeometry:true,idPattern:/^10004[0-9]{6}$/,unitPrefix:/^2026-11-28:council:10004:12:/}),
+ mountain:Object.freeze({kind:'hc811-mountain-nlsc-single-village',units:104,canonicalCountyGeometry:true,idPattern:/^10004[0-9]{6}$/,unitPrefix:/^2026-11-28:council:10004:(13|14):/})
 });
 function datedReferenceScope(s){
  if(s?.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.countyCode==='10004'&&Object.hasOwn(hsinchu811DatedReferenceScopes,s.ballot)&&s.coverageScope==='hc811_'+s.ballot+'_verified_partial_villages')return hsinchu811DatedReferenceScopes[s.ballot];
@@ -332,6 +332,30 @@ function datedReferenceScope(s){
  const scope=Object.hasOwn(kaohsiungDatedReferenceScopes,s?.ballot)?kaohsiungDatedReferenceScopes[s.ballot]:null;
  if(!scope||s.year!==2026||s.electionDate!=='2026-11-28'||s.office!=='council'||s.countyCode!=='64000'||s.coverageScope!=='kh803_'+s.ballot+'_disjoint_from_original_reporting')return null;
  return scope;
+}
+const combinedReference2026Counts=Object.freeze({'63000-plains':8,'63000-mountain':11,'64000-plains':34,'64000-mountain':40,'67000-plains':47,'67000-mountain':43,'68000-mountain':1});
+function checkedCombinedReference2026(s,scope){
+ const p=s?.wholeGroupReference2026,n=combinedReference2026Counts[s?.countyCode+'-'+s?.ballot];
+ return !!(n&&checkedDatedReference(s,scope)&&p?.kind==='nlsc-2026-11-26-original-combined-return'&&p.version===s.scopedReference.version&&p.date===s.scopedReference.date&&p.sha256===s.scopedReference.sha256&&p.electionDayLegalBoundary===false&&p.unitCodes&&Object.keys(p.unitCodes).length===n&&s.units.filter(u=>u.unitType==='combined').length===n);
+}
+function originalCombinedReference2026(s,features){
+ const scope=datedReferenceScope(s),out=new Map();
+ if(!checkedCombinedReference2026(s,scope))return out;
+ const pins=s.wholeGroupReference2026.unitCodes,byCode=new Map(),claims=new Set();
+ for(const f of features){if(byCode.has(f.id))return out;byCode.set(f.id,f)}
+ const singles=shardReferenceMatches(s,features);if(singles.size!==scope.units)return out;for(const f of singles.values())claims.add(f.id);
+ for(const u of s.units.filter(u=>u.unitType==='combined')){
+  const m=pins[u.id],names=u.printedVillageLabels??(s.countyCode==='63000'?u.nameOfficial.split('、'):null);
+  if(!Array.isArray(names)||names.length<2||!Array.isArray(m)||m.length!==names.length||!scope.unitPrefix.test(u.id)||u.sourceCode!==null||u.verification!=='source_and_parent_reconciled')return new Map();
+  const members=[];for(let i=0;i<m.length;i++){
+   const a=m[i];if(!Array.isArray(a)||a.length!==3||!scope.idPattern.test(a[0])||a[2]!==names[i]||claims.has(a[0]))return new Map();
+   const f=byCode.get(a[0]);if(!f||f.canonicalSource!=='nlsc-2026-11-26-unsimplified'||f.county!==u.county||f.town!==u.town||f.name!==a[1]||typeof f.d!=='string'||!f.d.endsWith('Z')||!Array.isArray(f.box)||f.box.length!==4||!f.box.every(Number.isFinite))return new Map();
+   claims.add(f.id);members.push(f);
+  }
+  const box=[0,1,2,3].map(i=>(i<2?Math.min:Math.max)(...members.map(f=>f.box[i])));
+  out.set(u.id,{id:u.id,county:u.county,town:u.town,name:u.name,box,center:members[0].center,labelAnchor:members[0].labelAnchor,memberIds:members.map(f=>f.id),d:members.map(f=>f.d).join(' '),wholeGroupOnly:true});
+ }
+ return out;
 }
 function checkedDatedReference(s,scope){
  const p=s?.scopedReference;
@@ -2152,6 +2176,7 @@ function shardGeometrySelection(registry,s){
  return {...plan,files:[d.file],sha256:d.sha256,displayDate:plan.displayDate+'·六村整组并集',wholeGroupOnlyReference:true};
 }
 function shardCombinedReferences(s,features){
+ if(s?.wholeGroupReference2026)return originalCombinedReference2026(s,features);
  if(taipeiPre2002Target(s)&&!checkedTaipeiPre2002(s))return new Map();
  const old=shardCombinedReferencesBase(s,features),b=checkedMatsuUnion(s);if(!b||old.size!==b.p.oldCombined||shardReferenceMatches(s,features).size!==b.p.oldSingles)return old;
  const groups=features.filter(f=>f.wholeGroupOnly===true);if(groups.length!==1)return old;const f=groups[0];
@@ -2318,7 +2343,7 @@ function shardGeometrySelectionBase(registry,s){
  if(!scope)return geometrySelection(registry,s.electionDate,s.countyCode,s,s.mapRenderable===false);
  const v=registry.reference,p=s.scopedReference, parts=v?.countyParts?.[s.countyCode];
  if(!checkedDatedReference(s,scope)||v?.version!==p.version||v.date!==p.date||!Array.isArray(parts)||!parts.length||parts.some(n=>!Number.isInteger(n)||n<=0))return {status:'boundary_pending',version:null,date:null,files:[]};
- const files=scope.canonicalCountyGeometry?['assets/village-history/2026-11-26-council-canonical/'+s.countyCode+'.json']:parts.map(n=>'assets/map-villages-current-'+n+'.json');
+ const files=(scope.canonicalCountyGeometry||checkedCombinedReference2026(s,scope))?['assets/village-history/2026-11-26-council-canonical/'+s.countyCode+'.json']:parts.map(n=>'assets/map-villages-current-'+n+'.json');
  return {status:'current_reference',version:p.version,date:p.date,files,source:v.source,sha256:p.sha256,exactElectionDayBoundary:false};
 }
 // Only the reviewed source names, codes and dates can use these label pairs.

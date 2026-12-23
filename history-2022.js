@@ -894,14 +894,15 @@
   return rows.map(r=>({...r,_share:totals.get(legislativeRowArea(r))>0&&Number.isFinite(r.votes)?r.votes/totals.get(legislativeRowArea(r))*100:null}));
  }
  // The group divider follows the actual sticky header, including wrapped mobile headings.
- let candidateHeaderObserver=null;
+ let candidateHeaderObserver=null,candidateHeaderFrame=0;
  function syncCandidateHeaderHeight(table){
   candidateHeaderObserver?.disconnect();
   candidateHeaderObserver=null;
+  cancelAnimationFrame(candidateHeaderFrame);candidateHeaderFrame=0;
   const head=table?.tHead;if(!head)return;
-  const measure=()=>{if(table.classList?.contains('history-grouped-results')){const columns=[...head.rows[0].cells].filter(c=>getComputedStyle(c).display!=='none').length;if(columns)for(const th of table.querySelectorAll('.history-district-divider th'))if(th.colSpan!==columns)th.colSpan=columns}const height=head.getBoundingClientRect().height;if(height>0)table.style.setProperty('--candidate-head-height',Math.ceil(height)+'px')};
+  const measure=()=>{if(table.classList?.contains('history-grouped-results')){const columns=[...head.rows[0].cells].filter(c=>getComputedStyle(c).display!=='none').length;if(columns)for(const th of table.querySelectorAll('.history-district-divider th'))if(th.colSpan!==columns)th.colSpan=columns}const height=head.getBoundingClientRect().height,value=Math.ceil(height)+'px';if(height>0&&table.style.getPropertyValue('--candidate-head-height')!==value)table.style.setProperty('--candidate-head-height',value)};
   measure();
-  if(typeof ResizeObserver!=='undefined'){candidateHeaderObserver=new ResizeObserver(measure);candidateHeaderObserver.observe(head)}
+  if(typeof ResizeObserver!=='undefined'){candidateHeaderObserver=new ResizeObserver(()=>{if(!candidateHeaderFrame)candidateHeaderFrame=requestAnimationFrame(()=>{candidateHeaderFrame=0;if(table.isConnected)measure()})});candidateHeaderObserver.observe(head)}
  }
  function createHistoryElement(tag,className='',text=''){
   const node=document.createElement(tag);if(className)node.className=className;
@@ -2494,8 +2495,9 @@
  function returnCountyOverview(){county='';legislativeFocus='';townFocus='';routeDetail=null;scale=legislativeMode||kind==='council'||kind==='township'?'county':'district';metric='party';candidateScope='top';selectedCandidate='';state.showTownBoundaries=false;resultPage=0;el('historyCounty').value='';switchMode();render();window.HistoryWorkspace?.restoreRouteView?.({view:'map'})}
  dialogBack.onclick=()=>{if(externalDialogActions){const action=externalDialogActions.back;el('historyResultDialog').close();action?.();return}el('historyResultDialog').close();returnHistoryParent()};
  const historyTableWrap=el('historyDialogRows').closest('.history-table-wrap');
+ let historyDialogScrollFrame=0;
  new ResizeObserver(()=>{
-  el('historyDialogScroll').hidden=historyTableWrap.scrollWidth<=historyTableWrap.clientWidth;
+  if(!historyDialogScrollFrame)historyDialogScrollFrame=requestAnimationFrame(()=>{historyDialogScrollFrame=0;const hint=el('historyDialogScroll'),hidden=historyTableWrap.scrollWidth<=historyTableWrap.clientWidth;if(hint.hidden!==hidden)hint.hidden=hidden});
  }).observe(historyTableWrap);
  el('closeHistoryResult').onclick=()=>el('historyResultDialog').close();
  for(const id of ['workspacePrediction','workspaceFree'])el(id).addEventListener('click',()=>{if(active)deactivate()},{capture:true});

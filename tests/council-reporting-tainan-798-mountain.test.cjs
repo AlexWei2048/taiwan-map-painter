@@ -13,11 +13,12 @@ test('Missing physical row, double counting, unsupported boundary or 0423 reassi
  }
 });
 
-test('420 Tainan Mountain reference images only; no 0423 or combined geometry',()=>{
+test('420 Tainan Mountain single references and 43 whole groups; 0423 remains isolated',()=>{
  const g=read('assets/village-geography.json'),plan=core.shardGeometrySelection(g,s),features=plan.files.flatMap(read).filter(x=>x.county==='台南市');
  a.deepEqual([plan.status,plan.date,plan.exactElectionDayBoundary],['current_reference','2026-11-26',false]);
- const r=core.shardReferenceMatches(s,features);a.equal(r.size,420);a.equal(core.shardCombinedReferences(s,features).size,0);
+ const r=core.shardReferenceMatches(s,features);a.equal(r.size,420);a.equal(core.shardCombinedReferences(s,features).size,43);
  a.ok(s.units.every(x=>x.unitType==='village'===r.has(x.id)));
  const bad=structuredClone(s);bad.scopedReference.kind='kh803-mountain-nlsc-single-village';
  a.equal(core.shardGeometrySelection(g,bad).status,'boundary_pending');a.equal(core.shardReferenceMatches(bad,features).size,0);
 });
+
