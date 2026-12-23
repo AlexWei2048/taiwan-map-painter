@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "main": "790786a652e5fd8141c92e5f5568236a888b0720",
+  "checkedAt": "2026-12-23T21:19:12.304Z",
+  "researchPR": 362,
+  "researchHead": "d286d67482148e6c216e9a062c49686f250452e1",
+  "researchScope": "2022/2025/2026法定选区范围文字、名额与跨届对应，不含精确法定测绘图或村里得票推算",
+  "release": {
+    "releasePR": 1326,
+    "releaseHead": "c2adf76d914b87237e8715f04377e3d4a780cde2",
+    "mergeSha": "1043f37aababf853d791a606151d49a7c2057bd6",
+    "regressionRun": 51394815041,
+    "visualRun": 51394814939,
+    "pagesRun": 51398986287,
+    "verifyLiveRun": 51398988974
+  },
+  "releaseAncestorProven": true,
+  "fixedOriginalFiles": [
+    {
+      "path": "reports/research-handoffs/20261207-2022-2026-council-legal-crosswalk.md",
+      "blob": "f17c00d2fc4043104dcbc6dbde58b808afcc7a24",
+      "exactResearchHeadMatch": true
+    },
+    {
+      "path": "sources/history-expansion/research/2022-2026-council-legal-crosswalk/crosswalk.json",
+      "blob": "0620bc734dd5040fb159a0adb9738f6666656b6c",
+      "exactResearchHeadMatch": true
+    },
+    {
+      "path": "sources/history-expansion/research/2022-2026-council-legal-crosswalk/verify.py",
+      "blob": "285e16f422802b6315e627d34d51ab91e9ec3901",
+      "exactResearchHeadMatch": true
+    }
+  ],
+  "priorOriginalReplay": "reports/research-handoffs/20261224-362-three-original-replay.json",
+  "publicBytes": [
+    {
+      "path": "assets/history-council-districts-2022.json",
+      "expected": "43fcd5e85368ba9e4588234b814ff72797adf9b4",
+      "actual": "43fcd5e85368ba9e4588234b814ff72797adf9b4",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "assets/history-2026.json",
+      "expected": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+      "actual": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "assets/history-hsinchu-geography-2022.json",
+      "expected": "73f21e76913c989e6704fd31c96ca420c9869e70",
+      "actual": "73f21e76913c989e6704fd31c96ca420c9869e70",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "history-2022.js",
+      "expected": "07f123bb6ade3bd83fe60c64887eba101a96ef17",
+      "actual": "07f123bb6ade3bd83fe60c64887eba101a96ef17",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "history-workspace.js",
+      "expected": "3b5c7d73da4f995d7e3e858e2030674d9a76d7a1",
+      "actual": "3b5c7d73da4f995d7e3e858e2030674d9a76d7a1",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "history-core.js",
+      "expected": "6824266beaf11809980e7a1bf161f3a95c156f29",
+      "actual": "6824266beaf11809980e7a1bf161f3a95c156f29",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "history-local.js",
+      "expected": "6c9492a64c0d8956fa22dd4afca94c34d7927318",
+      "actual": "6c9492a64c0d8956fa22dd4afca94c34d7927318",
+      "status": 200,
+      "match": true
+    }
+  ],
+  "liveScenes": [
+    {
+      "county": "新竹縣",
+      "year2022": {
+        "districts": 13,
+        "seats": 37
+      },
+      "year2026": {
+        "districts": 14,
+        "seats": 37
+      }
+    },
+    {
+      "county": "彰化縣",
+      "year2022": {
+        "districts": 9,
+        "seats": 54
+      },
+      "year2026": {
+        "districts": 10,
+        "seats": 55
+      }
+    },
+    {
+      "county": "雲林縣",
+      "year2022": {
+        "districts": 6,
+        "seats": 43
+      },
+      "year2026": {
+        "districts": 8,
+        "seats": 45
+      }
+    },
+    {
+      "county": "基隆市",
+      "year2022": {
+        "districts": 8,
+        "seats": 31
+      },
+      "year2026": {
+        "districts": 9,
+        "seats": 32
+      }
+    },
+    {
+      "county": "新竹市",
+      "year2022": {
+        "districts": 6,
+        "seats": 34
+      },
+      "year2026": {
+        "districts": 7,
+        "seats": 35
+      }
+    }
+  ],
+  "actualInteractions": [
+    "2022新竹县第1选区竹北市12席",
+    "2026新竹县第1选区15里4席",
+    "2026新竹县第2选区16里9席",
+    "2026新竹市第1选区",
+    "2026彰化县第10选区山地1席",
+    "2026云林县第7选区平地1席",
+    "2026云林县第8选区山地1席",
+    "2026基隆市第9选区山地1席",
+    "2026新竹市第7选区山地1席"
+  ],
+  "totals": {
+    "oldDistricts": 42,
+    "newDistricts": 48,
+    "oldSeats": 199,
+    "newSeats": 204
+  },
+  "boundaryTasksRemainOpen": [
+    "2def6c1b69cbb9929dec4bff",
+    "f9fcee0c84929657f5bdc1ae",
+    "9134eef8d6fbfded41716a12",
+    "cc9343927456b379cd2c9535",
+    "d78295bba5a63da94f1c4f8c",
+    "0b06f997b83a7a6c2d7705ca",
+    "5e13e3dde33584673a35dbd0",
+    "b2f39f19a2a4d0200a30ef4d",
+    "23d729815209d95e167abfe2",
+    "252141dca1ae848c49090b66"
+  ],
+  "releaseProofJobs": "release-ready/compare-visuals/Pages build+deploy/verify-live all success; current verify-live 51436557078 success",
+  "newVoteCells": 0,
+  "newBoundaries": 0,
+  "remainingDeliveredResearchScope": [],
+  "limitations": [
+    "10个boundary_verification任务仍为unverified，未从任一任务库删除；严格区分范围文字与投票日测绘。",
+    "本回执只覆盖PR原三件研究交付物，非全部边界缺口。",
+    "只有下一正式release并完成Pages、独立线上以及受控分支冻结/验收/结案后才能计PR减少。"
+  ]
+}
