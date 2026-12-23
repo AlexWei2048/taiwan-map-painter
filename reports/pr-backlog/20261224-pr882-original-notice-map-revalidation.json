@@ -1,0 +1,124 @@
+{
+  "reviewedMain": "e9578559f76c4ba1c9bf1c11384285384a02bd9d",
+  "pr": 882,
+  "fixedHead": "ee14ecd1c80ac662ec480aa1677472e9d6961d74",
+  "priorAcceptance": "reports/research-handoffs/20261213-hualien-jian-split-acceptance.json",
+  "effectiveFrom": "2025-07-01",
+  "notice": "吉鄉民字第1140011312B號",
+  "originals": [
+    {
+      "file": "split-notice.pdf",
+      "mirror": "https://xc.hlc.edu.tw/~scps_www/uploads/tadnews/tmp/7636/11.pdf",
+      "sha256": "0ee68b8dbe25b484e7156fd2681fbb7cfa0e02d38c73e8a44d06ace1f24ef68d",
+      "pagesVisuallyReviewed": [
+        1
+      ]
+    },
+    {
+      "file": "before-after.pdf",
+      "mirror": "https://xc.hlc.edu.tw/~ycps_www/modules/tadnews/index.php?op=tufdl&files_sn=4955&fn=%25E5%258C%2597%25E6%2598%258C%25E6%259D%2591%25E6%259D%2591%25E9%2584%25B0%25E8%25A1%258C%25E6%2594%25BF%25E5%258D%2580%25E5%259F%259F%25E7%2595%25A5%25E5%259C%2596%2528%25E8%25AA%25BF%25E6%2595%25B4%25E5%2589%258D%25E3%2580%2581%25E8%25AA%25BF%25E6%2595%25B4%25E5%25BE%258C%2529.pdf",
+      "sha256": "dff484f5a74bd37e32c548773491e5a46e727a5d1baf13a708fb89a25477e657",
+      "pagesVisuallyReviewed": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "directory.json",
+      "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10015_deptLi.json",
+      "sha256": "f33ce234e861b7919d76899b0620a3e3239e2a19deea361c7815ccdf708bd7a9"
+    }
+  ],
+  "originalSHAExact": true,
+  "publicFiles": [
+    {
+      "path": "assets/village-elections/2024-legislative-mountain/10015.json",
+      "sha256": "7a53976d81d8b68a17c16081b891cd6cecfd09f99d6072d718be18ffdd3c58fc",
+      "exact": true
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-party/10015.json",
+      "sha256": "7224e48e3f4f769780ffcb9e6c4e05145ab9b443fb5550d3bd10f1dc96d8fce6",
+      "exact": true
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-plains/10015.json",
+      "sha256": "102c05728b1160d741f48805f5bb6acccbc4ba1399a3e80e50ae48ffacbd04bd",
+      "exact": true
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-regional/10015.json",
+      "sha256": "91a09d1538a9732732f29de60f3067aebcb937a8cc875f17d3763be9eb7194bd",
+      "exact": true
+    },
+    {
+      "path": "assets/village-elections/2024-president-regional/10015.json",
+      "sha256": "647dbf12fb2af245c7d314f9fce90e4bcd827dd1e77270a84ec5bb4ebe6bdf9c",
+      "exact": true
+    },
+    {
+      "path": "assets/village-elections/2026-council-regional/10015.json",
+      "sha256": "c3bfb52bbf001459d50689f25155f6bf4e1c123af09b756579d13464f98a4d61",
+      "exact": true
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/10015.json",
+      "sha256": "2bbaaeeadb6643e83a7fb2a91d6fad70ade269a852c751079356c7e8f962fdd3",
+      "exact": true
+    },
+    {
+      "path": "assets/village-elections/2026-township-regional/10015.json",
+      "sha256": "05f8d704d091225412481c782b139e0fe7157227085392572d2d9cf75851e075",
+      "exact": true
+    },
+    {
+      "path": "assets/village-history/2023-09-28/10015.json",
+      "sha256": "22f2175af9c5d07e5472512d1590f05ac693b7621a3f027c5e622969adf5addc",
+      "exact": true
+    },
+    {
+      "path": "assets/village-geography.json",
+      "sha256": "481f7ee1cd3d45fb2c5b15c6ca9d110d175a331cd6268deeabf885fafbdd8009",
+      "exact": true
+    },
+    {
+      "path": "assets/map-villages-current-5.json",
+      "sha256": "9d59e5376529562816e882dbb4b84304039d12d74ac371f06effcf9655209801",
+      "exact": true
+    }
+  ],
+  "matchedExistingRows": 11,
+  "independentBrowser": {
+    "2024-president-regional": {
+      "maps": 177,
+      "北昌村": [
+        2234,
+        1363,
+        1234
+      ],
+      "sum": 4831,
+      "version": "2023-09-28"
+    },
+    "2026-mayor-regional": {
+      "maps": 178,
+      "北昌村": [
+        1259,
+        1158,
+        996,
+        8
+      ],
+      "吉昌村": [
+        316,
+        285,
+        228,
+        3
+      ],
+      "version": "2026-11-26"
+    },
+    "notes": "2025-07-01 区划调整跨年范围不可直接比较；历史参考不是投票日法定边界",
+    "pageErrors": 0
+  },
+  "geometryStatus": "not_certified",
+  "comparability": "not_directly_comparable_without_verified_common_geometry",
+  "decision": "Existing research deliverable fully adopted: original proof, legal date, list and 11-row bridge. Exact election-day vectors and cross-year comparability remain separate unresolved tasks. No old vote split, no new votes or geometry counted. NLSC change list source website text corroborated; direct raw PDF was inaccessible this round."
+}

@@ -1,0 +1,77 @@
+{
+  "reviewedMain": "e9578559f76c4ba1c9bf1c11384285384a02bd9d",
+  "pr": 806,
+  "fixedHead": "65c5692c3902049fa936c4e6ec173a6e0a34f4b8",
+  "originalResearchSHA256": "d184797c6a23a551ee57cea7e7e8f55f36c66a1310ccee4b8f848bef4d6f39ea",
+  "cecOriginalUncompressedSHA256": "6c13e69e43e10e5134ffd435e9a6ca612c752c8ff1c827fd6b03d07feb23d22c",
+  "officialSourceArchive": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10014-table-3-2.xls.gz",
+  "replay": "reports/pr-backlog/20261224-pr806-complete-formal-replay.py",
+  "results": {
+    "originalVillageUnits": 278,
+    "candidateVoteCells": 799,
+    "coreStatistics": 1112,
+    "stationBallotRows": 472,
+    "stationCandidateCells": 1478,
+    "stationStatistics": 1888,
+    "formalMapLinks": 278,
+    "netNew": 0
+  },
+  "publicFiles": [
+    {
+      "path": "assets/village-elections/2026-council-plains/10014.json",
+      "sha256": "9d8969a35380ed296be2a39ea6bf0b64d8472d0daf4c683af5fcf4059f882247",
+      "exact": true
+    },
+    {
+      "path": "assets/village-elections/2026-council-mountain/10014.json",
+      "sha256": "d5361c14983410560f3a58d082025e85b35690fcd09d06813402a704d7f0135f",
+      "exact": true
+    },
+    {
+      "path": "assets/village-precincts/2026-council-plains-10014.json",
+      "sha256": "b0b9b18434add5ac800b6b27d065c36297a61e4749dc6d809df87d67ff63898f",
+      "exact": true
+    },
+    {
+      "path": "assets/village-precincts/2026-council-mountain-10014.json",
+      "sha256": "626616f32947d3a1ce979249cfe44d6179394828acbd203543e727c3dc5d74d0",
+      "exact": true
+    },
+    {
+      "path": "assets/village-history/2026-11-26-council-canonical/10014.json",
+      "sha256": "370de560cd9d43e8f3b9c199104d7ee8d12bb3b39cc4e40ecd879f48113602eb",
+      "exact": true
+    }
+  ],
+  "independentBrowser": {
+    "plains": {
+      "countyMapPaths": 139,
+      "clicked": "台東市中山里",
+      "votes": [
+        1,
+        5,
+        4,
+        3,
+        4,
+        8,
+        2
+      ],
+      "sum": 27
+    },
+    "mountain": {
+      "countyMapPaths": 139,
+      "clicked": "台東市中山里",
+      "votes": [
+        3,
+        2
+      ],
+      "sum": 5
+    },
+    "pageErrors": 0,
+    "referenceVersion": "2026-11-26"
+  },
+  "scope": "All original source-preserved village candidate totals and official statistical evidence adopted in formal production; no new data counted. Earlier unresolved precinct scope is not a verified election-day legal boundary. Independent raw workbook replay supersedes earlier unresolved village statistics, not the legal-geographic tasks.",
+  "exclusions": [
+    "No election-day legal boundaries certified. No forced allocation of ambiguous station jurisdictions; supplementary Sanhe geometry remains separate."
+  ]
+}
