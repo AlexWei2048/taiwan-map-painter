@@ -1,17 +1,16 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261223-same-day-historical-map-and-receipts",
-  "release": "release/20261223-same-day-historical-map-and-receipts",
-  "base": "ae5bd017e47dbf6d4ce3bcf4d616e0fa7b25e8e6",
+  "reviewRevision": "20261223-kaohsiung2020-full-and-1996-reference",
+  "release": "release/20261223-kaohsiung2020-full-and-1996-reference",
+  "base": "7767ea9f583c162cda296c5d8bff226238abdca7",
   "acceptedCandidates": [
-    "2a8b84e02668bbe26bf4dcebcc8e8b1ce732d830",
-    "b151e13279367050d7a075bbccb6dde163bd8e28",
-    "9962433b8f253e772e8d2cf616d5cea8476fcc75"
+    "a58b0436a2f1c9a67e7376d38a4c9f416654e502",
+    "8dcb8cd612c9967f9e320aa59ee674bcdb3626d6"
   ],
   "remaining": [
-    "#1302独立线上51/51公开文件及7组Chromium、Firefox/WebKit、性能、数据、视觉和verify-live全部通过。",
-    "2005乡镇长6县7乡81地图关联；1996区域国代5县6乡69地图关联；各自完整同日票种原名册、原件及历史RIS稳定代码与2011参考几何核实，合计150，不宣称当届法定边界或变更票值。",
-    " #169与#170首次公告当选76/78人已实际源码与公开运行时核验，19/13研究文件精确吸收；分别47/43固定依赖回执，在受控调度器验证及冻锁后结案，不直接关闭。",
-    "原有其他地域、历史边界、真实缺失值和字段冲突不裁定；以报告生成及全量CI、部署和在线验证为正式交付。"
+    "#1303正式已合并并线上18/18公开文件+verify-live通过，150历史参考关系实际发布。",
+    "1996国代98新历史参考关联：5处台/臺异文仍灰且保留原名，98同名同码通过原票、四统计、13版名册、几何及负向验证。",
+    "2020-08-15高雄市长补选：CEC六份D/L/T直接原表及选务实录PDF全1823所中间对账，891村38区全市逐票/四统计闭合，旧127完全保留，新增764原村里单位、2292票格、3056统计、764参考地图匹配，历史参考非当届法定界；五项已核字段独立记录，边界仍不声称准确。",
+    "等待受控结案真正结束后创建唯一release；全量保护、Pages与独立线上核验通过前不称已上线。"
   ]
 }

@@ -1210,7 +1210,7 @@ test('Fuxing 2023 by-election maps ten official village rolls', {timeout:70000},
 });
 
 
-test('Kaohsiung 2020 by-election shows partial village results and colors the verified Yue Mei reference',{timeout:70000},async t=>{
+test('Kaohsiung 2020 by-election shows all 891 village results and colors verified historical references',{timeout:70000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:1280,height:850}}), errors=[];
  page.on('pageerror',e=>errors.push(e.message));
@@ -1218,13 +1218,14 @@ test('Kaohsiung 2020 by-election shows partial village results and colors the ve
  await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent(id));
  const box=page.locator('#byElectionPrintedVillageReturns'); await box.locator('summary').click();
  const shapes=box.locator('[data-reference-village]'); await shapes.first().waitFor();
- assert.equal(await shapes.count(),127);
- assert.equal(await box.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),127);
+ assert.equal(await shapes.count(),891);
+ assert.equal(await box.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),891);
  const moon=box.locator('[data-reference-village="64000340006"]');
  assert.equal(await moon.count(),1);
- assert.match(await box.textContent(),/部分村里结果.*不是投票日法定边界/s);
+ assert.match(await box.textContent(),/官方原表村里统计.*891.*不是投票日法定边界/s);
  await moon.focus();await page.keyboard.press('Enter');
  assert.match(await box.locator('[data-by-village-detail]').textContent(),/月眉里.*331 票.*14 票.*237 票/s);
+ const newVillage=box.locator('[data-reference-village="64000010001"]');assert.equal(await newVillage.count(),1);await newVillage.focus();await page.keyboard.press('Enter');assert.match(await box.locator('[data-by-village-detail]').textContent(),/蓝桥里.*464 票/s);
  await page.setViewportSize({width:390,height:844});
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  assert.deepEqual(errors,[]);
