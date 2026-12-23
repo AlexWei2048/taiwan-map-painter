@@ -5,7 +5,11 @@ const supplement=require('../assets/village-precincts/2026-council-reporting-ext
 for(const [b,n,s,linked,single,whole] of [['plains',489,1956,434,408,26],['mountain',501,2004,450,425,25]])test('Changhua '+b+' generated audit keeps the full original-grain annex separate',()=>{
  const f=supplement.files.find(x=>x.ballot===b),x=r.regular.find(x=>x.id==='2026-council-'+b+':10007');
  A.deepEqual([x.reportingUnitsFile,x.reportingUnitRows,x.reportingStatisticsFields,x.reportingGrain],[f.file,n,s,q.grain]);
- A.equal(x.status.statistics,'partial_verified');
+ // Whole reporting groups are exact at group granularity, not complete village statistics.
+ A.equal(x.state,'partial');
+ A.equal(x.status.statistics,'partial');
+ A.equal(x.status.votes,'partial');
+ A.ok(x.reportingArchiveOnlyRows>0);
  A.equal(x.status.boundary,'unknown');
  A.equal(x.file,'assets/village-elections/2026-council-'+b+'/10007.json');
  A.deepEqual([x.reportingArchiveRowsIncludedInFormal,x.reportingArchiveOnlyRows,x.reportingArchiveStatisticsAlreadyPublished],[linked,n-linked,linked*4]);
