@@ -23,7 +23,8 @@ test('two dated packages bind only ten published legislative shards and preserve
  const read=p=>JSON.parse(bytes(p));
  const sha256=b=>crypto.createHash('sha256').update(b).digest('hex');
  const m=read('assets/village-elections/manifest.json'),registry=read('assets/village-geography.json');
- const v=registry.versions.filter(k=>k.electionScope);a.equal(v.length,88);
+ const v=registry.versions.filter(k=>k.electionScope);a.equal(v.length,89);
+ const taipei=v.find(k=>k.version==='atlas-segis-201101-2001-taipei-indigenous-corroborated');a.deepEqual(taipei.electionScope,{'2001-12-01':{legislative:['plains','mountain']}});a.deepEqual(Object.keys(taipei.countyFiles),['63000']);
  for(const t of v){
   const hashes=Object.entries(t.countyFiles).sort().map(([code,f])=>{const h=sha256(bytes(f));a.equal(h,t.renderSHA256ByCounty[code]);return h});
   a.equal(sha256(hashes.join('')),t.sha256);a.equal(t.exactElectionDayBoundary,false);
