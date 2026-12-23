@@ -2552,6 +2552,71 @@ function reconstructedReferences(s,pack){
  return {single,combined};
 }
 function geometryLabel(g){return g?.status==='archived_reference'?'历史典藏参考图（'+g.date+'）':g?.status==='reconstructed'?'历史重建参考图（底图 '+g.date+'）':!g||g.status==='boundary_pending'?'当届边界待核':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+(g.displayDate||g.date):'现行参考边界 '+g.date}
+// Display-only locations. These do not establish historical equivalence,
+// allocate votes, or become part of the verified cross-year lookup.
+function displayLocations(s,plan,features,singles,groups,registry){
+ const out=new Map(),scope=s.historicalReferenceScope;
+ if(plan.status!=='historical_reference'||!scope||scope.version!==plan.version||scope.date!==plan.date||
+    !['2011-01-01','2015-10-01','2019-11-21'].includes(plan.date)||!singles.size)return out;
+ const used=new Set([...singles.values(),...groups.values()].flatMap(f=>f.memberIds||[f.id]));
+ const claims=new Map(),ids=new Set(),duplicates=new Set(),rows=new Map();
+ const norm=n=>referenceName(n||'').replaceAll('臺','台');
+ const key=(u,n)=>[u.county,u.town,norm(n)].join('|');
+ for(const f of features){if(ids.has(f.id))duplicates.add(f.id);ids.add(f.id)}
+ for(const u of s.units){
+  if(rows.has(u.id))return new Map();
+  rows.set(u.id,u);
+  for(const n of u.name.split(/[、，,＋+]/)){
+   const k=key(u,n);claims.set(k,(claims.get(k)||0)+1);
+  }
+ }
+ for(const [id,f] of referenceMatches(s.units,features)){
+  const u=rows.get(id);
+  if(singles.has(id)||groups.has(id)||used.has(f.id)||duplicates.has(f.id)||f.wholeGroupOnly||
+     !f.d||!f.nameOfficial||!u.nameOfficial||claims.get(key(u,u.name))!==1||
+     u.verification!=='source_and_parent_reconciled'||u.scopeReason||u.memberSourceCodes?.length||
+     u.countyCode!==s.countyCode||u.county!==s.county||u.townCode.replace(/^source:/,'')!==f.townId||
+     !f.id.startsWith(f.townId)||!f.townId.startsWith(s.countyCode)||
+     norm(u.nameOfficial)!==norm(f.nameOfficial)||norm(u.name)!==norm(f.name)||
+     scope.unitCodes?.[id]!=null||u.historicalHouseholdVillageCode||divisionChanges(registry,u).length)continue;
+  if(plan.date==='2011-01-01'){
+   const townKey=u.originalTownKey;
+   const archived=u.sourceGrain==='nccu_aggregate_village_record'&&u.originalReportingKey==null&&
+    ((u.sourceId==='nccu-votes'&&Array.isArray(townKey)&&townKey.length===5&&id.startsWith(townKey.slice(0,4).join(':')+':'))||
+     (u.sourceId==='nccu-village-direct'&&townKey===u.countyOfficial+'|'+u.townOfficial&&id.startsWith('nccu:'+s.year+':'+s.countyCode+':')));
+   const legacyMayor=s.office==='mayor'&&s.year===1997&&u.sourceId==='nccu-votes'&&
+    id.startsWith('nccu:1997:'+s.countyCode+':source:'+f.townId+':')&&Array.isArray(townKey)&&townKey.length===5;
+   const township=s.office==='township'&&[2002,2005].includes(s.year)&&u.sourceGrain==='official_aggregate_village_record'&&
+    id.split(':').length===5&&id.split(':')[2]==='00'&&id.split(':').filter((_,i)=>i!==2).join(':')===u.originalReportingKey;
+   if(u.sourceCode!==null||(!archived&&!legacyMayor&&!township&&u.originalReportingKey!==id)||!f.mappingEvidence||!f.geoOriginalId||
+      norm(f.geoNameOfficial)!==norm(u.nameOfficial)||u.townOfficial!==f.townOfficial||
+      norm(u.countyOfficial)!==norm(f.countyOfficial))continue;
+  }else if(u.sourceCode!==f.townId+'0'+f.id.slice(-3))continue;
+  out.set(id,{...f,locationOnly:true});
+ }
+ // Some aggregate labels retain official characters while the map UI uses
+ // simplified labels. Join the full official list as one indivisible shape.
+ if(plan.date!=='2011-01-01'&&s.units.some(u=>u.unitType==='combined'&&!groups.has(u.id))){
+  for(const f of out.values())used.add(f.id);
+  const officialFeatures=features.filter(f=>f.nameOfficial&&!f.wholeGroupOnly).map(f=>({...f,name:f.nameOfficial}));
+  const officialUnits=s.units.map(u=>({...u,name:u.nameOfficial||u.name}));
+  const index=new Map(officialFeatures.map(f=>[f.id,f]));
+  for(const [id,f] of combinedReferences(officialUnits,officialFeatures)){
+   const u=rows.get(id);
+   if(groups.has(id)||singles.has(id)||u.scopeReason||u.verification!=='source_and_parent_reconciled'||
+      !u.nameOfficial||u.county!==s.county||u.countyCode!==s.countyCode||u.townCode.slice(0,5)!==s.countyCode||
+      f.memberIds.some((code,i)=>{
+       const x=index.get(code),source=u.memberSourceCodes?.[i];
+       return used.has(code)||duplicates.has(code)||!x?.d||!code.startsWith(u.townCode)||
+        source&&source!==code&&source!==u.townCode+'0'+code.slice(-3)||
+        divisionChanges(registry,{...u,unitType:'village',name:features.find(a=>a.id===code).name}).length;
+      }))continue;
+   out.set(id,{...f,name:u.name,locationOnly:true});
+   for(const code of f.memberIds)used.add(code);
+  }
+ }
+ return out;
+}
 function divisionChanges(registry,u){
  if(u.unitType!=='village')return [];
  return (registry.administrativeEvents||[]).filter(e=>(e.townCode===u.townCode||(Array.isArray(e.townCodes)&&e.townCodes.includes(u.townCode)))&&e.county===u.county&&
@@ -2611,5 +2676,5 @@ function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:integer(s.ballots_cast)&&s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{reconstructedReferences,usableVillageFeatures,integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
+return{displayLocations,reconstructedReferences,usableVillageFeatures,integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
 });
