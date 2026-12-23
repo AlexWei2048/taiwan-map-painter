@@ -901,13 +901,29 @@ test('Hsinchu City and Nantou newly verified explicit zero villages are not miss
 
 test('Keelung mountain and plains show only the validated partial village maps',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'基隆市','plains'));
- for(const [ballot,count,valid] of [['plains',73,1567],['mountain',59,93]]){
+ for(const [ballot,count,valid,singles,whole] of [['plains',76,1593,73,3],['mountain',64,106,59,5]]){
    if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
    await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
    const note=p.locator('#villageKeelung762Scope');await note.waitFor();
-   assert.match(await note.innerText(),/平地73里和山地59里.*不代表全市或选区总票.*2026-11-26.*非投票日法定边界/);
-   assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]}),[count,count,valid]);
+   assert.match(await note.innerText(),/平地73个单村里及3组合报、山地59个单村里及5组合报.*不代表全市或选区总票.*2026-11-26.*非投票日法定边界/);
+   assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]}),[count,singles,whole,valid]);
    await p.locator('#villageMap path[data-unit]').first().waitFor();
+ }
+});
+
+test('Taichung verified indigenous whole groups render without allocating vote totals',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'台中市','plains'));
+ for(const [ballot,count,singles,whole,town] of [['plains',594,567,27,'中区'],['mountain',606,593,13,'大安区']]){
+  if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
+  await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
+  const note=p.locator('#villageTaichung796Scope');await note.waitFor();
+  assert.match(await note.innerText(),/平地567个单村里及27组合报，山地593个单村里及13组合报.*2026-11-26.*非投票日法定边界/);
+  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size]}),[count,singles,whole]);
+  const townKey=await p.evaluate(n=>HistoryVillages.getData().units.find(u=>u.town===n&&u.unitType==='combined').townCode,town);
+  await p.selectOption('#villageTownFilter',townKey);
+  const group=p.locator('#villageMap path[data-combined-members]').first();await group.waitFor();await group.focus();await p.keyboard.press('Enter');
+  await p.locator('#historyResultDialog').waitFor();assert.match(await p.locator('#historyResultDialog').innerText(),/整组显示|合并统计/);
+  await p.locator('#closeHistoryResult').click();
  }
 });
 
