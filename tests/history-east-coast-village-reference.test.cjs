@@ -24,7 +24,7 @@ test('two dated packages bind only ten published legislative shards and preserve
  const sha256=b=>crypto.createHash('sha256').update(b).digest('hex');
  const m=read('assets/village-elections/manifest.json'),registry=read('assets/village-geography.json');
  const v=registry.versions.filter(k=>k.electionScope);a.equal(v.length,92);
- const mayor1993=v.find(k=>k.version==='atlas-segis-201101-1993-mayor-bracketed-rosters');a.deepEqual(mayor1993.electionScope,{'1993-11-27':{mayor:['regional']}});a.equal(Object.keys(mayor1993.countyFiles).length,11);
+ const mayor1993=v.find(k=>k.version==='atlas-segis-201101-1993-mayor-bracketed-rosters');a.deepEqual(mayor1993.electionScope,{'1993-11-27':{mayor:['regional']}});a.equal(Object.keys(mayor1993.countyFiles).length,16);
  const president=v.filter(k=>['atlas-segis-201101-2004-presidential-initial-corroborated','atlas-segis-201101-2004-lienchiang-president-whole-group'].includes(k.version));a.equal(president.length,2);for(const k of president)a.deepEqual(k.electionScope,{'2004-03-20':{president:['regional']}});a.deepEqual(Object.keys(president.find(k=>k.version.endsWith('whole-group')).countyFiles),['09007']);
  const taipei=v.find(k=>k.version==='atlas-segis-201101-2001-taipei-indigenous-corroborated');a.deepEqual(taipei.electionScope,{'2001-12-01':{legislative:['plains','mountain']}});a.deepEqual(Object.keys(taipei.countyFiles),['63000']);
  for(const t of v){
