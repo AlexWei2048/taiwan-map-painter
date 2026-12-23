@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "cc769cf698e3e8a71c8150ad254e1bc43f74b7e8",
+  "revision": "4fe97d6927a3a02b64a18b446c5c62018afb3a9f",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5991,
+  "taskCount": 5998,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 193,
-    "P3": 4090,
+    "P3": 4097,
     "P4": 832
   },
   "byYear": {
@@ -22,7 +22,7 @@
     "1994": 1813,
     "1995": 78,
     "1996": 220,
-    "1998": 279,
+    "1998": 286,
     "2000": 76,
     "2001": 78,
     "2002": 198,
@@ -47,14 +47,14 @@
     "provincial-council": 298,
     "township": 906,
     "national-assembly": 508,
-    "mayor": 688,
+    "mayor": 695,
     "governor": 89,
     "president": 564
   },
   "byAuditStatus": {
     "conflict": 51,
     "missing": 1189,
-    "unverified": 4511,
+    "unverified": 4518,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -68624,6 +68624,54 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "54bafefbd92805fe6a23d87b",
+      "year": 1998,
+      "office": "mayor",
+      "electorate": "regional",
+      "level": "town",
+      "county": "花莲县",
+      "district": "吉安乡",
+      "recordId": "1998|mayor|regional|town|花莲县|吉安乡|geographic_possible_row_swap",
+      "name": "",
+      "field": "geographic_possible_row_swap",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "effective historical mayor 1998 snapshot"
+      ],
+      "notes": [
+        "疑似与 寿丰乡 错位；必须对照当届独立候选人明细。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "57e85b3638b110c1c18c94f0",
+      "year": 1998,
+      "office": "mayor",
+      "electorate": "regional",
+      "level": "town",
+      "county": "花莲县",
+      "district": "寿丰乡",
+      "recordId": "1998|mayor|regional|town|花莲县|寿丰乡|geographic_electorate_temporal_anomaly",
+      "name": "",
+      "field": "geographic_electorate_temporal_anomaly",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "effective historical mayor 1998 snapshot"
+      ],
+      "notes": [
+        "同范围历届人数 1994年 15302；1998年 49263；2002年 15383；中间值/参考趋势 3.211。须查当届范围、人口与原始票表，不据趋势改值。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
       "taskId": "5ad32d294c49ce50415a7321",
       "year": 1998,
       "office": "mayor",
@@ -69098,6 +69146,30 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "96b9e73167c8711c5c1064c7",
+      "year": 1998,
+      "office": "mayor",
+      "electorate": "regional",
+      "level": "town",
+      "county": "彰化县",
+      "district": "线西乡",
+      "recordId": "1998|mayor|regional|town|彰化县|线西乡|geographic_electorate_temporal_anomaly",
+      "name": "",
+      "field": "geographic_electorate_temporal_anomaly",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "effective historical mayor 1998 snapshot"
+      ],
+      "notes": [
+        "同范围历届人数 1994年 10062；1998年 29521；2002年 11646；中间值/参考趋势 2.727。须查当届范围、人口与原始票表，不据趋势改值。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
       "taskId": "9f9306b3df9eebfe942fc05c",
       "year": 1998,
       "office": "mayor",
@@ -69216,6 +69288,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "a93ede103860b3cb0335a31c",
+      "year": 1998,
+      "office": "mayor",
+      "electorate": "regional",
+      "level": "town",
+      "county": "花莲县",
+      "district": "吉安乡",
+      "recordId": "1998|mayor|regional|town|花莲县|吉安乡|geographic_electorate_temporal_anomaly",
+      "name": "",
+      "field": "geographic_electorate_temporal_anomaly",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "effective historical mayor 1998 snapshot"
+      ],
+      "notes": [
+        "同范围历届人数 1994年 44163；1998年 14392；2002年 55293；中间值/参考趋势 0.291。须查当届范围、人口与原始票表，不据趋势改值。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "aef513f3e3d0955d71261843",
@@ -69530,6 +69626,30 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "cd12104c54555b9998f95060",
+      "year": 1998,
+      "office": "mayor",
+      "electorate": "regional",
+      "level": "town",
+      "county": "彰化县",
+      "district": "鹿港镇",
+      "recordId": "1998|mayor|regional|town|彰化县|鹿港镇|geographic_electorate_temporal_anomaly",
+      "name": "",
+      "field": "geographic_electorate_temporal_anomaly",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "effective historical mayor 1998 snapshot"
+      ],
+      "notes": [
+        "同范围历届人数 1994年 49748；1998年 10832；2002年 57172；中间值/参考趋势 0.203。须查当届范围、人口与原始票表，不据趋势改值。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
       "taskId": "d0b28d33cae064139f372032",
       "year": 1998,
       "office": "mayor",
@@ -69552,6 +69672,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "d5136e17398e31ff626a95e4",
+      "year": 1998,
+      "office": "mayor",
+      "electorate": "regional",
+      "level": "town",
+      "county": "彰化县",
+      "district": "花坛乡",
+      "recordId": "1998|mayor|regional|town|彰化县|花坛乡|geographic_electorate_temporal_anomaly",
+      "name": "",
+      "field": "geographic_electorate_temporal_anomaly",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "effective historical mayor 1998 snapshot"
+      ],
+      "notes": [
+        "同范围历届人数 1994年 27084；1998年 52896；2002年 32011；中间值/参考趋势 1.796。须查当届范围、人口与原始票表，不据趋势改值。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "d90d6fe7f1465cd70a726f9e",
@@ -69624,6 +69768,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "e0a32b8e0df78af6ca40b906",
+      "year": 1998,
+      "office": "mayor",
+      "electorate": "regional",
+      "level": "town",
+      "county": "花莲县",
+      "district": "寿丰乡",
+      "recordId": "1998|mayor|regional|town|花莲县|寿丰乡|geographic_possible_row_swap",
+      "name": "",
+      "field": "geographic_possible_row_swap",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "effective historical mayor 1998 snapshot"
+      ],
+      "notes": [
+        "疑似与 吉安乡 错位；必须对照当届独立候选人明细。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "e109cbf88156db5d0653a56f",

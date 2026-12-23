@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "cc769cf698e3e8a71c8150ad254e1bc43f74b7e8",
+  "revision": "4fe97d6927a3a02b64a18b446c5c62018afb3a9f",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
@@ -8,7 +8,7 @@
   },
   "counts": {
     "conflict": 51,
-    "unverified": 830,
+    "unverified": 837,
     "partial": 239,
     "missing": 948,
     "not_applicable": 6
@@ -53,7 +53,9 @@
     "council_town_returns": 134,
     "council_town_statistics": 21,
     "regional_town_printed_vote_verification": 2,
-    "minority_incumbent": 1
+    "minority_incumbent": 1,
+    "geographic_electorate_temporal_anomaly": 5,
+    "geographic_possible_row_swap": 2
   },
   "coverage": [
     {
@@ -32652,6 +32654,111 @@
     ],
     [
       1998,
+      "mayor",
+      "regional",
+      "town",
+      "彰化县",
+      "线西乡",
+      "1998|mayor|regional|town|彰化县|线西乡|geographic_electorate_temporal_anomaly",
+      "",
+      "unverified",
+      "geographic_electorate_temporal_anomaly",
+      "effective historical mayor 1998 snapshot",
+      "同范围历届人数 1994年 10062；1998年 29521；2002年 11646；中间值/参考趋势 2.727。须查当届范围、人口与原始票表，不据趋势改值。",
+      ""
+    ],
+    [
+      1998,
+      "mayor",
+      "regional",
+      "town",
+      "彰化县",
+      "花坛乡",
+      "1998|mayor|regional|town|彰化县|花坛乡|geographic_electorate_temporal_anomaly",
+      "",
+      "unverified",
+      "geographic_electorate_temporal_anomaly",
+      "effective historical mayor 1998 snapshot",
+      "同范围历届人数 1994年 27084；1998年 52896；2002年 32011；中间值/参考趋势 1.796。须查当届范围、人口与原始票表，不据趋势改值。",
+      ""
+    ],
+    [
+      1998,
+      "mayor",
+      "regional",
+      "town",
+      "彰化县",
+      "鹿港镇",
+      "1998|mayor|regional|town|彰化县|鹿港镇|geographic_electorate_temporal_anomaly",
+      "",
+      "unverified",
+      "geographic_electorate_temporal_anomaly",
+      "effective historical mayor 1998 snapshot",
+      "同范围历届人数 1994年 49748；1998年 10832；2002年 57172；中间值/参考趋势 0.203。须查当届范围、人口与原始票表，不据趋势改值。",
+      ""
+    ],
+    [
+      1998,
+      "mayor",
+      "regional",
+      "town",
+      "花莲县",
+      "吉安乡",
+      "1998|mayor|regional|town|花莲县|吉安乡|geographic_electorate_temporal_anomaly",
+      "",
+      "unverified",
+      "geographic_electorate_temporal_anomaly",
+      "effective historical mayor 1998 snapshot",
+      "同范围历届人数 1994年 44163；1998年 14392；2002年 55293；中间值/参考趋势 0.291。须查当届范围、人口与原始票表，不据趋势改值。",
+      ""
+    ],
+    [
+      1998,
+      "mayor",
+      "regional",
+      "town",
+      "花莲县",
+      "吉安乡",
+      "1998|mayor|regional|town|花莲县|吉安乡|geographic_possible_row_swap",
+      "",
+      "unverified",
+      "geographic_possible_row_swap",
+      "effective historical mayor 1998 snapshot",
+      "疑似与 寿丰乡 错位；必须对照当届独立候选人明细。",
+      ""
+    ],
+    [
+      1998,
+      "mayor",
+      "regional",
+      "town",
+      "花莲县",
+      "寿丰乡",
+      "1998|mayor|regional|town|花莲县|寿丰乡|geographic_electorate_temporal_anomaly",
+      "",
+      "unverified",
+      "geographic_electorate_temporal_anomaly",
+      "effective historical mayor 1998 snapshot",
+      "同范围历届人数 1994年 15302；1998年 49263；2002年 15383；中间值/参考趋势 3.211。须查当届范围、人口与原始票表，不据趋势改值。",
+      ""
+    ],
+    [
+      1998,
+      "mayor",
+      "regional",
+      "town",
+      "花莲县",
+      "寿丰乡",
+      "1998|mayor|regional|town|花莲县|寿丰乡|geographic_possible_row_swap",
+      "",
+      "unverified",
+      "geographic_possible_row_swap",
+      "effective historical mayor 1998 snapshot",
+      "疑似与 吉安乡 错位；必须对照当届独立候选人明细。",
+      ""
+    ],
+    [
+      1998,
       "township",
       "",
       "evidence",
@@ -33134,7 +33241,7 @@
   "geographicCorrespondence": {
     "records": 23884,
     "series": 3859,
-    "comparableTriples": 12457,
+    "comparableTriples": 12488,
     "scannedScopes": [
       {
         "office": "mayor",
@@ -39083,7 +39190,10 @@
         "records": 28
       }
     ],
-    "counts": {},
+    "counts": {
+      "geographic_electorate_temporal_anomaly": 5,
+      "geographic_possible_row_swap": 2
+    },
     "externalMatches": [
       {
         "year": 2004,

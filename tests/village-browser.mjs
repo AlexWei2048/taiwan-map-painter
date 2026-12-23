@@ -1266,3 +1266,13 @@ test('2016 Indigenous offshore returns render only explicit whole groups and sev
   await p.close();
  }
 });
+
+test('1997 and 2001 mayor partial verified village scopes color only supported complete town rosters',{timeout:90000},async t=>{
+ for(const [year,county,count] of [[1997,'金门县',30],[2001,'彰化县',201]]){
+  const p=await page(t,route('mayor',year,county),{width:390,height:844});
+  const paths=p.locator('#villageMap path[data-unit]');await paths.first().waitFor();
+  assert.equal(await p.evaluate(()=>HistoryVillages.getData().matches.size),count);
+  assert.match(await p.locator('#villageBoundaryVersion').textContent(),/2011-01/);
+  const sample=await p.evaluate(()=>{const a=HistoryVillages.getData();return a.units.find(u=>u.statistics.valid_votes>0&&a.matches.has(u.id))});await p.selectOption('#villageTownFilter',sample.townCode);const shape=p.locator('#villageMap path[data-unit="'+sample.id+'"][tabindex="0"]');await shape.waitFor();await shape.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor({timeout:6000});assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(sample.name));await p.close();
+ }
+});

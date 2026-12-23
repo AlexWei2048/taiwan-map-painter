@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "5492ebcde86dfecbeb898411b95123b6ca2f3de1",
+  "batchId": "pr169-central-1991-first-winner-runtime-pair-and-additional-71",
+  "owner": "蛋卷",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "a37b9f839b9e4b4a4934ea3a",
+      "scope": "原台中县第三区两笔正式首次当选显示；不结案完整原始候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "4fb0f5f78edb74b250226bd8",
+      "scope": "1991桃园市／桃园县候选人首次当选正式字段已核部分，非整区完整票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "e1160b5ee02561510432f311",
+      "scope": "1991新竹县候选人首次当选正式字段已核部分，非整区完整票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "9f50532e25d8c76b2897dff5",
+      "scope": "1991苗栗县候选人首次当选正式字段已核部分，非整区完整票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "98fe6f35394d4ffab982b6db",
+      "scope": "1991彰化县候选人首次当选正式字段已核部分，非整区完整票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "b5f3a95e4f4e3fdaaf56fed3",
+      "scope": "1991南投县候选人首次当选正式字段已核部分，非整区完整票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "caa975f92abce6439c17f17e",
+      "scope": "1991云林县候选人首次当选正式字段已核部分，非整区完整票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "799ac3fe3d0eefb026ca7834",
+      "scope": "1991嘉义县候选人首次当选正式字段已核部分，非整区完整票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "4aa8912e4b7cce7dc7cc4c33",
+      "scope": "1991原台南县候选人首次当选正式字段已核部分，非整区完整票表"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "CEC-38157-TAICHUNG3",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+      "locator": "物理4页/印50下半末三栏、物理5页/印51上半起首1栏，共4人；页4原印張文儀 34207，楊斌建未见整组公告。",
+      "rawPath": "raw/cec-38157.pdf",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    },
+    {
+      "id": "CEC-38157-CENTRAL-23-DISTRICTS",
+      "rawPath": "raw/cec-38157.pdf",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+      "locator": "印49末、50–51、52上部，对应PDF 3页末3栏、4–5页及6页上部。中选会1991-12-28第38157号。号次来自同场名录，公告本身无号次。",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "specializedCandidate": "runtime-candidate.json",
+  "candidates": [],
+  "remaining": [
+    "正式原始完整候选票表、分乡明细及历史边界仍未取得，勿以当选公告全部结案。",
+    "第5号公告读法楊嘉獻／正式公报登记楊嘉猷，须独立再看影像；不改候选人身份、不扩大候选至其他名录。",
+    "运行时仅限原PR的2个旧纠错记录；其他4人不随此变更。",
+    "原 #169 初次两条接入候选：張文儀 true、楊斌建 false，另包已交接，不重计",
+    "#168与#170各自范围不交叉",
+    "仅针对候选人首次当选标记，不作票数、名称、推荐、性别、完整原始票表或边界变更",
+    "林厚/林熺厚异文仍保留",
+    "楊嘉獻/楊嘉猷异文仍保留",
+    "林金泗/林金洒异文仍保留",
+    "陳啟吉/陳啓吉异文仍保留"
+  ],
+  "checks": [
+    {
+      "id": "unchanged-existing-candidate-tally",
+      "kind": "sum",
+      "parts": [
+        28611,
+        35549,
+        34207,
+        27736,
+        38472,
+        2496
+      ],
+      "total": 167071
+    },
+    {
+      "id": "central-notice-coverage",
+      "kind": "sum",
+      "parts": [
+        71,
+        1,
+        4
+      ],
+      "total": 76
+    },
+    {
+      "id": "merged-516-cohort",
+      "kind": "sum",
+      "parts": [
+        23,
+        3
+      ],
+      "total": 26
+    }
+  ],
+  "files": [
+    {
+      "path": "raw/cec-38157.pdf",
+      "role": "raw",
+      "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb"
+    },
+    {
+      "path": "initial-status-correction.csv",
+      "role": "structured",
+      "sha256": "bb4b03ec3068f1ddef55805474e933f3308d5f7609ba4ca5e2c26dfe97513be8"
+    },
+    {
+      "path": "runtime-evidence.json",
+      "role": "evidence",
+      "sha256": "e82395ffb951fa671725a2dbaec2ce6661c3663fe59671429b52d1a14d4074c2"
+    },
+    {
+      "path": "runtime-candidate.json",
+      "role": "candidate",
+      "sha256": "b0541f4f31f552287f44a3b40dd78c30cc0a050929556fedba64ecd16d90ff57"
+    },
+    {
+      "path": "runtime-receipt.json",
+      "role": "reconciliation",
+      "sha256": "9279028aa0b824e1859bce6170e6fa949492be564b96b31d92823ce935d1aa4a"
+    },
+    {
+      "path": "runtime-intake.cjs",
+      "role": "replay",
+      "sha256": "81abfdf05c7d26ddb395bbb4eb18897a16d9c60f926d421a32da8691844d1921"
+    },
+    {
+      "path": "runtime-remaining.json",
+      "role": "remaining",
+      "sha256": "28813788af78e9c81463c9565368aaf921673b222ffa55f52e1c7a5ad6a3c44f"
+    },
+    {
+      "path": "central-batch-notice-rows.json",
+      "role": "structured",
+      "sha256": "25d1c0e098d034012f5c52dc49ff9a981dde6cbea8be7e1a366ca39efc49a97f"
+    },
+    {
+      "path": "central-batch-evidence.json",
+      "role": "evidence",
+      "sha256": "c9930bc4ab9ae50c683632b555f3814519806df90b857ed4087e33ea097a4270"
+    },
+    {
+      "path": "central-batch-runtime-candidates.json",
+      "role": "candidate",
+      "sha256": "136ecaa3c2ec6f5430192058228ffa96a8e60bfcefa6fe5a46f0da38da38607d"
+    },
+    {
+      "path": "central-batch-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "2728ce2efac5f9b8d79ac5d70deaf11774877a71e53036de17e449b810872861"
+    },
+    {
+      "path": "audit-central-batch.cjs",
+      "role": "replay",
+      "sha256": "8241e093fd1da198c8cd135a5f0d4ac51fb116ee322284b4600ebecb96cb4291"
+    },
+    {
+      "path": "central-batch-remaining.json",
+      "role": "remaining",
+      "sha256": "f8a5037806098b0967586e09c90bcefec612c11cac6c27afdb932be92b66a29b"
+    }
+  ],
+  "additionalSpecializedCandidate": "central-batch-runtime-candidates.json",
+  "additionalSpecializedReplay": "audit-central-batch.cjs"
+}
