@@ -1045,12 +1045,14 @@ test('Yilan 2026 Indigenous partial original returns use only screened dated ref
   const p=await page(t,route('council',2026,'宜兰县',ballot),i?{width:412,height:915}:{width:1440,height:950});
   await p.locator('#villageResultsSection tbody tr').first().waitFor();
   assert.equal(await p.locator('#villageBallot').inputValue(),ballot);
-  const expected=i?109:123;
+  const expected=i?124:152;
   await p.waitForFunction(n=>document.querySelectorAll('#villageMap path[data-unit]').length===n,expected);
   const paths=await p.locator('#villageMap path[data-unit]').evaluateAll(xs=>xs.map(x=>x.dataset.unit));
   assert.ok(!paths.some(x=>/文化里|梅洲里|北成里/.test(x)));
   await assertEastCoastFreshColors(p,'10002',ballot);
-  assert.match(await p.locator('#villageYilan807Scope').textContent(),/并非县或选区总票/);
+  const ext=JSON.parse(await readFile('reports/research-handoffs/20261223-yilan-807-extension/proof.json','utf8')).candidate.filter(x=>x.ballot===ballot);
+  assert.equal(ext.length,i?15:29);for(const x of ext)assert.ok(paths.includes(x.id),x.id);
+  assert.match(await p.locator('#villageYilan807Scope').textContent(),/平地 152 个、山地 124 个.*并非县或选区总票/);
   assert.match(await p.locator('#villageMap').getAttribute('aria-label'),/参考地图/);
  }));
 });
