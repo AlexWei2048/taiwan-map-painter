@@ -3,8 +3,8 @@ const {test}=require('node:test'),A=require('node:assert/strict'),fs=require('no
 const r=f=>JSON.parse(fs.readFileSync(f)),v=require('../history-village-core.js');
 test('Changhua four covered ODS cells complete verified single-village rows without moving Fenyuan',()=>{
  const p=r('sources/villages/changhua-2026-indigenous-covered-cells-followup/covered-addenda.json');
- const ref=r('assets/map-villages-current-3.json'), geog=r('assets/village-geography.json');
- for(const [b,count] of [['plains',192],['mountain',265]]){
+ const ref=r('assets/village-history/2026-11-26-council-canonical/10007.json'), geog=r('assets/village-geography.json');
+ for(const [b,count] of [['plains',405],['mountain',423]]){
   const s=r('assets/village-elections/2026-council-'+b+'/10007.json');
   A.equal(s.units.length,count);
   A.equal(v.shardReferenceMatches(s,ref).size,count);

@@ -1,0 +1,15 @@
+import json,pathlib
+D=pathlib.Path('changhua-candidate');p=json.load(open('changhua-direct-geometry-proof.json'));G={x['id']:x for x in json.load(open('changhua2026-canonical/10007.json'))};proof='reports/research-handoffs/20261223-changhua-783-direct/proof.json';assert all(x['sameVersionGeometrySafe'] for x in p['groups'])
+for b in ('plains','mountain'):
+ a=json.load(open('10007-'+b+'.json'));c=[x for x in p['groups']if x['ballot']==b];old=len(a['units']);pins=a['scopedReference']['unitCodes']
+ for x in c:
+  cid='council:10007:'+str(x['district']).zfill(2);id=':'.join([a['electionDate'],cid,x['town'],x['name']]);assert id not in {u['id']for u in a['units']};f=G[x['refCode']];assert f['townId']==x['formalTownCode']
+  assert x['archiveIdentity'] and not x['archiveOtherKeys']
+  u=dict(id=id,county='彰化县',countyOfficial='彰化縣',countyCode='10007',town=f['town'],townOfficial=x['town'],townCode='source:2026-council:10007:'+x['town'],townCodeStatus='internal_source_key_not_official_code',name=f['name'],nameOfficial=x['name'],sourceCode=None,sourceCodeStatus='not_in_source_pending',districtCode=cid.rsplit(':',1)[1],contestId=cid,unitType='village',statistics=x['stats'],votes=sorted(x['votes'].items()),stationIds=[s['station']for s in x['stations']],stationEvidence=[{'id':s['station'],'sourcePR':783,'originalWorkbookSha256':'3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10','worksheet':'第'+str(x['district'])+'選舉區','workbookRows':s['rows']}for s in x['stations']],sourceRows=[r for s in x['stations']for r in s['rows']],sourceId='783-direct-20261223',sourceGrain='original_single_village_reporting_unit',verification='source_and_parent_reconciled',boundaryStatus='missing',comparability='unverified')
+  x['id']=id;x['displayName']=f['name'];x['displayTown']=f['town'];a['units'].append(u);pins[id]=[f['id'],f['name']]
+ a['acceptance']['directExtensionUnits']=len(c);a['acceptance']['directExtensionEvidence']=proof
+ a['provenance'].append({'id':'783-direct-20261223','file':proof,'url':'https://vote.cec.gov.tw/home/assets/all.zip','sha256':'3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10','locator':'第9、10選舉區原印村里、逐所原件與官方設所ODS獨立票種所屬村里；僅同票種直接單村','delivery':'official_source_reconciliation','access':'record'})
+ json.dump(a,open(D/('assets/village-elections/2026-council-'+b+'/10007.json'),'w'),ensure_ascii=False,separators=(',',':'))
+ print(b,old,len(a['units']),len(pins))
+p['sourceWorkbook']={'archiveUrl':'https://vote.cec.gov.tw/home/assets/all.zip','archiveSha256':'29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d','workbookSha256':'3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10','noticeOdsURL':'https://web.cec.gov.tw/api/file/91dd5ae1-e7c1-4d12-9745-8e8682b110fe.ods','noticeOdsSHA256':'4e567864a79e25b04e7861a673e72dc106d3d33bb845298651a7536271f8a8f7'}
+old=json.load(open('changhua-direct-screen.json'));p['held']=old['held'];p['formalRawControl']=old['formalRawControl'];json.dump(p,open(D/proof,'w'),ensure_ascii=False,indent=1)

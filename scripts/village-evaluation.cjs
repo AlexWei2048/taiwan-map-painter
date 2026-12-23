@@ -588,9 +588,10 @@ function publish(read,save,report,tasks,recorded,summary){
    else if(r.countyCode==='10017'&&['plains','mountain'].includes(r.ballot)){
     const spec=require('./council-reporting-keelung-762-intake-audit.cjs');
     if(r.file!==spec.dataFile(r.ballot))throw Error('基隆原住民议员分片不符');
-    r.reportingArchiveRowsIncludedInFormal=0;
-    r.reportingArchiveOnlyRows=g.rows;
-    r.reportingArchiveStatisticsAlreadyPublished=0;
+    const overlap=spec.archiveOverlap(read,read(r.file),g.file);
+    r.reportingArchiveRowsIncludedInFormal=overlap.linked;
+    r.reportingArchiveOnlyRows=overlap.archiveOnly;
+    r.reportingArchiveStatisticsAlreadyPublished=overlap.statisticsAlreadyPublished;
    }
    else if(r.countyCode==='10009'&&['plains','mountain'].includes(r.ballot)){
     const spec=require('./council-reporting-yunlin-873-village-intake.cjs');
@@ -602,6 +603,12 @@ function publish(read,save,report,tasks,recorded,summary){
     r.state='partial';r.status.votes=r.status.statistics='partial_verified';
     tasks.push({id:'village:'+r.id+':remaining-print-scope',year:r.year,office:r.office,ballot:r.ballot,county:r.county,state:'pending',
       fields:['remaining_village_returns','remaining_village_statistics','combined_units','ballot_specific_station_mapping'],dataFile:r.file});
+   }
+   else if(isExtension&&r.countyCode==='10005'&&read(r.file).acceptance?.directExtensionUnits){
+    const shard=read(r.file),source=read(g.file).units,proof=read('reports/research-handoffs/20261223-miaoli-833-zero/proof.json').groups.filter(q=>q.ballot===r.ballot);
+    if(proof.length!==g.rows||shard.acceptance.directExtensionUnits!==g.rows)throw Error('苗栗真零正式原印链数量不符 '+r.id);
+    const ids=new Set();for(const a of source){const q=proof.find(x=>x.archiveExactKeys.includes(a.reportingKey)),v=q&&shard.units.find(x=>x.id===q.id);if(!q||!v||ids.has(v.id)||v.sourceId!=='833-direct-zero-20261223'||v.nameOfficial!==a.originalMembers[0]||a.originalMembers.length!==1||v.townOfficial!==a.townOfficial||JSON.stringify(v.statistics)!==JSON.stringify(q.stats)||Object.keys(v.statistics).some(k=>v.statistics[k]!==a.statisticsAfter[k])||v.stationIds.length!==a.stationEvidence.length||!v.stationIds.every(st=>a.stationEvidence.some(e=>e.station===st)))throw Error('苗栗真零原印链不符 '+r.id);ids.add(v.id);}
+    r.reportingArchiveRowsIncludedInFormal=ids.size;r.reportingArchiveOnlyRows=0;r.reportingArchiveStatisticsAlreadyPublished=ids.size*4;
    }
    else if(!(isExtension&&r.countyCode==='10005')&&!(isMulti&&r.countyCode==='10008')&&!(Object.hasOwn(glyph.groups,k)&&r.countyCode==='66000'))throw Error('复核原印统计与正式村里分片重叠 '+r.id);
    for(const t of tasks.filter(t=>t.dataFile===r.file))t.supplementalReportingUnitsFile=g.file;

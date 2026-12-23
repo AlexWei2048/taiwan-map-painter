@@ -531,7 +531,7 @@ test('Village 2026 general returns use distinct contests and never substitute re
  assert.equal(await p.locator('#villageDistrictFilter option').count(),7);
  await p.selectOption('#villageDistrictFilter','01');
  assert.ok(await p.locator('#villageMap path[data-unit]').count()<277);
- for(const [value,singles,merged,partial] of [['plains',184,21,7],['mountain',168,18,25]]){
+ for(const [value,singles,merged,partial] of [['plains',225,21,7],['mountain',214,18,25]]){
   await p.selectOption('#villageBallot',value);
   await p.waitForFunction(b=>window.HistoryVillages.getData()?.d.ballot===b,value);
   assert.deepEqual(await p.evaluate(()=>{
@@ -539,6 +539,10 @@ test('Village 2026 general returns use distinct contests and never substitute re
    return [...['village','combined','unresolved'].map(k=>units.filter(u=>u.unitType===k).length),
     units.some(u=>u.unitType==='unresolved'&&features.has(u.id))];
   }),[singles,merged,partial,false]);
+  assert.deepEqual(await p.evaluate(()=>{
+   const d=HistoryVillages.getData(),added=d.units.filter(u=>u.sourceId==='833-direct-zero-20261223');
+   return [added.length,added.filter(u=>d.features.has(u.id)).length,added.every(u=>Object.values(u.statistics).every(v=>v===0)&&u.votes.every(v=>v[1]===0))];
+  }),value==='plains'?[41,41,true]:[46,46,true]);
  }
  // Pingtung now has independently verified, partial returns for both ballots.
  const pt=await page(t,route('council',2026,'屏东县'));
@@ -885,11 +889,11 @@ test('Chiayi County 2026 mountain map is explicitly limited to 31 verified singl
 
 test('Keelung mountain and plains show only the validated partial village maps',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'基隆市','plains'));
- for(const [ballot,count,valid] of [['plains',22,974],['mountain',6,24]]){
+ for(const [ballot,count,valid] of [['plains',73,1567],['mountain',59,93]]){
    if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
    await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
    const note=p.locator('#villageKeelung762Scope');await note.waitFor();
-   assert.match(await note.innerText(),/平地22里和山地6里.*不代表全市或选区总票.*2026-11-26.*非投票日法定边界/);
+   assert.match(await note.innerText(),/平地73里和山地59里.*不代表全市或选区总票.*2026-11-26.*非投票日法定边界/);
    assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]}),[count,count,valid]);
    await p.locator('#villageMap path[data-unit]').first().waitFor();
  }
@@ -897,11 +901,11 @@ test('Keelung mountain and plains show only the validated partial village maps',
 
 test('Changhua verified plains and mountain villages appear on the reference map and in results',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'彰化县','plains'));
- for(const [ballot,count,valid] of [['plains',192,695],['mountain',265,1120]]){
+ for(const [ballot,count,valid] of [['plains',405,982],['mountain',423,1219]]){
    if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
    await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
    const note=p.locator('#villageChanghua783Scope');await note.waitFor();
-   assert.match(await note.innerText(),/平地192里和山地265里.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界/);
+   assert.match(await note.innerText(),/平地405里和山地423里.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界/);
    assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.units.reduce((a,u)=>a+u.statistics.valid_votes,0)]}),[count,count,valid]);
    const town=await p.evaluate(()=>HistoryVillages.getData().units[0].townCode);
    await p.selectOption('#villageTownFilter',town);

@@ -19,7 +19,7 @@ function rows(r,b){
 }
 const pairs=o=>Object.entries(o).sort(([a],[b])=>a.localeCompare(b));
 const key=(t,n)=>t+'|'+n;
-function audit(read,s,h) {
+function auditPrior(read,s,h) {
  const b=s.ballot,[d,n,num,valid,,,]=spec[b],cid='council:10007:'+d;
  A.equal(s.supplementalEvidence,supplement);
  const source=rows(read,b),stationFile=read('assets/village-precincts/2026-council-'+b+'.json');
@@ -52,6 +52,31 @@ function audit(read,s,h) {
  A.equal(s.units.reduce((n,r)=>n+r.statistics.valid_votes,0),valid);
  return {checks:K.length+num,issues:[]};
 }
+
+const directProof='reports/research-handoffs/20261223-changhua-783-direct/proof.json';
+function audit(read,s,h){
+ if(!s.acceptance?.directExtensionUnits)return auditPrior(read,s,h);
+ const b=s.ballot, rows=read(directProof).groups.filter(x=>x.ballot===b), direct=s.units.filter(u=>u.sourceId==='783-direct-20261223'),old=s.units.filter(u=>u.sourceId!=='783-direct-20261223'), prior=auditPrior(read,{...s,units:old,acceptance:{researchPR:s.acceptance.researchPR,sourceCommit:s.acceptance.sourceCommit,sourceEvidence:s.acceptance.sourceEvidence}},h);
+ A.deepEqual([direct.length,rows.length,s.acceptance.directExtensionUnits],Array(3).fill(b==='plains'?213:158));
+ const cid='council:10007:'+spec[b][0],raw=read('assets/village-precincts/2026-council-'+b+'.json').stations.filter(x=>x.contestId===cid&&x.countyCode==='10007'),by=new Map(raw.map(z=>[z.station,z])),archive=read(oldFile(b)).units,used=new Set(old.flatMap(u=>u.stationIds)),seen=new Set(old.map(u=>u.id)),p=read(directProof);
+ A.equal(p.sourceWorkbook.workbookSha256,'3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10');A.equal(p.sourceWorkbook.noticeOdsSHA256,'4e567864a79e25b04e7861a673e72dc106d3d33bb845298651a7536271f8a8f7');
+ let checks=prior.checks;
+ for(const q of rows){
+  const u=direct.find(z=>z.id===q.id);A.ok(u&&!seen.has(u.id));seen.add(u.id);
+  A.deepEqual([u.countyCode,u.contestId,u.townOfficial,u.nameOfficial,u.unitType,u.sourceCode],['10007',cid,q.town,q.name,'village',null]);A.equal(q.sameVersionGeometrySafe,true);A.deepEqual(s.scopedReference.unitCodes[u.id],[q.refCode,q.displayName]);A.deepEqual(u.statistics,q.stats);A.deepEqual(Object.fromEntries(u.votes),q.votes);
+  A.deepEqual(u.stationIds,q.stations.map(z=>z.station));A.deepEqual(q.archiveIdentity.members,[q.name]);A.deepEqual(q.archiveIdentity.stations,[...u.stationIds].sort());
+  const a=archive.filter(z=>z.contestId===cid&&z.townOfficial===q.town&&JSON.stringify(z.originalMembers)===JSON.stringify([q.name])&&JSON.stringify(z.stationEvidence.map(x=>x.station).sort())===JSON.stringify(q.archiveIdentity.stations));
+  A.equal(a.length,1);A.deepEqual(a[0].statisticsAfter,q.stats);A.deepEqual(a[0].candidateVotesControlOnly,q.votes);
+  for(const t of q.stations){const z=by.get(t.station);A.ok(z&&!used.has(t.station));used.add(t.station);
+   A.deepEqual([z.townOfficial,z.statistics,Object.fromEntries(z.votes.map(v=>[v[0],v[2]])),[z.sourceRow,...z.continuationRows]],[q.town,t.statistics,t.votes,t.rows]);A.deepEqual(t.members,[q.name]);
+   if(t.statistics.registered_voters>0){const e=q.scopeEvidence[t.station];A.ok(e?.length&&e.every(s=>s.name===q.name&&s.ballotNote.includes(b==='plains'?'平地原住民':'山地原住民')));}
+   checks+=K.length+u.votes.length;
+  }
+  for(const k of K)A.equal(q.stations.reduce((n,x)=>n+x.statistics[k],0),u.statistics[k]);for(const [id,v] of u.votes)A.equal(q.stations.reduce((n,x)=>n+x.votes[id],0),v);checks+=K.length+u.votes.length;
+ }
+ return {checks,issues:[]};
+}
+
 function archiveOverlap(read,s,printedPath){
  const b=s.ballot;
  A.equal(printedPath,oldFile(b));
@@ -71,3 +96,4 @@ function archiveOverlap(read,s,printedPath){
  return {linked:linked.size,archiveOnly:printed.length-linked.size,statisticsAlreadyPublished:linked.size*4};
 }
 module.exports={audit,archiveOverlap,dataFile};
+
