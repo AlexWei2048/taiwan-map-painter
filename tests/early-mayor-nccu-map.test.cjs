@@ -1,6 +1,6 @@
 const test=require('node:test'),a=require('node:assert/strict'),C=require('../history-village-core.js'),M=require('../assets/village-elections/manifest.json'),G=require('../assets/village-geography.json');
 test('Early county mayor historical reference maps only use dated full-town roster matches',()=>{
- for(const [y,expected] of [[1997,1543],[2001,2092]]){
+ for(const [y,expected] of [[1997,1543+154+202],[2001,2092+154+310]]){
   let actual=0;
   for(const e of M.datasets.find(x=>x.id===y+'-mayor-regional').counties){
    const s=require('../'+e.file),p=C.shardGeometrySelection(G,s),n=Object.keys(s.historicalReferenceScope?.unitCodes||{}).length,c=Object.keys(s.historicalReferenceScope?.combinedCodes||{}).length;
