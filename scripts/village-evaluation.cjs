@@ -100,7 +100,7 @@ function catalog(matrix,by,recorded){
    const preMerge2008={'10019':'原台中市','10006':'原台中县','10021':'原台南市','10011':'原台南县','64000':'原高雄市','10012':'原高雄县'};
    // Match pre-merger data to historical matrix geography; this does not change the election-day record.
    const matrixCounty=r=>r.year<2010&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
-   const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&year===1994&&r.year===1993&&r.date==='1993-11-27'&&r.countyCode==='09007'&&r.county==='连江县'||office==='mayor'&&[1998,2002].includes(year)&&r.year===year-1||['mayor','council'].includes(office)&&year===2006&&r.year===2005&&r.date==='2005-12-03'||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
+   const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&year===1994&&r.year===1993&&r.date==='1993-11-27'&&r.ballot==='regional'||office==='mayor'&&[1998,2002].includes(year)&&r.year===year-1||['mayor','council'].includes(office)&&year===2006&&r.year===2005&&r.date==='2005-12-03'||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
    if(matches.length){
     for(const m of matches){regular.push(m.year===year?m:{...m,cycle:year});seen.add(m.id)}
     continue;
@@ -260,6 +260,13 @@ function publish(read,save,report,tasks,recorded,summary){
  }
  for(const r of recorded.filter(r=>[1994,1998,2002,2006].includes(r.year)&&r.office==='mayor')){
   const s=read(r.file);if(s.coverageScope!=='early_city_mayor_official_checked_towns'&&!(s.year===2006&&s.countyCode==='64000'&&s.coverageScope==='kaohsiung2006_initial_printed_village_return'&&s.coverage.status==='partial'&&s.coverage.heldOriginalUnits===2&&reconcile(s).issues.length===0))throw Error('早期直辖市长范围口径错误');
+  if(s.coverage.status==='partial'){
+   r.state='partial';r.status.votes=r.status.statistics='partial_verified';
+   for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
+  }
+ }
+ for(const r of recorded.filter(r=>r.year===1993&&r.office==='mayor'&&r.countyCode!=='09007')){
+  const s=read(r.file);if(s.coverageScope!=='mayor1993_nccu_direct_checked_towns'||reconcile(s).issues.length)throw Error('1993县市长原表范围校验失败');
   if(s.coverage.status==='partial'){
    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
    for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});

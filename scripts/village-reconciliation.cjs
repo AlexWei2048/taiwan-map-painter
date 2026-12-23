@@ -430,6 +430,36 @@ function reconcile(s){
   }
   return {checks,issues};
  }
+ if(s?.coverageScope==='mayor1993_nccu_direct_checked_towns'){
+  const proof=read('reports/research-handoffs/20261223-1993-mayor-sixteen-county/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!=='d81a4ed345aac57364a7f9d086caa2a4d12d79beed6e90a67f9f767e57adfe97')throw Error('1993 mayor exact proof digest mismatch');return JSON.parse(b)})[s.countyCode];
+  const ds=read('assets/history-local-1993.json',p=>JSON.parse(fs.readFileSync(p))),keys=['registered_voters','ballots_cast','valid_votes','invalid_votes'],same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+  const fail=(scope,field)=>({checks:0,issues:[{scope,field,state:'conflict'}]});
+  if(!proof||s.year!==1993||s.electionDate!=='1993-11-27'||s.office!=='mayor'||s.ballot!=='regional'||s.nature!=='regular'||s.mapRenderable!==false||!same(s.coverage,proof.coverage)||Object.keys(proof.units).length!==s.units.length||!same(s.provenance.map(x=>[x.id,x.url,x.sha256]),proof.sourcePins))return fail(s.county,'mayor1993_scope');
+  const con=ds.contests.find(x=>x.election_id==='1993-mayor'&&x.county_name===s.county),roster=ds.candidacies.filter(x=>x.contest_id===con?.contest_id);
+  if(!con||roster.length!==s.candidates.length||!s.candidates.every(c=>{const x=roster.find(z=>z.candidacy_id===c.id);return x&&String(c.number)===String(x.ballot_number)&&c.nameOfficial===x.candidate_name_official&&c.party===x.party_name&&c.officialElected===x.elected_official;}))return fail(s.county,'mayor1993_roster');
+  let checks=0;const m=s.historicalReferenceScope?.unitCodes||{},ids=new Map(s.candidates.map(c=>[c.id,String(c.number)])),norm=t=>t.trim().replace('台東市','臺東市').replace('台西鄉','臺西鄉').replace('霧台鄉','霧臺鄉'),sourceNames=new Set;
+  let bracket=[];
+  if(Object.keys(m).length)bracket=['1992-legislative-regional','1994-governor-regional'].map(y=>read('assets/village-elections/'+y+'/'+s.countyCode+'.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==proof.mapPins[y])throw Error('1993 bracketed source digest');return JSON.parse(b)}));
+  for(const u of s.units){const x=proof.units[u.id],st=keys.map(k=>u.statistics[k]),a=[u.townOfficial,u.nameOfficial,u.townCode,u.formalParentTown,st,u.votes,u.invalidVotesBasis,u.invalidVotesOriginal??null,m[u.id]??null,u.nccuOriginalFullName??null,u.taiwanVotesOriginalFullName??null,u.sourceNameAdjudication??null];
+   if(!x||!same(a,x)||u.sourceCode!==null||u.unitType!=='village'||u.contestId!==con.contest_id||u.votes.reduce((n,v)=>n+v[1],0)!==st[2]||st[2]+st[3]!==st[1]||st[1]>st[0]||sourceNames.has(u.townOfficial+'|'+u.nameOfficial))return fail(u.id,'mayor1993_unit');
+   sourceNames.add(u.townOfficial+'|'+u.nameOfficial);
+   if(u.invalidVotesBasis!=='printed'&&(u.invalidVotesBasis!=='derived_from_printed_cast_minus_valid'||u.invalidVotesOriginal!=='--'||st[3]!==0||st[1]!==st[2]))return fail(u.id,'mayor1993_blank_invalid');
+   if(m[u.id]){
+    const own=s.units.filter(x=>x.townOfficial===u.townOfficial).map(x=>x.nameOfficial).sort();
+    for(const b of bracket){const prior=b.units.filter(x=>x.unitType==='village'&&norm(x.townOfficial)===u.townOfficial),v=prior.filter(x=>x.nameOfficial.trim()===u.nameOfficial);if(!same(prior.map(x=>x.nameOfficial.trim()).sort(),own)||v.length!==1||b.historicalReferenceScope.unitCodes[v[0].id]!==m[u.id]||u.historicalHouseholdVillageCode!==m[u.id])return fail(u.id,'mayor1993_bracketed_reference');}
+   }
+   checks+=u.votes.length+4;
+  }
+  const issues=[];
+  for(const [t,p] of Object.entries(proof.townProof)){const f=ds.townProfiles.find(r=>r.office==='mayor'&&r.county===s.county&&r.town===p.formalParentTown),v=Object.fromEntries(ds.rows.filter(r=>r.type==='mayor'&&r.county===s.county&&r.town===p.formalParentTown&&r.level==='town').map(r=>[String(r.number),r.votes]));const rows=s.units.filter(u=>u.townOfficial===t);
+   if(rows.length!==p.units||!f||!same(keys.map(k=>f[k]),p.stats)||!same(v,p.votes))return fail(t,'mayor1993_parent_source');
+   const z=compare(rows,ids,f,v);checks+=z.checks;issues.push(...z.issues.map(x=>({...x,scope:t})));
+  }
+  const missing=ds.townProfiles.filter(r=>r.office==='mayor'&&r.county===s.county&&!Object.values(proof.townProof).some(p=>p.formalParentTown===r.town)).map(r=>r.town).sort();
+  if(!same(missing,[...s.coverage.remainingTowns].sort())||(!missing.length)!==(s.coverage.status==='complete'))return fail(s.county,'mayor1993_remaining_towns');
+  if(!missing.length){const z=compare(s.units,ids,con,Object.fromEntries(roster.map(x=>[String(x.ballot_number),x.votes])));checks+=z.checks;issues.push(...z.issues.map(x=>({...x,scope:s.county})));}
+  return {checks,issues};
+ }
  if(s?.coverageScope==='matsu1993_mayor_official_combined_scope'){
   const fail=(scope,field)=>({checks:0,issues:[{scope,field,state:'conflict'}]});
   const raw=read('assets/historical-election-returns/1993-lienchiang-mayor.json',p=>JSON.parse(fs.readFileSync(p))),p=read('reports/research-handoffs/20261223-lienchiang1993-mayor-group-intake.json',p=>JSON.parse(fs.readFileSync(p))),ds=read('assets/history-local-1993.json',p=>JSON.parse(fs.readFileSync(p)));

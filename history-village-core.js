@@ -2235,7 +2235,25 @@ function president2004InitialMatches(s,features){
  return out;
 }
 
+const mayor1993BracketedPins=Object.freeze({"hash":"dab24a64734958a9c9bf0b1618af2b4d4f57a400f25595588e1b86155b7c2c34","counties":{"10017":{"county":"基隆市","units":144,"maps":29,"file":"assets/village-history/2011-01-01/10017-2008-reference.json","hash":"cf27b5eae48c242ab924c4d0c7198e349e70780c526935b77dbc454b4c801eec"},"10016":{"county":"澎湖县","units":97,"maps":41,"file":"assets/village-history/2011-01-01/10016-2008-reference.json","hash":"58755c157ca9192c3ee83743ce10ddc7f3e0a0098a5890fd63c7adf0514ebf15"},"10004":{"county":"新竹县","units":175,"maps":80,"file":"assets/village-history/2011-01-01/10004-2008-reference.json","hash":"70e7b44e285f811e030eb388d9068d14dd9e6ad5466304c039b1dd029682e9ae"},"10002":{"county":"宜兰县","units":235,"maps":174,"file":"assets/village-history/2011-01-01/10002-2008-reference.json","hash":"2d879ad73b68745d0598abbe128d791334f1d7d390d5ee62bbf21aa0c2c83224"},"10015":{"county":"花莲县","units":171,"maps":115,"file":"assets/village-history/2011-01-01/10015-2008-reference.json","hash":"787d853ebf73f9932b911751d2b67ecd0a7408213cb93e831c44bf625d1a48d5"},"10014":{"county":"台东县","units":147,"maps":72,"file":"assets/village-history/2011-01-01/10014-2008-reference.json","hash":"f865b6db56a7b1c2f57d45fb378a30d02abc5373781ade9ebbff1d99205def54"},"10008":{"county":"南投县","units":258,"maps":122,"file":"assets/village-history/2011-01-01/10008-2008-reference.json","hash":"3a734b72d8f24e78720c71a22adabb8bc62ec0ccdaa7a2ed4f95500886a1b763"},"10006":{"county":"台中县","units":372,"maps":167,"file":"assets/village-history/2011-01-01/10006-2008-reference.json","hash":"f433e5f3f97dd81cb4d5620058c083060666a1a1d37c1277bd6afdca42535e77"},"10009":{"county":"云林县","units":383,"maps":170,"file":"assets/village-history/2011-01-01/10009-2008-reference.json","hash":"b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b"},"10010":{"county":"嘉义县","units":354,"maps":211,"file":"assets/village-history/2011-01-01/10010-2008-reference.json","hash":"0e198f1805efc5862492c0d01d72418d095a2d31541cfbe85135480cc6431bd9"},"10013":{"county":"屏东县","units":457,"maps":246,"file":"assets/village-history/2011-01-01/10013-2008-reference.json","hash":"954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d"}}});
+function mayor1993Checked(s){
+ const p=mayor1993BracketedPins.counties[s?.countyCode],a=s?.historicalReferenceScope,m=a?.unitCodes;
+ return !!(p&&s.year===1993&&s.electionDate==='1993-11-27'&&s.office==='mayor'&&s.ballot==='regional'&&s.nature==='regular'&&s.county===p.county&&s.coverageScope==='mayor1993_nccu_direct_checked_towns'&&s.mapRenderable===false&&s.units.length===p.units&&a?.version==='atlas-segis-201101-1993-mayor-bracketed-rosters'&&a.date==='2011-01-01'&&m&&Object.keys(m).length===p.maps&&new Set(Object.values(m)).size===p.maps&&s.units.every(u=>u.sourceCode===null&&u.unitType==='village'&&(!Object.hasOwn(m,u.id)||u.historicalHouseholdVillageCode===m[u.id]&&m[u.id].startsWith(u.townCode))));
+}
+function mayor1993Plan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};if(!mayor1993Checked(s))return pending;
+ const p=mayor1993BracketedPins.counties[s.countyCode],a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ if(!v||v.sha256!==mayor1993BracketedPins.hash||v.countyFiles?.[s.countyCode]!==p.file||v.renderSHA256ByCounty?.[s.countyCode]!==p.hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[p.file],source:v.source,sha256:p.hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function mayor1993Matches(s,features){
+ const out=new Map();if(!mayor1993Checked(s))return out;
+ const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(x&&x.id===u.historicalHouseholdVillageCode&&x.county===s.county&&x.townId===u.townCode&&x.townOfficial===u.townOfficial&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);}
+ return out;
+}
 function shardGeometrySelectionBase(registry,s){
+ if(s?.coverageScope==='mayor1993_nccu_direct_checked_towns')return mayor1993Plan(registry,s);
  if(chiayi2016Districts(s))return chiayi2016Plan(registry);
  if(s?.coverageScope==='president2004_initial_three_source_towns')return president2004InitialPlan(registry,s);
  if(s?.coverageScope==='taipei2001_indigenous_official_scope')return taipei2001IndPlan(registry,s);
@@ -2344,6 +2362,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){if(s?.chiayi2004HistoricalReferenceSupplement)return chiayi2004Matches(s,features);if(taipeiPre2002Target(s))return taipeiPre2002Matches(s,features);return taipeiPre2010SupplementMatches(s,features,penghuHistoricalSupplementMatches(s,features,shardReferenceMatchesBase(s,features)));}
 function shardReferenceMatchesBase(s,features){
+ if(s?.coverageScope==='mayor1993_nccu_direct_checked_towns')return mayor1993Matches(s,features);
  if(chiayi2016Districts(s))return new Map();
  if(s?.coverageScope==='president2004_initial_three_source_towns')return president2004InitialMatches(s,features);
  if(s?.coverageScope==='taipei2001_indigenous_official_scope')return taipei2001IndMatches(s,features);
