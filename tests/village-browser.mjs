@@ -927,6 +927,22 @@ test('Taichung verified indigenous whole groups render without allocating vote t
  }
 });
 
+test('Hsinchu City verified indigenous whole groups render without allocating vote totals',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'新竹市','plains'));
+ for(const [ballot,count,singles,whole,town] of [['plains',116,112,4,'东区'],['mountain',118,114,4,'北区']]){
+  if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
+  await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
+  const note=p.locator('#villageHsinchuCity761Scope');await note.waitFor();
+  assert.match(await note.innerText(),/平地112个单村里及4组合报，山地114个单村里及4组合报.*2026-11-26.*非投票日法定边界/);
+  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size]}),[count,singles,whole]);
+  const townKey=await p.evaluate(n=>HistoryVillages.getData().units.find(u=>u.town===n&&u.unitType==='combined').townCode,town);
+  await p.selectOption('#villageTownFilter',townKey);
+  const group=p.locator('#villageMap path[data-combined-members]').first();await group.waitFor();await group.focus();await p.keyboard.press('Enter');
+  await p.locator('#historyResultDialog').waitFor();assert.match(await p.locator('#historyResultDialog').innerText(),/整组显示|合并统计/);
+  await p.locator('#closeHistoryResult').click();
+ }
+});
+
 test('Changhua verified plains and mountain villages appear on the reference map and in results',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'彰化县','plains'));
  for(const [ballot,count,valid,singles,whole] of [['plains',434,1055,408,26],['mountain',450,1290,425,25]]){
