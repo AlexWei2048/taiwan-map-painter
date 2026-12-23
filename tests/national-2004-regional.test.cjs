@@ -16,5 +16,19 @@ test('2004 original regional village data and historically identified references
   stats+=s.units.length*4;groups+=s.units.filter(u=>u.unitType==='combined').length;unresolved+=s.units.filter(u=>u.unitType==='unresolved').length;
   if(e.code==='10002'){a.equal(s.units.length,93);a.equal(s.coverage.excludedOriginalUnits,144);a.equal(s.coverage.excludedConflictUnits,96);a.equal(s.coverage.remainingTowns.length,7);a.equal(new Set(s.units.map(u=>u.town)).size,5);a.ok(s.coverage.remainingTowns.every(t=>!s.units.some(u=>u.townOfficial===t)));}
  }
- a.deepEqual([stats,maps,groups,unresolved,codes],[30520,4504,23,8,4504]);
+ a.deepEqual([stats,maps,groups,unresolved,codes],[30520,5254,23,8,5254]);
+});
+test('2004 regional 30 original raw town rosters stable in 13 editions; 715 new reference associations in 12 counties',()=>{
+ const R=require('../reports/research-handoffs/20261222-2004-legislative-regional/20261224-raw-roster-proof.json');
+ a.equal(R.noElectionDayBoundaryCertified,true);a.equal(R.sourcePins.length,13);a.equal(Object.keys(R.towns).length,30);a.equal(Object.keys(R.counties).length,12);
+ let n=0;
+ for(const q of Object.values(R.towns)){a.equal(q.snapshotHashes.length,13);a.equal(new Set(q.snapshotHashes.map(x=>x[1])).size,1);a.ok(q.undecodable.length>0);}
+ for(const [c,q] of Object.entries(R.counties)){
+  const s=read('assets/village-elections/2004-legislative-regional/'+c+'.json'),p=C.shardGeometrySelection(G,s),map=originalReferenceMatches(C,s,p.files.flatMap(read));
+  a.equal(p.exactElectionDayBoundary,false);a.equal(map.size,q.newMapCount);a.equal(q.newMapCount-q.baselineMapCount,Object.keys(q.added).length);
+  for(const [id,code] of Object.entries(q.added)){
+   const u=s.units.find(x=>x.id===id),g=map.get(id),t=R.towns[u.townCode],r=t.rows[code];a.equal(u.unitType,'village');a.equal(r.name,u.nameOfficial);a.equal(g.nameOfficial,u.nameOfficial);a.equal(g.id,code);a.ok(!t.undecodable.includes(code));a.ok(!r.name.includes('�'));n++;
+  }
+ }
+ a.equal(n,715);
 });
