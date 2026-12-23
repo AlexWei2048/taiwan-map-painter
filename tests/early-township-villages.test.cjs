@@ -1,6 +1,6 @@
 const test=require('node:test'),a=require('node:assert/strict'),C=require('../history-village-core.js'),{reconcile}=require('../scripts/village-reconciliation.cjs'),M=require('../assets/village-elections/manifest.json'),G=require('../assets/village-geography.json');
 test('2002 and 2005 township chief village returns preserve original scope and only verified historical reference colors',()=>{
- for(const [year,n,v,m,held] of [[2002,5577,16396,2769,403],[2005,5991,15484,2934,75]]){
+ for(const [year,n,v,m,held] of [[2002,5577,16396,2769,403],[2005,5991,15484,2949,75]]){
   const d=M.datasets.find(x=>x.id===year+'-township-regional');a.ok(d);a.equal(d.counties.length,18);a.equal(d.unitCount,n);a.equal(d.candidateVoteCells,v);
   let count=0,h=0,derived=0;for(const e of d.counties){const s=require('../'+e.file);a.deepEqual(C.validate(s),[],e.file);a.deepEqual(reconcile(s).issues,[],e.file);const p=C.shardGeometrySelection(G,s),codes=s.historicalReferenceScope.unitCodes;
    const g=p.files.flatMap(x=>require('../'+x)),r=C.shardReferenceMatches(s,g);a.equal(r.size,Object.keys(codes).length,e.file);count+=r.size;h+=s.coverage.excludedOriginalUnits;
@@ -9,4 +9,11 @@ test('2002 and 2005 township chief village returns preserve original scope and o
    if(s.units.length){const bad=structuredClone(s);bad.units[0].votes[0][1]++;a.ok(reconcile(bad).issues.length>0);}
   }a.equal(count,m);a.equal(h,held);a.equal(derived,year===2002?31:0);
  }
+});
+
+test('2005 Jinshan official two-ballot full roster links all 15 whole village references with no vote changes',()=>{
+ const proof=require('../reports/research-handoffs/20261223-2005-jinshan-same-day-town-map.json'),t=require('../assets/village-elections/2005-township-regional/10001.json'),m=require('../assets/village-elections/2005-mayor-regional/10001.json'),p=C.shardGeometrySelection(G,t),g=p.files.flatMap(x=>require('../'+x)),matches=C.shardReferenceMatches(t,g);
+ a.equal(proof.exactElectionDayBoundary,false);a.equal(proof.rows.length,15);a.equal(t.units.filter(u=>u.townCode===proof.townCode).length,15);a.equal(m.units.filter(u=>u.townCode===proof.townCode).length,15);a.equal(matches.size,266);
+ for(const row of proof.rows){const u=t.units.find(x=>x.id===row.townshipId),v=m.units.find(x=>x.id===row.mayorId);a.equal(u.nameOfficial,row.nameOfficial);a.equal(v.nameOfficial,row.nameOfficial);a.equal(u.originalReportingCode,v.originalReportingCode);a.deepEqual(u.votes,row.townshipVotes);a.deepEqual(v.votes,row.mayorVotes);a.deepEqual(u.statistics,row.townshipStatistics);a.deepEqual(v.statistics,row.mayorStatistics);a.equal(m.historicalReferenceScope.unitCodes[v.id],row.referenceId);a.equal(matches.get(u.id).id,row.referenceId);a.equal(u.boundaryStatus,'missing');a.equal(C.result(u,t.candidates).status,'record');}
+ a.deepEqual(reconcile(t).issues,[]);
 });

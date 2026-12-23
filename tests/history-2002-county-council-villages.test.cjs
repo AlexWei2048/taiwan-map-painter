@@ -13,11 +13,21 @@ test('2002 election-day three council ballots preserve actual official source sc
    assert.equal(u.sourceCode,null);
   }parents+=q.checks;
  }
- assert.deepEqual([keys.size,units,cells,known,missing,partial,maps,regional],[649,12009,97921,36969,11067,3027,4316,4866]);assert.ok(parents>0);assert.equal(source.bad.length,139);
+ assert.deepEqual([keys.size,units,cells,known,missing,partial,maps,regional],[649,12009,97921,36969,11067,3027,5170,4866]);assert.ok(parents>0);assert.equal(source.bad.length,139);
 });
 test('Historical 2002 scope gate rejects altered dates, unknown source keys or candidate votes',()=>{
  const d=m.datasets.find(x=>x.id==='2002-council-regional'),s=require('../'+d.counties.find(x=>x.code==='10002').file);
  assert.equal(C.shardGeometrySelection(g,{...s,electionDate:'2002-12-07'}).status,'boundary_pending');
  const u=structuredClone(s);u.units[0].originalReportingKey='bad';assert.ok(R.reconcile(u).issues.some(x=>x.state==='conflict'));
  const v=structuredClone(s);v.units[0].votes[0][1]+=1;assert.ok(C.validate(v).length&&R.reconcile(v).issues.some(x=>x.state==='conflict'));
+});
+
+test('2002 same-day council village names and original code offsets preserve 854 independently mapped whole records',()=>{
+ const p=require('../reports/research-handoffs/20261223-2002-council-same-day-map-candidate.json');let count=0,votes=0,stats=0,leaders=0,ties=0;
+ for(const [co,rec] of Object.entries(p.counties)){const t=require('../assets/village-elections/2002-township-regional/'+co+'.json'),s=require('../assets/village-elections/2002-council-regional/'+co+'.json'),plan=C.shardGeometrySelection(g,s),ref=plan.files.flatMap(f=>require('../'+f)),matches=C.shardReferenceMatches(s,ref);assert.deepEqual(C.validate(s),[]);assert.equal(plan.exactElectionDayBoundary,false);
+  assert.ok(t.provenance.some(x=>x.sha256===rec.townshipSource.sha256));assert.ok(s.provenance.some(x=>x.sha256===rec.councilSource.sha256));
+  for(const town of rec.towns){const cu=s.units.filter(u=>u.townCode===town.tc),tu=t.units.filter(u=>u.townCode===town.tc);assert.equal(cu.length,tu.length);assert.equal(new Set(cu.map(u=>u.contestId)).size,1);const by=new Map(tu.map(u=>[u.nameOfficial,u]));assert.equal(by.size,tu.length);for(const u of cu){const x=by.get(u.nameOfficial);assert.ok(x);assert.equal(Number(x.originalReportingCode)-Number(u.originalReportingCode),town.off);assert.equal(u.originalCECRISTownCode,town.tc);assert.ok(u.directCECOriginalVillageVotesCrosschecked);}
+   for(const [id,tid,mid,name,nv,ns] of town.rows){const u=cu.find(x=>x.id===id),x=tu.find(x=>x.id===tid),f=matches.get(id);assert.equal(u.nameOfficial,name);assert.equal(x.nameOfficial,name);assert.equal(t.historicalReferenceScope.unitCodes[tid],mid);assert.equal(f.id,mid);assert.equal(f.townId,town.tc);assert.equal(u.boundaryStatus,'missing');assert.equal(u.votes.length,nv);assert.equal(Object.values(u.statistics).filter(Number.isSafeInteger).length,ns);const z=C.result(u,s.candidates);assert.ok(['record','tie'].includes(z.status));if(z.leaders.length===1)leaders++;else ties++;count++;votes+=nv;stats+=ns;}
+  }
+ }assert.deepEqual([count,votes,stats,leaders,ties],[854,13665,3416,849,5]);
 });

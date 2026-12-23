@@ -711,7 +711,7 @@ function reconcile(s){
   }
   return {checks,issues};
  }
- if(s.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&(['10014','63000','10002','10005','10013'].includes(s.countyCode)||s.ballot==='mountain'&&s.countyCode==='10017')){
+ if(s.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&(['10014','63000','10002','10005','10013'].includes(s.countyCode)||s.ballot==='mountain'&&s.countyCode==='10017'||s.coverageScope==='cec2016_direct_indigenous_village_returns')){
   const p=read('assets/history-legislative-2016.json',x=>JSON.parse(fs.readFileSync(x)));
   const q=read('assets/history-legislative-turnout-2016.json',x=>JSON.parse(fs.readFileSync(x))).ballots[s.ballot];
   const c=s.county,byNumber=new Map(s.candidates.map(a=>[a.number,a]));
@@ -720,6 +720,16 @@ function reconcile(s){
   if(byNumber.size!==n||!towns||!q.county[c])return {checks,issues:[...issues,{scope:c,field:'cec2016_indigenous_parent',state:'conflict'}]};
   for(const u of s.units)if(!Object.hasOwn(towns,u.town)||u.districtCode!=='01'||u.votes.length!==n||u.votes.some(([id])=>!s.candidates.some(a=>a.id===id)))
    issues.push({scope:u.id,field:'cec2016_indigenous_ballot_scope',state:'conflict'});
+  if(s.coverageScope==='cec2016_direct_indigenous_village_returns'){
+   const proof=read('reports/research-handoffs/20261223-2016-native-direct/scope.json',x=>JSON.parse(fs.readFileSync(x))).scopes[s.ballot+'-'+s.countyCode];
+   if(!proof||proof.units!==s.units.length||proof.mapReferences!==Object.keys(s.historicalReferenceScope?.unitCodes||{}).length||(proof.combinedMapReferences||0)!==Object.keys(s.historicalReferenceScope?.combinedCodes||{}).length)return {checks,issues:[...issues,{scope:c,field:'cec2016_direct_fixed_scope',state:'conflict'}]};
+   const original=new Map(proof.originalRecords.map(r=>[r[0],r]));
+   for(const u of s.units){
+    const r=original.get(u.id);
+    if(!r||r[1]!==u.originalReportingKey||r[2]!==u.originalCECRISTownCode||r[3]!==u.townCode||r[4]!==u.nameOfficial||!st.every((k,i)=>u.statistics[k]===r[5][i])||!u.votes.every(([id,v])=>v===r[6][Number(candidates.get(id))-1]))
+     issues.push({scope:u.id,field:'cec2016_direct_original_row',state:'conflict'});
+   }
+  }
   const all=p.rows.filter(r=>r.county===c&&r.electorate===s.ballot);
   for(const [town,profile] of [...Object.entries(towns),['',q.county[c]]]){
    const rows=all.filter(r=>town?r.level==='town'&&r.town===town:r.level==='county');
