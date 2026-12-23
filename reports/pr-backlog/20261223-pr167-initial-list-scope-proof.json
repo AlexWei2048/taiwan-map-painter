@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "reviewScope": "#167 1991 original initial-elected notice and list-name corrections only",
+  "researchPR": 167,
+  "researchHead": "0cc50a53f4a5154a0e2fd9923fc22149718d8872",
+  "baselineMain": "bd9700aebf3d0eac6ffc872489e7080d5f998d5a",
+  "adoptionRelease": 1179,
+  "adoptionMerge": "c68c02d4c97705b4c587a99677cd89ac9bd4ac9c",
+  "adoptionRuns": {
+    "regression": 50654808172,
+    "visual": 50654808202,
+    "pages": 50657429106,
+    "verifyLive": 50657430601
+  },
+  "currentVerification": {
+    "releasePR": 1300,
+    "pages": 51226749235,
+    "verifyLive": 51226751609,
+    "mainAndPagesSha256": {
+      "list": "25606b6059340a797d9c61a88b98d8332b287c2a6c3c809c9744e3a4924675cb",
+      "runtime": "9238ed0d36488fe965561913e1e6d302ed5bfa4612ea89d51bf4b5bafb455b2f"
+    }
+  },
+  "originalNoticeSha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+  "nominationsSha256": "08df962164da9c6acf363c69900745c42380324c83039330dadd2a84b26c8fb5",
+  "replay": {
+    "initialRows": 100,
+    "notListed": 60,
+    "uniqueFormalRankKeys": 160,
+    "matchedElectedStatuses": 160,
+    "nationalInitial": 80,
+    "overseasInitial": 20,
+    "originalCSVExactGitBlobs": [
+      "48d73089ba5d9c960727b4a5cdb55bf5d3a601ba",
+      "e7ea26eec542084f0c0bdb152bda1fc273adee2e"
+    ],
+    "oldTranscriptionRejected": [
+      {
+        "party": "中國國民黨",
+        "rank": 33,
+        "old": "胡僑業",
+        "adopted": "胡僑榮"
+      },
+      {
+        "party": "中華社會民主黨",
+        "rank": 3,
+        "old": "尚滌梅",
+        "adopted": "尚潔梅",
+        "gender": "男"
+      }
+    ],
+    "currentAllMirrors": [
+      {
+        "rank": 6,
+        "name": "郎裕憲"
+      },
+      {
+        "rank": 44,
+        "name": "劉裕獻"
+      },
+      {
+        "rank": 45,
+        "name": "林恒生"
+      }
+    ]
+  },
+  "archivedResearchPaths": [
+    {
+      "path": "reports/research-handoffs/1991-assembly-original-elected-notice.md",
+      "blob": "89028e02adbc719ded23beaf36f859df532aeec2",
+      "alreadyInMain": false
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/NAME-REVIEW.md",
+      "blob": "3b1e64eb386fe047b335c82b24875bd1faeda175",
+      "alreadyInMain": false
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/candidate-name-corrections.json",
+      "blob": "65cf061731dac1eb0d98058bb8808024736178d4",
+      "alreadyInMain": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/initial-elected.csv",
+      "blob": "48d73089ba5d9c960727b4a5cdb55bf5d3a601ba",
+      "alreadyInMain": false
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/not-listed-in-initial-notice.csv",
+      "blob": "e7ea26eec542084f0c0bdb152bda1fc273adee2e",
+      "alreadyInMain": false
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/replay-name-corrections.py",
+      "blob": "e571d66efaa1bbc4c53345c372dafadb1754c5a3",
+      "alreadyInMain": false
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/source.json",
+      "blob": "3d35f5eaa289c7045d5c05193800e6b50f4b200d",
+      "alreadyInMain": false
+    }
+  ],
+  "remainingInDelivery": [],
+  "outsideScope": [
+    "後續遞補、個人票及政黨法定婦保不因首次當選公告推算",
+    "區域及少數民族候選由 #168/#169/#170 各自證據處理，不屬 #167 名單交付"
+  ],
+  "scopeComplete": true,
+  "netNewDataFields": 0
+}

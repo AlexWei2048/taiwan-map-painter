@@ -1472,6 +1472,101 @@
         "targetSourcePath": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json"
       }
     ],
-    "note": "合格71条限同名同票获选者；48笔中央复核与23笔第516号旧原件档逐键对应。不增票，不推断落选；张文仪已在原43条，不重录。"
+    "note": "合格71条限同名同票获选者；48笔中央复核与23笔第516号旧原件档逐键对应。不增票，不推断落选；张文仪已在原43条，不重录。",
+    "variantAdjudication": {
+      "noticeSha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+      "originalImageReopened": true,
+      "scope": "four held initial elected flags only; canonical registered names and all votes unchanged; preserve old transcriptions",
+      "entries": [
+        {
+          "county": "桃園縣",
+          "district": 3,
+          "number": 3,
+          "name": "林熺厚",
+          "votes": 29772,
+          "elected": true,
+          "announcementName": "林厚",
+          "pdfPage": 4,
+          "printedPage": 50,
+          "sourcePath": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+          "proofPath": "sources/history-expansion/national-assembly-1991-central-winner-review.json",
+          "registrationPath": "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json",
+          "registrationSource": {
+            "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/03桃園縣/03桃園縣第3選區選舉國大代表.pdf",
+            "page": 1,
+            "sha256": "9382dd0f455ee68aae1e6c606e92d2e5cf56f9912b119e10478ecc7e606a344a",
+            "type": "official_pre_election_bulletin"
+          },
+          "registrationOriginalImageReopened": true,
+          "decision": "林厚为公告原印，候选人登记公报原印林熺厚；相同选区、唯一得票和推荐，登记姓名保持。"
+        },
+        {
+          "county": "臺中縣",
+          "district": 3,
+          "number": 5,
+          "name": "楊嘉猷",
+          "votes": 38472,
+          "elected": true,
+          "announcementName": "楊嘉猷",
+          "pdfPage": 4,
+          "printedPage": 50,
+          "sourcePath": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+          "proofPath": "sources/history-expansion/national-assembly-1991-central-winner-review.json",
+          "registrationPath": "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+          "registrationSource": {
+            "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/03臺中縣第3選區選舉國大代表.pdf",
+            "page": 1,
+            "sha256": "800b4c2f7cf695b4a4f4933eae171f6e068fbe1a501cd599bc8d1c401cbbf3f3",
+            "type": "official_pre_election_bulletin"
+          },
+          "registrationOriginalImageReopened": true,
+          "decision": "公告原件放大为猷（左酋右犬），非獻；登记公报原印猷。"
+        },
+        {
+          "county": "臺中縣",
+          "district": 4,
+          "number": 2,
+          "name": "林金泗",
+          "votes": 37346,
+          "elected": true,
+          "announcementName": "林金洒",
+          "pdfPage": 5,
+          "printedPage": 51,
+          "sourcePath": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+          "proofPath": "sources/history-expansion/national-assembly-1991-central-winner-review.json",
+          "registrationPath": "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+          "registrationSource": {
+            "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/04臺中縣第4選區選舉國大代表.pdf",
+            "page": 1,
+            "sha256": "7859438fb60a88fa09eb514206cd5df75f5b9df9bfd73375cd33f19caac38783",
+            "type": "official_pre_election_bulletin"
+          },
+          "registrationOriginalImageReopened": true,
+          "decision": "公告原印洒，登记公报原印泗；唯一票值、政党和选区一致，保存异文。"
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "number": 5,
+          "name": "陳啟吉",
+          "votes": 39755,
+          "elected": true,
+          "announcementName": "陳啓吉",
+          "pdfPage": 5,
+          "printedPage": 51,
+          "sourcePath": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+          "proofPath": "sources/history-expansion/national-assembly-1991-central-winner-review.json",
+          "registrationPath": "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+          "registrationSource": {
+            "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/16南投縣/01南投縣第1選區選舉國大代表.pdf",
+            "page": 1,
+            "sha256": "261f48045c637956b302d118109d4a98449254cdb06ddff6c19c5ee0858a27fa",
+            "type": "official_pre_election_bulletin"
+          },
+          "registrationOriginalImageReopened": true,
+          "decision": "公告原印啓、登记原印啟，同字异写且选区、票值、党别一致。"
+        }
+      ]
+    }
   }
 }

@@ -964,6 +964,142 @@
       ]
     },
     {
+      "number": 167,
+      "head": "0cc50a53f4a5154a0e2fd9923fc22149718d8872",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261223-closure-167-initial-official-list-complete",
+      "reviewedAtMain": "bd9700aebf3d0eac6ffc872489e7080d5f998d5a",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:1991-12-21:national-assembly:initial-list-winner-notice:original-batch-167"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+          "blob": "7b75602b7f4156341551a9d232ae6813dc9c1602"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-national-nomination-order/evidence.json",
+          "blob": "b17ae186de2ce9f4ecdd622c4c987140cd9d4a65"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-national-official-winners/evidence.json",
+          "blob": "7fd25755eb32c89897781c75dcb663f84d3eb54f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/raw/cec-38157.pdf",
+          "blob": "66f8973867d35cf4e66c3755423d7c2de596b55b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1991-assembly-original-elected-notice.md",
+          "blob": "89028e02adbc719ded23beaf36f859df532aeec2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/NAME-REVIEW.md",
+          "blob": "3b1e64eb386fe047b335c82b24875bd1faeda175"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/candidate-name-corrections.json",
+          "blob": "65cf061731dac1eb0d98058bb8808024736178d4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/initial-elected.csv",
+          "blob": "48d73089ba5d9c960727b4a5cdb55bf5d3a601ba"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/not-listed-in-initial-notice.csv",
+          "blob": "e7ea26eec542084f0c0bdb152bda1fc273adee2e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/replay-name-corrections.py",
+          "blob": "e571d66efaa1bbc4c53345c372dafadb1754c5a3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/source.json",
+          "blob": "3d35f5eaa289c7045d5c05193800e6b50f4b200d"
+        },
+        {
+          "path": "reports/pr-backlog/20261223-pr167-initial-list-scope-proof.json",
+          "kind": "audit",
+          "blob": "461f56b3d2d7ba8e1e4b6cd203c325a19b34e076"
+        }
+      ],
+      "release": {
+        "releasePR": 1300,
+        "releaseHead": "8a35fa4440adda2569be52d3b9262aac53a275ab",
+        "mergeSha": "bd9700aebf3d0eac6ffc872489e7080d5f998d5a",
+        "regressionRun": 51224327082,
+        "visualRun": 51224327108,
+        "pagesRun": 51226749235,
+        "verifyLiveRun": 51226751609
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261223-pr167-initial-list-scope-proof.json",
+        "adoptionRelease": 1179,
+        "netNew": 0
+      },
+      "exclusions": [
+        "後續遞補、個人票及政黨法定婦保不因首次當選公告推算",
+        "區域及少數民族候選由 #168/#169/#170 各自證據處理，不屬 #167 名單交付"
+      ]
+    },
+    {
       "number": 171,
       "head": "af2627b2b5d8f8cfdc007193687d729276aaf805",
       "reviewActor": "main-chat",
@@ -17443,5 +17579,5 @@
       ]
     }
   ],
-  "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
+  "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"
 }

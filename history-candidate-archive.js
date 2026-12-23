@@ -196,6 +196,19 @@ function annotateAssembly1991Central169(rows,s){
  if(Object.entries(sources).some(([k,v])=>counts[k]!==v)||Object.entries(allow).some(([k,v])=>e[k]!==v))throw Error('1991中央首次当选补件计数错误');
  return out;
 }
+function annotateAssembly1991Central169Variants(rows,s){
+ const v=s?.variantAdjudication, entries=v?.entries;
+ const expected=[["桃園縣",3,3,"林熺厚",29772,"林厚",4,"sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json","sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json","9382dd0f455ee68aae1e6c606e92d2e5cf56f9912b119e10478ecc7e606a344a"],["臺中縣",3,5,"楊嘉猷",38472,"楊嘉猷",4,"sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json","sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json","800b4c2f7cf695b4a4f4933eae171f6e068fbe1a501cd599bc8d1c401cbbf3f3"],["臺中縣",4,2,"林金泗",37346,"林金洒",5,"sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json","sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json","7859438fb60a88fa09eb514206cd5df75f5b9df9bfd73375cd33f19caac38783"],["南投縣",1,5,"陳啟吉",39755,"陳啓吉",5,"sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json","sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json","261f48045c637956b302d118109d4a98449254cdb06ddff6c19c5ee0858a27fa"]];
+ if(v?.noticeSha256!=='a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb'||v.originalImageReopened!==true||entries?.length!==4)throw Error('1991中央首次当选异文补件口径错误');
+ const out=rows.map(r=>({...r})),seen=new Set();
+ for(const x of entries){
+  if(!expected.some(t=>JSON.stringify(t)===JSON.stringify([x.county,x.district,x.number,x.name,x.votes,x.announcementName,x.pdfPage,x.sourcePath,x.registrationPath,x.registrationSource?.sha256]))||x.elected!==true||x.registrationOriginalImageReopened!==true||x.printedPage!==x.pdfPage+46||x.proofPath!=='sources/history-expansion/national-assembly-1991-central-winner-review.json'||!s.held.some(h=>h.county===x.county&&h.n===x.district&&h.rosterName===x.name&&h.votes===x.votes))throw Error('1991中央首次当选异文补件键错误');
+  const hit=out.filter(r=>r.ballot==='regional'&&r.county===x.county&&r.district==='第'+x.district+'选区'&&r.number===x.number&&r.name===x.name&&r.votes===x.votes&&r.sourcePath===x.sourcePath);
+  if(hit.length!==1||seen.has(hit[0])||hit[0].elected!==null||hit[0].reportedElected!==true||!hit[0].sourceStatus.startsWith('二手票表'))throw Error('1991中央首次当选异文核验不符：'+x.name);
+  const r=hit[0];seen.add(r);r.elected=true;r.initialElectedEvidence=x.proofPath;r.initialElectedNotice='八十中選一字第三八一五七號';r.sourceStatus=r.sourceStatus.replace('正式当选及推荐待核','首次当选公告逐人核验；正式推荐仍待核');
+ }
+ return out;
+}
 const lienchiangInitialWinner1991='reports/research-handoffs/20261223-lienchiang1991-original-winners.json';
 function annotateAssembly1991Lienchiang(rows,p){
  const expected=[[1,'劉秋貴',309,'男','無',false],[2,'楊綏生',1276,'男','中國國民黨推薦',true],[3,'王慈官',830,'男','中國國民黨推薦',true]];
@@ -215,7 +228,7 @@ async function load1991(fetcher=root.fetch){
  const files=Object.fromEntries(await Promise.all(paths.map(async p=>[p,await read(p)])));
  const rows=annotateAssembly1991(assemble1991(inventory,files),await Promise.all(bulletins1991.map(read)));
  const proof=await read(initialWinnerReview1991), certified=annotateAssembly1991InitialWinners(rows,proof);
- return annotateAssembly1991Lienchiang(proof.centralSupplement169?annotateAssembly1991Central169(certified,proof.centralSupplement169):certified,await read(lienchiangInitialWinner1991));
+ return annotateAssembly1991Lienchiang(proof.centralSupplement169?annotateAssembly1991Central169Variants(annotateAssembly1991Central169(certified,proof.centralSupplement169),proof.centralSupplement169):certified,await read(lienchiangInitialWinner1991));
 }
 function years(office,published2026=false){const base=catalog.mapYears(office,published2026);return office==='council'?[1989,1990,...base]:office==='township'?[1990,...base]:office==='national-assembly'?[1991,...base]:office==='mayor'||Object.hasOwn(stagePaths,office+'|1989')?[1989,...base]:base}
 async function snapshot(office,year){
