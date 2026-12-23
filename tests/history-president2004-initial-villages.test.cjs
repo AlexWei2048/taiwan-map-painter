@@ -12,7 +12,7 @@ test('2004 presidential original village records retain whole verified towns and
   const combined=V.shardCombinedReferences(s,features);assert.equal(combined.size,s.countyCode==='09007'?6:0);if(s.countyCode==='09007'){assert.equal(s.units.filter(u=>u.unitType==='combined').length,7);assert.equal([...combined.values()].flatMap(g=>g.memberIds).length,15);assert.equal(s.units.filter(u=>!m.has(u.id)&&!combined.has(u.id)).length,1);}groups+=combined.size;
   rows+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.reduce((n,u)=>n+Object.values(u.statistics).filter(Number.isInteger).length,0);maps+=m.size;
  }
- assert.deepEqual([rows,votes,stats,maps,groups,checks],[7772,15544,31088,3879,6,42201]);
+ assert.deepEqual([rows,votes,stats,maps,groups,checks],[7772,15544,31088,3909,6,42233]);
  assert.equal(proof.heldOriginalUnits,24);assert.equal(proof.heldOriginalUnits-read('assets/village-elections/2004-president-regional/09007.json').units.length,16);assert.equal(Object.keys(proof.orthographyAdjudications).length,40);assert.deepEqual(proof.initialAccepted.units,6287);
  const h=read('assets/history-president-2004.json'),j=h.judicialRecount;assert.deepEqual(h.national.candidate_totals.map(c=>c.votes),[6471970,6442452]);assert.deepEqual(j.candidateVotes,[6461177,6435614]);assert.equal(j.margin,25563);assert.equal(j.validVotesDerived,12896791);assert.equal(j.courtLocalVoteTables,null);assert.equal(j.courtCast,null);assert.equal(j.courtInvalid,null);assert.equal(h.national.valid_votes,12914422);assert.deepEqual(j.initialNational,proof.initialNational);
 });
@@ -98,7 +98,7 @@ test('2004 Nantou, Tainan and Taitung five complete original township returns, 8
  for(const [scope,x] of Object.entries(p.scopes)){
   const co=scope.split(':')[0],s=read('assets/village-elections/2004-president-regional/'+co+'.json'),units=s.units.filter(u=>u.nantouTainanTaitungOriginalEvidence&&u.townOfficial===x.town),plan=V.shardGeometrySelection(registry,s),m=V.shardReferenceMatches(s,plan.files.flatMap(read));
   assert.equal(units.length,x.good.length);assert.deepEqual(rec.reconcile(s).issues,[]);assert.equal(plan.exactElectionDayBoundary,false);
-  for(const r of x.good){const u=units.find(u=>u.originalReportingCode===r.code);assert.equal(u.nameOfficial,r.name);assert.deepEqual(u.votes.map(v=>v[1]),r.votes);assert.deepEqual(Object.values(u.statistics),r.stats);assert.equal(m.get(u.id)?.id??null,r.mapId);if(r.name!==r.nccuName){assert.ok(!m.has(u.id));aliases++;}n++;if(m.has(u.id))maps++;}
+  for(const r of x.good){const u=units.find(u=>u.originalReportingCode===r.code);assert.equal(u.nameOfficial,r.name);assert.deepEqual(u.votes.map(v=>v[1]),r.votes);assert.deepEqual(Object.values(u.statistics),r.stats);assert.equal(m.get(u.id)?.id??null,r.mapId||u.nttMapSupplementEvidence?.mapId||null);if(r.name!==r.nccuName){assert.ok(!m.has(u.id));aliases++;}n++;if(r.mapId&&m.has(u.id))maps++;}
   for(const mut of [u=>u.votes[0][1]++,u=>u.nantouTainanTaitungOriginalEvidence.nccuStats[0]++,u=>u.nantouTainanTaitungOriginalEvidence.decRosterId='wrong']){const z=structuredClone(s);mut(z.units.find(u=>u.nantouTainanTaitungOriginalEvidence&&u.townOfficial===x.town));assert.ok(rec.reconcile(z).issues.length);}
  }
  assert.deepEqual([n,maps,aliases],[86,51,2]);
@@ -141,4 +141,14 @@ test('2004 explicitly printed 31 original reporting units remain table only; no 
   for(const mutate of [u=>u.originalVillageMembers.push('错误'),u=>u.groupOriginalEvidence.nccuAggregateVotes[0]++,u=>u.unitType='village',u=>u.votes[0][1]++]){const z=structuredClone(s);mutate(z.units.find(u=>u.groupOriginalEvidence&&u.townOfficial===x.town));assert.ok(rec.reconcile(z).issues.length);}
  }
  assert.deepEqual([n,combined,partial],[31,19,12]);
+});
+
+test('2004 Newing and Daren 30 historical reference links match original roster; known split and glyph uncertainties stay gray',()=>{
+ const p=read('reports/research-handoffs/20261223-2004-newing-daren-reference/proof.json');let n=0;
+ for(const [co,x] of Object.entries(p.scopes)){const s=read('assets/village-elections/2004-president-regional/'+co+'.json'),plan=V.shardGeometrySelection(registry,s),m=V.shardReferenceMatches(s,plan.files.flatMap(read));assert.equal(plan.exactElectionDayBoundary,false);assert.deepEqual(rec.reconcile(s).issues,[]);
+  for(const [id,r]of Object.entries(x.matches)){const u=s.units.find(u=>u.id===id);assert.deepEqual(u.votes.map(v=>v[1]),r.votes);assert.equal(m.get(id)?.id,r.mapId);assert.equal(u.nameOfficial,r.name);n++;}
+  assert.ok(x.held.every(name=>s.units.filter(u=>u.townOfficial===x.town&&u.nameOfficial===name).every(u=>!m.has(u.id))));
+  const z=structuredClone(s);z.units.find(u=>u.nttMapSupplementEvidence).nttMapSupplementEvidence.mapId='wrong';assert.ok(rec.reconcile(z).issues.length);
+ }
+ assert.equal(n,30);
 });

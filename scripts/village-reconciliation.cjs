@@ -212,6 +212,12 @@ function reconcilePresident2004Initial(s){
  if(rem){const u=s.units.filter(u=>u.remaining2004OriginalEvidence);
   ok(u.length===remRows.size&&remRows.size===({'64000':43,'10010':56,'10013':60,'10015':69,'10018':50})[s.countyCode]&&s.coverage.status==='partial'&&remScopes.every(x=>s.coverage.remainingTowns.includes(x.town)===(x.held.length>0)&&x.held.every(r=>!s.units.some(u=>u.townOfficial===x.town&&u.originalReportingCode===r.code&&(heldNotAdmitted(x,r)||u.unitType==='village')))&&x.good.every(r=>!x.held.some(h=>h.name.split('、').includes(r.name)))),s.county,'remaining_original_scope');
  }
+ const smSpec=proof.nttMapSupplementAdjudication;
+ const sm=smSpec&&['10011','10014'].includes(s.countyCode)?read(smSpec.proofFile,p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==smSpec.sha256)throw Error('NTT historical reference supplement hash mismatch');return JSON.parse(b)}).scopes[s.countyCode]:null;
+ if(sm){const rr=new Map(s.units.map(u=>[u.id,u]));
+  ok(Object.keys(sm.matches).length===(s.countyCode==='10011'?26:4)&&sm.held.length===2&&sm.held.every(n=>s.units.filter(u=>u.townOfficial===sm.town&&u.nameOfficial===n).every(u=>!Object.hasOwn(map,u.id)))&&s.units.filter(u=>u.nttMapSupplementEvidence).length===Object.keys(sm.matches).length,s.county,'ntt_map_supplement_scope');
+  for(const [id,r] of Object.entries(sm.matches)){const u=rr.get(id),d=decUnits.get(r.decRosterId);ok(u?.unitType==='village'&&u.nameOfficial===r.name&&u.townOfficial===r.townOfficial&&u.townCode===r.townCode&&d?.nameOfficial===r.name&&d?.townCode===r.townCode&&same(u.votes.map(v=>v[1]),r.votes)&&map[id]===r.mapId&&same(u.nttMapSupplementEvidence,{mapId:r.mapId,decRosterId:r.decRosterId,referenceOnly:true})&&r.referenceOnly===true,id,'ntt_map_supplement_match');}
+ }
  const westProof=s.countyCode==='10019'?read('reports/research-handoffs/20261223-2004-taichung-west-partial/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==proof.taichungWestPartialAdjudication.sha256)throw Error('West partial original proof source hash mismatch');return JSON.parse(b)}):null;
  if(westProof){
   const codes=['0039','0050'],h=westProof.held,values=r=>[...r.votes,...r.stats];
@@ -643,6 +649,28 @@ function reconcile(s){
    const v=Object.fromEntries(ds.rows.filter(a=>a.type==='mayor'&&a.level==='town'&&a.county===c&&a.town===town).map(a=>[String(a.number),a.votes]));
    record(town,s.units.filter(u=>u.town===town),p,v);
   }
+  return {checks,issues};
+ }
+ if(s.year===2006&&s.office==='mayor'&&s.ballot==='regional'&&s.countyCode==='64000'&&s.electionDate==='2006-12-09'){
+  const proof=read('reports/research-handoffs/20261223-2006-kaohsiung-mayor/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!=='7aca93c551d78c31a1729816ddc4ff7f9f8b140ba1e2d348621d2374e8c1d20b')throw Error('Kaohsiung initial printed scope proof digest mismatch');return JSON.parse(b)});
+  const ds=read('assets/history-local-2006.json',p=>JSON.parse(fs.readFileSync(p))), council=read('assets/village-elections/2006-council-regional/64000.json',p=>JSON.parse(fs.readFileSync(p)));
+  const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b), m=s.historicalReferenceScope?.unitCodes||{}, keys=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  const err=(scope,field)=>issues.push({scope,field,state:'conflict'});
+  if(s.coverageScope!=='kaohsiung2006_initial_printed_village_return'||s.tallyBasis!=='initial_opening_2006_12_09'||s.judicialRecountLowerLevelAvailable!==false||!same(s.coverage,proof.coverage)||s.units.length!==457||proof.held.length!==2||Object.keys(proof.stationRows).length!==839||Object.keys(m).length!==200)return {checks,issues:[{scope:s.county,field:'kaohsiung2006_initial_scope',state:'conflict'}]};
+  const used=new Set(), add=(row,town,name,ids,votes,st)=>{
+   const gotV=Array(5).fill(0),gotS=Array(4).fill(0);
+   for(const id of ids){const x=proof.stationRows[id];if(used.has(id)||!x||x.town!==town||x.name!==name){err(row,'kaohsiung2006_station_identity');continue;}used.add(id);for(let i=0;i<5;i++)gotV[i]+=x.votes[i];for(let i=0;i<4;i++)gotS[i]+=x.stats[i];if(x.votes.reduce((a,b)=>a+b,0)!==x.stats[2]||x.stats[2]+x.stats[3]!==x.stats[1])err(row,'kaohsiung2006_station_arithmetic');}
+   if(!same(gotV,votes)||!same(gotS,st))err(row,'kaohsiung2006_station_sum');else checks+=9;
+  };
+  for(const u of s.units){const p=proof.units[u.id], st=keys.map(k=>u.statistics[k]);
+   if(!p||!same(p,[u.nameOfficial,u.townCode,u.town,u.archiveReportingKey,u.contestId,m[u.id]??null,st,u.votes,u.printedStationIds])||u.unitType!=='village'||u.sourceCode!==null||u.tally_basis!=='initial_opening'){err(u.id,'kaohsiung2006_original_unit');continue;}
+   add(u.id,u.townOfficial,u.nameOfficial,u.printedStationIds,u.votes.map(x=>x[1]),st);
+   if(m[u.id]){const c=council.units.filter(x=>x.nameOfficial.trim()===u.nameOfficial&&x.townOfficial.trim()===u.townOfficial&&x.townCode===u.townCode&&x.originalReportingCode===u.archiveReportingKey[2]);if(c.length!==1||council.historicalReferenceScope.unitCodes[c[0].id]!==m[u.id]||u.historicalHouseholdVillageCode!==m[u.id])err(u.id,'kaohsiung2006_same_day_reference');}
+  }
+  const held=proof.held.map(r=>{add(r.name,r.town,r.name,r.stationIds,r.votes,r.stats);return {town:'左营区',votes:r.votes.map((v,i)=>[s.candidates[i].id,v]),statistics:Object.fromEntries(keys.map((k,i)=>[k,r.stats[i]]))};});
+  if(used.size!==839)err(s.county,'kaohsiung2006_station_coverage');
+  for(const [t,p] of Object.entries(proof.parents)){const st=ds.townProfiles.find(x=>x.office==='mayor'&&x.county===s.county&&x.town===t),v=Object.fromEntries(ds.rows.filter(x=>x.type==='mayor'&&x.level==='town'&&x.county===s.county&&x.town===t).map(x=>[String(x.number),x.votes]));const rows=[...s.units,...held].filter(x=>x.town===t);if(!same(keys.map(k=>st[k]),p.statistics)||!same(s.candidates.map(c=>v[c.number]),p.votes))err(t,'kaohsiung2006_parent_source');record(t,rows,st,v);}
+  const p=ds.contests.find(x=>x.contest_id==='2006-mayor:高雄市:regional:高雄市'),v=Object.fromEntries(ds.candidacies.filter(x=>x.contest_id===p.contest_id).map(x=>[String(x.ballot_number),x.votes]));record(s.county,[...s.units,...held],p,v);
   return {checks,issues};
  }
  if([1994,1998,2002,2006].includes(s.year)&&s.office==='mayor'&&s.ballot==='regional'&&s.electionDate===({1994:'1994-12-03',1998:'1998-12-05',2002:'2002-12-07',2006:'2006-12-09'})[s.year]){
