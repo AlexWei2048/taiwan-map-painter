@@ -10,7 +10,7 @@ const counts={13:[128,148],14:[142,64],15:[250,82]};
 const normalized=x=>x.normalize('NFC');
 const id=(c,t,m)=>JSON.stringify([c,t,[...m].map(normalized).sort()]);
 const same=(x,y)=>assert.deepEqual(x,y);
-function auditScopedReference(read,s){
+function auditScopedReference(read,s,full=s){
  if(!s.scopedReference)return;
  const f='sources/villages/kaohsiung-2026-indigenous-mountain/nlsc-reference-proof.json';
  const r=read(f),p=s.scopedReference,registry=read('assets/village-geography.json'),core=require('../history-village-core.js');
@@ -18,12 +18,12 @@ function auditScopedReference(read,s){
  same([r.schemaVersion,r.date,r.electionDate,r.sha256,r.electionDayLegalBoundary,r.currentReferenceOnly,r.totalCountyGeometries,r.exceptions.length],
   [1,'2026-11-26','2026-11-28','892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d',false,true,904,0]);
  same([p.version,p.date,p.sha256,p.electionDayLegalBoundary],['nlsc-2026-11-26',r.date,r.sha256,false]);
- const plan=core.shardGeometrySelection(registry,s);same([plan.status,plan.date,plan.exactElectionDayBoundary],['current_reference',r.date,false]);
+ const plan=core.shardGeometrySelection(registry,full);same([plan.status,plan.date,plan.exactElectionDayBoundary],['current_reference',r.date,false]);
  const list=plan.files.flatMap(read).filter(x=>x.county===s.county),features=new Map(list.map(x=>[x.id,x]));
  assert.equal(features.size,893);
  const proof=new Map(r.scopeUnits.map(x=>[id(x.contestId,x.town,[x.unitLabel]),x.members]));
  same([proof.size,s.units.length,Object.keys(p.unitCodes).length],[520,520,480]);
- const checked=new Set(),map=core.shardReferenceMatches(s,list);
+ const checked=new Set(),map=new Map([...core.shardReferenceMatches(full,list)].filter(([id])=>s.units.some(u=>u.id===id)));
  for(const u of s.units){
   const leg=proof.get(id(u.contestId,u.townOfficial,[u.nameOfficial]));
   const members=u.printedVillageLabels??[u.nameOfficial];
@@ -39,7 +39,7 @@ function auditScopedReference(read,s){
   same([geom.county,geom.town,geom.name.normalize('NFC')],[u.county,u.town,convert(v.villageRaw).normalize('NFC')]);
   same(p.unitCodes[u.id],[v.code,geom.name]);same(map.get(u.id),geom);
  }
- const combined=core.shardCombinedReferences(s,list);
+ const combined=core.shardCombinedReferences(full,list);
  same([checked.size,map.size],[480,480]);
  if(!s.wholeGroupReference2026)assert.equal(combined.size,0);
  else {
@@ -51,7 +51,7 @@ function auditScopedReference(read,s){
   }
  }
 }
-function audit(read,s,parent){
+function auditPrior(read,s,parent,full=s){
  assert.equal(s.year,2026);same([s.electionDate,s.office,s.ballot,s.countyCode,s.mapRenderable,s.coverageScope],['2026-11-28','council','mountain','64000',false,'kh803_mountain_disjoint_from_original_reporting']);
  same([s.acceptance?.researchPR,s.acceptance?.sourceCommit,s.acceptance?.sourceEvidence],[803,'facf1fb060fdb848ecea84e56e612ff4a3b379ca',witnessFile]);
  const p=read(witnessFile),o=read(oldFile);
@@ -124,8 +124,9 @@ function audit(read,s,parent){
    assert.ok(k&&k.contestId===cid&&k.candidacyRef===c.candidacy_id&&k.number===c.ballot_number&&k.name===c.candidate_name&&k.gender===c.gender&&k.party===c.party_name&&k.officialElected===c.elected_official&&k.incumbent===c.incumbent_at_election);
   }
  }
- auditScopedReference(read,s);
+ auditScopedReference(read,s,full);
  return {checks,issues:[],newGroups:520,archiveOnlyGroups:294,allParentRowsReconciled:true};
 }
+function audit(read,s,parent){return s.acceptance?.directExtensionUnits?require('./council-reporting-kaohsiung-829-direct-audit.cjs').auditDirect(read,s,parent,auditPrior):auditPrior(read,s,parent)}
 module.exports={audit,dataFile,oldFile,witnessFile};
 

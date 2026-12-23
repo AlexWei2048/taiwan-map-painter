@@ -783,9 +783,10 @@ test('Tainan plains formal village table keeps combined results separate from da
 test('Kaohsiung 2026 mountain reference maps paint only checked single villages',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'高雄市','mountain'));
  await p.locator('#villageKhMountain803Scope').waitFor();
- assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/520.*294.*40组合报整组.*不拆票/);
+ assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/626.*188.*40组合报整组.*不拆票/);
  const counts=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,[...new Set(d.units.map(x=>x.districtCode))].sort(),d.features.size]});
- assert.deepEqual(counts,['mountain',520,['13','14','15'],520]);
+ assert.deepEqual(counts,['mountain',626,['13','14','15'],626]);
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),r=d.units.filter(u=>u.sourceId==='829-direct-20261224');return [r.length,r.filter(u=>d.matches.has(u.id)).length,r.filter(u=>u.statistics.registered_voters===0).length]}),[106,106,61]);
  const picked=await p.evaluate(()=>{const d=HistoryVillages.getData();return d.units.find(u=>u.townOfficial==='桃源區'&&u.unitType==='village'&&d.features.has(u.id));});
  assert.ok(picked);
  await p.selectOption('#villageTownFilter',picked.townCode);
@@ -804,13 +805,14 @@ test('Kaohsiung 2026 mountain reference maps paint only checked single villages'
  assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/不是选区总票表/);
 });
 
-test('Kaohsiung plains reference maps draw 484 checked single villages without pooling the 0635 ballots',{timeout:90000},async t=>{
+test('Kaohsiung plains reference maps draw 635 checked single villages without pooling the 0635 ballots',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'高雄市','plains'));
  await p.locator('#villageKhPlains803Scope').waitFor();
- assert.match(await p.locator('#villageKhPlains803Scope').textContent(),/518.*296.*34组合报整组.*不拆票/);
+ assert.match(await p.locator('#villageKhPlains803Scope').textContent(),/669.*145.*34组合报整组.*不拆票/);
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),r=d.units.filter(u=>u.sourceId==='829-direct-20261224');return [r.length,r.filter(u=>d.matches.has(u.id)).length,r.filter(u=>u.statistics.registered_voters===0).length]}),[151,151,78]);
  const id='2026-11-28:council:64000:12:左營區:廍後里';
  const proof=await p.evaluate(i=>{const d=HistoryVillages.getData(),x=d.units.find(u=>u.id===i);return [d.d.ballot,d.units.length,d.features.size,x.votes,x.statistics]},id);
- assert.deepEqual(proof,['plains',518,518,[['council:64000:12:001',0],['council:64000:12:002',0],['council:64000:12:003',3]],{registered_voters:4,ballots_cast:3,valid_votes:3,invalid_votes:0}]);
+ assert.deepEqual(proof,['plains',669,669,[['council:64000:12:001',0],['council:64000:12:002',0],['council:64000:12:003',3]],{registered_voters:4,ballots_cast:3,valid_votes:3,invalid_votes:0}]);
  await p.selectOption('#villageTownFilter','source:2026-mayor:64000:左營區');
  const shape=p.locator('#villageMap path[data-unit="'+id+'"]');await shape.waitFor();
  await shape.focus();await p.keyboard.press('Enter');
@@ -876,15 +878,24 @@ test('Hsinchu County 2026 maps show only amendment-qualified partial scopes',{ti
  }
 });
 
-test('Chiayi County 2026 mountain map is explicitly limited to 31 verified single villages',{timeout:90000},async t=>{
+test('Chiayi County 2026 mountain map is explicitly limited to 42 verified single villages',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'嘉义县','mountain'));
- const scope=p.locator('#villageChiayi772Scope');await scope.waitFor();assert.match(await scope.innerText(),/31个已核实.*不是全乡或全选区合计.*2026-11-26.*非投票日法定边界/);
+ const scope=p.locator('#villageChiayi772Scope');await scope.waitFor();assert.match(await scope.innerText(),/42个已核实.*不是全乡或全选区合计.*2026-11-26.*非投票日法定边界/);
  const x=await p.evaluate(()=>{const g=HistoryVillages.getData();return [g.d.ballot,g.units.length,g.matches.size,g.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]});
- assert.deepEqual(x,['mountain',31,31,223]);
+ assert.deepEqual(x,['mountain',42,42,227]);
  await p.locator('#villageMap path[data-unit]').first().waitFor();
  const first=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>HistoryVillages.getData().matches.has(u.id)));
  await p.selectOption('#villageTownFilter',first.townCode);
  await p.locator('#villageMap path[data-unit="'+first.id+'"]').waitFor();
+});
+
+test('Hsinchu City and Nantou newly verified explicit zero villages are not missing or falsely colored',{timeout:120000},async t=>{
+ for(const [county,ballot,units,matches,source,count] of [['新竹市','plains',116,112,'826-direct-zero-20261223',8],['新竹市','mountain',118,114,'826-direct-zero-20261223',6],['南投县','plains',186,104,'824-direct-zero-20261223',9],['南投县','mountain',222,132,'824-direct-zero-20261223',2]]){
+  const p=await page(t,route('council',2026,county,ballot));
+  await p.waitForFunction(([b,n])=>HistoryVillages.getData()?.d?.ballot===b&&HistoryVillages.getData().units.length===n,[ballot,units]);
+  const x=await p.evaluate(id=>{const d=HistoryVillages.getData(),a=d.units.filter(u=>u.sourceId===id);return [d.matches.size,a.length,a.filter(u=>d.features.has(u.id)).length,a.every(u=>Object.values(u.statistics).every(v=>v===0)&&u.votes.every(v=>v[1]===0))]},source);
+  assert.deepEqual(x,[matches,count,count,true]);
+ }
 });
 
 test('Keelung mountain and plains show only the validated partial village maps',{timeout:90000},async t=>{

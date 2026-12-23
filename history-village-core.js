@@ -271,8 +271,8 @@ function geometrySelection(registry,date,countyCode,scope=null,scopedOnly=false)
 }
 const tainanMountainDatedReference=Object.freeze({kind:'tn798-mountain-nlsc-single-village',units:420,unitPrefix:/^2026-11-28:council:67000:13:/,idPattern:/^67000[0-9]{6}$/});
 const kaohsiungDatedReferenceScopes=Object.freeze({
- mountain:Object.freeze({kind:'kh803-mountain-nlsc-single-village',units:480,idPattern:/^64000[0-9]{6}$/,unitPrefix:/^2026-11-28:council:64000:(13|14|15):/}),
- plains:Object.freeze({kind:'kh803-plains-nlsc-single-village',units:484,idPattern:/^64000[0-9]{6}$/,unitPrefix:/^2026-11-28:council:64000:12:/})
+ mountain:Object.freeze({kind:'kh803-mountain-nlsc-single-village',units:586,idPattern:/^64000[0-9]{6}$/,unitPrefix:/^2026-11-28:council:64000:(13|14|15):/}),
+ plains:Object.freeze({kind:'kh803-plains-nlsc-single-village',units:635,idPattern:/^64000[0-9]{6}$/,unitPrefix:/^2026-11-28:council:64000:12:/})
 });
 const taipeiDatedReferenceScopes=Object.freeze({
  plains:Object.freeze({kind:'tp786-plains-nlsc-single-village',units:440,unitPrefix:/^council:63000:07:/,idPattern:/^63000[0-9]{6}$/}),
@@ -284,7 +284,7 @@ const taoyuanDatedReferenceScopes=Object.freeze({
 });
 const matchedCountyMountainReference=Object.freeze({
  '10004':Object.freeze({coverage:'hc777_ten_disjoint_source_villages',kind:'hc777-mountain-nlsc-single-village',units:10,unitPrefix:/^2026-11-28:council:10004:(13|14):/,idPattern:/^10004[0-9]{6}$/}),
- '10010':Object.freeze({coverage:'cy772_31_disjoint_full_original_villages',kind:'cy772-mountain-nlsc-single-village',units:31,unitPrefix:/^2026-11-28:council:10010:07:/,idPattern:/^10010[0-9]{6}$/})
+ '10010':Object.freeze({coverage:'cy772_42_verified_direct_original_villages',kind:'cy772-mountain-nlsc-single-village',units:42,unitPrefix:/^2026-11-28:council:10010:07:/,idPattern:/^10010[0-9]{6}$/})
 });
 const keelungDatedReferenceScopes=Object.freeze({
  plains:Object.freeze({kind:'kl762-plains-nlsc-single-village',units:73,canonicalCountyGeometry:true,unitPrefix:/^2026-11-28:council:10017:08:/,idPattern:/^10017[0-9]{6}$/}),
