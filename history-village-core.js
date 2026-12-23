@@ -304,8 +304,8 @@ const pingtungDatedReferenceScopes=Object.freeze({
  mountain:Object.freeze({kind:'pt681-mountain-nlsc-single-village',units:293,unitPrefix:/^2026-11-28:council:10013:(09|10|11|12|13|14|15|16):/,idPattern:/^10013[0-9]{6}$/})
 });
 const yilanDatedReferenceScopes=Object.freeze({
- plains:Object.freeze({kind:'yl807-plains-nlsc-single-village',units:111,canonicalCountyGeometry:true,unitPrefix:/^2026-11-28:council:10002:11:/,idPattern:/^10002[0-9]{6}$/}),
- mountain:Object.freeze({kind:'yl807-mountain-nlsc-single-village',units:95,canonicalCountyGeometry:true,unitPrefix:/^2026-11-28:council:10002:(12|13):/,idPattern:/^10002[0-9]{6}$/})
+ plains:Object.freeze({kind:'yl807-plains-nlsc-single-village',units:140,canonicalCountyGeometry:true,unitPrefix:/^2026-11-28:council:10002:11:/,idPattern:/^10002[0-9]{6}$/}),
+ mountain:Object.freeze({kind:'yl807-mountain-nlsc-single-village',units:110,canonicalCountyGeometry:true,unitPrefix:/^2026-11-28:council:10002:(12|13):/,idPattern:/^10002[0-9]{6}$/})
 });
 const yunlinDatedReferenceScopes=Object.freeze({
  plains:Object.freeze({kind:'yl873-plains-nlsc-single-village',units:162,unitPrefix:/^2026-11-28:council:10009:07:/,idPattern:/^10009[0-9]{6}$/}),

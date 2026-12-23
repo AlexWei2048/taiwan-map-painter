@@ -7,8 +7,10 @@ const acc=(rows,field,keys)=>Object.fromEntries(keys.map(k=>[k,rows.reduce((n,r)
 const members=lines=>[...new Set(lines.join('').split(/[、，,]+/u).map(s=>s.trim()).filter(Boolean))].sort();
 function audit(read,s,main){
  const proof=read(dir+'reconcile-result.json'), geom=read(dir+'geometry-result.json');
- const expected=s.ballot==='plains'?[123,111,['11']]:[109,95,['12','13']];
- A.deepEqual([s.year,s.office,s.countyCode,s.electionDate,s.coverageScope,s.mapRenderable,s.units.length],[2026,'council','10002','2026-11-28','yl807_'+s.ballot+'_verified_partial_villages',false,expected[0]]);
+ const expected=s.ballot==='plains'?[123,140,['11'],29]:[109,110,['12','13'],15];
+ const ext=read('reports/research-handoffs/20261223-yilan-807-extension/proof.json'), direct=new Map(ext.candidate.filter(x=>x.ballot===s.ballot).map(x=>[x.id,x]));
+ A.equal(direct.size,expected[3]);
+ A.deepEqual([s.year,s.office,s.countyCode,s.electionDate,s.coverageScope,s.mapRenderable,s.units.length],[2026,'council','10002','2026-11-28','yl807_'+s.ballot+'_verified_partial_villages',false,expected[0]+expected[3]]);
  A.equal(s.acceptance?.researchPR,807);A.equal(s.acceptance.sourceCommit,'7f5df6a0cc62024431deef97d450a46dfbc3d7c8');A.equal(s.acceptance.partialCoverage,true);
  const rawFile=read('sources/villages/2026-council-reporting-control-919-920.json');
  const old=new Map(read(oldFile(s.ballot)).units.map(x=>[x.reportingKey,x]));
@@ -18,6 +20,19 @@ function audit(read,s,main){
  let checks=0;
  A.equal(selected.size,expected[0]);A.equal(s.scopedReference?.electionDayLegalBoundary,false);
  for(const u of s.units){
+  if(u.sourceId==='807-direct-20261223'){
+   const r=direct.get(u.id);A.ok(r&&!usedRows.has(u.id));usedRows.add(u.id);
+   const cid=Object.keys(r.votes)[0].split(':').slice(0,-1).join(':');
+   A.deepEqual([u.id,u.countyCode,u.contestId,u.townOfficial,u.nameOfficial,u.sourceCode,u.unitType,u.boundaryStatus],[r.id,'10002',cid,r.town,r.name,null,'village','missing']);
+   const t=table.get(JSON.stringify([r.town,r.name]));A.ok(t);A.deepEqual([u.townCode,u.name,u.town],[t.townCode,t.name,t.town]);
+   const raw=rawFile.contests.find(x=>x.contestId===cid);
+   const source=raw.rows.filter(q=>q.town===r.town&&JSON.stringify(members(q.lines))===JSON.stringify([r.name]));
+   A.equal(source.length,r.stations.length);
+   for(const q of source){const z=r.stations.find(x=>x.station===q.station);A.ok(z);A.deepEqual([q.rows,q.votes,q.statistics],[z.rows,z.votes,z.statistics]);const key=cid+':'+q.station;A.ok(!used.has(key));used.add(key);}
+   A.deepEqual(acc(source,'statistics',F),u.statistics);A.deepEqual(acc(source,'votes',u.votes.map(x=>x[0])),Object.fromEntries(u.votes));A.deepEqual(r.stats,u.statistics);A.deepEqual(r.votes,Object.fromEntries(u.votes));
+   if(r.mapSafe){A.ok(ext.safeMapIds.includes(r.refCode));refs[u.id]=[r.refCode,u.name];}
+   checks+=F.length+u.votes.length;continue;
+  }
   const r=selected.get(u.sourceReportingKey), ar=old.get(u.sourceReportingKey);A.ok(r&&ar&&!usedRows.has(r.reportingKey));usedRows.add(r.reportingKey);
   A.deepEqual([u.id,u.countyCode,u.contestId,u.townOfficial,u.nameOfficial,u.sourceCode,u.unitType,u.boundaryStatus],[[s.electionDate,r.contest,r.town,r.name].join(':'),'10002',r.contest,r.town,r.name,null,'village','missing']);
   const t=table.get(JSON.stringify([r.town,r.name]));A.ok(t);A.deepEqual([u.townCode,u.name,u.town],[t.townCode,t.name,t.town]);
