@@ -497,7 +497,14 @@ function publish(read,save,report,tasks,recorded,summary){
     const formal=read(r.file),archive=read(g.file);
     const keys=new Set(archive.units.map(u=>u.reportingKey));
     const linked=formal.units.filter(u=>keys.has(u.sourceReportingKey)).length;
-    if(linked!==formal.units.length||keys.size!==g.rows||formal.acceptance.partialCoverage!==true)throw Error('宜兰原印统计链不符 '+r.id);
+    // Direct source extension is independently reconciled to the original workbook, not adopted from reporting archive.
+    const direct=formal.units.filter(u=>u.sourceId==='807-direct-20261223');
+    const directProof=read('reports/research-handoffs/20261223-yilan-807-extension/proof.json').candidate.filter(u=>u.ballot===r.ballot);
+    const directIds=new Set(directProof.map(u=>u.id));
+    if(direct.length!==directProof.length||directIds.size!==direct.length||
+       direct.length!==formal.acceptance.directExtensionUnits||direct.some(u=>u.sourceReportingKey||!directIds.has(u.id))||
+       linked+direct.length!==formal.units.length||keys.size!==g.rows||formal.acceptance.partialCoverage!==true)
+      throw Error('宜兰原印统计链与直接原表扩展不符 '+r.id);
     r.reportingArchiveRowsIncludedInFormal=linked;
     r.reportingArchiveOnlyRows=g.rows-linked;
     r.reportingArchiveStatisticsAlreadyPublished=linked*4;
@@ -656,4 +663,3 @@ function publish(read,save,report,tasks,recorded,summary){
   '[分项评价](village-evaluation.json) · [定期任务](village-backfill-queue.json) · [补选任务](village-by-election-queue.json) · [口径与操作](../docs/village-elections.md)');
 }
 module.exports={evaluate,catalog,publish,admittedEarlyRegionalScope};
-
