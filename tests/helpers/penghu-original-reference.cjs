@@ -5,12 +5,19 @@ const assert=require('node:assert/strict');
 // all 1190 new links, geometry bytes, old objects, and tamper rejection.
 function originalReferenceMatches(core,shard,features){
  const matches=core.shardReferenceMatches(shard,features);
- const supplement=shard.penghuHistoricReferenceSupplement||shard.taipeiPre2010ReferenceSupplement;
- if(!supplement)return matches;
- assert.equal(shard.countyCode,shard.penghuHistoricReferenceSupplement?'10016':'63000');
- const prior=shard.historicalReferenceScope?.unitCodes||{};
- for(const [id,code] of Object.entries(supplement.unitCodes)){
-  assert.ok(!Object.hasOwn(prior,id),id+' overlaps original mapping');
+ const supplements=[];
+ if(shard.penghuHistoricReferenceSupplement){assert.equal(shard.countyCode,'10016');supplements.push(shard.penghuHistoricReferenceSupplement.unitCodes);}
+ if(shard.taipeiPre2010ReferenceSupplement){assert.equal(shard.countyCode,'63000');supplements.push(shard.taipeiPre2010ReferenceSupplement.unitCodes);}
+ if(shard.penghuShiliReferenceSupplement){
+  const s=shard.penghuShiliReferenceSupplement;
+  assert.equal(shard.countyCode,'10016');assert.equal(s.version,'penghu-201101-shili-alias-v1');assert.equal(s.date,'2011-01-01');assert.equal(s.mapId,'10016010031');assert.equal(s.sourceName,'?裡里');
+  assert.ok(shard.units.some(u=>u.id===s.unitId&&(u.nameOfficial==='時裡里'||u.nameOfficial==='嵵裡里')),s.unitId+' exact Shili unit');
+  supplements.push({[s.unitId]:s.mapId});
+ }
+ if(!supplements.length)return matches;
+ const prior=shard.historicalReferenceScope?.unitCodes||{},seen=new Set();
+ for(const supplement of supplements)for(const [id,code] of Object.entries(supplement)){
+  assert.ok(!Object.hasOwn(prior,id),id+' overlaps original mapping');assert.ok(!seen.has(id),id+' overlaps another supplement');seen.add(id);
   assert.equal(matches.get(id)?.id,code,id+' supplement reference');
   matches.delete(id);
  }

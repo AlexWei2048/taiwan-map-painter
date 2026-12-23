@@ -7,12 +7,13 @@ test('2004 presidential original village records retain whole verified towns and
  for(const co of fs.readdirSync(path.join(__dirname,'../assets/village-elections/2004-president-regional'))){
   const s=read('assets/village-elections/2004-president-regional/'+co),r=rec.reconcile(s);assert.deepEqual(V.validate(s),[]);assert.deepEqual(r.issues,[],s.county);checks+=r.checks;
   const p=V.shardGeometrySelection(registry,s), features=p.files.flatMap(read),m=V.shardReferenceMatches(s,features);
-  assert.equal(m.size,Object.keys(s.historicalReferenceScope.unitCodes).length+Object.keys(s.penghuHistoricReferenceSupplement?.unitCodes||{}).length+Object.keys(s.taipeiPre2010ReferenceSupplement?.unitCodes||{}).length+Object.keys(s.chiayi2004HistoricalReferenceSupplement?.unitCodes||{}).length);
+  assert.equal(m.size,Object.keys(s.historicalReferenceScope.unitCodes).length+Object.keys(s.penghuHistoricReferenceSupplement?.unitCodes||{}).length+Object.keys(s.taipeiPre2010ReferenceSupplement?.unitCodes||{}).length+Object.keys(s.chiayi2004HistoricalReferenceSupplement?.unitCodes||{}).length+(s.penghuShiliReferenceSupplement?1:0));
+  if(s.penghuShiliReferenceSupplement){const q=s.penghuShiliReferenceSupplement;assert.equal(s.countyCode,'10016');assert.equal(q.unitId,'10:016:00:010:0031');assert.equal(q.mapId,'10016010031');assert.equal(m.get(q.unitId)?.id,q.mapId);}
   if(m.size){assert.equal(p.exactElectionDayBoundary,false);assert.equal(p.date,s.chiayi2004HistoricalReferenceSupplement?'2006-03-11':'2011-01-01');}
   const combined=V.shardCombinedReferences(s,features);assert.equal(combined.size,s.countyCode==='09007'?6:0);if(s.countyCode==='09007'){assert.equal(s.units.filter(u=>u.unitType==='combined').length,7);assert.equal([...combined.values()].flatMap(g=>g.memberIds).length,15);assert.equal(s.units.filter(u=>!m.has(u.id)&&!combined.has(u.id)).length,1);}groups+=combined.size;
   rows+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.reduce((n,u)=>n+Object.values(u.statistics).filter(Number.isInteger).length,0);maps+=m.size;
  }
- assert.deepEqual([rows,votes,stats,maps,groups,checks],[7772,15544,31088,3909,6,42233]);
+ assert.deepEqual([rows,votes,stats,maps,groups,checks],[7772,15544,31088,3910,6,42233]);
  assert.equal(proof.heldOriginalUnits,24);assert.equal(proof.heldOriginalUnits-read('assets/village-elections/2004-president-regional/09007.json').units.length,16);assert.equal(Object.keys(proof.orthographyAdjudications).length,40);assert.deepEqual(proof.initialAccepted.units,6287);
  const h=read('assets/history-president-2004.json'),j=h.judicialRecount;assert.deepEqual(h.national.candidate_totals.map(c=>c.votes),[6471970,6442452]);assert.deepEqual(j.candidateVotes,[6461177,6435614]);assert.equal(j.margin,25563);assert.equal(j.validVotesDerived,12896791);assert.equal(j.courtLocalVoteTables,null);assert.equal(j.courtCast,null);assert.equal(j.courtInvalid,null);assert.equal(h.national.valid_votes,12914422);assert.deepEqual(j.initialNational,proof.initialNational);
 });

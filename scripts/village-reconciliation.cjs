@@ -2,6 +2,26 @@
 const fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib');
 const fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
 const cache=new Map();
+// Only these exact post-admission source blobs add a trailing map-reference
+// annotation. Reconstruct and verify the previous bytes against the original
+// unchanged 1993 bracket proof. No vote, roster or original map pin is relaxed.
+function verifiedMayor1993BracketSource(bytes,county,cycle,expected){
+ const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex');
+ const actual=hash(bytes);
+ if(actual===expected)return JSON.parse(bytes);
+ const additions={
+  '1992-legislative-regional':['73bcddcee816f83165b85b42f8f380fadc0331a621b4a48b7bdb762f7a3eb191','18660b3ab30a7df1d2e9e5658b2e8dc88b4149ee90209f93197aa67780029771'],
+  '1994-governor-regional':['539a3d18cfcd0ff669f419e9e06ef4e24d461ca60b93dc54ed32b9b29277c7e6','63f353a1fff3de1f112957c1ac9a9cad0cf4f5508d6270f297a9cb3873cad780']
+ };
+ const pin=additions[cycle];
+ if(county!=='10016'||!pin||expected!==pin[0]||actual!==pin[1])throw Error('1993 bracketed source digest');
+ const marker=Buffer.from(',"penghuShiliReferenceSupplement":'),offset=bytes.lastIndexOf(marker);
+ if(offset<0)throw Error('1993 bracketed source supplement missing');
+ const prior=Buffer.concat([bytes.subarray(0,offset),Buffer.from('}\n')]);
+ if(hash(prior)!==expected)throw Error('1993 bracketed source digest');
+ return JSON.parse(prior);
+}
+
 function read(key,fn){
  if(!cache.has(key))cache.set(key,fn(path.resolve(__dirname,'..',key)));
  return cache.get(key);
@@ -439,7 +459,7 @@ function reconcile(s){
   if(!con||roster.length!==s.candidates.length||!s.candidates.every(c=>{const x=roster.find(z=>z.candidacy_id===c.id);return x&&String(c.number)===String(x.ballot_number)&&c.nameOfficial===x.candidate_name_official&&c.party===x.party_name&&c.officialElected===x.elected_official;}))return fail(s.county,'mayor1993_roster');
   let checks=0;const m=s.historicalReferenceScope?.unitCodes||{},ids=new Map(s.candidates.map(c=>[c.id,String(c.number)])),norm=t=>t.trim().replace('台東市','臺東市').replace('台西鄉','臺西鄉').replace('霧台鄉','霧臺鄉'),sourceNames=new Set;
   let bracket=[];
-  if(Object.keys(m).length)bracket=['1992-legislative-regional','1994-governor-regional'].map(y=>read('assets/village-elections/'+y+'/'+s.countyCode+'.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==proof.mapPins[y])throw Error('1993 bracketed source digest');return JSON.parse(b)}));
+  if(Object.keys(m).length)bracket=['1992-legislative-regional','1994-governor-regional'].map(y=>read('assets/village-elections/'+y+'/'+s.countyCode+'.json',p=>verifiedMayor1993BracketSource(fs.readFileSync(p),s.countyCode,y,proof.mapPins[y])));
   for(const u of s.units){const x=proof.units[u.id],st=keys.map(k=>u.statistics[k]),a=[u.townOfficial,u.nameOfficial,u.townCode,u.formalParentTown,st,u.votes,u.invalidVotesBasis,u.invalidVotesOriginal??null,m[u.id]??null,u.nccuOriginalFullName??null,u.taiwanVotesOriginalFullName??null,u.sourceNameAdjudication??null];
    if(!x||!same(a,x)||u.sourceCode!==null||u.unitType!=='village'||u.contestId!==con.contest_id||u.votes.reduce((n,v)=>n+v[1],0)!==st[2]||st[2]+st[3]!==st[1]||st[1]>st[0]||sourceNames.has(u.townOfficial+'|'+u.nameOfficial))return fail(u.id,'mayor1993_unit');
    sourceNames.add(u.townOfficial+'|'+u.nameOfficial);
@@ -1514,4 +1534,4 @@ function reconcile(s){
  }
  return {checks,issues,...(versions.length?{versions}:{})};
 }
-module.exports={compare,reconcile,datongVersionParents};
+module.exports={compare,reconcile,datongVersionParents,verifiedMayor1993BracketSource};

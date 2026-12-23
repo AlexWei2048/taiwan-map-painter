@@ -959,6 +959,22 @@ test('New Taipei verified partial indigenous whole groups render without allocat
  }
 });
 
+test('Nantou verified indigenous whole groups use intact printed station totals without duplicate maps',{timeout:120000},async t=>{
+ const p=await page(t,route('council',2026,'南投县','plains'));
+ for(const [ballot,count,singles,whole,id] of [['plains',186,104,27,'康壽里、三民里'],['mountain',222,132,12,'三民里、仁和里']]){
+  if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
+  await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
+  const note=p.locator('#villageNantouWholeGroupScope');await note.waitFor();
+  assert.match(await note.innerText(),/平地104个单村里及27组合报，山地132个单村里及12组合报.*10组合报范围.*2026-11-26.*非投票日法定边界/);
+  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size]}),[count,singles,whole]);
+  const townKey=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.town==='南投市'&&u.unitType==='combined').townCode);
+  await p.selectOption('#villageTownFilter',townKey);
+  const group=p.locator('#villageMap path[data-combined-members][data-unit*="'+id+'"]');await group.waitFor();await group.focus();await p.keyboard.press('Enter');
+  await p.locator('#historyResultDialog').waitFor();assert.match(await p.locator('#historyResultDialog').innerText(),/整组显示|合并统计/);
+  await p.locator('#closeHistoryResult').click();
+ }
+});
+
 test('Hualien mountain two original reporting groups color without allocating the four member villages',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'花莲县','mountain'));
  await p.waitForFunction(()=>HistoryVillages.getData()?.d?.ballot==='mountain');

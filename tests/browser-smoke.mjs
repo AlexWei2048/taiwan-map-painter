@@ -5971,18 +5971,22 @@ test('Presidential 2004 Lienchiang original groups never split votes and dispute
  assert.deepEqual(got,[u.votes,u.statistics,'combined']);
 });
 
-test('Historical Penghu Huxi variant and Magong unchanged units color without allocating merger or unresolved names',{timeout:90000},async t=>{
+test('Historical Penghu Huxi variant, Shili corroborated reference and Magong unchanged units color without allocating mergers',{timeout:90000},async t=>{
  for(const [year,ballot] of [[1992,'regional'],[2008,'party']]){
   const s=JSON.parse(await readFile(new URL('../assets/village-elections/'+year+'-legislative-'+ballot+'/10016.json',import.meta.url),'utf8'));
   const p=await pageFor(t,{width:year===2008?430:1200,height:840},false);
   await p.goto(base+'#/history/legislative/'+year+'/'+encodeURIComponent('澎湖县')+'?level=village&villageBallot='+ballot);
   await p.locator('#villagePenghuHistoricReferenceSupplement').waitFor();
   const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('10016');return {units:d.units.length,matches:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
-  assert.deepEqual(d,{units:97,matches:93,combined:0,status:'historical_reference',exact:false});
-  assert.equal(await p.locator('#villageMap path[data-unit]').count(),93);
-  const held=s.units.filter(u=>['新復里','復興里','長安里','時裡里','嵵裡里'].includes(u.nameOfficial));
+  assert.deepEqual(d,{units:97,matches:94,combined:0,status:'historical_reference',exact:false});
+  assert.equal(await p.locator('#villageMap path[data-unit]').count(),94);
+  const shili=s.units.find(u=>u.id===s.penghuShiliReferenceSupplement.unitId);assert.ok(shili&&['時裡里','嵵裡里'].includes(shili.nameOfficial));
+  assert.equal(await p.evaluate(id=>HistoryVillages.getData().matches.get(id)?.id,shili.id),'10016010031');
+  assert.equal(await p.locator('#villageMap path[data-unit="'+shili.id+'"]').count(),1);
+  assert.match(await p.locator('#villagePenghuHistoricReferenceSupplement').innerText(),/非当届法定边界/);
+  const held=s.units.filter(u=>['新復里','復興里','長安里'].includes(u.nameOfficial));
   for(const u of held)assert.equal(await p.locator('#villageMap path[data-unit="'+u.id+'"]').count(),0);
-  for(const name of [year===1992?'果葉村':'菓葉村','西文里']){
+  for(const name of [year===1992?'果葉村':'菓葉村','西文里',shili.nameOfficial]){
    const u=s.units.find(u=>u.nameOfficial===name);assert.ok(u);await p.selectOption('#villageTownFilter',u.townCode);
    const path=p.locator('#villageMap path[data-unit="'+u.id+'"]');await path.waitFor();await path.focus();await p.keyboard.press('Enter');
    await p.locator('#historyResultDialog[open]').waitFor();
