@@ -16,11 +16,13 @@ function audit(read,ballot,printedFile){
  A.equal(by.size,1790);
  const formal=new Map(s.units.map(u=>[key(u.townOfficial,u.nameOfficial.split('、')),u]));
  const zero=new Map(append.map(u=>[key(u.townOfficial,[u.nameOfficial]),u]));
- A.equal(formal.size,s.units.length);A.equal(zero.size,4);A.equal(printed.units.length,formal.size+zero.size);
+ const extended=s.units.filter(u=>u.sourceId==='786-831-direct-zero-20261223'),proof=extended.length?read('reports/research-handoffs/20261223-taipei-786-zero-groups/proof.json').zeros.filter(x=>x.ballot===ballot):[];const direct=new Map(proof.map(x=>[x.id,x]));
+ A.equal(formal.size,s.units.length);A.equal(zero.size,4);A.equal(printed.units.length,formal.size+zero.size-extended.length);A.equal(extended.length,proof.length);A.equal(direct.size,extended.length);
+ if(extended.length)A.equal(extended.length,4);
  const seen=new Set();let linked=0, archiveOnly=0, noDuplicateStations=new Set();
  for(const old of printed.units){
   const k=key(old.townOfficial,old.originalMembers), actual=formal.get(k), omitted=zero.get(k);
-  A.ok(!seen.has(k)&&!!actual!==!!omitted);seen.add(k);
+  const promoted=actual?.sourceId==='786-831-direct-zero-20261223';A.ok(!seen.has(k)&&(!!actual!==!!omitted||promoted&&!!omitted));seen.add(k);
   const witnesses=old.stationEvidence.map(e=>e.station), nonzero=[];
   A.ok(witnesses.length&&new Set(witnesses).size===witnesses.length);
   for(const n of witnesses){
@@ -32,6 +34,11 @@ function audit(read,ballot,printedFile){
    for(const f of F)A.equal(actual.statistics[f],old.statisticsAfter[f],k+' '+f);
    A.deepEqual(pairs(Object.fromEntries(actual.votes)),pairs(old.candidateVotesControlOnly));
    A.deepEqual(sorted(actual.stationIds),sorted(nonzero));
+   if(promoted){
+    const q=direct.get(actual.id);A.ok(q&&q.sameVersionGeometrySafe);A.equal(q.reportingKey,old.reportingKey);A.deepEqual([q.town,q.name,q.statistics,q.candidateVotes],[actual.townOfficial,actual.nameOfficial,actual.statistics,Object.fromEntries(actual.votes)]);
+    A.equal(omitted.statistics,null);A.equal(nonzero.length,0);A.ok(F.every(f=>old.statisticsAfter[f]===0));A.ok(Object.values(old.candidateVotesControlOnly).every(n=>n===0));A.deepEqual(pairs(omitted.printedVotes),pairs(old.candidateVotesControlOnly));A.deepEqual(q.rows.map(x=>[x.station,x.rows]),old.stationEvidence.map(x=>[x.station,x.rows]));
+    A.deepEqual(s.scopedReference.unitCodes[actual.id],[q.refCode,q.displayName]);
+   }
    linked++;
   }else{
    A.equal(omitted.statistics,null);A.equal(nonzero.length,0);
@@ -41,7 +48,7 @@ function audit(read,ballot,printedFile){
    archiveOnly++;
   }
  }
- A.equal(linked,ballot==='plains'?444:441);A.equal(archiveOnly,4);
+ A.equal(linked,(ballot==='plains'?444:441)+extended.length);A.equal(archiveOnly,4-extended.length);
  return {linked,archiveOnly,statisticsAlreadyPublished:linked*4};
 }
 module.exports={audit};

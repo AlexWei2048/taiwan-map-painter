@@ -6,7 +6,7 @@ const amended=['0250','0251','0252','0257','0258'];
 const SHA='58e106edcabbdc937ccab5bb60cc96c42b36c7a4112a18943ab080f4ca966f1d';
 const key=(c,ss)=>c+':'+[...ss].sort().join(',');
 const name=r=>'2026-11-28:'+r.contestId+':'+r.town+':'+r.members[0];
-function audit(read,s,parent){
+function auditPrior(read,s,parent){
  const P=read(proofPath),b=s.ballot,pl=b==='plains';
  A.deepEqual([P.date,P.countyCode,P.amendment.scopeCountyTown,P.amendment.sha256,P.amendment.amendedStations],['2026-11-28','10004','新竹縣新埔鎮',SHA,amended]);
  A.equal(s.coverageScope,'hc811_'+b+'_verified_partial_villages');A.equal(s.coverage.status,'partial');A.equal(s.mapRenderable,false);
@@ -87,15 +87,47 @@ function checkXinpu(read,s,raw){
  }
  return out;
 }
+
+const directPath='reports/research-handoffs/20261223-hsinchu-direct-776-777/proof.json';
+function directExtension(read,s,parent){
+ const p=read(directPath),b=s.ballot,rows=p.groups.filter(x=>x.ballot===b), direct=s.units.filter(x=>x.sourceId==='776-777-direct-20261223');
+ A.equal(p.sourceWorkbook.workbookSha256,'c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd');
+ A.equal(direct.length,b==='plains'?89:84);A.equal(rows.length,direct.length);A.equal(s.acceptance.directExtensionUnits,direct.length);
+ const old=s.units.filter(x=>x.sourceId!=='776-777-direct-20261223'),prior=auditPrior(read,{...s,units:old},parent);
+ const raw=read('assets/village-precincts/2026-council-'+b+'-10004.json').stations,archive=read(expanded(b)).units,by=new Map(raw.map(x=>[x.contestId+':'+x.station,x])),used=new Set(old.flatMap(u=>u.stationIds.map(z=>u.contestId+':'+z))),ids=new Set(old.map(u=>u.id));
+ let checks=prior.checks;
+ for(const q of rows){
+  const u=direct.find(z=>z.id===q.id);A.ok(u&&!ids.has(u.id));ids.add(u.id);A.equal(q.sameVersionGeometrySafe,true);
+  A.deepEqual([u.countyCode,u.contestId,u.townOfficial,u.nameOfficial,u.unitType,u.sourceCode,u.sourceReportingKey],['10004','council:10004:'+q.district,q.town,q.name,'village',null,q.archiveExactKeys[0]]);
+  A.deepEqual(u.statistics,q.stats);A.deepEqual(Object.fromEntries(u.votes),q.votes);A.deepEqual(u.stationIds,q.stations.map(z=>z.station));
+  A.equal(q.archiveExactKeys.length,1);A.equal(q.archiveOtherKeys.length,0);
+  const a=archive.find(z=>z.reportingKey===u.sourceReportingKey);A.ok(a);A.deepEqual([a.originalMembers,a.statisticsAfter,a.candidateVotesControlOnly,a.stationEvidence.map(z=>z.station).sort()],[[q.name],q.stats,q.votes,u.stationIds.slice().sort()]);
+  for(const t of q.stations){
+   const k=u.contestId+':'+t.station,z=by.get(k);A.ok(z&&!used.has(k));used.add(k);A.deepEqual([z.townOfficial,z.originalLabels,z.statistics,Object.fromEntries(z.votes.map(v=>[v[0],v[2]])),[z.sourceLocator.row,...z.sourceLocator.continuationRows]],[q.town,t.members,t.statistics,t.votes,t.rows]);
+   A.equal(t.members.join('、'),q.name);
+   if(t.statistics.registered_voters>0){const scope=q.scopeEvidence[t.station];A.ok(scope?.length&&scope.every(e=>e.name===q.name&&e.scope===q.name));}
+   checks+=F.length+u.votes.length;
+  }
+  A.deepEqual(s.scopedReference.unitCodes[u.id],[q.refCode,q.displayName]);
+  A.equal(u.townCode,q.formalTownCode);
+  for(const k of F)A.equal(q.stations.reduce((n,z)=>n+z.statistics[k],0),u.statistics[k]);
+  for(const [id,v] of u.votes)A.equal(q.stations.reduce((n,z)=>n+z.votes[id],0),v);
+  checks+=F.length+u.votes.length;
+ }
+ return {checks,issues:[]};
+}
+function audit(read,s,parent){return s.acceptance?.directExtensionUnits?directExtension(read,s,parent):auditPrior(read,s,parent);}
+
 function activeArchive(read,s,p){
  A.equal(p,expanded(s.ballot));
- const a=read(p),expected=new Set(read(xinpuPath).rows.filter(x=>x.ballot===s.ballot).map(x=>x.archiveKey));let linked=0;
+ const a=read(p),expected=new Set(read(xinpuPath).rows.filter(x=>x.ballot===s.ballot).map(x=>x.archiveKey));if(s.acceptance?.directExtensionUnits){for(const z of read(directPath).groups.filter(x=>x.ballot===s.ballot))for(const k of z.archiveExactKeys)expected.add(k);}let linked=0;
  for(const row of a.units){
   const hits=s.units.filter(u=>row.contestId===u.contestId&&(row.stationEvidence?.some(e=>u.stationIds.includes(e.station))||row.townOfficial===u.townOfficial&&row.originalMembers.includes(u.nameOfficial)));
   if(!hits.length){A.ok(!expected.has(row.reportingKey));continue}
   A.equal(hits.length,1);A.ok(expected.has(row.reportingKey));A.deepEqual(row.originalMembers,[hits[0].nameOfficial]);
   A.deepEqual([row.statisticsAfter,row.candidateVotesControlOnly],[hits[0].statistics,Object.fromEntries(hits[0].votes)]);linked++;
  }
- A.equal(linked,2);return {linked,archiveOnly:a.units.length-linked};
+ A.equal(linked,2+(s.acceptance?.directExtensionUnits??0));A.equal(linked,expected.size);return {linked,archiveOnly:a.units.length-linked};
 }
 module.exports={audit,activeArchive};
+

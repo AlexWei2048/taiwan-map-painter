@@ -51,7 +51,7 @@ function backActions(){
  back.id='villageReturnParent';all.id='villageReturnAll';bar.append(back);if(parent.county)bar.append(all);return bar;
 }
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261223-yilan807-direct-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
+async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261223-combined-extra-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
 function ballotOptions(office=context.office){if(office==='national-assembly'&&context.year===2005)return [['party','名单票（政党或联盟）']];if(office==='township'&&[2014,2018,2022,2026].includes(context.year))return [['regional','乡镇市长'],['mountain','山地少数民族区长']];if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
 function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);const selected=ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':ids[0]||'regional';if(context.office==='township'&&context.county&&selected==='regional'&&typeof manifest!=='undefined'&&manifest){const ordinary=datasetFor('regional'),indigenous=datasetFor('mountain');if(indigenous?.counties.some(x=>x.name===context.county)&&!ordinary?.counties.some(x=>x.name===context.county))return 'mountain';}return selected}
 function cycleDataset(m,office,year,ballot){
@@ -93,7 +93,7 @@ async function resolveTownScope({office,year,ballot='regional',county,town,distr
  return {villageTown:codes[0],villageDistrict:districtCode,villageBallot:ballot};
 }
 const historicReferenceRevisionFiles=new Set(["assets/village-elections/2004-president-regional/10001.json","assets/village-elections/2004-president-regional/10006.json","assets/village-elections/2004-president-regional/10019.json","assets/village-elections/2002-council-regional/63000.json","assets/village-elections/2002-mayor-regional/63000.json","assets/village-elections/2004-legislative-regional/63000.json","assets/village-elections/2005-national-assembly-party/63000.json","assets/village-elections/2004-president-regional/63000.json","assets/village-elections/2006-mayor-regional/63000.json","assets/village-elections/2006-council-regional/63000.json","assets/village-elections/2008-president-regional/63000.json","assets/village-elections/2008-legislative-regional/63000.json","assets/village-elections/2008-legislative-party/63000.json","assets/village-elections/2008-legislative-plains/63000.json","assets/village-elections/2008-legislative-mountain/63000.json","assets/village-elections/1992-legislative-regional/10016.json","assets/village-elections/1994-governor-regional/10016.json","assets/village-elections/1994-provincial-council-regional/10016.json","assets/village-elections/1995-legislative-regional/10016.json","assets/village-elections/1996-national-assembly-regional/10016.json","assets/village-elections/1996-president-regional/10016.json","assets/village-elections/1997-mayor-regional/10016.json","assets/village-elections/1998-council-regional/10016.json","assets/village-elections/1998-legislative-regional/10016.json","assets/village-elections/1998-township-regional/10016.json","assets/village-elections/2000-president-regional/10016.json","assets/village-elections/2001-legislative-regional/10016.json","assets/village-elections/2001-mayor-regional/10016.json","assets/village-elections/2002-council-regional/10016.json","assets/village-elections/2002-township-regional/10016.json","assets/village-elections/2004-legislative-regional/10016.json","assets/village-elections/2004-president-regional/10016.json","assets/village-elections/2005-council-regional/10016.json","assets/village-elections/2005-mayor-regional/10016.json","assets/village-elections/2005-national-assembly-party/10016.json","assets/village-elections/2005-township-regional/10016.json","assets/village-elections/2008-legislative-mountain/10016.json","assets/village-elections/2008-legislative-party/10016.json","assets/village-elections/2008-legislative-plains/10016.json","assets/village-elections/2008-legislative-regional/10016.json","assets/village-elections/2008-president-regional/10016.json"]);
-async function shard(entry){if(shardCache.has(entry.file))return shardCache.get(entry.file);const revision=['assets/village-elections/2026-council-plains/10002.json','assets/village-elections/2026-council-mountain/10002.json'].includes(entry.file)?'?v=20261223-yilan807-direct-v1':historicReferenceRevisionFiles.has(entry.file)?'?v=20261223-1993-mayor-v2':/^assets\/village-elections\/(?:1997-mayor-regional|2001-mayor-regional|2001-legislative-(?:plains|mountain)|2004-president-regional|2002-council-(?:regional|plains)|2005-township-regional|2016-legislative-(?:plains|mountain))\//.test(entry.file)?'?v=20261223-1993-mayor-v2':/^assets\/village-elections\/(2009-(?:mayor|council|township)-(?:regional|plains|mountain)\/|2010-(?:mayor|council)-(?:regional|plains|mountain)\/|(?:1996|2000)-president-regional\/|2005-national-assembly-party\/|(?:1997|2001)-mayor-regional\/|2005-mayor-regional\/|2004-legislative-(?:regional|plains|mountain)\/|2008-(?:president|legislative)-(?:regional|party|plains|mountain)\/|2012-(?:president|legislative)-(?:regional|party|plains|mountain)\/|2018-|2014-(?:mayor|township|council)-(?:regional|plains|mountain)\/)/.test(entry.file)?'?v=20261222-rebuild1':'';const x=await json(entry.file+revision),errors=C.validate(x);if(errors.length)throw Error(errors.join('；'));shardCache.set(entry.file,x);while(shardCache.size>6)shardCache.delete(shardCache.keys().next().value);return x}
+async function shard(entry){if(shardCache.has(entry.file))return shardCache.get(entry.file);const revision=["assets/village-elections/2026-council-plains/10002.json","assets/village-elections/2026-council-plains/10004.json","assets/village-elections/2026-council-plains/63000.json","assets/village-elections/2026-council-plains/64000.json","assets/village-elections/2026-council-plains/67000.json","assets/village-elections/2026-council-mountain/10002.json","assets/village-elections/2026-council-mountain/10004.json","assets/village-elections/2026-council-mountain/63000.json","assets/village-elections/2026-council-mountain/64000.json","assets/village-elections/2026-council-mountain/67000.json","assets/village-elections/2026-council-mountain/68000.json"].includes(entry.file)?'?v=20261223-combined-extra-v1':historicReferenceRevisionFiles.has(entry.file)?'?v=20261223-1993-mayor-v2':/^assets\/village-elections\/(?:1997-mayor-regional|2001-mayor-regional|2001-legislative-(?:plains|mountain)|2004-president-regional|2002-council-(?:regional|plains)|2005-township-regional|2016-legislative-(?:plains|mountain))\//.test(entry.file)?'?v=20261223-1993-mayor-v2':/^assets\/village-elections\/(2009-(?:mayor|council|township)-(?:regional|plains|mountain)\/|2010-(?:mayor|council)-(?:regional|plains|mountain)\/|(?:1996|2000)-president-regional\/|2005-national-assembly-party\/|(?:1997|2001)-mayor-regional\/|2005-mayor-regional\/|2004-legislative-(?:regional|plains|mountain)\/|2008-(?:president|legislative)-(?:regional|party|plains|mountain)\/|2012-(?:president|legislative)-(?:regional|party|plains|mountain)\/|2018-|2014-(?:mayor|township|council)-(?:regional|plains|mountain)\/)/.test(entry.file)?'?v=20261222-rebuild1':'';const x=await json(entry.file+revision),errors=C.validate(x);if(errors.length)throw Error(errors.join('；'));shardCache.set(entry.file,x);while(shardCache.size>6)shardCache.delete(shardCache.keys().next().value);return x}
 async function geometry(files){const out=[];for(const path of files){if(!geometryCache.has(path)){const repair=root.VillageGeometryRepair;
  const [rows,pack]=await Promise.all([json(path+'?v=20261212-historical1'),repair?.eligible(path)?repair.load(json):null]);
  if(!Array.isArray(rows)||!rows.length)throw Error('地图分片无效：'+path);
@@ -123,7 +123,11 @@ async function boundaryOverlay({office,year,ballot,county='',town=''}){
 }
 async function loadDataset(d,run,registry,geometryRunCache){
  const entries=d.counties.filter(c=>!context.county||c.name===context.county);if(!entries.length)return null;const shards=await Promise.all(entries.map(shard));
- const candidates=new Map(shards.flatMap(s=>s.candidates.map(c=>[c.id,c]))),units=shards.flatMap(s=>s.units),matches=new Map(),geometryByCounty=new Map(),countyGeometry=new Map();
+ const candidates=new Map(shards.flatMap(s=>s.candidates.map(c=>[c.id,c]))),units=shards.flatMap(s=>s.units.map(u=>{
+ // Hsinchu 2026 legacy intake kept internal town keys while later verified rows use official directory codes. Normalize presentation only, not original stored unit identity.
+ if(s.year===2026&&s.office==='council'&&s.countyCode==='10004'&&['plains','mountain'].includes(s.ballot)&&s.coverageScope==='hc811_'+s.ballot+'_verified_partial_villages'&&/^source:2026-mayor:10004:/.test(u.townCode)&&/^\d{3}$/.test(u.cecTownId))return {...u,townCode:'10004'+u.cecTownId};
+ return u;
+})),matches=new Map(),geometryByCounty=new Map(),countyGeometry=new Map();
  // Dates come from the original county shard, not the election-year dropdown.
  // Group identical file lists to avoid repeatedly fetching national reference shards.
  const groups=new Map();for(const s of shards){const plan=C.shardGeometrySelection(registry,s);geometryByCounty.set(s.countyCode,plan);if(plan.status==='boundary_pending')continue;const key=JSON.stringify(plan.files);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s)}
@@ -335,35 +339,35 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  if(held1996){const x=note('1996年原台南县新营市兴安里：原件有效98票、实投89票、无效票-9，暂不纳入村里统计；其余原统计单元保留。本级统计非全县完整汇总，上级原表不改。');x.id='villageTainan1996PartialScope';host.append(x);}
  const hasKhReportingSplit=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='kh803_mountain_disjoint_from_original_reporting');
  if(hasKhReportingSplit){
-  const scope=note('高雄山地原住民议员：这里仅显示可独立核对的 520 个统计单元，不是选区总票表。另有 294 组既有原印统计保留在数据完整度。地图仅用 2026-11-26 参考图资显示匹配的单村里，非投票日法定边界；40 组合报保留表格，不着色。');
+  const scope=note('高雄山地原住民议员：这里仅显示可独立核对的 520 个统计单元，不是选区总票表。另有 294 组既有原印统计保留在数据完整度。480个单里及40组合报整组使用 2026-11-26 参考图资，非投票日法定边界；合报不拆票。');
   scope.id='villageKhMountain803Scope';host.append(scope);
  }
 
  const hasKhPlainsSplit=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='kh803_plains_disjoint_from_original_reporting');
  if(hasKhPlainsSplit){
-  const scope=note('高雄平地原住民议员：这里仅显示单独核验的 518 个统计单元，不是选区总票表。另有 296 组既有原印统计保留在数据完整度。地图仅用 2026-11-26 参考图资显示匹配的单村里，非投票日法定边界；34 组合报保留票表，不着色。');
+  const scope=note('高雄平地原住民议员：这里仅显示单独核验的 518 个统计单元，不是选区总票表。另有 296 组既有原印统计保留在数据完整度。484个单里及34组合报整组使用 2026-11-26 参考图资，非投票日法定边界；合报不拆票。');
   scope.id='villageKhPlains803Scope';host.append(scope);
  }
  const hasTainanMountainSplit=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='tn798_mountain_disjoint_from_original_reporting');
  if(hasTainanMountainSplit){
-  const scope=note('台南山地原住民议员：下表仅含已逐项核对的 463 个原列单位。另有 125 组原印统计保留在数据完整度，不与下表重复计数。麻豆区 0423 所保留原印口径，不将 3 张有效票分给中兴里或兴农里。仅 420 个独立单位可用 2026-11-26 图资参考着色，非投票日法定边界；43 组合报仍只列票表。');
+  const scope=note('台南山地原住民议员：下表仅含已逐项核对的 463 个原列单位。另有 125 组原印统计保留在数据完整度，不与下表重复计数。麻豆区 0423 所保留原印口径，不将 3 张有效票分给中兴里或兴农里。420 个独立单位可用 2026-11-26 图资参考着色，非投票日法定边界；43 组合报整组着色、不拆票。');
   scope.id='villageTainanMountain798Scope';host.append(scope);
  }
  const scopedTaipei=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.countyCode==='63000'&&s.year===2026&&s.office==='council'&&/^tp786-(plains|mountain)-nlsc-single-village$/.test(s.scopedReference?.kind||''));
  if(scopedTaipei){
-  const scope=note('台北平地与山地少数民族议员的单里地图分别使用 2026-11-26 参考图资，非投票日法定边界。原表合报只列票表，不拆分票数、不着色。');
+  const scope=note('台北平地440个单里、8组合报，山地434个单里、11组合报地图使用 2026-11-26 参考图资，非投票日法定边界。原表合报整组着色，不拆分票数；原印无选举人显示真实零。');
   scope.id='villageTaipei786ReferenceScope';host.append(scope);
  }
  const scopesTaoyuan=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].filter(s=>s.countyCode==='68000'&&s.year===2026&&s.office==='council'&&/^ty790_(plains|mountain)_disjoint_from_original_reporting$/.test(s.coverageScope||''));
  if(scopesTaoyuan.length){
   const breakdown=[...new Set(scopesTaoyuan.map(s=>s.ballot==='plains'?'平地430组；另有99组留存原印档案':'山地358组；另有170组留存原印档案'))].join('；');
   const dated=scopesTaoyuan.some(s=>s.scopedReference?.date==='2026-11-26');
-  const scope=note('桃园少数民族议员：'+breakdown+'。这里只列本批可核的村里资料，不是全选区合计；合报不拆，待核辖里不分配。'+(dated?'仅单里使用 2026-11-26 参考图资着色，非投票日法定边界；合报只列票表。':'本批未接村里地图。'));
+  const scope=note('桃园少数民族议员：'+breakdown+'。这里只列本批可核的村里资料，不是全选区合计；合报不拆，待核辖里不分配。'+(dated?'单里及已核实的整组合报使用 2026-11-26 参考图资着色，非投票日法定边界；合报整组显示，不拆票。':'本批未接村里地图。'));
   scope.id='villageTaoyuan790Scope';host.append(scope);
  }
  const hc811=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^hc811_(plains|mountain)_verified_partial_villages$/.test(s.coverageScope||''));
  if(hc811){
-  const scope=note('新竹县少数民族议员：平地仅收录峨眉、新埔5个单村；山地仅收录尖石、宝山、五峰、新埔20个单村，不是全乡或全选区合计。着色采用2026-11-26参考图资，非投票日法定边界；合报不拆。');
+  const scope=note('新竹县少数民族议员：平地仅收录94个单村；山地仅收录104个单村，不是全乡或全选区合计。着色采用2026-11-26参考图资，非投票日法定边界；合报不拆。');
   scope.id='villageHsinchu811Scope';host.append(scope);
  }
  const hsinchuMountainScope=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='hc777_ten_disjoint_source_villages');
@@ -383,7 +387,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  }
  const tainanPlainsReference=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='tn798_plains_421_single_reference_only');
  if(tainanPlainsReference){
-  const scope=note('台南市平地少数民族议员：421个已匹配的单里使用 2026-11-26 参考图资，非投票日法定边界。四处图资异体字按市府同代码名册对照；47组合报只保留票表，不拆票、不着色。');
+  const scope=note('台南市平地少数民族议员：421个已匹配的单里使用 2026-11-26 参考图资，非投票日法定边界。四处图资异体字按市府同代码名册对照；47组合报整组着色，不拆票；仍保留原票表。');
   scope.id='villageTainan798PlainsRefScope';host.append(scope);
  }
  const changhuaScopes=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^ch783_(plains|mountain)_verified_whole_villages_from_archive$/.test(s.coverageScope||''));
