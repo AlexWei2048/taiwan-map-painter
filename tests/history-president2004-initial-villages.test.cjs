@@ -12,8 +12,8 @@ test('2004 presidential original village records retain whole verified towns and
   const combined=V.shardCombinedReferences(s,features);assert.equal(combined.size,s.countyCode==='09007'?6:0);if(s.countyCode==='09007'){assert.equal(s.units.filter(u=>u.unitType==='combined').length,7);assert.equal([...combined.values()].flatMap(g=>g.memberIds).length,15);assert.equal(s.units.filter(u=>!m.has(u.id)&&!combined.has(u.id)).length,1);}groups+=combined.size;
   rows+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.reduce((n,u)=>n+Object.values(u.statistics).filter(Number.isInteger).length,0);maps+=m.size;
  }
- assert.deepEqual([rows,votes,stats,maps,groups,checks],[7413,14826,29652,3741,6,39898]);
- assert.equal(proof.heldOriginalUnits,383);assert.equal(proof.heldOriginalUnits-read('assets/village-elections/2004-president-regional/09007.json').units.length,375);assert.equal(Object.keys(proof.orthographyAdjudications).length,36);assert.deepEqual(proof.initialAccepted.units,6287);
+ assert.deepEqual([rows,votes,stats,maps,groups,checks],[7772,15544,31088,3879,6,42201]);
+ assert.equal(proof.heldOriginalUnits,24);assert.equal(proof.heldOriginalUnits-read('assets/village-elections/2004-president-regional/09007.json').units.length,16);assert.equal(Object.keys(proof.orthographyAdjudications).length,40);assert.deepEqual(proof.initialAccepted.units,6287);
  const h=read('assets/history-president-2004.json'),j=h.judicialRecount;assert.deepEqual(h.national.candidate_totals.map(c=>c.votes),[6471970,6442452]);assert.deepEqual(j.candidateVotes,[6461177,6435614]);assert.equal(j.margin,25563);assert.equal(j.validVotesDerived,12896791);assert.equal(j.courtLocalVoteTables,null);assert.equal(j.courtCast,null);assert.equal(j.courtInvalid,null);assert.equal(h.national.valid_votes,12914422);assert.deepEqual(j.initialNational,proof.initialNational);
 });
 test('2004 presidential audit rejects changed original figures, geographic scope, references and lower-level recount claim',()=>{
@@ -102,4 +102,43 @@ test('2004 Nantou, Tainan and Taitung five complete original township returns, 8
   for(const mut of [u=>u.votes[0][1]++,u=>u.nantouTainanTaitungOriginalEvidence.nccuStats[0]++,u=>u.nantouTainanTaitungOriginalEvidence.decRosterId='wrong']){const z=structuredClone(s);mut(z.units.find(u=>u.nantouTainanTaitungOriginalEvidence&&u.townOfficial===x.town));assert.ok(rec.reconcile(z).issues.length);}
  }
  assert.deepEqual([n,maps,aliases],[86,51,2]);
+});
+
+test('2004 five partially reconciled town returns retain 17 excluded source rows; 50 original full villages and 49 references',()=>{
+ const p=read('reports/research-handoffs/20261223-2004-ntt-partial/proof.json');let n=0,maps=0,hold=0;
+ for(const [scope,x] of Object.entries(p.scopes)){
+  const co=scope.split(':')[0],s=read('assets/village-elections/2004-president-regional/'+co+'.json'),units=s.units.filter(u=>u.nttPartialOriginalEvidence&&u.townOfficial===x.town),plan=V.shardGeometrySelection(registry,s),m=V.shardReferenceMatches(s,plan.files.flatMap(read));
+  assert.equal(units.length,x.good.length);assert.deepEqual(rec.reconcile(s).issues,[]);assert.deepEqual(V.validate(s),[]);assert.equal(plan.exactElectionDayBoundary,false);assert.equal(s.coverage.status,'partial');assert.ok(s.coverage.remainingTowns.includes(x.town));
+  assert.ok(x.held.every(r=>!s.units.some(u=>u.townOfficial===x.town&&u.originalReportingCode===r.code&&(u.unitType==='village'||!u.groupOriginalEvidence||m.has(u.id)))));
+  assert.ok(x.good.every(r=>!x.held.some(h=>h.name.split('、').includes(r.name))));
+  for(const r of x.good){const u=units.find(u=>u.originalReportingCode===r.code);assert.equal(u.nameOfficial,r.name);assert.deepEqual(u.votes.map(v=>v[1]),r.votes);assert.deepEqual(Object.values(u.statistics),r.stats);assert.equal(m.get(u.id)?.id??null,r.mapId);n++;if(m.has(u.id))maps++;}
+  hold+=x.held.length;
+  for(const mut of [u=>u.votes[0][1]++,u=>u.nttPartialOriginalEvidence.nccuStats[0]++,u=>u.nttPartialOriginalEvidence.decRosterId='wrong']){const z=structuredClone(s);mut(z.units.find(u=>u.nttPartialOriginalEvidence&&u.townOfficial===x.town));assert.ok(rec.reconcile(z).issues.length);}
+ }
+ assert.deepEqual([n,maps,hold],[50,49,17]);
+});
+
+test('2004 five counties ten full/partial towns:278 original complete village rows, 89 references, 4 original same-code aliases and 26 held rows',()=>{
+ const p=read('reports/research-handoffs/20261223-2004-five-county-original/proof.json');let n=0,maps=0,hold=0,aliases=0,full=0;
+ for(const [scope,x] of Object.entries(p.scopes)){
+  const co=scope.split(':')[0],s=read('assets/village-elections/2004-president-regional/'+co+'.json'),units=s.units.filter(u=>u.remaining2004OriginalEvidence&&u.townOfficial===x.town),plan=V.shardGeometrySelection(registry,s),m=V.shardReferenceMatches(s,plan.files.flatMap(read));
+  assert.equal(units.length,x.good.length);assert.deepEqual(rec.reconcile(s).issues,[]);assert.deepEqual(V.validate(s),[]);assert.equal(s.coverage.status,'partial');assert.equal(s.coverage.remainingTowns.includes(x.town),x.held.length>0);
+  assert.ok(x.held.every(r=>!s.units.some(u=>u.townOfficial===x.town&&u.originalReportingCode===r.code&&(u.unitType==='village'||!u.groupOriginalEvidence||m.has(u.id)))));
+  assert.ok(x.good.every(r=>!x.held.some(h=>h.name.split('、').includes(r.name))));
+  for(const r of x.good){const u=units.find(u=>u.originalReportingCode===r.code);assert.equal(u.nameOfficial,r.name);assert.deepEqual(u.votes.map(v=>v[1]),r.votes);assert.deepEqual(Object.values(u.statistics),r.stats);assert.equal(m.get(u.id)?.id??null,r.mapId);n++;if(m.has(u.id)){maps++;assert.equal(plan.exactElectionDayBoundary,false);}if(r.name!==r.nccuName){aliases++;assert.ok(!m.has(u.id));}}
+  hold+=x.held.length;if(!x.held.length)full++;
+  for(const mut of [u=>u.votes[0][1]++,u=>u.remaining2004OriginalEvidence.nccuStats[0]++,u=>u.remaining2004OriginalEvidence.decRosterId='wrong']){const z=structuredClone(s);mut(z.units.find(u=>u.remaining2004OriginalEvidence&&u.townOfficial===x.town));assert.ok(rec.reconcile(z).issues.length);}
+ }
+ assert.deepEqual([n,maps,hold,aliases,full],[278,89,26,4,5]);
+});
+
+test('2004 explicitly printed 31 original reporting units remain table only; no regrouped or inferred full village map',()=>{
+ const p=read('reports/research-handoffs/20261223-2004-original-group-table/proof.json');let n=0,combined=0,partial=0;
+ for(const [key,x] of Object.entries(p.scopes)){
+  const co=key.split(':')[0],s=read('assets/village-elections/2004-president-regional/'+co+'.json'),plan=V.shardGeometrySelection(registry,s),features=plan.files.flatMap(read),m=V.shardReferenceMatches(s,features),g=V.shardCombinedReferences(s,features),units=s.units.filter(u=>u.groupOriginalEvidence&&u.townOfficial===x.town);
+  assert.equal(units.length,x.groups.length);assert.deepEqual(rec.reconcile(s).issues,[]);assert.deepEqual(V.validate(s),[]);
+  for(const r of x.groups){const u=units.find(u=>u.originalReportingCode===r.code);assert.equal(u.unitType,r.unitType);assert.equal(u.nameOfficial,r.name);assert.deepEqual(u.originalVillageMembers,r.originalVillageMembers);assert.deepEqual(u.votes.map(v=>v[1]),r.votes);assert.deepEqual(Object.values(u.statistics),r.stats);assert.ok(!m.has(u.id)&&!g.has(u.id));n++;if(u.unitType==='combined')combined++;else partial++;}
+  for(const mutate of [u=>u.originalVillageMembers.push('错误'),u=>u.groupOriginalEvidence.nccuAggregateVotes[0]++,u=>u.unitType='village',u=>u.votes[0][1]++]){const z=structuredClone(s);mutate(z.units.find(u=>u.groupOriginalEvidence&&u.townOfficial===x.town));assert.ok(rec.reconcile(z).issues.length);}
+ }
+ assert.deepEqual([n,combined,partial],[31,19,12]);
 });
