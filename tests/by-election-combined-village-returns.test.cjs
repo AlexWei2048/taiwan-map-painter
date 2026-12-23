@@ -23,7 +23,7 @@ t('combined results replay against formal Form 8 archives, without overlapping a
  const {audit}=require('../scripts/by-election-combined-village-audit.cjs');
  const read=f=>require('../'+f);
  const rows=audit(read,manifest);
- a.deepEqual(rows.map(x=>[x.units,x.voteCells,x.statisticsFields,x.mapRenderable]),[[3,9,12,true],[1,3,4,true],[6,24,24,true],[1,2,4,true],[9,45,36,true]]);
+ a.deepEqual(rows.map(x=>[x.units,x.voteCells,x.statisticsFields,x.mapRenderable]),[[3,9,12,true],[1,3,4,true],[6,24,24,true],[1,2,4,true],[9,45,36,true],[6,18,24,true]]);
 });
 
 t('Nantou station 326 stays one official multi-village group separate from 117 partial village returns',()=>{
