@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "year": 2004,
+  "date": "2004-03-20",
+  "office": "president",
+  "ballot": "regional",
+  "scope": "Official initial March count only; judicial November recalculation published nationally, not infer local levels",
+  "base": "3ae16237ad085e0499cb739c56309b6b92c4f67e",
+  "accepted": {
+    "units": 6287,
+    "towns": 292,
+    "counties": 24,
+    "voteCells": 12574,
+    "statisticsCells": 25148,
+    "historicalReferenceCandidates": 2755
+  },
+  "heldOriginalUnits": 1501,
+  "initialNational": {
+    "votes": [
+      6471970,
+      6442452
+    ],
+    "validVotes": 12914422,
+    "registered": 16507179,
+    "cast": 13251719,
+    "invalid": 337297
+  },
+  "judicialNationwide": {
+    "source": "https://jirs.judicial.gov.tw/GNNWS/NNWSS002-print.asp?id=1743",
+    "document": "Taiwan High Court 93年度選字第2號 official press release 2004-11-04, lines 25–28",
+    "retrieval": "official web index full text verified, direct file HTTP503, no binary hash claim",
+    "uncontested": [
+      6446900,
+      6423906
+    ],
+    "disputedRecognized": [
+      11875,
+      9949
+    ],
+    "misfiledRecognized": [
+      2402,
+      1759
+    ],
+    "candidateVotes": [
+      6461177,
+      6435614
+    ],
+    "validVotesDerived": 12896791,
+    "margin": 25563,
+    "countyAppendix": "Judgment references Appendix 1 national county statistics, appendix bytes not retrieved",
+    "courtLocalVoteTables": null,
+    "courtCast": null,
+    "courtInvalid": null,
+    "formalCECPrimaryReCertification": "No re-proclamation source established; distinguish original CEC and judicial nationwide counts; no redistribution to lower levels"
+  },
+  "mapScope": "2011 historical reference non-election-day; exact same town, name and original reporting code corroborated with December 2004 formal legislative shard; 2755 geometry ids verified original pins and name/town/polygon, not website integration"
+}

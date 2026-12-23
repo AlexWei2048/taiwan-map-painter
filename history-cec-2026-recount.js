@@ -154,6 +154,7 @@
   }
 };
  const source='https://web.cec.gov.tw/central/article/66717',date='2026-12-18';
+ const courtStatistics=Object.freeze({"mayor:10015":{"invalidVotes":2993,"source":"https://www.judicial.gov.tw/tw/cp-1888-1667962-d4251-1.html","publicationDate":"2026-12-14","pdfSHA256":"bc9e8902afaa22607045e1c1cccf1b3c82eda7617a94da99cfa63def7f4d6bd5","candidateVotes":[41006,62548,62786,621],"scope":"county","actualBallotsCast":null},"council:66000:04":{"invalidVotes":1806,"source":"https://www.judicial.gov.tw/tw/cp-1888-1665964-d2623-1.html","publicationDate":"2026-12-11","pdfSHA256":"432984f740a4eced0e66adf154da068cd7a58ebdb0471a66d375d88d17711d19","candidateVotes":[5139,9791,22816,18428,216,13348,24644,11068,11383],"scope":"district","actualBallotsCast":null}});
  const originalByView=new WeakMap();
  function verified(snapshot,{year,level,contestId}){
   snapshot=originalByView.get(snapshot)||snapshot;
@@ -168,7 +169,8 @@
    rows.push({number,id,name:x.candidate_name,openingVotes,recountVotes,elected});
   }
   if(rows.reduce((n,r)=>n+r.openingVotes,0)!==contest.valid_votes)return null;
-  return {date,source,rows,level,contestId,derived:rows.reduce((n,r)=>n+r.recountVotes,0)};
+  const court=courtStatistics[contestId],courtInvalid=court&&court.scope===level&&JSON.stringify(court.candidateVotes)===JSON.stringify(rows.map(r=>r.recountVotes))?court:null;
+  return {date,source,rows,level,contestId,derived:rows.reduce((n,r)=>n+r.recountVotes,0),courtInvalid};
  }
  // Only update complete, named jurisdictions published by CEC. The official
  // opening snapshot and all smaller-scope votes remain intact.
@@ -191,7 +193,7 @@
   const view={...snapshot,
    contests:snapshot.contests.map(c=>{
     const x=byContest.get(c.contest_id);
-    return x?{...c,valid_votes:x.derived,ballots_cast:null,invalid_votes:null,turnout_source:null,tally_basis:'certified_recount',tally_date:date,tally_source:source}:c;
+    return x?{...c,valid_votes:x.derived,ballots_cast:null,invalid_votes:x.courtInvalid?.invalidVotes??null,invalid_votes_source:x.courtInvalid?{kind:'court_recount_reported_invalid',url:x.courtInvalid.source,date:x.courtInvalid.publicationDate,pdfSHA256:x.courtInvalid.pdfSHA256}:null,turnout_source:null,tally_basis:'certified_recount',tally_date:date,tally_source:source}:c;
    }),
    candidacies:snapshot.candidacies.map(c=>{
     const item=byCandidate.get(c.candidacy_id);
@@ -228,6 +230,7 @@
   const note=e('p','中选会12月18日重行审定的结果适用于本'+(x.level==='county'?'县':'选区')+'，当选人不变。'+
    (applied?'有效票为本场候选人重计票数合计。未公布同口径实投及下级重计明细的，不与初次开票统计混用。':'初次开票与重计候选票分列。'));
   const link=e('a','查看中选会说明');link.href=x.source;link.target='_blank';link.rel='noopener';note.append(' ',link);box.append(note);
+  if(x.courtInvalid){const proof=e('p','同次法院重计公告明确无效票 '+x.courtInvalid.invalidVotes.toLocaleString('zh-CN')+' 张；实投未单独公布，不将有效加无效推为正式实投。');proof.id=id+'CourtInvalid';const a=e('a','法院无效票原件');a.href=x.courtInvalid.source;a.target='_blank';a.rel='noopener';proof.append(' ',a);box.append(proof);}
   const wrap=e('div');wrap.className='history-table-wrap';const tbl=e('table'),head=e('thead'),h=e('tr');
   for(const l of ['号次','候选人','初次开票','重计后票数','重计得票率','当选']){const t=e('th',l);t.scope='col';h.append(t);}
   head.append(h);tbl.append(head);const tbody=e('tbody');
