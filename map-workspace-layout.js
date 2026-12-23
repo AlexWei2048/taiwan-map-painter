@@ -104,7 +104,7 @@
   const omitted=Number(legend.dataset.partyCollapseCount)||0;partyMore.hidden=!(sideLegend&&historical&&omitted>0);partyMore.setAttribute('aria-expanded',String(allParties));partyMore.textContent=allParties?'收起次要政党':'展开其余 '+omitted+' 个政党';
   if(sideLegend){legendSvg.setAttribute('viewBox',box.join(' '));legendSvg.setAttribute('width',box[2]);legendSvg.setAttribute('height',box[3]);legendSvg.style.aspectRatio=box[2]+' / '+box[3];}
   const legendParent=sideLegend?legendSvg:map;if(legend&&legend.parentElement!==legendParent)legendParent.append(legend);
-  syncHistoryParty();
+  syncHistoryParty();refreshRailLegend();
  }
  function rateBar(value,color){const rate=Number(value);if(value==null||!Number.isFinite(rate)||rate<0||rate>100)return null;const track=create('div','map-stat-track'),fill=create('div','map-stat-fill');track.setAttribute('aria-hidden','true');fill.style.width=rate+'%';if(color)fill.style.backgroundColor=color;track.append(fill);return track}
  function metricCardState(label,value,group,separateBallots=false){
@@ -139,13 +139,21 @@
  const syncAll=()=>{refresh();window.dispatchEvent(new Event('island-map-rail-change'))};
  let lastLegendWidth=0,legendResizeFrame=0;
  function refreshRailLegend(){if(root.classList.contains('map-rail-resizing'))return;const width=rail.hidden?0:rail.clientWidth;if(width===lastLegendWidth)return;lastLegendWidth=width;cancelAnimationFrame(legendResizeFrame);legendResizeFrame=requestAnimationFrame(()=>{if(window.History2022View?.active()&&!document.body.classList.contains('by-election-mode'))window.History2022View.refreshLegend?.();else if(typeof renderLegend==='function'&&!document.body.classList.contains('by-election-mode')&&typeof data!=='undefined'&&data)renderLegend()})}
- if(typeof ResizeObserver!=='undefined')new ResizeObserver(refreshRailLegend).observe(rail);
+ // Rail width changes are caused by viewport resizing, rail refresh/toggle,
+ // or the explicitly settled splitter. Avoid observing the element we move
+ // legend nodes into, a resize-observer feedback loop in WebKit.
+ window.addEventListener('resize',refreshRailLegend);
  root.addEventListener('island-map-split-settled',refreshRailLegend);
  wide.addEventListener('change',syncAll);desktop.addEventListener('change',syncAll);
- new MutationObserver(refresh).observe(document.body,{attributes:true,attributeFilter:['class']});
- if(index)new MutationObserver(refresh).observe(index,{attributes:true,attributeFilter:['hidden']});
- new MutationObserver(refresh).observe($('canvas'),{attributes:true,attributeFilter:['class']});
- if(legend)new MutationObserver(refresh).observe(legend,{childList:true,subtree:true});
+ // Legend relocation and rail class changes resize observed elements.
+ // Batch mutation-triggered writes in the next frame instead of mutating
+ // the observed layout while the engine is delivering resize notifications.
+ let refreshFrame=0;
+ function scheduleRefresh(){if(!refreshFrame)refreshFrame=requestAnimationFrame(()=>{refreshFrame=0;refresh()})}
+ new MutationObserver(scheduleRefresh).observe(document.body,{attributes:true,attributeFilter:['class']});
+ if(index)new MutationObserver(scheduleRefresh).observe(index,{attributes:true,attributeFilter:['hidden']});
+ new MutationObserver(scheduleRefresh).observe($('canvas'),{attributes:true,attributeFilter:['class']});
+ if(legend)new MutationObserver(scheduleRefresh).observe(legend,{childList:true,subtree:true});
  window.IslandMapLayout={expanded,allowed,mobileLegendMode,legendBelowMode,refresh,updateOverview,decorateMetrics,rateBar,backToMap,attachBy,showAllParties:()=>allParties,indexParent:()=>root.classList.contains('map-rail-open')?rail:root,pageScrollWheel:()=>allowed()};
  refresh();
 })();

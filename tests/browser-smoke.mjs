@@ -5448,7 +5448,11 @@ test('Village canvas label hierarchy matches geographic scope',{timeout:180000},
  await page.waitForFunction(()=>state.villageTown&&document.querySelectorAll('#regions path[data-region]').length===data.villages.filter(f=>f.townId===state.villageTown).length);
  await check('village',1,true);
  const labelsBefore=await page.locator('#labels [data-number-key]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.label,n.dataset.numberKey]));await page.locator('#zoomIn').click();await page.waitForTimeout(250);assert.deepEqual(await page.locator('#labels [data-number-key]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.label,n.dataset.numberKey])),labelsBefore);await page.locator('#fit').click();
- const numbered=page.locator('#mapNumberKeyRows tr:not([data-unplaced-label])').first();assert.ok(await numbered.count(),'Dense township has numbered index');const numberId=await numbered.getAttribute('data-region');await numbered.locator('button').click();assert.ok(await page.evaluate(id=>state.fills.villages[id],numberId),'Index selects exact village');
+ const locatable=await page.evaluate(()=>{const ids=new Set([...document.querySelectorAll('#labels text[data-label]')].map(n=>n.dataset.label).concat([...document.querySelectorAll('#mapNumberKeyRows tr[data-region]')].map(n=>n.dataset.region)));return [...document.querySelectorAll('#regions path[data-region]')].every(n=>ids.has(n.dataset.region));});
+ assert.ok(locatable,'Every actual village must be locatable by map label or index');
+ const numbered=page.locator('#mapNumberKeyRows tr:not([data-unplaced-label])').first(),unplaced=page.locator('#mapNumberKeyRows tr[data-unplaced-label]').first(),index=await numbered.count()?numbered:unplaced;
+ if(await index.count()){const id=await index.getAttribute('data-region');await index.locator('button').click();assert.ok(await page.evaluate(id=>state.fills.villages[id],id),'Index selects exact village');}
+ else{const label=page.locator('#labels text[data-label]').first(),id=await label.getAttribute('data-label');await label.dispatchEvent('click');assert.ok(await page.evaluate(id=>state.fills.villages[id],id),'Full name selects exact village when all names fit');}
  await page.locator('#undo').click();assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.villages)),initial);
  await page.locator('#villageTown').selectOption('');await check('town',9);
  await page.locator('#county').selectOption('');await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length===7780,{},{timeout:90000});await check('county',18);

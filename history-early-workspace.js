@@ -432,10 +432,22 @@ function sharedEarlyCountyLabels(group,fs,t,font,area,town=false){
  const frames=insetFramesFor(fs);
  // Use the actual historical frame inventory, not the hidden regular map's scope.
  const layout={...t,area,insetFrames:frames};
- const placed=town?townNameLabelLayout(named,layout,font,area,null):uniformHistoricalCountyLayout(named,layout,font,area,null);
- if(typeof archiveNearbyNameFit==='function'){
-  const known=new Set(placed.map(q=>q.f.id)),used=placed.map(q=>q.rect),routes=placed.filter(q=>q.leaderPoints).map(q=>q.leaderPoints);
-  for(const f of named.filter(f=>!known.has(f.id))){const p=archiveNearbyNameFit(f,layout,f.name,font,used,area,null,named,routes);if(p){placed.push({f,...p,text:f.name});used.push(p.rect);if(p.leaderPoints)routes.push(p.leaderPoints)}}
+ let placed=town?townNameLabelLayout(named,layout,font,area,null):uniformHistoricalCountyLayout(named,layout,font,area,null);
+ function nearbyMissing(labels,size){
+  if(typeof archiveNearbyNameFit!=='function')return labels;
+  const known=new Set(labels.map(q=>q.f.id)),used=labels.map(q=>q.rect),routes=labels.filter(q=>q.leaderPoints).map(q=>q.leaderPoints);
+  for(const f of named.filter(f=>!known.has(f.id))){const p=archiveNearbyNameFit(f,layout,f.name,size,used,area,null,named,routes);if(p){labels.push({f,...p,text:f.name});used.push(p.rect);if(p.leaderPoints)routes.push(p.leaderPoints)}}return labels;
+ }
+ placed=nearbyMissing(placed,font);
+ // A dense early township view may need a slightly more compact uniform
+ // font. Never shrink single labels, and only accept a revision that
+ // restores actual names without losing any previously visible places.
+ if(town&&placed.length<named.length){const initialFont=font;
+  for(const size of [initialFont*.92,initialFont*.84,initialFont*.76,18].map(n=>Math.max(18,n)).filter(n=>n<initialFont)){
+   const candidate=nearbyMissing(townNameLabelLayout(named,layout,size,area,null),size),seen=new Set(candidate.map(q=>q.f.id));
+   if(candidate.length>placed.length&&placed.every(q=>seen.has(q.f.id))){placed=candidate;font=size}
+   if(placed.length===named.length)break;
+  }
  }
  // A county composed of detached islands may not have a polygon wide
  // enough for its county name. Label the verified inset frame in open
