@@ -398,7 +398,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  }
  const yilan807=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='yl807_'+s.ballot+'_verified_partial_villages');
  if(yilan807){
-  const scope=note('宜兰县少数民族议员：仅显示已核实的平地 123 个、山地 109 个单村统计单元，并非县或选区总票。地图用 2026-11-26 参考图资，不是投票日法定边界；合报及待核范围不分摊。');
+  const scope=note('宜兰县少数民族议员：仅显示已核实的平地 152 个、山地 124 个单村统计单元，并非县或选区总票。地图用 2026-11-26 参考图资，不是投票日法定边界；合报及待核范围不分摊。');
   scope.id='villageYilan807Scope';host.append(scope);
  }
  const scopeNotice=coverageNotice(d,true);if(d.ballot!=='all'&&scopeNotice){const status=note(scopeNotice);status.id='villagePartialCoverage';host.append(status)}
