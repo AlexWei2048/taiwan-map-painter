@@ -116,18 +116,54 @@ function directExtension(read,s,parent){
  }
  return {checks,issues:[]};
 }
-function audit(read,s,parent){return s.acceptance?.directExtensionUnits?directExtension(read,s,parent):auditPrior(read,s,parent);}
+
+const noticePath='reports/research-handoffs/20261224-hsinchu-original-notice/compact-proof.json';
+const noticeScopePath='reports/research-handoffs/20261224-hsinchu-original-notice/initial-scopes.json';
+const noticeGeometryPath='reports/research-handoffs/20261224-hsinchu-original-notice/geometry-proof.json';
+const noticeSource='822-official-notice-20261224';
+function noticeExtension(read,s,parent){
+ const b=s.ballot,proof=read(noticePath),scopes=read(noticeScopePath),geo=read(noticeGeometryPath),rows=proof.rows[b],newRows=s.units.filter(u=>u.sourceId===noticeSource),prior=s.units.filter(u=>u.sourceId!==noticeSource);
+ A.deepEqual([proof.initialSha256,proof.correctionSha256,proof.workbookSha256,proof.sourceMapSha256,proof.canonicalSha256],['82fb7f280c961b829e25e199c0c65ce95db3faced2928a3113b4f4ebe63fcfdf',SHA,'c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd','892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d','3d3879a6bf43a6300c26a45478c41883fea994cd8807d50fae422579367dd1f4']);
+ A.equal(Object.keys(scopes).length,492);A.equal(geo.records.length,145);A.equal(geo.electionDayLegalBoundary,false);
+ A.deepEqual([rows.length,newRows.length,s.acceptance.noticeExtensionUnits,s.units.length],b==='plains'?[73,73,73,167]:[72,72,72,176]);
+ const oldResult=directExtension(read,{...s,units:prior},parent);let checks=oldResult.checks;
+ const raw=read('assets/village-precincts/2026-council-'+b+'-10004.json').stations,archive=read(expanded(b)).units, by=new Map(raw.map(x=>[x.contestId+':'+x.station,x])),used=new Set(prior.flatMap(u=>u.stationIds.map(z=>u.contestId+':'+z))),ids=new Set(prior.map(u=>u.id)),maps=new Set(prior.map(u=>s.scopedReference.unitCodes[u.id][0])),label=b==='plains'?'平地':'山地';
+ A.equal(by.size,492);
+ for(const q of rows){
+  const id='2026-11-28:'+q.contest+':'+q.town+':'+q.name,u=newRows.find(x=>x.id===id);A.ok(u&&!ids.has(id)&&!maps.has(q.mapCode));ids.add(id);maps.add(q.mapCode);
+  const gg=geo.records.find(x=>x.contest===q.contest&&x.town===q.town&&x.village===q.name);
+  A.ok(gg&&gg.sourceValid&&gg.renderValid&&gg.projectionDifference<1e-7&&!gg.rawOverlap.length&&!gg.invalidNeighbors.length&&!gg.renderOverlap.length);A.equal(gg.code,q.mapCode);
+  A.deepEqual([u.countyCode,u.contestId,u.townOfficial,u.nameOfficial,u.unitType,u.sourceCode,u.sourceReportingKey,u.townCode],['10004',q.contest,q.town,q.name,'village',null,q.reportingKey,q.townCode]);
+  A.deepEqual([u.statistics,Object.fromEntries(u.votes),u.stationIds,s.scopedReference.unitCodes[u.id]],[q.statistics,q.votes,q.sourceRows.map(x=>x.station),[q.mapCode,q.mapName]]);
+  const a=archive.filter(z=>z.reportingKey===q.reportingKey);A.equal(a.length,1);A.deepEqual([a[0].originalMembers,a[0].statisticsAfter,a[0].candidateVotesControlOnly,a[0].stationEvidence.map(z=>z.station).sort()],[[q.name],q.statistics,q.votes,u.stationIds.slice().sort()]);
+  const st=new Map();
+  for(const t of q.sourceRows){
+   const k=q.contest+':'+t.station,z=by.get(k),n=scopes[t.station];A.ok(z&&n&&!used.has(k)&&!amended.includes(t.station));used.add(k);st.set(t.station,z);
+   A.deepEqual([z.townOfficial,z.originalLabels,[z.sourceLocator.row,...z.sourceLocator.continuationRows]],[q.town,[q.name],t.rows]);
+   A.deepEqual([n.page,n.ballot,n.town,n.indigenousVillage,n.indigenousNeighbor],[t.noticePage,t.noticeBallot,t.noticeTown,t.noticeVillage,t.noticeNeighbors]);
+   if(z.statistics.registered_voters>0)A.ok(n.town===q.town&&n.indigenousVillage===q.name&&n.ballot.includes(label)&&n.indigenousNeighbor);
+   checks+=F.length+u.votes.length;
+  }
+  A.ok(raw.filter(z=>z.contestId===q.contest&&z.statistics.registered_voters>0&&scopes[z.station].town===q.town&&scopes[z.station].ballot.includes(label)&&scopes[z.station].indigenousVillage.split('\n').includes(q.name)).every(z=>st.has(z.station)));
+  for(const k of F)A.equal([...st.values()].reduce((n,z)=>n+z.statistics[k],0),u.statistics[k]);
+  for(const [key,v] of u.votes)A.equal([...st.values()].reduce((n,z)=>n+z.votes.find(x=>x[0]===key)[2],0),v);
+  checks+=F.length+u.votes.length;
+ }
+ return {checks,issues:[]};
+}
+
+function audit(read,s,parent){return s.acceptance?.noticeExtensionUnits?noticeExtension(read,s,parent):s.acceptance?.directExtensionUnits?directExtension(read,s,parent):auditPrior(read,s,parent);}
 
 function activeArchive(read,s,p){
  A.equal(p,expanded(s.ballot));
- const a=read(p),expected=new Set(read(xinpuPath).rows.filter(x=>x.ballot===s.ballot).map(x=>x.archiveKey));if(s.acceptance?.directExtensionUnits){for(const z of read(directPath).groups.filter(x=>x.ballot===s.ballot))for(const k of z.archiveExactKeys)expected.add(k);}let linked=0;
+ const a=read(p),expected=new Set(read(xinpuPath).rows.filter(x=>x.ballot===s.ballot).map(x=>x.archiveKey));if(s.acceptance?.directExtensionUnits){for(const z of read(directPath).groups.filter(x=>x.ballot===s.ballot))for(const k of z.archiveExactKeys)expected.add(k);}if(s.acceptance?.noticeExtensionUnits){for(const z of read(noticePath).rows[s.ballot])expected.add(z.reportingKey);}let linked=0;
  for(const row of a.units){
   const hits=s.units.filter(u=>row.contestId===u.contestId&&(row.stationEvidence?.some(e=>u.stationIds.includes(e.station))||row.townOfficial===u.townOfficial&&row.originalMembers.includes(u.nameOfficial)));
   if(!hits.length){A.ok(!expected.has(row.reportingKey));continue}
   A.equal(hits.length,1);A.ok(expected.has(row.reportingKey));A.deepEqual(row.originalMembers,[hits[0].nameOfficial]);
   A.deepEqual([row.statisticsAfter,row.candidateVotesControlOnly],[hits[0].statistics,Object.fromEntries(hits[0].votes)]);linked++;
  }
- A.equal(linked,2+(s.acceptance?.directExtensionUnits??0));A.equal(linked,expected.size);return {linked,archiveOnly:a.units.length-linked};
+ A.equal(linked,2+(s.acceptance?.directExtensionUnits??0)+(s.acceptance?.noticeExtensionUnits??0));A.equal(linked,expected.size);return {linked,archiveOnly:a.units.length-linked};
 }
 module.exports={audit,activeArchive};
 

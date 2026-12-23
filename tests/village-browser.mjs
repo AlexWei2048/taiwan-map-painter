@@ -866,11 +866,11 @@ test('Taoyuan 2026 Indigenous village tables keep the original Ta-yuan joint res
 
 test('Hsinchu County 2026 maps show only amendment-qualified partial scopes',{timeout:120000},async t=>{
  const p=await page(t,route('council',2026,'新竹县','plains'));
- for(const [b,n,total] of [['plains',94,621],['mountain',104,8700]]){
+ for(const [b,n,total] of [['plains',167,1188],['mountain',176,9292]]){
   await p.selectOption('#villageBallot',b);
   await p.waitForFunction(([b,n])=>HistoryVillages.getData()?.d?.ballot===b&&HistoryVillages.getData().matches.size===n,[b,n]);
   const scope=p.locator('#villageHsinchu811Scope');await scope.waitFor();
-  assert.match(await scope.innerText(),/94个单村.*104个单村.*不是全乡或全选区合计/);
+  assert.match(await scope.innerText(),/167个单村.*176个单村.*不是全乡或全选区合计/);
   assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界/);
   const x=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,d.matches.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]});
   assert.deepEqual(x,[b,n,n,total]);
