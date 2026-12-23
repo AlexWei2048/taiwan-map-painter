@@ -2057,7 +2057,7 @@ function checkedTaipei2001Ind(s){
 function taipei2001IndPlan(registry,s){
  const pending={status:'boundary_pending',version:null,date:null,files:[]};if(!checkedTaipei2001Ind(s))return pending;
  const file='assets/village-history/2011-01-01/63000-2008-reference.json',hash='9259b40a6a411d3fc78a8014b5392a14129dc54d7b85ed41830e3ce2e11b7395',v=registry.versions?.find(q=>q.version===s.historicalReferenceScope.version&&q.date==='2011-01-01'&&q.available===true&&q.status==='historical_reference'&&q.exactElectionDayBoundary===false&&JSON.stringify(q.electionScope)===JSON.stringify({'2001-12-01':{'legislative':['plains','mountain']}}));
- if(!v||v.sha256!==hash||v.countyFiles?.['63000']!==file||v.renderSHA256ByCounty?.['63000']!==hash)return pending;
+ if(!v||v.sha256!=='b1436614bd44923b83e90b66c992327f2bf9e68c6c115306b936f504df9263b4'||v.countyFiles?.['63000']!==file||v.renderSHA256ByCounty?.['63000']!==hash)return pending;
  return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[file],source:v.source,sha256:hash,attribution:v.attribution,exactElectionDayBoundary:false};
 }
 function taipei2001IndMatches(s,features,combined=false){
