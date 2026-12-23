@@ -7,10 +7,10 @@ for(const [key,p] of Object.entries(S.scopes))test(key+' official direct origina
  const r=R.reconcile(s);assert.deepEqual(r.issues,[]);assert.ok(r.checks>0);
  assert.equal(s.units.length,p.units);assert.equal(s.units.reduce((n,u)=>n+u.votes.length,0),p.votes);
  const plan=C.shardGeometrySelection(G,s);
- if(p.mapReferences){
+ if(p.mapReferences||p.combinedMapReferences){
   assert.equal(plan.status,'historical_reference');assert.equal(plan.exactElectionDayBoundary,false);
   const features=JSON.parse(fs.readFileSync(plan.files[0]));
-  assert.equal(C.shardReferenceMatches(s,features).size,p.mapReferences);
+  assert.equal(C.shardReferenceMatches(s,features).size,p.mapReferences);assert.equal(C.shardCombinedReferences(s,features).size,p.combinedMapReferences||0);
  }
  const mutated=structuredClone(s);mutated.units[0].originalReportingKey='fake';assert.ok(R.reconcile(mutated).issues.some(x=>x.field==='cec2016_direct_original_row'));
 });

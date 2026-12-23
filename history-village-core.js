@@ -408,7 +408,7 @@ function checkedRegional2016(s){
 }
 const indigenous2016First=Object.freeze({"10014":147,"63000":454});
 const indigenous2016Stable=Object.freeze({"plains-10002":[233,233],"plains-10005":[275,274],"plains-10013":[451,438],"mountain-10002":[233,233],"mountain-10005":[275,274],"mountain-10013":[451,438],"mountain-10017":[157,156]});
-const indigenous2016Direct=Object.freeze({"plains-09020":[6,0],"plains-10004":[185,184],"plains-10007":[498,458],"plains-10008":[246,238],"plains-10009":[293,291],"plains-10010":[247,242],"plains-10015":[176,174],"plains-10016":[15,0],"plains-10017":[149,148],"plains-10018":[119,117],"plains-10020":[2,0],"plains-64000":[388,332],"plains-65000":[1003,992],"plains-66000":[613,605],"plains-67000":[612,602],"plains-68000":[494,491],"mountain-09020":[6,0],"mountain-10004":[185,184],"mountain-10007":[498,458],"mountain-10008":[246,238],"mountain-10009":[293,291],"mountain-10010":[247,242],"mountain-10015":[176,174],"mountain-10016":[15,0],"mountain-10018":[119,117],"mountain-10020":[2,0],"mountain-64000":[388,332],"mountain-65000":[1003,992],"mountain-66000":[613,605],"mountain-67000":[612,602],"mountain-68000":[494,491]});
+const indigenous2016Direct=Object.freeze({"plains-09020":[6,0],"plains-10004":[185,184],"plains-10007":[498,458],"plains-10008":[246,238],"plains-10009":[293,291],"plains-10010":[247,242],"plains-10015":[176,174],"plains-10016":[15,7],"plains-10017":[149,148],"plains-10018":[119,117],"plains-10020":[2,0],"plains-64000":[388,332],"plains-65000":[1003,992],"plains-66000":[613,605],"plains-67000":[612,602],"plains-68000":[494,491],"mountain-09020":[6,0],"mountain-10004":[185,184],"mountain-10007":[498,458],"mountain-10008":[246,238],"mountain-10009":[293,291],"mountain-10010":[247,242],"mountain-10015":[176,174],"mountain-10016":[15,7],"mountain-10018":[119,117],"mountain-10020":[2,0],"mountain-64000":[388,332],"mountain-65000":[1003,992],"mountain-66000":[613,605],"mountain-67000":[612,602],"mountain-68000":[494,491]});
 function checkedIndigenous2016(s){
  const a=s?.historicalReferenceScope,cs=s?.candidates;
  const ballot=s?.ballot,stable=s?.coverageScope==='cec2016_direct_indigenous_village_returns'?indigenous2016Direct[ballot+'-'+s?.countyCode]:indigenous2016Stable[ballot+'-'+s?.countyCode];
@@ -418,6 +418,23 @@ function checkedIndigenous2016(s){
  const n=ballot==='plains'?13:10,prefix='legislative:2016:'+ballot+':全部地区（含金门、马祖）:2016年'+(ballot==='plains'?'平地':'山地')+'原住民立委选举:';
  return Array.isArray(cs)&&cs.length===n&&new Set(cs.map(a=>a.number)).size===n&&cs.every(a=>String(a.number).match(/^[0-9]+$/)&&
     Number(a.number)>=1&&Number(a.number)<=n&&a.id===a.candidacyRef&&a.id===prefix+a.number+':'+a.name&&a.listBallot===false);
+}
+const indigenous2016Offshore=Object.freeze({"plains-09020":[0,6],"mountain-09020":[0,6],"plains-10016":[7,6],"mountain-10016":[7,6]});
+function directIndigenousOffshoreCombined(s,features){
+ const out=new Map(),spec=indigenous2016Offshore[s?.ballot+'-'+s?.countyCode];
+ if(!spec||s.coverageScope!=='cec2016_direct_indigenous_village_returns'||!checkedIndigenous2016(s))return out;
+ const a=s.historicalReferenceScope, c=a.combinedCodes;if(!c||Object.keys(c).length!==spec[1])return out;
+ const idx=new Map();for(const f of usableVillageFeatures(s,features))idx.set(f.id,idx.has(f.id)?null:f);
+ const used=new Set(Object.values(a.unitCodes));
+ for(const u of s.units){
+  if(!Object.hasOwn(c,u.id)||u.unitType!=='combined'||u.county!==s.county)continue;
+  const ids=c[u.id],names=u.nameOfficial.split('、'),members=ids.map(x=>idx.get(x));
+  if(ids.length<2||ids.length!==names.length||new Set(ids).size!==ids.length||ids.some(x=>used.has(x))||members.some((f,i)=>!f||!f.d||f.county!==s.county||f.townId!==u.townCode||f.nameOfficial!==names[i]))return new Map();
+  const box=[0,1,2,3].map(i=>(i<2?Math.min:Math.max)(...members.map(f=>f.box[i])));
+  out.set(u.id,{id:u.id,county:u.county,town:u.town,name:u.name,box,center:members[0].center,labelAnchor:members[0].labelAnchor,memberIds:ids,d:members.map(f=>f.d).join(' ')});
+  ids.forEach(x=>used.add(x));
+ }
+ return out.size===spec[1]?out:new Map();
 }
 function checkedLegislative2016Reference(s){
  return s?.ballot==='regional'?checkedRegional2016(s):s?.ballot==='party'?checkedParty2016(s):checkedIndigenous2016(s);
@@ -2237,6 +2254,7 @@ function combinedDisplayUnits(s,features){
  return units.filter(u=>!omitted.has(u));
 }
 function shardCombinedReferencesBase(s,features){
+ if(s?.coverageScope==='cec2016_direct_indigenous_village_returns'&&indigenous2016Offshore[s.ballot+'-'+s.countyCode])return directIndigenousOffshoreCombined(s,features);
  if(s?.coverageScope==='matsu1991_contemporary_village_group_returns')return matsu1991Combined(s,features);
  if(s?.coverageScope==='matsu2001_official_station_scope_corrected')return matsu2001Combined(s,features);
  if(s?.coverageScope==='matsu1995_1998_official_station_scope_corrected')return matsuEarlyCombined(s,features);

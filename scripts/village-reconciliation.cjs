@@ -722,7 +722,7 @@ function reconcile(s){
    issues.push({scope:u.id,field:'cec2016_indigenous_ballot_scope',state:'conflict'});
   if(s.coverageScope==='cec2016_direct_indigenous_village_returns'){
    const proof=read('reports/research-handoffs/20261223-2016-native-direct/scope.json',x=>JSON.parse(fs.readFileSync(x))).scopes[s.ballot+'-'+s.countyCode];
-   if(!proof||proof.units!==s.units.length||proof.mapReferences!==Object.keys(s.historicalReferenceScope?.unitCodes||{}).length)return {checks,issues:[...issues,{scope:c,field:'cec2016_direct_fixed_scope',state:'conflict'}]};
+   if(!proof||proof.units!==s.units.length||proof.mapReferences!==Object.keys(s.historicalReferenceScope?.unitCodes||{}).length||(proof.combinedMapReferences||0)!==Object.keys(s.historicalReferenceScope?.combinedCodes||{}).length)return {checks,issues:[...issues,{scope:c,field:'cec2016_direct_fixed_scope',state:'conflict'}]};
    const original=new Map(proof.originalRecords.map(r=>[r[0],r]));
    for(const u of s.units){
     const r=original.get(u.id);
