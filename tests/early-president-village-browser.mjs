@@ -1,9 +1,10 @@
+const pre2002=JSON.parse(await readFile(new URL('../reports/research-handoffs/20261223-taipei-pre2002-reference-supplement/pre2002-proof.json',import.meta.url))).scopes;
 import {test,before,after} from 'node:test';import assert from 'node:assert/strict';import {chromium} from 'playwright';import {readFile} from 'node:fs/promises';
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8920/';let b;before(async()=>b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH,args:['--no-sandbox','--disable-dev-shm-usage']}));after(()=>b?.close());
 const m=JSON.parse(await readFile(new URL('../assets/village-elections/manifest.json',import.meta.url)));
 for(const year of [1996,2000])for(const e of m.datasets.find(d=>d.id===year+'-president-regional').counties)test(year+' president '+e.name+' verified village scope',{timeout:90000},async t=>{
- const expected=JSON.parse(await readFile(new URL('../'+e.file,import.meta.url)));const maps=Object.keys(expected.historicalReferenceScope.unitCodes).length;
- const u=expected.units.find(x=>Object.hasOwn(expected.historicalReferenceScope.unitCodes,x.id)&&x.statistics.valid_votes>0);
+ const expected=JSON.parse(await readFile(new URL('../'+e.file,import.meta.url)));const codes=(expected.countyCode==='63000'?pre2002[[expected.year,expected.office,expected.ballot].join('-')]?.unitCodes:null)||expected.historicalReferenceScope.unitCodes,maps=Object.keys(codes).length;
+ const u=expected.units.find(x=>Object.hasOwn(codes,x.id)&&x.statistics.valid_votes>0);
  const p=await b.newPage({viewport:{width:e.code==='09007'?430:1200,height:840}});t.after(()=>p.close());let errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/president/'+year+'/'+encodeURIComponent(e.name)+'?level=village');await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(c=>HistoryVillages.getData()?.shards?.[0]?.countyCode===c,e.code);
  const rebuilt=JSON.parse(await readFile(new URL('../assets/reverse-split-references.json',import.meta.url))).cases[[expected.year,expected.office,expected.ballot,e.code].join('-')];
@@ -15,3 +16,4 @@ for(const year of [1996,2000])for(const e of m.datasets.find(d=>d.id===year+'-pr
  if(u){await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));}
  assert.deepEqual(errs,[]);
 });
+

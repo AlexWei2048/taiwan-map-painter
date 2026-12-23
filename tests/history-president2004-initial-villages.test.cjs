@@ -12,8 +12,8 @@ test('2004 presidential original village records retain whole verified towns and
   const combined=V.shardCombinedReferences(s,features);assert.equal(combined.size,s.countyCode==='09007'?6:0);if(s.countyCode==='09007'){assert.equal(s.units.filter(u=>u.unitType==='combined').length,7);assert.equal([...combined.values()].flatMap(g=>g.memberIds).length,15);assert.equal(s.units.filter(u=>!m.has(u.id)&&!combined.has(u.id)).length,1);}groups+=combined.size;
   rows+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.reduce((n,u)=>n+Object.values(u.statistics).filter(Number.isInteger).length,0);maps+=m.size;
  }
- assert.deepEqual([rows,votes,stats,maps,groups,checks],[6970,13940,27880,3394,6,36936]);
- assert.equal(proof.heldOriginalUnits,826);assert.equal(proof.heldOriginalUnits-read('assets/village-elections/2004-president-regional/09007.json').units.length,818);assert.equal(Object.keys(proof.orthographyAdjudications).length,32);assert.deepEqual(proof.initialAccepted.units,6287);
+ assert.deepEqual([rows,votes,stats,maps,groups,checks],[7201,14402,28804,3531,6,38433]);
+ assert.equal(proof.heldOriginalUnits,595);assert.equal(proof.heldOriginalUnits-read('assets/village-elections/2004-president-regional/09007.json').units.length,587);assert.equal(Object.keys(proof.orthographyAdjudications).length,33);assert.deepEqual(proof.initialAccepted.units,6287);
  const h=read('assets/history-president-2004.json'),j=h.judicialRecount;assert.deepEqual(h.national.candidate_totals.map(c=>c.votes),[6471970,6442452]);assert.deepEqual(j.candidateVotes,[6461177,6435614]);assert.equal(j.margin,25563);assert.equal(j.validVotesDerived,12896791);assert.equal(j.courtLocalVoteTables,null);assert.equal(j.courtCast,null);assert.equal(j.courtInvalid,null);assert.equal(h.national.valid_votes,12914422);assert.deepEqual(j.initialNational,proof.initialNational);
 });
 test('2004 presidential audit rejects changed original figures, geographic scope, references and lower-level recount claim',()=>{
@@ -42,4 +42,22 @@ test('2004 Taichung preserves 43 original rows and corrects only archive parent 
  }
  const s=read('assets/village-elections/2004-president-regional/10006.json'),u=s.units.find(u=>u.nameOfficial==='和盛村');assert.equal(u.townOfficial,'石岡鄉');assert.match(u.archiveReportingKey,/:015:0289$/);assert.match(u.profileArchiveReportingKey,/:014:0289$/);
  u.archiveTownCodeAdjudication.officialTown='外埔鄉';assert.ok(rec.reconcile(s).issues.some(x=>x.field==='original_archive_parent_adjudication'));assert.deepEqual(read('assets/village-elections/2004-president-regional/10019.json').coverage.remainingTowns,['西區']);
+});
+
+test('2004 Taichung West 23 independent original village rows and 22 references, two duplicate labels stay outside production',()=>{
+ const s=read('assets/village-elections/2004-president-regional/10019.json'),p=read('reports/research-handoffs/20261223-2004-taichung-west-partial/proof.json'),units=s.units.filter(u=>u.townCode==='10019040');
+ assert.equal(units.length,23);assert.equal(s.coverage.excludedOriginalUnits,2);assert.deepEqual(s.coverage.remainingTowns,['西區']);assert.deepEqual(rec.reconcile(s),{checks:1132,issues:[]});
+ const plan=V.shardGeometrySelection(registry,s),m=V.shardReferenceMatches(s,plan.files.flatMap(read));assert.equal(m.size,172);assert.equal(plan.exactElectionDayBoundary,false);
+ for(const u of units){const r=p.admitted[u.originalReportingCode];assert.equal(u.nameOfficial,r.name);assert.deepEqual(u.votes.map(x=>x[1]),r.votes);assert.deepEqual(Object.values(u.statistics),r.stats);assert.equal(m.get(u.id)?.id??null,r.mapId);}
+ assert.equal(units.filter(u=>m.has(u.id)).length,22);assert.ok(!units.some(u=>['0039','0050'].includes(u.originalReportingCode)));assert.deepEqual(p.heldCombined,[3001,3510,8239,6632,6511,121]);
+ for(const change of [x=>x.units.at(-1).votes[0][1]++,x=>x.units.at(-1).nameOfficial='吉龍里',x=>x.units.at(-1).westPartialOriginalEvidence.decRosterId='bad',x=>x.coverage.excludedOriginalUnits=0,x=>x.units.at(-1).originalReportingCode='0050']){const x=structuredClone(s);change(x);assert(rec.reconcile(x).issues.some(i=>i.state==='conflict'));}
+});
+
+test('2004 north Taipei 16 towns exact, Wugu overlap preserved as two original groups without double-counting or false coloring',()=>{
+ const s=read('assets/village-elections/2004-president-regional/10001.json'),r=rec.reconcile(s),p=read('reports/research-handoffs/20261223-2004-north-taipei-original-town-reconciliation/proof.json');
+ assert.deepEqual(r,{checks:5458,issues:[]});assert.deepEqual(V.validate(s),[]);assert.equal(s.units.length,1013);assert.equal(s.units.filter(u=>u.northTaipeiOriginalEvidence).length,208);
+ assert.equal(s.coverage.status,'partial');assert.deepEqual(s.coverage.remainingTowns,['五股鄉']);assert.equal(s.coverage.excludedOriginalUnits,0);
+ const a=s.units.find(u=>u.originalReportingCode==='0852'),b=s.units.find(u=>u.originalReportingCode==='0853');assert.equal(a.unitType,'unresolved');assert.equal(b.unitType,'combined');assert.deepEqual(a.votes.map(v=>v[1]),[606,575]);assert.deepEqual(b.votes.map(v=>v[1]),[716,607]);assert.deepEqual(a.statistics,{registered_voters:1610,ballots_cast:1206,valid_votes:1181,invalid_votes:25});assert.deepEqual(b.statistics,{registered_voters:1610,ballots_cast:1339,valid_votes:1323,invalid_votes:16});
+ const plan=V.shardGeometrySelection(registry,s),m=V.shardReferenceMatches(s,plan.files.flatMap(read));assert.equal(plan.exactElectionDayBoundary,false);assert.equal(m.size,115);assert.ok(!m.has(a.id)&&!m.has(b.id));assert.deepEqual(s.units.reduce((acc,u)=>acc.map((n,i)=>n+[...u.votes.map(v=>v[1]),...Object.values(u.statistics)][i]),[0,0,0,0,0,0]),[1000265,1130615,2685778,2183828,2130880,52948]);
+ for(const mutate of [x=>x.units.find(u=>u.originalReportingCode==='0852').unitType='village',x=>x.units.find(u=>u.originalReportingCode==='0853').votes[0][1]++,x=>x.units.find(u=>u.originalReportingCode==='0853').originalVillageMembers.pop(),x=>x.units.find(u=>u.northTaipeiOriginalEvidence).northTaipeiOriginalEvidence.decRosterCode='wrong',x=>x.coverage.status='complete']){const x=structuredClone(s);mutate(x);assert.ok(rec.reconcile(x).issues.some(i=>i.state==='conflict'));}
 });

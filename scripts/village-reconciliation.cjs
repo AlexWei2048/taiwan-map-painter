@@ -157,12 +157,23 @@ function reconcilePresident2004Initial(s){
  const decUnits=new Map((dec?.units||[]).map(u=>[u.id,u]));
  const neihuProof=s.countyCode==='63000'?read('reports/research-handoffs/20261223-president2004-neihu-roster-adjudication/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==proof.neihuRosterAdjudication.sourceSHA256)throw Error('Neihu proof source hash mismatch');return JSON.parse(b)}):null;
  const nextYearUnits=neihuProof?new Map(read('assets/village-elections/2005-national-assembly-party/63000.json',p=>JSON.parse(fs.readFileSync(p))).units.map(u=>[u.id,u])):new Map();
+ const northProof=s.countyCode==='10001'?read('reports/research-handoffs/20261223-2004-north-taipei-original-town-reconciliation/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==proof.northTaipeiOriginalTownAdjudication.sha256)throw Error('North Taipei original proof hash mismatch');return JSON.parse(b)}):null;
+ const northRows=new Map(Object.values(northProof?.towns||{}).flatMap(x=>x.good).map(r=>[r.townCode.slice(-3)+':'+r.code,r]));
+ if(northProof){const u=s.units.filter(u=>u.northTaipeiOriginalEvidence),g=u.filter(u=>u.unitType!=='village');
+  ok(northRows.size===208&&u.length===208&&g.length===2&&g.some(u=>u.originalReportingCode==='0852'&&u.unitType==='unresolved')&&g.some(u=>u.originalReportingCode==='0853'&&u.unitType==='combined')&&s.coverage.status==='partial'&&s.coverage.excludedOriginalUnits===0&&s.coverage.remainingTowns.join(',')==='五股鄉'&&same(northProof.wuguOriginalScope.aggregateNccuAndTV,{votes:[1322,1182],stats:[3220,2545,2504,41]}),s.county,'north_taipei_whole_original_scope');
+ }
+ const westProof=s.countyCode==='10019'?read('reports/research-handoffs/20261223-2004-taichung-west-partial/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==proof.taichungWestPartialAdjudication.sha256)throw Error('West partial original proof source hash mismatch');return JSON.parse(b)}):null;
+ if(westProof){
+  const codes=['0039','0050'],h=westProof.held,values=r=>[...r.votes,...r.stats];
+  ok(Object.keys(westProof.admitted).length===23&&same(Object.keys(h),codes)&&codes.every(k=>h[k].name==='吉龍里'&&h[k].code===k&&h[k].townCode==='10019040'&&decUnits.get(h[k].decRosterId)?.nameOfficial==='吉龍里'&&decUnits.get(h[k].decRosterId)?.originalReportingCode===k)&&same(codes.map(k=>values(h[k])).reduce((a,b)=>a.map((v,i)=>v+b[i]),[0,0,0,0,0,0]),westProof.heldCombined)&&same(westProof.heldCombined,[3001,3510,8239,6632,6511,121])&&same(westProof.fullTown,[31775,33079,81959,65942,64854,1088])&&codes.every(k=>!s.units.some(u=>u.townCode==='10019040'&&u.originalReportingCode===k))&&s.coverage.status==='partial'&&s.coverage.excludedOriginalUnits===2,s.county,'west_partial_held_original_scope');
+ }
+
  for(const u of s.units){
   const key=u.id.split(':').slice(-2).join(':'),r=q.rows[key],ref=refs[key],scope=u.id;
   if(!r||seen.has(key)){ok(false,scope,'original_village_scope');continue;}seen.add(key);
   const [o,d,l]=r.archiveCode;
   const expectedId=s.countyCode.slice(0,2)+':'+s.countyCode.slice(2)+':00:'+key;
-  ok(u.id===expectedId&&u.originalReportingKey===expectedId&&u.originalReportingCode===r.key[1]&&u.archiveReportingKey===o.slice(0,2)+':'+o.slice(2)+':00:'+d+':'+l&&u.profileArchiveReportingKey===r.profileArchiveCode.join(':')&&u.countyCode===s.countyCode&&u.county===q.county&&u.unitType==='village'&&u.sourceCode===null&&u.tallyBasis===s.tallyBasis&&u.nameOfficial===r.name&&u.town===r.town&&norm(u.townOfficial)===norm(r.townOfficial)&&u.contestId===con.contest_id,scope,'original_village_scope');
+  ok(u.id===expectedId&&u.originalReportingKey===expectedId&&u.originalReportingCode===r.key[1]&&u.archiveReportingKey===o.slice(0,2)+':'+o.slice(2)+':00:'+d+':'+l&&u.profileArchiveReportingKey===r.profileArchiveCode.join(':')&&u.countyCode===s.countyCode&&u.county===q.county&&u.unitType===(r.unitType||'village')&&u.sourceCode===null&&u.tallyBasis===s.tallyBasis&&u.nameOfficial===r.name&&u.town===r.town&&norm(u.townOfficial)===norm(r.townOfficial)&&u.contestId===con.contest_id,scope,'original_village_scope');
   ok(same(u.nccuNameVariant??null,proof.orthographyAdjudications[s.countyCode+':'+key]??null),scope,'nccu_orthographic_evidence');
   if(r.originalCECName!==undefined){const evidence=neihuProof?.rows[key],a=u.neihuRosterAdjudication,other=decUnits.get(r.sameYearRosterUnitId),next=nextYearUnits.get(r.nextYearRosterUnitId),expected={originalCECName:r.originalCECName,sameYearRosterUnitId:r.sameYearRosterUnitId,sameYearRosterCode:r.sameYearRosterCode,nextYearRosterUnitId:r.nextYearRosterUnitId,nextYearRosterCode:r.nextYearRosterCode,nccuName:r.nccuName,codeOffset:r.codeOffset,originalNameAdjudicated:r.originalNameAdjudicated};
    ok(same(evidence,r)&&same(a,expected)&&u.townCode==='63000100'&&r.nccuName===r.name&&other?.nameOfficial===r.name&&next?.nameOfficial===r.name&&other?.townCode===u.townCode&&next?.townCode===u.townCode&&other?.originalReportingCode===r.sameYearRosterCode&&next?.originalReportingCode===r.nextYearRosterCode&&Number(u.originalReportingCode)-Number(r.sameYearRosterCode)===160&&Number(u.originalReportingCode)-Number(r.nextYearRosterCode)===160&&r.originalNameAdjudicated===(r.originalCECName!==r.name),scope,'neihu_original_label_roster_adjudication');
@@ -171,6 +182,16 @@ function reconcilePresident2004Initial(s){
    const a=u.archiveTownCodeAdjudication,expected={originalVoteArchiveTownCode:'015',originalProfileArchiveTownCode:'014',officialTown:'石岡鄉',sameYearLegislativeUnitId:'03:006:01:014:0289',decision:'官方直接票表、投票统计、政大及同年原区里名册指向同乡；固定电子票表与名录错误挂接乡，其原码保留；两乡父项精确闭合。'};
    ok(same(a,expected)&&r.archiveCode[1]==='015'&&r.profileArchiveCode[1]==='014'&&u.townOfficial==='石岡鄉'&&decUnits.get(expected.sameYearLegislativeUnitId)?.nameOfficial==='和盛村',scope,'original_archive_parent_adjudication');
   }else if(u.archiveTownCodeAdjudication!==undefined)ok(false,scope,'unexpected_archive_parent_adjudication');
+  if(northRows.has(key)){
+   const z=northRows.get(key),d=decUnits.get(z.decRosterId),e=u.northTaipeiOriginalEvidence;
+   const group=z.type&&z.type!=='village',expected={decRosterId:z.decRosterId,decRosterCode:z.decRosterCode,directTownKey:z.directTownKey,archiveTownCode:z.archiveTownCode,profileArchiveTownCode:z.profileArchiveTownCode,nccuName:z.nccuName,originalStationCode:z.originalStationCode??null};
+   const groupOK=z.code==='0852'?u.unitType==='unresolved'&&same(u.originalVillageMembers,['五股村'])&&same(z.votes,[606,575])&&same(z.stats,[1610,1206,1181,25]):z.code==='0853'?u.unitType==='combined'&&same(u.originalVillageMembers,['陸一村','五股村'])&&same(z.votes,[716,607])&&same(z.stats,[1610,1339,1323,16]):false;
+   ok(same(e,expected)&&z.name===u.nameOfficial&&z.townCode===u.townCode&&z.townOfficial===u.townOfficial&&same(z.votes,r.votes)&&same(z.stats,r.stats)&&(!group?d?.nameOfficial===z.name&&d?.originalReportingCode===z.decRosterCode&&d?.townCode===z.townCode:groupOK&&!Object.hasOwn(map,u.id)&&u.sourceScopeNote===z.originalScope),scope,'north_taipei_independent_geographic_evidence');
+  }else if(u.northTaipeiOriginalEvidence!==undefined)ok(false,scope,'unexpected_north_taipei_evidence');
+  if(westProof&&u.townCode==='10019040'){
+   const z=westProof.admitted[u.originalReportingCode],d=decUnits.get(z?.decRosterId),e=u.westPartialOriginalEvidence;
+   ok(!!z&&d?.nameOfficial===z.name&&d?.originalReportingCode===z.code&&d?.townCode===z.townCode&&z.name===u.nameOfficial&&same(z.votes,r.votes)&&same(z.stats,r.stats)&&same(z.archiveCode,r.archiveCode)&&same(z.profileArchiveCode,r.profileArchiveCode)&&same(e,{decRosterId:z.decRosterId,nccuExact:true,sameOriginalTown:true,sourceArchiveParent:z.archiveCode[1],sourceProfileParent:z.profileArchiveCode[1]}),scope,'west_partial_independent_roster');
+  }
   ok(expectedStats.every((k,i)=>u.statistics[k]===r.stats[i]),scope,'original_statistics');
   ok(same(u.votes,ca.map((c,i)=>[c.candidacy_id,r.votes[i]])),scope,'original_votes');
   if(ref){
@@ -183,10 +204,17 @@ function reconcilePresident2004Initial(s){
  for(const [town,units] of towns){
   const p=H.townProfiles.find(r=>r.county===s.county&&r.town===town), rows=H.rows.filter(r=>r.type==='president'&&r.county===s.county&&r.level==='town'&&r.town===town);
   const votes=Object.fromEntries(rows.map(r=>[r.number,r.votes]));
-  const result=compare(units,new Map(ca.map(c=>[c.candidacy_id,c.ballot_number])),p,votes);
+  // A partial village intake is reconciled against the independently retained
+  // two unresolved original rows; they stay out of production units and maps.
+  let auditUnits=units;
+  if(westProof&&town==='西区'){
+   ok(units.length===23&&units.every(u=>Object.hasOwn(westProof.admitted,u.originalReportingCode)),town,'west_partial_admitted_coverage');
+   auditUnits=[...units,...Object.values(westProof.held).map(r=>({statistics:Object.fromEntries(expectedStats.map((k,i)=>[k,r.stats[i]])),votes:ca.map((c,i)=>[c.candidacy_id,r.votes[i]])}))];
+  }
+  const result=compare(auditUnits,new Map(ca.map(c=>[c.candidacy_id,c.ballot_number])),p,votes);
   checks+=result.checks;issues.push(...result.issues.map(i=>({scope:town,...i})));
  }
- if(neihuProof){
+ if(neihuProof||northProof){
   const rows=H.rows.filter(t=>t.type==='president'&&t.county===s.county&&t.level==='county'),result=compare(s.units,new Map(ca.map(c=>[c.candidacy_id,c.ballot_number])),con,Object.fromEntries(rows.map(t=>[t.number,t.votes])));
   checks+=result.checks;issues.push(...result.issues.map(i=>({scope:s.county,...i})));
  }
