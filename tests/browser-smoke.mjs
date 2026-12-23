@@ -896,7 +896,8 @@ test('National council overview labels counties while county views retain all of
  await page.locator('#zoomIn').click();await page.locator('#fit').click();
  for(const q of await national())assert.match(q.text,/(?:[县市]|金门|马祖)$/);
  const saved=await page.evaluate(()=>JSON.stringify(state.predictions));
- await page.locator('#regions path[aria-label^="高雄市"]').click({force:true});
+ await page.locator('#regions path[aria-label^="高雄市"]').click({force:true,noWaitAfter:true});
+ await page.waitForFunction(()=>document.querySelector('#county')?.value==='高雄市');
  assert.equal(await page.locator('#county').inputValue(),'高雄市');
  assert.equal(await page.locator('#predictionDialog').isVisible(),false);
  assert.deepEqual(await missingLabels(page),[]);
@@ -5899,9 +5900,17 @@ test('Taipei 2001 indigenous legislative historical maps preserve whole reportin
   await p.locator('#villageTaipei2001IndigenousScope').waitFor();
   await p.waitForFunction(b=>HistoryVillages.getData()?.shards?.[0]?.ballot===b,ballot);
   const observed=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('63000');return {units:d.units.length,single:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
-  assert.deepEqual(observed,{units:s.units.length,single:56,combined:4,status:'historical_reference',exact:false});
-  assert.equal(await p.locator('#villageMap path[data-unit]').count(),60);
-  assert.equal(await p.locator('#villageMap [data-combined-members]').count(),4);
+  assert.deepEqual(observed,{units:s.units.length,single:ballot==='mountain'?332:295,combined:4,status:'historical_reference',exact:false});
+  assert.equal(await p.locator('#villageMap path[data-unit]').count(),ballot==='mountain'?336:299);
+  // The three merged reference geometries are single original reporting units;
+  // only the four distinct original reporting groups may be counted as combined data.
+  const members=await p.locator('#villageMap path[data-combined-members]').evaluateAll(es=>es.map(e=>({id:e.dataset.unit,n:Number(e.dataset.combinedMembers)})));
+  const actualGroups=Object.keys(s.historicalReferenceScope.combinedCodes).sort();
+  assert.deepEqual(members.filter(m=>actualGroups.includes(m.id)).map(m=>m.id).sort(),actualGroups);
+  assert.equal(actualGroups.length,4);
+  assert.deepEqual(members.filter(m=>!actualGroups.includes(m.id)).map(m=>m.id.split(':').at(-1)).sort(),['0381','1160','1176']);
+  assert.equal(members.length,7);
+  assert.ok(members.every(m=>m.n>=2));
   assert.match(await p.locator('#villageTaipei2001IndigenousScope').innerText(),/合报不拆票/);
   assert.match(await p.locator('#villageTaipei2001IndigenousScope').innerText(),/选举人数、实投、无效未印/);
   const u=s.units.find(x=>Object.hasOwn(s.historicalReferenceScope.combinedCodes,x.id)&&x.statistics.valid_votes>0);
@@ -6008,4 +6017,35 @@ test('Taipei pre-2010 historical reference completes unaffected villages and pre
  assert.deepEqual(data.slice(0,2),[u.votes,u.statistics]);assert.equal(data[2].length,2);
  const held=s.units.find(x=>x.nameOfficial==='興豐里');assert.equal(await p.locator('#villageMap path[data-unit="'+held.id+'"]').count(),0);
  assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
+});
+
+
+test('Taipei pre-2002 original village results use only unchanged historical reference boundaries',{timeout:90000},async t=>{
+ const s=JSON.parse(await readFile(new URL('../assets/village-elections/1994-mayor-regional/63000.json',import.meta.url),'utf8'));
+ const p=await pageFor(t,{width:1200,height:840},false);
+ await p.goto(base+'#/history/mayor/1994/'+encodeURIComponent('台北市')+'?level=village&villageBallot=regional');
+ await p.waitForFunction(()=>window.HistoryVillages?.getData()?.geometryByCounty?.get('63000')?.taipeiPre2002ReferenceSupplement===true);
+ const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('63000');return [d.units.length,d.matches.size,g.exactElectionDayBoundary]});assert.deepEqual(d,[435,370,false]);
+ const u=s.units.find(x=>x.nameOfficial==='仁勇里'),held=s.units.find(x=>x.nameOfficial==='東昌里');
+ assert.equal(await p.locator('#villageMap path[data-unit="'+held.id+'"]').count(),0);
+ await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
+ assert.deepEqual(await p.evaluate(id=>HistoryVillages.getData().units.find(u=>u.id===id).votes,u.id),u.votes);
+});
+test('Presidential 2004 Taichung West original 23 village rows and 22 reference maps remain separate from two disputed original codes',{timeout:90000},async t=>{
+ const s=JSON.parse(await readFile(new URL('../assets/village-elections/2004-president-regional/10019.json',import.meta.url),'utf8'));
+ const p=await pageFor(t,{width:1200,height:840},false);await p.goto(base+'#/history/president/2004/'+encodeURIComponent('台中市')+'?level=village&villageBallot=regional');
+ await p.waitForFunction(()=>window.HistoryVillages?.getData()?.geometryByCounty?.get('10019')?.status==='historical_reference');
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.geometryByCounty.get('10019').exactElectionDayBoundary]}),[211,172,false]);
+ const u=s.units.find(x=>x.townCode==='10019040'&&x.originalReportingCode==='0026');await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
+ assert.deepEqual(await p.evaluate(id=>HistoryVillages.getData().units.find(u=>u.id===id).votes,u.id),u.votes);
+});
+
+
+test('Presidential 2004 north Taipei original town reconciliation preserves Wugu overlapping original groups without village coloring',{timeout:90000},async t=>{
+ const s=JSON.parse(await readFile(new URL('../assets/village-elections/2004-president-regional/10001.json',import.meta.url),'utf8'));
+ const p=await pageFor(t,{width:1200,height:840},false);await p.goto(base+'#/history/president/2004/'+encodeURIComponent('台北县')+'?level=village&villageBallot=regional');
+ await p.waitForFunction(()=>window.HistoryVillages?.getData()?.geometryByCounty?.get('10001')?.status==='historical_reference');
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size,d.geometryByCounty.get('10001').exactElectionDayBoundary]}),[1013,115,0,false]);
+ const u=s.units.find(x=>x.nameOfficial==='八賢村'&&x.townOfficial==='三芝鄉');await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));assert.deepEqual(await p.evaluate(id=>HistoryVillages.getData().units.find(u=>u.id===id).votes,u.id),u.votes);
+ await p.locator('#closeHistoryResult').click();const a=s.units.find(x=>x.originalReportingCode==='0852'),b=s.units.find(x=>x.originalReportingCode==='0853');await p.selectOption('#villageTownFilter',a.townCode);assert.equal(await p.locator('#villageMap path[data-unit="'+a.id+'"]').count(),0);assert.equal(await p.locator('#villageMap path[data-unit="'+b.id+'"]').count(),0);assert.ok((await p.locator('#villageResultsSection').innerText()).includes(a.name));assert.ok((await p.locator('#villageResultsSection').innerText()).includes(b.name));
 });

@@ -18630,7 +18630,7 @@
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
       "reviewId": "20261223-pr515-seven-winner-only-rosters",
-      "reviewedAtMain": "f94e30ef311c57ab0d796340781383d3bf1c85ec",
+      "reviewedAtMain": "3d521749bc92808c6fbf9ba28694456f4114679a",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": true,
@@ -18740,7 +18740,7 @@
           "blob": "99f5856a57ec662253d8666848ab5e2e8277481e"
         },
         {
-          "kind": "audit",
+          "kind": "rule",
           "path": "tests/history-assembly-1991-page49-winners.test.cjs",
           "blob": "36e3cf9a08870b6505f99a5db08c9bdc23c4616b"
         }
@@ -18771,7 +18771,8 @@
           "5404403b7f47ff179ee5a9a5",
           "7953adec0ae98e28ecc1e904"
         ],
-        "netNew": 0
+        "netNew": 0,
+        "receiptSchemaCorrection": "Original verification test pinned unchanged as rule dependency (reports-only audit path rule); source, actual data, live verification and remaining task keys unchanged."
       }
     }
   ],
