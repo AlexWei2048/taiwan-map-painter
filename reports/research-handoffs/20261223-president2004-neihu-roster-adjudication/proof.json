@@ -1,0 +1,1509 @@
+{
+  "date": "2004-03-20",
+  "scope": "臺北市內湖區原開票整里三源裁定；6個連續里名標籤錯移，非改票或拆票；以同年12月及次年5月官方完整名冊同一37條連續代碼偏移160，雙重獨立政大六值逐項確證，CEC原電子與原鏡像同一錯移，TaiwanVotes原地名合併兩條東湖里；原始值及異名保留；司法下級票未取得。",
+  "sourcePins": [
+    [
+      "63000-tickets-L.json",
+      "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/L/63_000_00_000_0000.json",
+      "474eae3af7947fb313a200b1e5d9bbfd6aeb23f0d4e965194fc198fac5688d3f",
+      904607
+    ],
+    [
+      "63000-profiles-L.json",
+      "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/L/63_000_00_000_0000.json",
+      "4f97eda0f802706f9c42f729e2d04f5595fae56615cc9e4e0bc7701b4ebf8efe",
+      245415
+    ],
+    [
+      "63000-profiles-D.json",
+      "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/D/63_000_00_000_0000.json",
+      "6235768f50423d61f8c0a867cd50c70edeacfd478d8ea54fb3bf890e44962977",
+      6662
+    ],
+    [
+      "63000-tickets-D.json",
+      "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/D/63_000_00_000_0000.json",
+      "68048a7ee3791ff8bb1d20409434230508bd70c80861338b079f418349208d7d",
+      24256
+    ],
+    [
+      "elbase-mirror.csv",
+      "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%20%20%2011%E4%BB%BB%E7%B8%BD%E7%B5%B1/elbase.csv",
+      "7f155468e2d3acf1056255dd8cc71011f9e34d706d03f1b2e20cfecfa47645f4",
+      246390
+    ],
+    [
+      "elcand-mirror.csv",
+      "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%20%20%2011%E4%BB%BB%E7%B8%BD%E7%B5%B1/elcand.csv",
+      "f52b420dc30544dbc0e0a92f05e35aecfcfa69db353217c0e77db849b027ca3b",
+      233
+    ],
+    [
+      "elctks-mirror.csv",
+      "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%20%20%2011%E4%BB%BB%E7%B8%BD%E7%B5%B1/elctks.csv",
+      "b0616f6f82f351d22be78d134295e1bb0bb014bdf81b34e08079f0ae4a4fe757",
+      1630275
+    ],
+    [
+      "elprof-mirror.csv",
+      "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%20%20%2011%E4%BB%BB%E7%B8%BD%E7%B5%B1/elprof.csv",
+      "9f8eaf46b974f99211b556baec23b12032075064b328063c46692ab6f8676c51",
+      1422599
+    ],
+    [
+      "elpaty-mirror.csv",
+      "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%20%20%2011%E4%BB%BB%E7%B8%BD%E7%B5%B1/elpaty.csv",
+      "2b7cd6801e8c45981f3358c8146a1be2282f4411c65054bcaee8d886d626ca1e",
+      38
+    ],
+    [
+      "63000-tv.csv",
+      "https://www.taiwanvotes.tw/data/csv/%E7%B8%BD%E7%B5%B1_2004_%E8%87%BA%E5%8C%97%E5%B8%82.csv",
+      "b895b161401c1ff40e9a254851ce50fe22f1cdd4ad9fab2a04078a2255669ee1",
+      113785
+    ],
+    [
+      "nccu-votes.csv",
+      "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E7%B8%BD%E7%B5%B1/%E7%AC%AC11%E4%BB%BB%E7%B8%BD%E7%B5%B1%28%E5%89%AF%E7%B8%BD%E7%B5%B1%29%E9%81%B8%E8%88%89.csv",
+      "7cd32b73123727f8a644d199bde474544c6e851ffbd0a63861e434d28c020029",
+      2502667
+    ],
+    [
+      "nccu-stats.csv",
+      "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E7%B8%BD%E7%B5%B1/%E7%AC%AC11%E4%BB%BB%E7%B8%BD%E7%B5%B1%28%E5%89%AF%E7%B8%BD%E7%B5%B1%29%E9%81%B8%E8%88%89.csv",
+      "71ca4a30b5d2acaa7d604e170274201a6514ec96de6af2af03ba903ba20df368",
+      1734268
+    ]
+  ],
+  "official2010RosterEvidence": "https://nhdo.gov.taipei/cp.aspx?n=EA51ABC8757C9659",
+  "rosterPin": {
+    "2004LegislativeSHA256": "7ed8e9f907fba8f80991cea073bc3f5d4b328e76b7c0f848fd93abb1316d1e6a",
+    "2005AssemblySHA256": "abe88b6ef929ba6354d92b13bfbd81711d80001202d7b2bc4ea9dd99d0552be8"
+  },
+  "rows": {
+    "100:0254": {
+      "key": [
+        "100",
+        "0254"
+      ],
+      "name": "西湖里",
+      "originalCECName": "西湖里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0254"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0254"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        6178,
+        5128,
+        5055,
+        73
+      ],
+      "votes": [
+        2318,
+        2737
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0094",
+      "sameYearRosterCode": "0094",
+      "nextYearRosterUnitId": "01:000:00:003:0094",
+      "nextYearRosterCode": "0094",
+      "nccuName": "西湖里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0255": {
+      "key": [
+        "100",
+        "0255"
+      ],
+      "name": "西康里",
+      "originalCECName": "西康里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0255"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0255"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        6377,
+        5376,
+        5285,
+        91
+      ],
+      "votes": [
+        1957,
+        3328
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0095",
+      "sameYearRosterCode": "0095",
+      "nextYearRosterUnitId": "01:000:00:003:0095",
+      "nextYearRosterCode": "0095",
+      "nccuName": "西康里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0256": {
+      "key": [
+        "100",
+        "0256"
+      ],
+      "name": "西安里",
+      "originalCECName": "西安里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0256"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0256"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        4930,
+        4131,
+        4063,
+        68
+      ],
+      "votes": [
+        1636,
+        2427
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0096",
+      "sameYearRosterCode": "0096",
+      "nextYearRosterUnitId": "01:000:00:003:0096",
+      "nextYearRosterCode": "0096",
+      "nccuName": "西安里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0257": {
+      "key": [
+        "100",
+        "0257"
+      ],
+      "name": "港墘里",
+      "originalCECName": "港墘里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0257"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0257"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        4423,
+        3726,
+        3653,
+        73
+      ],
+      "votes": [
+        1627,
+        2026
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0097",
+      "sameYearRosterCode": "0097",
+      "nextYearRosterUnitId": "01:000:00:003:0097",
+      "nextYearRosterCode": "0097",
+      "nccuName": "港墘里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0258": {
+      "key": [
+        "100",
+        "0258"
+      ],
+      "name": "港都里",
+      "originalCECName": "港都里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0258"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0258"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        4030,
+        3398,
+        3354,
+        44
+      ],
+      "votes": [
+        1514,
+        1840
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0098",
+      "sameYearRosterCode": "0098",
+      "nextYearRosterUnitId": "01:000:00:003:0098",
+      "nextYearRosterCode": "0098",
+      "nccuName": "港都里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0259": {
+      "key": [
+        "100",
+        "0259"
+      ],
+      "name": "麗山里",
+      "originalCECName": "麗山里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0259"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0259"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        4240,
+        3547,
+        3487,
+        60
+      ],
+      "votes": [
+        1712,
+        1775
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0099",
+      "sameYearRosterCode": "0099",
+      "nextYearRosterUnitId": "01:000:00:003:0099",
+      "nextYearRosterCode": "0099",
+      "nccuName": "麗山里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0260": {
+      "key": [
+        "100",
+        "0260"
+      ],
+      "name": "港富里",
+      "originalCECName": "港富里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0260"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0260"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        7173,
+        6037,
+        5925,
+        112
+      ],
+      "votes": [
+        2741,
+        3184
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0100",
+      "sameYearRosterCode": "0100",
+      "nextYearRosterUnitId": "01:000:00:003:0100",
+      "nextYearRosterCode": "0100",
+      "nccuName": "港富里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0261": {
+      "key": [
+        "100",
+        "0261"
+      ],
+      "name": "港華里",
+      "originalCECName": "港華里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0261"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0261"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        6261,
+        5295,
+        5195,
+        100
+      ],
+      "votes": [
+        2300,
+        2895
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0101",
+      "sameYearRosterCode": "0101",
+      "nextYearRosterUnitId": "01:000:00:003:0101",
+      "nextYearRosterCode": "0101",
+      "nccuName": "港華里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0262": {
+      "key": [
+        "100",
+        "0262"
+      ],
+      "name": "內湖里",
+      "originalCECName": "內湖里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0262"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0262"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        4428,
+        3645,
+        3591,
+        54
+      ],
+      "votes": [
+        1369,
+        2222
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0102",
+      "sameYearRosterCode": "0102",
+      "nextYearRosterUnitId": "01:000:00:003:0102",
+      "nextYearRosterCode": "0102",
+      "nccuName": "內湖里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0263": {
+      "key": [
+        "100",
+        "0263"
+      ],
+      "name": "湖濱里",
+      "originalCECName": "湖濱里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0263"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0263"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        5803,
+        4839,
+        4754,
+        85
+      ],
+      "votes": [
+        1726,
+        3028
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0103",
+      "sameYearRosterCode": "0103",
+      "nextYearRosterUnitId": "01:000:00:003:0103",
+      "nextYearRosterCode": "0103",
+      "nccuName": "湖濱里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0264": {
+      "key": [
+        "100",
+        "0264"
+      ],
+      "name": "紫星里",
+      "originalCECName": "紫星里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0264"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0264"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        6502,
+        5470,
+        5386,
+        84
+      ],
+      "votes": [
+        2315,
+        3071
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0104",
+      "sameYearRosterCode": "0104",
+      "nextYearRosterUnitId": "01:000:00:003:0104",
+      "nextYearRosterCode": "0104",
+      "nccuName": "紫星里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0265": {
+      "key": [
+        "100",
+        "0265"
+      ],
+      "name": "大湖里",
+      "originalCECName": "大湖里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0265"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0265"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        3976,
+        3254,
+        3196,
+        58
+      ],
+      "votes": [
+        1187,
+        2009
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0105",
+      "sameYearRosterCode": "0105",
+      "nextYearRosterUnitId": "01:000:00:003:0105",
+      "nextYearRosterCode": "0105",
+      "nccuName": "大湖里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0266": {
+      "key": [
+        "100",
+        "0266"
+      ],
+      "name": "秀湖里",
+      "originalCECName": "秀湖里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0266"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0266"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        4730,
+        3916,
+        3847,
+        69
+      ],
+      "votes": [
+        1460,
+        2387
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0106",
+      "sameYearRosterCode": "0106",
+      "nextYearRosterUnitId": "01:000:00:003:0106",
+      "nextYearRosterCode": "0106",
+      "nccuName": "秀湖里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0267": {
+      "key": [
+        "100",
+        "0267"
+      ],
+      "name": "金龍里",
+      "originalCECName": "金龍里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0267"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0267"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        4585,
+        3810,
+        3724,
+        86
+      ],
+      "votes": [
+        1552,
+        2172
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0107",
+      "sameYearRosterCode": "0107",
+      "nextYearRosterUnitId": "01:000:00:003:0107",
+      "nextYearRosterCode": "0107",
+      "nccuName": "金龍里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0268": {
+      "key": [
+        "100",
+        "0268"
+      ],
+      "name": "金瑞里",
+      "originalCECName": "金瑞里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0268"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0268"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        5000,
+        4236,
+        4163,
+        73
+      ],
+      "votes": [
+        1724,
+        2439
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0108",
+      "sameYearRosterCode": "0108",
+      "nextYearRosterUnitId": "01:000:00:003:0108",
+      "nextYearRosterCode": "0108",
+      "nccuName": "金瑞里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0269": {
+      "key": [
+        "100",
+        "0269"
+      ],
+      "name": "碧山里",
+      "originalCECName": "碧山里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0269"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0269"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        5314,
+        4445,
+        4374,
+        71
+      ],
+      "votes": [
+        1763,
+        2611
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0109",
+      "sameYearRosterCode": "0109",
+      "nextYearRosterUnitId": "01:000:00:003:0109",
+      "nextYearRosterCode": "0109",
+      "nccuName": "碧山里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0270": {
+      "key": [
+        "100",
+        "0270"
+      ],
+      "name": "紫雲里",
+      "originalCECName": "紫雲里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0270"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0270"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        4414,
+        3740,
+        3633,
+        107
+      ],
+      "votes": [
+        1188,
+        2445
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0110",
+      "sameYearRosterCode": "0110",
+      "nextYearRosterUnitId": "01:000:00:003:0110",
+      "nextYearRosterCode": "0110",
+      "nccuName": "紫雲里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0271": {
+      "key": [
+        "100",
+        "0271"
+      ],
+      "name": "清白里",
+      "originalCECName": "清白里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0271"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0271"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        5200,
+        4298,
+        4214,
+        84
+      ],
+      "votes": [
+        1543,
+        2671
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0111",
+      "sameYearRosterCode": "0111",
+      "nextYearRosterUnitId": "01:000:00:003:0111",
+      "nextYearRosterCode": "0111",
+      "nccuName": "清白里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0272": {
+      "key": [
+        "100",
+        "0272"
+      ],
+      "name": "葫洲里",
+      "originalCECName": "葫洲里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0272"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0272"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        7001,
+        5889,
+        5831,
+        58
+      ],
+      "votes": [
+        2094,
+        3737
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0112",
+      "sameYearRosterCode": "0112",
+      "nextYearRosterUnitId": "01:000:00:003:0112",
+      "nextYearRosterCode": "0112",
+      "nccuName": "葫洲里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0273": {
+      "key": [
+        "100",
+        "0273"
+      ],
+      "name": "金湖里",
+      "originalCECName": "金湖里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0273"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0273"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        4632,
+        3881,
+        3830,
+        51
+      ],
+      "votes": [
+        1367,
+        2463
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0113",
+      "sameYearRosterCode": "0113",
+      "nextYearRosterUnitId": "01:000:00:003:0113",
+      "nextYearRosterCode": "0113",
+      "nccuName": "金湖里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0274": {
+      "key": [
+        "100",
+        "0274"
+      ],
+      "name": "康寧里",
+      "originalCECName": "康寧里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0274"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0274"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        6039,
+        5000,
+        4923,
+        77
+      ],
+      "votes": [
+        1845,
+        3078
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0114",
+      "sameYearRosterCode": "0114",
+      "nextYearRosterUnitId": "01:000:00:003:0114",
+      "nextYearRosterCode": "0114",
+      "nccuName": "康寧里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0275": {
+      "key": [
+        "100",
+        "0275"
+      ],
+      "name": "明湖里",
+      "originalCECName": "明湖里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0275"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0275"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        3594,
+        3070,
+        3009,
+        61
+      ],
+      "votes": [
+        1241,
+        1768
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0115",
+      "sameYearRosterCode": "0115",
+      "nextYearRosterUnitId": "01:000:00:003:0115",
+      "nextYearRosterCode": "0115",
+      "nccuName": "明湖里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0276": {
+      "key": [
+        "100",
+        "0276"
+      ],
+      "name": "蘆洲里",
+      "originalCECName": "蘆洲里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0276"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0276"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        791,
+        633,
+        626,
+        7
+      ],
+      "votes": [
+        353,
+        273
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0116",
+      "sameYearRosterCode": "0116",
+      "nextYearRosterUnitId": "01:000:00:003:0116",
+      "nextYearRosterCode": "0116",
+      "nccuName": "蘆洲里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0277": {
+      "key": [
+        "100",
+        "0277"
+      ],
+      "name": "紫陽里",
+      "originalCECName": "紫陽里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0277"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0277"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        5861,
+        4902,
+        4834,
+        68
+      ],
+      "votes": [
+        1920,
+        2914
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0117",
+      "sameYearRosterCode": "0117",
+      "nextYearRosterUnitId": "01:000:00:003:0117",
+      "nextYearRosterCode": "0117",
+      "nccuName": "紫陽里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0278": {
+      "key": [
+        "100",
+        "0278"
+      ],
+      "name": "瑞陽里",
+      "originalCECName": "瑞陽里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0278"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0278"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        6402,
+        5523,
+        5449,
+        74
+      ],
+      "votes": [
+        1518,
+        3931
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0118",
+      "sameYearRosterCode": "0118",
+      "nextYearRosterUnitId": "01:000:00:003:0118",
+      "nextYearRosterCode": "0118",
+      "nccuName": "瑞陽里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0279": {
+      "key": [
+        "100",
+        "0279"
+      ],
+      "name": "瑞光里",
+      "originalCECName": "瑞光里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0279"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0279"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        3725,
+        3163,
+        3109,
+        54
+      ],
+      "votes": [
+        972,
+        2137
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0119",
+      "sameYearRosterCode": "0119",
+      "nextYearRosterUnitId": "01:000:00:003:0119",
+      "nextYearRosterCode": "0119",
+      "nccuName": "瑞光里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0280": {
+      "key": [
+        "100",
+        "0280"
+      ],
+      "name": "五分里",
+      "originalCECName": "五分里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0280"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0280"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        6977,
+        5772,
+        5662,
+        110
+      ],
+      "votes": [
+        2654,
+        3008
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0120",
+      "sameYearRosterCode": "0120",
+      "nextYearRosterUnitId": "01:000:00:003:0120",
+      "nextYearRosterCode": "0120",
+      "nccuName": "五分里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0281": {
+      "key": [
+        "100",
+        "0281"
+      ],
+      "name": "東湖里",
+      "originalCECName": "東湖里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0281"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0281"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        5975,
+        4962,
+        4888,
+        74
+      ],
+      "votes": [
+        2193,
+        2695
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0121",
+      "sameYearRosterCode": "0121",
+      "nextYearRosterUnitId": "01:000:00:003:0121",
+      "nextYearRosterCode": "0121",
+      "nccuName": "東湖里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0282": {
+      "key": [
+        "100",
+        "0282"
+      ],
+      "name": "安湖里",
+      "originalCECName": "安湖里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0282"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0282"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        5279,
+        4467,
+        4375,
+        92
+      ],
+      "votes": [
+        1841,
+        2534
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0122",
+      "sameYearRosterCode": "0122",
+      "nextYearRosterUnitId": "01:000:00:003:0122",
+      "nextYearRosterCode": "0122",
+      "nccuName": "安湖里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0283": {
+      "key": [
+        "100",
+        "0283"
+      ],
+      "name": "樂康里",
+      "originalCECName": "樂康里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0283"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0283"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        5977,
+        4943,
+        4836,
+        107
+      ],
+      "votes": [
+        2196,
+        2640
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0123",
+      "sameYearRosterCode": "0123",
+      "nextYearRosterUnitId": "01:000:00:003:0123",
+      "nextYearRosterCode": "0123",
+      "nccuName": "樂康里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0284": {
+      "key": [
+        "100",
+        "0284"
+      ],
+      "name": "內溝里",
+      "originalCECName": "內溝里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0284"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0284"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        3285,
+        2745,
+        2696,
+        49
+      ],
+      "votes": [
+        1186,
+        1510
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0124",
+      "sameYearRosterCode": "0124",
+      "nextYearRosterUnitId": "01:000:00:003:0124",
+      "nextYearRosterCode": "0124",
+      "nccuName": "內溝里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": false
+    },
+    "100:0285": {
+      "key": [
+        "100",
+        "0285"
+      ],
+      "name": "安泰里",
+      "originalCECName": "週美里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0285"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0285"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        3613,
+        3014,
+        2963,
+        51
+      ],
+      "votes": [
+        1201,
+        1762
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0125",
+      "sameYearRosterCode": "0125",
+      "nextYearRosterUnitId": "01:000:00:003:0125",
+      "nextYearRosterCode": "0125",
+      "nccuName": "安泰里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": true
+    },
+    "100:0286": {
+      "key": [
+        "100",
+        "0286"
+      ],
+      "name": "週美里",
+      "originalCECName": "行善里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0286"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0286"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        3970,
+        3338,
+        3268,
+        70
+      ],
+      "votes": [
+        1900,
+        1368
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0126",
+      "sameYearRosterCode": "0126",
+      "nextYearRosterUnitId": "01:000:00:003:0126",
+      "nextYearRosterCode": "0126",
+      "nccuName": "週美里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": true
+    },
+    "100:0287": {
+      "key": [
+        "100",
+        "0287"
+      ],
+      "name": "行善里",
+      "originalCECName": "石潭里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0287"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0287"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        5215,
+        4347,
+        4248,
+        99
+      ],
+      "votes": [
+        2035,
+        2213
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0127",
+      "sameYearRosterCode": "0127",
+      "nextYearRosterUnitId": "01:000:00:003:0127",
+      "nextYearRosterCode": "0127",
+      "nccuName": "行善里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": true
+    },
+    "100:0288": {
+      "key": [
+        "100",
+        "0288"
+      ],
+      "name": "石潭里",
+      "originalCECName": "湖興里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0288"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0288"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        1579,
+        1268,
+        1229,
+        39
+      ],
+      "votes": [
+        573,
+        656
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0128",
+      "sameYearRosterCode": "0128",
+      "nextYearRosterUnitId": "01:000:00:003:0128",
+      "nextYearRosterCode": "0128",
+      "nccuName": "石潭里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": true
+    },
+    "100:0289": {
+      "key": [
+        "100",
+        "0289"
+      ],
+      "name": "湖興里",
+      "originalCECName": "湖元里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0289"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0289"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        8064,
+        6218,
+        6108,
+        110
+      ],
+      "votes": [
+        2662,
+        3446
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0129",
+      "sameYearRosterCode": "0129",
+      "nextYearRosterUnitId": "01:000:00:003:0129",
+      "nextYearRosterCode": "0129",
+      "nccuName": "湖興里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": true
+    },
+    "100:0290": {
+      "key": [
+        "100",
+        "0290"
+      ],
+      "name": "湖元里",
+      "originalCECName": "東湖里",
+      "townOfficial": "內湖區",
+      "town": "内湖区",
+      "archiveCode": [
+        "01000",
+        "008",
+        "0290"
+      ],
+      "profileArchiveCode": [
+        "01000",
+        "008",
+        "0290"
+      ],
+      "risTownCode": "63000100",
+      "stats": [
+        4055,
+        3417,
+        3367,
+        50
+      ],
+      "votes": [
+        1438,
+        1929
+      ],
+      "sameYearRosterUnitId": "01:000:01:003:0130",
+      "sameYearRosterCode": "0130",
+      "nextYearRosterUnitId": "01:000:00:003:0130",
+      "nextYearRosterCode": "0130",
+      "nccuName": "湖元里",
+      "codeOffset": 160,
+      "originalNameAdjudicated": true
+    }
+  },
+  "count": 37,
+  "adjudicatedLabelCount": 6,
+  "sixFieldChecks": 222,
+  "parent": [
+    62821,
+    89329,
+    185598,
+    154843,
+    152150,
+    2693
+  ],
+  "taiwanVotesDuplicateRawGroup": "東湖里",
+  "taiwanVotesDuplicateRawGroupVotes": [
+    3631,
+    4624
+  ],
+  "unchangedAllVotes": true,
+  "noJudicialLocal": true
+}

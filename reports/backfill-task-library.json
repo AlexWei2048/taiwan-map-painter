@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "d50abe5b8b3f3ec55cdd1410f88261c1ea2dd632",
+  "revision": "d383ef6a9f2002ee7b254e5ceb716ebf4a122db5",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
@@ -44033,7 +44033,7 @@
       ],
       "priority": "P3",
       "research": {
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-23",
         "state": "unresolved",
         "researchPRs": [
           515,
@@ -44044,10 +44044,29 @@
             "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/525",
             "locator": "首次公告首页印47页，文号日期订正；第49页26人登记公报对账",
             "access": "研究转录与现库交叉核验，原图未重阅"
+          },
+          {
+            "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+            "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+            "locator": "PDF第1、5、6、8页（印47、51、52、54）",
+            "access": "重新获取627267字节原公告并目视复核；正式26项及当前线上6文件一致"
           }
         ],
-        "decision": "公告日期更正1991-12-28、文号八十中選一字第三八一五七號；26项推荐由登记公报独立支持；云林許恒慈、蘇治洋性别两版异文，正式性别置空。",
-        "acceptance": "取得原图裁定两处性别异文，继续原完整票表及统计缺口；不以当选公告替代完整票表。"
+        "decision": "26人当选范围正式已吸收；初次公告1991-12-28、八十中選一字第三八一五七號，七选区正式当选名单26/26；许恒慈、苏治洋均为女，原图与正式数据一致。保留原研究日期／页码和旧性别转录作为历史，不计再次入库。",
+        "acceptance": "本PR交付的26人当选名单已独立核实；全县候选完整名册、落选及原始统计仍待核，县级任务继续unresolved。",
+        "previousEvidenceReview": {
+          "checkedAt": "2026-12-09",
+          "checkedSources": [
+            {
+              "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/525",
+              "locator": "首次公告首页印47页，文号日期订正；第49页26人登记公报对账",
+              "access": "研究转录与现库交叉核验，原图未重阅"
+            }
+          ],
+          "decision": "公告日期更正1991-12-28、文号八十中選一字第三八一五七號；26项推荐由登记公报独立支持；云林許恒慈、蘇治洋性别两版异文，正式性别置空。",
+          "acceptance": "取得原图裁定两处性别异文，继续原完整票表及统计缺口；不以当选公告替代完整票表。"
+        },
+        "scopeReview": "reports/pr-backlog/20261223-pr515-winner-scope-revalidation.json"
       },
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
@@ -44469,7 +44488,7 @@
       ],
       "priority": "P3",
       "research": {
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-23",
         "state": "unresolved",
         "researchPRs": [
           515,
@@ -44480,10 +44499,29 @@
             "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/525",
             "locator": "首次公告首页印47页，文号日期订正；第49页26人登记公报对账",
             "access": "研究转录与现库交叉核验，原图未重阅"
+          },
+          {
+            "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+            "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+            "locator": "PDF第1、5、6、8页（印47、51、52、54）",
+            "access": "重新获取627267字节原公告并目视复核；正式26项及当前线上6文件一致"
           }
         ],
-        "decision": "公告日期更正1991-12-28、文号八十中選一字第三八一五七號；26项推荐由登记公报独立支持；云林許恒慈、蘇治洋性别两版异文，正式性别置空。",
-        "acceptance": "取得原图裁定两处性别异文，继续原完整票表及统计缺口；不以当选公告替代完整票表。"
+        "decision": "26人当选范围正式已吸收；初次公告1991-12-28、八十中選一字第三八一五七號，七选区正式当选名单26/26；许恒慈、苏治洋均为女，原图与正式数据一致。保留原研究日期／页码和旧性别转录作为历史，不计再次入库。",
+        "acceptance": "本PR交付的26人当选名单已独立核实；全县候选完整名册、落选及原始统计仍待核，县级任务继续unresolved。",
+        "previousEvidenceReview": {
+          "checkedAt": "2026-12-09",
+          "checkedSources": [
+            {
+              "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/525",
+              "locator": "首次公告首页印47页，文号日期订正；第49页26人登记公报对账",
+              "access": "研究转录与现库交叉核验，原图未重阅"
+            }
+          ],
+          "decision": "公告日期更正1991-12-28、文号八十中選一字第三八一五七號；26项推荐由登记公报独立支持；云林許恒慈、蘇治洋性别两版异文，正式性别置空。",
+          "acceptance": "取得原图裁定两处性别异文，继续原完整票表及统计缺口；不以当选公告替代完整票表。"
+        },
+        "scopeReview": "reports/pr-backlog/20261223-pr515-winner-scope-revalidation.json"
       },
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
@@ -45431,7 +45469,7 @@
       ],
       "priority": "P3",
       "research": {
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-23",
         "state": "unresolved",
         "researchPRs": [
           515,
@@ -45442,10 +45480,29 @@
             "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/525",
             "locator": "首次公告首页印47页，文号日期订正；第49页26人登记公报对账",
             "access": "研究转录与现库交叉核验，原图未重阅"
+          },
+          {
+            "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+            "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+            "locator": "PDF第1、5、6、8页（印47、51、52、54）",
+            "access": "重新获取627267字节原公告并目视复核；正式26项及当前线上6文件一致"
           }
         ],
-        "decision": "公告日期更正1991-12-28、文号八十中選一字第三八一五七號；26项推荐由登记公报独立支持；云林許恒慈、蘇治洋性别两版异文，正式性别置空。",
-        "acceptance": "取得原图裁定两处性别异文，继续原完整票表及统计缺口；不以当选公告替代完整票表。"
+        "decision": "26人当选范围正式已吸收；初次公告1991-12-28、八十中選一字第三八一五七號，七选区正式当选名单26/26；许恒慈、苏治洋均为女，原图与正式数据一致。保留原研究日期／页码和旧性别转录作为历史，不计再次入库。",
+        "acceptance": "本PR交付的26人当选名单已独立核实；全县候选完整名册、落选及原始统计仍待核，县级任务继续unresolved。",
+        "previousEvidenceReview": {
+          "checkedAt": "2026-12-09",
+          "checkedSources": [
+            {
+              "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/525",
+              "locator": "首次公告首页印47页，文号日期订正；第49页26人登记公报对账",
+              "access": "研究转录与现库交叉核验，原图未重阅"
+            }
+          ],
+          "decision": "公告日期更正1991-12-28、文号八十中選一字第三八一五七號；26项推荐由登记公报独立支持；云林許恒慈、蘇治洋性别两版异文，正式性别置空。",
+          "acceptance": "取得原图裁定两处性别异文，继续原完整票表及统计缺口；不以当选公告替代完整票表。"
+        },
+        "scopeReview": "reports/pr-backlog/20261223-pr515-winner-scope-revalidation.json"
       },
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
@@ -46074,7 +46131,7 @@
       ],
       "priority": "P3",
       "research": {
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-23",
         "state": "unresolved",
         "researchPRs": [
           515,
@@ -46085,10 +46142,29 @@
             "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/525",
             "locator": "首次公告首页印47页，文号日期订正；第49页26人登记公报对账",
             "access": "研究转录与现库交叉核验，原图未重阅"
+          },
+          {
+            "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+            "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+            "locator": "PDF第1、5、6、8页（印47、51、52、54）",
+            "access": "重新获取627267字节原公告并目视复核；正式26项及当前线上6文件一致"
           }
         ],
-        "decision": "公告日期更正1991-12-28、文号八十中選一字第三八一五七號；26项推荐由登记公报独立支持；云林許恒慈、蘇治洋性别两版异文，正式性别置空。",
-        "acceptance": "取得原图裁定两处性别异文，继续原完整票表及统计缺口；不以当选公告替代完整票表。"
+        "decision": "26人当选范围正式已吸收；初次公告1991-12-28、八十中選一字第三八一五七號，七选区正式当选名单26/26；许恒慈、苏治洋均为女，原图与正式数据一致。保留原研究日期／页码和旧性别转录作为历史，不计再次入库。",
+        "acceptance": "本PR交付的26人当选名单已独立核实；全县候选完整名册、落选及原始统计仍待核，县级任务继续unresolved。",
+        "previousEvidenceReview": {
+          "checkedAt": "2026-12-09",
+          "checkedSources": [
+            {
+              "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/525",
+              "locator": "首次公告首页印47页，文号日期订正；第49页26人登记公报对账",
+              "access": "研究转录与现库交叉核验，原图未重阅"
+            }
+          ],
+          "decision": "公告日期更正1991-12-28、文号八十中選一字第三八一五七號；26项推荐由登记公报独立支持；云林許恒慈、蘇治洋性别两版异文，正式性别置空。",
+          "acceptance": "取得原图裁定两处性别异文，继续原完整票表及统计缺口；不以当选公告替代完整票表。"
+        },
+        "scopeReview": "reports/pr-backlog/20261223-pr515-winner-scope-revalidation.json"
       },
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
@@ -46484,7 +46560,7 @@
       ],
       "priority": "P3",
       "research": {
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-23",
         "state": "unresolved",
         "researchPRs": [
           515,
@@ -46495,10 +46571,29 @@
             "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/525",
             "locator": "首次公告首页印47页，文号日期订正；第49页26人登记公报对账",
             "access": "研究转录与现库交叉核验，原图未重阅"
+          },
+          {
+            "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+            "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+            "locator": "PDF第1、5、6、8页（印47、51、52、54）",
+            "access": "重新获取627267字节原公告并目视复核；正式26项及当前线上6文件一致"
           }
         ],
-        "decision": "公告日期更正1991-12-28、文号八十中選一字第三八一五七號；26项推荐由登记公报独立支持；云林許恒慈、蘇治洋性别两版异文，正式性别置空。",
-        "acceptance": "取得原图裁定两处性别异文，继续原完整票表及统计缺口；不以当选公告替代完整票表。"
+        "decision": "26人当选范围正式已吸收；初次公告1991-12-28、八十中選一字第三八一五七號，七选区正式当选名单26/26；许恒慈、苏治洋均为女，原图与正式数据一致。保留原研究日期／页码和旧性别转录作为历史，不计再次入库。",
+        "acceptance": "本PR交付的26人当选名单已独立核实；全县候选完整名册、落选及原始统计仍待核，县级任务继续unresolved。",
+        "previousEvidenceReview": {
+          "checkedAt": "2026-12-09",
+          "checkedSources": [
+            {
+              "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/525",
+              "locator": "首次公告首页印47页，文号日期订正；第49页26人登记公报对账",
+              "access": "研究转录与现库交叉核验，原图未重阅"
+            }
+          ],
+          "decision": "公告日期更正1991-12-28、文号八十中選一字第三八一五七號；26项推荐由登记公报独立支持；云林許恒慈、蘇治洋性别两版异文，正式性别置空。",
+          "acceptance": "取得原图裁定两处性别异文，继续原完整票表及统计缺口；不以当选公告替代完整票表。"
+        },
+        "scopeReview": "reports/pr-backlog/20261223-pr515-winner-scope-revalidation.json"
       },
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
