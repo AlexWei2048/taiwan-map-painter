@@ -13,11 +13,11 @@ test('Equivalent glyph handling is restricted to ballot twelve, station 0635 and
  }
 });
 
-test('only 484 proved Plains references can paint; 34 original joint groups stay table-only',()=>{
+test('only 484 proved Plains references can paint; 34 original joint groups paint as whole groups',()=>{
  const registry=read('assets/village-geography.json'),plan=core.shardGeometrySelection(registry,s),features=plan.files.flatMap(read).filter(x=>x.county==='高雄市');
  a.deepEqual([plan.status,plan.date,plan.exactElectionDayBoundary],['current_reference','2026-11-26',false]);
  const map=core.shardReferenceMatches(s,features),z=s.units.find(u=>u.stationIds.includes('0635')),group=s.units.find(u=>u.unitType==='combined');
- a.equal(map.size,484);a.ok(map.has(z.id));a.ok(!map.has(group.id));a.equal(core.shardCombinedReferences(s,features).size,0);
+ a.equal(map.size,484);a.ok(map.has(z.id));a.ok(!map.has(group.id));a.equal(core.shardCombinedReferences(s,features).size,34);
  a.equal(core.shardReferenceMatches(s,[...features,map.get(z.id)]).has(z.id),false);
  const d=structuredClone(s); d.scopedReference.kind='kh803-mountain-nlsc-single-village';
  a.equal(core.shardGeometrySelection(registry,d).status,'boundary_pending');a.equal(core.shardReferenceMatches(d,features).size,0);
@@ -25,3 +25,4 @@ test('only 484 proved Plains references can paint; 34 original joint groups stay
  a.equal(core.shardReferenceMatches(wrong,features).has(z.id),false);a.throws(()=>spec.audit(read,wrong,p));
  const future=structuredClone(registry);future.reference.date='2026-12-21';a.equal(core.shardGeometrySelection(future,s).status,'boundary_pending');
 });
+

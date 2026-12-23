@@ -39,7 +39,17 @@ function auditScopedReference(read,s){
   same([geom.county,geom.town,geom.name.normalize('NFC')],[u.county,u.town,convert(v.villageRaw).normalize('NFC')]);
   same(p.unitCodes[u.id],[v.code,geom.name]);same(map.get(u.id),geom);
  }
- same([checked.size,map.size,core.shardCombinedReferences(s,list).size],[480,480,0]);
+ const combined=core.shardCombinedReferences(s,list);
+ same([checked.size,map.size],[480,480]);
+ if(!s.wholeGroupReference2026)assert.equal(combined.size,0);
+ else {
+  const proof=read('reports/research-handoffs/20261223-three-city-combined-map/proof.json').groups.filter(q=>q.county===s.countyCode&&q.ballot===s.ballot);
+  same([proof.length,combined.size],[40,40]);const used=new Set([...map.values()].map(g=>g.id));
+  for(const q of proof){const u=s.units.find(z=>z.id===q.id),f=combined.get(q.id);assert.ok(u&&f&&q.sameVersionGeometrySafe&&u.unitType==='combined'&&f.wholeGroupOnly===true);
+   same(f.memberIds,q.codes.map(z=>z[0]));same(u.statistics,q.stats);same(u.votes,q.votes);
+   for(const member of f.memberIds){assert.ok(features.has(member)&&!used.has(member));used.add(member);}
+  }
+ }
 }
 function audit(read,s,parent){
  assert.equal(s.year,2026);same([s.electionDate,s.office,s.ballot,s.countyCode,s.mapRenderable,s.coverageScope],['2026-11-28','council','mountain','64000',false,'kh803_mountain_disjoint_from_original_reporting']);
@@ -118,3 +128,4 @@ function audit(read,s,parent){
  return {checks,issues:[],newGroups:520,archiveOnlyGroups:294,allParentRowsReconciled:true};
 }
 module.exports={audit,dataFile,oldFile,witnessFile};
+
