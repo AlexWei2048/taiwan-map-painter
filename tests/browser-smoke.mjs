@@ -896,7 +896,8 @@ test('National council overview labels counties while county views retain all of
  await page.locator('#zoomIn').click();await page.locator('#fit').click();
  for(const q of await national())assert.match(q.text,/(?:[县市]|金门|马祖)$/);
  const saved=await page.evaluate(()=>JSON.stringify(state.predictions));
- await page.locator('#regions path[aria-label^="高雄市"]').click({force:true});
+ await page.locator('#regions path[aria-label^="高雄市"]').click({force:true,noWaitAfter:true});
+ await page.waitForFunction(()=>document.querySelector('#county')?.value==='高雄市');
  assert.equal(await page.locator('#county').inputValue(),'高雄市');
  assert.equal(await page.locator('#predictionDialog').isVisible(),false);
  assert.deepEqual(await missingLabels(page),[]);
@@ -5901,7 +5902,15 @@ test('Taipei 2001 indigenous legislative historical maps preserve whole reportin
   const observed=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('63000');return {units:d.units.length,single:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
   assert.deepEqual(observed,{units:s.units.length,single:ballot==='mountain'?332:295,combined:4,status:'historical_reference',exact:false});
   assert.equal(await p.locator('#villageMap path[data-unit]').count(),ballot==='mountain'?336:299);
-  assert.equal(await p.locator('#villageMap [data-combined-members]').count(),4);
+  // The three merged reference geometries are single original reporting units;
+  // only the four distinct original reporting groups may be counted as combined data.
+  const members=await p.locator('#villageMap path[data-combined-members]').evaluateAll(es=>es.map(e=>({id:e.dataset.unit,n:Number(e.dataset.combinedMembers)})));
+  const actualGroups=Object.keys(s.historicalReferenceScope.combinedCodes).sort();
+  assert.deepEqual(members.filter(m=>actualGroups.includes(m.id)).map(m=>m.id).sort(),actualGroups);
+  assert.equal(actualGroups.length,4);
+  assert.deepEqual(members.filter(m=>!actualGroups.includes(m.id)).map(m=>m.id.split(':').at(-1)).sort(),['0381','1160','1176']);
+  assert.equal(members.length,7);
+  assert.ok(members.every(m=>m.n>=2));
   assert.match(await p.locator('#villageTaipei2001IndigenousScope').innerText(),/合报不拆票/);
   assert.match(await p.locator('#villageTaipei2001IndigenousScope').innerText(),/选举人数、实投、无效未印/);
   const u=s.units.find(x=>Object.hasOwn(s.historicalReferenceScope.combinedCodes,x.id)&&x.statistics.valid_votes>0);
