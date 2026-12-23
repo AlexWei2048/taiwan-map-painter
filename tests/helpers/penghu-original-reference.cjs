@@ -5,9 +5,9 @@ const assert=require('node:assert/strict');
 // all 1190 new links, geometry bytes, old objects, and tamper rejection.
 function originalReferenceMatches(core,shard,features){
  const matches=core.shardReferenceMatches(shard,features);
- const supplement=shard.penghuHistoricReferenceSupplement;
+ const supplement=shard.penghuHistoricReferenceSupplement||shard.taipeiPre2010ReferenceSupplement;
  if(!supplement)return matches;
- assert.equal(shard.countyCode,'10016');
+ assert.equal(shard.countyCode,shard.penghuHistoricReferenceSupplement?'10016':'63000');
  const prior=shard.historicalReferenceScope?.unitCodes||{};
  for(const [id,code] of Object.entries(supplement.unitCodes)){
   assert.ok(!Object.hasOwn(prior,id),id+' overlaps original mapping');

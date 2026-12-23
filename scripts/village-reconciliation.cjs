@@ -155,6 +155,8 @@ function reconcilePresident2004Initial(s){
  ok(s.historicalReferenceScope?.version==='atlas-segis-201101-2004-presidential-initial-corroborated'&&s.historicalReferenceScope?.date==='2011-01-01'&&Object.keys(map).length===Object.keys(refs).length,s.county,'reference_scope');
  const dec=Object.keys(refs).length?read('assets/village-elections/2004-legislative-regional/'+s.countyCode+'.json',p=>JSON.parse(fs.readFileSync(p))):null;
  const decUnits=new Map((dec?.units||[]).map(u=>[u.id,u]));
+ const neihuProof=s.countyCode==='63000'?read('reports/research-handoffs/20261223-president2004-neihu-roster-adjudication/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==proof.neihuRosterAdjudication.sourceSHA256)throw Error('Neihu proof source hash mismatch');return JSON.parse(b)}):null;
+ const nextYearUnits=neihuProof?new Map(read('assets/village-elections/2005-national-assembly-party/63000.json',p=>JSON.parse(fs.readFileSync(p))).units.map(u=>[u.id,u])):new Map();
  for(const u of s.units){
   const key=u.id.split(':').slice(-2).join(':'),r=q.rows[key],ref=refs[key],scope=u.id;
   if(!r||seen.has(key)){ok(false,scope,'original_village_scope');continue;}seen.add(key);
@@ -162,6 +164,13 @@ function reconcilePresident2004Initial(s){
   const expectedId=s.countyCode.slice(0,2)+':'+s.countyCode.slice(2)+':00:'+key;
   ok(u.id===expectedId&&u.originalReportingKey===expectedId&&u.originalReportingCode===r.key[1]&&u.archiveReportingKey===o.slice(0,2)+':'+o.slice(2)+':00:'+d+':'+l&&u.profileArchiveReportingKey===r.profileArchiveCode.join(':')&&u.countyCode===s.countyCode&&u.county===q.county&&u.unitType==='village'&&u.sourceCode===null&&u.tallyBasis===s.tallyBasis&&u.nameOfficial===r.name&&u.town===r.town&&norm(u.townOfficial)===norm(r.townOfficial)&&u.contestId===con.contest_id,scope,'original_village_scope');
   ok(same(u.nccuNameVariant??null,proof.orthographyAdjudications[s.countyCode+':'+key]??null),scope,'nccu_orthographic_evidence');
+  if(r.originalCECName!==undefined){const evidence=neihuProof?.rows[key],a=u.neihuRosterAdjudication,other=decUnits.get(r.sameYearRosterUnitId),next=nextYearUnits.get(r.nextYearRosterUnitId),expected={originalCECName:r.originalCECName,sameYearRosterUnitId:r.sameYearRosterUnitId,sameYearRosterCode:r.sameYearRosterCode,nextYearRosterUnitId:r.nextYearRosterUnitId,nextYearRosterCode:r.nextYearRosterCode,nccuName:r.nccuName,codeOffset:r.codeOffset,originalNameAdjudicated:r.originalNameAdjudicated};
+   ok(same(evidence,r)&&same(a,expected)&&u.townCode==='63000100'&&r.nccuName===r.name&&other?.nameOfficial===r.name&&next?.nameOfficial===r.name&&other?.townCode===u.townCode&&next?.townCode===u.townCode&&other?.originalReportingCode===r.sameYearRosterCode&&next?.originalReportingCode===r.nextYearRosterCode&&Number(u.originalReportingCode)-Number(r.sameYearRosterCode)===160&&Number(u.originalReportingCode)-Number(r.nextYearRosterCode)===160&&r.originalNameAdjudicated===(r.originalCECName!==r.name),scope,'neihu_original_label_roster_adjudication');
+  }
+  if(s.countyCode==='10006'&&key==='120:0289'){
+   const a=u.archiveTownCodeAdjudication,expected={originalVoteArchiveTownCode:'015',originalProfileArchiveTownCode:'014',officialTown:'石岡鄉',sameYearLegislativeUnitId:'03:006:01:014:0289',decision:'官方直接票表、投票统计、政大及同年原区里名册指向同乡；固定电子票表与名录错误挂接乡，其原码保留；两乡父项精确闭合。'};
+   ok(same(a,expected)&&r.archiveCode[1]==='015'&&r.profileArchiveCode[1]==='014'&&u.townOfficial==='石岡鄉'&&decUnits.get(expected.sameYearLegislativeUnitId)?.nameOfficial==='和盛村',scope,'original_archive_parent_adjudication');
+  }else if(u.archiveTownCodeAdjudication!==undefined)ok(false,scope,'unexpected_archive_parent_adjudication');
   ok(expectedStats.every((k,i)=>u.statistics[k]===r.stats[i]),scope,'original_statistics');
   ok(same(u.votes,ca.map((c,i)=>[c.candidacy_id,r.votes[i]])),scope,'original_votes');
   if(ref){
@@ -176,6 +185,10 @@ function reconcilePresident2004Initial(s){
   const votes=Object.fromEntries(rows.map(r=>[r.number,r.votes]));
   const result=compare(units,new Map(ca.map(c=>[c.candidacy_id,c.ballot_number])),p,votes);
   checks+=result.checks;issues.push(...result.issues.map(i=>({scope:town,...i})));
+ }
+ if(neihuProof){
+  const rows=H.rows.filter(t=>t.type==='president'&&t.county===s.county&&t.level==='county'),result=compare(s.units,new Map(ca.map(c=>[c.candidacy_id,c.ballot_number])),con,Object.fromEntries(rows.map(t=>[t.number,t.votes])));
+  checks+=result.checks;issues.push(...result.issues.map(i=>({scope:s.county,...i})));
  }
  return {checks,issues};
 }

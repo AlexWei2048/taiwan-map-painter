@@ -5925,7 +5925,7 @@ test('Presidential 2004 village initial count stays separate from national judic
  await p.goto(base+'#/history/president/2004/'+encodeURIComponent('台北市')+'?level=village');
  await p.locator('#villagePresident2004InitialScope').waitFor();
  const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('63000');return {units:d.units.length,matches:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
- assert.deepEqual(d,{units:412,matches:93,combined:0,status:'historical_reference',exact:false});
+ assert.deepEqual(d,{units:449,matches:442,combined:0,status:'historical_reference',exact:false});
  assert.match(await p.locator('#villagePresident2004InitialScope').innerText(),/6,461,177.*6,435,614/);
  assert.match(await p.locator('#villagePresident2004InitialScope').innerText(),/下级司法重验票数未取得/);
  const u=s.units.find(x=>Object.hasOwn(s.historicalReferenceScope.unitCodes,x.id)&&x.statistics.valid_votes>0);
@@ -5993,4 +5993,19 @@ test('History official recount shows court-reported invalid votes without derivi
  }
  const note=p.locator('#historyRecountOverviewCourtInvalid:visible,#historyRecountDialogCourtInvalid:visible').first();
  await note.waitFor();assert.match(await note.innerText(),/2,993.*实投未单独公布/);assert.match(await note.locator('a').getAttribute('href'),/judicial\.gov\.tw/);
+});
+
+test('Taipei pre-2010 historical reference completes unaffected villages and preserves unsplit original voting units',{timeout:90000},async t=>{
+ const s=JSON.parse(await readFile(new URL('../assets/village-elections/2002-mayor-regional/63000.json',import.meta.url),'utf8'));
+ const p=await pageFor(t,{width:1200,height:840},false);
+ await p.goto(base+'#/history/mayor/2002/'+encodeURIComponent('台北市')+'?level=village&villageBallot=regional');
+ await p.waitForFunction(()=>HistoryVillages.getData()?.geometryByCounty?.get('63000')?.taipeiPre2010ReferenceSupplement===true);
+ const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('63000');return [d.units.length,d.matches.size,g.exactElectionDayBoundary]});
+ assert.deepEqual(d,[449,442,false]);
+ const u=s.units.find(x=>x.nameOfficial==='萬興里');await p.selectOption('#villageTownFilter',u.townCode);
+ const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();assert.equal(await loc.count(),1);await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+ const data=await p.evaluate(id=>{const d=HistoryVillages.getData(),u=d.units.find(x=>x.id===id);return [u.votes,u.statistics,d.matches.get(id).memberIds]},u.id);
+ assert.deepEqual(data.slice(0,2),[u.votes,u.statistics]);assert.equal(data[2].length,2);
+ const held=s.units.find(x=>x.nameOfficial==='興豐里');assert.equal(await p.locator('#villageMap path[data-unit="'+held.id+'"]').count(),0);
+ assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
 });

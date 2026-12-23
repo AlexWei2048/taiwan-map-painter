@@ -2,7 +2,7 @@ import {test,before,after} from 'node:test';import assert from 'node:assert/stri
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8920/';let b;before(async()=>b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH,args:['--no-sandbox','--disable-dev-shm-usage']}));after(()=>b?.close());
 const m=JSON.parse(await readFile(new URL('../assets/village-elections/manifest.json',import.meta.url)));const d=m.datasets.find(d=>d.id==='2005-national-assembly-party');
 for(const e of d.counties)test('2005 national assembly party '+e.name+' verified village scope',{timeout:90000},async t=>{
- const expected=JSON.parse(await readFile(new URL('../'+e.file,import.meta.url)));const maps=Object.keys(expected.historicalReferenceScope.unitCodes).length;
+ const expected=JSON.parse(await readFile(new URL('../'+e.file,import.meta.url)));const maps=Object.keys(expected.historicalReferenceScope.unitCodes).length+Object.keys(expected.taipeiPre2010ReferenceSupplement?.unitCodes||{}).length+Object.keys(expected.penghuHistoricReferenceSupplement?.unitCodes||{}).length;
  const u=expected.units.find(x=>Object.hasOwn(expected.historicalReferenceScope.unitCodes,x.id)&&x.statistics.valid_votes>0);
  const p=await b.newPage({viewport:{width:e.code==='09007'?430:1200,height:840}});t.after(()=>p.close());let errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/national-assembly/2005/'+encodeURIComponent(e.name)+'?level=village&villageBallot=party');await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(c=>HistoryVillages.getData()?.shards?.[0]?.countyCode===c,e.code);
