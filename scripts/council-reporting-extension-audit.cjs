@@ -51,11 +51,11 @@ function audit(read,old){
    // rows below still must be disjoint by station and full scoped member name.
    assert.equal(county.length,1);
    assert.equal(county[0].file,'assets/village-elections/2026-council-'+c.ballot+'/10018.json');
-   assert.equal(county[0].units,c.ballot==='plains'?108:112);
+   assert.equal(county[0].units,c.ballot==='plains'?116:118);
   }else if(c.countyCode==='10010'){
    assert.equal(county.length,1);
    const spec=require('./council-reporting-chiayi-772-intake-audit.cjs');
-   assert.deepEqual([county[0].file,county[0].units],[spec.dataFile,31]);
+   assert.deepEqual([county[0].file,county[0].units],[spec.dataFile,42]);
    spec.audit(read,read(county[0].file),history);
   }else if(c.countyCode==='10017'){
    assert.equal(county.length,1);
@@ -84,7 +84,17 @@ function audit(read,old){
   if(['10005','10018'].includes(code))assert.ok(Object.values(u.statisticsAfter).every(n=>n===0));
   const stationIds=new Set(u.stationEvidence.map(e=>e.station));
   const overlaps=mapped.get(k).filter(v=>v.contestId===u.contestId&&((v.stationIds||[]).some(s=>stationIds.has(s))||(v.townOfficial===u.townOfficial&&(u.originalMembers.includes(v.nameOfficial)||(v.printedVillageLabels||[]).some(s=>u.originalMembers.includes(s)))))).map(v=>v.id);
-  if(['10005','10017'].includes(code)&&!held&&overlaps.length){
+  if(code==='10010'&&!held&&overlaps.length){
+   const v=mapped.get(k).find(x=>x.id===overlaps[0]),proof=read('reports/research-handoffs/20261223-chiayi-823-direct/proof.json').groups.filter(x=>x.ballot===b&&x.reportingKey===u.reportingKey);
+   assert.equal(overlaps.length,1);assert.equal(proof.length,1);const q=proof[0];
+   assert.equal(v.sourceId,'823-direct-20261223');assert.deepEqual([v.townOfficial,v.nameOfficial,v.unitType],[q.town,q.name,'village']);assert.deepEqual(u.originalMembers,[q.name]);
+   assert.deepEqual(sorted(v.stationIds),sorted(stationIds));assert.deepEqual(v.statistics,u.statisticsAfter);assert.deepEqual(Object.fromEntries(v.votes),u.candidateVotesControlOnly);
+  }else if(code==='10018'&&!held&&overlaps.length){
+   const v=mapped.get(k).find(x=>x.id===overlaps[0]),proof=read('reports/research-handoffs/20261223-hsinchu-city-826-zero/proof.json').groups.filter(x=>x.ballot===b&&x.reportingKey===u.reportingKey);
+   assert.equal(overlaps.length,1);assert.equal(proof.length,1);const q=proof[0];
+   assert.equal(v.sourceId,'826-direct-zero-20261223');assert.deepEqual([v.townOfficial,v.nameOfficial,v.unitType],[q.town,q.name,'village']);assert.deepEqual(u.originalMembers,[q.name]);
+   assert.deepEqual(sorted(v.stationIds),sorted(stationIds));assert.deepEqual(v.statistics,u.statisticsAfter);assert.deepEqual(Object.fromEntries(v.votes),u.candidateVotesControlOnly);assert.ok(Object.values(v.statistics).every(n=>n===0));
+  }else if(['10005','10017'].includes(code)&&!held&&overlaps.length){
    const v=mapped.get(k).find(x=>x.id===overlaps[0]);
    const proof=read(code==='10005'?'reports/research-handoffs/20261223-miaoli-833-zero/proof.json':'reports/research-handoffs/20261223-keelung-direct/proof.json').groups.filter(x=>x.ballot===b&&x.archiveExactKeys.includes(u.reportingKey));
    assert.equal(overlaps.length,1);assert.equal(proof.length,1);const q=proof[0];

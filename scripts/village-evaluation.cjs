@@ -484,7 +484,11 @@ function publish(read,save,report,tasks,recorded,summary){
   if(r.file){
    // The extension audit proved these original printed scopes disjoint from formal mapped rows.
    // Preserve the existing formal shard's status and denominator.
-   if(r.countyCode==='10018'&&['plains','mountain'].includes(r.ballot))require('./hsinchu-city-indigenous-village-761-audit.cjs').auditBallot(read,r.ballot,g.file);
+   if(r.countyCode==='10018'&&['plains','mountain'].includes(r.ballot)){
+    require('./hsinchu-city-indigenous-village-761-audit.cjs').auditBallot(read,r.ballot,g.file);
+    const shard=read(r.file);
+    if(shard.acceptance?.directExtensionUnits){if(shard.acceptance.directExtensionUnits!==g.rows)throw Error('新竹市真零正式原印范围不符 '+r.id);r.reportingArchiveRowsIncludedInFormal=g.rows;r.reportingArchiveOnlyRows=0;r.reportingArchiveStatisticsAlreadyPublished=g.rows*4;}
+   }
    else if(r.countyCode==='63000'&&['plains','mountain'].includes(r.ballot)){
     const overlap=require('./council-reporting-taipei-table-intake-audit.cjs').audit(read,r.ballot,g.file);
     r.reportingArchiveRowsIncludedInFormal=overlap.linked;
@@ -526,17 +530,21 @@ function publish(read,save,report,tasks,recorded,summary){
    }
    else if(r.countyCode==='64000'&&r.ballot==='mountain'){
     const spec=require('./council-reporting-kaohsiung-803-mountain-audit.cjs');
-    if(g.file!==spec.oldFile)throw Error('高雄山地既有原印分片变化');
-    r.reportingArchiveRowsIncludedInFormal=0;
-    r.reportingArchiveOnlyRows=294;
-    r.reportingArchiveStatisticsAlreadyPublished=0;
+    if(g.file!==spec.oldFile||g.rows!==294)throw Error('高雄山地既有原印分片变化');
+    const direct=read(r.file).units.filter(u=>u.sourceId==='829-direct-20261224');
+    if(direct.length!==106||read(r.file).acceptance.directExtensionUnits!==106)throw Error('高雄原印严格辖里接入数量不符 '+r.id);
+    r.reportingArchiveRowsIncludedInFormal=106;
+    r.reportingArchiveOnlyRows=188;
+    r.reportingArchiveStatisticsAlreadyPublished=424;
    }
    else if(r.countyCode==='64000'&&r.ballot==='plains'){
     const spec=require('./council-reporting-kaohsiung-803-plains-audit.cjs');
-    if(g.file!==spec.oldFile)throw Error('高雄平地既有原印分片变化');
-    r.reportingArchiveRowsIncludedInFormal=0;
-    r.reportingArchiveOnlyRows=296;
-    r.reportingArchiveStatisticsAlreadyPublished=0;
+    if(g.file!==spec.oldFile||g.rows!==296)throw Error('高雄平地既有原印分片变化');
+    const direct=read(r.file).units.filter(u=>u.sourceId==='829-direct-20261224');
+    if(direct.length!==151||read(r.file).acceptance.directExtensionUnits!==151)throw Error('高雄原印严格辖里接入数量不符 '+r.id);
+    r.reportingArchiveRowsIncludedInFormal=151;
+    r.reportingArchiveOnlyRows=145;
+    r.reportingArchiveStatisticsAlreadyPublished=604;
    }
    else if(r.countyCode==='67000'&&r.ballot==='mountain'){
     const spec=require('./council-reporting-tainan-798-mountain-audit.cjs');
@@ -573,9 +581,12 @@ function publish(read,save,report,tasks,recorded,summary){
    else if(r.countyCode==='10010'&&r.ballot==='mountain'){
     const spec=require('./council-reporting-chiayi-772-intake-audit.cjs');
     if(r.file!==spec.dataFile)throw Error('嘉义县山地正式分片不符');
-    r.reportingArchiveRowsIncludedInFormal=0;
-    r.reportingArchiveOnlyRows=g.rows;
-    r.reportingArchiveStatisticsAlreadyPublished=0;
+    const shard=read(r.file),proof=read('reports/research-handoffs/20261223-chiayi-823-direct/proof.json').groups,archive=read(g.file).units,ids=new Set();
+    for(const q of proof){const a=archive.find(x=>x.reportingKey===q.reportingKey),u=shard.units.find(x=>x.sourceId==='823-direct-20261223'&&x.contestId===q.contestId&&x.townOfficial===q.town&&x.nameOfficial===q.name);if(!a||!u||ids.has(u.id)||a.originalMembers.length!==1||a.originalMembers[0]!==q.name||u.stationIds.length!==a.stationEvidence.length||!u.stationIds.every(st=>a.stationEvidence.some(e=>e.station===st))||Object.keys(u.statistics).some(k=>u.statistics[k]!==a.statisticsAfter[k]))throw Error('嘉义县山地原印链不符 '+r.id);ids.add(u.id);}
+    if(ids.size!==shard.acceptance.directExtensionUnits)throw Error('嘉义县山地直接入库数量不符 '+r.id);
+    r.reportingArchiveRowsIncludedInFormal=ids.size;
+    r.reportingArchiveOnlyRows=g.rows-ids.size;
+    r.reportingArchiveStatisticsAlreadyPublished=ids.size*4;
    }
    else if(r.countyCode==='10007'&&['plains','mountain'].includes(r.ballot)){
     const spec=require('./council-reporting-changhua-783-intake-audit.cjs');
@@ -609,6 +620,12 @@ function publish(read,save,report,tasks,recorded,summary){
     if(proof.length!==g.rows||shard.acceptance.directExtensionUnits!==g.rows)throw Error('苗栗真零正式原印链数量不符 '+r.id);
     const ids=new Set();for(const a of source){const q=proof.find(x=>x.archiveExactKeys.includes(a.reportingKey)),v=q&&shard.units.find(x=>x.id===q.id);if(!q||!v||ids.has(v.id)||v.sourceId!=='833-direct-zero-20261223'||v.nameOfficial!==a.originalMembers[0]||a.originalMembers.length!==1||v.townOfficial!==a.townOfficial||JSON.stringify(v.statistics)!==JSON.stringify(q.stats)||Object.keys(v.statistics).some(k=>v.statistics[k]!==a.statisticsAfter[k])||v.stationIds.length!==a.stationEvidence.length||!v.stationIds.every(st=>a.stationEvidence.some(e=>e.station===st)))throw Error('苗栗真零原印链不符 '+r.id);ids.add(v.id);}
     r.reportingArchiveRowsIncludedInFormal=ids.size;r.reportingArchiveOnlyRows=0;r.reportingArchiveStatisticsAlreadyPublished=ids.size*4;
+   }
+   else if(isMulti&&r.countyCode==='10008'&&read(r.file).acceptance?.directZeroExtensionUnits){
+    const shard=read(r.file),rows=read(g.file).units,proof=read('reports/research-handoffs/20261223-nantou-824-direct-zero/proof.json').groups.filter(q=>q.ballot===r.ballot);
+    const linked=new Set();for(const q of proof){const a=rows.find(x=>x.reportingKey===q.reportingKey),u=shard.units.find(x=>x.sourceId==='824-direct-zero-20261223'&&x.contestId===q.contestId&&x.nameOfficial===q.name&&x.townOfficial===q.town);if(!a||!u||linked.has(u.id)||a.originalMembers.length!==1||a.originalMembers[0]!==q.name||a.townOfficial!==q.town||Object.keys(u.statistics).some(k=>u.statistics[k]!==a.statisticsAfter[k])||u.stationIds.length!==a.stationEvidence.length||!u.stationIds.every(st=>a.stationEvidence.some(v=>v.station===st)))throw Error('南投真零原印链不符 '+r.id);linked.add(u.id);}
+    if(linked.size!==shard.acceptance.directZeroExtensionUnits)throw Error('南投真零正式原印数量不符 '+r.id);
+    r.reportingArchiveRowsIncludedInFormal=linked.size;r.reportingArchiveOnlyRows=g.rows-linked.size;r.reportingArchiveStatisticsAlreadyPublished=linked.size*4;
    }
    else if(!(isExtension&&r.countyCode==='10005')&&!(isMulti&&r.countyCode==='10008')&&!(Object.hasOwn(glyph.groups,k)&&r.countyCode==='66000'))throw Error('复核原印统计与正式村里分片重叠 '+r.id);
    for(const t of tasks.filter(t=>t.dataFile===r.file))t.supplementalReportingUnitsFile=g.file;

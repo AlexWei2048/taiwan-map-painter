@@ -8,7 +8,7 @@ const supplement='assets/village-precincts/2026-council-reporting-10010-mountain
 const raw='assets/village-precincts/2026-council-mountain-10010.json';
 const cid='council:10010:07',cn=cid+':001';
 const SORT=a=>[...a].sort();
-function audit(read,s,h){
+function auditPrior(read,s,h){
  const p=read(witness),prec=read(raw),o=[...read(oldFile).units,...read(supplement).units];const t=new Map(read('assets/village-elections/2026-mayor-regional/10010.json').units.map(x=>[x.townOfficial,x]));
  const parent=h.contests.find(x=>x.contest_id===cid),c=h.candidacies.find(x=>x.candidacy_id===cn);
  A.deepEqual([s.countyCode,s.ballot,s.office,s.electionDate,s.mapRenderable,s.coverageScope,s.units.length],['10010','mountain','council','2026-11-28',false,'cy772_31_disjoint_full_original_villages',31]);
@@ -35,5 +35,34 @@ function audit(read,s,h){
  }
  A.deepEqual([seen.size,s.units.reduce((a,z)=>a+z.statistics.valid_votes,0)],[31,223]);
  return {checks:5,issues:[],scope:'31 whole original villages only; no complete district claim'};
+}
+function audit(read,s,h){
+ if(!s.acceptance?.directExtensionUnits)return auditPrior(read,s,h);
+ const old=s.units.filter(u=>u.sourceId!=='823-direct-20261223'),direct=s.units.filter(u=>u.sourceId==='823-direct-20261223');
+ const prior=auditPrior(read,{...s,units:old,coverageScope:'cy772_31_disjoint_full_original_villages',acceptance:{researchPR:s.acceptance.researchPR,sourceCommit:s.acceptance.sourceCommit,sourceEvidence:s.acceptance.sourceEvidence}},h);
+ const dir='reports/research-handoffs/20261223-chiayi-823-direct/',proof=read(dir+'proof.json').groups,scope=read(dir+'scope.json'),archive=read(oldFile).units,stations=new Map(read(raw).stations.map(x=>[x.station,x])),mayors=read('assets/village-elections/2026-mayor-regional/10010.json').units;
+ A.deepEqual([direct.length,s.acceptance.directExtensionUnits,proof.length],[11,11,11]);
+ const byStation=new Map(),byVillage=new Map(),blocked=new Set();
+ const key=(t,v,n)=>JSON.stringify([t,v,n]),role='山地原住民';
+ for(const t of scope.depts)for(const v of t.lis)for(const x of v.tboxs){
+  const id=String(x.tboxNo).padStart(4,'0'),label=x.ScopeLiName.replace(/<\/?span(?: [^>]*)?>/gi,''),name=v.liName,excluded='（不含'+role+'議員）';
+  if(label.startsWith(name)&&label.endsWith(excluded)&&/^[\d,、，－–\-至鄰]*$/.test(label.slice(name.length,-excluded.length)))continue;
+  const changed=role+'議員異動至本所';if(label!==name&&!(label.endsWith(changed)&&label.slice(0,-changed.length).split('、').includes(name))){blocked.add(id);continue;}
+  const k=key(t.deptCode,v.liCode,name);if(!byStation.has(id))byStation.set(id,new Set());byStation.get(id).add(k);if(!byVillage.has(k))byVillage.set(k,new Set());byVillage.get(k).add(id);
+ }
+ const used=new Set(old.flatMap(x=>x.stationIds)),seen=new Set();
+ for(const q of proof){
+  const u=direct.find(x=>x.townOfficial===q.town&&x.nameOfficial===q.name),a=archive.find(x=>x.reportingKey===q.reportingKey);A.ok(u&&a&&!seen.has(u.id));seen.add(u.id);A.ok(q.geometryValid&&q.scopeVerified);
+  A.deepEqual([u.contestId,u.unitType,u.sourceCode,u.boundaryStatus],[cid,'village',null,'missing']);A.deepEqual(a.originalMembers,[q.name]);A.deepEqual(SORT(u.stationIds),SORT(q.stationIds));A.deepEqual(SORT(a.stationEvidence.map(x=>x.station)),SORT(u.stationIds));
+  const m=mayors.filter(x=>x.townOfficial===q.town&&x.nameOfficial===q.name);A.equal(m.length,1);A.deepEqual([u.cecTownId,u.cecVillageId,u.name,u.town,q.mapId],[m[0].cecTownId,m[0].cecVillageId,m[0].name,m[0].town,m[0].referenceMapId]);
+  A.deepEqual(s.scopedReference.unitCodes[u.id],[q.mapId,q.displayName]);
+  const k=key(u.cecTownId,u.cecVillageId,u.nameOfficial),rs=[];
+  A.deepEqual(SORT(byVillage.get(k)||[]),SORT(u.stationIds));
+  for(const id of u.stationIds){A.ok(!used.has(id)&&!blocked.has(id));used.add(id);A.deepEqual([...byStation.get(id)||[]],[k]);const r=stations.get(id);A.ok(r&&r.townOfficial===q.town&&r.contestId===cid&&r.unitId===null);A.deepEqual(r.originalLabels,[q.name]);rs.push(r);}
+  A.deepEqual(u.statistics,a.statisticsAfter);A.deepEqual(Object.fromEntries(u.votes),a.candidateVotesControlOnly);A.deepEqual(u.statistics,q.stats);A.deepEqual(Object.fromEntries(u.votes),q.votes);
+  for(const f of K)A.equal(rs.reduce((n,x)=>n+x.statistics[f],0),u.statistics[f]);for(const [id,v] of u.votes)A.equal(rs.reduce((n,x)=>n+x.votes.find(y=>y[0]===id)[2],0),v);
+ }
+ A.equal(seen.size,11);A.equal(direct.filter(u=>u.statistics.registered_voters===0).length,9);A.equal(direct.reduce((n,u)=>n+u.statistics.valid_votes,0),4);
+ return {...prior,scope:'42 verified whole original villages; no complete district claim'};
 }
 module.exports={audit,dataFile,oldFile};

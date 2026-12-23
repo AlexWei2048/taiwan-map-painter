@@ -139,6 +139,13 @@ function audit(read,old){
    assert.deepEqual([v.id,v.townOfficial,v.nameOfficial,v.unitType],[q.id,q.town,q.name,'village']);assert.deepEqual(u.originalMembers,[q.name]);
    assert.deepEqual(sorted(v.stationIds),sorted(stationIds));assert.deepEqual(sorted(v.stationIds),sorted(q.stations.map(x=>x.station)));
    assert.deepEqual(v.statistics,u.statisticsAfter);assert.deepEqual(Object.fromEntries(v.votes),u.candidateVotesControlOnly);assert.deepEqual(v.statistics,q.stats);assert.deepEqual(Object.fromEntries(v.votes),q.votes);
+  }else if(code==='10008'&&overlaps.some(v=>v.sourceId==='824-direct-zero-20261223')){
+   const proof=read('reports/research-handoffs/20261223-nantou-824-direct-zero/proof.json').groups.filter(x=>x.ballot===b&&x.reportingKey===u.reportingKey);
+   assert.ok(!held);assert.equal(proof.length,1);assert.equal(overlaps.length,1);const q=proof[0],v=overlaps[0];
+   assert.ok(q.scopeVerified&&q.geometryValid&&q.zero);assert.deepEqual([v.contestId,v.townOfficial,v.nameOfficial,v.unitType,v.referenceMapId],[q.contestId,q.town,q.name,'village',q.mapId]);assert.deepEqual(u.originalMembers,[q.name]);
+   assert.deepEqual(sorted(v.stationIds),sorted(stationIds));assert.deepEqual(sorted(v.stationIds),sorted(q.stationIds));
+   assert.deepEqual(v.statistics,u.statisticsAfter);assert.deepEqual(Object.fromEntries(v.votes),u.candidateVotesControlOnly);assert.deepEqual(v.statistics,q.stats);assert.deepEqual(Object.fromEntries(v.votes),q.votes);
+   assert.ok(Object.values(v.statistics).every(n=>n===0)&&v.votes.every(x=>x[1]===0));
   }else assert.equal(overlaps.length>0,held,'mapped scope overlap');
   return {counts:{rows:1,statisticsFields:4,stationRows:selected.size,controls:vt.size,zero:+(u.statisticsAfter.registered_voters===0),combined:+(u.originalMembers.length>1),noPriorPartial:1,samePriorPartial:0},adopted};
  }
