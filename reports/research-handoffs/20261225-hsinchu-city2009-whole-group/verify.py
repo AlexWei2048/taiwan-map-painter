@@ -57,7 +57,7 @@ scope=P['contemporaryOfficialStationScope'];pdf=(ROOT/scope['file']).read_bytes(
 import subprocess
 txt=subprocess.check_output(['pdftotext','-layout',str(ROOT/scope['file']),'-']).decode()
 assert re.search(r'西門里\s*124\s+967\s+492\s+475\s+960\s+490\s+470\s*中央里',txt)
-g=P['sourceGeometry'];raw=(H/'source-2011-10015.topo.json').read_bytes();assert sha(raw)==g['sha256']
+g=P['sourceGeometry'];raw=(H/'source-2011-10018.topo.json').read_bytes();assert sha(raw)==g['sha256']
 t=json.loads(raw);scale,translate=t['transform']['scale'],t['transform']['translate']
 old=(ROOT/g['existingRegularAsset']).read_bytes();new=(ROOT/g['newGeometryPath']).read_bytes()
 assert sha(old)==g['existingRegularSHA256'] and sha(new)==g['newGeometrySHA256']
