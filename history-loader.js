@@ -178,7 +178,7 @@
  Object.assign(versions,{'history-villages.js':'20261224-clean-map-notes-v1','history-villages.css':'20261224-clean-map-notes-v1','history-by-election-ui.js':'20261224-clean-map-notes-v1'});
  Object.assign(versions,{'history-villages.js':'20261224-export-scale-v2','history-export-core.js':'20261224-export-scale-v2','history-village-core.js':'20261224-four-office-maps-v1','history-early-workspace.js':'20261224-export-scale-v2','history-by-election-ui.js':'20261224-export-scale-v2'});
  Object.assign(versions,{'history-village-core.js':'20261224-wanli-zhongpu-notices-v1','history-villages.js':'20261224-wanli-zhongpu-notices-v1','history-by-election-core.js':'20261224-wanli-zhongpu-notices-v1','history-by-election-ui.js':'20261224-wanli-zhongpu-notices-v1'});
- Object.assign(versions,{'history-local.js':'20261224-taoyuan1994-incumbency-v1','history-coverage.js':'20261224-taoyuan2009-yangmei-v1','history-village-core.js':'20261224-taoyuan2009-yangmei-v1','history-villages.js':'20261224-taoyuan2009-yangmei-v1'});
+ Object.assign(versions,{'history-local.js':'20261224-taoyuan1994-incumbency-v1','history-coverage.js':'20261224-miaoli-penghu2009-v1','history-village-core.js':'20261224-miaoli-penghu2009-v1','history-villages.js':'20261224-miaoli-penghu2009-v1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
