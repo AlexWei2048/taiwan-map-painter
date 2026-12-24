@@ -469,7 +469,7 @@ function checkedTaoyuan2009RosterReference(s){
  const q=read('reports/research-handoffs/20261224-taoyuan2009-roster-reference/proof.json',f=>{const b=fs.readFileSync(f);if(hash(b)!==proofSHA)throw Error('Taoyuan 2009 proof digest');return JSON.parse(b)});
  const group=s.office+'-'+s.ballot,p=q.files[group],m=s.taoyuan2009RosterReference;
  const valid=(x,r)=>{if(!r||!x||!eq(x.taoyuan2009RosterReference,{schemaVersion:1,proofSHA256:proofSHA,date:'2011-01-01',exactElectionDayBoundary:false,mapRows:r.mapRows}))return false;
-  const raw={...x};delete raw.taoyuan2009RosterReference;if(Object.hasOwn(raw,'file')){if(raw.file!==r.path)return false;delete raw.file;}
+  const raw={...x};delete raw.taoyuan2009RosterReference;delete raw.taoyuan2009YangmeiReference;if(Object.hasOwn(raw,'file')){if(raw.file!==r.path)return false;delete raw.file;}
   return hash(JSON.stringify(raw)+'\n')===r.sourceSHA256;};
  if(!p||s.year!==2009||s.electionDate!=='2009-12-05'||s.nature!=='regular'||s.countyCode!=='10003'||s.county!=='桃园县'||!valid(s,p)||Object.keys(s.historicalReferenceScope.unitCodes).length!==149||q.exactElectionDayBoundary!==false||q.sourcePins.length!==8||q.summary.strictReferences!==605||q.summary.physicalVillages!==121)return false;
  if(read(q.officialRosterArchive,f=>hash(fs.readFileSync(f)))!==q.officialRosterArchiveSHA256)return false;
@@ -494,7 +494,26 @@ function checkedTaoyuan2009RosterReference(s){
  }
  return used.size===270&&Object.keys(p.mapRows).length===121;
 }
+function checkedTaoyuan2009YangmeiReference(s){
+ const crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex'),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),proofSHA='a6ac4d85739c3fdfc64a54f4da31f7a99fd4a4ceea4aefe575cfd4cffdbb646c';
+ const q=read('reports/research-handoffs/20261224-taoyuan2009-yangmei-reference/proof.json',f=>{const b=fs.readFileSync(f);if(hash(b)!==proofSHA)throw Error('Yangmei proof digest');return JSON.parse(b)});
+ const p=q.files[s.office+'-'+s.ballot],m=s.taoyuan2009YangmeiReference;
+ if(!p||!s.taoyuan2009RosterReference||!checkedTaoyuan2009RosterReference(s)||!eq(m,{schemaVersion:1,proofSHA256:proofSHA,date:'2011-01-01',exactElectionDayBoundary:false,mapRows:p.mapRows})||q.exactElectionDayBoundary!==false||q.summary.strictCandidates!==145||q.summary.physicalVillages!==29||q.sourcePins.length!==8||q.alias.officialRosterCode!=='10003040'||q.alias.sourceElectionTownCode!=='1000304A')return false;
+ const raw={...s};delete raw.taoyuan2009YangmeiReference;delete raw.file;const bytes=Buffer.from(JSON.stringify(raw)+'\n');
+ if(crypto.createHash('sha1').update(Buffer.concat([Buffer.from('blob '+bytes.length+'\0'),bytes])).digest('hex')!==p.baseBlob||read(p.sourcePath,f=>hash(fs.readFileSync(f)))!==p.sourceSHA256||read(q.officialRosterArchive,f=>hash(fs.readFileSync(f)))!==q.officialRosterArchiveSHA256)return false;
+ const readGeo=(path,digest)=>read(path,f=>{const b=fs.readFileSync(f);if(hash(b)!==digest)throw Error('Yangmei geometry digest');return JSON.parse(b)});
+ const src=readGeo(q.geometry.sourcePath,q.geometry.sourceSHA256),extra=readGeo('assets/village-history/2011-01-01/10003-2009-yangmei-reference.json','0984ae7b2c884b5fdb847072171b60947f3318ca73af3bdac2b11230543c3d57'),source=new Map(src.map(x=>[x.id,x])),es=new Map(extra.map(x=>[x.id,x]));
+ const units=new Map(s.units.map(u=>[u.id,u])),used=new Set([...Object.values(s.historicalReferenceScope.unitCodes),...Object.values(s.taoyuan2009RosterReference.mapRows).map(r=>r[0])]);
+ if(src.length!==321||extra.length!==29||es.size!==29||used.size!==270||Object.keys(p.mapRows).length!==29||!eq(s.units.filter(u=>u.townCode==='1000304A').map(u=>u.nameOfficial).sort(),p.oldNames))return false;
+ for(const [uid,[id,tc,town,name,rc]] of Object.entries(p.mapRows)){
+  const u=units.get(uid),v=es.get(id),r=source.get(id),a=p.additions[uid],st=u?.statistics;
+  if(!u||!v||!r||!a||!eq(st,a.statistics)||!eq(u.votes,a.votes)||u.countyCode!=='10003'||u.townCode!==tc||u.townOfficial!==town||u.nameOfficial!==name||u.originalReportingCode!==rc||u.unitType!=='village'||used.has(id)||v.sourceTownId!=='10003040'||v.sourceTownName!=='杨梅市'||v.townId!==tc||v.townOfficial!==town||v.town!=='杨梅镇'||v.nameOfficial!==name||v.originalReportingKey!=='10003:04A:'+rc||!Object.keys(r).every(k=>['townId','town'].includes(k)||eq(r[k],v[k])))return false;
+  used.add(id);
+ }
+ return used.size===299;
+}
 function reconcile(s){
+ if(s?.taoyuan2009YangmeiReference&&!checkedTaoyuan2009YangmeiReference(s))return {checks:0,issues:[{scope:s.county,field:'taoyuan2009_yangmei_reference',state:'conflict'}]};
  if(s?.taoyuan2009RosterReference&&!checkedTaoyuan2009RosterReference(s))return {checks:0,issues:[{scope:s.county,field:"taoyuan2009_roster_reference",state:"conflict"}]};
  if(s?.council2005IndRosterReference&&!checkedCouncil2005IndRosterReference(s))return {checks:0,issues:[{scope:s.county,field:"council2005_indigenous_roster_reference",state:"conflict"}]};
  if(s?.kaohsiung2006RosterReference&&!checkedKaohsiung2006RosterReference(s))return {checks:0,issues:[{scope:s.county,field:'kaohsiung2006_roster_reference',state:'conflict'}]};

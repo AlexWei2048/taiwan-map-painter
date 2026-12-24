@@ -9,10 +9,10 @@ test('2009 actual county election remains distinct from 2010 metro; exact report
   a.equal(V.shardGeometrySelection(g,{...s,electionDate:'2010-11-27'}).status,'boundary_pending');
   for(const u of s.units){
    a.equal(u.sourceCode,null);a.equal(u.boundaryStatus,'missing');a.ok(u.archiveReportingKey);
-   const x=m.get(u.id),extra=s.taoyuan2009RosterReference?.mapRows?.[u.id];if(extra){a.ok(x);a.equal(x.id,extra[0]);a.equal(x.nameOfficial,u.nameOfficial);a.equal(x.townId,u.townCode);a.equal(x.originalReportingKey.split(':').at(-1),u.originalReportingCode);}else if(x){a.equal(x.originalReportingKey,u.originalReportingKey);a.equal(x.id,s.historicalReferenceScope.unitCodes[u.id]);a.equal(x.nameOfficial,u.nameOfficial);a.notEqual(x.id,'10013280006')}
+   const x=m.get(u.id),extra=s.taoyuan2009RosterReference?.mapRows?.[u.id]??s.taoyuan2009YangmeiReference?.mapRows?.[u.id];if(extra){a.ok(x);a.equal(x.id,extra[0]);a.equal(x.nameOfficial,u.nameOfficial);a.equal(x.townId,u.townCode);a.equal(x.originalReportingKey.split(':').at(-1),u.originalReportingCode);}else if(x){a.equal(x.originalReportingKey,u.originalReportingKey);a.equal(x.id,s.historicalReferenceScope.unitCodes[u.id]);a.equal(x.nameOfficial,u.nameOfficial);a.notEqual(x.id,'10013280006')}
    if(e.code==='10016'&&u.townOfficial==='馬公市'||e.code==='10005'&&['竹南鎮','頭份鎮'].includes(u.townOfficial)||e.code==='10003'&&!extra&&['中壢市','楊梅鎮','八德市','觀音鄉','蘆竹鄉'].includes(u.townOfficial))a.ok(!x);
   }
   units+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.length*4;maps+=m.size;checks+=q.checks;
  }
- a.deepEqual([units,votes,stats,maps,checks],[4061,11917,16244,3560,1670]);
+ a.deepEqual([units,votes,stats,maps,checks],[4061,11917,16244,3589,1670]);
 });

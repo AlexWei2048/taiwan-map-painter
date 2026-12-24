@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
-const by='20261224-wanli-zhongpu-notices-v1',v='20261224-taoyuan2009-roster-maps-v1',read=p=>fs.readFileSync(p,'utf8');
+const by='20261224-wanli-zhongpu-notices-v1',v='20261224-taoyuan2009-yangmei-v1',read=p=>fs.readFileSync(p,'utf8');
 test('New historical map and official announcement data are loaded without stale asset revisions',async()=>{
  for(const f of ['index.html','map-v60.html'])assert.ok(read(f).includes('history-loader.js?v='+v),f);
  const loader=read('history-loader.js'),map=read('history-villages.js');
