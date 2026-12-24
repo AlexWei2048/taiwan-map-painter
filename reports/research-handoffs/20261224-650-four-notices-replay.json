@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-24",
+  "sourcePR": 650,
+  "sourcePRHead": "69e690d4f714d10b56afcb0180a13ee9d56de896",
+  "baseMain": "8693f5278e4122c6ee7bc5fff7dfafcf412b4fb5",
+  "method": "重新直接下载官方公开原件，计算文件SHA256并渲染第1页，逐项核对公告日期、文号、姓名、性别、正式推荐及得票；同一公告的两版不作为独立选举数据源。",
+  "records": [
+    {
+      "contestId": "by:township:2023-09-16:金门县:烏坵鄉",
+      "taskId": "by:township:2023-09-16:金门县:烏坵鄉#winner-announcement",
+      "previousState": "pending",
+      "newState": "resolved",
+      "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+      "acceptedEvidenceLevel": "sealed-original-notice",
+      "date": "2023-09-18",
+      "documentNumber": "金選一字第1123150156號",
+      "winnerAsPrinted": {
+        "name": "蔡金照",
+        "gender": "男",
+        "party_recommendation": "無",
+        "votes": 61
+      },
+      "source": "https://web.cec.gov.tw/api/file/5041adca-05fb-462b-9a36-40d5174eecb0.pdf#page=1",
+      "sha256": "1309faf9fe65066d3f953e3c2a0225c80c31c9acbbe17a54efe037a3844cf80e",
+      "originalStoredBytesMatch": true,
+      "page": 1,
+      "visualReview": true,
+      "corroboratingSource": "https://web.cec.gov.tw/api/file/0c143a09-4a73-46bb-bb35-af3fc4f6dc13.pdf#page=1",
+      "corroboratingSha256": "5afe54ab9dfe4a12b860a46821f997df4fb37188fd63ea7ee9eb50b29ebe57f4",
+      "notes": "第251次会议第八项案号1复核实际公告日期、字号；公告原图有印章、签名。"
+    },
+    {
+      "contestId": "by:legislative:2023-03-04:南投县:2",
+      "taskId": "by:legislative:2023-03-04:南投县:2#winner-announcement",
+      "previousState": "resolved",
+      "newState": "resolved",
+      "previousEvidenceLevel": "official-text-checked",
+      "acceptedEvidenceLevel": "official-text-checked",
+      "date": "2023-03-10",
+      "documentNumber": "中選務字第1123150088號",
+      "winnerAsPrinted": {
+        "name": "蔡培慧",
+        "gender": "女",
+        "party_recommendation": "民主進步黨",
+        "votes": 45218
+      },
+      "source": "https://web.cec.gov.tw/api/file/0b08cead-3755-4d5c-b3d1-734d631b056c.pdf#page=1",
+      "sha256": "ba95c9b85bc52dea88db5925314cccaf5872129f5daf0b3259189d7b15356bda",
+      "originalStoredBytesMatch": false,
+      "page": 1,
+      "visualReview": true,
+      "corroboratingSource": null,
+      "corroboratingSha256": null,
+      "notes": "直接重取CEC同号公告并逐项目验；原留档行政院公报PDF本轮403，保留原指纹，不将同公告两版算独立数据源。"
+    },
+    {
+      "contestId": "by:legislative:2023-01-08:台北市:3",
+      "taskId": "by:legislative:2023-01-08:台北市:3#winner-announcement",
+      "previousState": "pending",
+      "newState": "resolved",
+      "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+      "acceptedEvidenceLevel": "original-notice",
+      "date": "2023-01-13",
+      "documentNumber": "中選務字第1123150012號",
+      "winnerAsPrinted": {
+        "name": "王鴻薇",
+        "gender": "女",
+        "party_recommendation": "中國國民黨",
+        "votes": 60519
+      },
+      "source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
+      "sha256": "4e6a69b74cbcf0767c91018db62aaf722e623ff585e2eedb8ec9d376978b08d3",
+      "originalStoredBytesMatch": true,
+      "page": 1,
+      "visualReview": true,
+      "corroboratingSource": null,
+      "corroboratingSha256": null,
+      "notes": "重取官方PDF原件，SHA256与原档相同，文字层和第一页渲染一致。"
+    },
+    {
+      "contestId": "by:legislative:2022-01-09:台中市:2",
+      "taskId": "by:legislative:2022-01-09:台中市:2#winner-announcement",
+      "previousState": "pending",
+      "newState": "resolved",
+      "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+      "acceptedEvidenceLevel": "original-notice",
+      "date": "2022-01-14",
+      "documentNumber": "中選務字第1113150006號",
+      "winnerAsPrinted": {
+        "name": "林靜儀",
+        "gender": "女",
+        "party_recommendation": "民主進步黨",
+        "votes": 88752
+      },
+      "source": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1",
+      "sha256": "cb9f99e856a1010cdf443d8187f22e0b20655d25829446b784077740f1f6d29b",
+      "originalStoredBytesMatch": true,
+      "page": 1,
+      "visualReview": true,
+      "corroboratingSource": null,
+      "corroboratingSha256": null,
+      "notes": "重取官方PDF原件，SHA256与原档相同，文字层和第一页渲染一致。"
+    }
+  ],
+  "limits": [
+    "3项从pending转resolved；南投原已resolved仅补证。",
+    "不改变任一候选票、当选结果、投票统计或地图。",
+    "此候选未经正式release合并、Pages部署、线上核验；不得计为已上线。",
+    "保留原始正式公告及原来源说明，未记录生日等非必要字段。"
+  ]
+}

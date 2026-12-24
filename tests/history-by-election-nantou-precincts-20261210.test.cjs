@@ -9,7 +9,7 @@ test('Nantou and three precinct scopes preserve source parity and original retur
  const get=id=>{const r=a.contests.filter(x=>x.id===id);assert.equal(r.length,1);return r[0]};
  const notices=a.contests.filter(x=>[596,597,598].includes(x.winnerAnnouncement?.researchPR));
  assert.equal(notices.length,4);
- for(const c of notices){const e=c.winnerAnnouncement;assert.deepEqual(e,g[c.id].winnerAnnouncement);assert.equal(e.winnerAsPrinted.votes,c.candidates.find(x=>x.elected).votes);assert.equal(l.tasks[c.id+'#winner-announcement'].state,e.evidenceLevel==='official-text-checked'?'resolved':'pending');}
+ for(const c of notices){const e=c.winnerAnnouncement;assert.deepEqual(e,g[c.id].winnerAnnouncement);assert.equal(e.winnerAsPrinted.votes,c.candidates.find(x=>x.elected).votes);if(e.independentReview){assert.equal(e.independentReview.sha256,e.sourceSha256);assert.equal(e.independentReview.visualReview,true);}assert.equal(l.tasks[c.id+'#winner-announcement'].state,e.evidenceLevel==='official-text-checked'||e.independentReview?.visualReview===true?'resolved':'pending');}
  for(const [id,count] of [['by:township:2020-08-22:台中市:和平區',17],['by:township:2020-07-11:屏东县:崁頂鄉',12],['by:township:2025-02-15:台东县:兰嶼鄉',4]]){const c=get(id),e=c.precinctScopeEvidence;assert.equal(e.precinctCount,count);assert.deepEqual(e,g[id].precinctScopeEvidence);assert.equal(l.tasks[id+'#precinct-scope'].state,'pending');}
  const c=get(n.precinctReturn.contestId),e=c.precinctReturnEvidence,rows=n.precinctReturn.rows;
  assert.equal(rows.length,61);assert.deepEqual(e,g[c.id].precinctReturnEvidence);
