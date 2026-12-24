@@ -1304,3 +1304,19 @@ test('Official Kanding 2020 village map uses the assigned village, not the polli
  assert.match(await b.locator('[data-by-village-detail]').textContent(),/240 票.*258 票.*316 票.*1,940.*823.*814/);
  assert.deepEqual(errors,[]);
 });
+
+test('Verified structured winner announcements are usable links and minutes are not notices',{timeout:100000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1440,height:950}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const scenes=[
+  ['township','2020','by:township:2020-08-22:台中市:和平區','当选公告','https://web.cec.gov.tw/api/file/2e971a6c-915d-4c41-8783-0294a0fa2a86.pdf'],
+  ['legislative','2023','by:legislative:2023-03-04:南投县:2','当选公告','https://web.cec.gov.tw/api/file/0b08cead-3755-4d5c-b3d1-734d631b056c.pdf#page=1'],
+  ['township','2020','by:township:2020-04-18:花莲县:壽豐鄉','当选公告发布记录（会议纪要）','https://web.cec.gov.tw/api/file/5c06ac7c-e486-4d1d-b2bb-b815d2bf48c8.pdf#page=1'],
+  ['township','2025','by:township:2025-02-15:台东县:兰嶼鄉','当选公告计划（未核实）','https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf#page=1']
+ ];
+ for(const [office,year,id,label,url] of scenes){
+  await page.goto(base+'#/history/'+office+'/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
+  const result=page.locator('#byElectionResult'),link=result.getByRole('link',{name:label,exact:true});await link.waitFor({timeout:20000});assert.equal(await link.getAttribute('href'),url);assert.equal(await page.locator('#byElectionContest').inputValue(),id);if(label!=='当选公告')assert.equal(await result.getByRole('link',{name:'当选公告',exact:true}).count(),0);
+ }
+ assert.deepEqual(errors,[]);
+});

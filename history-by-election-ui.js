@@ -437,7 +437,7 @@
   if(ticketSource)source.append(' · ',official((partialTown(town)||!town&&c.result_source_status==='secondary-primary-pending'||/electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw/.test(ticketSource))?'候选人票表（次级资料，原表待核）':c.result_source_status==='official-election-register-reprint'?'候选人票表（市志复刻）':'候选人票表',ticketSource));
   if(profileSource)source.append(' · ',official((town?.sourceStatus==='gazetteer-votes-electorate-conflict'||!town&&c.partial_turnout?.status==='electorate-conflict-ballots-verified')?'县志投开票概况':(partialTown(town)&&town.sourceStatus!=='official-statistics-only'||!town&&c.partial_turnout?.status==='official-electorate-rate-only')?'官方选举人数统计':'投开票概况',profileSource));
   if(c.candidate_roster_evidence)source.append(' · ',official('当届候选人名单',c.candidate_roster_evidence.source));
-  if(c.winner_source)source.append(' · ',official(c.result_source_status==='official-election-register-reprint'?'当选公告记录（市志）':'当选公告',c.winner_source));
+  const announcement=core.winnerAnnouncementLink(c);if(announcement)source.append(' · ',official(announcement.label,announcement.source));
   if(c.geometry?.source)source.append(' · ',official('当届选区范围',c.geometry.source));
   const scope=councilScopes[c.id];if(scope)source.append(' · ',el('span',scope.year+'年定期选举对应范围：'+scope.towns.map(n).join('、')));
   if(c.office==='legislative'&&c.date==='2011-03-05'&&transitionalScopes[n(c.county)])source.append(' · ',official('当届选区范围','https://web.cec.gov.tw/api/file/40ef86f0-2ee0-4c53-ac7d-75642705b533.pdf'));

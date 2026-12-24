@@ -607,5 +607,21 @@
   }
   return d;
  }
- return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows,villageReferencePanels,combinedVillageCount,combinedVillageCase,combinedVillageReferenceRows,legacyVillageReportReference,legacyVillageReport,legacyVillageMapReference,legacyVillageMapRows};
+ // Structured winner-notice evidence is the authoritative display link when available.
+ // A publication plan or minutes are not the notice itself, and must not be labelled as one.
+ function winnerAnnouncementLink(c){
+  const a=c?.winnerAnnouncement,level=a?.evidenceLevel;
+  const gov=url=>{try{const u=new URL(url);return u.protocol==='https:'&&/(^|\.)gov\.tw$/.test(u.hostname)}catch{return false}};
+  const direct=['original-notice','sealed-original-notice','official-text-checked','gazette-notice','gazetted-original-notice'];
+  if(a&&gov(a.source)){
+   if(level==='planned-publication-only')return {label:'当选公告计划（未核实）',source:a.source};
+   if(level==='publication-confirmed-by-minutes')return {label:'当选公告发布记录（会议纪要）',source:a.source};
+   if(direct.includes(level)){
+    const v=a.independentReview;
+    return {label:'当选公告',source:v?.visualReview===true&&/^[0-9a-f]{64}$/.test(v.sha256||'')&&gov(v.source)?v.source:a.source};
+   }
+  }
+  return c?.winner_source?{label:c.result_source_status==='official-election-register-reprint'?'当选公告记录（市志）':'当选公告',source:c.winner_source}:null;
+ }
+ return {scopeStart,inScope,activeManifest,winnerAnnouncementLink,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows,villageReferencePanels,combinedVillageCount,combinedVillageCase,combinedVillageReferenceRows,legacyVillageReportReference,legacyVillageReport,legacyVillageMapReference,legacyVillageMapRows};
 });
