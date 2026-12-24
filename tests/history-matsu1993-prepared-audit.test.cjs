@@ -9,5 +9,8 @@ test('Prepared audit carries exactly seven original 1993 Matsu groups into the 1
  const tasks=queue.tasks.filter(x=>x.dataFile===row.file);
  a.equal(tasks.length,4);a.deepEqual(tasks.flatMap(x=>x.combinedReferenceUnits).sort(),shard.units.map(x=>x.id).sort());
  const matsuIssues=issues.filter(x=>x.county==='连江县');a.equal(matsuIssues.length,14);a.ok(matsuIssues.every(x=>x.unitType==='combined'&&x.sourceCode===null));
- a.equal(issues.length,10753);a.ok(issues.some(x=>x.county!=='连江县'&&x.unitType==='village'&&x.sourceCode===null));
+ // Six previously blank counties now have 487 additional reference links.
+ const restored=report.regular.filter(x=>x.id.startsWith('1993-mayor-regional:')&&['09020','10003','10018','10019','10020','10021'].includes(x.id.split(':')[1]));
+ a.equal(restored.length,6);a.ok(restored.every(x=>x.exactBoundaries===0));
+ a.equal(issues.length,10266);a.ok(issues.some(x=>x.county!=='连江县'&&x.unitType==='village'&&x.sourceCode===null));
 });

@@ -1,0 +1,56 @@
+{
+  "status": "candidate-only",
+  "base": "15d11b85e675782414a7af2ce181fc55e03a9005",
+  "codexHead": "d101b87d848f255bf1ab9537ef31fe42d45deec8",
+  "independentSourceReplay": {
+    "sourcePages": 20,
+    "expectedSourcePages": 22,
+    "originalShaVerified": true,
+    "scopes": [
+      "1997-10005",
+      "1997-10007",
+      "1997-10010",
+      "1997-10015",
+      "1997-10017",
+      "2001-10005",
+      "2001-10010",
+      "2001-10017",
+      "2001-10019"
+    ],
+    "towns": 89,
+    "votes": 301,
+    "statistics": 356,
+    "recordedReceipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/1344#issuecomment-8024548317"
+  },
+  "deferred": [
+    {
+      "scope": "1997-10019",
+      "towns": 4,
+      "source": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=N9AA%3FI%3E%3A9A88888888",
+      "sha256": "31a052defa34ae767f8044ce16d1c9cffdf3e8c41d0812c59880bde77d4f5bae",
+      "reason": "503 original vote page, retain main values"
+    },
+    {
+      "scope": "2001-10007",
+      "towns": 10,
+      "source": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=N%3A889I%3E%3A8%3F888888",
+      "sha256": "54be3b9ba31e697f1adc5b17b2e5e24d05b5dbbc7986b5894bf60d1a90c8723f",
+      "reason": "503 original profile page, retain main values"
+    }
+  ],
+  "validation": "partial data assembled from fixed base independently and compared to fixed Codex candidate for accepted scopes, all other rows and fields exactly equal base. Specialized node test 1/1 passed, files exact Git object matches. No new votes, no production change until protected release.",
+  "dataBlobs": [
+    {
+      "path": "assets/history-local-1997.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0c130150e5883834b28751dd9a5516366397c36"
+    },
+    {
+      "path": "assets/history-local-2001.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31c284d70039966b90e7257279a7296d5fa584f5"
+    }
+  ]
+}

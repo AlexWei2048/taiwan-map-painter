@@ -2149,6 +2149,53 @@ function appendAssembly1991WinnerNotice(out,proof,stages,inventory,normalize=def
  }
  return out;
 }
+async function assembly2005OfficialReturns(out,snapshot,read){
+ const path='sources/history-expansion/national-assembly-2005-direct-returns.json';
+ if(out.all.status==='conflict'||snapshot.electionDate!=='2005-05-14'||snapshot.electorate!=='party-list')return out;
+ let proof;
+ try{
+  proof=await read(path);
+  const bytes=new TextEncoder().encode(JSON.stringify(proof));
+  const hash=Array.from(new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
+  if(hash!=='377f80c9b32dceaa42da44739619411e3dbe36cb8d04a35e087d1d252657de29')throw Error('原件对账表版本不符');
+ }catch{
+  out.all.coverageNotes.push('2005 年中选会逐地区票表核验材料无法校验，保留待核。');
+  return out;
+ }
+ const key=r=>r.county+'|'+r.town,rows=new Map(proof.rows.map(r=>[r[0]+'|'+r[1],r]));
+ const labels=snapshot.lists.every(l=>proof.labels[l.number-1]===l.name);
+ function same(r){
+  const ref=rows.get(key(r));
+  return labels&&ref&&proof.columns.slice(2,6).every((k,i)=>r[k]===ref[i+2])&&r.votes.length===12&&
+   new Set(r.votes.map(v=>v.number)).size===12&&r.votes.every(v=>Number.isInteger(v.number)&&v.number>=1&&v.number<=12&&v.votes===ref[v.number+5]);
+ }
+ function mark(e,ok,n){
+  e.verificationReports=[path,...e.verificationReports];
+  if(!ok){
+   e.status=e.verificationStatus=e.sourceState='conflict';
+   e.sourceConflictReference=path;e.sourceConflictNote='2005 年名单票或地区投票统计与中选会原表不符。';
+   return;
+  }
+  e.coverageNotes=e.coverageNotes.filter(x=>!x.startsWith('逐级票数与投票统计'));
+  e.coverageNotes.push('已逐号核对中选会原表的 12 组名单票和四项投票统计，覆盖'+n+'个乡镇市区。历史界线另行核实。');
+  if(e===out.all)e.coverageNotes.push('全国、县市及乡镇统计核实完成。正式当选人原图逐字核验另计。');
+  else {
+   e.verificationStatus='verified';e.sourceState='verified';
+   e.evidenceDimensions={...(e.evidenceDimensions||{}),source:true,geography:true};
+   e.verifiedFieldCount=16*(1+n);
+   e.verificationSummary={passed:e.verifiedFieldCount,conflicts:0,unread:0,total:e.verifiedFieldCount};
+  }
+ }
+ let ok=same(snapshot.national);
+ snapshot.counties.forEach((p,i)=>{
+  const towns=snapshot.towns.filter(t=>t.county===p.county);
+  const match=same(p)&&towns.length===proof.rows.filter(r=>r[0]===p.county&&r[1]).length&&
+   new Set(towns.map(key)).size===towns.length&&towns.every(same);
+  mark(out.counties[i],match,towns.length);ok=ok&&match;
+ });
+ mark(out.all,ok,snapshot.towns.length);
+ return out;
+}
 function assembly2005NominationCoverage(out,report,snapshot){
  const gs=report?.groups,t=report?.totals,sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),counts=[50,22,4,30,83,26,1,150,3,147,150,20];
  if(out.office!=='national-assembly'||out.year!==2005||report.year!==2005||gs?.length!==12||new Set(gs.map(g=>g.number)).size!==12||t?.finalCountReference!==686||t.finalRankVerified!==0||sum(gs,g=>g.nominees.length)!==686||sum(gs,g=>g.officialSeats)!==300)throw Error('2005代表提名档案范围不符');
@@ -4086,7 +4133,7 @@ if(year===1989&&office==='provincial-council'){const read=async name=>{const r=a
      const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
      if(year===1991){const [d,o,t,k,scope,inventory,aggregate,listText]=await Promise.all([...['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official','national-assembly-kaohsiung-1991-official','national-assembly-1991-1996-regional-scope-crosswalk'].map(read),fetch('reports/history-expansion-national-assembly-1991-roster-inventory.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('1991代表名录清单读取失败');return r.json();}),fetch('reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('1991全域对账读取失败');return r.json();}),read('national-assembly-1991-list-text-review')]);return appendAssembly1991LienchiangWinners(appendAssembly1991SouthWinners(appendAssembly1991CentralWinners(appendAssembly1991CityWinners(appendAssembly1991EastWinners(appendAssembly1991WinnerNotice(appendAssembly1991PingtungKaohsiung(appendAssembly1991Tainan(appendAssembly1991West(appendAssembly1991CentralThree(appendAssembly1991Bulletins(assembly1991ListTextCoverage(assembly1991AggregateCoverage(assembly1991InventoryCoverage(earlyAssemblyKaohsiung1991Coverage(d,k,earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm),norm),inventory,scope,norm),aggregate,norm),listText),await readPath(assemblyEastBulletinPath),await readPath(assemblyCentralBulletinPath),await Promise.all(assembly1991BulletinStagePaths.map(readPath)),norm),await readPath(assembly1991CentralThreePath),await readPath(assembly1991BulletinStagePaths[2]),norm),await readPath(assembly1991TaichungPath),await readPath(assembly1991TaoyuanChanghuaPath),await Promise.all(assembly1991WestStagePaths.map(readPath)),scope,norm),await readPath(assembly1991TainanPath),await readPath(assembly1991WestStagePaths[0]),scope,norm),await readPath(assembly1991PingtungKaohsiungPath),await Promise.all([readPath(assembly1991WestStagePaths[0]),readPath(assembly1991KaohsiungCityStage)]),norm),await readPath(assembly1991WinnerNoticePath),await Promise.all(assembly1991WinnerStagePaths.map(readPath)),inventory,norm),await readPath(assembly1991EastWinnerPath),await readPath(assembly1991EastWinnerProofPath),await Promise.all([readPath(assembly1991BulletinStagePaths[0]),readPath(assembly1991BulletinStagePaths[1])]),await Promise.all([readPath(assemblyEastBulletinPath),readPath(assemblyCentralBulletinPath)]),norm),await readPath(assembly1991CityWinnerPath),await readPath(assembly1991CityWinnerProofPath),await readPath(assembly1991KaohsiungCityStage),norm),await readPath(assembly1991CentralWinnerPath),await readPath(assembly1991CentralWinnerProofPath),await Promise.all(["sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json","sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json","sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json","sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json"].map(readPath)),norm),await readPath(assembly1991SouthWinnerPath),await readPath(assembly1991SouthWinnerProofPath),await readPath('sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json'),norm),await readPath(assembly1991LienchiangWinnerPath),await readPath(assembly1991BulletinStagePaths[0]),await readPath(assemblyEastBulletinPath),norm);}
      if(year===1996){const [regional,minority,lists,o,e,profile,partyCounts,kaohsiung,taipei]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-election-evidence','national-assembly-1996-nccu-elected-profile-review','national-assembly-1996-nccu-party-count-review','national-assembly-1996-kaohsiung-county-original-review','national-assembly-taipei-1996-original-review'].map(read));return appendAssembly96AdditionalRosters(appendAssembly1996RegistrationReview(assembly1996IncumbentEvidence(appendAssembly1996NccuTownReview(assemblyTaipei1996OriginalCoverage(assembly1996KaohsiungOriginalCoverage(assembly1996PartyCountCoverage(assembly1996ProfileCoverage(earlyAssemblyListOfficialCoverage({year,regional,minority,lists},o,e,norm),profile,{regional,minority},norm),partyCounts,{regional,minority,lists}),kaohsiung,regional,norm),taipei,{regional,minority},norm),await readPath(assembly1996NccuTownPath),regional,norm),regional,await Promise.all(['sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json','sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json','reports/research-handoffs/20261207-assembly96-incumbency-34.json'].map(readPath)),norm),regional,taipei,await readPath(assembly1996RegistrationPath),norm),regional,await readPath(assembly96AdditionalRosterPath),norm);}
-     const [snapshot,nomination]=await Promise.all([provider('HistoryNationalAssembly','./history-national-assembly.js').load(year,fetcher),read('national-assembly-2005-nomination-text-staging')]);return assembly2005NominationCoverage(analyze(snapshot,office,norm),nomination,snapshot);
+     const [snapshot,nomination]=await Promise.all([provider('HistoryNationalAssembly','./history-national-assembly.js').load(year,fetcher),read('national-assembly-2005-nomination-text-staging')]);return assembly2005OfficialReturns(assembly2005NominationCoverage(analyze(snapshot,office,norm),nomination,snapshot),snapshot,readPath);
     }
 if(office==='provincial-council'){const [snapshot,proof,mi,term]=await Promise.all([provider('HistoryProvincialCouncil','./history-provincial-council.js').load(year,fetcher),fetch(kaohsiungProvincial1994Path,{cache:'no-cache'}),fetch('sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json',{cache:'no-cache'}),fetch('sources/history-expansion/provincial-council-1989-1994-incumbency-review.json',{cache:'no-cache'})]);if(!proof.ok||!mi.ok||!term.ok)throw Error('高雄县1994少数民族原表读取失败');return appendProvincial1994Adjudications(provincialTermReview(provincialMiaoliTownReview(analyze(snapshot,office,norm,{kaohsiungOriginal:await proof.json()}),await mi.json(),snapshot,norm),await term.json(),snapshot,norm),snapshot,norm);}
 if(office==='governor')return analyze(await provider('HistoryGovernor','./history-governor.js').load(year,fetcher),office,norm);

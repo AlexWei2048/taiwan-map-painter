@@ -1,0 +1,59 @@
+{
+  "status": "candidate-only",
+  "currentBase": "3d56805322d8de22abaa6f0806988370d84aff64",
+  "independentAcceptedSourceHead": "d101b87d848f255bf1ab9537ef31fe42d45deec8",
+  "correctedMapHead": "cf9ad1739d801372a9eda33ff00eaa43f038f3a3",
+  "priorPartialHead": "42d51a63c65a826921fc1649c65981cb02fd3a1f",
+  "broadMapHead": "e8e038db515e954d562c7a354657600871d08890",
+  "supersedes": "20261224-annan-split-correction/named-mayor-partial-receipt.json (historical 89-town checkpoint)",
+  "finalSources": [
+    {
+      "scope": "1997-10019",
+      "sha256": "31a052defa34ae767f8044ce16d1c9cffdf3e8c41d0812c59880bde77d4f5bae",
+      "bytes": 9958,
+      "status": 200
+    },
+    {
+      "scope": "2001-10007",
+      "sha256": "54be3b9ba31e697f1adc5b17b2e5e24d05b5dbbc7986b5894bf60d1a90c8723f",
+      "bytes": 7647,
+      "status": 200
+    }
+  ],
+  "independentReplay": {
+    "scopes": 11,
+    "towns": 103,
+    "votes": 367,
+    "stats": 412,
+    "rawPages": 22,
+    "lastTwoScopes": {
+      "towns": 14,
+      "votes": 66,
+      "stats": 56
+    },
+    "resultDataBlobs": {
+      "assets/history-local-1997.json": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372",
+      "assets/history-local-2001.json": "c42ef0f94e72303b3f5e6da4b0017247441ba2e8",
+      "assets/history-trend-summary-v1/manifest.json": "2bfbc3f61629ebad4c343ab006afb04678ac991a",
+      "history-local.js": "6743b4a2dc7a87dbe7b58cd85f0d1b40c8036cb6",
+      "scripts/check-named-mayor-returns.cjs": "b99ca1e758f4f70b2d6023843c2da267f61769df",
+      "tests/named-mayor-returns.test.cjs": "34eae280059a842ee59d300b5b100717080338c3"
+    },
+    "specializedTest": "1/1 pass after applying remaining two named source permutations; exact full original candidate Git blobs match"
+  },
+  "maps": {
+    "broadStrict": 672,
+    "newlyDisplayed": 50,
+    "upgrades": 622,
+    "codexPartialReferences": 3779,
+    "correctedAnnans": 18,
+    "oldReferencesReplaced": 20,
+    "overlap": "none for 672 strict map and Codex 141 2004 Taoyuan/Hsinchu references"
+  },
+  "verification": {
+    "cacheContracts": "2/2 isolated tests on three-way integrated files",
+    "syntax": "4/4 JS and MJS syntax checks",
+    "fullCI": "pending"
+  },
+  "note": "No new ballots or legal election-day geometry implied. Source original 2005 national assembly 104/104 checksum; 8179 units, 98148 votes and 32716 statistics unchanged."
+}
