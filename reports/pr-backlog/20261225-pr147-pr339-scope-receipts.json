@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "status": "verified_original_research_scope_only",
+  "reviewedMain": "99a1f3ac91e25350430146927385664d4853476f",
+  "release": {
+    "releasePR": 1358,
+    "releaseHead": "2265b87efa79ace33e228c4b223bf393f37be06e",
+    "mergeSha": "99a1f3ac91e25350430146927385664d4853476f",
+    "regressionRun": 51636554694,
+    "visualRun": 51636554684,
+    "pagesRun": 51639614869,
+    "verifyLiveRun": 51639616980
+  },
+  "actualIndependentPublicFiles": "25/25 release paths + 9/9 current dependency public bytes",
+  "actualOriginalScopeReplay": [
+    {
+      "number": 147,
+      "head": "0766d2eb98afab1ac9d7fcde845cb6ccc3330d9f",
+      "originalResearchFiles": "5/5 exact",
+      "result": "PASS 84 list vote cells, 22 mandatory stats, 12 Taipei County shares, one exact Kinmen variance",
+      "retainedKeys": [
+        "1a2bc41a22075b07e2f7bf82",
+        "27b2294a2baf7de6db32c70b",
+        "462e94dd541d345b2a5114c2",
+        "5b1d453ae24d4b92dd4e3a5d"
+      ],
+      "oldKeysAbsent": [
+        "ca08076e3af18b23384a3e48",
+        "4079d6b0b27619d0b09bf33a",
+        "89943e3cebf41e323041deee"
+      ],
+      "scope": "already absorbed original next-day report and retrospective table evidence only; not a new legal return",
+      "proof": "reports/research-handoffs/20261225-pr147-kinmen-taipei-2005-scope-replay/review.json"
+    },
+    {
+      "number": 339,
+      "head": "d1a23443a34bfbd9da6062c91435cfef90608626",
+      "originalResearchFiles": "5/5 exact",
+      "result": "PASS governor 28 units, 140 candidate votes, 112 core statistics; provincial council 20 cells, 18 matched, two original variants retained, 12 mandatory stats",
+      "retainedKeys": [
+        "21951ee9438152a28a3dcb14",
+        "4f53e7a85a7e9684aa96ea71",
+        "041f1b2eca8f3154db6ac122",
+        "0ebd80c452710a136bab222c",
+        "90274cc28a9bb78553b344de"
+      ],
+      "scope": "already absorbed source replay and explicit two unresolved mountain variants only. Does NOT close either underlying source/geometry/vote-table task",
+      "proof": "reports/research-handoffs/20261225-pr339-kaohsiung1994-scope-replay/review.json"
+    }
+  ],
+  "verification": "2026-12-25 02:05 Beijing: re-ran both archived Python verifiers on exact current main, exit 0. Independent 9/9 dependency live files byte-for-byte. history-coverage.js change 5fb843a5→7d2aa395 was only 1989 Chiayi mayor nomination conflict (not either original scope); all other source/production/rule dependencies unchanged. 9/9 explicitly retained task keys still present in actual generated 5550 queue; three older #147 task IDs absent, not claimed as completed. Original PR heads/5 files each still exact. All work delivered in both original research-only PRs absorbed, narrower archive receipt, no underlying missing fields or unresolved variants claimed complete.",
+  "netNewVotes": 0,
+  "netNewStatistics": 0,
+  "netNewMaps": 0,
+  "closureApprovedOnlyForOriginalArchiveResearchScope": true
+}

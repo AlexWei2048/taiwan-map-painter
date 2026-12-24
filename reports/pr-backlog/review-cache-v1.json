@@ -20629,6 +20629,297 @@
         "1992 Kinmen township/precinct data, 1994 council source and geography remain subject to existing tasks.",
         "All 7 groups remain combined; no village individual votes, six reference groups in current shard, not legal boundary."
       ]
+    },
+    {
+      "number": 147,
+      "head": "0766d2eb98afab1ac9d7fcde845cb6ccc3330d9f",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261225-pr147-original-research-scope-closure",
+      "reviewedAtMain": "99a1f3ac91e25350430146927385664d4853476f",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:2005-05-14:national-assembly:kinmen-taipei-published-source-crosscheck-only"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-kinmen-taipei-crosscheck.md",
+          "blob": "de9c966ffaced4550b81a88cbd4a12863970092b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/evidence.json",
+          "blob": "81d118f686e1b00d151f2aca7781ea45aa74ed52"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/kinmen-press.tsv",
+          "blob": "096ad68c82ffe6f1d36e48f272ec845f4e554301"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/taipei-county.tsv",
+          "blob": "43fe7aeab1f0d088774643dffd9d50fa2114c29e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/verify.py",
+          "blob": "94c9a7ee57df46f4ad39f5dc227dd1ef9641c750"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7d2aa395ffd51f27737306e2aaaebc86fa302890"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr147-kinmen-taipei-2005-scope-replay/review.json",
+          "blob": "502a936858a66d9123eb6e59b8c97294a682a32c"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261225-pr147-kinmen-taipei-2005-scope-replay/verify.py",
+          "blob": "18f565cae6e8853e7a2deb3ee4dec490edeb1217"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261225-pr147-pr339-scope-receipts.json",
+          "blob": "7fa89db42d49689917a56b7dd01fe89dbc66ed4d"
+        }
+      ],
+      "release": {
+        "releasePR": 1358,
+        "releaseHead": "2265b87efa79ace33e228c4b223bf393f37be06e",
+        "mergeSha": "99a1f3ac91e25350430146927385664d4853476f",
+        "regressionRun": 51636554694,
+        "visualRun": 51636554684,
+        "pagesRun": 51639614869,
+        "verifyLiveRun": 51639616980
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261225-pr147-pr339-scope-receipts.json",
+        "priorScopeProof": "reports/research-handoffs/20261225-pr147-kinmen-taipei-2005-scope-replay/review.json",
+        "netNew": 0,
+        "originalArchiveScopeOnly": true,
+        "retainedTaskKeys": [
+          "1a2bc41a22075b07e2f7bf82",
+          "27b2294a2baf7de6db32c70b",
+          "462e94dd541d345b2a5114c2",
+          "5b1d453ae24d4b92dd4e3a5d"
+        ],
+        "verifiedPublic": "9/9 exact",
+        "verifiedReleasePublic": "25/25 exact"
+      },
+      "exclusions": [
+        "不推烈屿选民人数、乌坵票值、县差一的因果或精确选举日边界，不把历史报纸、2010汇编称当届县签章原表；台北县乡镇票和实投非本次来源独立核实。原名异文保留。",
+        "保留实际任务 1a2bc41a22075b07e2f7bf82 / 27b2294a2baf7de6db32c70b / 462e94dd541d345b2a5114c2 / 5b1d453ae24d4b92dd4e3a5d；关闭仅限已完整吸收的原始研究档，不表示剩余数据任务结案。"
+      ]
+    },
+    {
+      "number": 339,
+      "head": "d1a23443a34bfbd9da6062c91435cfef90608626",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261225-pr339-original-research-scope-closure",
+      "reviewedAtMain": "99a1f3ac91e25350430146927385664d4853476f",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:1994-12-03:governor-provincial-council:former-kaohsiung-original-source-replay-only"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-1994-kaohsiung-governor-official.md",
+          "blob": "174d4fdf4a08e084fbdd8379fd36710d10228521"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-governor-official/check.py",
+          "blob": "2fde7b095860539b3ac462afb7f94cc0ce6a73a8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-governor-official/council-counties.json",
+          "blob": "a173c28836973bbded9a7762bdd8e6f893893949"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-governor-official/governor-town-returns.csv",
+          "blob": "1169d01dcf6c7bc9fa57ceba6790dba864de6366"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-governor-official/source-evidence.json",
+          "blob": "c2fc96f4113edeaf6da7fa12342bd9ed1734aca8"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-provincial-council.js",
+          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-governor.js",
+          "blob": "66bc89391f879799a9c6c5115ac1bdb0804bf431"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7d2aa395ffd51f27737306e2aaaebc86fa302890"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json",
+          "blob": "5754e2a8264e44cf510f7cb789ca853e856a6d33"
+        },
+        {
+          "kind": "production",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-governor-1994.json",
+          "blob": "9a6f4dfbab73f06888c552e2553068c353efc274"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994.json",
+          "blob": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr339-kaohsiung1994-scope-replay/review.json",
+          "blob": "2cfe8b5dc28cad0308768ef88462d7b4f37205c6"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261225-pr339-kaohsiung1994-scope-replay/verify.py",
+          "blob": "49503ba6b76b74f25e926926f4dfe792e8f36812"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261225-pr147-pr339-scope-receipts.json",
+          "blob": "7fa89db42d49689917a56b7dd01fe89dbc66ed4d"
+        }
+      ],
+      "release": {
+        "releasePR": 1358,
+        "releaseHead": "2265b87efa79ace33e228c4b223bf393f37be06e",
+        "mergeSha": "99a1f3ac91e25350430146927385664d4853476f",
+        "regressionRun": 51636554694,
+        "visualRun": 51636554684,
+        "pagesRun": 51639614869,
+        "verifyLiveRun": 51639616980
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261225-pr147-pr339-scope-receipts.json",
+        "priorScopeProof": "reports/research-handoffs/20261225-pr339-kaohsiung1994-scope-replay/review.json",
+        "netNew": 0,
+        "originalArchiveScopeOnly": true,
+        "retainedTaskKeys": [
+          "21951ee9438152a28a3dcb14",
+          "4f53e7a85a7e9684aa96ea71",
+          "041f1b2eca8f3154db6ac122",
+          "0ebd80c452710a136bab222c",
+          "90274cc28a9bb78553b344de"
+        ],
+        "verifiedPublic": "9/9 exact",
+        "verifiedReleasePublic": "25/25 exact"
+      },
+      "exclusions": [
+        "不宣称真实当届法定边界、逐所票或省长独立正式当选公告已取得；原高雄县非全省亦不是合并后高雄市。保留山地县总21/40、分乡22/39两版，不按县值分配差异，不改全省票或加席。已领未投保留内部来源、非访客统计。",
+        "保留实际任务 21951ee9438152a28a3dcb14 / 4f53e7a85a7e9684aa96ea71 / 041f1b2eca8f3154db6ac122 / 0ebd80c452710a136bab222c / 90274cc28a9bb78553b344de；关闭仅限已完整吸收的原始研究档，不表示剩余数据任务结案。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"
