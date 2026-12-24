@@ -50,9 +50,55 @@ assert len(candidates) == stat["candidate_count"]
 assert sum(d["seats"] for d in districts) == len(elected) == stat["elected_count"]
 candidate_sex = Counter(c[4] for c in candidates)
 elected_sex = Counter(c[4] for c in elected)
-assert candidate_sex == {"男":45, "女":9, "":19}
+# The archived 2026-12-06 roster had 19 blanks. Reproduce that exact
+# historical observation by reversing only the independently adjudicated
+# 19 non-elected candidate fields; never relax the original baseline check.
+proof = json.loads((ROOT / "sources/history-expansion/research/1994-nantou-council-gender-exhaustion/evidence.json").read_text())
+assert (proof["county"], proof["year"], proof["office"], proof["election_date"]) == (data["county"], 1994, "council", d1994["election_date"])
+assert proof["source_original_row"] == d1994["raw_cells"]
+assert proof["source_sha256"] == source["member_sha256"]
+assert proof["source_archive_sha256"] == source["archive_sha256"]
+assert hashlib.sha1(b"blob " + str(len((HERE / "county-profiles.json").read_bytes())).encode() + bytes([0]) + (HERE / "county-profiles.json").read_bytes()).hexdigest() == proof["source_prior_accepted_record_blob"]
+assert proof["method"] == "official_county_non_elected_gender_exact_residual"
+targets = {(x["district"], x["ballot_number"]): x for x in proof["targets"]}
+assert len(targets) == len(proof["targets"]) == 19
+restored = []
+seen = set()
+for d in districts:
+    assert len({c[0] for c in d["candidates"]}) == len(d["candidates"])
+    assert sum(c[2] for c in d["candidates"]) == d["valid_votes"]
+    assert sum(c[5] for c in d["candidates"]) == d["seats"]
+    assert d["ballots_cast"] == d["valid_votes"] + d["invalid_votes"]
+    for c in d["candidates"]:
+        key = (d["number"], c[0])
+        evidence = d.get("gender_sources", {}).get(str(c[0]), {})
+        if key in targets:
+            target = targets[key]
+            assert (target["electorate"], target["name"], target["votes"], target["party"], target["elected"]) == (d["electorate"], c[1], c[2], c[3], c[5])
+            assert target["previous_gender"] == "" and c[4] == "男" and c[5] is False
+            assert (evidence["method"], evidence["source_sha256"], evidence["value"]) == (proof["method"], proof["source_sha256"], "男")
+            seen.add(key)
+            restored.append(target["previous_gender"])
+        else:
+            assert evidence.get("method") != proof["method"]
+            restored.append(c[4])
+assert seen == set(targets)
+assert Counter(restored) == {"男":45, "女":9, "":19}
+assert candidate_sex == {"男":stat["male_candidates"], "女":stat["female_candidates"]}
 assert elected_sex == {"男":stat["male_elected"], "女":stat["female_elected"]}
-assert stat["male_candidates"] >= candidate_sex["男"] and stat["female_candidates"] >= candidate_sex["女"]
+lost = [c for c in candidates if not c[5]]
+assert len(lost) == 36
+female_losers = [(d["number"], c[0], c[1]) for d in districts for c in d["candidates"] if c[4] == "女" and not c[5]]
+assert female_losers == [(x["district"], x["ballot"], x["name"]) for x in proof["independent_identity_evidence"]]
+assert len(female_losers) == stat["female_candidates"] - stat["female_elected"] == 3
+assert candidate_sex["男"] - elected_sex["男"] - len(targets) == 14
+for k in ("registered_voters", "ballots_cast", "valid_votes", "invalid_votes"):
+    assert sum(d[k] for d in districts) == stat[k] == proof["integrity"][k]
+# Exact unchanged candidate fields (including each existing incumbency source).
+projection = [{"number":d["number"], "electorate":d["electorate"], "scope":d["scope"],
+               "candidates":[[None if i == 4 else v for i, v in enumerate(c)] for c in d["candidates"]],
+               "incumbent_sources":d["incumbent_sources"]} for d in districts]
+assert hashlib.sha256(json.dumps(projection, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest() == proof["integrity"]["immutable_candidate_projection_sha256"]
 # Counties which acquire published statistics later must agree with this evidence.
 for profile in baseline["verified_county_profiles"]:
     if profile["county"] == data["county"]:

@@ -6193,7 +6193,9 @@ test('T1994 township partial source records are visible without fabricating vote
  assert.match(await profile.innerText(),/19,927\s+16,494\s+16,271\s+223\s+82\.77%/);
  assert.match(await profile.innerText(),/陈启明/);
  const candidate=partial.locator('tr').filter({hasText:'七股乡'}).filter({hasText:'陈启明'}).filter({hasText:'当选'}).first();
- assert.deepEqual(await candidate.locator('td').allTextContents(),['七股乡','—','陈启明','男','否','—','—','当选']);
+ assert.deepEqual(await candidate.locator('td').allTextContents(),['七股乡','—','陈启明','男','','—','—','当选']);
+ assert.equal(await candidate.locator('.incumbent-tag').count(),0);
+ assert.ok(await partial.locator('.incumbent-tag').count()>0,'partial archives use the same 现任 badge as complete rows');
  await page.locator('#historyViewCandidates').click();assert.equal(await profile.isVisible(),true);
  await page.locator('#historyViewOverview').click();assert.equal(await profile.isVisible(),true);
  await page.locator('#historyTownFocus').selectOption('七股乡');
