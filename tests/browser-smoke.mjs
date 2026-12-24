@@ -5232,7 +5232,7 @@ test('Mobile canvas legend is readable below the map, with no duplicate or chang
  }
 });
 
-test('Export historical multi-ballot maps place the complete legend beside the map without a blank footer',{timeout:90000},async t=>{
+test('Export historical multi-ballot maps place the complete legend at the lower right without a blank footer',{timeout:90000},async t=>{
  const page=await pageFor(t,{width:1440,height:900},false);await page.goto(base+'#/history/council/2026');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'council',year:2026})&&document.querySelector('#legend [data-seat-dot]'));
  const stats=await page.evaluate(()=>{
@@ -5241,7 +5241,8 @@ test('Export historical multi-ballot maps place the complete legend beside the m
   return {width:num(root,'width'),height:num(root,'height'),mapX:num(map,'x'),mapY:num(map,'y'),mapW:num(map,'width'),mapH:num(map,'height'),lx,ly,legendRight:lx+num(r,'width')*Number(tr?.[3]),legendBottom:ly+num(r,'height')*Number(tr?.[3]),legendCount:doc.querySelectorAll('[data-export-map-legend]').length,dots:legend?.querySelectorAll('[data-seat-dot]').length,rows:legend?.querySelectorAll('[data-seat-legend-row]').length,panels:map?.querySelectorAll('[data-electorate-labels]').length,scale:!!map?.querySelector('[data-decoration="scale-bar"]'),north:!!map?.querySelector('[data-decoration="north-arrow"]')};
  });
  assert.equal(stats.legendCount,1);assert.equal(stats.dots,919);assert.ok(stats.rows>=10&&stats.panels===3&&stats.scale&&stats.north);
- assert.ok(stats.lx>=stats.mapX+stats.mapW+12&&stats.ly>=stats.mapY&&stats.ly<=stats.mapY+20,'Legend is top-aligned outside map');
+ assert.ok(stats.lx>=stats.mapX+stats.mapW+12&&stats.ly>=stats.mapY+8,'Legend remains outside and below the upper map edge');
+ assert.ok(Math.abs(stats.legendBottom-(stats.mapY+stats.mapH))<=1,'Legend aligns with the bottom of the map section');
  assert.ok(stats.legendRight<stats.width&&stats.legendBottom<stats.height,'Full legend fits the output');
  assert.ok(stats.height-Math.max(stats.mapY+stats.mapH,stats.legendBottom)<90,'No oversized blank footer');
  assert.ok(stats.width/stats.height>1.15,'Combined map uses compact landscape composition');

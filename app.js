@@ -2917,7 +2917,9 @@ function exportSvg(){
     // Scale the complete legend as a single vector block. If a particularly
     // long candidate list cannot fit, expand the page rather than clip a row.
     const legendScale=Math.min(desiredWidth/box.width,Math.max(factor,(contentHeight-16)/box.height));
-    const lx=40+contentWidth+24,legendTop=mapY+8;
+    // Keep the legend at the lower-right of the map section, outside the geography.
+    // Exceptionally tall legends start below the heading and extend the page.
+    const lx=40+contentWidth+24,legendTop=Math.max(mapY+8,mapY+contentHeight-box.height*legendScale);
     legend.remove();const wrapper=svgEl('g',{transform:'translate('+(lx-box.x*legendScale)+','+(legendTop-box.y*legendScale)+') scale('+legendScale+')','data-export-legend-side':'true'});wrapper.append(legend);root.append(wrapper);
     sidebarWidth=Math.max(0,Math.ceil(lx+box.width*legendScale+40-coreWidth));sidebarHeight=legendTop+box.height*legendScale+24;
    }
