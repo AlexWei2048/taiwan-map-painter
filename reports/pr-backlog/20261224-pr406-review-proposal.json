@@ -1,0 +1,343 @@
+{
+  "reviewActor": "main-chat",
+  "reviewedBy": "蛋卷（正式发布执行者；独立原件复验）",
+  "reviewedAtMain": "1f8b2ad2f3d31a909295d488f935c93d604bb276",
+  "disposition": "verified",
+  "closureApproved": true,
+  "freezeApproved": true,
+  "number": 406,
+  "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
+  "reviewId": "20261224-pr406-original-and-current-live-verified",
+  "scope": "data",
+  "taskKeys": [
+    "regular:68c6499eda0fef1011661ab0",
+    "regular:0eaebea657100fb4b81c9e40",
+    "regular:9a7f08bba8edbb2b78ed33d0",
+    "regular:84c0ea895736bb0832361ebf",
+    "regular:5d1b1c46c6b21bfd829a0adc",
+    "regular:8801e824f196f6e90646fb7a",
+    "regular:6e56d4555d28eae761c77f3d",
+    "regular:b331e3d5eb8a7760de8955dc",
+    "regular:1d3fbaa34220cfacd0bcfeeb",
+    "regular:30984727d86508b569750de5",
+    "regular:ef9bcae4bb2aa53154b77707",
+    "regular:d736887ad820a990690661eb",
+    "regular:8338297b9d40f24e4fe27dbf",
+    "regular:6395a12f57d55809d8cc0e79",
+    "regular:6df29ae6fa6075b7f06a706c",
+    "regular:3f7275b930f04669b9e39dc2",
+    "regular:707ee0b06d4a4f03a69dc546",
+    "regular:76966a5b0f87af52ba95b2e7",
+    "regular:7ce95349ead774b1b160f3a9",
+    "regular:bebdf5125fd4cbfe57633981"
+  ],
+  "remaining": [],
+  "dependencies": [
+    {
+      "kind": "rule",
+      "path": "AGENTS.md",
+      "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/election-data-standard.md",
+      "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+    },
+    {
+      "kind": "rule",
+      "path": "config/election-data-requirements.json",
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/collaboration-v2.md",
+      "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/release-process.md",
+      "blob": "5c25a32088775c46af8451c880e0115337442b66"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/village-elections.md",
+      "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+    },
+    {
+      "kind": "rule",
+      "path": "scripts/pr_review_cache.py",
+      "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+    },
+    {
+      "kind": "audit",
+      "path": "reports/research-handoffs/1994-yunlin-council-incumbency-roll.md",
+      "blob": "5207041291902c2747c646bd9832aa6b04f4bce9"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/additional-handoff.md",
+      "blob": "ce04164ae7a9ce951efccf58ee41b4d49cf33a6e"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/additional-incumbents.json",
+      "blob": "a92f191f54e9eba4fe9676019fb24b02ae8db0b5"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/evidence.json",
+      "blob": "47ea5cca02891d062509f391e604c8d15448f00d"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/verify-additional.cjs",
+      "blob": "51926c4e9de636b05e3785d29ecb31ed71274ce1"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/verify.py",
+      "blob": "1db5fef95b760debcd807c813df1e185568293c6"
+    },
+    {
+      "kind": "production",
+      "path": "assets/history-local-1994-council.json",
+      "blob": "eef23139f6c85e8b5910cb38f07ad4f9be26eebb"
+    },
+    {
+      "kind": "runtime",
+      "path": "index.html",
+      "blob": "1a2598c5c6d64d9f6d91ad1d6bd5928e7d365ea5"
+    },
+    {
+      "kind": "runtime",
+      "path": "history-loader.js",
+      "blob": "3f618d4c61339e688f70bceaafa360d57ce19313"
+    },
+    {
+      "kind": "runtime",
+      "path": "history-provincial-council.js",
+      "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+    },
+    {
+      "kind": "audit",
+      "path": "reports/pr-backlog/20261224-pr406-original-and-current-live-revalidation.json",
+      "blob": "04f1e4029e75bdfbe53a2fd80b31480e02c6f041"
+    }
+  ],
+  "initialRelease": {
+    "releasePR": 408,
+    "mergeSha": "4a061d1c3da9dd6d7b9541d384d4d3ce4a39e165",
+    "pagesRun": 47959702519,
+    "verifyLiveRun": 47959703684
+  },
+  "review": {
+    "netNew": 0,
+    "productionRowsMatched": 20,
+    "initial": 14,
+    "additional": 6,
+    "additionalFormalCommit": "114b23c5c02e08a2ea6b465c999bd686e308dba2",
+    "additionalHistoricalPages": 48261595561,
+    "additionalHistoricalVerify": 48261596741,
+    "originalResearchAdditionalBlob": "d12fc72a1294ff960017ad19b0fb676153df4ce7",
+    "rows": [
+      {
+        "taskId": "68c6499eda0fef1011661ab0",
+        "district": 1,
+        "ballot": 5,
+        "name": "林中西",
+        "votes": 5377,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "0eaebea657100fb4b81c9e40",
+        "district": 1,
+        "ballot": 13,
+        "name": "曾誌文",
+        "votes": 5445,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "9a7f08bba8edbb2b78ed33d0",
+        "district": 1,
+        "ballot": 14,
+        "name": "林錫華",
+        "votes": 6371,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "84c0ea895736bb0832361ebf",
+        "district": 3,
+        "ballot": 16,
+        "name": "陳國松",
+        "votes": 6365,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "5d1b1c46c6b21bfd829a0adc",
+        "district": 4,
+        "ballot": 3,
+        "name": "許水車",
+        "votes": 6677,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "8801e824f196f6e90646fb7a",
+        "district": 4,
+        "ballot": 4,
+        "name": "鍾任湶",
+        "votes": 8891,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "6e56d4555d28eae761c77f3d",
+        "district": 4,
+        "ballot": 5,
+        "name": "鍾淑娟",
+        "votes": 5825,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "b331e3d5eb8a7760de8955dc",
+        "district": 5,
+        "ballot": 1,
+        "name": "王清貴",
+        "votes": 6739,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "1d3fbaa34220cfacd0bcfeeb",
+        "district": 5,
+        "ballot": 2,
+        "name": "許清鎌",
+        "votes": 6450,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "30984727d86508b569750de5",
+        "district": 5,
+        "ballot": 4,
+        "name": "劉淑卿",
+        "votes": 6004,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "ef9bcae4bb2aa53154b77707",
+        "district": 5,
+        "ballot": 5,
+        "name": "林澄華",
+        "votes": 5916,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "d736887ad820a990690661eb",
+        "district": 5,
+        "ballot": 6,
+        "name": "丁深河",
+        "votes": 7175,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "8338297b9d40f24e4fe27dbf",
+        "district": 5,
+        "ballot": 13,
+        "name": "吳博忠",
+        "votes": 6616,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "6395a12f57d55809d8cc0e79",
+        "district": 6,
+        "ballot": 2,
+        "name": "陳憲中",
+        "votes": 6615,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "6df29ae6fa6075b7f06a706c",
+        "district": 1,
+        "ballot": 1,
+        "name": "陳秀月",
+        "votes": 5098,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "3f7275b930f04669b9e39dc2",
+        "district": 1,
+        "ballot": 8,
+        "name": "林振財",
+        "votes": 4290,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "707ee0b06d4a4f03a69dc546",
+        "district": 2,
+        "ballot": 6,
+        "name": "張春連",
+        "votes": 3347,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "76966a5b0f87af52ba95b2e7",
+        "district": 4,
+        "ballot": 1,
+        "name": "黃淑媛",
+        "votes": 4332,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "7ce95349ead774b1b160f3a9",
+        "district": 5,
+        "ballot": 7,
+        "name": "丁金水",
+        "votes": 158,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      },
+      {
+        "taskId": "bebdf5125fd4cbfe57633981",
+        "district": 6,
+        "ballot": 4,
+        "name": "許振明",
+        "votes": 6448,
+        "incumbent": true,
+        "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+      }
+    ],
+    "scopeProof": "reports/pr-backlog/20261224-pr406-original-and-current-live-revalidation.json",
+    "currentLiveCheckpointNotOriginalAdoption": true,
+    "originalImagesReacquiredExact": 5,
+    "originalImagesVisuallyReviewed": 5,
+    "onlineFileExact": true
+  },
+  "exclusions": [
+    "主库另两条不属于原头；不改第六区末席争议或表决、票数，不由缺席推定非现任。",
+    "原件为投票前议事录而非投票日人事簿，保留证据置信及限制；现行20项来源及既有附加2条均保持。#1335是经保护的当前正式文件版本检查点，不冒称六条首次引入PR。"
+  ],
+  "release": {
+    "releasePR": 1335,
+    "releaseHead": "b6e4ea2182fc5b2fb174b19b2cbf19c422d8de1d",
+    "mergeSha": "ab2907411c20a54dbe5858b20c786b59c27a4f33",
+    "regressionRun": 51460028687,
+    "visualRun": 51460028663,
+    "pagesRun": 51463465983,
+    "verifyLiveRun": 51463468537
+  }
+}
