@@ -3533,61 +3533,14 @@
       "status": "missing_complete_candidate_returns",
       "known": [
         "winner_record",
-        "other_candidate_record"
+        "other_candidate_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        154
-      ],
-      "required": [
-        "complete_candidate_roster",
-        "individual_votes",
-        "ballot_numbers",
-        "party_recommendation",
-        "gender",
-        "incumbency_at_election",
-        "elected_status",
-        "district_turnout_profile"
-      ],
-      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
-    },
-    {
-      "county": "臺南縣",
-      "town": "鹽水鎮",
-      "year": 1994,
-      "office": "township",
-      "status": "missing_complete_candidate_returns",
-      "known": [
-        "winner_record"
-      ],
-      "partial_archive_indices": [
-        169
-      ],
-      "required": [
-        "complete_candidate_roster",
-        "individual_votes",
-        "ballot_numbers",
-        "party_recommendation",
-        "gender",
-        "incumbency_at_election",
-        "elected_status",
-        "district_turnout_profile"
-      ],
-      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
-    },
-    {
-      "county": "臺南縣",
-      "town": "白河鎮",
-      "year": 1994,
-      "office": "township",
-      "status": "missing_complete_candidate_returns",
-      "known": [
-        "winner_record",
-        "other_candidate_record"
-      ],
-      "partial_archive_indices": [
-        155
+        154,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3601,7 +3554,69 @@
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
       "priority": "full_candidate_returns",
-      "reviewed_campaign_candidate_source": "reports/1994-baihe-judicial-candidate-evidence-20261202.json"
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
+    },
+    {
+      "county": "臺南縣",
+      "town": "鹽水鎮",
+      "year": 1994,
+      "office": "township",
+      "status": "missing_complete_candidate_returns",
+      "known": [
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "partial_archive_indices": [
+        169,
+        238
+      ],
+      "required": [
+        "complete_candidate_roster",
+        "individual_votes",
+        "ballot_numbers",
+        "party_recommendation",
+        "gender",
+        "incumbency_at_election",
+        "elected_status",
+        "district_turnout_profile"
+      ],
+      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
+    },
+    {
+      "county": "臺南縣",
+      "town": "白河鎮",
+      "year": 1994,
+      "office": "township",
+      "status": "missing_complete_candidate_returns",
+      "known": [
+        "winner_record",
+        "other_candidate_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "partial_archive_indices": [
+        155,
+        238
+      ],
+      "required": [
+        "complete_candidate_roster",
+        "individual_votes",
+        "ballot_numbers",
+        "party_recommendation",
+        "gender",
+        "incumbency_at_election",
+        "elected_status",
+        "district_turnout_profile"
+      ],
+      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
+      "priority": "full_candidate_returns",
+      "reviewed_campaign_candidate_source": "reports/1994-baihe-judicial-candidate-evidence-20261202.json",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3610,10 +3625,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        168
+        168,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3626,7 +3645,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3635,10 +3655,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        171
+        171,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3651,7 +3675,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3660,10 +3685,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        173
+        173,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3676,7 +3705,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3685,10 +3715,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        160
+        160,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3701,7 +3735,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3710,10 +3745,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        170
+        170,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3726,7 +3765,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3735,10 +3775,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        26
+        26,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3751,7 +3795,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3760,10 +3805,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        174
+        174,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3776,7 +3825,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3785,10 +3835,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        172
+        172,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3801,7 +3855,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3810,10 +3865,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        156
+        156,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3826,7 +3885,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3835,10 +3895,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        162
+        162,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3851,7 +3915,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3861,10 +3926,14 @@
       "status": "missing_complete_candidate_returns",
       "known": [
         "winner_record",
-        "other_candidate_record"
+        "other_candidate_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        176
+        176,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3877,7 +3946,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3916,10 +3986,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        177
+        177,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3932,7 +4006,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3941,10 +4016,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        184
+        184,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3957,7 +4036,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3966,10 +4046,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        157
+        157,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -3982,7 +4066,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -3991,10 +4076,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        161
+        161,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -4007,7 +4096,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4016,10 +4106,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        179
+        179,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -4032,7 +4126,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4041,10 +4136,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        158
+        158,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -4057,7 +4156,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4066,10 +4166,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        178
+        178,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -4082,7 +4186,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4091,10 +4196,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        185
+        185,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -4107,7 +4216,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4116,10 +4226,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        186
+        186,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -4132,7 +4246,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4141,10 +4256,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        159
+        159,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -4157,7 +4276,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4166,10 +4286,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        212
+        212,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -4182,7 +4306,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4191,10 +4316,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        32
+        32,
+        238
       ],
       "required": [
         "complete_candidate_roster",
@@ -4207,7 +4336,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4216,10 +4346,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        187
+        187,
+        239
       ],
       "required": [
         "complete_candidate_roster",
@@ -4232,7 +4366,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4241,10 +4376,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        146
+        146,
+        239
       ],
       "required": [
         "complete_candidate_roster",
@@ -4257,7 +4396,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4266,10 +4406,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        188
+        188,
+        239
       ],
       "required": [
         "complete_candidate_roster",
@@ -4282,7 +4426,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "臺南縣",
@@ -4291,10 +4436,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        189
+        189,
+        239
       ],
       "required": [
         "complete_candidate_roster",
@@ -4307,7 +4456,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json"
     },
     {
       "county": "屏東縣",
@@ -6172,9 +6322,9 @@
   "evidence_coverage": {
     "winner_record": 213,
     "winner_vote_record": 24,
-    "profile_record": 100,
-    "complete_turnout_profile": 100,
-    "candidate_count": 101,
+    "profile_record": 130,
+    "complete_turnout_profile": 130,
+    "candidate_count": 131,
     "other_candidate_record": 10,
     "unverified_winner_lead": 1,
     "complete_candidate_roster": 3,
@@ -6466,5 +6616,13 @@
     "complete_candidate_returns_added": 0,
     "remaining_candidate_returns": 33,
     "original_county_valid_votes_conflict": "原印461900；33行逐鄉合計464900，差3000；不作縣級裁定，保留原印與逐鄉合計。"
+  },
+  "tainan_yearbook_partial_review": {
+    "source_report": "sources/history-expansion/research/1994-tainan-township-yearbook/evidence.json",
+    "profile_count": 30,
+    "core_turnout_fields_added": 120,
+    "gender_fields_added": 5,
+    "complete_candidate_returns_added": 0,
+    "remaining_candidate_returns": 31
   }
 }

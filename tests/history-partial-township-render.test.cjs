@@ -94,3 +94,18 @@ test('Pingtung 33 original statistics and four sole-candidate vote values render
  assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='霧臺鄉'));
  assert.deepEqual(focus.rows.find(r=>r.length===10),['霧臺鄉','2,196','1,779','1,632','147','81.01%','1','1','0','柯啟川']);
 });
+
+
+test('Tainan newly sourced 30 township profiles display without duplicated Qigu or false full results',()=>{
+ const county=render('臺南縣');
+ const profiles=county.rows.filter(r=>r.length===10);
+ assert.equal(profiles.length,31);assert.equal(new Set(profiles.map(r=>r[0])).size,31);
+ assert.deepEqual(profiles.find(r=>r[0]==='新營市'),['新營市','47,942','37,050','36,256','794','77.28%','3','3','0','黃金鏞']);
+ assert.deepEqual(profiles.find(r=>r[0]==='永康市'),['永康市','94,808','73,054','70,353','2,701','77.05%','4','4','0','曾文錡']);
+ assert.equal(profiles.filter(r=>r[0]==='七股鄉').length,1);
+ assert.ok(county.rows.some(r=>r.includes('鄭天德')&&r[3]==='男'&&r[6]==='—'));
+ assert.ok(county.rows.some(r=>r.includes('曾中山')&&r[3]==='—'&&r[6]==='—'));
+ assert.ok(county.links.some(l=>l.includes('00000145.pdf')));assert.ok(county.links.some(l=>l.includes('00000147.pdf')));
+ const focus=render('',JSON.stringify(['臺南縣','永康市']),true);
+ assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='永康市'));
+});
