@@ -4,7 +4,7 @@ const registry=require('../assets/village-geography.json'),manifest=require('../
 const read=p=>require('../'+p);
 test('Historical reference layers are restricted to the relevant dates and ballots and preserve previous matches outside the audited exclusions',()=>{
  const prior={...registry,chiayi2004HistoricalReferenceSupplement:undefined,versions:registry.versions.filter(v=>!v.version.startsWith('atlas-')&&v.version!=='nlsc-2026-mountain-chief-corroborated')};
- const stats={};let gains=0,groups=0,chiayiTotals=0,wholeUnionCases=0;
+ const stats={};let gains=0,groups=0,chiayiTotals=0,wholeUnionCases=0,wholeUnionCaseCounts={};
  for(const d of manifest.datasets)for(const e of d.counties){
   const s=read(e.file),plan=V.shardGeometrySelection(registry,s);const pre=s.countyCode==='63000'?pre2002[[s.year,s.office,s.ballot].join('-')]:null;
   const old=V.shardGeometrySelection(prior,s);
@@ -26,12 +26,17 @@ test('Historical reference layers are restricted to the relevant dates and ballo
    assert.ok(!b.has(id));
   }
   if(plan.wholeGroupOnlyReference){
-   wholeUnionCases++;const union=[...b.values()].filter(g=>g.wholeGroupOnly===true);
+   wholeUnionCases++;wholeUnionCaseCounts[s.countyCode]=(wholeUnionCaseCounts[s.countyCode]||0)+1;const union=[...b.values()].filter(g=>g.wholeGroupOnly===true);
    if(s.countyCode==='10015'&&s.year===2009&&s.electionDate==='2009-12-05'){
     const evidence=read('reports/research-handoffs/20261224-hualien2009-whole-groups/proof.json'),rows=evidence.cases[s.office+'-'+s.ballot];
     const expected=[['10015010027','10015010011'],['10015010003','10015010035'],['10015010012','10015010005']];
     assert.equal(plan.exactElectionDayBoundary,false);assert.equal(plan.date,'2011-01-01');assert.equal(rows.length,3);assert.equal(union.length,3);assert.equal(b.size,3);assert.equal(m.size,169);
     for(const [i,row] of rows.entries()){const group=b.get(row.id);assert.ok(group?.wholeGroupOnly===true);assert.deepEqual(group.memberIds,expected[i]);assert.ok(f.every(g=>!group.memberIds.includes(g.id)));assert.ok(!m.has(row.id));const original=s.units.find(u=>u.id===row.id);assert.equal(original.nameOfficial,row.nameOfficial);assert.deepEqual(original.votes,row.votes);assert.deepEqual(original.statistics,row.statistics);}
+   }else if(s.countyCode==='10013'&&s.year===2009&&s.electionDate==='2009-12-05'){
+    const evidence=read('reports/research-handoffs/20261224-pingtung2009-whole-groups/proof.json'),rows=evidence.cases[s.office+'-'+s.ballot];
+    const expected=[["10013010006","10013010003","10013010004"],["10013010001","10013010007"],["10013010002","10013010005"],["10013010008","10013010009"],["10013010010","10013010011"],["10013010017","10013010015","10013010016"],["10013010013","10013010014"],["10013010018","10013010019"],["10013010057","10013010058"],["10013010036","10013010038"],["10013010061","10013010062"]];
+    assert.equal(plan.exactElectionDayBoundary,false);assert.equal(plan.date,'2011-01-01');assert.equal(rows.length,11);assert.equal(union.length,11);assert.equal(b.size,11);assert.equal(m.size,436);assert.equal(new Set(union.flatMap(g=>g.memberIds)).size,24);
+    for(const [i,row] of rows.entries()){const group=b.get(row.id);assert.ok(group?.wholeGroupOnly===true);assert.deepEqual(group.memberIds,expected[i]);assert.ok(f.every(g=>!group.memberIds.includes(g.id)));assert.ok(!m.has(row.id));const original=s.units.find(u=>u.id===row.id);assert.equal(original.nameOfficial,row.nameOfficial);assert.deepEqual(original.votes,row.votes);assert.deepEqual(original.statistics,row.statistics);if(original.statistics.valid_votes===0)assert.equal(V.result(original,s.candidates).leaders.length,0);}
    }else{
     assert.equal(s.countyCode,'09007');assert.equal(union.length,1);assert.deepEqual(union[0].memberIds,['09007010004','09007010005','09007010006','09007010007','09007010008','09007010009']);assert.ok(f.every(g=>!union[0].memberIds.includes(g.id)));assert.ok(!m.has(union[0].id));
    }
@@ -45,10 +50,10 @@ test('Historical reference layers are restricted to the relevant dates and ballo
  }
  assert.equal(chiayiTotals,8);
  assert.deepEqual(stats,{'1991-national-assembly-regional':5,'1993-mayor-regional':2273,'1994-council-regional':600,'2006-council-regional':731,'1994-mayor-regional':600,'1998-mayor-regional':659,'1998-township-regional':2531,'1996-national-assembly-regional':3167,'2002-mayor-regional':731,'2006-mayor-regional':731,'2002-council-regional':3247,'2002-council-plains':1509,'2002-council-mountain':1874,'2005-council-regional':4681,'2005-council-plains':1673,'2005-council-mountain':1816,'1998-council-regional':3072,'1998-council-plains':904,'1998-council-mountain':1449,'1992-legislative-regional':2587,'1994-provincial-council-regional':2508,'1994-governor-regional':2508,'2002-township-regional':2822,'2005-township-regional':3608,'1995-legislative-regional':3043,'1998-legislative-regional':3429,'2001-legislative-regional':3569,'2001-legislative-plains':295,'2001-legislative-mountain':332,'1996-president-regional':3220,'1997-mayor-regional':1952,'2001-mayor-regional':2609,'2000-president-regional':3614,'2004-legislative-regional':5484,'2004-president-regional':5073,'2004-legislative-plains':439,'2004-legislative-mountain':422,'2005-mayor-regional':4987,'2005-national-assembly-party':5431,'2008-president-regional':6699,'2008-legislative-regional':6737,'2008-legislative-party':6736,'2008-legislative-plains':6736,'2008-legislative-mountain':6736,'2009-mayor-regional':3868,'2009-township-regional':3594,'2009-council-regional':3868,'2009-council-plains':2628,'2009-council-mountain':2500,'2010-mayor-regional':3737,'2010-council-regional':3737,'2010-council-plains':3737,'2010-council-mountain':3737,'2012-president-regional':7498,'2012-legislative-regional':7498,'2012-legislative-party':7498,'2012-legislative-plains':7498,'2012-legislative-mountain':7498,'2014-mayor-regional':7759,'2014-township-mountain':37,'2014-township-regional':3187,'2014-council-regional':7759,'2014-council-plains':6805,'2014-council-mountain':6302,'2022-township-mountain':37,'2026-township-mountain':38,'2016-president-regional':7777,'2016-legislative-party':7238,'2016-legislative-regional':7645,'2016-legislative-plains':6427,'2016-legislative-mountain':6435,'2018-mayor-regional':7480,'2018-township-regional':3185,'2018-township-mountain':37,'2018-council-regional':7480,'2018-council-plains':6555,'2018-council-mountain':6045,'2020-legislative-party':7074,'2020-legislative-plains':6990,'2020-legislative-mountain':6990,'2020-legislative-regional':7074,'2020-president-regional':7708,'2022-mayor-regional':7726,'2022-council-regional':7726,'2022-council-plains':6759,'2022-council-mountain':6246,'2022-township-regional':3195});
- assert.equal(wholeUnionCases,29);
+ assert.equal(wholeUnionCases,34);assert.deepEqual(wholeUnionCaseCounts,{'09007':24,'10015':5,'10013':5});
  // 2005 roster proof adds 531 mayor + 531 regional council + 554 assembly + 525 township strict links; 2004 adds 29 Wanli/Zhongpu and 672 bracketed references; whole-group logic unchanged.
  // 2009 Zhunan 21 × 5 and Penghu 32 × 3: 105 + 96 new individually verified reference links, zero combined-group change.
- assert.deepEqual([gains,groups],[326944+531+531+554+525+29+672+178+111+605+145+105+96+160+145+640+145,277+15]);
+ assert.deepEqual([gains,groups],[326944+531+531+554+525+29+672+178+111+605+145+105+96+160+145+640+145,277+15+55]);
 });
 test('Offshore maps bind only date-specific legal ballots, never split returns, and check every member',()=>{
  const reconcile=require('../scripts/village-reconciliation.cjs').reconcile;
