@@ -6053,7 +6053,14 @@ test('Presidential 2004 north Taipei original town reconciliation preserves Wugu
  const s=JSON.parse(await readFile(new URL('../assets/village-elections/2004-president-regional/10001.json',import.meta.url),'utf8'));
  const p=await pageFor(t,{width:1200,height:840},false);await p.goto(base+'#/history/president/2004/'+encodeURIComponent('台北县')+'?level=village&villageBallot=regional');
  await p.waitForFunction(()=>window.HistoryVillages?.getData()?.geometryByCounty?.get('10001')?.status==='historical_reference');
- assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size,d.geometryByCounty.get('10001').exactElectionDayBoundary]}),[1013,115,0,false]);
+ const proof=JSON.parse(await readFile(new URL('../reports/research-handoffs/20261224-president2004-bracketed-map-supplement/proof.json',import.meta.url),'utf8')).counties['10001'];
+ assert.equal(Object.keys(proof.added).length,114);assert.equal(proof.mapsBefore,115);assert.equal(proof.mapsAfter,229);
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size,d.geometryByCounty.get('10001').exactElectionDayBoundary]}),[1013,229,0,false]);
+ const expected=Object.entries(proof.added).map(([id,row])=>[id,row.mapId]);
+ assert.deepEqual(await p.evaluate(rows=>rows.map(([id])=>[id,HistoryVillages.getData().matches.get(id)?.id]),expected),expected);
+ const added=s.units.find(x=>x.nameOfficial==='祖田里'&&x.townOfficial==='土城市');
+ assert.ok(added);await p.selectOption('#villageTownFilter',added.townCode);const addedPath=p.locator('#villageMap path[data-unit="'+added.id+'"]');await addedPath.waitFor();await addedPath.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+ assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(added.name));assert.deepEqual(await p.evaluate(id=>HistoryVillages.getData().units.find(u=>u.id===id).votes,added.id),added.votes);await p.locator('#closeHistoryResult').click();
  const u=s.units.find(x=>x.nameOfficial==='八賢村'&&x.townOfficial==='三芝鄉');await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));assert.deepEqual(await p.evaluate(id=>HistoryVillages.getData().units.find(u=>u.id===id).votes,u.id),u.votes);
  await p.locator('#closeHistoryResult').click();const a=s.units.find(x=>x.originalReportingCode==='0852'),b=s.units.find(x=>x.originalReportingCode==='0853');await p.selectOption('#villageTownFilter',a.townCode);assert.equal(await p.locator('#villageMap path[data-unit="'+a.id+'"]').count(),0);assert.equal(await p.locator('#villageMap path[data-unit="'+b.id+'"]').count(),0);assert.ok((await p.locator('#villageResultsSection').innerText()).includes(a.name));assert.ok((await p.locator('#villageResultsSection').innerText()).includes(b.name));
 });

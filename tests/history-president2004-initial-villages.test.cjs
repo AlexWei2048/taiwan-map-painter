@@ -2,6 +2,14 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p)));
 const manifest=read('assets/village-elections/manifest.json'),registry=read('assets/village-geography.json'),proof=JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(__dirname,'../reports/research-handoffs/20261223-president2004-initial-village-and-judicial-preflight/proof-expanded.json.gz'))));
 const d=manifest.datasets.find(d=>d.id==='2004-president-regional');
+test('2004 bracketed roster audit hashes raw bytes after legislative parsed-cache reuse in a single process',()=>{
+ for(const co of ['10006','10001']){
+  const legislative=read('assets/village-elections/2004-legislative-regional/'+co+'.json'),president=read('assets/village-elections/2004-president-regional/'+co+'.json');
+  assert.deepEqual(rec.reconcile(legislative).issues,[]);
+  assert.deepEqual(rec.reconcile(president).issues,[]);
+ }
+});
+
 test('2004 presidential original village records retain whole verified towns and exact references without reallocating judicial totals',()=>{
  let rows=0,votes=0,stats=0,maps=0,groups=0,checks=0;assert.equal(d.counties.length,25);
  for(const co of fs.readdirSync(path.join(__dirname,'../assets/village-elections/2004-president-regional'))){
@@ -13,7 +21,7 @@ test('2004 presidential original village records retain whole verified towns and
   const combined=V.shardCombinedReferences(s,features);assert.equal(combined.size,s.countyCode==='09007'?6:0);if(s.countyCode==='09007'){assert.equal(s.units.filter(u=>u.unitType==='combined').length,7);assert.equal([...combined.values()].flatMap(g=>g.memberIds).length,15);assert.equal(s.units.filter(u=>!m.has(u.id)&&!combined.has(u.id)).length,1);}groups+=combined.size;
   rows+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.reduce((n,u)=>n+Object.values(u.statistics).filter(Number.isInteger).length,0);maps+=m.size;
  }
- assert.deepEqual([rows,votes,stats,maps,groups,checks],[7772,15544,31088,3910,6,42233]);
+ assert.deepEqual([rows,votes,stats,maps,groups,checks],[7772,15544,31088,4372,6,42705]);
  assert.equal(proof.heldOriginalUnits,24);assert.equal(proof.heldOriginalUnits-read('assets/village-elections/2004-president-regional/09007.json').units.length,16);assert.equal(Object.keys(proof.orthographyAdjudications).length,40);assert.deepEqual(proof.initialAccepted.units,6287);
  const h=read('assets/history-president-2004.json'),j=h.judicialRecount;assert.deepEqual(h.national.candidate_totals.map(c=>c.votes),[6471970,6442452]);assert.deepEqual(j.candidateVotes,[6461177,6435614]);assert.equal(j.margin,25563);assert.equal(j.validVotesDerived,12896791);assert.equal(j.courtLocalVoteTables,null);assert.equal(j.courtCast,null);assert.equal(j.courtInvalid,null);assert.equal(h.national.valid_votes,12914422);assert.deepEqual(j.initialNational,proof.initialNational);
 });
@@ -56,10 +64,10 @@ test('2004 Taichung West 23 independent original village rows and 22 references,
 
 test('2004 north Taipei 16 towns exact, Wugu overlap preserved as two original groups without double-counting or false coloring',()=>{
  const s=read('assets/village-elections/2004-president-regional/10001.json'),r=rec.reconcile(s),p=read('reports/research-handoffs/20261223-2004-north-taipei-original-town-reconciliation/proof.json');
- assert.deepEqual(r,{checks:5458,issues:[]});assert.deepEqual(V.validate(s),[]);assert.equal(s.units.length,1013);assert.equal(s.units.filter(u=>u.northTaipeiOriginalEvidence).length,208);
+ assert.deepEqual(r,{checks:5573,issues:[]});assert.deepEqual(V.validate(s),[]);assert.equal(s.units.length,1013);assert.equal(s.units.filter(u=>u.northTaipeiOriginalEvidence).length,208);
  assert.equal(s.coverage.status,'partial');assert.deepEqual(s.coverage.remainingTowns,['五股鄉']);assert.equal(s.coverage.excludedOriginalUnits,0);
  const a=s.units.find(u=>u.originalReportingCode==='0852'),b=s.units.find(u=>u.originalReportingCode==='0853');assert.equal(a.unitType,'unresolved');assert.equal(b.unitType,'combined');assert.deepEqual(a.votes.map(v=>v[1]),[606,575]);assert.deepEqual(b.votes.map(v=>v[1]),[716,607]);assert.deepEqual(a.statistics,{registered_voters:1610,ballots_cast:1206,valid_votes:1181,invalid_votes:25});assert.deepEqual(b.statistics,{registered_voters:1610,ballots_cast:1339,valid_votes:1323,invalid_votes:16});
- const plan=V.shardGeometrySelection(registry,s),m=V.shardReferenceMatches(s,plan.files.flatMap(read));assert.equal(plan.exactElectionDayBoundary,false);assert.equal(m.size,115);assert.ok(!m.has(a.id)&&!m.has(b.id));assert.deepEqual(s.units.reduce((acc,u)=>acc.map((n,i)=>n+[...u.votes.map(v=>v[1]),...Object.values(u.statistics)][i]),[0,0,0,0,0,0]),[1000265,1130615,2685778,2183828,2130880,52948]);
+ const plan=V.shardGeometrySelection(registry,s),m=V.shardReferenceMatches(s,plan.files.flatMap(read));assert.equal(plan.exactElectionDayBoundary,false);assert.equal(m.size,229);assert.ok(!m.has(a.id)&&!m.has(b.id));assert.deepEqual(s.units.reduce((acc,u)=>acc.map((n,i)=>n+[...u.votes.map(v=>v[1]),...Object.values(u.statistics)][i]),[0,0,0,0,0,0]),[1000265,1130615,2685778,2183828,2130880,52948]);
  for(const mutate of [x=>x.units.find(u=>u.originalReportingCode==='0852').unitType='village',x=>x.units.find(u=>u.originalReportingCode==='0853').votes[0][1]++,x=>x.units.find(u=>u.originalReportingCode==='0853').originalVillageMembers.pop(),x=>x.units.find(u=>u.northTaipeiOriginalEvidence).northTaipeiOriginalEvidence.decRosterCode='wrong',x=>x.coverage.status='complete']){const x=structuredClone(s);mutate(x);assert.ok(rec.reconcile(x).issues.some(i=>i.state==='conflict'));}
 });
 
@@ -152,4 +160,15 @@ test('2004 Newing and Daren 30 historical reference links match original roster;
   const z=structuredClone(s);z.units.find(u=>u.nttMapSupplementEvidence).nttMapSupplementEvidence.mapId='wrong';assert.ok(rec.reconcile(z).issues.length);
  }
  assert.equal(n,30);
+});
+
+test('2004 bracketed original March and December rosters use only fixed whole-town references, not judicial recount',()=>{
+ const proof=read('reports/research-handoffs/20261224-president2004-bracketed-map-supplement/proof.json');let n=0;
+ for(const [co,r] of Object.entries(proof.counties)){
+  const s=read('assets/village-elections/2004-president-regional/'+co+'.json'),plan=V.shardGeometrySelection(registry,s),m=V.shardReferenceMatches(s,plan.files.flatMap(read));
+  assert.equal(plan.exactElectionDayBoundary,false);assert.equal(s.tallyBasis,'initial_opening_2004_03_20');assert.equal(s.judicialRecountLowerLevelAvailable,false);assert.equal(Object.keys(r.added).length,r.mapsAfter-r.mapsBefore);
+  for(const [id,q] of Object.entries(r.added)){assert.equal(m.get(id)?.id,q.mapId);n++}
+  const bad=structuredClone(s);const id=Object.keys(r.added)[0];bad.historicalReferenceScope.unitCodes[id]='invented';assert.ok(rec.reconcile(bad).issues.some(x=>x.state==='conflict'));
+ }
+ assert.equal(n,462);
 });
