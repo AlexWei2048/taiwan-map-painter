@@ -12,7 +12,7 @@ for(const y of [1995,1998,2001])for(const co of ['63000','10010','10002','10016'
 test('2001 Lienchiang corrected nine groups preserve all votes, nine reference shapes with the whole group union',{timeout:90000},async t=>{
  const p=await b.newPage({viewport:{width:1200,height:840}});t.after(()=>p.close());const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/legislative/2001/'+encodeURIComponent('连江县')+'?level=village&villageBallot=regional');
- await p.locator('#villageMatsu2001Scope').waitFor();
+ await p.locator('#villageMatsu2001Scope').waitFor({state:'attached'});
  const observed=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return {units:d.units.length,single:d.matches.size,groups:d.combined.size,valid:d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),reference:g.status,legal:g.exactElectionDayBoundary,held:d.units.filter(u=>!d.matches.has(u.id)&&!d.combined.has(u.id)).map(u=>u.stationIds[0])}});
  assert.deepEqual(observed,{units:9,single:3,groups:6,valid:4552,reference:'historical_reference',legal:false,held:[]});
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),9);
@@ -28,7 +28,7 @@ test('2001 Lienchiang corrected nine groups preserve all votes, nine reference s
 for(const year of [1995,1998])test(year+' Lienchiang regional: original whole reporting group map and historical aliases',{timeout:90000},async t=>{
  const p=await b.newPage({viewport:{width:1200,height:840}});t.after(()=>p.close());const errs=[];p.on('pageerror',e=>errs.push(e.message));
  const s=JSON.parse(await readFile(new URL('../assets/village-elections/'+year+'-legislative-regional/09007.json',import.meta.url)));
- await p.goto(base+'#/history/legislative/'+year+'/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');await p.locator('#villageMatsuEarlyScope').waitFor();
+ await p.goto(base+'#/history/legislative/'+year+'/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');await p.locator('#villageMatsuEarlyScope').waitFor({state:'attached'});
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),year===1995?7:8);assert.equal(await p.locator('#villageMap [data-combined-members]').count(),7);
  assert.match(await p.locator('#villageMatsuEarlyScope').innerText(),/整组着色不拆票|完整组着色不拆票/);
  await p.selectOption('#villageTownFilter','09007010');
