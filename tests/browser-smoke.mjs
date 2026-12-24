@@ -6142,9 +6142,11 @@ test('Village multi-ballot export lays out equal effective labels and locally ca
   return [...d.querySelectorAll('[data-export-village-map]')].map(m=>{
    const scale=Number(m.getAttribute('width'))/Number(m.getAttribute('viewBox').split(' ')[2]);
    const b=m.querySelector('[data-decoration="scale-bar"]'),n=m.querySelector('[data-decoration="north-arrow"] text');
-   return {fonts:[...m.querySelectorAll('text[data-label-tier]')].map(n=>Number(n.getAttribute('font-size'))*scale),north:Number(n.getAttribute('font-size')),length:Number(b.dataset.length),km:Number(b.dataset.distanceKm),step:Number(b.dataset.pixelsPerKm),scale};
+   return {fonts:[...m.querySelectorAll('text[data-label-tier]')].map(n=>Number(n.getAttribute('font-size'))*scale),north:Number(n.getAttribute('font-size')),length:Number(b.dataset.length),km:Number(b.dataset.distanceKm),step:Number(b.dataset.pixelsPerKm),scale,tileHeight:Number(m.closest('[data-export-ballot-tile]').getAttribute('height'))};
   });
  });
  assert.equal(panels.length,3);
- for(const p of panels){assert.ok(p.fonts.length>0);assert.ok(p.fonts.every(f=>Math.abs(f-13)<.05));assert.equal(p.north,13);assert.ok(Math.abs(p.length-100)<.1);assert.ok(Math.abs(p.length-p.km*p.step)<1e-6)}
+ assert.ok(Math.abs(panels[0].tileHeight-panels[1].tileHeight-panels[2].tileHeight-20)<=5,JSON.stringify(panels));
+ assert.equal(panels[0].km,2);assert.equal(panels[1].km,5);assert.equal(panels[2].km,5);assert.ok(Math.max(...panels.map(p=>p.length))-Math.min(...panels.map(p=>p.length))<8);
+ for(const p of panels){assert.ok(p.fonts.length>0);assert.ok(p.fonts.every(f=>Math.abs(f-13)<.05));assert.equal(p.north,13);assert.ok(p.length>=70&&p.length<=174.001);assert.ok(Number.isInteger(p.km<1?Math.round(p.km*1000000)/1000:p.km));assert.ok(Math.abs(p.length-p.km*p.step)<1e-6)}
 });
