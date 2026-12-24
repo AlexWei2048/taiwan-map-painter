@@ -708,17 +708,17 @@ test('Village all council maps preserve separate partial Pingtung returns and mi
 
 test('Village 2026 Yunlin renders both partial minority ballots without splitting printed combined scopes',{timeout:120000},async t=>{
  const p=await page(t,route('council',2026,'云林县','plains'));
- for(const [ballot,units,district,valid,held] of [['plains',162,'07',545,'0412'],['mountain',139,'08',539,'0226']]){
+ for(const [ballot,singles,district,valid,accepted,groupName,groupValid] of [['plains',162,'07',546,'0412','七座里、公馆里',1],['mountain',139,'08',543,'0226','鹿北村、瓦磘村',4]]){
   await p.selectOption('#villageBallot',ballot);
-  await p.waitForFunction(([b,n])=>HistoryVillages.getData()?.d.ballot===b&&HistoryVillages.getData()?.features.size===n,[ballot,units]);
+  await p.waitForFunction(([b,n])=>HistoryVillages.getData()?.d.ballot===b&&HistoryVillages.getData()?.matches.size===n&&HistoryVillages.getData()?.combined.size===1,[ballot,singles]);
   const d=await p.evaluate(h=>{
    const d=HistoryVillages.getData(),s=d.shards[0];
-   const g=d.geometryByCounty.get('10009');
-   return {rows:d.units.length,reference:g.status,legal:g.exactElectionDayBoundary,partial:s.coverage.status,
+   const g=d.geometryByCounty.get('10009'),rows=d.units.filter(u=>u.stationIds.includes(h)),u=rows[0],group=d.combined.get(u?.id);
+   return {rows:d.units.length,singles:d.matches.size,combined:d.combined.size,reference:g.status,legal:g.exactElectionDayBoundary,partial:s.coverage.status,
     sum:d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),districts:[...new Set(d.units.map(u=>u.districtCode))],
-    withheld:d.units.some(u=>u.stationIds.includes(h))};
-  },held);
-  assert.deepEqual(d,{rows:units,reference:'current_reference',legal:false,partial:'partial',sum:valid,districts:[district],withheld:false});
+    acceptedRows:rows.length,name:u?.name,kind:u?.unitType,groupValid:u?.statistics.valid_votes,members:group?.memberIds.length,singleMapped:d.matches.has(u?.id)};
+  },accepted);
+  assert.deepEqual(d,{rows:singles+1,singles,combined:1,reference:'current_reference',legal:false,partial:'partial',sum:valid,districts:[district],acceptedRows:1,name:groupName,kind:'combined',groupValid,members:2,singleMapped:false});
   assert.match(await p.locator('#villageYunlin873Scope').innerText(),/非投票日法定边界/);
   assert.ok(await p.locator('#villageMap path[data-unit]').count()>0);
  }
@@ -867,14 +867,14 @@ test('Taoyuan 2026 Indigenous village tables keep the original Ta-yuan joint res
 
 test('Hsinchu County 2026 maps show only amendment-qualified partial scopes',{timeout:120000},async t=>{
  const p=await page(t,route('council',2026,'新竹县','plains'));
- for(const [b,n,total] of [['plains',167,1188],['mountain',176,9292]]){
+ for(const [b,n,groups,total] of [['plains',167,3,1199],['mountain',176,2,9300]]){
   await p.selectOption('#villageBallot',b);
   await p.waitForFunction(([b,n])=>HistoryVillages.getData()?.d?.ballot===b&&HistoryVillages.getData().matches.size===n,[b,n]);
   const scope=p.locator('#villageHsinchu811Scope');await scope.waitFor();
-  assert.match(await scope.innerText(),/167个单村.*176个单村.*不是全乡或全选区合计/);
+  assert.match(await scope.innerText(),/167个单村及3个合报.*176个单村及2个合报.*不是全乡或全选区合计/);
   assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界/);
-  const x=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,d.matches.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]});
-  assert.deepEqual(x,[b,n,n,total]);
+  const x=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,d.matches.size,d.combined.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),[...d.combined.values()].every(f=>f.memberIds.length===2)]});
+  assert.deepEqual(x,[b,n+groups,n,groups,total,true]);
   await p.locator('#villageMap path[data-unit]').first().waitFor();
  }
 });
@@ -1138,14 +1138,15 @@ test('Yilan 2026 Indigenous partial original returns use only screened dated ref
   const p=await page(t,route('council',2026,'宜兰县',ballot),i?{width:412,height:915}:{width:1440,height:950});
   await p.locator('#villageResultsSection tbody tr').first().waitFor();
   assert.equal(await p.locator('#villageBallot').inputValue(),ballot);
-  const expected=i?124:152;
-  await p.waitForFunction(n=>document.querySelectorAll('#villageMap path[data-unit]').length===n,expected);
+  const singles=i?124:152,groups=i?10:4;
+  await p.waitForFunction(([n,g])=>HistoryVillages.getData()?.matches.size===n&&HistoryVillages.getData()?.combined.size===g&&document.querySelectorAll('#villageMap path[data-unit]').length===n+g,[singles,groups]);
+  assert.equal(await p.locator('#villageMap path[data-combined-members="2"]').count(),groups);
   const paths=await p.locator('#villageMap path[data-unit]').evaluateAll(xs=>xs.map(x=>x.dataset.unit));
   assert.ok(!paths.some(x=>/文化里|梅洲里|北成里/.test(x)));
   await assertEastCoastFreshColors(p,'10002',ballot);
   const ext=JSON.parse(await readFile('reports/research-handoffs/20261223-yilan-807-extension/proof.json','utf8')).candidate.filter(x=>x.ballot===ballot);
   assert.equal(ext.length,i?15:29);for(const x of ext)assert.ok(paths.includes(x.id),x.id);
-  assert.match(await p.locator('#villageYilan807Scope').textContent(),/平地 152 个、山地 124 个.*并非县或选区总票/);
+  assert.match(await p.locator('#villageYilan807Scope').textContent(),/平地152个单村及4个合报、山地124个单村及10个合报.*并非县或选区总票/);
   assert.match(await p.locator('#villageMap').getAttribute('aria-label'),/参考地图/);
  }));
 });
