@@ -3305,7 +3305,7 @@
       "winnerAnnouncement": {
         "date": "2023-09-18",
         "documentNumber": "金選一字第1123150156號",
-        "evidenceLevel": "official-record-facsimile-research-transcription",
+        "evidenceLevel": "sealed-original-notice",
         "source": "https://web.cec.gov.tw/api/file/5041adca-05fb-462b-9a36-40d5174eecb0.pdf#page=1",
         "sourceSha256": "1309faf9fe65066d3f953e3c2a0225c80c31c9acbbe17a54efe037a3844cf80e",
         "locator": "PDF第1页",
@@ -3317,7 +3317,20 @@
         },
         "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
         "researchPR": 594,
-        "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json"
+        "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+        "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/5041adca-05fb-462b-9a36-40d5174eecb0.pdf#page=1",
+          "sha256": "1309faf9fe65066d3f953e3c2a0225c80c31c9acbbe17a54efe037a3844cf80e",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+          "notes": "第251次会议第八项案号1复核实际公告日期、字号；公告原图有印章、签名。",
+          "corroboratingSource": "https://web.cec.gov.tw/api/file/0c143a09-4a73-46bb-bb35-af3fc4f6dc13.pdf#page=1",
+          "corroboratingSha256": "5afe54ab9dfe4a12b860a46821f997df4fb37188fd63ea7ee9eb50b29ebe57f4"
+        }
       }
     },
     {
@@ -3919,7 +3932,18 @@
         "researchPR": 594,
         "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
         "gazettePublicationDate": "2023-03-13",
-        "independentTextSource": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029045/ch02/type3/gov15/num5/Eg.htm"
+        "independentTextSource": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029045/ch02/type3/gov15/num5/Eg.htm",
+        "previousEvidenceLevel": "official-text-checked",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/0b08cead-3755-4d5c-b3d1-734d631b056c.pdf#page=1",
+          "sha256": "ba95c9b85bc52dea88db5925314cccaf5872129f5daf0b3259189d7b15356bda",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": false,
+          "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+          "notes": "直接重取CEC同号公告并逐项目验；原留档行政院公报PDF本轮403，保留原指纹，不将同公告两版算独立数据源。"
+        }
       }
     },
     {
@@ -4088,7 +4112,7 @@
       "winnerAnnouncement": {
         "date": "2023-01-13",
         "documentNumber": "中選務字第1123150012號",
-        "evidenceLevel": "official-record-facsimile-research-transcription",
+        "evidenceLevel": "original-notice",
         "source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
         "sourceSha256": "4e6a69b74cbcf0767c91018db62aaf722e623ff585e2eedb8ec9d376978b08d3",
         "locator": "PDF第1页",
@@ -4100,7 +4124,18 @@
         },
         "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
         "researchPR": 594,
-        "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json"
+        "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+        "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
+          "sha256": "4e6a69b74cbcf0767c91018db62aaf722e623ff585e2eedb8ec9d376978b08d3",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+          "notes": "重取官方PDF原件，SHA256与原档相同，文字层和第一页渲染一致。"
+        }
       }
     },
     {
@@ -4473,7 +4508,7 @@
       "winnerAnnouncement": {
         "date": "2022-01-14",
         "documentNumber": "中選務字第1113150006號",
-        "evidenceLevel": "official-record-facsimile-research-transcription",
+        "evidenceLevel": "original-notice",
         "source": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1",
         "sourceSha256": "cb9f99e856a1010cdf443d8187f22e0b20655d25829446b784077740f1f6d29b",
         "locator": "PDF第1页",
@@ -4485,7 +4520,18 @@
         },
         "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
         "researchPR": 594,
-        "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json"
+        "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+        "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1",
+          "sha256": "cb9f99e856a1010cdf443d8187f22e0b20655d25829446b784077740f1f6d29b",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+          "notes": "重取官方PDF原件，SHA256与原档相同，文字层和第一页渲染一致。"
+        }
       }
     },
     {
