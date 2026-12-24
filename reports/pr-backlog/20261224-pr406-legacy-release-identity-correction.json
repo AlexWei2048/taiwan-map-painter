@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "number": 406,
+  "fixedHead": "858922759be73f9e98d40cdbfe53ae64322a1666",
+  "reviewedMain": "980f10983cccfe5e7fe8035e55b25e08595efe23",
+  "reason": "Legacy PR #408 predates release/* protection. Preserve exact historical adoption identity and deployment proof separately; do not characterize as a protected release. Current protected #1335 checkpoint contains the identical formal data file and all 20 verified fields. Closure still requires unchanged head, all dependencies, protected release proof and current live proof through existing dispatcher.",
+  "legacyInitialAdoption": {
+    "releasePR": 408,
+    "mergeSha": "4a061d1c3da9dd6d7b9541d384d4d3ce4a39e165",
+    "pagesRun": 47959702519,
+    "verifyLiveRun": 47959703684,
+    "head": "6d9dab1b6bdf8578c44fc1ed8c4d3d7ed59b9bf0",
+    "ref": "accept/1994-yunlin-incumbency-20261208",
+    "protectedRelease": false,
+    "actualDeploymentsVerified": true
+  },
+  "legacyAdditionalAdoption": {
+    "commit": "114b23c5c02e08a2ea6b465c999bd686e308dba2",
+    "pagesRun": 48261595561,
+    "verifyLiveRun": 48261596741,
+    "actualDeploymentsVerified": true
+  },
+  "currentProtectedRelease": {
+    "releasePR": 1335,
+    "releaseHead": "b6e4ea2182fc5b2fb174b19b2cbf19c422d8de1d",
+    "mergeSha": "ab2907411c20a54dbe5858b20c786b59c27a4f33",
+    "regressionRun": 51460028687,
+    "visualRun": 51460028663,
+    "pagesRun": 51463465983,
+    "verifyLiveRun": 51463468537
+  },
+  "formalFile": {
+    "path": "assets/history-local-1994-council.json",
+    "blob": "eef23139f6c85e8b5910cb38f07ad4f9be26eebb",
+    "sha256": "c7611796e857ac2a2d955ebc5d8dac7f7a0e4fc4f6c941cfd6be32f48ad61721",
+    "matched20Rows": 20
+  },
+  "priorEvidence": "reports/pr-backlog/20261224-pr406-original-and-current-live-revalidation.json",
+  "newFields": 0,
+  "remaining": [],
+  "noPolicyChanges": true
+}

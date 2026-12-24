@@ -4749,13 +4749,13 @@
     {
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（正式发布执行者；独立原件复验）",
-      "reviewedAtMain": "2997c57f108fbef0e1cf465c8d3f074459d6f49b",
+      "reviewedAtMain": "980f10983cccfe5e7fe8035e55b25e08595efe23",
       "disposition": "verified",
       "closureApproved": true,
       "freezeApproved": true,
       "number": 406,
       "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
-      "reviewId": "20261224-pr406-original-and-current-live-verified",
+      "reviewId": "20261224-pr406-legacy-identity-and-runtime-revalidated",
       "scope": "data",
       "taskKeys": [
         "regular:68c6499eda0fef1011661ab0",
@@ -4854,12 +4854,12 @@
         {
           "kind": "runtime",
           "path": "index.html",
-          "blob": "1a2598c5c6d64d9f6d91ad1d6bd5928e7d365ea5"
+          "blob": "c48f99ba74c55d8f0de49d3f96b7e5ffa11311d6"
         },
         {
           "kind": "runtime",
           "path": "history-loader.js",
-          "blob": "3f618d4c61339e688f70bceaafa360d57ce19313"
+          "blob": "58fefcec98f62b106fc56f5dde678a61b4ae5f82"
         },
         {
           "kind": "runtime",
@@ -4870,14 +4870,13 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261224-pr406-original-and-current-live-revalidation.json",
           "blob": "04f1e4029e75bdfbe53a2fd80b31480e02c6f041"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261224-pr406-legacy-release-identity-correction.json",
+          "blob": "7d8097e927a869cc9b84265790e0e4efe4bb85b0"
         }
       ],
-      "initialRelease": {
-        "releasePR": 408,
-        "mergeSha": "4a061d1c3da9dd6d7b9541d384d4d3ce4a39e165",
-        "pagesRun": 47959702519,
-        "verifyLiveRun": 47959703684
-      },
       "review": {
         "netNew": 0,
         "productionRowsMatched": 20,
@@ -5073,7 +5072,18 @@
         "currentLiveCheckpointNotOriginalAdoption": true,
         "originalImagesReacquiredExact": 5,
         "originalImagesVisuallyReviewed": 5,
-        "onlineFileExact": true
+        "onlineFileExact": true,
+        "historicalInitialAdoption": {
+          "releasePR": 408,
+          "mergeSha": "4a061d1c3da9dd6d7b9541d384d4d3ce4a39e165",
+          "pagesRun": 47959702519,
+          "verifyLiveRun": 47959703684,
+          "head": "6d9dab1b6bdf8578c44fc1ed8c4d3d7ed59b9bf0",
+          "ref": "accept/1994-yunlin-incumbency-20261208",
+          "protectedRelease": false,
+          "actualDeploymentsVerified": true
+        },
+        "legacyIdentityCorrection": "reports/pr-backlog/20261224-pr406-legacy-release-identity-correction.json"
       },
       "exclusions": [
         "主库另两条不属于原头；不改第六区末席争议或表决、票数，不由缺席推定非现任。",
