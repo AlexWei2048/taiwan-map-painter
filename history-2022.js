@@ -1683,7 +1683,12 @@
      for(const [i,value] of [norm(c.town),c.ballot_number,normCandidate(c.name),c.gender,incumbentLabel({incumbent:c.incumbent_at_election}),c.party_recommendation?norm(c.party_recommendation):'—',c.votes,status].entries()){
       const cell=row.insertCell();
       if(i===4){appendIncumbentTag(cell,value);if(c.incumbent_at_election==null)cell.title='现任资料缺失';}
-      else cell.textContent=fmt(value);
+      else{
+       cell.textContent=fmt(value);
+       if(i===6&&c.votes_method==='derivedSingleCandidate'&&Number.isSafeInteger(c.votes)&&c.votes_source_url){
+        const mark=document.createElement('a');mark.href=c.votes_source_url;mark.target='_blank';mark.rel='noopener';mark.textContent='推';mark.title='同额竞选：原表仅一位候选人，个人票数由有效票精确求得，非逐人原印';mark.setAttribute?.('aria-label',mark.title);cell.append(mark);
+       }
+      }
      }
     }
     wrap.append(table);details.append(intro,wrap);

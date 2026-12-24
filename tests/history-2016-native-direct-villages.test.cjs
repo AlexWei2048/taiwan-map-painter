@@ -3,6 +3,7 @@ const C=require('../history-village-core.js'),R=require('../scripts/village-reco
 const S=require('../reports/research-handoffs/20261223-2016-native-direct/scope.json');
 const newProof=require('../reports/research-handoffs/20261225-indigenous2016-kaohsiung-changhua-groups/proof.json');
 const newExtra=require('../reports/research-handoffs/20261225-indigenous2016-chiayi-hsinchu-tainan-groups/proof.json');
+const newPenghu=require('../reports/research-handoffs/20261225-penghu2016-indigenous-whole-groups/proof.json');
 const G=require('../assets/village-geography.json');
 for(const [key,p] of Object.entries(S.scopes))test(key+' official direct original + parent and map',()=>{
  const s=JSON.parse(fs.readFileSync(p.file));assert.deepEqual(C.validate(s),[]);
@@ -12,7 +13,7 @@ for(const [key,p] of Object.entries(S.scopes))test(key+' official direct origina
  if(p.mapReferences||p.combinedMapReferences){
   assert.equal(plan.status,'historical_reference');assert.equal(plan.exactElectionDayBoundary,false);
   const features=JSON.parse(fs.readFileSync(plan.files[0]));
-  assert.equal(C.shardReferenceMatches(s,features).size,p.mapReferences);assert.equal(C.shardCombinedReferences(s,features).size,newExtra.cases[key]?.length??newProof.cases[key]?.length??(p.combinedMapReferences||0));
+  assert.equal(C.shardReferenceMatches(s,features).size,p.mapReferences);assert.equal(C.shardCombinedReferences(s,features).size,newPenghu.cases[key]?(p.combinedMapReferences||0)+newPenghu.cases[key].length:newExtra.cases[key]?.length??newProof.cases[key]?.length??(p.combinedMapReferences||0));
  }
  const mutated=structuredClone(s);mutated.units[0].originalReportingKey='fake';assert.ok(R.reconcile(mutated).issues.some(x=>x.field==='cec2016_direct_original_row'));
 });
