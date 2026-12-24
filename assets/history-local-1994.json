@@ -2768,14 +2768,33 @@
       "reserved_seats": 0,
       "scope_names": [],
       "district_number": 0,
-      "registered_voters": 11627,
+      "registered_voters": 10627,
       "ballots_cast": 7360,
       "invalid_votes": 641,
       "source_url": "https://www.baojhong.gov.tw/df_ufiles/115/113%E5%B9%B4%E5%BA%A6%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf",
-      "profile_source": "https://www.baojhong.gov.tw/df_ufiles/115/113%E5%B9%B4%E5%BA%A6%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf",
-      "profile_source_note": "113年及112年褒忠鄉統計年報表3-6均列第12屆投票數7360、有效6719、無效641；原載投票率69.26%與7360/11627=63.30%不符，保留原始四項整數與按票數計算之投票率，原載百分比不採用。待當屆原始選務實錄核對。",
+      "profile_source": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00243004&vol=84090000&cd=sd0999&page=00000114.pdf",
+      "profile_source_note": "當屆縣選委會兩版原印褒忠10627（其餘三項7360/6719/641皆相同），二十鄉鎮選民共507375精確閉合；7360÷10627=69.26%符合原印。112/113鄉年報11627與原印率不符，保留原值及舊63.30%派生，採當屆原件10627。",
       "profile_source_reported_turnout_pct": 69.26,
-      "profile_source_corroboration": "https://www.baojhong.gov.tw/df_ufiles/115/112%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf#page=65"
+      "profile_source_corroboration": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00243004&vol=85080000&cd=sd0999&page=00000114.pdf",
+      "profile_registered_voters_correction": {
+        "field": "registered_voters",
+        "old_value": 11627,
+        "new_value": 10627,
+        "old_printed_turnout_pct": 69.26,
+        "old_derived_turnout_pct": 63.3,
+        "new_derived_turnout_pct": 69.26,
+        "old_source_urls": [
+          "https://www.baojhong.gov.tw/df_ufiles/115/113%E5%B9%B4%E5%BA%A6%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf",
+          "https://www.baojhong.gov.tw/df_ufiles/115/112%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf#page=65"
+        ],
+        "old_note": "113年及112年褒忠鄉統計年報表3-6均列第12屆投票數7360、有效6719、無效641；原載投票率69.26%與7360/11627=63.30%不符，保留原始四項整數與按票數計算之投票率，原載百分比不採用。待當屆原始選務實錄核對。",
+        "new_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00243004&vol=84090000&cd=sd0999&page=00000114.pdf",
+        "new_source_sha256": "7a5fc3ca4e11e68b77710f3b2a8976df1c2e6253e37bfbff41d59d367c6b7e3b",
+        "new_later_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00243004&vol=85080000&cd=sd0999&page=00000114.pdf",
+        "new_later_source_sha256": "b83b7f348cf875814c7eba3fb2ec7db6da4b210e6c4ab4dcad0d9adc3cc0e86c",
+        "evidence_report": "sources/history-expansion/research/1994-yunlin-township-yearbook/evidence.json",
+        "decision": "當屆縣選委會兩版原印褒忠10627（其餘三項7360/6719/641皆相同），二十鄉鎮選民共507375精確閉合；7360÷10627=69.26%符合原印。112/113鄉年報11627與原印率不符，保留原值及舊63.30%派生，採當屆原件10627。"
+      }
     },
     {
       "contest_id": "1994-township:宜兰县:regional:宜兰市",
@@ -32684,7 +32703,19 @@
           "ballots_cast": 18178,
           "valid_votes": 17834,
           "invalid_votes": 344,
-          "candidate_count": 4
+          "candidate_count": 4,
+          "male_candidates": 4,
+          "female_candidates": 0,
+          "winner_name": "許茂雄",
+          "candidate_metadata_evidence": {
+            "method": "direct_same_election_count_and_winner_printed_two_yearbooks",
+            "source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00243004&vol=84090000&cd=sd0999&page=00000114.pdf",
+            "result_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00243004&vol=84090000&cd=sd0999&page=00000115.pdf",
+            "source_sha256": "7a5fc3ca4e11e68b77710f3b2a8976df1c2e6253e37bfbff41d59d367c6b7e3b",
+            "result_source_sha256": "0e6f218764818520ae964423cc3bfaf7bf6cb955a5bc0201be3921eafc4d4ec8",
+            "evidence_report": "sources/history-expansion/research/1994-yunlin-township-yearbook/evidence.json",
+            "source_locator": "民83年雲林縣統計要覽（84.9）表37，印刷114–115頁；民84年（85.8）表3-14同印114–115頁，資料來源：本縣選委會。"
+          }
         }
       ],
       "validation_note": "仅补录当届乡镇投票统计与候选人数；未取得完整逐人原表，不推定号次、党籍或落选者得票，不提升核心完整度。"
@@ -34763,6 +34794,48 @@
       ],
       "validation_note": "16鄉四項逐行與縣總閉合，五鄉已有partial與三鄉已正式票表四項一致不重複，僅新增8鄉32項。成功原印侯威武與既有侯武成異文，不改姓名或據異文派生。綠島單一候選陳進文，1998年中選會同鄉同名現任身份佐證，精確派生914票；海端、金峰已入正表不重複；其餘逐人票及號次推薦未知。",
       "evidence_report": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json"
+    },
+    {
+      "county": "雲林縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00243004&vol=84090000&cd=sd0999&page=00000115.pdf",
+      "source_locator": "民83年雲林縣統計要覽（84.9）表37，印刷114–115頁；民84年（85.8）表3-14同印114–115頁，資料來源：本縣選委會。",
+      "source_sha256": "0e6f218764818520ae964423cc3bfaf7bf6cb955a5bc0201be3921eafc4d4ec8",
+      "electorate_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00243004&vol=84090000&cd=sd0999&page=00000114.pdf",
+      "electorate_source_sha256": "7a5fc3ca4e11e68b77710f3b2a8976df1c2e6253e37bfbff41d59d367c6b7e3b",
+      "profile_totals": [
+        40480,
+        29284,
+        28817,
+        467
+      ],
+      "profiles": [
+        {
+          "town": "大埤鄉",
+          "registered_voters": 16574,
+          "ballots_cast": 12498,
+          "valid_votes": 12308,
+          "invalid_votes": 190,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "易信助"
+        },
+        {
+          "town": "元長鄉",
+          "registered_voters": 23906,
+          "ballots_cast": 16786,
+          "valid_votes": 16509,
+          "invalid_votes": 277,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "李文勝"
+        }
+      ],
+      "validation_note": "20鄉四項與縣總閉合，僅新增大埤、元長8項；兩鄉各2位候選，逐人票、號次、推薦未知。麥寮舊profile補原印候選男4女0及明印當選人姓名；褒忠既有正式選民11627改採當屆兩版原印10627，保留原值及舊來源，票數不改。",
+      "evidence_report": "sources/history-expansion/research/1994-yunlin-township-yearbook/evidence.json"
     }
   ]
 }

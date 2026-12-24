@@ -2926,10 +2926,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        96
+        96,
+        244
       ],
       "required": [
         "complete_candidate_roster",
@@ -2942,7 +2946,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-yunlin-township-yearbook/evidence.json"
     },
     {
       "county": "雲林縣",
@@ -3129,10 +3134,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        100
+        100,
+        244
       ],
       "required": [
         "complete_candidate_roster",
@@ -3145,7 +3154,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-yunlin-township-yearbook/evidence.json"
     },
     {
       "county": "雲林縣",
@@ -6616,9 +6626,9 @@
   "base_archive_note": "2026-11-30: rechecked actual source and deployed-input snapshot; six Changhua single-candidate full vote returns already present, moved out of full-return queue; party and original ballot-number evidence remain unresolved. Expected 319 remains provisional. 2026-12-08: six Penghu townships (14 candidates) promoted to full candidate returns from contemporary newspaper; original official returns and remaining fields pending. 2026-12-10: 金峰鄉 single-candidate return promoted from previously reviewed 112/113 official yearbook rows; party and original ballot-number evidence pending.",
   "evidence_coverage": {
     "winner_record": 213,
-    "profile_record": 188,
-    "complete_turnout_profile": 188,
-    "candidate_count": 188,
+    "profile_record": 190,
+    "complete_turnout_profile": 190,
+    "candidate_count": 190,
     "winner_vote_record": 30,
     "other_candidate_record": 10,
     "unverified_winner_lead": 1,
@@ -6957,5 +6967,16 @@
     "derived_sole_candidate_votes": 1,
     "complete_candidate_returns_added": 0,
     "remaining_candidate_returns": 13
+  },
+  "yunlin_yearbook_partial_review": {
+    "source_report": "sources/history-expansion/research/1994-yunlin-township-yearbook/evidence.json",
+    "profile_count": 2,
+    "core_turnout_fields_added": 8,
+    "aggregate_candidate_metadata_fields_added": 3,
+    "gender_fields_added": 0,
+    "derived_sole_candidate_votes": 0,
+    "existing_registered_voters_correction": 1,
+    "complete_candidate_returns_added": 0,
+    "remaining_candidate_returns": 18
   }
 }

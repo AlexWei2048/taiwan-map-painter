@@ -148,3 +148,14 @@ test('Taitung eight new profiles and Green Island sole vote display without dupl
  assert.ok(county.links.some(l=>l.includes('00000119.pdf')));
  const focus=render('',JSON.stringify(['臺東縣','綠島鄉']),true);assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='綠島鄉'));
 });
+
+test('Yunlin now renders all eighteen pending township profiles, exact Dapi/Yuanchang stats and Mailliao metadata without inventing candidate votes',()=>{
+ const county=render('雲林縣');const rows=county.rows.filter(r=>r.length>=7&&/^\d+\.\d+%$/.test(r[5]));assert.equal(rows.length,18);assert.equal(new Set(rows.map(r=>r[0])).size,18);
+ assert.deepEqual(rows.find(r=>r[0]==='大埤鄉'),['大埤鄉','16,574','12,498','12,308','190','75.41%','2','2','0','易信助']);
+ assert.deepEqual(rows.find(r=>r[0]==='元長鄉'),['元長鄉','23,906','16,786','16,509','277','70.22%','2','2','0','李文勝']);
+ assert.deepEqual(rows.find(r=>r[0]==='麥寮鄉'),['麥寮鄉','21,012','18,178','17,834','344','86.51%','4','4','0','許茂雄']);
+ assert.ok(county.rows.some(r=>r[0]==='大埤鄉'&&r.includes('易信助')&&r[6]==='—'));
+ assert.ok(county.rows.some(r=>r[0]==='元長鄉'&&r.includes('李文勝')&&r[6]==='—'));
+ assert.ok(county.links.some(l=>l.includes('00000115.pdf')));
+ const focus=render('',JSON.stringify(['雲林縣','元長鄉']),true);assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='元長鄉'));
+});
