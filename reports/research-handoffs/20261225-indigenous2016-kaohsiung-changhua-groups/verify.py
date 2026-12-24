@@ -37,6 +37,13 @@ for f in P['ris']['sources']:
    for id,name in zip(group['memberIds'],group['memberNames']):
     code=P['ris']['alias'].get(id,id);assert code[:7]==id[:7]and code[-3:]==id[-3:]and d[code]==name
     if code!=id:assert [(id[:8],code[:8])][0]in [('64000050','64000052'),('64000120','64000121'),('64000120','64000122')]
+import subprocess
+pdf=src('kaohsiung-codes.pdf',P['ris']['officialCrosswalk'],P['ris']['officialCrosswalkSHA256'])
+cross=subprocess.run(['pdftotext','-layout','-','-'],input=pdf,check=True,capture_output=True).stdout.decode()
+names={id:name for v in P['views'].values()for g in v['groups']for id,name in zip(g['memberIds'],g['memberNames'])}
+for id,code in P['ris']['alias'].items():
+ assert re.search(r'(?m)^\s*'+code[:8]+r'\s+'+code[-3:]+r'\s+高雄市(?:三民區第二|鳳山區第一|鳳山區第二)\s*'+re.escape(names[id])+r'(?:\s|$)',cross)
+assert len(P['ris']['alias'])==P['ris']['officialCrosswalkVerifiedRows']==110
 tot=[0,0,0,0]
 for k,rows in P['cases'].items():
  ballot,co=k.split('-');kind='L2'if ballot=='plains'else'L3'
