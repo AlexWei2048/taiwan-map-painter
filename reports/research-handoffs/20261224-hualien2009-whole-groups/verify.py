@@ -62,7 +62,7 @@ def rawgeom(f):
 def svg(f):
  rings=[]
  for p in f['d'].split('M')[1:]:
-  pts=[f'{x} {y}'for x,y in re.findall(r'([\\d.-]+),([\\d.-]+)',p)];pts.append(pts[0])if pts[-1]!=pts[0]else None;rings.append('(('+','.join(pts)+'))')
+  pts=[f'{x} {y}'for x,y in re.findall(r'([\d.-]+),([\d.-]+)',p)];pts.append(pts[0])if pts[-1]!=pts[0]else None;rings.append('(('+','.join(pts)+'))')
  return rd(('MULTIPOLYGON ('+','.join(rings)+')').encode())
 geo={f['properties']['id']:f for f in t['objects']['10015']['geometries']}
 for group in groups:
