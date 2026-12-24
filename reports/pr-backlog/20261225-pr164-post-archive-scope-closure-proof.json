@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "status": "verified_narrow_scope_post_archive",
+  "researchPR": 164,
+  "fixedHead": "4900e9fb51c922409f597675c7373d51aec31682",
+  "reviewedMain": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
+  "originalDelivery": "仅1989台北市议员全市市选委会概况表的原始实投与选举人数证据及原始异文，1994/1998/2002/2006的口径对照；不扩大选区、候选人或地图范围。",
+  "originalSources": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/0bd135b0-3804-4b6a-8c6f-baddd330bc07.pdf",
+      "sha256": "24db1c925111f2310cd87c3f3ef94333e65caf7c0aab4cbda98b87ad533a61b6",
+      "physicalPage": 1,
+      "originalBytesAndRenderedPageChecked": true,
+      "bytes": 34666,
+      "freshDownload": true,
+      "visualOriginalReopened": true,
+      "printedRowsChecked": [
+        1989,
+        1994,
+        1998,
+        2002,
+        2006
+      ],
+      "scope": "Official city election commission overview, printed 屆別 erroneously 立委 but title and 51/52 councillor seats identify municipal council; no valid/invalid columns."
+    }
+  ],
+  "fixedFiles": [
+    {
+      "path": "reports/research-handoffs/1989-taipei-city-council-turnout-reconciliation.md",
+      "blob": "425b54927d24b65a612a75eed5c6ebc154bd2aad",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-taipei-city-council-turnout-reconciliation/evidence.json",
+      "blob": "5822ccb82a004b6b936d52773ea25b0bf46e3238",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-taipei-city-council-turnout-reconciliation/official-aggregate.csv",
+      "blob": "dba85aae583f72a6711aab938bd5f1357b87faf5",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-taipei-city-council-turnout-reconciliation/verify.py",
+      "blob": "b51951b60b95905d5b57fb8b93c3e541ff3e45b5",
+      "matched": true
+    }
+  ],
+  "archivedDependencies": [
+    {
+      "path": "reports/research-handoffs/1989-taipei-city-council-turnout-reconciliation.md",
+      "blob": "425b54927d24b65a612a75eed5c6ebc154bd2aad",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-taipei-city-council-turnout-reconciliation/evidence.json",
+      "blob": "5822ccb82a004b6b936d52773ea25b0bf46e3238",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-taipei-city-council-turnout-reconciliation/official-aggregate.csv",
+      "blob": "dba85aae583f72a6711aab938bd5f1357b87faf5",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-taipei-city-council-turnout-reconciliation/verify.py",
+      "blob": "b51951b60b95905d5b57fb8b93c3e541ff3e45b5",
+      "matched": true
+    },
+    {
+      "path": "reports/pr-backlog/20261222-164-taipei1989-scope-draft.json",
+      "status": "prior candidate archive pending superseded by this post-archive real verification"
+    }
+  ],
+  "currentPublicFiles": [
+    {
+      "path": "history-coverage.js",
+      "blob": "5fb843a5714887758d4f8c76a0bd465e2c9e211f",
+      "sha256": "a3bf810fe80b63d8a3ee5b1aa7fcffbb4764afdeb85eb3a64ecc5828c1ddd075",
+      "matched": true
+    },
+    {
+      "path": "assets/history-local-1994.json",
+      "blob": "a5f1a528356a95d0ba605d46f144afbd9fe7aab7",
+      "sha256": "a14e507d595cefc55a8e0c9f55db74d7f198541d6b3dfcb5937c6ce2626e2026",
+      "matched": true
+    },
+    {
+      "path": "assets/history-local-2006.json",
+      "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083",
+      "sha256": "dfd1b7b474b8f26f9f7b9a61909507d275e34573caeeb1f29b92a036b4e60fa9",
+      "matched": true
+    },
+    {
+      "path": "assets/history-local-1998.json",
+      "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "sha256": "b355cc46b58fb106aeb4d40075918cf000336113e7b4acc91409441b36237072",
+      "matched": true
+    },
+    {
+      "path": "assets/history-local-2002.json",
+      "blob": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "sha256": "9de684adc7908ce03f26c894003526c2e840a67bdf0dcbabca53604f7eea35d4",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/kaohsiung-city-1989-independent-roster.json",
+      "blob": "f5152772a3e160e598ab1214d5365304dfa0ed06",
+      "sha256": "ac53844ddc8d27a79119a407e312b5f8e9940af58d58d73d54db579a245c6c24",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+      "blob": "b3353885627ca562ee1dadb18fc2cb735971bdb2",
+      "sha256": "797931d190039f3ec4370df2b45f09aec393804060181cc1d9a928517ad79727",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+      "blob": "608729707d5082508361881690826094b25cfd4c",
+      "sha256": "289af8d374d5733123761b875aa0f74b16531b848c4f9e9b257fc23c55ae31f8",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json",
+      "blob": "004876a18f6b1f18d5cf86c3eb6ec4903c79c37e",
+      "sha256": "ad93cfe3fb3ad946c21502d0bfab0d81652989463b45aafc5c95f9c2b7a3f01d",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+      "blob": "678693e3b74012e4e136923d9d402946f632d8a1",
+      "sha256": "ddc679e4608cc23715eea6312d64744f9eb545d072a58492e8363372d24a77e8",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
+      "blob": "c3fbbeb2d6266c5771897f1a93b30910b9b60ea3",
+      "sha256": "8b0483e348277789b7b2f56c8d22c929221dc7fc8afa49312ccbb2ed35bc4ad5",
+      "matched": true
+    }
+  ],
+  "formalMatches": {
+    "adoptedRegistered": 1753983,
+    "adoptedBallotsCast": 1215160,
+    "reportedTurnout": 69.28,
+    "electedCouncilors": 51,
+    "otherRegistered": 1753905,
+    "otherTurnoutNumerator": 1215198,
+    "registeredConflict": 78,
+    "numeratorDifference": 38,
+    "issuedNotCast": null,
+    "validVotes": null,
+    "invalidVotes": null,
+    "adjudicationStatus": "resolved",
+    "scopeStatus": "partial",
+    "metric2of2": "台北市选委会市级统计裁定",
+    "ordinarySecondaryCandidateRowsNotPromoted": 100
+  },
+  "test": "Exact original verify.py blob b51951b60b95905d5b57fb8b93c3e541ff3e45b5 executed against current main: PASS 1989 comparison and four later-election controls. Fresh source visual and text checked. Actual downloaded public history-coverage.js loadEarlyLocalCoverage('council',1989) executed through its actual six public fetch dependencies; PASS, city and national record preserve same values/missing fields. 11/11 byte-exact main/Pages.",
+  "onlineVerification": {
+    "actualPublicFilesMatched": 11,
+    "actualRuntimeExecuted": true,
+    "websiteBrowserObservationClaimed": false,
+    "publicSourceStatus": "partial",
+    "metricComplete": 2,
+    "metricTotal": 2
+  },
+  "retainedTasks": [
+    {
+      "taskId": "90eef864108a2e23edd3756d",
+      "status": "not_in_current_audit_needs_acceptance",
+      "research": "resolved city-level registration adjudication, preserve alternative and unknown cause"
+    },
+    {
+      "taskId": "a82eb8e242c36f7b5ba6efb3",
+      "status": "not_in_current_audit_needs_acceptance",
+      "research": "resolved city-level actual ballots cast, preserve alternate numerator and unknown cause"
+    },
+    {
+      "taskId": "2e0b1ccbd14f0315ee3c6a01",
+      "status": "pending",
+      "field": "independent_roster"
+    },
+    {
+      "taskId": "312bd07217a3b870ca93ceab",
+      "status": "pending",
+      "field": "source_verification"
+    },
+    {
+      "taskId": "7b3eb75d50468cc9c2b713dc",
+      "status": "pending",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "e48240f2ce4acb9d1e759ce1",
+      "status": "pending",
+      "field": "geography_verification"
+    }
+  ],
+  "taskDependency": {
+    "path": "reports/backfill-task-library.json",
+    "blob": "dd5289397369e55d6754e9c63ee4fa3093270987",
+    "sha256": "ab84033c79c1ba83ffcdebe0a943c96e7ebe76ac38ef6858fa5334e3cf7e2bf7"
+  },
+  "exclusions": "不将市级核验替代五区逐人核验或正式候选票表；党派、号次、落选者性别、在任、当届精确范围、有效/无效票及38/78差额原因保留原任务。没有修改任何任务或审计分母。",
+  "netNewVotes": 0,
+  "netNewStatistics": 0,
+  "netNewMaps": 0,
+  "closureApproved": true,
+  "freezeApproved": true,
+  "closureCondition": "仅固定研究PR #164 原始交付范围，正式发布者后续归档此回执、核验当前依赖并独立实际Pages验收后由受控调度器执行；不表示已结案或已冻结。"
+}

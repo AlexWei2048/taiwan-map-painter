@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "status": "independent_candidate_replay_not_live",
+  "baseCandidate": "a01475e2b3a696ff39d9513395c99e9ac9115885",
+  "sourceProof": "reports/research-handoffs/20261224-pingtung2009-whole-groups/proof.json",
+  "rootVerifiedDate": "2026-12-24T16:12Z",
+  "nativeNode": {
+    "test": "tests/history-2009-pingtung-whole-groups.test.cjs",
+    "passed": 6,
+    "total": 6,
+    "pinnedFixtureFiles": 17
+  },
+  "nativePython": {
+    "test": "reports/research-handoffs/20261224-pingtung2009-whole-groups/verify.py",
+    "exitCode": 0,
+    "sourceArchiveSHA256Matches": 14,
+    "officialRosterSnapshots": 8,
+    "exactGroups": 11,
+    "originalReportingRows": 55,
+    "voteCells": 297,
+    "statistics": 220,
+    "sourceGeometry": "2011 10013",
+    "allExistingCityPathsExact": 55,
+    "noMaterialOverlap": true,
+    "correction": "source topology file name aligned with actual pinned 10013 source; no production/runtime changes"
+  },
+  "result": {
+    "newWholeGroupReferences": 55,
+    "newStrictSingles": 0,
+    "positive": 46,
+    "trueZero": 9,
+    "unchangedOldCountySingles": 436,
+    "heldSingleScopes": 4,
+    "exactElectionDayBoundary": false
+  },
+  "note": "Direct CEC download not repeated after prior failure; independently retrieved all 14 hash-pinned archived official CSVs from existing mirror and replayed every row. No false claim of live release."
+}
