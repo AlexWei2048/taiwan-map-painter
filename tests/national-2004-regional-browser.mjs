@@ -8,7 +8,7 @@ for(const e of d.counties)test('2004 legislative regional '+e.name+' verified vi
  await p.goto(base+'#/history/legislative/2004/'+encodeURIComponent(e.name)+'?level=village&villageBallot=regional');await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(c=>HistoryVillages.getData()?.shards?.[0]?.countyCode===c,e.code);
  const got=await p.evaluate(({code,id})=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get(code),u=d.units.find(x=>x.id===id);return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.combined.size,g?.date??null,g?.exactElectionDayBoundary??false,u?.name??null,u?.votes??null,d.units.filter(u=>u.unitType!=='village').every(u=>!d.matches.has(u.id))]},{code:e.code,id:u?.id??null});
  assert.deepEqual(got,[expected.units.length,expected.units.reduce((n,u)=>n+u.votes.length,0),maps,groups,maps?'2011-01-01':null,false,u?.name??null,u?.votes??null,true]);assert.equal(await p.locator('#villageMap path[data-unit]').count(),maps+groups);
- if(e.code==='10002')assert.match(await p.locator('#villageYilan2004PartialScope').innerText(),/144.*96/);
+ if(e.code==='10002')assert.match(await p.locator('#villageYilan2004PartialScope').textContent(),/144.*96/);
  if(u){await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));}
  assert.deepEqual(errs,[]);
 });

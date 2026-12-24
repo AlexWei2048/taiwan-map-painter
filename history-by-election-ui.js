@@ -51,7 +51,7 @@
   t.append(thead,tb);box.append(t);return box;
  }
  function drawVillageReference(rows,candidates,reference,contestId,grouped=false){
-  const wrap=el('section','','by-village-reference'),detail=el('p',grouped?'选择整组合报范围查看整组候选人得票与投票统计。':'选择村里可查看各候选人得票与投票统计。','data-help');
+  const wrap=el('section','','by-village-reference'),detail=el('p','','data-help');detail.hidden=true;
   const panels=core.villageReferencePanels(contestId,rows),mapGroup=el('div','','by-village-reference-panes'),mapById=new Map();
   mapGroup.classList.toggle('is-split',panels.length>1);
   for(const panel of panels){
@@ -69,7 +69,7 @@
    if(i<0||i>=rows.length)return;
    paths[current].setAttribute('tabindex','-1');paths[current].classList.remove('is-active');current=i;paths[i].setAttribute('tabindex','0');paths[i].classList.add('is-active');if(focus)paths[i].focus();
    const r=rows[i].unit,v=r.turnout;
-   detail.textContent=n(r.townNameAsPrinted)+' · '+n(r.villageNameAsPrinted)+'：'+r.ballotVotes.map((x,j)=>n(candidates[j].name)+' '+fmt(x)+' 票（'+rate(v.valid?100*x/v.valid:null)+'）').join('；')+'。选举人数 '+fmt(v.electorate)+'，实投 '+fmt(v.ballots)+'，有效票 '+fmt(v.valid)+'，无效票 '+fmt(v.invalid)+'。';
+   detail.hidden=false;detail.textContent=n(r.townNameAsPrinted)+' · '+n(r.villageNameAsPrinted)+'：'+r.ballotVotes.map((x,j)=>n(candidates[j].name)+' '+fmt(x)+' 票（'+rate(v.valid?100*x/v.valid:null)+'）').join('；')+'。选举人数 '+fmt(v.electorate)+'，实投 '+fmt(v.ballots)+'，有效票 '+fmt(v.valid)+'，无效票 '+fmt(v.invalid)+'。';
   };
   rows.forEach((r,i)=>{
    const k=r.leaders.length===1?r.leaders[0]:r.leaders.length?'tie':'zero',text=n(r.unit.townNameAsPrinted)+' · '+n(r.unit.villageNameAsPrinted)+'：'+labelFor(k);
@@ -110,7 +110,7 @@
   }else if(reference.separateTownReference){
    source.append(' 竹南镇：',link('运研所旧制村里图（g0v 开放镜像）','https://github.com/g0v/twgeojson/blob/85212c5cff73b706730e624024120b134c15f861/json/twVillage1982.topo.json'),'；其余乡镇：',official('内政部历史村里界','https://data.gov.tw/dataset/130549'),'。两个版本不叠合。');
   }else source.append(' 图资：',official(reference.sourceLabel||'内政部地政司',reference.sourceUrl||'https://data.gov.tw/dataset/130549'),'；Kaz9487/tw-election-atlas 简化转制，',official('政府资料开放授权条款第1版','https://data.gov.tw/license'),'。');
-  wrap.append(el('h3',grouped?'跨村里合报参考地图':'村里得票参考地图'),source,mapGroup,legend,detail);return wrap;
+  const info=el('details','','village-source-info');info.append(el('summary','图资来源'),source);wrap.append(el('h3',grouped?'跨村里合报参考地图':'村里得票参考地图'),el('span','历史参考边界 · 非投票日法定界线','village-boundary-badge'),mapGroup,legend,detail,info);return wrap;
  }
  function printedVillageTable(contest,town){
   const options={"by:legislative:2013-01-26:台中市:2":{"file":"assets/historical-by-election-returns/2013-taichung-d2-village-results.json","count":92},"by:legislative:2010-02-27:嘉義县:2":{"file":"assets/historical-by-election-returns/2010-chiayi-d2-village-results.json","count":178},"by:legislative:2023-01-08:台北市:3":{"file":"assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json","count":62},"by:legislative:2015-02-07:南投县:2":{"file":"assets/historical-by-election-returns/2015-nantou-d2-village-results.json","count":142},"by:legislative:2015-02-07:台中市:6":{"file":"assets/historical-by-election-returns/2015-taichung-d6-village-results.json","count":72},"by:legislative:2015-02-07:彰化县:4":{"file":"assets/historical-by-election-returns/2015-changhua-d4-village-results.json","count":164},"by:legislative:2019-03-16:新北市:3":{"file":"assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json","count":103},"by:legislative:2019-03-16:彰化县:1":{"file":"assets/historical-by-election-returns/2019-changhua-d1-village-results.json","count":119},"by:legislative:2019-03-16:台南市:2":{"file":"assets/historical-by-election-returns/2019-tainan-d2-village-results.json","count":179},"by:legislative:2019-03-16:金门县:all":{"file":"assets/historical-by-election-returns/2019-kinmen-village-results.json","count":37},"by:legislative:2019-01-27:台北市:2":{"file":"assets/historical-by-election-returns/2019-taipei-d2-village-results.json","count":63},"by:legislative:2011-03-05:台南市:4":{"file":"assets/historical-by-election-returns/2011-tainan-d4-village-results.json","count":99},"by:legislative:2011-03-05:高雄市:4":{"file":"assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json","count":72},"by:legislative:2009-09-26:云林县:2":{"file":"assets/historical-by-election-returns/2009-yunlin-d2-village-results.json","count":178},"by:legislative:2022-01-09:台中市:2":{"file":"assets/historical-by-election-returns/2022-taichung-d2-village-results.json","count":90},"by:legislative:2023-03-04:南投县:2":{"file":"assets/historical-by-election-returns/2023-nantou-d2-village-results.json","count":143}};

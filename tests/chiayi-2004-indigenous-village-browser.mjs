@@ -6,7 +6,7 @@ for(const ballot of ['plains','mountain'])test('2004 Chiayi '+ballot+' map, indi
  const p=await b.newPage({viewport:{width:ballot==='mountain'?430:1200,height:840}});t.after(()=>p.close());let errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/legislative/2004/'+encodeURIComponent('嘉义县')+'?level=village&villageBallot='+ballot);await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(b=>HistoryVillages.getData()?.shards?.[0]?.ballot===b,ballot);
  const got=await p.evaluate(id=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('10010'),u=d.units.find(x=>x.id===id);return [d.units.length,d.matches.size,g?.status,g?.exactElectionDayBoundary,u.votes,u.statistics] },u.id);
- assert.deepEqual(got,[expected.units.length,maps,'historical_reference',false,u.votes,u.statistics]);assert.equal(await p.locator('#villageMap path[data-unit]').count(),maps);assert.match(await p.locator('#villageCy2004IndigenousScope').innerText(),/并非当届法定界/);
+ assert.deepEqual(got,[expected.units.length,maps,'historical_reference',false,u.votes,u.statistics]);assert.equal(await p.locator('#villageMap path[data-unit]').count(),maps);assert.match(await p.locator('#villageCy2004IndigenousScope').textContent(),/并非当届法定界/);
  await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));assert.deepEqual(errs,[]);
 });
 test('2004 all legislative ballots separated, no pre-2008 party ballot',{timeout:90000},async t=>{

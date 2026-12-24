@@ -58,7 +58,7 @@ test('2016 party village table covers all 22 counties without claiming complete 
  const q=await p.evaluate(()=>{const x=HistoryVillages.getData();return [x.units.length,x.units.reduce((a,u)=>a+u.votes.length,0),document.querySelector('#villageMap')?.querySelectorAll('path[data-unit]').length]});
  assert.deepEqual(q.slice(0,2),[7825,140850]);
  assert.ok(q[2]>=7238);
- const coverage=await p.locator('#villagePartialCoverage').innerText();
+ const coverage=await p.locator('#villagePartialCoverage').textContent();
  assert.match(coverage,/22\/22 县市/);assert.match(coverage,/历史边界/);
  assert.doesNotMatch(coverage,/其余县市待核/);
 });
