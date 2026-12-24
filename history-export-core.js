@@ -7,19 +7,45 @@ const NS='http://www.w3.org/2000/svg';
 function pngScale(w,h){return Number.isFinite(w)&&Number.isFinite(h)&&w>0&&h>0?Math.max(0,Math.min(3,Math.floor(16000/Math.max(w,h)),Math.floor(Math.sqrt(55000000/(w*h))))):0}
 function filename(v){return String(v||'历史选举资料').replace(/[\\/:*?"<>|\x00-\x1f]/g,'_').trim().slice(0,180)||'历史选举资料'}
 function wrap(value,limit){const a=[];let line='',width=0;for(const ch of String(value)){const n=/[^\x00-\x7f]/.test(ch)?2:1;if(width+n>limit&&line){a.push(line);line='';width=0}line+=ch;width+=n}if(line)a.push(line);return a}
+// Normalize export-only map annotations in final output pixels. SVG geometry
+// remains unchanged; distance is recalculated from each panel's own calibration.
+function normalizeMapAnnotations(graph,{scale}){
+ const doc=graph.ownerDocument,make=(tag,attrs,text)=>{const n=doc.createElementNS(NS,tag);for(const [k,v]of Object.entries(attrs))n.setAttribute(k,v);if(text!==undefined)n.textContent=text;return n};
+ const effective=node=>{let z=scale;for(let p=node;p&&p!==graph;p=p.parentElement){const list=p.transform?.baseVal;for(let i=0;i<(list?.numberOfItems||0);i++){const m=list.getItem(i).matrix;z*=Math.hypot(m.a,m.b)}if(p.localName==='svg'){const b=p.getAttribute('viewBox')?.trim().split(/[ ,]+/).map(Number);if(b?.length===4&&b[2]>0&&b[3]>0)z*=Math.min(Number(p.getAttribute('width'))/b[2],Number(p.getAttribute('height'))/b[3])}}return z};
+ for(const label of graph.querySelectorAll('text[data-label],text[data-by-village-label]')){
+  const z=effective(label);if(!(z>0))continue;const f=13/z,old=Number(label.getAttribute('font-size')),y=Number(label.getAttribute('y'));label.setAttribute('font-size',f);if(label.hasAttribute('stroke-width'))label.setAttribute('stroke-width',f*.23);
+  if(old>0)for(const line of label.querySelectorAll('tspan[y]'))line.setAttribute('y',y+(Number(line.getAttribute('y'))-y)*f/old);
+ }
+ for(const north of graph.querySelectorAll('[data-decoration="north-arrow"]')){
+  const parent=north.parentElement,z=effective(parent);if(!(z>0))continue;let x,y,oldText;
+  if(north.localName==='g'){const m=north.transform?.baseVal?.getItem(0)?.matrix;x=m?.e;y=m?.f}else{oldText=north.nextElementSibling;if(oldText?.localName==='text'&&oldText.textContent==='N'){x=Number(oldText.getAttribute('x'));y=Number(oldText.getAttribute('y'))}}
+  if(!Number.isFinite(x)||!Number.isFinite(y))continue;
+  const replacement=make('g',{'data-decoration':'north-arrow',transform:'translate('+x+' '+y+') scale('+(1/z)+')'});
+  replacement.append(make('text',{'font-size':13,'text-anchor':'middle',fill:'#365d49'},'N'),make('path',{d:'M0,3L-6,24L0,19L6,24Z',fill:'#365d49',stroke:'#fff'}),make('path',{d:'M0,5L0,18L5,22Z',fill:'#fff'}));north.replaceWith(replacement);oldText?.remove();
+ }
+ for(const bar of graph.querySelectorAll('[data-decoration="scale-bar"]')){
+  const z=effective(bar),rect=bar.querySelectorAll(':scope > rect')[1],oldLength=Number(bar.dataset.length),oldKm=Number(bar.dataset.distanceKm);
+  if(!rect||!(z>0&&oldLength>0&&oldKm>0))continue;
+  const px=Number(bar.dataset.pixelsPerKm)||oldLength/oldKm,km=root.ElectionCore.niceScaleDistance(px,120/z,174/z),length=km*px,x=Number(rect.getAttribute('x')||0),y=Number(rect.getAttribute('y')||0),u=1/z,ink='#365d49';
+  bar.dataset.distanceKm=km;bar.dataset.length=length;bar.dataset.pixelsPerKm=px;
+  bar.replaceChildren(make('rect',{x:x-5*u,y:y-20*u,width:length+10*u,height:29*u,fill:'#ffffffed',rx:3*u}),make('rect',{x,y,width:length,height:5*u,fill:'#fff',stroke:ink,'stroke-width':.7*u}),make('rect',{x,y,width:length/2,height:5*u,fill:ink}),make('text',{x,y:y-5*u,'font-size':13*u,fill:ink},km<1?Number((km*1000).toPrecision(4))+' 米':km+' 公里'));
+ }
+}
 function decorate(graph,opts={}){
  const copy=graph.cloneNode(true),doc=graph.ownerDocument;
  const raw=copy.getAttribute('data-trend-export-viewbox')||copy.getAttribute('viewBox')||'';
  const [x,y,w,h]=raw.trim().split(/[ ,]+/).map(Number);
  if(![x,y,w,h].every(Number.isFinite)||w<=0||h<=0)throw Error('图表尺寸无效');
  const svg=(tag,attrs,text)=>{const n=doc.createElementNS(NS,tag);for(const [k,v]of Object.entries(attrs))n.setAttribute(k,String(v));if(text!==undefined)n.textContent=root.XinhuaWording?.normalize(text)||text;return n};
- const width=Math.max(700,Math.ceil(w)),padding=20,plotWidth=width-padding*2,plotHeight=Math.ceil(h*plotWidth/w);
+ const width=opts.width||Math.max(700,Math.ceil(w)),padding=20,plotWidth=width-padding*2,plotHeight=Math.ceil(h*plotWidth/w);
+ if(opts.prepareGraph)opts.prepareGraph(copy,{viewBox:[x,y,w,h],plotWidth,plotHeight,scale:plotWidth/w});
  const titles=opts.title?wrap(opts.title,Math.floor(plotWidth/10)):[];
  const head=titles.length?titles.length*23+16:12;
  const legends=opts.legend||[],bandGroups=opts.bandGroups||[],items=[];let lx=padding,ly=head+plotHeight+24+bandGroups.length*56;
- for(const entry of legends){const name=String(entry.label||''),swatchSpace=26,lines=wrap(name,Math.floor((plotWidth-swatchSpace)/7));for(const [idx,line] of lines.entries()){const size=Math.min(plotWidth,Math.max(90,Array.from(line).reduce((sum,ch)=>sum+(/[^\x00-\x7f]/.test(ch)?13:7),swatchSpace)));if(lx+size>width-padding){lx=padding;ly+=23}items.push({x:lx,y:ly,color:idx===0?entry.color:null,tieColors:idx===0?entry.tieColors:null,text:line});lx+=size;if(idx<lines.length-1){lx=padding;ly+=23}}}
+ for(const entry of legends){const name=String(entry.label||''),swatchSpace=26,lines=wrap(name,Math.floor((plotWidth-swatchSpace)/7));for(const [idx,line] of lines.entries()){const size=Math.min(plotWidth,Math.max(90,Array.from(line).reduce((sum,ch)=>sum+(/[^\x00-\x7f]/.test(ch)?13:7),swatchSpace)));if(lx+size>width-padding){lx=padding;ly+=23}items.push({x:lx,y:ly,color:idx===0?entry.color:null,tieColors:idx===0?entry.tieColors:null,text:line,size});lx+=size;if(idx<lines.length-1){lx=padding;ly+=23}}}
+ if(opts.prepareGraph){const rows=new Map();for(const item of items){if(!rows.has(item.y))rows.set(item.y,[]);rows.get(item.y).push(item)}for(const row of rows.values()){const last=row[row.length-1],offset=Math.max(0,width-padding-last.x-last.size);for(const item of row)item.x+=offset}}
  const footerY=legends.length?ly+26:head+plotHeight+20+bandGroups.length*56;
- const notes=[SOURCE,...(opts.notes||[])].flatMap(v=>wrap(v,Math.floor(plotWidth/6)));
+ const notes=[SOURCE,...(typeof opts.notes==='function'?opts.notes(copy):(opts.notes||[]))].flatMap(v=>wrap(v,Math.floor(plotWidth/6)));
  const height=footerY+notes.length*16+18;
  const out=svg('svg',{xmlns:NS,viewBox:'0 0 '+width+' '+height,width,height,'font-family':FONT});
  out.append(svg('rect',{width,height,fill:'#fff'}));titles.forEach((line,i)=>out.append(svg('text',{x:padding,y:24+i*23,'font-size':18,'font-weight':700,fill:'#233d39'},line)));
@@ -111,5 +137,5 @@ function archiveControls({title,records,graph=null,notes=[],legend=[],normalize}
  });
  bar.append(message);return bar;
 }
-const api={FONT,SOURCE,pngScale,filename,wrap,decorate,pngBlob,pdfBlob,pdfFromJpeg,pdfPages,pdfFromJpegs,archiveCsv,archiveControls};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryExport=api;
+const api={FONT,SOURCE,pngScale,filename,wrap,normalizeMapAnnotations,decorate,pngBlob,pdfBlob,pdfFromJpeg,pdfPages,pdfFromJpegs,archiveCsv,archiveControls};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryExport=api;
 })(typeof window==='undefined'?globalThis:window);

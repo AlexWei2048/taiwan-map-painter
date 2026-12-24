@@ -125,6 +125,16 @@
   for(let i=0;i<text.length;i++){const c=text[i];if(c==='"'){if(quoted&&text[i+1]==='"'){value+='"';i++}else if(!quoted&&value!=='')throw Error('CSV 引号位置不正确');else quoted=!quoted;}else if(c===','&&!quoted){row.push(value);value='';}else if((c==='\r'||c==='\n')&&!quoted){if(c==='\r'&&text[i+1]==='\n')i++;row.push(value);if(row.some(x=>x.trim()))rows.push(row);row=[];value='';}else value+=c;}
   if(quoted)throw Error('CSV 引号未闭合');row.push(value);if(row.some(x=>x.trim()))rows.push(row);return rows;
  }
- const api={number,validate,summarize,shareCeiling,shade,bands,band,drawBands,marginShade,marginBandIndex,marginBandLabels,marginIntervals,csv};
+ // Choose a readable whole-unit physical scale close to the target length.
+ // Prefer multiples of 5/10 when they fit; never round the actual rendered length.
+ function niceScaleDistance(pixelsPerKm,target=100,max=target*1.45){
+  if(!(pixelsPerKm>0&&target>0&&max>0))return 0;
+  const unit=target/pixelsPerKm<1?.001:1,desired=target/(pixelsPerKm*unit),maxValue=max/(pixelsPerKm*unit);
+  const preferred=[5,10,15,20,25,30,40,50,75,100,150,200,250,300,400,500,750,1000,1500,2000,2500,3000,4000,5000];
+  const ranked=preferred.filter(v=>v<=maxValue&&v>=desired*.8&&v<=desired*1.2).sort((a,b)=>Math.abs(a-desired)-Math.abs(b-desired)||b-a);
+  const whole=ranked[0]??Math.max(1,Math.min(Math.floor(maxValue),Math.round(desired)));
+  return whole*unit;
+ }
+ const api={number,validate,summarize,shareCeiling,shade,bands,band,drawBands,marginShade,marginBandIndex,marginBandLabels,marginIntervals,csv,niceScaleDistance};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.ElectionCore=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

@@ -593,12 +593,29 @@ test('Dense administrative names use a separate index without covering labels or
  const svg=await exportSvg(page);
  const exported=await page.evaluate(source=>{
   const doc=new DOMParser().parseFromString(source,'image/svg+xml');
-  return{key:doc.querySelectorAll('[data-map-number-key]').length,
-   numbers:doc.querySelectorAll('[data-number-key]').length,
-   below:!!doc.querySelector('[data-export-legend-below-key]'),
-   text:doc.querySelector('[data-map-number-key]')?.textContent};
+  const normalize=value=>window.XinhuaWording.normalize(value||'').replace(/\s+/g,'');
+  const labels=[...doc.querySelectorAll('text[data-label]')],numbered=labels.filter(el=>el.dataset.numberKey);
+  const key=doc.querySelector('[data-map-number-key]');
+  const keyTexts=[...key?.querySelectorAll('text')||[]].slice(1);
+  const rows=new Map();
+  for(let i=0;i<keyTexts.length;i+=2)rows.set(keyTexts[i].textContent,keyTexts[i+1]?.textContent);
+  const coverage=[...doc.querySelectorAll('[data-export-label-coverage] text')].slice(1).map(el=>normalize(el.textContent));
+  const items=currentItems(),bad=[];
+  for(const f of items){
+   const label=labels.find(el=>el.dataset.label===String(f.id)),name=normalize(f.name);
+   if(label?.dataset.numberKey){
+    if(!normalize(rows.get(label.dataset.numberKey)).includes(name))bad.push(f.name+' missing from export key');
+   }else if(label){
+    if(normalize(label.textContent)!==name)bad.push(f.name+' wrong export name');
+   }else if(!coverage.some(value=>value.includes(name)))bad.push(f.name+' missing from export coverage');
+  }
+  return{key:doc.querySelectorAll('[data-map-number-key]').length,numbers:numbered.length,rows:rows.size,
+   below:!!doc.querySelector('[data-export-legend-below-key]'),text:key?.textContent,bad,total:items.length};
  },svg);
- assert.equal(exported.key,1);assert.equal(exported.numbers,r.numbers);assert.equal(exported.below,true);
+ // Export typography and geometry are laid out at the final output scale, independently of the screen.
+ // Require complete naming and one-to-one number/key coverage, not identical fallback counts.
+ assert.equal(exported.key,1);assert.ok(exported.numbers>0);assert.equal(exported.numbers,exported.rows);
+ assert.equal(exported.total,r.total);assert.deepEqual(exported.bad,[]);assert.equal(exported.below,true);
  assert.ok(exported.text.includes('行政区索引'));
 });
 
@@ -5118,9 +5135,10 @@ test('Early historical province and assembly map geometry, badges and fitted SVG
  const exported=await page.evaluate(({svg,fitted})=>{
   const doc=new DOMParser().parseFromString(svg,'image/svg+xml');
   const map=[...doc.querySelectorAll('svg')].find(n=>n.getAttribute('id')==='earlyHistoryMap')||[...doc.querySelectorAll('svg')].find(n=>n.querySelector('[data-early-seat-badges]')&&n.getAttribute('viewBox')===fitted);
-  return {valid:!doc.querySelector('parsererror'),hasFit:!!map&&map.getAttribute('viewBox')===fitted,badges:doc.querySelectorAll('[data-early-seat-badges]').length,scale:doc.querySelectorAll('[data-decoration="scale-bar"]').length};
+  return {valid:!doc.querySelector('parsererror'),hasFit:!!map&&map.getAttribute('viewBox')===fitted,badges:doc.querySelectorAll('[data-early-seat-badges]').length,scale:doc.querySelectorAll('[data-decoration="scale-bar"]').length,calibrated:[...doc.querySelectorAll('[data-decoration="scale-bar"]')].every(b=>Math.abs(Number(b.dataset.length)-Number(b.dataset.distanceKm)*Number(b.dataset.pixelsPerKm))<1e-7),northFont:doc.querySelector('[data-decoration="north-arrow"] text')?.getAttribute('font-size')};
  },{svg,fitted});
  assert.ok(exported.valid&&exported.hasFit&&exported.badges>0&&exported.scale>0,'SVG uses complete fitted map and includes seats and scale');
+ assert.ok(exported.calibrated);assert.equal(exported.northFont,'13');
  assert.equal(await page.locator('#earlyHistoryMap').getAttribute('viewBox'),zoomed,'Export does not change live zoom');
  await openEarly('national-assembly',1991);
  await page.locator('#historyCounty').selectOption('台北市');
@@ -5232,7 +5250,7 @@ test('Mobile canvas legend is readable below the map, with no duplicate or chang
  }
 });
 
-test('Export historical multi-ballot maps place the complete legend beside the map without a blank footer',{timeout:90000},async t=>{
+test('Export historical multi-ballot maps place the complete legend at the lower right without a blank footer',{timeout:90000},async t=>{
  const page=await pageFor(t,{width:1440,height:900},false);await page.goto(base+'#/history/council/2026');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'council',year:2026})&&document.querySelector('#legend [data-seat-dot]'));
  const stats=await page.evaluate(()=>{
@@ -5241,7 +5259,8 @@ test('Export historical multi-ballot maps place the complete legend beside the m
   return {width:num(root,'width'),height:num(root,'height'),mapX:num(map,'x'),mapY:num(map,'y'),mapW:num(map,'width'),mapH:num(map,'height'),lx,ly,legendRight:lx+num(r,'width')*Number(tr?.[3]),legendBottom:ly+num(r,'height')*Number(tr?.[3]),legendCount:doc.querySelectorAll('[data-export-map-legend]').length,dots:legend?.querySelectorAll('[data-seat-dot]').length,rows:legend?.querySelectorAll('[data-seat-legend-row]').length,panels:map?.querySelectorAll('[data-electorate-labels]').length,scale:!!map?.querySelector('[data-decoration="scale-bar"]'),north:!!map?.querySelector('[data-decoration="north-arrow"]')};
  });
  assert.equal(stats.legendCount,1);assert.equal(stats.dots,919);assert.ok(stats.rows>=10&&stats.panels===3&&stats.scale&&stats.north);
- assert.ok(stats.lx>=stats.mapX+stats.mapW+12&&stats.ly>=stats.mapY&&stats.ly<=stats.mapY+20,'Legend is top-aligned outside map');
+ assert.ok(stats.lx>=stats.mapX+stats.mapW+12&&stats.ly>=stats.mapY+8,'Legend remains outside and below the upper map edge');
+ assert.ok(Math.abs(stats.legendBottom-(stats.mapY+stats.mapH))<=1,'Legend aligns with the bottom of the map section');
  assert.ok(stats.legendRight<stats.width&&stats.legendBottom<stats.height,'Full legend fits the output');
  assert.ok(stats.height-Math.max(stats.mapY+stats.mapH,stats.legendBottom)<90,'No oversized blank footer');
  assert.ok(stats.width/stats.height>1.15,'Combined map uses compact landscape composition');
@@ -6129,4 +6148,22 @@ test('Archive all twenty-two counties retain fitted extent and every township re
   assert.ok(c.extent/town.extent>.82&&c.extent/town.extent<1.18,county+' no drastic default extent change');zones+=town.paths;printed+=town.names;
  }
  assert.equal(zones,368);assert.ok(printed>=340,'full place names should dominate reference indices');
+});
+
+test('Village multi-ballot export lays out equal effective labels and locally calibrated scale bars',{timeout:120000},async t=>{
+ const page=await pageFor(t,{width:1440,height:900},false);
+ await page.goto(base+'#/history/council/2026/台北市?level=village&villageBallot=all');
+ await page.waitForFunction(()=>document.querySelectorAll('[data-village-ballot-map]').length===3&&window.HistoryVillages?.preparedSvg,{},{timeout:90000});
+ const panels=await page.evaluate(()=>{
+  const d=new DOMParser().parseFromString(window.HistoryVillages.preparedSvg(),'image/svg+xml');
+  return [...d.querySelectorAll('[data-export-village-map]')].map(m=>{
+   const scale=Number(m.getAttribute('width'))/Number(m.getAttribute('viewBox').split(' ')[2]);
+   const b=m.querySelector('[data-decoration="scale-bar"]'),n=m.querySelector('[data-decoration="north-arrow"] text');
+   return {fonts:[...m.querySelectorAll('text[data-label-tier]')].map(n=>Number(n.getAttribute('font-size'))*scale),north:Number(n.getAttribute('font-size')),length:Number(b.dataset.length),km:Number(b.dataset.distanceKm),step:Number(b.dataset.pixelsPerKm),scale,tileHeight:Number(m.closest('[data-export-ballot-tile]').getAttribute('height'))};
+  });
+ });
+ assert.equal(panels.length,3);
+ assert.ok(Math.abs(panels[0].tileHeight-panels[1].tileHeight-panels[2].tileHeight-20)<=5,JSON.stringify(panels));
+ assert.equal(panels[0].km,2);assert.equal(panels[1].km,5);assert.equal(panels[2].km,5);assert.ok(Math.max(...panels.map(p=>p.length))-Math.min(...panels.map(p=>p.length))<8);
+ for(const p of panels){assert.ok(p.fonts.length>0);assert.ok(p.fonts.every(f=>Math.abs(f-13)<.05));assert.equal(p.north,13);assert.ok(p.length>=70&&p.length<=174.001);assert.ok(Number.isInteger(p.km<1?Math.round(p.km*1000000)/1000:p.km));assert.ok(Math.abs(p.length-p.km*p.step)<1e-6)}
 });

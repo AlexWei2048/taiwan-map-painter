@@ -304,6 +304,36 @@ test('Village scope navigation, keyboard map movement and rerendered controls re
  await p.screenshot({path:'artifacts/village-browser/accessible-controls-mobile.png',fullPage:true});
 });
 
+// Export labels are independently laid out at the fixed output dimensions.
+// Validate all expected names, including every numbered or unplaced fallback.
+async function assertExportVillageLabels(p,xml,tier){
+ const result=await p.evaluate(({xml,tier})=>{
+  const doc=new DOMParser().parseFromString(xml,'image/svg+xml'),graph=doc.querySelector('[data-export-village-map]');
+  const index=graph?.dataset.villageIndex?JSON.parse(graph.dataset.villageIndex):[];
+  const data=HistoryVillages.getData(),expected=new Map();
+  if(tier==='town'){
+   for(const u of data.units.filter(u=>data.features.has(u.id)))expected.set(u.county+'|'+u.town,u.town);
+  }else{
+   for(const path of document.querySelectorAll('#villageMap path[data-unit]')){
+    const u=data.units.find(u=>u.id===path.dataset.unit);if(u)expected.set(u.id,u.name);
+   }
+  }
+  const normalize=value=>window.XinhuaWording.normalize(value||'').replace(/\s+/g,'');
+  const labels=[...graph?.querySelectorAll('[data-scope-id]')||[]],bad=[];
+  for(const [id,name] of expected){
+   const label=labels.find(n=>n.dataset.scopeId===id),number=label?.dataset.villageNumber;
+   if(number){
+    if(!index.some(row=>normalize(row)===normalize(number+' '+name)))bad.push(id+' unmatched export number');
+   }else if(label){
+    if(normalize(label.textContent)!==normalize(name))bad.push(id+' wrong export name');
+   }else if(!index.some(row=>normalize(row)===normalize('未标注：'+name)))bad.push(id+' missing export name');
+  }
+  return{expected:expected.size,bad,indexCount:index.length,indexVisible:xml.includes('行政区索引'),numbered:labels.filter(n=>n.dataset.villageNumber).length};
+ },{xml,tier});
+ assert.ok(result.expected>0);assert.deepEqual(result.bad,[]);
+ assert.ok(result.indexCount>=result.numbered);
+ if(result.indexCount)assert.equal(result.indexVisible,true);
+}
 test('Village boundary appearance and complete township label or index coverage in Kaohsiung',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'高雄市'));
  await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='town');
@@ -321,7 +351,7 @@ test('Village boundary appearance and complete township label or index coverage 
  await p.locator('#showTownBoundaries').check();assert.notEqual(await townOutline.getAttribute('stroke-width'),'0');
  const xml=await p.evaluate(()=>HistoryVillages.preparedSvg());
  assert.match(xml,/stroke="#345678"/);
- if(await p.locator('.village-admin-index').isVisible())assert.match(xml,/行政区索引/);
+ await assertExportVillageLabels(p,xml,'town');
  await p.locator('#villageBoundaryWidth').evaluate(n=>{n.value='0';n.dispatchEvent(new Event('input',{bubbles:true}))});
  assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke-width'),'0');assert.equal(await p.locator('#villageBoundaryColor').inputValue(),'#345678');
  await p.setViewportSize({width:390,height:844});
@@ -408,7 +438,7 @@ test('Cijin township view identifies every mapped village by name or index',{tim
  assert.ok(await p.locator('#mapAdvancedAppearance').isVisible());assert.ok(await p.locator('#villageBoundarySettings').isVisible());
  const legend=await p.locator('.village-legend-card').innerText();
  assert.match(legend,/赖清德|侯友宜/);assert.match(legend,/村里领先/);
- if(await p.locator('.village-admin-index').isVisible())assert.match(await p.evaluate(()=>HistoryVillages.preparedSvg()),/行政区索引/);
+ await assertExportVillageLabels(p,await p.evaluate(()=>HistoryVillages.preparedSvg()),'village');
  await p.setViewportSize({width:390,height:844});
  await p.waitForFunction(()=>document.querySelector('#villageMap').getBoundingClientRect().width<390);
  assert.deepEqual(await check(),[]);
@@ -1354,7 +1384,7 @@ for(const co of ['09020','10001','10005','10008','10009','10010','10015'])test('
 });
 test('2005 Jinshan township all 15 newly mapped villages and original vote popup',{timeout:90000},async t=>{
  const proof=JSON.parse(await readFile('reports/research-handoffs/20261223-2005-jinshan-same-day-town-map.json','utf8')),s=JSON.parse(await readFile('assets/village-elections/2005-township-regional/10001.json','utf8')),p=await page(t,route('township',2005,s.county));
- await p.waitForFunction(()=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode==='10001'&&s.year===2005)&&d.matches.size===266&&d.displayOnly.size===580&&document.querySelectorAll('#villageMap path[data-unit]').length===846&&document.querySelectorAll('#villageMap path[data-location-only=true]').length===580});
+ await p.waitForFunction(()=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode==='10001'&&s.year===2005)&&d.matches.size===389&&d.displayOnly.size===466&&document.querySelectorAll('#villageMap path[data-unit]').length===855&&document.querySelectorAll('#villageMap path[data-location-only=true]').length===466});
  await p.selectOption('#villageTownFilter',proof.townCode);await p.waitForFunction(()=>document.querySelectorAll('#villageMap path[data-unit]').length===15);const u=s.units.find(x=>x.id===proof.rows[0].townshipId),target=p.locator('#villageMap path[data-unit="'+u.id+'"]');await target.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const detail=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));for(const v of u.votes)assert.ok(detail.includes(String(v[1])),detail);
 });
 
@@ -1398,4 +1428,17 @@ test('Taichung 2005 display-only locations never count as verified historical ma
  await p.waitForFunction(()=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode==='10019'&&s.year===2005)&&d.matches.size===185&&d.displayOnly.size===24&&document.querySelectorAll('#villageMap path[data-unit]').length===209&&document.querySelectorAll('#villageMap path[data-location-only=true]').length===24});
  const u=await p.evaluate(()=>{const d=HistoryVillages.getData();return d.units.find(x=>x.town==='西区'&&x.name==='三民里'&&d.displayOnly.has(x.id)&&!d.matches.has(x.id))});assert.ok(u);
  await p.selectOption('#villageTownFilter',u.townCode);const el=p.locator('#villageMap path[data-unit="'+u.id+'"][data-location-only=true]');await el.waitFor();assert.match(await el.getAttribute('aria-label'),/当届边界未核实/);await el.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
+});
+
+test('2005 four office newly displayable reference maps render original vote popups',{timeout:180000},async t=>{
+ const proof=JSON.parse(await readFile('reports/research-handoffs/20261224-2005-four-offices-roster-maps/proof.json','utf8'));
+ for(const [office,year,ballot] of [['mayor',2006,'regional'],['council',2006,'regional'],['township',2005,'regional'],['national-assembly',2005,'party']]){
+  const file=Object.keys(proof.files).find(p=>p.includes('2005-'+office+'-')&&p.endsWith('/10001.json')),x=proof.files[file],d=JSON.parse(await readFile(file,'utf8')),u=d.units.find(u=>x.newlyDisplayableIds.includes(u.id)&&u.statistics.valid_votes>0);assert.ok(u);
+  const target='#/history/'+office+'/'+year+'/'+encodeURIComponent(d.county)+'?level=village&villageBallot='+ballot,p=await page(t,target);
+  await p.waitForFunction(n=>HistoryVillages.getData()?.matches?.size===n&&HistoryVillages.getData()?.shards?.some(s=>s.countyCode==='10001'&&s.year===2005),x.afterRuntime.strict);
+  const actual=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.matches.size,d.displayOnly.size,document.querySelectorAll('#villageMap path[data-unit]').length]});
+  assert.deepEqual(actual,[x.afterRuntime.strict,x.afterRuntime.displayOnly,x.afterRuntime.total]);assert.equal(await p.locator('#villageMap path[data-location-only=true]').count(),x.afterRuntime.displayOnly);
+  await p.selectOption('#villageTownFilter',u.townCode);const shape=p.locator('#villageMap path[data-unit="'+u.id+'"]');await shape.waitFor();await shape.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+  assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));const detail=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of u.votes)assert.ok(detail.includes(String(v[1])));await p.close();
+ }
 });
