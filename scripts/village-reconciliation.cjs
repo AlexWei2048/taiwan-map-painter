@@ -420,7 +420,7 @@ function checkedKaohsiung2006RosterReference(s){
  const proof=read('reports/research-handoffs/20261224-kaohsiung2006-stable-roster-maps/proof.json',f=>{const b=fs.readFileSync(f);if(hash(b)!==proofSHA)throw Error('Kaohsiung 2006 map supplement proof digest');return JSON.parse(b)});
  const p=proof.files[s.office],otherOffice=s.office==='mayor'?'council':'mayor',q=proof.files[otherOffice],m=s.kaohsiung2006RosterReference;
  const valid=(x,record)=>{if(!record||!x||!eq(x.kaohsiung2006RosterReference,{schemaVersion:1,proofSHA256:proofSHA,date:'2011-01-01',exactElectionDayBoundary:false,mapRows:record.mapRows}))return false;
-  const raw={...x};delete raw.kaohsiung2006RosterReference;return hash(JSON.stringify(raw)+'\n')===record.sourceSHA256;};
+  const raw={...x};delete raw.kaohsiung2006RosterReference;if(Object.hasOwn(raw,'file')){if(raw.file!==record.path)return false;delete raw.file;}return hash(JSON.stringify(raw)+'\n')===record.sourceSHA256;};
  if(s.year!==2006||s.electionDate!=='2006-12-09'||s.countyCode!=='64000'||s.office!=='mayor'&&s.office!=='council'||s.ballot!=='regional'||s.nature!=='regular'||!valid(s,p))return false;
  const other=read(q.path,f=>JSON.parse(fs.readFileSync(f)));if(!valid(other,q))return false;
  const geo=read(proof.geometryPath,f=>{const b=fs.readFileSync(f);if(hash(b)!==proof.geometrySha256)throw Error('Kaohsiung 2006 geometry digest');return JSON.parse(b)});
