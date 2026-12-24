@@ -460,6 +460,34 @@
       "name": "徐中山",
       "votes": 2056,
       "value": "男"
+    },
+    {
+      "district": 8,
+      "number": 3,
+      "name": "曾進源",
+      "votes": 3279,
+      "value": "男"
+    },
+    {
+      "district": 8,
+      "number": 4,
+      "name": "陳有福",
+      "votes": 104,
+      "value": "男"
+    },
+    {
+      "district": 8,
+      "number": 8,
+      "name": "林六四",
+      "votes": 3660,
+      "value": "男"
+    },
+    {
+      "district": 8,
+      "number": 9,
+      "name": "廖春興",
+      "votes": 383,
+      "value": "男"
     }
   ],
   "roster_checks": [
@@ -483,6 +511,30 @@
       "name": "施王阿勤",
       "value": "女",
       "scope": "和美鎮"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=94",
+      "source_sha256": "7985ae01261e9cc43e41b83e7cb42f9175453099adb10181d564654b226c86df",
+      "pdf_page": 94,
+      "excerpt": "cec1998-p94.pdf",
+      "excerpt_sha256": "67279436f02a6e43266d5883749297e4895359dad1fa784bc87a01b7e50e854e",
+      "name": "陳鳳珠",
+      "district": 8,
+      "ballot": 5,
+      "votes": 8244,
+      "sex": "F",
+      "existing_1998_candidacy_id": "1998-council:彰化县:regional:第8选举区:5",
+      "incumbent_at_election": true,
+      "adjudication": "1994官方原表當選3女與候選人現存女值一致；1998中選會同區同名F，現任身份及同一人核實；議會網路名錄男欄保留為異源差異，不採用。",
+      "crosscheck": "https://taiwanvotes.tw/%E5%80%99%E9%81%B8%E4%BA%BA/?n=%E9%99%B3%E9%B3%B3%E7%8F%A0"
+    },
+    {
+      "url": "https://www.chcc.gov.tw/form/Details.aspx?Parser=2,4,34,,,,37",
+      "names": [
+        "謝玉盞",
+        "吳淑娟"
+      ],
+      "value": "女"
     }
   ],
   "held": [
@@ -495,10 +547,6 @@
       "reason": "原表1女，现有2女；保留，继续核验。"
     },
     {
-      "district": 8,
-      "reason": "官方原表当选3女，第十三届网络名录却列陈凤珠为男，与现有女冲突；四个空值暂缓，寻求原始候选人公报。"
-    },
-    {
       "districts": [
         1,
         2,
@@ -507,5 +555,5 @@
       "reason": "余量男女混合，不逐人推定。"
     }
   ],
-  "remaining_blanks": 17
+  "remaining_blanks": 13
 }
