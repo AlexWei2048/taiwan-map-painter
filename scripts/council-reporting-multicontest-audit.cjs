@@ -113,6 +113,21 @@ function audit(read,old){
    assert.equal(v.countyCode,'10014');assert.equal(v.sourceCode,null);assert.equal(v.boundaryStatus,'missing');
    assert.deepEqual(v.statistics,u.statisticsAfter);
    assert.deepEqual(Object.fromEntries(v.votes),u.candidateVotesControlOnly);
+  }else if(['10002','10004'].includes(code)&&overlaps.some(v=>v.sourceId==='20261224-hcyl-original-combined')){
+   // Accept a previous original-print archive overlap only against the fixed
+   // independently replayed whole-group witness. No splitting, no name-only
+   // correspondence, no other mapped unit may share stations or members.
+   const proof=read('reports/research-handoffs/20261224-hsinchu-yilan-whole-groups/proof.json');
+   const exact=proof.accepted[k].filter(q=>q.original.reportingKey===u.reportingKey);
+   assert.ok(!held);assert.equal(exact.length,1,'whole group exact archive witness');
+   assert.equal(overlaps.length,1,'whole group exclusive original scope');
+   const q=exact[0],v=overlaps[0];assert.deepEqual(v,q.unit);assert.deepEqual(q.original,u);
+   assert.equal(v.unitType,'combined');assert.equal(v.sourceCode,null);
+   assert.equal(v.sourceReportingKey,u.reportingKey);
+   assert.deepEqual([v.contestId,v.townOfficial],[u.contestId,u.townOfficial]);
+   assert.deepEqual(sorted(v.printedVillageLabels),sorted(u.originalMembers));
+   assert.deepEqual(sorted(v.stationIds),sorted(stationIds));assert.deepEqual(v.stationIds,[q.raw.station]);
+   assert.deepEqual(v.statistics,u.statisticsAfter);assert.deepEqual(Object.fromEntries(v.votes),u.candidateVotesControlOnly);
   }else if(code==='10002'&&mapped.get(k).length){
    // The accepted Yilan set uses original reporting keys, never names alone.
    // Residual printed groups remain archival and cannot add another mapped scope.
