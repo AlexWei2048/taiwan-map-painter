@@ -19931,159 +19931,6 @@
       ]
     },
     {
-      "number": 172,
-      "head": "508052526edcb096be1272ab71a5ecbe79654d5b",
-      "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
-      "reviewId": "20261224-pr172-post1354-narrow-scope",
-      "reviewedAtMain": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
-      "scope": "data",
-      "disposition": "verified",
-      "closureApproved": true,
-      "freezeApproved": true,
-      "taskKeys": [
-        "by:national-assembly:1998-04-25:新竹市:新竹市選舉區#original-election-candidate-qualification-and-reported-result-evidence"
-      ],
-      "remaining": [],
-      "dependencies": [
-        {
-          "kind": "rule",
-          "path": "AGENTS.md",
-          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/election-data-standard.md",
-          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
-        },
-        {
-          "kind": "rule",
-          "path": "config/election-data-requirements.json",
-          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/collaboration-v2.md",
-          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/release-process.md",
-          "blob": "5c25a32088775c46af8451c880e0115337442b66"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/village-elections.md",
-          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
-        },
-        {
-          "kind": "rule",
-          "path": "scripts/pr_review_cache.py",
-          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
-        },
-        {
-          "path": "reports/research-handoffs/1998-assembly-hsinchu-city-by-election.md",
-          "blob": "109072184e6889014df1d7d91be3a6da34a4257e",
-          "kind": "audit"
-        },
-        {
-          "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/ORIGINAL-REPLAY-HANDOFF.md",
-          "blob": "a80dda9167adfd6761401333800c62bae943a0ee",
-          "kind": "evidence"
-        },
-        {
-          "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/candidate-evidence.csv",
-          "blob": "e1e1dfe433f7c0cd0e117f47207778cbd27f595d",
-          "kind": "evidence"
-        },
-        {
-          "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/evidence.json",
-          "blob": "5c2143d49bbfe0c46a215683d344068f36ca8d17",
-          "kind": "evidence"
-        },
-        {
-          "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/hsinchu-independent-source-review.json",
-          "blob": "c868eba87a21222d34e16e6c51197aa8b06289aa",
-          "kind": "evidence"
-        },
-        {
-          "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/replay-intake.py",
-          "blob": "bd22370a19fe781b0986ee494643a3325fa528d5",
-          "kind": "evidence"
-        },
-        {
-          "path": "reports/research-handoffs/20261224-pr172-hsinchu-assembly-scope-replay/verify.py",
-          "blob": "cebad5d3370a045f7a945eb4243786012ed90027",
-          "kind": "audit"
-        },
-        {
-          "path": "tests/history-assembly-hsinchu1998-source-provenance.test.cjs",
-          "blob": "8c89cdcf37c687bc0ff82be456c9cfdd0784f8a2",
-          "kind": "audit"
-        },
-        {
-          "path": "reports/research-handoffs/20261224-pr172-hsinchu-assembly-scope-replay/review.json",
-          "blob": "666162c113410eb38b03aef141a3e8d74dee2564",
-          "kind": "audit"
-        },
-        {
-          "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
-          "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc",
-          "kind": "production"
-        },
-        {
-          "path": "history-coverage.js",
-          "blob": "5fb843a5714887758d4f8c76a0bd465e2c9e211f",
-          "kind": "runtime"
-        },
-        {
-          "path": "reports/assembly-by-election-staging-audit-20261209.json",
-          "blob": "a9ded315e8b1497f18741471b81219dd83adee9d",
-          "kind": "audit"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261224-pr172-post1354-scope-closure-proof.json",
-          "blob": "da132e73dfcc8eefbd2e287186c3e5a3bfcd2ea1"
-        }
-      ],
-      "release": {
-        "releasePR": 1354,
-        "releaseHead": "58c4670af8ace83e95067f185db60e12c46d948e",
-        "mergeSha": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
-        "regressionRun": 51614932135,
-        "visualRun": 51614932365,
-        "pagesRun": 51617638009,
-        "verifyLiveRun": 51617640118
-      },
-      "review": {
-        "scopeProof": "reports/pr-backlog/20261224-pr172-post1354-scope-closure-proof.json",
-        "netNewVotes": 0,
-        "netNewStatistics": 0,
-        "netNewMaps": 0,
-        "retainedTasks": [
-          {
-            "date": "1998-04-25",
-            "county": "新竹市",
-            "name": "李榮勝",
-            "field": "gender",
-            "status": "open",
-            "reason": "当届原件不载性别，后年医生履历及转载关系称谓不够独立；保留空值"
-          }
-        ],
-        "retainedMissingFields": [
-          "ballot_number",
-          "party",
-          "gender",
-          "incumbent",
-          "townVotes"
-        ]
-      },
-      "exclusions": [
-        "当届正式号次及推荐公告、李榮勝性别、两人选举时现任、完整当选签发公告、分乡票表与地理范围仍待核；当前 archiveOnly=true,town/sourceReview=pending,status=partial；保留原专项目录与独立审计状态。不得将既存票数和派生统计当新增。"
-      ]
-    },
-    {
       "number": 560,
       "head": "a40332eb30bdd968b876adaed6d8f0301de00e1b",
       "reviewActor": "main-chat",
@@ -20299,6 +20146,488 @@
       },
       "exclusions": [
         "不确认正式公告原件或全部当选名册、最终资格、递补、票数、投票日现任、几何和分乡票表；仍保留上述全部县级任务（含原 source_verification）。"
+      ]
+    },
+    {
+      "number": 172,
+      "head": "508052526edcb096be1272ab71a5ecbe79654d5b",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261225-pr172-post1355-schema-corrected-narrow-scope",
+      "reviewedAtMain": "e9b30f30315ecc9474a5bdc3036f12e4f4be0c43",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "by:national-assembly:1998-04-25:新竹市:新竹市選舉區#original-election-candidate-qualification-and-reported-result-evidence"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/1998-assembly-hsinchu-city-by-election.md",
+          "blob": "109072184e6889014df1d7d91be3a6da34a4257e",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/ORIGINAL-REPLAY-HANDOFF.md",
+          "blob": "a80dda9167adfd6761401333800c62bae943a0ee",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/candidate-evidence.csv",
+          "blob": "e1e1dfe433f7c0cd0e117f47207778cbd27f595d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/evidence.json",
+          "blob": "5c2143d49bbfe0c46a215683d344068f36ca8d17",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/hsinchu-independent-source-review.json",
+          "blob": "c868eba87a21222d34e16e6c51197aa8b06289aa",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/replay-intake.py",
+          "blob": "bd22370a19fe781b0986ee494643a3325fa528d5",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-pr172-hsinchu-assembly-scope-replay/verify.py",
+          "blob": "cebad5d3370a045f7a945eb4243786012ed90027",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-pr172-hsinchu-assembly-scope-replay/review.json",
+          "blob": "666162c113410eb38b03aef141a3e8d74dee2564",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+          "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+          "kind": "production"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "5fb843a5714887758d4f8c76a0bd465e2c9e211f",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/assembly-by-election-staging-audit-20261209.json",
+          "blob": "a9ded315e8b1497f18741471b81219dd83adee9d",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261224-pr172-post1354-scope-closure-proof.json",
+          "blob": "da132e73dfcc8eefbd2e287186c3e5a3bfcd2ea1"
+        },
+        {
+          "path": "reports/pr-backlog/20261225-post1355-narrow-scope-closure-revalidation.json",
+          "blob": "e51efcda85d2c89a473db1e2146bd8bc32aa1d0d",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1355,
+        "releaseHead": "5ec65a45ef46512daf71d2083c907bd44fa6c733",
+        "mergeSha": "e9b30f30315ecc9474a5bdc3036f12e4f4be0c43",
+        "regressionRun": 51621254010,
+        "visualRun": 51621253892,
+        "pagesRun": 51623633130,
+        "verifyLiveRun": 51623635603
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261224-pr172-post1354-scope-closure-proof.json",
+        "netNewVotes": 0,
+        "netNewStatistics": 0,
+        "netNewMaps": 0,
+        "retainedTasks": [
+          {
+            "date": "1998-04-25",
+            "county": "新竹市",
+            "name": "李榮勝",
+            "field": "gender",
+            "status": "open",
+            "reason": "当届原件不载性别，后年医生履历及转载关系称谓不够独立；保留空值"
+          }
+        ],
+        "retainedMissingFields": [
+          "ballot_number",
+          "party",
+          "gender",
+          "incumbent",
+          "townVotes"
+        ],
+        "revalidation": "reports/pr-backlog/20261225-post1355-narrow-scope-closure-revalidation.json"
+      },
+      "exclusions": [
+        "当届正式号次及推荐公告、李榮勝性别、两人选举时现任、完整当选签发公告、分乡票表与地理范围仍待核；当前 archiveOnly=true,town/sourceReview=pending,status=partial；保留原专项目录与独立审计状态。不得将既存票数和派生统计当新增。"
+      ]
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewedAtMain": "e9b30f30315ecc9474a5bdc3036f12e4f4be0c43",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1355,
+        "releaseHead": "5ec65a45ef46512daf71d2083c907bd44fa6c733",
+        "mergeSha": "e9b30f30315ecc9474a5bdc3036f12e4f4be0c43",
+        "regressionRun": 51621254010,
+        "visualRun": 51621253892,
+        "pagesRun": 51623633130,
+        "verifyLiveRun": 51623635603
+      },
+      "number": 164,
+      "head": "4900e9fb51c922409f597675c7373d51aec31682",
+      "reviewId": "20261225-pr164-original-city-scope",
+      "taskKeys": [
+        "regular:1989:council:台北市#official-citywide-registration-and-ballots-cast"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/1989-taipei-city-council-turnout-reconciliation.md",
+          "blob": "425b54927d24b65a612a75eed5c6ebc154bd2aad",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-taipei-city-council-turnout-reconciliation/evidence.json",
+          "blob": "5822ccb82a004b6b936d52773ea25b0bf46e3238",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-taipei-city-council-turnout-reconciliation/official-aggregate.csv",
+          "blob": "dba85aae583f72a6711aab938bd5f1357b87faf5",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-taipei-city-council-turnout-reconciliation/verify.py",
+          "blob": "b51951b60b95905d5b57fb8b93c3e541ff3e45b5",
+          "kind": "evidence"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "5fb843a5714887758d4f8c76a0bd465e2c9e211f",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-local-1994.json",
+          "blob": "a5f1a528356a95d0ba605d46f144afbd9fe7aab7",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-local-2002.json",
+          "blob": "9c25813d230886641d87b3914c833bc3b3d6869b",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/kaohsiung-city-1989-independent-roster.json",
+          "blob": "f5152772a3e160e598ab1214d5365304dfa0ed06",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+          "blob": "b3353885627ca562ee1dadb18fc2cb735971bdb2",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+          "blob": "608729707d5082508361881690826094b25cfd4c",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json",
+          "blob": "004876a18f6b1f18d5cf86c3eb6ec4903c79c37e",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+          "blob": "678693e3b74012e4e136923d9d402946f632d8a1",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
+          "blob": "c3fbbeb2d6266c5771897f1a93b30910b9b60ea3",
+          "kind": "production"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "9049474251446335cb72ee1d7ede63d688a1c68e",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/pr-backlog/20261225-pr164-post-archive-scope-closure-proof.json",
+          "blob": "2c8d308fd162fbcd11c046559ce2700920b526e6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/pr-backlog/20261225-post1355-narrow-scope-closure-revalidation.json",
+          "blob": "e51efcda85d2c89a473db1e2146bd8bc32aa1d0d",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261225-pr164-pr459-generated-queue-revalidation.json",
+          "blob": "3730fc9efcc174bba4cc78f0b5af126527e515e6"
+        }
+      ],
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261225-pr164-post-archive-scope-closure-proof.json",
+        "revalidation": "reports/pr-backlog/20261225-post1355-narrow-scope-closure-revalidation.json",
+        "netNewVotes": 0,
+        "netNewStatistics": 0,
+        "netNewMaps": 0,
+        "retainedTaskIds": [
+          "90eef864108a2e23edd3756d",
+          "a82eb8e242c36f7b5ba6efb3",
+          "2e0b1ccbd14f0315ee3c6a01",
+          "312bd07217a3b870ca93ceab",
+          "7b3eb75d50468cc9c2b713dc",
+          "e48240f2ce4acb9d1e759ce1"
+        ],
+        "generationRevalidation": "reports/pr-backlog/20261225-pr164-pr459-generated-queue-revalidation.json"
+      },
+      "exclusions": [
+        "不将市级核验替代五区逐人核验或正式候选票表；党派、号次、落选者性别、在任、当届精确范围、有效/无效票及38/78差额原因保留原任务。没有修改任何任务或审计分母。"
+      ]
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewedAtMain": "e9b30f30315ecc9474a5bdc3036f12e4f4be0c43",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1355,
+        "releaseHead": "5ec65a45ef46512daf71d2083c907bd44fa6c733",
+        "mergeSha": "e9b30f30315ecc9474a5bdc3036f12e4f4be0c43",
+        "regressionRun": 51621254010,
+        "visualRun": 51621253892,
+        "pagesRun": 51623633130,
+        "verifyLiveRun": 51623635603
+      },
+      "number": 459,
+      "head": "f8559f1e44ff67b214ce2338f460140202d823d7",
+      "reviewId": "20261225-pr459-original-lienchiang-scope",
+      "taskKeys": [
+        "regular:1993-11-27:mayor:连江县#seven-original-whole-group-returns",
+        "regular:1994-01-29:council:连江县#four-district-initial-seat-archive"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/1993-lienchiang-mayor-poll-returns.md",
+          "blob": "c4c1c87517e421db5b99db3d59784b501edd80d9",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1993-lienchiang-mayor-poll-returns/evidence.json",
+          "blob": "2be22cb443f449ccb6893d50f2b5d46fba0e2148",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1993-lienchiang-mayor-poll-returns/verify.py",
+          "blob": "1a8abc23e9dd48cb3b6b4f4b769347febed5942d",
+          "kind": "evidence"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "39e765f395d5fa339c5d255f9c7aec74be8deaee",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-local.js",
+          "blob": "e19c47ec333b4e712a6ebae14fbc50d7843113aa",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-local-1994-council.json",
+          "blob": "d6e248994076470b76bd2a2ca437ff1eb11dcf06",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-local-1993.json",
+          "blob": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/1993-mayor-regional/09007.json",
+          "blob": "cd4c71932030b10f9c86570a96dead5b27165126",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-election-returns/1993-lienchiang-mayor.json",
+          "blob": "3aa30e61d7fe2352bf92932dbd481da76dcb2faa",
+          "kind": "production"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "9049474251446335cb72ee1d7ede63d688a1c68e",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-pr459-lienchiang-scope-replay/review.json",
+          "blob": "64755c30f0b4af0be0618f94157e717e7ecf6472",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-pr459-lienchiang-scope-replay/verify.py",
+          "blob": "c15ee97cb92bd1ebb47f6bcc682f5182544209db",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/pr-backlog/20261225-post1355-narrow-scope-closure-revalidation.json",
+          "blob": "e51efcda85d2c89a473db1e2146bd8bc32aa1d0d",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261225-pr164-pr459-generated-queue-revalidation.json",
+          "blob": "3730fc9efcc174bba4cc78f0b5af126527e515e6"
+        }
+      ],
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261224-pr459-lienchiang-scope-replay/review.json",
+        "revalidation": "reports/pr-backlog/20261225-post1355-narrow-scope-closure-revalidation.json",
+        "netNewVotes": 0,
+        "netNewStatistics": 0,
+        "netNewMaps": 0,
+        "retainedTaskIds": [
+          "b3c5ce8396863f24b8577484",
+          "2b03187ec5a592b34d2c467e",
+          "71df45b73779eca613439870"
+        ],
+        "generationRevalidation": "reports/pr-backlog/20261225-pr164-pr459-generated-queue-revalidation.json"
+      },
+      "exclusions": [
+        "No gender inferred from 1994 July township representative table.",
+        "No January 1994 council ballots-cast/invalid or legal boundaries inferred from July election or preliminary district announcement.",
+        "1992 Kinmen township/precinct data, 1994 council source and geography remain subject to existing tasks.",
+        "All 7 groups remain combined; no village individual votes, six reference groups in current shard, not legal boundary."
       ]
     }
   ],

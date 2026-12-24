@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "status": "verified_narrow_scopes_post1355_online",
+  "release": {
+    "releasePR": 1355,
+    "releaseHead": "5ec65a45ef46512daf71d2083c907bd44fa6c733",
+    "mergeSha": "e9b30f30315ecc9474a5bdc3036f12e4f4be0c43",
+    "regressionRun": 51621254010,
+    "visualRun": 51621253892,
+    "pagesRun": 51623633130,
+    "verifyLiveRun": 51623635603
+  },
+  "priorLiveMain": "e9b30f30315ecc9474a5bdc3036f12e4f4be0c43",
+  "independentPublicFiles": {
+    "matched": 62,
+    "total": 62,
+    "scopePaths": {
+      "164": [
+        "history-coverage.js",
+        "assets/history-local-1994.json",
+        "assets/history-local-2006.json",
+        "assets/history-local-1998.json",
+        "assets/history-local-2002.json",
+        "sources/history-expansion/kaohsiung-city-1989-independent-roster.json",
+        "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+        "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+        "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json",
+        "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json"
+      ],
+      "172": [
+        "sources/history-expansion/national-assembly-by-elections-staging.json",
+        "history-coverage.js"
+      ],
+      "459": [
+        "history-villages.js",
+        "history-local.js",
+        "assets/history-local-1994-council.json",
+        "assets/history-local-1993.json",
+        "assets/village-elections/1993-mayor-regional/09007.json",
+        "assets/historical-election-returns/1993-lienchiang-mayor.json"
+      ]
+    }
+  },
+  "sourceScope": {
+    "164": "Original citywide turnout adjudication and preserved alternate, no district or candidate inference",
+    "172": "Official source qualification, two approved results and explicitly derived valid/invalid statistics only",
+    "459": "Seven original whole-group assignments, four township/county returns and initial council seats; no individual split or legal boundary"
+  },
+  "queueProof": {
+    "blob": "1f1a24ee81e0384b44ba9815290bb9362c9e2fe0",
+    "regularTasks": 5558,
+    "retained164Active": [
+      "2e0b1ccbd14f0315ee3c6a01",
+      "312bd07217a3b870ca93ceab",
+      "7b3eb75d50468cc9c2b713dc",
+      "e48240f2ce4acb9d1e759ce1"
+    ],
+    "retained164Inactive": [
+      "90eef864108a2e23edd3756d",
+      "a82eb8e242c36f7b5ba6efb3"
+    ],
+    "retained459": [
+      "b3c5ce8396863f24b8577484",
+      "2b03187ec5a592b34d2c467e",
+      "71df45b73779eca613439870"
+    ],
+    "retained172Missing": [
+      "ballot_number",
+      "party",
+      "gender",
+      "incumbent",
+      "townVotes"
+    ]
+  },
+  "candidate": "38a605a23b7d1e490802291576c95f06e4ee9e4e",
+  "candidateDependencyChecks": {
+    "total": 46,
+    "matched": 46
+  },
+  "receipt172Repair": {
+    "reason": "Prior dispatcher 51624105556 invalid_audit_path; exact test blob is pinned in proof, no longer incorrectly classified as reports audit. No rule or scope changed.",
+    "testPath": "tests/history-assembly-hsinchu1998-source-provenance.test.cjs",
+    "testBlob": "8c89cdcf37c687bc0ff82be456c9cfdd0784f8a2"
+  },
+  "netNewVotes": 0,
+  "netNewStats": 0,
+  "netNewMaps": 0,
+  "closureRequires": "Next release deployed, exact dependencies verified, controlled dispatcher only."
+}
