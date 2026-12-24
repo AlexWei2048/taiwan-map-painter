@@ -388,3 +388,18 @@ test('source-mirror and evidence queue retain all incomplete scopes, source-deri
  assert.equal(counts.profile_record,130);assert.equal(counts.complete_turnout_profile,130);assert.equal(counts.candidate_count,131);assert.equal(counts.winner_vote_record,24);
  assert.equal(queue.pingtung_yearbook_partial_review.complete_candidate_returns_added,0);
 });
+
+
+test('1995 reference-year later edition explicitly corrects original 3,000 county valid-vote misprint and preserves all township values',()=>{
+ const e=proof.laterEdition;assert.equal(e.catalogUrl,'https://stat.ncl.edu.tw/detail.jsp?d=T1301347');
+ assert.deepEqual(e.sources.map(s=>s.sha256),["22b73682f55825381b43bdf459e0d156992b5f6a749693cea7e96c297eaf9fb5","8cf4e911aa3b794ac64819199915788ed263a074c08d3a11abe1d576f011925d"]);
+ for(const s of e.sources)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,s.path))).digest('hex'),s.sha256);
+ assert.equal(proof.originalCountyPrinted.valid_votes,461900);assert.equal(e.countyPrinted.valid_votes,464900);
+ assert.deepEqual([e.countyPrinted.registered_voters,e.countyPrinted.ballots_cast,e.countyPrinted.valid_votes,e.countyPrinted.invalid_votes],profile.profile_totals);
+ assert.equal(e.countyPrinted.ballots_cast,e.countyPrinted.valid_votes+e.countyPrinted.invalid_votes);
+ assert.equal(profile.later_county_profile.original_valid_votes_as_printed,461900);assert.equal(profile.later_county_profile.valid_votes,464900);
+ assert.equal(profile.later_county_profile.source_sha256,e.sources[1].sha256);
+ assert.equal(proof.countyValidVotesConflictResolution,'corrected_by_later_official_print');assert.equal(e.all33CoreStatsAndCandidateCountSame,true);
+ const q=get('reports/1994-township-backfill-queue.json');assert.equal(q.pingtung_yearbook_partial_review.corrected_county_valid_votes,464900);assert.equal(q.missing_complete_candidate_returns,214);
+ assert.ok(!records.some(r=>r.summary_scope==='county')); // no duplicate formal aggregate scope added
+});
