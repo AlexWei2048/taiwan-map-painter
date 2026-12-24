@@ -4095,8 +4095,8 @@
       "head": "726b53a6958621e56b193eac86abe3b648a9dd41",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
-      "reviewId": "20261224-pr365-original-scope-evidence-formal-live-verified",
-      "reviewedAtMain": "859c82352375b75e229813397fa6622060b4e0a8",
+      "reviewId": "20261224-pr365-post1347-dependency-revalidation",
+      "reviewedAtMain": "396b84f3bf1753de777744d6e601e92870fa09cc",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": true,
@@ -4199,7 +4199,7 @@
         {
           "kind": "runtime",
           "path": "history-loader.js",
-          "blob": "d2efc28e1d26ee34c1016c6fb5c3611aace3df92"
+          "blob": "a964fd54cefd4c5bc24fe538584e47673a6aad2a"
         },
         {
           "kind": "runtime",
@@ -4225,21 +4225,28 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261224-pr365-scope-closure-proof.json",
           "blob": "166c1b35da341c2822374f0d454c5b33831ffad6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261224-pr365-post1347-dependency-revalidation.json",
+          "blob": "7add5043bed39ba4b56fabbaf0e2e9e783a323bc"
         }
       ],
       "release": {
-        "releasePR": 1346,
-        "releaseHead": "8078c1717cf5a988319fcdeeab1c1297aced1b01",
-        "mergeSha": "859c82352375b75e229813397fa6622060b4e0a8",
-        "regressionRun": 51556810615,
-        "visualRun": 51556810601,
-        "pagesRun": 51561582940,
-        "verifyLiveRun": 51561584740
+        "releasePR": 1347,
+        "releaseHead": "0305d13f32e28c46abd5f3d0ac9faddcc05bb97f",
+        "mergeSha": "396b84f3bf1753de777744d6e601e92870fa09cc",
+        "regressionRun": 51565137360,
+        "visualRun": 51565137342,
+        "pagesRun": 51568558750,
+        "verifyLiveRun": 51568560293
       },
       "review": {
-        "scopeProof": "reports/pr-backlog/20261224-pr365-scope-closure-proof.json",
+        "scopeProof": "reports/pr-backlog/20261224-pr365-post1347-dependency-revalidation.json",
         "netNew": 0,
-        "notVoteReturns": true
+        "notVoteReturns": true,
+        "previousScopeProof": "reports/pr-backlog/20261224-pr365-scope-closure-proof.json",
+        "dependencyRevalidated": true
       },
       "exclusions": [
         "分乡及村里原始票表、投票统计与历史地图仍是独立开放任务，绝不由辖区公报推定或拆票。"
