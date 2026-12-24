@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "f09d01c3c817a7a22073d49091bd95a1c5affc91",
+  "revision": "d9d0b751e600f73cc383c22af5274e38fa1ccbdb",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5558,
+  "taskCount": 5550,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 193,
     "P3": 3716,
-    "P4": 773
+    "P4": 765
   },
   "byYear": {
     "1989": 639,
     "1990": 250,
     "1991": 259,
     "1992": 115,
-    "1994": 1754,
+    "1994": 1746,
     "1995": 78,
     "1996": 170,
     "1998": 279,
@@ -42,7 +42,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1751,
+    "council": 1743,
     "legislative": 1128,
     "provincial-council": 298,
     "township": 906,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 51,
-    "missing": 1130,
+    "missing": 1122,
     "unverified": 4137,
     "partial": 240
   },
@@ -124382,28 +124382,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "04c36d7af52638ab34364b57",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "彰化县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:彰化县:regional:第8选举区:8",
-      "name": "林六四",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "04f051f6fe5b4dfa69a3cf02",
       "year": 1994,
       "office": "council",
@@ -125932,28 +125910,6 @@
       "recordId": "1994-council-counties:屏东县:regional:第1选举区:1",
       "name": "许金柱",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "1e1f9929363dcec49f560a25",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "彰化县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:彰化县:regional:第8选举区:4",
-      "name": "陈有福",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -128430,28 +128386,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "4ebdcf028fd225f2d82b9ae7",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "彰化县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:彰化县:regional:第8选举区:3",
-      "name": "曾进源",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "4ec61997d621123328e0eae9",
       "year": 1994,
       "office": "council",
@@ -128616,28 +128550,6 @@
       "recordId": "1994-council-counties:桃园县:regional:第6选举区:2",
       "name": "洪奕巅",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "5163cff66a328f304faed0b4",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "彰化县",
-      "district": "第7选举区",
-      "recordId": "1994-council-counties:彰化县:regional:第7选举区:4",
-      "name": "叶木传",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -130828,28 +130740,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "7db3bcf6c4528506f2e8c43d",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "彰化县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:彰化县:regional:第3选举区:10",
-      "name": "刘国财",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "7dc0e335ba618fca45b0d517",
       "year": 1994,
       "office": "council",
@@ -131586,28 +131476,6 @@
       "recordId": "1994-council-counties:屏东县:regional:第3选举区:9",
       "name": "卢秀宗",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "89b66bf99dc620f7967eb49a",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "彰化县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:彰化县:regional:第8选举区:9",
-      "name": "廖春兴",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -136350,28 +136218,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "e31c0ccb0de33b88cbc7ce36",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "彰化县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:彰化县:regional:第3选举区:1",
-      "name": "吴钟鋈",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "e38f0b2dcf6203ac54d35015",
       "year": 1994,
       "office": "council",
@@ -137944,28 +137790,6 @@
       "recordId": "1994-council-counties:台中县:regional:第7选举区:11",
       "name": "陈文洲",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "fd7ecd09b27beacecaf3930d",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "彰化县",
-      "district": "第7选举区",
-      "recordId": "1994-council-counties:彰化县:regional:第7选举区:9",
-      "name": "徐中山",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
