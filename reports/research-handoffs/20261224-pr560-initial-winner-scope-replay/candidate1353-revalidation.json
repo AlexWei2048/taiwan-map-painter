@@ -20,5 +20,20 @@
   "oldFormalLiveCheckNotClaimedForCandidate": true,
   "readyForPostDeploymentReplay": true,
   "closureApproved": false,
-  "freezeApproved": false
+  "freezeApproved": false,
+  "independentSecondSourceFetch": {
+    "url": "https://lawplayer.com/valuable-judgment/646b3d4cc3e2a9cc78b30ed6",
+    "method": "public curl -fsSL default user-agent; independent root retrieval, no credentials",
+    "bytes": 310623,
+    "sha256": "871aa843684f5351836d8675a30a5ef659b99563dd38c68ed3b7fc03218a8268",
+    "firstFetchSha256": "85a46ea536ddf7f1912f73b9c3b5fb7bfeb322374a678078b024eb8bd9fdfc95",
+    "wrapperDigestDiffers": true,
+    "semanticMatch": [
+      "four named initial elected persons in first factual sentence",
+      "1994-01-29 polling",
+      "1994-02-05 initial announcement",
+      "1994-07-04 83東選一字第一八八九號 correspondence"
+    ],
+    "limitation": "Dynamic HTML wrapper differing bytewise; independent parsing confirms exact scoped factual text, not whole HTML byte equivalence, not the original election notice."
+  }
 }
