@@ -3934,6 +3934,318 @@
       }
     },
     {
+      "number": 362,
+      "head": "d286d67482148e6c216e9a062c49686f250452e1",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261224-pr362-full-legal-text-crosswalk-live",
+      "reviewedAtMain": "790786a652e5fd8141c92e5f5568236a888b0720",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "2def6c1b69cbb9929dec4bff#legal_text_crosswalk_only",
+        "f9fcee0c84929657f5bdc1ae#legal_text_crosswalk_only",
+        "9134eef8d6fbfded41716a12#legal_text_crosswalk_only",
+        "cc9343927456b379cd2c9535#legal_text_crosswalk_only",
+        "d78295bba5a63da94f1c4f8c#legal_text_crosswalk_only",
+        "0b06f997b83a7a6c2d7705ca#legal_text_crosswalk_only",
+        "5e13e3dde33584673a35dbd0#legal_text_crosswalk_only",
+        "b2f39f19a2a4d0200a30ef4d#legal_text_crosswalk_only",
+        "23d729815209d95e167abfe2#legal_text_crosswalk_only",
+        "252141dca1ae848c49090b66#legal_text_crosswalk_only"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-2022-2026-council-legal-crosswalk.md",
+          "blob": "f17c00d2fc4043104dcbc6dbde58b808afcc7a24"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2022-2026-council-legal-crosswalk/crosswalk.json",
+          "blob": "0620bc734dd5040fb159a0adb9738f6666656b6c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2022-2026-council-legal-crosswalk/verify.py",
+          "blob": "285e16f422802b6315e627d34d51ab91e9ec3901"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-districts-2022.json",
+          "blob": "43fcd5e85368ba9e4588234b814ff72797adf9b4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-hsinchu-geography-2022.json",
+          "blob": "73f21e76913c989e6704fd31c96ca420c9869e70"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-2022.js",
+          "blob": "07f123bb6ade3bd83fe60c64887eba101a96ef17"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-workspace.js",
+          "blob": "3b5c7d73da4f995d7e3e858e2030674d9a76d7a1"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-core.js",
+          "blob": "6824266beaf11809980e7a1bf161f3a95c156f29"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "6c9492a64c0d8956fa22dd4afca94c34d7927318"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/2026-council-district-notice.json",
+          "blob": "682345b1d00a77721fb6ccab929763695e7e96ec"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261224-362-three-original-replay.json",
+          "blob": "4820b242d86d506b22e0f645ba6d4c2f806a553c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261224-pr362-legal-crosswalk-live-revalidation.json",
+          "blob": "cd6003112e6b9a7b449b4edfb3a3947972ec0b41"
+        }
+      ],
+      "release": {
+        "releasePR": 1326,
+        "releaseHead": "c2adf76d914b87237e8715f04377e3d4a780cde2",
+        "mergeSha": "1043f37aababf853d791a606151d49a7c2057bd6",
+        "regressionRun": 51394815041,
+        "visualRun": 51394814939,
+        "pagesRun": 51398986287,
+        "verifyLiveRun": 51398988974
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261224-pr362-legal-crosswalk-live-revalidation.json",
+        "sourceOriginals": 3,
+        "exactOriginalFiles": 3,
+        "livePublicBytes": 7,
+        "liveCountyYearScenes": 10,
+        "actualInteractions": 9,
+        "newVoteCells": 0,
+        "broaderBoundaryTasksRemainOpen": [
+          "2def6c1b69cbb9929dec4bff",
+          "f9fcee0c84929657f5bdc1ae",
+          "9134eef8d6fbfded41716a12",
+          "cc9343927456b379cd2c9535",
+          "d78295bba5a63da94f1c4f8c",
+          "0b06f997b83a7a6c2d7705ca",
+          "5e13e3dde33584673a35dbd0",
+          "b2f39f19a2a4d0200a30ef4d",
+          "23d729815209d95e167abfe2",
+          "252141dca1ae848c49090b66"
+        ]
+      }
+    },
+    {
+      "number": 365,
+      "head": "726b53a6958621e56b193eac86abe3b648a9dd41",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261224-pr365-original-scope-evidence-formal-live-verified",
+      "reviewedAtMain": "859c82352375b75e229813397fa6622060b4e0a8",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "by:council:2019-10-26:花莲县:8#precinct-scope-evidence"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-hualien2019-d8-byelection-bulletin.md",
+          "blob": "b41cb719bd2165e9d45417dabc95f36dfd8d0c9c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/EVIDENCE-INTAKE.md",
+          "blob": "e5d07f2febd4f8290ea24b9c6a3fc46b00f4dffd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/build-candidates.py",
+          "blob": "c463971b5f0909a733b8ef36af9e246a1d46c9d8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/evidence.json",
+          "blob": "ffc718090b104f8b362c1ebd0a6273f55faf180c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/extract-village-scope.py",
+          "blob": "17c6b60c6040b54fe3a4ea29fc7e46c71800a410"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/jurisdiction-intake-candidate.json",
+          "blob": "c8a2a215443cc0abad6613a3dff0a2744551a238"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/polling-jurisdiction-handoff.md",
+          "blob": "9afd96f15a09e088acfd78d23e4c515eb05f4ba2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/polling-jurisdiction.json",
+          "blob": "6dbb72ea5f69e1a5b1f4444662a22955388ff2e3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/verify.py",
+          "blob": "2812d3f92a0a8a94e5f5268ab3ecfdec6ae4818f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "d2efc28e1d26ee34c1016c6fb5c3611aace3df92"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "487cb4af9b61e537a421ceb362c43882ac76b19f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "87294972b7582c748eae11c547f16ad0db77f4e2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-hualien-365-original-replay.json",
+          "blob": "1f93dda3fffa7633c9ea04b7f0f3ddb0f78b3bf0"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261224-hualien2019-d8-archive-receipt.json",
+          "blob": "c6523ce7d0e2cf5cf93daf23c43128d8c43295b3"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261224-pr365-scope-closure-proof.json",
+          "blob": "166c1b35da341c2822374f0d454c5b33831ffad6"
+        }
+      ],
+      "release": {
+        "releasePR": 1346,
+        "releaseHead": "8078c1717cf5a988319fcdeeab1c1297aced1b01",
+        "mergeSha": "859c82352375b75e229813397fa6622060b4e0a8",
+        "regressionRun": 51556810615,
+        "visualRun": 51556810601,
+        "pagesRun": 51561582940,
+        "verifyLiveRun": 51561584740
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261224-pr365-scope-closure-proof.json",
+        "netNew": 0,
+        "notVoteReturns": true
+      },
+      "exclusions": [
+        "分乡及村里原始票表、投票统计与历史地图仍是独立开放任务，绝不由辖区公报推定或拆票。"
+      ]
+    },
+    {
       "number": 377,
       "head": "bf72b23e031359d9bac16a5eb35d21d656780c9a",
       "reviewActor": "main-chat",
@@ -6994,6 +7306,157 @@
       "exclusions": [
         "1990四项及人口统计按已采纳公所年报概况；1994原印2937只作暂存，疑似串用三项不填；1998、2011正式值不变。七份同系列并非七个独立来源。"
       ]
+    },
+    {
+      "number": 515,
+      "head": "7b31919b82a5468da625d8c18a96a2c446cf5703",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261223-pr515-seven-winner-only-rosters",
+      "reviewedAtMain": "3d521749bc92808c6fbf9ba28694456f4114679a",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "2b21f353a8eff9713f0c0755#official_winner_rows",
+        "3d8f6ccda84bb4de6ccb25f7#official_winner_rows",
+        "6752e0a25db3bdc68c22a703#official_winner_rows",
+        "88f3fe377652d9c8755608ee#official_winner_rows",
+        "a19b1af74059d73fb7659899#official_winner_rows"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+          "blob": "4f466edad17e2bd30a4d8156bcb7429e1684b68b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/raw/cec-38157.pdf",
+          "blob": "66f8973867d35cf4e66c3755423d7c2de596b55b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+          "blob": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json",
+          "blob": "586cf49095a9539633e162c6a498a216eb6d8255"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+          "blob": "be468c5b7bd3f4054245b43d7669c353e6f6eb43"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-central-gazette-winners/evidence.json",
+          "blob": "d92da09a962af202f783d67a7f7703e03440a097"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-taipei-kaohsiung-city-official-winners/evidence.json",
+          "blob": "685f7db29d069053615b8ca4d3f55ed40e4fe022"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+          "blob": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "blob": "defc95288e4efdd03c51e60e7d9c666d83c0ff01"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "blob": "cb564cef3340636bf1285341d5d2e15c27ae3f9e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261223-pr515-winner-scope-revalidation.json",
+          "blob": "99f5856a57ec662253d8666848ab5e2e8277481e"
+        },
+        {
+          "kind": "rule",
+          "path": "tests/history-assembly-1991-page49-winners.test.cjs",
+          "blob": "36e3cf9a08870b6505f99a5db08c9bdc23c4616b"
+        }
+      ],
+      "release": {
+        "releasePR": 1297,
+        "releaseHead": "9b521a30b25d432d8614d1c055beb861724f361e",
+        "mergeSha": "2b9cf44b48783907dbed2e56baf4eb1c913a4ade",
+        "regressionRun": 51134806091,
+        "visualRun": 51134806135,
+        "pagesRun": 51138456297,
+        "verifyLiveRun": 51138457617
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261223-pr515-winner-scope-revalidation.json",
+        "allDeliveredRecordsLive": 26,
+        "districts": 7,
+        "priorSourceMetadataAlreadyCorrected": true,
+        "priorGenderCorrectionsAlreadyAdopted": 2,
+        "broaderTaskIdsRemainOpen": [
+          "2b21f353a8eff9713f0c0755",
+          "3d8f6ccda84bb4de6ccb25f7",
+          "6752e0a25db3bdc68c22a703",
+          "88f3fe377652d9c8755608ee",
+          "a19b1af74059d73fb7659899"
+        ],
+        "unrelatedBaoshanRemainsTracked": [
+          "5404403b7f47ff179ee5a9a5",
+          "7953adec0ae98e28ecc1e904"
+        ],
+        "netNew": 0,
+        "receiptSchemaCorrection": "Original verification test pinned unchanged as rule dependency (reports-only audit path rule); source, actual data, live verification and remaining task keys unchanged."
+      }
     },
     {
       "number": 557,
@@ -10415,6 +10878,204 @@
         "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
         "netNew": 0
       }
+    },
+    {
+      "number": 806,
+      "head": "65c5692c3902049fa936c4e6ec173a6e0a34f4b8",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "e9578559f76c4ba1c9bf1c11384285384a02bd9d",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "reviewId": "20261224-pr806-complete-formal-and-live-verified",
+      "taskKeys": [
+        "village:2026:council:10014:07#source_preserved_vote_and_statistics",
+        "village:2026:council:10014:08#source_preserved_vote_and_statistics",
+        "village:2026:council:10014:09#source_preserved_vote_and_statistics",
+        "village:2026:council:10014:10#source_preserved_vote_and_statistics",
+        "village:2026:council:10014:11#source_preserved_vote_and_statistics",
+        "village:2026:council:10014:12#source_preserved_vote_and_statistics",
+        "village:2026:council:10014:13#source_preserved_vote_and_statistics",
+        "village:2026:council:10014:14#source_preserved_vote_and_statistics",
+        "village:2026:council:10014:15#source_preserved_vote_and_statistics",
+        "village:2026:council:10014:16#source_preserved_vote_and_statistics"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-taitung-indigenous-council-village-reconciliation.md",
+          "blob": "a80edfc3e10aea76b16a8f373c50edb15c313ca4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/ballot-scope-and-original-rows.tar.gz",
+          "blob": "d5532589f2486f8e6e658c675f8f42f88712b613"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/differences.json.gz",
+          "blob": "c338c772da6f836ab5b6052000b1564b9cc5c08d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/metrics.json",
+          "blob": "c1d615e0457acdd5fbb0139c14d102cfb0c5b677"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/research-record.json",
+          "blob": "87c91b039df11d6ebff57771fcb92176966760a1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/sources.json",
+          "blob": "fbb328c6f8411148cf8ab17e9decc0387b371e99"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/station-scope-evidence.json.gz",
+          "blob": "fe14b062fff66edeae1617621c328b87a08c0092"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/verify.py",
+          "blob": "f2e6f1f835261e3ee4f569dd220a5d80a2276adf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/village-original-votes-and-evidence.json.gz",
+          "blob": "50ff31aa8482956981ce0bf7c89ca4dd80c7f8c8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10014-table-3-2.xls.gz",
+          "blob": "35f1c0a8d2907252a16caa66b96df2045821ae62"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/10014.json",
+          "blob": "ddc8882ec2753f839f1fcc785d9e72827fc8251e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/10014.json",
+          "blob": "5c6bd70a39380470b68a61e555423af6a325bafa"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10014.json",
+          "blob": "21b4077020be951457ff31b84c705a0c7d0ce26a"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10014.json",
+          "blob": "42de2a24f3f882363f4fcc19033b7c1d8f4f07d0"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/10014.json",
+          "blob": "1d59dcbdbef5ba5a994302f6a1378ad07c8715cb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "9b415a114c61f364b4a20c3660c5fd511c08ce46"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "449de3f810e0f4608db4551fdc5d476c3f084e35"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "3f618d4c61339e688f70bceaafa360d57ce19313"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-reconciliation.cjs",
+          "blob": "3c9304ac8c69b36ef8772d63c4bf14b3fb486606"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261222-taitung-pair-map/scope-receipt.json",
+          "blob": "bc031caf84db21ee5d188506a6970075a89e6eb0"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261224-pr806-full-formal-replay.json",
+          "blob": "907756545abcb80cfe89a3c3509a8676497d6607"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261224-pr806-complete-formal-replay.py",
+          "blob": "13f0341ba4e48d12c042f13cf5fa36ae06d370d8"
+        }
+      ],
+      "release": {
+        "releasePR": 1207,
+        "releaseHead": "2a03e4faa741bf32a05c4412fff75d7acd368fb6",
+        "mergeSha": "15ec1e786bf891c6a5d95252189e0a2bf0d894c5",
+        "regressionRun": 50723621381,
+        "visualRun": 50723621379,
+        "pagesRun": 50724760680,
+        "verifyLiveRun": 50724760833
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261224-pr806-full-formal-replay.json",
+        "matchedOriginalVillageUnits": 278,
+        "matchedCandidateCells": 799,
+        "matchedFourStatisticsFields": 1112,
+        "matchedPrecinctRows": 472,
+        "matchedReferenceMaps": 278,
+        "netNew": 0
+      },
+      "exclusions": [
+        "精确投票日法定边界和合法辖区归属仍在独立任务库，未认定。原研究交付范围已完整入库；未拆合报或据参考图认定法律界。"
+      ]
     },
     {
       "number": 811,
@@ -17917,6 +18578,216 @@
       }
     },
     {
+      "number": 882,
+      "head": "ee14ecd1c80ac662ec480aa1677472e9d6961d74",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "e9578559f76c4ba1c9bf1c11384285384a02bd9d",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "reviewId": "20261224-pr882-legal-split-originals-and-live-verified",
+      "taskKeys": [
+        "historical_divisions:10015050:2025-07-01#official_notice_and_evidence",
+        "cross_year_comparability:10015050:2024-2026#original_scope_bridge_not_certified",
+        "election_date_boundary:10015050:2024-2026#official_reference_only"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/CHECKSUMS.sha256",
+          "blob": "93baeb19dc83eadafdc61553b9ced460f570f767"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/HANDOFF.md",
+          "blob": "71dbef9ec2d5aaa6d4cef362f531b3497c98151b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/absorbed-event-audit.json",
+          "blob": "75f58c6d94a23c004bce1461d1941dd50982ba5a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/evidence.json",
+          "blob": "94f7c4e4971b8dea2d3c91804545f0e5229d237c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/post-split-reference.geojson",
+          "blob": "f33fbf63fb629fc87048bdba270684194c75268b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/pre-split-vector-receipt.json",
+          "blob": "4ca7ef0671ad990d4247614d824c2bd44a3ca027"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/sources.json",
+          "blob": "afc6fb7bdf6a950bfe7635cc1ccc0ac4c69295ed"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify-absorbed-event.py",
+          "blob": "a0414fcae066a3715474744b977e8e777329f7e4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify-pre-split-reference.py",
+          "blob": "313e299273e08b3b56150141641bdf01dc4dc0d8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify.py",
+          "blob": "fe7ce3d97804cee4443724276125a0a0aad44e15"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-geography.json",
+          "blob": "a54f8f2316e479dacfab092aab5783260392011f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2023-09-28/10015.json",
+          "blob": "2ff401e5e14111e468677cee0d4139fa6a04ece8"
+        },
+        {
+          "kind": "production",
+          "path": "assets/map-villages-current-5.json",
+          "blob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2024-legislative-mountain/10015.json",
+          "blob": "46185d9e255a0197d0d1973895b603279f97ada2"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2024-legislative-party/10015.json",
+          "blob": "82f6181afa15f9e115e5789166ad15a9656b286c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2024-legislative-plains/10015.json",
+          "blob": "814051330ba16f949783516c75585ee8fb5bdcc6"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2024-legislative-regional/10015.json",
+          "blob": "fcbfdf95372da2ecd48a8448362773bd243b90a3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2024-president-regional/10015.json",
+          "blob": "dc3dfccf201d3955d3f1bc15c6b2f875f103cd12"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-regional/10015.json",
+          "blob": "8c0053ed02ac1dcb1fb828e819802b7d29c1ec03"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-mayor-regional/10015.json",
+          "blob": "c993258051afee78215ae042ef1008477ea8b7a6"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-township-regional/10015.json",
+          "blob": "e04f62bffa904071c757c42fe7f5ba8dd9d473ac"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "9b415a114c61f364b4a20c3660c5fd511c08ce46"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "449de3f810e0f4608db4551fdc5d476c3f084e35"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "3f618d4c61339e688f70bceaafa360d57ce19313"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-reconciliation.cjs",
+          "blob": "3c9304ac8c69b36ef8772d63c4bf14b3fb486606"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261213-hualien-jian-split-acceptance.json",
+          "blob": "bd76d8856d3e9cd4d003df37677f739a6521f956"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261224-pr882-original-notice-map-revalidation.json",
+          "blob": "32a82dac9484fca0c0f4a2009f434f255c44e993"
+        }
+      ],
+      "release": {
+        "releasePR": 896,
+        "releaseHead": "5cc7c53a2390e800c4115d1a4c8ef9f3c07d83ea",
+        "mergeSha": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+        "regressionRun": 49137340933,
+        "visualRun": 49137340926,
+        "pagesRun": 49138362315,
+        "verifyLiveRun": 49138363630
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261224-pr882-original-notice-map-revalidation.json",
+        "matchedOfficialOriginals": 3,
+        "matchedFormalRows": 11,
+        "livePublicFiles": 11,
+        "actualInteractions": 3,
+        "netNew": 0
+      },
+      "exclusions": [
+        "完整投票日精确几何与可比性仍未核实，保留独立任务。研究交付的公告与前后略图、对应票表与参考图已实现；绝不拆分旧北昌村票。"
+      ]
+    },
+    {
       "number": 883,
       "head": "e3dae281e87b31b8e69bb6e4733c61bbc16a3884",
       "reviewActor": "main-chat",
@@ -18761,722 +19632,6 @@
       ],
       "exclusions": [
         "无新增正式票数、统计或地图；不拆合报，不冻结或关闭PR，不改任务库状态。"
-      ]
-    },
-    {
-      "number": 515,
-      "head": "7b31919b82a5468da625d8c18a96a2c446cf5703",
-      "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
-      "reviewId": "20261223-pr515-seven-winner-only-rosters",
-      "reviewedAtMain": "3d521749bc92808c6fbf9ba28694456f4114679a",
-      "scope": "data",
-      "disposition": "verified",
-      "closureApproved": true,
-      "freezeApproved": true,
-      "taskKeys": [
-        "2b21f353a8eff9713f0c0755#official_winner_rows",
-        "3d8f6ccda84bb4de6ccb25f7#official_winner_rows",
-        "6752e0a25db3bdc68c22a703#official_winner_rows",
-        "88f3fe377652d9c8755608ee#official_winner_rows",
-        "a19b1af74059d73fb7659899#official_winner_rows"
-      ],
-      "remaining": [],
-      "dependencies": [
-        {
-          "kind": "rule",
-          "path": "AGENTS.md",
-          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/election-data-standard.md",
-          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
-        },
-        {
-          "kind": "rule",
-          "path": "config/election-data-requirements.json",
-          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/collaboration-v2.md",
-          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/release-process.md",
-          "blob": "5c25a32088775c46af8451c880e0115337442b66"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/village-elections.md",
-          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
-        },
-        {
-          "kind": "rule",
-          "path": "scripts/pr_review_cache.py",
-          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
-          "blob": "4f466edad17e2bd30a4d8156bcb7429e1684b68b"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/raw/cec-38157.pdf",
-          "blob": "66f8973867d35cf4e66c3755423d7c2de596b55b"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
-          "blob": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json",
-          "blob": "586cf49095a9539633e162c6a498a216eb6d8255"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
-          "blob": "be468c5b7bd3f4054245b43d7669c353e6f6eb43"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-central-gazette-winners/evidence.json",
-          "blob": "d92da09a962af202f783d67a7f7703e03440a097"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-taipei-kaohsiung-city-official-winners/evidence.json",
-          "blob": "685f7db29d069053615b8ca4d3f55ed40e4fe022"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
-          "blob": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
-          "blob": "defc95288e4efdd03c51e60e7d9c666d83c0ff01"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
-          "blob": "cb564cef3340636bf1285341d5d2e15c27ae3f9e"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-coverage.js",
-          "blob": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261223-pr515-winner-scope-revalidation.json",
-          "blob": "99f5856a57ec662253d8666848ab5e2e8277481e"
-        },
-        {
-          "kind": "rule",
-          "path": "tests/history-assembly-1991-page49-winners.test.cjs",
-          "blob": "36e3cf9a08870b6505f99a5db08c9bdc23c4616b"
-        }
-      ],
-      "release": {
-        "releasePR": 1297,
-        "releaseHead": "9b521a30b25d432d8614d1c055beb861724f361e",
-        "mergeSha": "2b9cf44b48783907dbed2e56baf4eb1c913a4ade",
-        "regressionRun": 51134806091,
-        "visualRun": 51134806135,
-        "pagesRun": 51138456297,
-        "verifyLiveRun": 51138457617
-      },
-      "review": {
-        "scopeProof": "reports/pr-backlog/20261223-pr515-winner-scope-revalidation.json",
-        "allDeliveredRecordsLive": 26,
-        "districts": 7,
-        "priorSourceMetadataAlreadyCorrected": true,
-        "priorGenderCorrectionsAlreadyAdopted": 2,
-        "broaderTaskIdsRemainOpen": [
-          "2b21f353a8eff9713f0c0755",
-          "3d8f6ccda84bb4de6ccb25f7",
-          "6752e0a25db3bdc68c22a703",
-          "88f3fe377652d9c8755608ee",
-          "a19b1af74059d73fb7659899"
-        ],
-        "unrelatedBaoshanRemainsTracked": [
-          "5404403b7f47ff179ee5a9a5",
-          "7953adec0ae98e28ecc1e904"
-        ],
-        "netNew": 0,
-        "receiptSchemaCorrection": "Original verification test pinned unchanged as rule dependency (reports-only audit path rule); source, actual data, live verification and remaining task keys unchanged."
-      }
-    },
-    {
-      "number": 362,
-      "head": "d286d67482148e6c216e9a062c49686f250452e1",
-      "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
-      "reviewId": "20261224-pr362-full-legal-text-crosswalk-live",
-      "reviewedAtMain": "790786a652e5fd8141c92e5f5568236a888b0720",
-      "scope": "data",
-      "disposition": "verified",
-      "closureApproved": true,
-      "freezeApproved": true,
-      "taskKeys": [
-        "2def6c1b69cbb9929dec4bff#legal_text_crosswalk_only",
-        "f9fcee0c84929657f5bdc1ae#legal_text_crosswalk_only",
-        "9134eef8d6fbfded41716a12#legal_text_crosswalk_only",
-        "cc9343927456b379cd2c9535#legal_text_crosswalk_only",
-        "d78295bba5a63da94f1c4f8c#legal_text_crosswalk_only",
-        "0b06f997b83a7a6c2d7705ca#legal_text_crosswalk_only",
-        "5e13e3dde33584673a35dbd0#legal_text_crosswalk_only",
-        "b2f39f19a2a4d0200a30ef4d#legal_text_crosswalk_only",
-        "23d729815209d95e167abfe2#legal_text_crosswalk_only",
-        "252141dca1ae848c49090b66#legal_text_crosswalk_only"
-      ],
-      "remaining": [],
-      "dependencies": [
-        {
-          "kind": "rule",
-          "path": "AGENTS.md",
-          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/election-data-standard.md",
-          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
-        },
-        {
-          "kind": "rule",
-          "path": "config/election-data-requirements.json",
-          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/collaboration-v2.md",
-          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/release-process.md",
-          "blob": "5c25a32088775c46af8451c880e0115337442b66"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/village-elections.md",
-          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
-        },
-        {
-          "kind": "rule",
-          "path": "scripts/pr_review_cache.py",
-          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/research-handoffs/20261207-2022-2026-council-legal-crosswalk.md",
-          "blob": "f17c00d2fc4043104dcbc6dbde58b808afcc7a24"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2022-2026-council-legal-crosswalk/crosswalk.json",
-          "blob": "0620bc734dd5040fb159a0adb9738f6666656b6c"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2022-2026-council-legal-crosswalk/verify.py",
-          "blob": "285e16f422802b6315e627d34d51ab91e9ec3901"
-        },
-        {
-          "kind": "production",
-          "path": "assets/history-council-districts-2022.json",
-          "blob": "43fcd5e85368ba9e4588234b814ff72797adf9b4"
-        },
-        {
-          "kind": "production",
-          "path": "assets/history-2026.json",
-          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
-        },
-        {
-          "kind": "production",
-          "path": "assets/history-hsinchu-geography-2022.json",
-          "blob": "73f21e76913c989e6704fd31c96ca420c9869e70"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-2022.js",
-          "blob": "07f123bb6ade3bd83fe60c64887eba101a96ef17"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-workspace.js",
-          "blob": "3b5c7d73da4f995d7e3e858e2030674d9a76d7a1"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-core.js",
-          "blob": "6824266beaf11809980e7a1bf161f3a95c156f29"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-local.js",
-          "blob": "6c9492a64c0d8956fa22dd4afca94c34d7927318"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/2026-council-district-notice.json",
-          "blob": "682345b1d00a77721fb6ccab929763695e7e96ec"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/research-handoffs/20261224-362-three-original-replay.json",
-          "blob": "4820b242d86d506b22e0f645ba6d4c2f806a553c"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261224-pr362-legal-crosswalk-live-revalidation.json",
-          "blob": "cd6003112e6b9a7b449b4edfb3a3947972ec0b41"
-        }
-      ],
-      "release": {
-        "releasePR": 1326,
-        "releaseHead": "c2adf76d914b87237e8715f04377e3d4a780cde2",
-        "mergeSha": "1043f37aababf853d791a606151d49a7c2057bd6",
-        "regressionRun": 51394815041,
-        "visualRun": 51394814939,
-        "pagesRun": 51398986287,
-        "verifyLiveRun": 51398988974
-      },
-      "review": {
-        "scopeProof": "reports/pr-backlog/20261224-pr362-legal-crosswalk-live-revalidation.json",
-        "sourceOriginals": 3,
-        "exactOriginalFiles": 3,
-        "livePublicBytes": 7,
-        "liveCountyYearScenes": 10,
-        "actualInteractions": 9,
-        "newVoteCells": 0,
-        "broaderBoundaryTasksRemainOpen": [
-          "2def6c1b69cbb9929dec4bff",
-          "f9fcee0c84929657f5bdc1ae",
-          "9134eef8d6fbfded41716a12",
-          "cc9343927456b379cd2c9535",
-          "d78295bba5a63da94f1c4f8c",
-          "0b06f997b83a7a6c2d7705ca",
-          "5e13e3dde33584673a35dbd0",
-          "b2f39f19a2a4d0200a30ef4d",
-          "23d729815209d95e167abfe2",
-          "252141dca1ae848c49090b66"
-        ]
-      }
-    },
-    {
-      "number": 806,
-      "head": "65c5692c3902049fa936c4e6ec173a6e0a34f4b8",
-      "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
-      "reviewedAtMain": "e9578559f76c4ba1c9bf1c11384285384a02bd9d",
-      "scope": "data",
-      "disposition": "verified",
-      "closureApproved": true,
-      "freezeApproved": true,
-      "remaining": [],
-      "reviewId": "20261224-pr806-complete-formal-and-live-verified",
-      "taskKeys": [
-        "village:2026:council:10014:07#source_preserved_vote_and_statistics",
-        "village:2026:council:10014:08#source_preserved_vote_and_statistics",
-        "village:2026:council:10014:09#source_preserved_vote_and_statistics",
-        "village:2026:council:10014:10#source_preserved_vote_and_statistics",
-        "village:2026:council:10014:11#source_preserved_vote_and_statistics",
-        "village:2026:council:10014:12#source_preserved_vote_and_statistics",
-        "village:2026:council:10014:13#source_preserved_vote_and_statistics",
-        "village:2026:council:10014:14#source_preserved_vote_and_statistics",
-        "village:2026:council:10014:15#source_preserved_vote_and_statistics",
-        "village:2026:council:10014:16#source_preserved_vote_and_statistics"
-      ],
-      "dependencies": [
-        {
-          "kind": "rule",
-          "path": "AGENTS.md",
-          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/election-data-standard.md",
-          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
-        },
-        {
-          "kind": "rule",
-          "path": "config/election-data-requirements.json",
-          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/collaboration-v2.md",
-          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/release-process.md",
-          "blob": "5c25a32088775c46af8451c880e0115337442b66"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/village-elections.md",
-          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
-        },
-        {
-          "kind": "rule",
-          "path": "scripts/pr_review_cache.py",
-          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/research-handoffs/2026-taitung-indigenous-council-village-reconciliation.md",
-          "blob": "a80edfc3e10aea76b16a8f373c50edb15c313ca4"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/ballot-scope-and-original-rows.tar.gz",
-          "blob": "d5532589f2486f8e6e658c675f8f42f88712b613"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/differences.json.gz",
-          "blob": "c338c772da6f836ab5b6052000b1564b9cc5c08d"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/metrics.json",
-          "blob": "c1d615e0457acdd5fbb0139c14d102cfb0c5b677"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/research-record.json",
-          "blob": "87c91b039df11d6ebff57771fcb92176966760a1"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/sources.json",
-          "blob": "fbb328c6f8411148cf8ab17e9decc0387b371e99"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/station-scope-evidence.json.gz",
-          "blob": "fe14b062fff66edeae1617621c328b87a08c0092"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/verify.py",
-          "blob": "f2e6f1f835261e3ee4f569dd220a5d80a2276adf"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-village-reconciliation/village-original-votes-and-evidence.json.gz",
-          "blob": "50ff31aa8482956981ce0bf7c89ca4dd80c7f8c8"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10014-table-3-2.xls.gz",
-          "blob": "35f1c0a8d2907252a16caa66b96df2045821ae62"
-        },
-        {
-          "kind": "production",
-          "path": "assets/history-2026.json",
-          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2026-council-plains/10014.json",
-          "blob": "ddc8882ec2753f839f1fcc785d9e72827fc8251e"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2026-council-mountain/10014.json",
-          "blob": "5c6bd70a39380470b68a61e555423af6a325bafa"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-plains-10014.json",
-          "blob": "21b4077020be951457ff31b84c705a0c7d0ce26a"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-mountain-10014.json",
-          "blob": "42de2a24f3f882363f4fcc19033b7c1d8f4f07d0"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-history/2026-11-26-council-canonical/10014.json",
-          "blob": "1d59dcbdbef5ba5a994302f6a1378ad07c8715cb"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-village-core.js",
-          "blob": "9b415a114c61f364b4a20c3660c5fd511c08ce46"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-villages.js",
-          "blob": "449de3f810e0f4608db4551fdc5d476c3f084e35"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-loader.js",
-          "blob": "3f618d4c61339e688f70bceaafa360d57ce19313"
-        },
-        {
-          "kind": "runtime",
-          "path": "scripts/village-reconciliation.cjs",
-          "blob": "3c9304ac8c69b36ef8772d63c4bf14b3fb486606"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/research-handoffs/20261222-taitung-pair-map/scope-receipt.json",
-          "blob": "bc031caf84db21ee5d188506a6970075a89e6eb0"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261224-pr806-full-formal-replay.json",
-          "blob": "907756545abcb80cfe89a3c3509a8676497d6607"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261224-pr806-complete-formal-replay.py",
-          "blob": "13f0341ba4e48d12c042f13cf5fa36ae06d370d8"
-        }
-      ],
-      "release": {
-        "releasePR": 1207,
-        "releaseHead": "2a03e4faa741bf32a05c4412fff75d7acd368fb6",
-        "mergeSha": "15ec1e786bf891c6a5d95252189e0a2bf0d894c5",
-        "regressionRun": 50723621381,
-        "visualRun": 50723621379,
-        "pagesRun": 50724760680,
-        "verifyLiveRun": 50724760833
-      },
-      "review": {
-        "scopeProof": "reports/pr-backlog/20261224-pr806-full-formal-replay.json",
-        "matchedOriginalVillageUnits": 278,
-        "matchedCandidateCells": 799,
-        "matchedFourStatisticsFields": 1112,
-        "matchedPrecinctRows": 472,
-        "matchedReferenceMaps": 278,
-        "netNew": 0
-      },
-      "exclusions": [
-        "精确投票日法定边界和合法辖区归属仍在独立任务库，未认定。原研究交付范围已完整入库；未拆合报或据参考图认定法律界。"
-      ]
-    },
-    {
-      "number": 882,
-      "head": "ee14ecd1c80ac662ec480aa1677472e9d6961d74",
-      "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
-      "reviewedAtMain": "e9578559f76c4ba1c9bf1c11384285384a02bd9d",
-      "scope": "data",
-      "disposition": "verified",
-      "closureApproved": true,
-      "freezeApproved": true,
-      "remaining": [],
-      "reviewId": "20261224-pr882-legal-split-originals-and-live-verified",
-      "taskKeys": [
-        "historical_divisions:10015050:2025-07-01#official_notice_and_evidence",
-        "cross_year_comparability:10015050:2024-2026#original_scope_bridge_not_certified",
-        "election_date_boundary:10015050:2024-2026#official_reference_only"
-      ],
-      "dependencies": [
-        {
-          "kind": "rule",
-          "path": "AGENTS.md",
-          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/election-data-standard.md",
-          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
-        },
-        {
-          "kind": "rule",
-          "path": "config/election-data-requirements.json",
-          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/collaboration-v2.md",
-          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/release-process.md",
-          "blob": "5c25a32088775c46af8451c880e0115337442b66"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/village-elections.md",
-          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
-        },
-        {
-          "kind": "rule",
-          "path": "scripts/pr_review_cache.py",
-          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/CHECKSUMS.sha256",
-          "blob": "93baeb19dc83eadafdc61553b9ced460f570f767"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/HANDOFF.md",
-          "blob": "71dbef9ec2d5aaa6d4cef362f531b3497c98151b"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/absorbed-event-audit.json",
-          "blob": "75f58c6d94a23c004bce1461d1941dd50982ba5a"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/evidence.json",
-          "blob": "94f7c4e4971b8dea2d3c91804545f0e5229d237c"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/post-split-reference.geojson",
-          "blob": "f33fbf63fb629fc87048bdba270684194c75268b"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/pre-split-vector-receipt.json",
-          "blob": "4ca7ef0671ad990d4247614d824c2bd44a3ca027"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/sources.json",
-          "blob": "afc6fb7bdf6a950bfe7635cc1ccc0ac4c69295ed"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify-absorbed-event.py",
-          "blob": "a0414fcae066a3715474744b977e8e777329f7e4"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify-pre-split-reference.py",
-          "blob": "313e299273e08b3b56150141641bdf01dc4dc0d8"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify.py",
-          "blob": "fe7ce3d97804cee4443724276125a0a0aad44e15"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-geography.json",
-          "blob": "a54f8f2316e479dacfab092aab5783260392011f"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-history/2023-09-28/10015.json",
-          "blob": "2ff401e5e14111e468677cee0d4139fa6a04ece8"
-        },
-        {
-          "kind": "production",
-          "path": "assets/map-villages-current-5.json",
-          "blob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2024-legislative-mountain/10015.json",
-          "blob": "46185d9e255a0197d0d1973895b603279f97ada2"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2024-legislative-party/10015.json",
-          "blob": "82f6181afa15f9e115e5789166ad15a9656b286c"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2024-legislative-plains/10015.json",
-          "blob": "814051330ba16f949783516c75585ee8fb5bdcc6"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2024-legislative-regional/10015.json",
-          "blob": "fcbfdf95372da2ecd48a8448362773bd243b90a3"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2024-president-regional/10015.json",
-          "blob": "dc3dfccf201d3955d3f1bc15c6b2f875f103cd12"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2026-council-regional/10015.json",
-          "blob": "8c0053ed02ac1dcb1fb828e819802b7d29c1ec03"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2026-mayor-regional/10015.json",
-          "blob": "c993258051afee78215ae042ef1008477ea8b7a6"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2026-township-regional/10015.json",
-          "blob": "e04f62bffa904071c757c42fe7f5ba8dd9d473ac"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-village-core.js",
-          "blob": "9b415a114c61f364b4a20c3660c5fd511c08ce46"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-villages.js",
-          "blob": "449de3f810e0f4608db4551fdc5d476c3f084e35"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-loader.js",
-          "blob": "3f618d4c61339e688f70bceaafa360d57ce19313"
-        },
-        {
-          "kind": "runtime",
-          "path": "scripts/village-reconciliation.cjs",
-          "blob": "3c9304ac8c69b36ef8772d63c4bf14b3fb486606"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/research-handoffs/20261213-hualien-jian-split-acceptance.json",
-          "blob": "bd76d8856d3e9cd4d003df37677f739a6521f956"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261224-pr882-original-notice-map-revalidation.json",
-          "blob": "32a82dac9484fca0c0f4a2009f434f255c44e993"
-        }
-      ],
-      "release": {
-        "releasePR": 896,
-        "releaseHead": "5cc7c53a2390e800c4115d1a4c8ef9f3c07d83ea",
-        "mergeSha": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
-        "regressionRun": 49137340933,
-        "visualRun": 49137340926,
-        "pagesRun": 49138362315,
-        "verifyLiveRun": 49138363630
-      },
-      "review": {
-        "scopeProof": "reports/pr-backlog/20261224-pr882-original-notice-map-revalidation.json",
-        "matchedOfficialOriginals": 3,
-        "matchedFormalRows": 11,
-        "livePublicFiles": 11,
-        "actualInteractions": 3,
-        "netNew": 0
-      },
-      "exclusions": [
-        "完整投票日精确几何与可比性仍未核实，保留独立任务。研究交付的公告与前后略图、对应票表与参考图已实现；绝不拆分旧北昌村票。"
       ]
     }
   ],

@@ -436,7 +436,34 @@ function checkedKaohsiung2006RosterReference(s){
  }
  return ids.size===89&&used.size===89;
 }
+// The original 2005 indigenous cohort and its old fixed scope index are untouched.
+function checkedCouncil2005IndRosterReference(s){
+ const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex'),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+ const proofSHA='fed7e09a90cb808bc8b5e5bfdc0742c8b0cb0a048f48eb2fe3c59d02993497fe';
+ const proof=read('reports/research-handoffs/20261224-2005-indigenous-same-day-map/proof.json',f=>{const b=fs.readFileSync(f);if(hash(b)!==proofSHA)throw Error('2005 indigenous map supplement proof digest');return JSON.parse(b)});
+ const p=proof.files[s.ballot+'|'+s.countyCode],m=s.council2005IndRosterReference;
+ if(!p||s.year!==2005||s.electionDate!=='2005-12-03'||s.office!=='council'||s.nature!=='regular'||s.coverageScope!=='council2005_indigenous_nccu_checked_towns'||!eq(m,{schemaVersion:1,proofSHA256:proofSHA,date:'2011-01-01',exactElectionDayBoundary:false,mapRows:p.mapRows}))return false;
+ const raw={...s};delete raw.council2005IndRosterReference;if(Object.hasOwn(raw,'file')){if(raw.file!==p.path)return false;delete raw.file;}
+ if(hash(JSON.stringify(raw)+'\n')!==p.sourceSha256||Object.keys(s.historicalReferenceScope.unitCodes).length!==p.before||proof.sourcePins.length!==13||proof.exactElectionDayBoundary!==false)return false;
+ const geo=read(p.geometryPath,f=>{const b=fs.readFileSync(f);if(hash(b)!==p.geometrySha256)throw Error('2005 indigenous geometry digest');return JSON.parse(b)});
+ const byId=new Map(geo.map(x=>[x.id,x])),own=new Map(s.units.map(x=>[x.id,x])),used=new Set(Object.values(s.historicalReferenceScope.unitCodes));
+ for(const [uid,r] of Object.entries(p.additions)){
+  const u=own.get(uid),g=byId.get(r.mapId),t=proof.usedTownRosters[r.townCode],tp=p.towns[r.townCode];
+  if(!u||!g||!t||!tp||t.snapshotHashes.length!==13||new Set(t.snapshotHashes.map(x=>x[1])).size!==1||!t.rawRowsHex[r.mapId]||t.officialRosterCount!==tp.rosterCount||u.unitType!=='village'||u.sourceCode!==null||u.historicalHouseholdVillageCode||u.originalCECRISTownCode!==r.townCode||u.townCode!==r.townCode||u.nameOfficial!==r.nameOfficial||!eq(u.statistics,r.statistics)||u.votes.length!==r.voteCells||s.historicalReferenceScope.unitCodes[uid]||used.has(r.mapId)||g.nameOfficial!==r.nameOfficial||g.townId!==r.townCode||g.townOfficial!==u.townOfficial||g.countyOfficial!==u.countyOfficial||!g.d||!eq(m.mapRows[uid],[r.mapId,r.townCode,u.townOfficial,r.nameOfficial]))return false;
+  const names=s.units.filter(x=>x.townCode===r.townCode&&x.townOfficial===u.townOfficial).map(x=>x.nameOfficial).sort();
+  if(names.length!==tp.rosterCount||new Set(names).size!==names.length||!r.matchingRows.length)return false;
+  for(const a of r.matchingRows){
+   const pin=tp.matchedSourceFiles.find(x=>x.path===a.path);if(!pin||a.mapId!==r.mapId)return false;
+   const d=read(pin.path,f=>{const b=fs.readFileSync(f);if(hash(b)!==pin.sha256)throw Error('2005 same-day source digest');return JSON.parse(b)});
+   const v=d.units.find(x=>x.id===a.id),vs=d.units.filter(x=>x.townCode===r.townCode&&x.townOfficial===u.townOfficial);
+   if(d.electionDate!==s.electionDate||d.countyCode!==s.countyCode||d.ballot!=='regional'||!v||v.unitType!=='village'||v.nameOfficial!==u.nameOfficial||v.townCode!==u.townCode||d.historicalReferenceScope?.unitCodes?.[a.id]!==r.mapId||vs.some(x=>x.unitType!=='village')||!eq(vs.map(x=>x.nameOfficial).sort(),names))return false;
+  }
+  used.add(r.mapId);
+ }
+ return Object.keys(p.additions).length===Object.keys(m.mapRows).length&&used.size===p.after;
+}
 function reconcile(s){
+ if(s?.council2005IndRosterReference&&!checkedCouncil2005IndRosterReference(s))return {checks:0,issues:[{scope:s.county,field:"council2005_indigenous_roster_reference",state:"conflict"}]};
  if(s?.kaohsiung2006RosterReference&&!checkedKaohsiung2006RosterReference(s))return {checks:0,issues:[{scope:s.county,field:'kaohsiung2006_roster_reference',state:'conflict'}]};
  if(s?.year===2004&&s.office==='president'&&s.countyCode==='09007'&&s.coverageScope==='matsu2004_2012_verified_whole_group_reference')return reconcilePresident2004Lienchiang(s);
  if(s?.coverageScope==='president2004_initial_three_source_towns')return reconcilePresident2004Initial(s);

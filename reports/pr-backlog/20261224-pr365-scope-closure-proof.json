@@ -1,0 +1,80 @@
+{
+  "status": "verified_original_scope",
+  "researchPR": 365,
+  "fixedHead": "726b53a6958621e56b193eac86abe3b648a9dd41",
+  "reviewedMain": "859c82352375b75e229813397fa6622060b4e0a8",
+  "originalDelivery": "2019-10-26 花莲县议员第8选区官方公报逐所辖区证据及候选人身份、正式推荐核对；原PR明确不承诺分乡开票表",
+  "originalSource": {
+    "url": "https://web.cec.gov.tw/api/file/a35c21d9-0dc6-4ee6-abea-0055f49b73d1.pdf",
+    "sha256": "78b2eb88e4c34789111d9e5af6933738ace3723a116c06f6a51a878ec15f9821",
+    "priorReplay": "28 stations, 103 links, 94 unique, 18 single, 10 multi",
+    "pollingJurisdictionSha256": "2f55c411957f30cc8892c27c5a65b169108445e7f71fee7cd3b844d0cc789488"
+  },
+  "fixedFiles": [
+    {
+      "path": "reports/research-handoffs/20261207-hualien2019-d8-byelection-bulletin.md",
+      "blob": "b41cb719bd2165e9d45417dabc95f36dfd8d0c9c",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/EVIDENCE-INTAKE.md",
+      "blob": "e5d07f2febd4f8290ea24b9c6a3fc46b00f4dffd",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/build-candidates.py",
+      "blob": "c463971b5f0909a733b8ef36af9e246a1d46c9d8",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/evidence.json",
+      "blob": "ffc718090b104f8b362c1ebd0a6273f55faf180c",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/extract-village-scope.py",
+      "blob": "17c6b60c6040b54fe3a4ea29fc7e46c71800a410",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/jurisdiction-intake-candidate.json",
+      "blob": "c8a2a215443cc0abad6613a3dff0a2744551a238",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/polling-jurisdiction-handoff.md",
+      "blob": "9afd96f15a09e088acfd78d23e4c515eb05f4ba2",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/polling-jurisdiction.json",
+      "blob": "6dbb72ea5f69e1a5b1f4444662a22955388ff2e3",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/verify.py",
+      "blob": "2812d3f92a0a8a94e5f5268ab3ecfdec6ae4818f",
+      "matched": true
+    }
+  ],
+  "formalAndLive": "assets/history-by-elections.json exact sha256 a66833aefb0242e9a56f3e4fd3d5a82bdd3ad9a8887d0fb77dbd44617e016819",
+  "formalMetadata": "precinctScopeEvidence exact equality to original replay and gazette mirror; no station vote field or mapped village code; candidate votes 2730/3308, 15693/6098/6038/60 unchanged",
+  "test": "node --test tests/history-by-election-2019-hualien-d8-scope.test.cjs: 1/1 success on exact main",
+  "onlineActual": "2019 D8 selected, 田韵馨女无党籍3308，胡孝民男中国国民党2730，四项统计15693/6098/6038/60；only district layer available, no false town/village scope",
+  "exclusions": [
+    "by:council:2019-10-26:花莲县:8#town",
+    "village:by:council:2019-10-26:花莲县:8"
+  ],
+  "netNewVotes": 0,
+  "netNewStatistics": 0,
+  "netNewMaps": 0,
+  "release": {
+    "releasePR": 1346,
+    "releaseHead": "8078c1717cf5a988319fcdeeab1c1297aced1b01",
+    "mergeSha": "859c82352375b75e229813397fa6622060b4e0a8",
+    "regressionRun": 51556810615,
+    "visualRun": 51556810601,
+    "pagesRun": 51561582940,
+    "verifyLiveRun": 51561584740
+  }
+}
