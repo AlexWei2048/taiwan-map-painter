@@ -1399,3 +1399,16 @@ test('Taichung 2005 display-only locations never count as verified historical ma
  const u=await p.evaluate(()=>{const d=HistoryVillages.getData();return d.units.find(x=>x.town==='西区'&&x.name==='三民里'&&d.displayOnly.has(x.id)&&!d.matches.has(x.id))});assert.ok(u);
  await p.selectOption('#villageTownFilter',u.townCode);const el=p.locator('#villageMap path[data-unit="'+u.id+'"][data-location-only=true]');await el.waitFor();assert.match(await el.getAttribute('aria-label'),/当届边界未核实/);await el.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
 });
+
+test('2005 four office newly displayable reference maps render original vote popups',{timeout:180000},async t=>{
+ const proof=JSON.parse(await readFile('reports/research-handoffs/20261224-2005-four-offices-roster-maps/proof.json','utf8'));
+ for(const [office,year,ballot] of [['mayor',2006,'regional'],['council',2006,'regional'],['township',2005,'regional'],['national-assembly',2005,'party']]){
+  const file=Object.keys(proof.files).find(p=>p.includes('2005-'+office+'-')&&p.endsWith('/10001.json')),x=proof.files[file],d=JSON.parse(await readFile(file,'utf8')),u=d.units.find(u=>x.newlyDisplayableIds.includes(u.id)&&u.statistics.valid_votes>0);assert.ok(u);
+  const target='#/history/'+office+'/'+year+'/'+encodeURIComponent(d.county)+'?level=village&villageBallot='+ballot,p=await page(t,target);
+  await p.waitForFunction(n=>HistoryVillages.getData()?.matches?.size===n&&HistoryVillages.getData()?.shards?.some(s=>s.countyCode==='10001'&&s.year===2005),x.afterRuntime.strict);
+  const actual=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.matches.size,d.displayOnly.size,document.querySelectorAll('#villageMap path[data-unit]').length]});
+  assert.deepEqual(actual,[x.afterRuntime.strict,x.afterRuntime.displayOnly,x.afterRuntime.total]);assert.equal(await p.locator('#villageMap path[data-location-only=true]').count(),x.afterRuntime.displayOnly);
+  await p.selectOption('#villageTownFilter',u.townCode);const shape=p.locator('#villageMap path[data-unit="'+u.id+'"]');await shape.waitFor();await shape.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+  assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));const detail=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of u.votes)assert.ok(detail.includes(String(v[1])));await p.close();
+ }
+});
