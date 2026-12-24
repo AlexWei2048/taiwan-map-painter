@@ -1680,7 +1680,11 @@
     const body=table.createTBody(),fmt=v=>v==null||v===''?'—':typeof v==='number'?v.toLocaleString('zh-CN'):v;
     for(const [c,status] of [...(record.winners||[]).map(c=>[c,'当选']),...(record.other_candidates||[]).map(c=>[c,c.elected===false?'未当选':'待核'])]){
      const row=body.insertRow();
-     for(const value of [norm(c.town),c.ballot_number,normCandidate(c.name),c.gender,c.incumbent_at_election===true?'是':c.incumbent_at_election===false?'否':'—',c.party_recommendation?norm(c.party_recommendation):'—',c.votes,status])row.insertCell().textContent=fmt(value);
+     for(const [i,value] of [norm(c.town),c.ballot_number,normCandidate(c.name),c.gender,incumbentLabel({incumbent:c.incumbent_at_election}),c.party_recommendation?norm(c.party_recommendation):'—',c.votes,status].entries()){
+      const cell=row.insertCell();
+      if(i===4){appendIncumbentTag(cell,value);if(c.incumbent_at_election==null)cell.title='现任资料缺失';}
+      else cell.textContent=fmt(value);
+     }
     }
     wrap.append(table);details.append(intro,wrap);
    }else if(record.unverified_winners?.length){

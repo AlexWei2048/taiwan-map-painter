@@ -8,12 +8,16 @@ function render(county='',townFocus='',dialog=false){
  const code=fs.readFileSync(require.resolve('../history-2022.js'),'utf8');
  const start=code.indexOf(' function partialTownshipScope('),end=code.indexOf(' // Reuse option DOM nodes',start);
  assert.ok(start>=0&&end>start,'extract the actual runtime helpers');
- const ctx={snapshotData:snapshot,county,townFocus,dialog,norm:x=>x,normCandidate:x=>x,partialTownship:()=>true,el:id=>elements.get(id),document:{createElement:element}};
- vm.runInNewContext(code.slice(start,end)+'\nrenderPartialTownshipReturns(county,townFocus,dialog);',ctx);
+ const ctx={snapshotData:snapshot,county,townFocus,dialog,norm:x=>x,normCandidate:x=>x,partialTownship:()=>true,assembly1996Mode:()=>false,provinceMode:()=>false,el:id=>elements.get(id),document:{createElement:element}};
+ const helpers=['createHistoryElement','incumbentLabel','appendIncumbentTag'].map(name=>{
+  const from=code.indexOf(' function '+name+'('),to=code.indexOf('\n function ',from+1);
+  assert.ok(from>=0&&to>from, name);return code.slice(from,to);
+ });
+ vm.runInNewContext(helpers.join('\n')+'\n'+code.slice(start,end)+'\nrenderPartialTownshipReturns(county,townFocus,dialog);',ctx);
  const node=elements.get(dialog?'historyPartialTownshipDialog':'historyPartialTownshipReturns');
  const text=e=>typeof e==='string'?e:[e.textContent,...e.children.map(text)].join('\n');
  const walk=(e,tag)=>typeof e==='string'?[]:[...(e.tag===tag?[e]:[]),...e.children.flatMap(c=>walk(c,tag))];
- return {text:text(node),open:node.open,hidden:node.hidden,rows:walk(node,'tr').map(r=>walk(r,'td').map(c=>c.textContent)).filter(r=>r.length),links:walk(node,'a').map(a=>a.href)};
+ return {text:text(node),open:node.open,hidden:node.hidden,rows:walk(node,'tr').map(r=>walk(r,'td').map(c=>[c.textContent,...c.children.map(x=>typeof x==='string'?x:x.textContent)].join(''))).filter(r=>r.length),links:walk(node,'a').map(a=>a.href),badges:walk(node,'span').filter(x=>x.className==='incumbent-tag').map(x=>x.textContent),unknownCells:walk(node,'td').filter(x=>x.title==='现任资料缺失').length};
 }
 test('1994 supplement renders every archive variant and labels unverified leads honestly',()=>{
  const {text}=render();
@@ -31,9 +35,11 @@ test('supplement-only Taichung county shows the new candidates without another c
  assert.doesNotMatch(text,/麥寮鄉|太麻里鄉|黃國光/);
 });
 test('1994 Qigu official township profile displays four stats while winner-only record remains separate',()=>{
- const {text,rows,links,open,hidden}=render('臺南縣');
+ const {text,rows,links,open,hidden,badges,unknownCells}=render('臺南縣');
+ assert.ok(badges.length>0&&badges.every(v=>v==='现任'),'existing visual incumbent badge');
+ assert.ok(unknownCells>0,'unknown incumbency remains explicitly titled');
  assert.equal(open,true);assert.equal(hidden,false);
- assert.deepEqual(rows.find(r=>r[0]==='七股鄉'&&r.includes('當選'))||rows.find(r=>r[0]==='七股鄉'&&r.includes('当选')),['七股鄉','—','陳啟明','男','否','—','—','当选']);
+ assert.deepEqual(rows.find(r=>r[0]==='七股鄉'&&r.includes('當選'))||rows.find(r=>r[0]==='七股鄉'&&r.includes('当选')),['七股鄉','—','陳啟明','男','','—','—','当选']);
  assert.deepEqual(rows.find(r=>r[0]==='七股鄉'&&r.includes('19,927')),['七股鄉','19,927','16,494','16,271','223','82.77%','3','3','0','陳啟明']);
  assert.ok(links.some(l=>l.includes('w3fs.tainan.gov.tw')&&l.endsWith('#page=57')));
  for(const v of ['七股鄉','陳啟明','19,927','16,494','16,271','223'])assert.ok(text.includes(v),v);
