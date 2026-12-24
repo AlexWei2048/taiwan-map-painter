@@ -499,12 +499,12 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    const legend=p.legend&&state.legend.show!==false?p.legend.cloneNode(true):null,kw=legend?Number(legend.getAttribute('width')):0,kh=legend?Number(legend.getAttribute('height')):0;
    if(legend&&typeof exportElectedMark==='string'&&exportElectedMark)for(const mark of legend.querySelectorAll('[data-by-elected-mark]'))mark.setAttribute('href',exportElectedMark);
    const side=!!legend,w=p.scene.width+(side?kw+18:0),h=side?Math.max(p.scene.height,kh+24):p.scene.height;
-   if(legend){legend.setAttribute('x',side?p.scene.width+6:Math.max(0,w-kw-12));legend.setAttribute('y',side?12:p.scene.height+4);copy.append(legend);}
+   if(legend){legend.setAttribute('x',side?p.scene.width+6:Math.max(0,w-kw-12));legend.setAttribute('y',side?Math.max(12,h-kh-12):p.scene.height+4);copy.append(legend);}
    copy.setAttribute('viewBox','0 0 '+w+' '+h);copy.setAttribute('width',w);copy.setAttribute('height',h);return {copy,w,h,notes:p.notes,type:p.panelType};
   });
   const w=Math.max(...panels.map(p=>p.w)),h=panels.reduce((v,p)=>v+p.h+(p.type?30:0)+10,0),exportMap=svg('svg',{width:w,height:h,viewBox:'0 0 '+w+' '+h});let y=0;
   for(const p of panels){if(p.type){exportMap.append(svg('text',{x:16,y:y+22,'font-size':16,'font-weight':600,fill:mapInk},electorateLabels[p.type]));y+=30;}p.copy.setAttribute('x',(w-p.w)/2);p.copy.setAttribute('y',y);exportMap.append(p.copy);y+=p.h+10;}
-  const {out,width,height}=HistoryExport.decorate(exportMap,{title:currentTitle,notes:[...new Set(panels.flatMap(p=>p.notes)),state.exportSettings.note||''].filter(Boolean)});
+  const {out,width,height}=HistoryExport.decorate(exportMap,{prepareGraph:HistoryExport.normalizeMapAnnotations,title:currentTitle,notes:[...new Set(panels.flatMap(p=>p.notes)),state.exportSettings.note||''].filter(Boolean)});
   const selected=core.contestsFor(ctx.data,ctx.office,ctx.year).find(c=>c.id===ctx.id),town=townRows(selected).find(t=>t.name===ctx.town),showAll=state.exportSettings.candidateScope==='all';
   const contests=selected?[selected]:visibleBatch();
   const rows=state.exportSettings.winnerTable?contests.flatMap(c=>(candidateRows(c,showAll?town:null)||[]).filter(r=>showAll||r.elected).map(r=>{const p=party(r.party);return {historical:true,estimated:false,district:c.date+' · '+region(c)+(showAll&&town?' · '+townLabel(town):''),number:r.number,name:n(r.name),gender:r.gender??'—',incumbent:r.incumbent===true?'现任':'',party:p.name,color:p.color,logo:p.logo,votes:fmt(r.votes),share:rate(r.share),elected:r.elected,allCandidates:showAll}})):[];
@@ -669,7 +669,8 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
   // convention is 10,000 projected units per earth radius (km).
   const units=t.scale*zoom*10000/6371.0088,best=w<520?76:102;
   const km=[.01,.02,.05,.1,.2,.5,1,2,5,10,20,50,100,200,500].reduce((a,b)=>Math.abs(b*units-best)<Math.abs(a*units-best)?b:a);
-  const length=km*units,sy=h-18,sx=21,bar=svg('g',{'data-decoration':'scale-bar','data-distance-km':km,'data-length':length});
+  const originY=({'澎湖县':500,'金门县':190,'连江县':80}[ctx?.county]||300),centerY=((t.area.top+t.area.bottom)/2-t.ty)/t.scale,calibrated=units*Math.cosh((originY-centerY)/10000);
+  const length=km*units,sy=h-18,sx=21,bar=svg('g',{'data-decoration':'scale-bar','data-distance-km':km,'data-length':length,'data-pixels-per-km':calibrated});
   bar.append(svg('rect',{x:sx-15,y:sy-21,width:length+39,height:33,rx:5,fill:back}));
   for(let i=0;i<2;i++)bar.append(svg('rect',{x:sx+i*length/2,y:sy,width:length/2,height:5,fill:i?'#fff':ink,stroke:ink,'stroke-width':.7}));
   for(let i=0;i<3;i++)bar.append(svg('text',{x:sx+i*length/2,y:sy-6,'font-size':10,'text-anchor':'middle',fill:ink},Number(((km<1?km*1000:km)*i/2).toFixed(2))+(i===2?(km<1?' m':' km'):'')));

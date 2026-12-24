@@ -130,11 +130,14 @@ test('By-election maps use readable labels, fitted town focus and standard map c
   assert.equal(await map.locator('text[data-label]:visible').count(),0);
   await page.locator('#showLabels').check();
   await map.locator('text[data-label]').waitFor();
-  const scale=await map.locator('[data-decoration="scale-bar"]').getAttribute('data-distance-km');
+  const scale=await page.evaluate(()=>{const d=new DOMParser().parseFromString(preparedExportSvg(),'image/svg+xml');return [...d.querySelectorAll('[data-decoration="scale-bar"]')].map(b=>({km:+b.dataset.distanceKm,len:+b.dataset.length,px:+b.dataset.pixelsPerKm}))});
   await page.getByRole('button',{name:'放大地图',exact:true}).filter({visible:true}).click();
   const [file]=await Promise.all([page.waitForEvent('download'),(async()=>{await page.locator('.export-menu > summary').click();await page.locator('#previewExport').click();await page.locator('#previewExportSvg').click();await page.locator('#closeExportPreview').click()})()]);
   const svg=await readFile(await file.path(),'utf8');
-  assert.match(svg,/data-decoration="north-arrow"/);assert.ok(svg.includes('data-decoration="scale-bar" data-distance-km="'+scale+'"'),'export keeps the fitted map scale while displayed map is zoomed');
+  assert.match(svg,/data-decoration="north-arrow"/);
+  const exportedScale=await page.evaluate(source=>{const d=new DOMParser().parseFromString(source,'image/svg+xml');return [...d.querySelectorAll('[data-decoration="scale-bar"]')].map(b=>({km:+b.dataset.distanceKm,len:+b.dataset.length,px:+b.dataset.pixelsPerKm}))},svg);
+  assert.deepEqual(exportedScale,scale,'export keeps the calibrated fitted-map scale while displayed map is zoomed');
+  assert.ok(exportedScale.every(b=>Math.abs(b.len-b.km*b.px)<1e-7),'export bar length matches actual represented distance');
   assert.match(svg,/杉林区/);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  }
