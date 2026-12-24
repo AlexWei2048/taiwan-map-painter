@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "ef4dda2775395f4583df5eee4d0de79b60054991",
+  "revision": "d38dc27f1c9c4d6f1356d61be20128a27b100177",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5669,
+  "taskCount": 5612,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 193,
-    "P3": 3773,
+    "P3": 3716,
     "P4": 827
   },
   "byYear": {
@@ -22,12 +22,12 @@
     "1994": 1808,
     "1995": 78,
     "1996": 170,
-    "1998": 286,
+    "1998": 279,
     "2000": 26,
     "2001": 78,
     "2002": 198,
     "2004": 153,
-    "2005": 155,
+    "2005": 105,
     "2006": 140,
     "2008": 103,
     "2009": 30,
@@ -46,15 +46,15 @@
     "legislative": 1128,
     "provincial-council": 298,
     "township": 906,
-    "national-assembly": 508,
-    "mayor": 695,
+    "national-assembly": 458,
+    "mayor": 688,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 51,
     "missing": 1184,
-    "unverified": 4194,
+    "unverified": 4137,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -67519,54 +67519,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "54bafefbd92805fe6a23d87b",
-      "year": 1998,
-      "office": "mayor",
-      "electorate": "regional",
-      "level": "town",
-      "county": "花莲县",
-      "district": "吉安乡",
-      "recordId": "1998|mayor|regional|town|花莲县|吉安乡|geographic_possible_row_swap",
-      "name": "",
-      "field": "geographic_possible_row_swap",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical mayor 1998 snapshot"
-      ],
-      "notes": [
-        "疑似与 寿丰乡 错位；必须对照当届独立候选人明细。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "57e85b3638b110c1c18c94f0",
-      "year": 1998,
-      "office": "mayor",
-      "electorate": "regional",
-      "level": "town",
-      "county": "花莲县",
-      "district": "寿丰乡",
-      "recordId": "1998|mayor|regional|town|花莲县|寿丰乡|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical mayor 1998 snapshot"
-      ],
-      "notes": [
-        "同范围历届人数 1994年 15302；1998年 49263；2002年 15383；中间值/参考趋势 3.211。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "5ad32d294c49ce50415a7321",
       "year": 1998,
       "office": "mayor",
@@ -68041,30 +67993,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "96b9e73167c8711c5c1064c7",
-      "year": 1998,
-      "office": "mayor",
-      "electorate": "regional",
-      "level": "town",
-      "county": "彰化县",
-      "district": "线西乡",
-      "recordId": "1998|mayor|regional|town|彰化县|线西乡|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical mayor 1998 snapshot"
-      ],
-      "notes": [
-        "同范围历届人数 1994年 10062；1998年 29521；2002年 11646；中间值/参考趋势 2.727。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "9f9306b3df9eebfe942fc05c",
       "year": 1998,
       "office": "mayor",
@@ -68183,30 +68111,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "a93ede103860b3cb0335a31c",
-      "year": 1998,
-      "office": "mayor",
-      "electorate": "regional",
-      "level": "town",
-      "county": "花莲县",
-      "district": "吉安乡",
-      "recordId": "1998|mayor|regional|town|花莲县|吉安乡|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical mayor 1998 snapshot"
-      ],
-      "notes": [
-        "同范围历届人数 1994年 44163；1998年 14392；2002年 55293；中间值/参考趋势 0.291。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "aef513f3e3d0955d71261843",
@@ -68521,30 +68425,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "cd12104c54555b9998f95060",
-      "year": 1998,
-      "office": "mayor",
-      "electorate": "regional",
-      "level": "town",
-      "county": "彰化县",
-      "district": "鹿港镇",
-      "recordId": "1998|mayor|regional|town|彰化县|鹿港镇|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical mayor 1998 snapshot"
-      ],
-      "notes": [
-        "同范围历届人数 1994年 49748；1998年 10832；2002年 57172；中间值/参考趋势 0.203。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "d0b28d33cae064139f372032",
       "year": 1998,
       "office": "mayor",
@@ -68567,30 +68447,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "d5136e17398e31ff626a95e4",
-      "year": 1998,
-      "office": "mayor",
-      "electorate": "regional",
-      "level": "town",
-      "county": "彰化县",
-      "district": "花坛乡",
-      "recordId": "1998|mayor|regional|town|彰化县|花坛乡|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical mayor 1998 snapshot"
-      ],
-      "notes": [
-        "同范围历届人数 1994年 27084；1998年 52896；2002年 32011；中间值/参考趋势 1.796。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "d90d6fe7f1465cd70a726f9e",
@@ -68663,30 +68519,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "e0a32b8e0df78af6ca40b906",
-      "year": 1998,
-      "office": "mayor",
-      "electorate": "regional",
-      "level": "town",
-      "county": "花莲县",
-      "district": "寿丰乡",
-      "recordId": "1998|mayor|regional|town|花莲县|寿丰乡|geographic_possible_row_swap",
-      "name": "",
-      "field": "geographic_possible_row_swap",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical mayor 1998 snapshot"
-      ],
-      "notes": [
-        "疑似与 吉安乡 错位；必须对照当届独立候选人明细。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "e109cbf88156db5d0653a56f",
@@ -82181,30 +82013,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "01193696ac5e2c56fd6b7c6e",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "05adafc921d7c0ce0bf57fbd",
       "year": 2005,
       "office": "national-assembly",
@@ -82239,106 +82047,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "0e129539047835be9a00aea3",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "143bcd0f7182d6734999184e",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "16b1237f8d219e50cc2b5e7c",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "180b4bd1f9d1a120faa572be",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -82401,54 +82109,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "1d7c73d32aa8d8572c0e4afb",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "1e377be0e705b358202fbf1d",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "1f005726f69b0979597dc7a3",
       "year": 2005,
       "office": "national-assembly",
@@ -82467,32 +82127,6 @@
       ],
       "notes": [
         "全区及不分区名录独立证据待核"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "1f2f9fdd7dfc70deeaefcb5c",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
       "research": null,
@@ -82547,30 +82181,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "222b1fb89c1f0e7e3eef91ea",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "237b71115fdc1f5aea1dfe47",
       "year": 2005,
       "office": "national-assembly",
@@ -82609,7 +82219,7 @@
       "collectionState": "not_determined",
       "verificationState": "pending",
       "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json"
+        "sources/history-expansion/national-assembly-2005-direct-returns.json"
       ],
       "notes": [
         "适用的历史测绘边界待独立核查；非地域名单不绘制边界。"
@@ -82667,82 +82277,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "27d139fbe5323fb916fe715d",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "27ed1fc222a6951c1208e1ae",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "293fb39b75e31d4d3a8bc204",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "2b8cf366d6ce3e06555826f7",
       "year": 2005,
       "office": "national-assembly",
@@ -82791,80 +82325,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "3efb35e886c087db35e217cb",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "4079d6b0b27619d0b09bf33a",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "41b6eb7a1c95c710109f6c68",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "41c7e476b0fb3b06199e2e71",
       "year": 2005,
       "office": "national-assembly",
@@ -82899,30 +82359,6 @@
       "recordId": "",
       "name": "",
       "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "445d7305b4b6e975d9c7f0dd",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -83057,104 +82493,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "59915aa8fa308fa7e5b8845d",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "59a3c0b4e4901e845cf4850f",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "59c4443fcad04acfc696fcb9",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "5a74f185f23ab3ff193c3369",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "5a7e8bbf3aa897e2e63d08ce",
       "year": 2005,
       "office": "national-assembly",
@@ -83169,7 +82507,7 @@
       "collectionState": "not_determined",
       "verificationState": "pending",
       "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
+        "sources/history-expansion/national-assembly-2005-direct-returns.json",
         "reports/coverage-evidence-v2.json"
       ],
       "notes": [
@@ -83253,56 +82591,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "6ec1b25339fa02e558c7657a",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "6f455b1e65c272818aeebce8",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "7166bf51954cf3c7bb6a46ef",
       "year": 2005,
       "office": "national-assembly",
@@ -83351,84 +82639,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "744078f1f3430efd5e94669a",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "75a6747ac3f4f66fa5627d68",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "77bf2ffa8518d49673ccbefb",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "7903ed9508d764c6efa185e6",
       "year": 2005,
       "office": "national-assembly",
@@ -83453,82 +82663,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "7c946c7e03c8154d85d3572a",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "80e31ac0d5d2672cbc70f51f",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8493edede24bfe9ec89663c4",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "859f368cc1d3ab991fa970b1",
       "year": 2005,
       "office": "national-assembly",
@@ -83546,32 +82680,6 @@
         "reports/coverage-evidence-v2.json"
       ],
       "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "89943e3cebf41e323041deee",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
@@ -83747,78 +82855,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "9c5cf6cad7d7dddc5fed69b7",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "9e8f7bd014f7ea7d1c3159ec",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "a5e3640528fe4c06ee493188",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "a837b2c2e159252aed9f6593",
       "year": 2005,
       "office": "national-assembly",
@@ -83877,30 +82913,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "adb1beffefbbdc430139da48",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -84011,30 +83023,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "b39200b6ad39555fc74e0c9d",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "b920dfaaae1ec7e7b6722d1e",
       "year": 2005,
       "office": "national-assembly",
@@ -84131,32 +83119,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "c05db3f73c88e608f25022d8",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "c12df66ac862a5bba8130806",
       "year": 2005,
       "office": "national-assembly",
@@ -84229,132 +83191,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "ca08076e3af18b23384a3e48",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "d11d54dfd1b8d0cd9fe093a7",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "d270286b581e0b0e1f99f641",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "d533f1670478ab5fefd98039",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "d5b31f8bd7f586b1c35b47c6",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "deef8553c3909ffd4c2f3dbb",
       "year": 2005,
       "office": "national-assembly",
@@ -84403,32 +83239,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "e4a7412eb4e8e23a8563672d",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "e53ab62e9f7e78217fd0a1ea",
       "year": 2005,
       "office": "national-assembly",
@@ -84446,56 +83256,6 @@
         "reports/coverage-evidence-v2.json"
       ],
       "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "e56c7a9d559810e69909048c",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "e6b361b1fc51a9f77e8241e1",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
@@ -84527,32 +83287,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "e98d9c69b516bfdb942fd9fc",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "e9a4a16ba8208ff7581fb91d",
       "year": 2005,
       "office": "national-assembly",
@@ -84577,134 +83311,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "efae550e2717d21ad1e39e74",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f1b6f79b8de1dd5e5915aaea",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f384dfd4b05a0a82ec6be385",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "fa1e28396f14d154b34a8adf",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "fc3fc717718292c6296c2f21",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-national-assembly-2005-audit.json",
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "依当届原件独立核实；已收录、暂存和已核实分别记录。",
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "ffcf84e3607ed88b30f3e203",
       "year": 2005,
       "office": "national-assembly",
@@ -84715,30 +83321,6 @@
       "recordId": "",
       "name": "",
       "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ffd1c2df2bb763bf4879fffa",
-      "year": 2005,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
