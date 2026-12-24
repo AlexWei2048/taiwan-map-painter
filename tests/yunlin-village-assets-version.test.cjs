@@ -10,7 +10,7 @@ test('village preload and script execution both use the same released cache keys
  const doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{actual.push(n.src);n.onload()}}};
  loader.domScriptPreloader(doc)(files);
  for(const f of files)await loader.domScriptLoader(doc)(f);
- const requiredVersions=['20261224-2005-indigenous-roster-maps-v1','20261224-2005-indigenous-roster-maps-v1','20261224-2005-indigenous-roster-maps-v1','20261224-export-scale-v2'];
+ const requiredVersions=['20261224-taoyuan2009-roster-maps-v1','20261224-taoyuan2009-roster-maps-v1','20261224-taoyuan2009-roster-maps-v1','20261224-export-scale-v2'];
  // Runtime references changed; the election data manifest itself did not.
  const manifestVersion='20261224-verified-indigenous-v8';
  A.ok(read('history-villages.js').includes('manifest.json?v='+manifestVersion),'village manifest uses the newly released cache key');

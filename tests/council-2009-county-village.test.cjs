@@ -9,12 +9,12 @@ test('2009 county council original printed corrections, actual district scope, a
   else a.equal(m.size,0);
   for(const u of s.units){
    a.equal(u.sourceCode,null);a.equal(u.boundaryStatus,'missing');a.ok(u.votes.every(([id])=>id.startsWith(u.contestId+':')));a.ok(u.archiveReportingKey);
-   const x=m.get(u.id);if(x){a.equal(x.originalReportingKey,u.referenceMayorReportingKey);a.equal(x.id,s.historicalReferenceScope.unitCodes[u.id]);a.equal(x.nameOfficial,u.nameOfficial);a.notEqual(x.id,'10013280006')}
+   const x=m.get(u.id),extra=s.taoyuan2009RosterReference?.mapRows?.[u.id];if(extra){a.ok(x);a.equal(x.id,extra[0]);a.equal(x.nameOfficial,u.nameOfficial);a.equal(x.townId,u.townCode);a.equal(x.originalReportingKey.split(':').at(-1),u.originalReportingCode);}else if(x){a.equal(x.originalReportingKey,u.referenceMayorReportingKey);a.equal(x.id,s.historicalReferenceScope.unitCodes[u.id]);a.equal(x.nameOfficial,u.nameOfficial);a.notEqual(x.id,'10013280006')}
    if(u.statistics.valid_votes===0){zero++;a.equal(V.result(u,s.candidates).leaders.length,0);}
    if(u.statisticsEvidence){corrections++;a.equal(e.code,'10004');a.equal(d.ballot,'regional');a.ok(['新崙里','竹仁里'].includes(u.nameOfficial));a.deepEqual(u.statisticsEvidence.stations,u.nameOfficial==='新崙里'?[30,31,32]:[37,38,39,40,42]);a.deepEqual(Object.values(u.statistics),u.nameOfficial==='新崙里'?[4380,3058,3014,44]:[6294,4145,4078,67]);a.notEqual(u.originalElectronicStats.valid_votes,u.statistics.valid_votes);}
    if(u.sourceTownOfficial){a.equal(e.code,'10007');a.equal(d.ballot,'plains');a.equal(u.sourceTownOfficial,'褔興鄉');a.equal(u.townOfficial,'福興鄉');}
   }
   units+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.length*4;maps+=m.size;checks+=q.checks;
  }
- a.deepEqual([units,votes,stats,maps,checks,zero,corrections],[9307,54327,37228,7813,4231,1544,2]);
+ a.deepEqual([units,votes,stats,maps,checks,zero,corrections],[9307,54327,37228,8176,4231,1544,2]);
 });
