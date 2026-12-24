@@ -1,0 +1,77 @@
+"""Replay original CEC files, historic roster, source topology and three whole unions."""
+import argparse, ctypes as c, hashlib, io, json, math, re, tarfile, urllib.request, zipfile
+from pathlib import Path
+H=Path(__file__).resolve().parent
+ROOT=H.parents[2]
+P=json.loads((H/'proof.json').read_text())
+args=argparse.ArgumentParser()
+args.add_argument('--cec-dir',type=Path,help='optional previously downloaded original CEC files named as in proof')
+o=args.parse_args()
+def sha(b):return hashlib.sha256(b).hexdigest()
+def load(p):return json.loads(p.read_bytes())
+members=dict(x for g in P['roster']['members']for x in g)
+with tarfile.open(ROOT/P['roster']['archive']) as t:
+ for name,digest in P['roster']['snapshots'].items():
+  b=t.extractfile(name).read();assert sha(b)==digest
+  with zipfile.ZipFile(io.BytesIO(b))as z:
+   d={}
+   for l in z.read(z.namelist()[0]).splitlines():
+    f=l.split(b',');code=f[0].decode('ascii',errors='ignore').strip()
+    if code in members:d[code]=f[2 if f[1]==code[:8].encode() else 1].decode('cp950').strip()
+  assert d==members
+S={}
+for r in P['cecSources']:
+ b=(o.cec_dir/(r['name']+'.json')).read_bytes() if o.cec_dir else urllib.request.urlopen(r['url'],timeout=60).read()
+ assert sha(b)==r['sha'];S[r['name']]=json.loads(b)
+v=st=0
+for key,rows in P['cases'].items():
+ d=load(ROOT/('assets/village-elections/2009-'+key+'/10015.json'));assert len(d['units'])==174
+ for p in rows:
+  u=next(x for x in d['units']if x['id']==p['id']);assert all(u[k]==x for k,x in p.items())
+  area=u['id'].split(':')[2];k='10_015_'+area+'_010_0000';code=u['originalReportingCode']
+  a=[r for r in S[key+'-0'][k]if r['li_code']==code];b=[r for r in S[key+'-1'][k]if r['li_code']==code]
+  assert len(b)==1 and all(r['area_name']==u['nameOfficial']for r in a+b)
+  assert sorted((r['cand_no'],r['ticket_num'])for r in a)==sorted((int(k.split(':')[-1]),v)for k,v in u['votes'])
+  assert [b[0][k]for k in ('votable_population','vote_ticket','valid_ticket','invalid_ticket')]==[u['statistics'][k]for k in ('registered_voters','ballots_cast','valid_votes','invalid_votes')]
+  v+=len(a);st+=4
+assert (v,st)==(78,60)
+g=P['sourceGeometry'];raw=(H/'source-2011-10015.topo.json').read_bytes();assert sha(raw)==g['sha256']
+t=json.loads(raw);scale,translate=t['transform']['scale'],t['transform']['translate']
+old=(ROOT/g['existingRegularAsset']).read_bytes();new=(ROOT/g['newGeometryPath']).read_bytes()
+assert sha(old)==g['existingRegularSHA256'] and sha(new)==g['newGeometrySHA256']
+groups=json.loads(new);old=json.loads(old);assert len(old)==169 and len(groups)==3
+def proj(lon,lat):
+ l,a,q=map(math.radians,(lon-120.97,lat,-23.60));x,y,z=math.cos(l)*math.cos(a),math.sin(l)*math.cos(a),math.sin(a)
+ return round(275+10000*math.atan2(y,x*math.cos(q)-z*math.sin(q)),6),round(300-10000*math.atanh(z*math.cos(q)+x*math.sin(q)),6)
+def arc(i):
+ x=y=0;out=[]
+ for dx,dy in t['arcs'][i if i>=0 else ~i]:
+  x+=dx;y+=dy;out.append(proj(x*scale[0]+translate[0],y*scale[1]+translate[1]))
+ return out if i>=0 else out[::-1]
+def ring(ids):return [p for i,j in enumerate(ids)for p in arc(j)[bool(i):]]
+G=c.CDLL('libgeos_c.so.1');G.initGEOS(None,None)
+def fn(n,rt,at):
+ f=getattr(G,n);f.restype=rt;f.argtypes=at;return f
+V=c.c_void_p
+rd=fn('GEOSGeomFromWKT',V,[c.c_char_p]);area=fn('GEOSArea',c.c_int,[V,c.POINTER(c.c_double)]);inter=fn('GEOSIntersection',V,[V,V]);diff=fn('GEOSSymDifference',V,[V,V]);union=fn('GEOSUnion',V,[V,V]);valid=fn('GEOSisValid',c.c_int,[V])
+def A(g):
+ x=c.c_double();assert area(g,c.byref(x));return x.value
+def rawgeom(f):
+ pol=[f['arcs']]if f['type']=='Polygon'else f['arcs']
+ return rd(('MULTIPOLYGON ('+','.join('('+','.join('('+','.join(f'{x} {y}'for x,y in ring(r))+')'for r in p)+')'for p in pol)+')').encode())
+def svg(f):
+ rings=[]
+ for p in f['d'].split('M')[1:]:
+  pts=[f'{x} {y}'for x,y in re.findall(r'([\\d.-]+),([\\d.-]+)',p)];pts.append(pts[0])if pts[-1]!=pts[0]else None;rings.append('(('+','.join(pts)+'))')
+ return rd(('MULTIPOLYGON ('+','.join(rings)+')').encode())
+geo={f['properties']['id']:f for f in t['objects']['10015']['geometries']}
+for group in groups:
+ assert group['wholeGroupOnly']and not group['exactElectionDayBoundary']
+ ids=group['memberIds'];assert len(ids)==2 and all(geo[i]['properties']['name']==members[i]for i in ids)
+ x=union(*(rawgeom(geo[i])for i in ids));y=svg(group)
+ assert valid(x)and valid(y)and A(diff(x,y))<1e-10
+ for f in old+groups:
+  if f['id']==group['id']:continue
+  if f['box'][2]<group['box'][0]or group['box'][2]<f['box'][0]or f['box'][3]<group['box'][1]or group['box'][3]<f['box'][1]:continue
+  assert A(inter(y,svg(f)))<1e-10,(group['id'],f['id'])
+print('10 original CEC files, 8 roster snapshots, 15 whole reporting rows, 78 votes, 60 stats, 3 exact projected unions, no material overlap.')
