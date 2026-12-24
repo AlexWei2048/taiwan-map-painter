@@ -4,7 +4,7 @@
   "reviewedMain": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
   "release": {
     "releasePR": 1354,
-    "releaseHead": "58c4670a",
+    "releaseHead": "58c4670af8ace83e95067f185db60e12c46d948e",
     "mergeSha": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
     "regressionRun": 51614932135,
     "visualRun": 51614932365,
@@ -221,5 +221,27 @@
     "blob": "a9ded315e8b1497f18741471b81219dd83adee9d",
     "sha256": "8bd38e259d41d9fe323e12580d6b2d5ccd9dcaa2a390a542068c76cb1d0c72a0"
   },
-  "exclusions": "当届正式号次及推荐公告、李榮勝性别、两人选举时现任、完整当选签发公告、分乡票表与地理范围仍待核；当前 archiveOnly=true,town/sourceReview=pending,status=partial；保留原专项目录与独立审计状态。不得将既存票数和派生统计当新增。"
+  "exclusions": "当届正式号次及推荐公告、李榮勝性别、两人选举时现任、完整当选签发公告、分乡票表与地理范围仍待核；当前 archiveOnly=true,town/sourceReview=pending,status=partial；保留原专项目录与独立审计状态。不得将既存票数和派生统计当新增。",
+  "pendingCandidate": {
+    "head": "3851e0c137eb987bfb519799581eaf1933847dd1",
+    "notYetLive": true,
+    "scopeVerification": "Current candidate history-coverage.js, staging asset and audit file byte-identical to deployed #1354; previously verified exact runtime, no new online claim.",
+    "formalDependencies": [
+      {
+        "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+        "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+        "sha256": "b4ec93c5fe7cf2c2312ba3d7cda2b0871921269e06cd7fb56892a00da239438b"
+      },
+      {
+        "path": "history-coverage.js",
+        "blob": "5fb843a5714887758d4f8c76a0bd465e2c9e211f",
+        "sha256": "a3bf810fe80b63d8a3ee5b1aa7fcffbb4764afdeb85eb3a64ecc5828c1ddd075"
+      },
+      {
+        "path": "reports/assembly-by-election-staging-audit-20261209.json",
+        "blob": "a9ded315e8b1497f18741471b81219dd83adee9d",
+        "sha256": "8bd38e259d41d9fe323e12580d6b2d5ccd9dcaa2a390a542068c76cb1d0c72a0"
+      }
+    ]
+  }
 }
