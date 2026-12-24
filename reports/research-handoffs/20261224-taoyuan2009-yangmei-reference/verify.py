@@ -30,7 +30,12 @@ for code,x in candidate.items():
  assert all(x[k]==v for k,v in g.items()if k not in ['townId','town'])
 cells=positive=links=0
 for k,f in P['files'].items():
- b=read(f['path']);assert blob(b)==f['baseBlob'];d=json.loads(b)
+ b=read(f['path']);d=json.loads(b)
+ if 'taoyuan2009YangmeiReference' in d:
+  m=d['taoyuan2009YangmeiReference'];assert m=={'schemaVersion':1,'proofSHA256':h((HERE/'proof.json').read_bytes()),'date':'2011-01-01','exactElectionDayBoundary':False,'mapRows':f['mapRows']}
+  assert (ROOT/'assets/village-history/2011-01-01/10003-2009-yangmei-reference.json').read_bytes()==(HERE/'candidate-geometry.json').read_bytes()
+  b=b.rsplit(b',"taoyuan2009YangmeiReference":',1)[0]+b'}\n'
+ assert blob(b)==f['baseBlob']
  orig=read(f['sourcePath']);assert h(orig)==f['sourceSHA256']
  rows=[r for rr in json.loads(orig).values()for r in rr if r['dept_code']=='04A'];assert len(rows)==1 and rows[0]['area_name']=='楊梅鎮'
  assert [rows[0][key]for key in ('votable_population','vote_ticket','valid_ticket','invalid_ticket')]==f['townTotals']

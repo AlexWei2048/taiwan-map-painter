@@ -4,7 +4,7 @@ const V=require('../history-village-core.js'),R=require('../scripts/village-reco
 test('Two Taoyuan towns add only 2009 same-day complete names and stable historical reference codes, preserve original returns and reject tampering',()=>{
  let n=0,positive=0,votes=0,stats=0;
  for(const f of Object.values(proof.files)){
-  const s=require('../'+f.path),p=V.shardGeometrySelection(g,s),features=p.files.flatMap(x=>require('../'+x)),matches=V.shardReferenceMatches(s,features),r=R.reconcile(s);
+  const s={...require('../'+f.path)};delete s.taoyuan2009YangmeiReference;const p=V.shardGeometrySelection(g,s),features=p.files.flatMap(x=>require('../'+x)),matches=V.shardReferenceMatches(s,features),r=R.reconcile(s);
   a.deepEqual(V.validate(s),[]);a.deepEqual(r.issues,[]);a.equal(p.exactElectionDayBoundary,false);a.equal(p.date,'2011-01-01');a.equal(matches.size,270);
   const old={...s};delete old.taoyuan2009RosterReference;a.equal(hash(JSON.stringify(old)+'\n'),f.sourceSHA256);a.equal(V.shardReferenceMatches(old,features).size,149);
   for(const u of s.units){const row=f.mapRows[u.id];if(row){const x=matches.get(u.id);a.equal(x.id,row[0]);a.equal(x.nameOfficial,u.nameOfficial);a.equal(x.townId,u.townCode);n++;positive+=u.statistics.valid_votes>0;votes+=u.votes.length;stats+=4;}if(proof.towns[u.townCode]?.excludedParents[u.nameOfficial])a.equal(matches.has(u.id),false);}
