@@ -593,12 +593,29 @@ test('Dense administrative names use a separate index without covering labels or
  const svg=await exportSvg(page);
  const exported=await page.evaluate(source=>{
   const doc=new DOMParser().parseFromString(source,'image/svg+xml');
-  return{key:doc.querySelectorAll('[data-map-number-key]').length,
-   numbers:doc.querySelectorAll('[data-number-key]').length,
-   below:!!doc.querySelector('[data-export-legend-below-key]'),
-   text:doc.querySelector('[data-map-number-key]')?.textContent};
+  const normalize=value=>window.XinhuaWording.normalize(value||'').replace(/\s+/g,'');
+  const labels=[...doc.querySelectorAll('text[data-label]')],numbered=labels.filter(el=>el.dataset.numberKey);
+  const key=doc.querySelector('[data-map-number-key]');
+  const keyTexts=[...key?.querySelectorAll('text')||[]].slice(1);
+  const rows=new Map();
+  for(let i=0;i<keyTexts.length;i+=2)rows.set(keyTexts[i].textContent,keyTexts[i+1]?.textContent);
+  const coverage=[...doc.querySelectorAll('[data-export-label-coverage] text')].slice(1).map(el=>normalize(el.textContent));
+  const items=currentItems(),bad=[];
+  for(const f of items){
+   const label=labels.find(el=>el.dataset.label===String(f.id)),name=normalize(f.name);
+   if(label?.dataset.numberKey){
+    if(!normalize(rows.get(label.dataset.numberKey)).includes(name))bad.push(f.name+' missing from export key');
+   }else if(label){
+    if(normalize(label.textContent)!==name)bad.push(f.name+' wrong export name');
+   }else if(!coverage.some(value=>value.includes(name)))bad.push(f.name+' missing from export coverage');
+  }
+  return{key:doc.querySelectorAll('[data-map-number-key]').length,numbers:numbered.length,rows:rows.size,
+   below:!!doc.querySelector('[data-export-legend-below-key]'),text:key?.textContent,bad,total:items.length};
  },svg);
- assert.equal(exported.key,1);assert.equal(exported.numbers,r.numbers);assert.equal(exported.below,true);
+ // Export typography and geometry are laid out at the final output scale, independently of the screen.
+ // Require complete naming and one-to-one number/key coverage, not identical fallback counts.
+ assert.equal(exported.key,1);assert.ok(exported.numbers>0);assert.equal(exported.numbers,exported.rows);
+ assert.equal(exported.total,r.total);assert.deepEqual(exported.bad,[]);assert.equal(exported.below,true);
  assert.ok(exported.text.includes('行政区索引'));
 });
 
