@@ -205,7 +205,15 @@ test('The partial 1994 township archive reconciles all 105 contests across eleve
     assert.equal(contest.registered_voters_source?.county_total,3514);
     assert.match(contest.registered_voters_source?.source_url||'',/1994_01\.pdf#page=47$/);
     if(contest.ballots_cast!=null)assert.equal(contest.ballots_cast,contest.valid_votes+contest.invalid_votes);
-   }else assert.equal(contest.registered_voters,null);
+   }else{
+    // The 1994 Hsinchu yearbook now independently supplies the formerly unknown three statistics.
+    const expected={'竹北市':[43461,33192,30281,2911],'竹东镇':[50643,36694,32726,3968],'新埔镇':[23786,18583,16407,2176],'关西镇':[22285,18263,17924,339],'湖口乡':[35973,30290,29592,698],'新丰乡':[24073,20284,19884,400],'芎林乡':[12109,9968,9764,204],'横山乡':[10997,8687,7904,783],'北埔乡':[7729,6675,6523,152],'宝山乡':[7353,6281,6164,117],'峨眉乡':[5079,3842,3706,136],'尖石乡':[5093,3959,3887,72],'五峰乡':[3222,2745,2692,53]};
+    assert.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>contest[k]),expected[contest.district_name]);
+    for(const f of ['registered_voters','ballots_cast','invalid_votes']){
+     assert.equal(contest[f+'_evidence'].value,contest[f]);
+     assert.equal(contest[f+'_evidence'].source_report,'sources/history-expansion/research/1994-hsinchu-county-township-yearbook/evidence.json');
+    }
+   }
    assert.ok(contest.source_url&&geometry.towns.some(t=>t.county===county&&t.name===contest.district_name),contest.district_name);
   }
  }
@@ -280,7 +288,7 @@ test('The partial 1994 township archive reconciles all 105 contests across eleve
  const extra=shard.partialTownshipReturns.slice(2);
  assert.deepEqual(extra.filter(r=>r.summary_scope==='county').map(r=>r.county),['桃園縣','臺中縣','苗栗縣','彰化縣','臺南縣','澎湖縣']);
  assert.deepEqual(extra.flatMap(r=>(r.profiles||[]).map(p=>p.winner_name).filter(Boolean)),
-  ['邱一郎','李仁生','鍾明祥','蘇青山','陳振恭','蘇金煌','簡錦全','林中禮','許裕欽','曾文敬','曾忠義','葉滿盈','李棟樑','陳添發','黃正義','蔡居男','林進興','陳濱樹','唐鎮林','洪慶章','蔡教義','楊宗華','謝友吉','賴錫卿','許金虎','張榮昌','邱榮昌','蕭景田','鄭阿月','洪參民','洪仁欽','鄭家吉','蘇來看','陳諸讚','許先助','劉重華','廖豐志','張世和','鍾合郎','許瑞貴','林俊梧','張鴻銘','賴忠政','許文欽','林明溱','李柏松','林民政','陳耀崇','謝明謀','莫健明','沈明德','吳欽棋','黃燦昭','蘇晉卿','林勝國','林金城','李合同','楊鎮文','陳啟明']);
+  ['邱一郎','李仁生','鍾明祥','蘇青山','陳振恭','蘇金煌','簡錦全','林中禮','許裕欽','曾文敬','曾忠義','葉滿盈','李棟樑','陳添發','黃正義','蔡居男','林進興','陳濱樹','唐鎮林','洪慶章','蔡教義','楊宗華','謝友吉','賴錫卿','許金虎','張榮昌','邱榮昌','蕭景田','鄭阿月','洪參民','洪仁欽','鄭家吉','蘇來看','陳諸讚','許先助','劉重華','廖豐志','張世和','鍾合郎','許瑞貴','林俊梧','張鴻銘','賴忠政','許文欽','林明溱','李柏松','林民政','陳耀崇','謝明謀','莫健明','沈明德','吳欽棋','黃燦昭','蘇晉卿','林勝國','林金城','李合同','楊鎮文','陳啟明','柯啟川','馮寶成','李清標','簡東明']);
  const luzhu=extra.find(r=>r.county==='桃園縣'&&r.profiles?.some(p=>p.town==='蘆竹鄉'));
  assert.deepEqual(luzhu.profile_totals,[61718,39776,38308,1468]);
  assert.deepEqual(luzhu.profiles.map(p=>[p.candidate_count,p.male_candidates,p.female_candidates,p.winner_name,p.turnout_pct]),[[2,2,0,'曾文敬',64.45]]);

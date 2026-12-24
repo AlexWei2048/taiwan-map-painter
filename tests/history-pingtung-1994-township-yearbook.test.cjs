@@ -359,3 +359,32 @@ test('four sole candidate derived votes only, no invented ballot numbers, nomina
  for(const [town,name,votes] of derived){const w=winners.find(w=>w.town===town);const p=profile.profiles.find(p=>p.town===town);assert.equal(w.name,name);assert.equal(w.votes,votes);assert.equal(p.candidate_count,1);assert.equal(p.valid_votes,votes);assert.equal(p.winner_name,name);assert.equal(w.votes_method,'derivedSingleCandidate');assert.equal(w.ballot_number,null);assert.equal(w.party_recommendation,null);assert.equal(w.votes_source_sha256,proof.sources[1].sha256);assert.ok(proof.derivedSingleCandidates.find(x=>x.town===town).independent_identity_source);}
  assert.equal(asset.contests.filter(c=>c.county_name==='屏东县'&&c.election_id==='1994-township').length,0);assert.equal(proof.relatedStableCandidateTasks.length,4);
 });
+
+
+test('source-mirror and evidence queue retain all incomplete scopes, source-derived indices and known fields',()=>{
+ const archive=get('sources/history-1994-township.json'),queue=get('reports/1994-township-backfill-queue.json');
+ assert.deepEqual(archive.partial_counties,asset.partialTownshipReturns);
+ assert.equal(queue.with_candidate_returns,105);
+ assert.equal(queue.missing_complete_candidate_returns,214);
+ assert.equal(queue.tasks.length,214);
+ const scoped=queue.tasks.filter(t=>t.county==='屏東縣');assert.equal(scoped.length,33);
+ const knownVotes=[];
+ for(const t of scoped){
+  assert.equal(t.status,'missing_complete_candidate_returns');
+  assert.equal(t.required.includes('complete_candidate_roster'),true);
+  const selected=t.partial_archive_indices.map(i=>archive.partial_counties[i]);
+  assert.equal(selected.length,2);
+  const profiles=selected.flatMap(x=>x.profiles||[]).filter(p=>p.town===t.town);
+  const winners=selected.flatMap(x=>x.winners||[]).filter(w=>w.town===t.town);
+  assert.equal(profiles.length,1);assert.equal(winners.length,1);
+  assert.equal(profiles[0].valid_votes+profiles[0].invalid_votes,profiles[0].ballots_cast);
+  assert.ok(['winner_record','profile_record','complete_turnout_profile','candidate_count'].every(k=>t.known.includes(k)));
+  if(t.known.includes('winner_vote_record')){assert.equal(winners[0].votes_method,'derivedSingleCandidate');assert.equal(winners[0].votes,profiles[0].valid_votes);knownVotes.push(t.town);}
+  else assert.equal(winners[0].votes,null);
+ }
+ assert.deepEqual(knownVotes.sort(),derived.map(x=>x[0]).sort());
+ const counts={};for(const t of queue.tasks)for(const f of t.known)counts[f]=(counts[f]||0)+1;
+ assert.deepEqual(queue.evidence_coverage,counts);
+ assert.equal(counts.profile_record,100);assert.equal(counts.complete_turnout_profile,100);assert.equal(counts.candidate_count,101);assert.equal(counts.winner_vote_record,24);
+ assert.equal(queue.pingtung_yearbook_partial_review.complete_candidate_returns_added,0);
+});
