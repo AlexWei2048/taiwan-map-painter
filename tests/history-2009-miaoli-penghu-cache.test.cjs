@@ -1,0 +1,14 @@
+'use strict';
+const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),loader=require('../history-loader.js');
+test('2009 Miaoli and Penghu reference update uses new shard revisions without invalidating unrelated historical sources',async()=>{
+ const read=p=>fs.readFileSync(p,'utf8'),src=read('history-villages.js');
+ for(const name of ['index.html','map-v60.html'])a.ok(read(name).includes('history-loader.js?v=20261224-miaoli-penghu2009-v1'));
+ for(const [p,key] of [['20261224-miaoli2009-zhunan-reference','20261224-miaoli2009-zhunan-v1'],['20261224-penghu2009-magong-huxi-reference','20261224-penghu2009-magong-huxi-v1']]){
+ const proof=JSON.parse(read('reports/research-handoffs/'+p+'/proof.json'));
+ for(const f of Object.values(proof.files))a.ok(src.includes(f.path),f.path);
+ a.ok(src.includes(".includes(entry.file)?'?v="+key+"'"));
+ }
+ const actual=[],pre=[];const doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{actual.push(n.src);n.onload()}}};
+ const files=['history-local.js','history-village-core.js','history-villages.js','history-coverage.js'];loader.domScriptPreloader(doc)(files);for(const f of files)await loader.domScriptLoader(doc)(f);
+ const expected=files.map((f,i)=>f+'?v='+(i===0?'20261224-taoyuan1994-incumbency-v1':'20261224-miaoli-penghu2009-v1'));a.deepEqual(actual,expected);a.deepEqual(pre,expected);
+});

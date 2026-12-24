@@ -1,7 +1,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
-const by='20261224-wanli-zhongpu-notices-v1',v='20261224-taoyuan2009-yangmei-v1',read=p=>fs.readFileSync(p,'utf8');
+const by='20261224-wanli-zhongpu-notices-v1',v='20261224-miaoli-penghu2009-v1',priorShard='20261224-taoyuan2009-yangmei-v1',read=p=>fs.readFileSync(p,'utf8');
 test('New historical map and official announcement data are loaded without stale asset revisions',async()=>{
- for(const f of ['index.html','map-v60.html'])assert.ok(read(f).includes('history-loader.js?v=20261224-taoyuan1994-incumbency-v1'),f);
+ for(const f of ['index.html','map-v60.html'])assert.ok(read(f).includes('history-loader.js?v=20261224-miaoli-penghu2009-v1'),f);
  const loader=read('history-loader.js'),map=read('history-villages.js');
  for(const name of ['history-village-core.js','history-villages.js','history-by-election-core.js','history-by-election-ui.js']){
   const last=[...loader.matchAll(new RegExp("'"+name.replaceAll('.','\\.')+"':'([^']+)'",'g'))].at(-1);assert.equal(last?.[1],name.includes('by-election')?by:v,name);
@@ -10,7 +10,7 @@ test('New historical map and official announcement data are loaded without stale
  for(const office of ['mayor','council'])assert.ok(map.includes('assets/village-elections/2006-'+office+'-regional/64000.json'));
  for(const r of Object.values(JSON.parse(read('reports/research-handoffs/20261224-2005-indigenous-same-day-map/proof.json')).files))assert.ok(map.includes(r.path),r.path);
  for(const r of Object.values(JSON.parse(read('reports/research-handoffs/20261224-taoyuan2009-roster-reference/proof.json')).files))assert.ok(map.includes(r.path),r.path);
- assert.ok(map.includes(".includes(entry.file)?'?v="+v+"'"));
+ assert.ok(map.includes(".includes(entry.file)?'?v="+priorShard+"'"));
  let url;const l=require('../history-loader.js').createHistoryLoader({loadStyle:async()=>{},loadScript:async()=>{},getView:()=>({activate(){}}),getByElectionCore:()=>({completeness(){},activeManifest:x=>x,validate:()=>[]}),fetchByElection:async p=>{url=p;return {ok:true,json:async()=>({contests:[]})}}});
  await l.loadByElectionData();assert.equal(url,'assets/history-by-elections.json?v='+by);
 });

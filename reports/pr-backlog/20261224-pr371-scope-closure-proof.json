@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 371,
+  "fixedHead": "697c259f1f8c40f344d9c41b1fc237f027582eec",
+  "reviewedMain": "2139549ccf6629cba3b4ebfdf8ee53f707531e8e",
+  "originalDelivery": "2020与2024区域民代73区法定名单文字、三选区增六里、会议误列行政区裁定；原PR明确不核验多边形",
+  "verifiedSources": {
+    "2020": {
+      "url": "https://web.cec.gov.tw/api/file/7cd04cb7-f961-48b3-a62d-44241fec9b38.pdf",
+      "sha256": "64ca7a6aeef4887d23385009a45285dbaa7a9f24b8b1b9a6442c07a95a0c888f",
+      "document_number": "1083150480"
+    },
+    "2024": {
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029210/ch02/type3/gov15/num3/Eg.pdf",
+      "sha256": "46ad4300153853bbcd71598368eb051f8ea980e88c9b743a658fd2eeb5c7aa9e",
+      "document_number": "1123150437",
+      "originalDownloadStatus": "HTTP403 (not re-fetched)",
+      "officialAlternative": {
+        "url": "https://web.cec.gov.tw/api/file/fcd27893-3766-411f-8b48-faef3bb992c9.pdf",
+        "sha256": "af3b46184859c757554eb5f43be683e86d4eaa737615d3f98187f642c618d50c",
+        "number": "1123150437",
+        "all73OriginalScopedTextsExactlyEqual": true
+      },
+      "signed": {
+        "url": "https://www.cec.gov.tw/api/file/0c524d8f-0213-4e94-9aa7-c2a177e1e58a.pdf",
+        "sha256": "e1d11ee687d1f9ff0ecab3ce7bc5d2cf6482d986b185239ad0b23a91d3e3f825",
+        "note": "下载成功，未逐页OCR，不声称全文复验"
+      }
+    },
+    "minutes": {
+      "url": "https://web.cec.gov.tw/api/file/b51d3143-5b58-42cf-a6dd-9d1ca621738f.pdf",
+      "sha256": "a8f2709fabab7c9589f07d4ccc3a4281794bd16e42048b6d1aef30b64add4fae",
+      "document_number": null
+    },
+    "city": {
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=5qGD5ZyS5biC5pS%2F5bqc5YWs5ZGKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTYyL1JlbEZpbGUvMTU1OTcvMTAzMjc3OS%2FmoYPlnJLluILmlL%2FlupzlhazlkYoucGRm",
+      "sha256": "1d4fb8f4fdb4e172169f5590769f1fdd15e6dcc0411fca2ba4cd876c00c91314",
+      "document_number": "11002022371"
+    }
+  },
+  "formal": {
+    "years": [
+      2020,
+      2024
+    ],
+    "contestIdsAndSingleSeatsMatch": 146,
+    "scopeLabelsExact": 146,
+    "changes": 3,
+    "unchanged": 70,
+    "netNewVotes": 0,
+    "netNewStatistics": 0,
+    "netNewGeometry": 0
+  },
+  "archivedDependencies": [
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/2020-2024-legislative-legal-crosswalk/evidence.json",
+      "blob": "4ceaef1ff1d36ba61ecc51f819d44f811d2a9730"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/2020-2024-legislative-legal-crosswalk/verify.py",
+      "blob": "1a5082dcae87e5f970732c97f674fd4b25134b10"
+    },
+    {
+      "kind": "audit",
+      "path": "reports/research-handoffs/20261207-legislative2020-2024-legal-crosswalk.md",
+      "blob": "87559b2a2ecc8e3ecf72fd190e565e56620075d4"
+    },
+    {
+      "kind": "audit",
+      "path": "reports/research-handoffs/20261224-pr371-statutory-scope-replay/review.json",
+      "blob": "ca2d0a9ccd47a16ddc74b0ddd77e27410992e52b"
+    },
+    {
+      "kind": "audit",
+      "path": "reports/research-handoffs/20261224-pr371-statutory-scope-replay/verify.py",
+      "blob": "75703d9998ac20e82d6f4712480f900a7ef54a0a"
+    }
+  ],
+  "release": {
+    "releasePR": 1351,
+    "releaseHead": "63d6a2b81323485fadf86aed669854b8e33b351f",
+    "mergeSha": "2139549ccf6629cba3b4ebfdf8ee53f707531e8e",
+    "regressionRun": 51593951922,
+    "visualRun": 51593951947,
+    "pagesRun": 51597718028,
+    "verifyLiveRun": 51597719787
+  },
+  "onlineVerification": {
+    "publicFilesMatched": 76,
+    "candidateUIConfirmed": 12,
+    "legislativePublicFiles": [
+      {
+        "path": "history-legislative.js",
+        "sha256": "b565150c78a3810c4e6663b5fbbdb27f01436d2b0d976bdd6a3fa2a82458c6fb",
+        "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e",
+        "matched": true
+      },
+      {
+        "path": "assets/map-legislative.json",
+        "sha256": "b77815d7d1d12dfd8406e2e42cc7ce539236dae0711b4cc4cc36dcb55a4fb7f1",
+        "blob": "00f759ee25dcead050b2890ca67f2cbf3f4f3100",
+        "matched": true
+      },
+      {
+        "path": "assets/history-legislative-2020.json",
+        "sha256": "e0d3b0e99314517a7945128e875c663e0caefd63252ce3203e21e02101313428",
+        "blob": "0f737266ee80bf05a5d072120c71cb12811aa2f6",
+        "matched": true
+      },
+      {
+        "path": "assets/history-legislative-2024.json",
+        "sha256": "71c20c6e6adb63fb4ecbaa237991f246c605433c75ab3b8dc086263412579523",
+        "blob": "8738b5206752b19e2b2be201b06d9584c8560afa",
+        "matched": true
+      }
+    ]
+  },
+  "remainingGeometryTaskIds": [
+    "04458e92a7aa6fc0cb78c343",
+    "05f281e6581f50f2689a3f5c",
+    "21124e523340caad4e894e2f",
+    "488b971537533847b58511ad",
+    "4bd07b5dca1148225699bf6e",
+    "4dc3cd1c0fde2454347f1f88",
+    "4faadeacff30f76b9db11789",
+    "52df5c77a06c22b2f16d463a",
+    "857b160f7abdce965077abb6",
+    "897a6f42a4777abbee1083f1",
+    "9f7a4963c088310ea5187ee3",
+    "9f80667026a443fdf5592476",
+    "a3cfab8a4c5d6ae2538cc703",
+    "a9f6ce8fa118c0417d7f796c",
+    "b71a38a0fc2537ffcdec9f56",
+    "bc2d394bc990f790bfba8123",
+    "bcc18ae59d85dd5f2400f546",
+    "c912413ae26dadd09f6df952",
+    "cfa1d7b9541a5574d603720c",
+    "df8ea96801aa350aa6900661",
+    "f4e37e76edd02bc3241c4299",
+    "fbff090d6ec7d46753f7dcf6"
+  ],
+  "remainingGeometryTasksVerifiedPresent": 22,
+  "exclusion": "保留22县市边界任务、六个新里具体多边形及历史准确边界待核；不推票、不借图、不可视作地图已验收。",
+  "closureApproved": true,
+  "freezeApproved": true
+}
