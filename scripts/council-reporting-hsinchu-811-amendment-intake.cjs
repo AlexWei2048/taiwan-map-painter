@@ -152,9 +152,9 @@ function noticeExtension(read,s,parent){
  return {checks,issues:[]};
 }
 
-function audit(read,s,parent){return s.acceptance?.noticeExtensionUnits?noticeExtension(read,s,parent):s.acceptance?.directExtensionUnits?directExtension(read,s,parent):auditPrior(read,s,parent);}
+function auditExisting(read,s,parent){return s.acceptance?.noticeExtensionUnits?noticeExtension(read,s,parent):s.acceptance?.directExtensionUnits?directExtension(read,s,parent):auditPrior(read,s,parent);}
 
-function activeArchive(read,s,p){
+function activeArchiveExisting(read,s,p){
  A.equal(p,expanded(s.ballot));
  const a=read(p),expected=new Set(read(xinpuPath).rows.filter(x=>x.ballot===s.ballot).map(x=>x.archiveKey));if(s.acceptance?.directExtensionUnits){for(const z of read(directPath).groups.filter(x=>x.ballot===s.ballot))for(const k of z.archiveExactKeys)expected.add(k);}if(s.acceptance?.noticeExtensionUnits){for(const z of read(noticePath).rows[s.ballot])expected.add(z.reportingKey);}let linked=0;
  for(const row of a.units){
@@ -165,5 +165,8 @@ function activeArchive(read,s,p){
  }
  A.equal(linked,2+(s.acceptance?.directExtensionUnits??0)+(s.acceptance?.noticeExtensionUnits??0));A.equal(linked,expected.size);return {linked,archiveOnly:a.units.length-linked};
 }
+const whole=require('./council-reporting-hcyl-whole-groups.cjs');
+function audit(read,s,parent){const {base,groups}=whole.check(read,s,parent);const old=auditExisting(read,base,parent);return {checks:old.checks+groups.reduce((n,u)=>n+u.votes.length+4,0),issues:old.issues};}
+function activeArchive(read,s,p){const {base,groups}=whole.check(read,s);const old=activeArchiveExisting(read,base,p);return {linked:old.linked+groups.length,archiveOnly:old.archiveOnly-groups.length};}
 module.exports={audit,activeArchive};
 

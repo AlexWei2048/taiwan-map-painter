@@ -370,7 +370,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  }
  const hc811=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^hc811_(plains|mountain)_verified_partial_villages$/.test(s.coverageScope||''));
  if(hc811){
-  const scope=note('新竹县少数民族议员：平地仅收录167个单村；山地仅收录176个单村，不是全乡或全选区合计。着色采用2026-11-26参考图资，非投票日法定边界；合报不拆。');
+  const scope=note('新竹县少数民族议员：平地167个单村及3个合报；山地176个单村及2个合报，不是全乡或全选区合计。着色采用2026-11-26参考图资，非投票日法定边界；合报整组着色、不拆票。');
   scope.id='villageHsinchu811Scope';host.append(scope);
  }
  const hsinchuMountainScope=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='hc777_ten_disjoint_source_villages');
@@ -414,12 +414,12 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  for(const county of new Set(additionalPrintedZeros.map(s=>s.countyCode))){const scope=note((county==='10018'?'新竹市（平地8里、山地6里）':'南投县（平地9村里、山地2村里）')+'少数民族议员新收录原印真实零票单村：选举人数和四项统计均为原印0，非缺失或候选人领先；2026-11-26参考图资不代表投票日法定边界，跨村合报不拆分。');scope.id='villagePrintedZero-'+county;host.append(scope);}
  const yunlin873=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='yl873_'+s.ballot+'_verified_partial_villages');
  if(yunlin873){
-  const scope=note('云林县少数民族议员：仅显示已核实的平地162个和山地139个村里统计单元，不代表全县或选区总票。地图采用2026-11-26参考图资（非投票日法定边界）；合报与待核范围不拆分、不着色。');
+  const scope=note('云林县少数民族议员：仅显示已核实的平地162个单村及1个合报、山地139个单村及1个合报，不代表全县或选区总票。地图采用2026-11-26参考图资（非投票日法定边界）；已核实合报整组着色、不拆票，其余待核范围不着色。');
   scope.id='villageYunlin873Scope';host.append(scope);
  }
  const yilan807=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='yl807_'+s.ballot+'_verified_partial_villages');
  if(yilan807){
-  const scope=note('宜兰县少数民族议员：仅显示已核实的平地 152 个、山地 124 个单村统计单元，并非县或选区总票。地图用 2026-11-26 参考图资，不是投票日法定边界；合报及待核范围不分摊。');
+  const scope=note('宜兰县少数民族议员：仅显示已核实的平地152个单村及4个合报、山地124个单村及10个合报，并非县或选区总票。地图用 2026-11-26 参考图资，不是投票日法定边界；已核实合报整组着色、不拆票；其余待核范围不分摊。');
   scope.id='villageYilan807Scope';host.append(scope);
  }
  const scopeNotice=coverageNotice(d,true);if(d.ballot!=='all'&&scopeNotice){const status=note(scopeNotice);status.id='villagePartialCoverage';host.append(status)}
