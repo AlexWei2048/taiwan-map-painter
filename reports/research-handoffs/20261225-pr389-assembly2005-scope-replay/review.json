@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "pr": 389,
+  "originalHead": "d2e480b2eb5d5662a0889c3e6e1a8928e1c368bf",
+  "reviewedAtMain": "4e2a18e884a795454a848053d08074710bbd757a",
+  "closureApproved": false,
+  "freezeApproved": false,
+  "disposition": "source_archive_and_existing_formal_scope_replay_pending_release",
+  "originalArchive": {
+    "path": "reports/research-handoffs/20261207-national-assembly-2005-quota-returns.json",
+    "blob": "4a7fb7deddbdb9faae3af3d0b37b27bbb7ba9278"
+  },
+  "verification": {
+    "sourceTextReplay": "PASS",
+    "visualReview": "not performed; PDFs are text tables; explicitly retain original limitation",
+    "publicDependencies": [
+      {
+        "path": "assets/history-national-assembly-2005.json",
+        "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045",
+        "sha256": "6b7ee49cb17d39e991d466f3e98f6b339ea2ae8b261f75a476bf38299076475b"
+      },
+      {
+        "path": "history-national-assembly.js",
+        "blob": "d24c10864992af8ce380be981ee98428820251c5",
+        "sha256": "74a816773179a793797176d50986f23f80c78ede96912b7242da668e5c589f5f"
+      },
+      {
+        "path": "history-coverage.js",
+        "blob": "5fb843a5714887758d4f8c76a0bd465e2c9e211f",
+        "sha256": "a3bf810fe80b63d8a3ee5b1aa7fcffbb4764afdeb85eb3a64ecc5828c1ddd075"
+      }
+    ],
+    "note": "Current public three hashes checked, fixed main asset read via connector and original source arithmetic independently replayed. Raw asset curl transient timeout; actual fixed blob matches previous independently verified exact bytes. Repeat full script after formal deployment."
+  },
+  "sources": [
+    [
+      "https://www.president.gov.tw/Page/294/36434",
+      45380,
+      "11cbc9ac1a714e6a85cad63863ba79115140c77ca5779b0542f9da0df8e6d8b2",
+      "original article 25"
+    ],
+    [
+      "https://web.cec.gov.tw/api/file/b663c32f-7fa5-40aa-9f48-1e76e5a012b4.pdf",
+      90437,
+      "c3200fded6fd7097ed462df304651640263c4722beb831828a85355cbf148f84",
+      "official 12 list vote totals"
+    ],
+    [
+      "https://web.cec.gov.tw/api/file/f7ec3c08-5df4-43bd-a806-5113d003f9e2.pdf",
+      140510,
+      "751315ddc411f73ef098265a3a13d9d4e2fdf1cafd39184c42db20d1e9e69178",
+      "official meeting 12 list votes; printed turnout 20.54%"
+    ],
+    [
+      "https://web.cec.gov.tw/api/file/71c2e6e6-9b52-495b-aa11-4d8347718f81.pdf",
+      93762,
+      "a95baa562927c9cbddcae6479ff9b10e34486d4ee3231b1c27dd4298b6614349",
+      "three printed reference pages, 18 towns"
+    ],
+    [
+      "https://www.matsu-news.gov.tw/news/article/38577",
+      40543,
+      "8d6442941cdb48ab3380ea1ed57ad031328389622f5110a1cfb0df24d1f519ce",
+      "next-day local newspaper, not signed county register"
+    ]
+  ],
+  "scope": {
+    "countyListVotes": 48,
+    "chiayiTownListVotes": 216,
+    "chiayiTownCoreStatistics": 72,
+    "chiayiTownInternalIssuedNotCast": 18,
+    "legalQuotaValues": 24,
+    "womenMinimum": 70,
+    "minorityMinimum": 7,
+    "existingFormalOnly": true,
+    "formalNewRows": 0
+  },
+  "remaining": [
+    "All 55 current 2005 National Assembly core queue records (including independent roster and geography) retained; no legal boundary claim or change to audit.",
+    "Original additional source leads for 2024 Taichung by-election and 2011 Jiji by-election are not formal outcomes; not certified as solved.",
+    "Source types and printed reference status preserved. 18 internal issued-not-cast entries sum to 3, not visitor-facing statistics. No further candidate or map claims.",
+    "Original archive and this proof require formal release and current live revalidation before narrow closure approval."
+  ],
+  "queue": {
+    "path": "reports/backfill-task-library.json",
+    "sha256": "b87e8776e2ed57639eed9a7fd0202aee89d2f0a5d3a271c28b74207a8252ae91",
+    "pending2005Records": 55
+  }
+}

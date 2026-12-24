@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "718bcd4f53ce46eda1fca5a8e21776813075a08f",
+  "revision": "f3741c90fb2627c996ec234396086b67bc3cea11",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -1310,31 +1310,24 @@
       ],
       "otherGaps": [
         {
-          "key": "registered_voters",
-          "label": "选举人数",
-          "group": "statistics",
-          "complete": 82,
-          "total": 105
-        },
-        {
           "key": "ballots_cast",
           "label": "投票人数",
           "group": "statistics",
-          "complete": 76,
+          "complete": 103,
           "total": 105
         },
         {
           "key": "invalid_votes",
           "label": "无效票",
           "group": "statistics",
-          "complete": 76,
+          "complete": 103,
           "total": 105
         },
         {
           "key": "profile",
           "label": "完整投票概况",
           "group": "statistics",
-          "complete": 76,
+          "complete": 103,
           "total": 105
         },
         {

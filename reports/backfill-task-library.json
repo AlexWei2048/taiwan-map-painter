@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "revision": "718bcd4f53ce46eda1fca5a8e21776813075a08f",
+  "revision": "f3741c90fb2627c996ec234396086b67bc3cea11",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5550,
+  "taskCount": 5473,
   "byPriority": {
     "P0": 486,
-    "P1": 390,
+    "P1": 313,
     "P2": 193,
     "P3": 3716,
     "P4": 765
@@ -19,7 +19,7 @@
     "1990": 250,
     "1991": 259,
     "1992": 115,
-    "1994": 1746,
+    "1994": 1669,
     "1995": 78,
     "1996": 170,
     "1998": 279,
@@ -45,7 +45,7 @@
     "council": 1743,
     "legislative": 1128,
     "provincial-council": 298,
-    "township": 906,
+    "township": 829,
     "national-assembly": 458,
     "mayor": 688,
     "governor": 89,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 51,
-    "missing": 1122,
+    "missing": 1045,
     "unverified": 4137,
     "partial": 240
   },
@@ -11771,28 +11771,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "00df9be4d96fe766810c7d10",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "宝山乡",
-      "recordId": "1994-township:新竹县:regional:宝山乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "015093fca580c283bccb7b98",
       "year": 1994,
       "office": "township",
@@ -11935,28 +11913,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "046a9ae5c0f6f942236d2336",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "五峰乡",
-      "recordId": "1994-township:新竹县:regional:五峰乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "056fb3c303cfc1690539f287",
       "year": 1994,
       "office": "township",
@@ -11979,28 +11935,6 @@
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "0590d0701831c7548c7eea82",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "望安乡",
-      "recordId": "1994-township:澎湖县:regional:望安乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "06ba128177a49cf9525d99f9",
@@ -12051,28 +11985,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "0863e82e364fffd81488923e",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "宜兰市",
-      "recordId": "1994-township:宜兰县:regional:宜兰市",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "08d953a17bde6b4586e15805",
       "year": 1994,
       "office": "township",
@@ -12110,28 +12022,6 @@
         "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
         "acceptance": "完整候选人票表任务继续开放。"
       },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "0a0fa7e765aaf8d2122715a6",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "竹东镇",
-      "recordId": "1994-township:新竹县:regional:竹东镇",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -12266,28 +12156,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "0ea4bfb367cedddb2c9967f5",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "湖口乡",
-      "recordId": "1994-township:新竹县:regional:湖口乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -12631,28 +12499,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "16dcc0287639e6baa4de1a43",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "马公市",
-      "recordId": "1994-township:澎湖县:regional:马公市",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "188228402f198cd19130fd0d",
       "year": 1994,
       "office": "township",
@@ -12802,28 +12648,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "1a19e371ce20c18d1ede6df2",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "关西镇",
-      "recordId": "1994-township:新竹县:regional:关西镇",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -13211,28 +13035,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "21d0c0a263e1f31a8998524c",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "七美乡",
-      "recordId": "1994-township:澎湖县:regional:七美乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "21fcf62f266a66323e7dbebd",
       "year": 1994,
       "office": "township",
@@ -13316,50 +13118,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "252302446a2c1d0a907fe072",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "峨眉乡",
-      "recordId": "1994-township:新竹县:regional:峨眉乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "25d510be9c19a4fffbdd9acc",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "尖石乡",
-      "recordId": "1994-township:新竹县:regional:尖石乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -13784,28 +13542,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "2ddd7e4adee75bdddcad3558",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "宜兰市",
-      "recordId": "1994-township:宜兰县:regional:宜兰市",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "2f0688761da2a6244d6f3b6f",
       "year": 1994,
       "office": "township",
@@ -13849,28 +13585,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "3199c7208b3ba129f059798f",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "湖口乡",
-      "recordId": "1994-township:新竹县:regional:湖口乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -14049,28 +13763,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "34aed04940c67b6500f85f10",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "竹北市",
-      "recordId": "1994-township:新竹县:regional:竹北市",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "35092a21e1f1c41e4f4ae460",
       "year": 1994,
       "office": "township",
@@ -14114,28 +13806,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "366164b13a503579a73606e5",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "关西镇",
-      "recordId": "1994-township:新竹县:regional:关西镇",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -14355,50 +14025,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "3f70ce88654fadda78e116e2",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "湖口乡",
-      "recordId": "1994-township:新竹县:regional:湖口乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "3feac0a0215e2b082acd3459",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "员山乡",
-      "recordId": "1994-township:宜兰县:regional:员山乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "3ffc471d0a056fd025857a0a",
       "year": 1994,
       "office": "township",
@@ -14421,28 +14047,6 @@
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "4133d13e8d18cb5b9eb9b477",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "冬山乡",
-      "recordId": "1994-township:宜兰县:regional:冬山乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "432be1ac769b19d045d5e4f5",
@@ -14576,50 +14180,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record、profile_record、complete_turnout_profile、candidate_count；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "44df13f34d852eb01c531b6d",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "芎林乡",
-      "recordId": "1994-township:新竹县:regional:芎林乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "4947af261bf613e43365ff7e",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "壮围乡",
-      "recordId": "1994-township:宜兰县:regional:壮围乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -14841,50 +14401,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "4f6d271ca48901085a7525a9",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "苏澳镇",
-      "recordId": "1994-township:宜兰县:regional:苏澳镇",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "5082f3af6df776350e5778cd",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "头城镇",
-      "recordId": "1994-township:宜兰县:regional:头城镇",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "5086f5806b53c481445a7188",
       "year": 1994,
       "office": "township",
@@ -14904,28 +14420,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record、profile_record、complete_turnout_profile、candidate_count；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "533b62f443690d495b748f57",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "壮围乡",
-      "recordId": "1994-township:宜兰县:regional:壮围乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -15051,28 +14545,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "56d01570b562a10d6cac344f",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "三星乡",
-      "recordId": "1994-township:宜兰县:regional:三星乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "57083db78c779043cbd810a9",
       "year": 1994,
       "office": "township",
@@ -15097,50 +14569,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "571b92145be3f7b957cd3dc9",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "横山乡",
-      "recordId": "1994-township:新竹县:regional:横山乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "576bc79904f61181bc1dd26a",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "西屿乡",
-      "recordId": "1994-township:澎湖县:regional:西屿乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "578375f62001c4d20f88325d",
       "year": 1994,
       "office": "township",
@@ -15160,28 +14588,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "5988f947fc161a1c36ad4976",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "竹东镇",
-      "recordId": "1994-township:新竹县:regional:竹东镇",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -15233,28 +14639,6 @@
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "5d3122dbc5337e85061472f9",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "新埔镇",
-      "recordId": "1994-township:新竹县:regional:新埔镇",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "5d7553d12fb2e3e9700d76d0",
@@ -15365,28 +14749,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "5f7b38b339cc374b7f54c8bd",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "尖石乡",
-      "recordId": "1994-township:新竹县:regional:尖石乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "5fcdc2666a3ab05dc4a53d00",
       "year": 1994,
       "office": "township",
@@ -15471,28 +14833,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "60d3a1e273cecc217227e53e",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "西屿乡",
-      "recordId": "1994-township:澎湖县:regional:西屿乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "610122da8a024d9e761a9bfa",
       "year": 1994,
       "office": "township",
@@ -15565,50 +14905,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "637b1b03d4197b45bfa578fe",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "苏澳镇",
-      "recordId": "1994-township:宜兰县:regional:苏澳镇",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "63bb3dcc4b4f827c9a2aaf84",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "员山乡",
-      "recordId": "1994-township:宜兰县:regional:员山乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "63d8604b373a83c3c5e8ff3b",
       "year": 1994,
       "office": "township",
@@ -15631,28 +14927,6 @@
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "63f8faf52b27a0481cb3010c",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "新丰乡",
-      "recordId": "1994-township:新竹县:regional:新丰乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "64a92d3b4c1bc66613dfc6d8",
@@ -15735,50 +15009,6 @@
       "recordId": "1994-township:云林县:regional:林内乡:1",
       "name": "郑文煌",
       "field": "party",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "66d588a895e6e2faf355a907",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "北埔乡",
-      "recordId": "1994-township:新竹县:regional:北埔乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "6713072ec6ac933f78146b48",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "新埔镇",
-      "recordId": "1994-township:新竹县:regional:新埔镇",
-      "name": "",
-      "field": "invalid_votes",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -15978,28 +15208,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "6cdf61d3bc9ba9ab944dde33",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "横山乡",
-      "recordId": "1994-township:新竹县:regional:横山乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -16285,28 +15493,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "77751d448d3f828ea7d1ea50",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "竹东镇",
-      "recordId": "1994-township:新竹县:regional:竹东镇",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "78ed367a3417aca94fe98222",
       "year": 1994,
       "office": "township",
@@ -16557,28 +15743,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "7fb936e154fa5d26c4bc98f7",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "竹北市",
-      "recordId": "1994-township:新竹县:regional:竹北市",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "800c7e4a3e887d6d102e2c9a",
       "year": 1994,
       "office": "township",
@@ -16598,28 +15762,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record、other_candidate_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "80aec9d43accd7d848d93b0b",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "冬山乡",
-      "recordId": "1994-township:宜兰县:regional:冬山乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -16692,28 +15834,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "8589c6ce65f80099fb2cfc36",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "五结乡",
-      "recordId": "1994-township:宜兰县:regional:五结乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -16825,28 +15945,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "88ed468f051abd182634c646",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "尖石乡",
-      "recordId": "1994-township:新竹县:regional:尖石乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "891624417ea6791198ee75c4",
       "year": 1994,
       "office": "township",
@@ -16857,50 +15955,6 @@
       "recordId": "1994-township:澎湖县:regional:七美乡:1",
       "name": "许福存",
       "field": "party",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "8939dedc6476dd5795267ce7",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "南澳乡",
-      "recordId": "1994-township:宜兰县:regional:南澳乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "8993edc0de30eae663d90fd9",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "芎林乡",
-      "recordId": "1994-township:新竹县:regional:芎林乡",
-      "name": "",
-      "field": "registered_voters",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -17169,50 +16223,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "93efffb2990b6d3f0bcfe759",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "北埔乡",
-      "recordId": "1994-township:新竹县:regional:北埔乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "94011b38cad9e76dcb039a82",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "五结乡",
-      "recordId": "1994-township:宜兰县:regional:五结乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "9421bd75ce8b698f576145da",
       "year": 1994,
       "office": "township",
@@ -17437,28 +16447,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "97fc8cf0b43dc51512cdb440",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "峨眉乡",
-      "recordId": "1994-township:新竹县:regional:峨眉乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "982b33ece843e36e60a0854c",
       "year": 1994,
       "office": "township",
@@ -17526,50 +16514,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record、profile_record、complete_turnout_profile、candidate_count；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "99ed61596c052f39173de9ec",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "竹北市",
-      "recordId": "1994-township:新竹县:regional:竹北市",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "9b89af05dd60adccb487c219",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "马公市",
-      "recordId": "1994-township:澎湖县:regional:马公市",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -17719,28 +16663,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "9d86b2f1ee35407266e7f9fb",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "五结乡",
-      "recordId": "1994-township:宜兰县:regional:五结乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "9ee0f4f265dfe32554e8690f",
       "year": 1994,
       "office": "township",
@@ -17844,28 +16766,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "a0bb79558e835eae64fb91a7",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "壮围乡",
-      "recordId": "1994-township:宜兰县:regional:壮围乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -17986,28 +16886,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "a370d4f2338c4729fd29e0d1",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "员山乡",
-      "recordId": "1994-township:宜兰县:regional:员山乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -18145,50 +17023,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "a8fd581b688f4d1134d64280",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "横山乡",
-      "recordId": "1994-township:新竹县:regional:横山乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "a94c93ff70562d5521b9b1fc",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "苏澳镇",
-      "recordId": "1994-township:宜兰县:regional:苏澳镇",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "a9cf5ec5089bf640c3d7c5ae",
       "year": 1994,
       "office": "township",
@@ -18278,50 +17112,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ab6f49d5aaf00e1b4f461dc6",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "宝山乡",
-      "recordId": "1994-township:新竹县:regional:宝山乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ac0f232b60b286b6fcf62992",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "大同乡",
-      "recordId": "1994-township:宜兰县:regional:大同乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -18555,28 +17345,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "b49392646e8e3ab9f7bb1845",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "关西镇",
-      "recordId": "1994-township:新竹县:regional:关西镇",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "b531f8c4e12e82aa2291a4fe",
       "year": 1994,
       "office": "township",
@@ -18668,28 +17436,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ba5ea448629dc1a2c374fbc2",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "大同乡",
-      "recordId": "1994-township:宜兰县:regional:大同乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -19019,28 +17765,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "c3ed78280f92c54f33c11182",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "大同乡",
-      "recordId": "1994-township:宜兰县:regional:大同乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "c4a4e1233e98fe567ff93cec",
       "year": 1994,
       "office": "township",
@@ -19084,28 +17808,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "c4f60f46bfe67f1b1b9b3548",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "头城镇",
-      "recordId": "1994-township:宜兰县:regional:头城镇",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -19459,28 +18161,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "cea7fc42a7a4f7b1b3dd8d85",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "五峰乡",
-      "recordId": "1994-township:新竹县:regional:五峰乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "cf22abc87c4657bb2821b4ae",
       "year": 1994,
       "office": "township",
@@ -19635,28 +18315,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "d51f52ce8b0f112c52b21b02",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "七美乡",
-      "recordId": "1994-township:澎湖县:regional:七美乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "d54f0397655724905befd1bb",
       "year": 1994,
       "office": "township",
@@ -19689,28 +18347,6 @@
       "county": "连江县",
       "district": "莒光乡",
       "recordId": "1994-township:连江县:regional:莒光乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "d6575552dde84e3d55019428",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "冬山乡",
-      "recordId": "1994-township:宜兰县:regional:冬山乡",
       "name": "",
       "field": "invalid_votes",
       "auditStatus": "missing",
@@ -19797,28 +18433,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "d80af0677a1cab1b5b0d8116",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "新丰乡",
-      "recordId": "1994-township:新竹县:regional:新丰乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "d98a5ceb12021631e8bdada8",
       "year": 1994,
       "office": "township",
@@ -19886,28 +18500,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record、profile_record、other_candidate_record、complete_candidate_roster、complete_turnout_profile、candidate_count；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "dafedf908cbeaf5f5978af23",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "宝山乡",
-      "recordId": "1994-township:新竹县:regional:宝山乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -19999,28 +18591,6 @@
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "dd366886dad04c53ec47eb70",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "望安乡",
-      "recordId": "1994-township:澎湖县:regional:望安乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "dd879dbb43e5b0651138727e",
@@ -20359,28 +18929,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "e82f7d4c87460b3831843065",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "头城镇",
-      "recordId": "1994-township:宜兰县:regional:头城镇",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "e8925aea316ab20eef8371e0",
       "year": 1994,
       "office": "township",
@@ -20525,28 +19073,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "eb294eb912c1e283fc1f575c",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "北埔乡",
-      "recordId": "1994-township:新竹县:regional:北埔乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "ec630163a8cd362d3e208964",
       "year": 1994,
       "office": "township",
@@ -20566,94 +19092,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "eda8d14f62fd1864cf4a4cb8",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "新埔镇",
-      "recordId": "1994-township:新竹县:regional:新埔镇",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ee77043ed68d460afe92afb2",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "南澳乡",
-      "recordId": "1994-township:宜兰县:regional:南澳乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "eeb38652b2d6a17670fa6e4b",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "芎林乡",
-      "recordId": "1994-township:新竹县:regional:芎林乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ef07c436563a4688557e716a",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "三星乡",
-      "recordId": "1994-township:宜兰县:regional:三星乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -20851,50 +19289,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "f444f6e64d0fa1e7f0369986",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "五峰乡",
-      "recordId": "1994-township:新竹县:regional:五峰乡",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "f4928f7f630717b6515b53b9",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "宜兰市",
-      "recordId": "1994-township:宜兰县:regional:宜兰市",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "f4cea348bee016f4e39cf729",
       "year": 1994,
       "office": "township",
@@ -20914,28 +19308,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "f5d7ec4aa6fdb3b1945755df",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "峨眉乡",
-      "recordId": "1994-township:新竹县:regional:峨眉乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -21037,28 +19409,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "f7a04fe961598388a85db1a6",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "新丰乡",
-      "recordId": "1994-township:新竹县:regional:新丰乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "f7bec84b80df8eeefbeb88bc",
       "year": 1994,
       "office": "township",
@@ -21107,28 +19457,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "f828667a39aa1680cc2c9f75",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "三星乡",
-      "recordId": "1994-township:宜兰县:regional:三星乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "f8d5a5a826d83f3c31260e62",
       "year": 1994,
       "office": "township",
@@ -21163,28 +19491,6 @@
       "recordId": "1994-township:澎湖县:regional:白沙乡:1",
       "name": "宋国进",
       "field": "party",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "f96c30746ea244288dc10868",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "宜兰县",
-      "district": "南澳乡",
-      "recordId": "1994-township:宜兰县:regional:南澳乡",
-      "name": "",
-      "field": "invalid_votes",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
