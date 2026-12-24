@@ -5,7 +5,7 @@ const marker=f=>({schemaVersion:1,proofSHA256:'a6ac4d85739c3fdfc64a54f4da31f7a99
 test('Yangmei five ballot scopes preserve 270 previous references and add 29 independently proven alias matches each',()=>{
  let n=0,positive=0,votes=0,stats=0;
  for(const f of Object.values(proof.files)){
-  const original=require('../'+f.path),s={...original,taoyuan2009YangmeiReference:marker(f)},p=V.shardGeometrySelection(g,s);
+  const original=require('../'+f.path),s={...original,taoyuan2009YangmeiReference:marker(f)};delete s.taoyuan2009RuralReference;const p=V.shardGeometrySelection(g,s);
   a.equal(p.files.length,3);a.equal(p.exactElectionDayBoundary,false);
   const features=p.files.flatMap(x=>require('../'+x)),m=V.shardReferenceMatches(s,features);
   a.equal(m.size,299);a.deepEqual(R.reconcile(s).issues,[]);

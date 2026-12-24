@@ -1,0 +1,5 @@
+# 2009 桃園縣六鄉原始投票村里歷史參考圖層候選
+
+128 villages × five ballots (640 links), 621 positive/19 original zero, 2346 existing vote cells and 2560 existing statistic fields unchanged. Six scopes 蘆竹鄉26、大園鄉17、龜山鄉30、新屋鄉22、觀音鄉23、復興鄉10. All 30 official CEC parent profiles reconcile exactly. Eight official RIS roster snapshots unchanged. 大園菓林村 (10003060011) and 新屋糠榔村 (10003110020) held for undecodable rare-character roster bytes; 龍潭鄉 held after 31→30 roster change. 2014 蘆竹 and 觀音 changes postdate the 2011 map; 大華村 2014 merger is documented and not applied to this 2009 historical scope. Official crosswalk PDF and exact original 2011 atlas topology archived. 299 previously admitted geometries reproduce exactly; 128 new valid polygon paths, 478 candidate bounding-box pairs, no material overlap. Historical references only; not election-day legal boundaries.
+
+Replay with /usr/bin/python3 (GDAL + pdftotext installed): `python3 reports/research-handoffs/20261224-taoyuan2009-rural-reference/build.py --verify` from repository root. Inputs are fixed in proof.json.
