@@ -518,7 +518,7 @@ function checkedMiaoli2009ZhunanReference(s){
   const q=read(dir+'proof.json',f=>{const b=fs.readFileSync(f);if(hash(b)!==proofSHA)throw Error('Zhunan proof digest');return JSON.parse(b)});
   const p=q.files[s.office+'-'+s.ballot],m=s.miaoli2009ZhunanReference;
   if(!p||s.year!==2009||s.electionDate!=='2009-12-05'||s.nature!=='regular'||s.countyCode!=='10005'||s.county!=='苗栗县'||!eq(m,{schemaVersion:1,proofSHA256:proofSHA,date:'2011-01-01',exactElectionDayBoundary:false,mapRows:p.mapRows})||q.exactElectionDayBoundary!==false||q.summary.strictCandidates!==105||q.summary.physicalVillages!==21)return false;
-  const raw={...s};delete raw.miaoli2009ZhunanReference;if(Object.hasOwn(raw,'file')){if(raw.file!==p.path)return false;delete raw.file}
+  const raw={...s};delete raw.miaoli2009ZhunanReference;delete raw.miaoli2009ToufenReference;if(Object.hasOwn(raw,'file')){if(raw.file!==p.path)return false;delete raw.file}
   const bytes=Buffer.from(JSON.stringify(raw)+'\n');if(crypto.createHash('sha1').update(Buffer.concat([Buffer.from('blob '+bytes.length+'\0'),bytes])).digest('hex')!==p.baseBlob)return false;
   if(read(q.officialRosterArchive,f=>hash(fs.readFileSync(f)))!==q.officialRosterArchiveSHA256)return false;
   const readHash=(path,digest)=>read(path,f=>{const b=fs.readFileSync(f);if(hash(b)!==digest)throw Error('Zhunan source digest');return JSON.parse(b)});
@@ -564,7 +564,29 @@ function checkedPenghu2009MagongHuxiReference(s){
   return used.size===94;
  }catch(e){return false}
 }
+
+function checkedMiaoli2009ToufenReference(s){
+ try{
+ const crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex'),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),gitHash=b=>crypto.createHash('sha1').update(Buffer.concat([Buffer.from('blob '+b.length+'\0'),b])).digest('hex'),proofSHA='f6924b8a7c12f32bb79acb28b4b158c07217ab6ae3ac5f94f959c58d4a7717ee',dir='reports/research-handoffs/20261224-miaoli2009-toufen-reference/';
+ const q=read(dir+'proof.json',f=>{const b=fs.readFileSync(f);if(hash(b)!==proofSHA)throw Error('Toufen proof digest');return JSON.parse(b)});
+ const p=q.files[s.office+'-'+s.ballot],m=s.miaoli2009ToufenReference;
+ if(!p||s.year!==2009||s.electionDate!=='2009-12-05'||s.nature!=='regular'||s.countyCode!=='10005'||s.county!=='苗栗县'||!checkedMiaoli2009ZhunanReference(s)||!eq(m,{schemaVersion:1,proofSHA256:proofSHA,date:'2011-01-01',exactElectionDayBoundary:false,mapRows:p.mapRows})||q.exactElectionDayBoundary!==false||q.summary.links!==145||!eq(q.rosterSnapshots,[31,31,32,32,32,32,32,32])||q.sourcePins.length!==8||q.townAlias.officialRosterCode!=='10005050'||q.townAlias.sourceElectionTownCode!=='1000505A')return false;
+ const raw={...s};delete raw.miaoli2009ToufenReference;if(Object.hasOwn(raw,'file')){if(raw.file!==p.path)return false;delete raw.file;}
+ if(gitHash(Buffer.from(JSON.stringify(raw)+'\n'))!==p.baseBlob||hash(fs.readFileSync(path.resolve(__dirname,'..',p.sourcePath)))!==p.sourceSHA256||hash(fs.readFileSync(path.resolve(__dirname,'..',q.officialRosterArchive)))!==q.officialRosterArchiveSHA256)return false;
+ if(hash(fs.readFileSync(path.resolve(__dirname,'..',dir+'raw/rawgeo-10005.json')))!==q.geometry.sourceSHA256||hash(fs.readFileSync(path.resolve(__dirname,'..',q.areaChange.pdf)))!==q.areaChange.pdfSHA256||hash(fs.readFileSync(path.resolve(__dirname,'..',q.geometry.oldPath)))!==q.geometry.oldSHA256||hash(fs.readFileSync(path.resolve(__dirname,'..',q.geometry.zhunanPath)))!==q.geometry.zhunanSHA256)return false;
+ const extra=read(q.geometry.candidatePath,f=>{const b=fs.readFileSync(f);if(hash(b)!==q.geometry.candidateSHA256)throw Error('Toufen geometry digest');return JSON.parse(b)});
+ const units=new Map(s.units.map(u=>[u.id,u])),used=new Set([...Object.values(s.historicalReferenceScope.unitCodes),...s.miaoli2009ZhunanReference.mapRows.map(r=>r[1])]),es=new Map(extra.map(x=>[x.id,x]));
+ if(extra.length!==29||es.size!==29||used.size!==232||Object.keys(p.mapRows).length!==29||s.units.filter(u=>u.townCode==='1000505A').length!==31)return false;
+ for(const [uid,[id,tc,town,name,rc]] of Object.entries(p.mapRows)){
+  const u=units.get(uid),v=es.get(id),a=p.additions[uid];
+  if(!u||!v||!a||q.rosterRows[id]?.name!==name||Object.hasOwn(q.held,id)||!eq(u.statistics,a.statistics)||!eq(u.votes,a.votes)||u.countyCode!=='10005'||u.townCode!==tc||u.townOfficial!==town||u.nameOfficial!==name||u.originalReportingCode!==rc||u.unitType!=='village'||used.has(id)||v.sourceTownId!=='10005050'||v.sourceTownName!=='头份镇'||v.townId!==tc||v.townOfficial!==town||v.town!=='头份镇'||v.nameOfficial!==name||v.originalReportingKey!=='10005:05A:'+rc)return false;
+  used.add(id);
+ }
+ return used.size===261;
+ }catch(e){return false}
+}
 function reconcile(s){
+ if(s?.miaoli2009ToufenReference&&!checkedMiaoli2009ToufenReference(s))return {checks:0,issues:[{scope:s.county,field:'miaoli2009_toufen_reference',state:'conflict'}]};
  if(s?.penghu2009MagongHuxiReference&&!checkedPenghu2009MagongHuxiReference(s))return {checks:0,issues:[{scope:s.county,field:'penghu2009_magong_huxi_reference',state:'conflict'}]};
  if(s?.miaoli2009ZhunanReference&&!checkedMiaoli2009ZhunanReference(s))return {checks:0,issues:[{scope:s.county,field:'miaoli2009_zhunan_reference',state:'conflict'}]};
  if(s?.taoyuan2009YangmeiReference&&!checkedTaoyuan2009YangmeiReference(s))return {checks:0,issues:[{scope:s.county,field:'taoyuan2009_yangmei_reference',state:'conflict'}]};

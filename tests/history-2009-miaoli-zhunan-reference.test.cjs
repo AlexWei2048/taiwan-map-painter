@@ -5,7 +5,7 @@ const marker=f=>({schemaVersion:1,proofSHA256:'4b6728dd76677e413aaf7bed11bcb7aa0
 test('Zhunan five ballot scopes preserve 211 prior references and add 21 proven stable code-name matches each',()=>{
  let total=0;
  for(const f of Object.values(proof.files)){
-  const s=require('../'+f.path),p=V.shardGeometrySelection(g,s);a.deepEqual(s.miaoli2009ZhunanReference,marker(f));
+  const s={...require('../'+f.path)};delete s.miaoli2009ToufenReference;const p=V.shardGeometrySelection(g,s);a.deepEqual(s.miaoli2009ZhunanReference,marker(f));
   a.equal(p.status,'historical_reference');a.equal(p.exactElectionDayBoundary,false);a.equal(p.files.length,2);a.equal(p.files[1],'assets/village-history/2011-01-01/10005-2009-zhunan-reference.json');
   const features=p.files.flatMap(x=>JSON.parse(fs.readFileSync(x))),m=V.shardReferenceMatches(s,features),old={...s};delete old.miaoli2009ZhunanReference;
   a.equal(V.shardReferenceMatches(old,features).size,211);a.equal(m.size,232);a.equal(R.reconcile(s).issues.length,0);
