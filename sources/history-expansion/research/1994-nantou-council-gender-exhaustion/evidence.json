@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "office": "council",
+  "year": 1994,
+  "election_date": "1994-01-29",
+  "county": "南投縣",
+  "method": "official_county_non_elected_gender_exact_residual",
+  "base_commit": "5f3934287e73019a0745b3413207af4ddc96567d",
+  "base_asset_blob": "0f7059453f26755bae1d0336eea8bca8c9e07890",
+  "source_url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+  "source_archive_url": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+  "source_archive_sha256": "b2e35ae198d922e3cb1a09c6d4515689d82f68a4f0151a316644f46f2153726d",
+  "source_sha256": "b83b963dbfd685f880cf221197b54cb2bc7548d0df47978fdb228074e6bf2d3b",
+  "source_locator": "110年南投縣統計要覽 03行政組織/3-9.xls 工作表3-9 A20:Q20",
+  "source_prior_accepted_record": "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json",
+  "source_prior_accepted_record_blob": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+  "source_original_row": [
+    "第13屆",
+    "The 13th Term",
+    83,
+    1,
+    29,
+    360037,
+    73,
+    64,
+    9,
+    275659,
+    271015,
+    4644,
+    37,
+    31,
+    6,
+    76.56,
+    50.68
+  ],
+  "independent_identity_evidence": [
+    {
+      "district": 1,
+      "ballot": 2,
+      "name": "簡慈慧",
+      "value": "女",
+      "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/16%E5%8D%97%E6%8A%95%E7%B8%A3/01%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "source_sha256": "278d993b60ffa7ec820b6877d9e455526c6c74c2cccd964fafbff0cc0068dee2",
+      "locator": "1996國民大會代表南投縣第一選舉區官方公報PDF1，第2號簡慈慧，女、民進黨；1994同縣同名同黨。",
+      "source_prior_pinned": "sources/history-expansion/research/1996-assembly-central-registrations/evidence.json",
+      "corroboration_url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+      "corroboration_locator": "政大同一1996選舉名冊號次2、F、1951、民進黨"
+    },
+    {
+      "district": 2,
+      "ballot": 5,
+      "name": "張文霙",
+      "value": "女",
+      "source": "https://www.kingtop.com.tw/detail.php?id=49163&type=gallery",
+      "locator": "2026年中寮鄉福盛村模範母親張文霙女士，報導明載曾任三屆縣議員。中寮鄉為1994南投第2選區範圍。",
+      "corroboration_url": "https://news.st-media.com.tw/news/58831",
+      "corroboration_locator": "另一地方媒體報導同人為中寮模範母親、前縣議員。",
+      "existing_official_candidacy": "1998-township:南投县:regional:中寮乡:1; 2005-council:南投县:regional:第2选举区:13"
+    },
+    {
+      "district": 5,
+      "ballot": 10,
+      "name": "莊顏金鶯",
+      "value": "女",
+      "source": "https://web.cec.gov.tw/api/file/1d9acebf-88a1-4039-915f-1566858ff4ec.pdf",
+      "locator": "南投縣選委會第315次會議紀錄PDF3，明載莊顏金鶯委員、女性代詞。",
+      "corroboration_url": "https://gstaiwan.org/upload/news/1806080051350000002.pdf#page=39",
+      "corroboration_locator": "臺灣女童軍總會60週年專刊南投縣女童軍會章列第五六屆理事長莊顏金鶯議員；與前縣議員身份交叉核對。"
+    }
+  ],
+  "accounting": {
+    "candidates": 73,
+    "male_candidates": 64,
+    "female_candidates": 9,
+    "elected": 37,
+    "male_elected": 31,
+    "female_elected": 6,
+    "non_elected": 36,
+    "male_non_elected": 33,
+    "female_non_elected": 3,
+    "known_male_non_elected_before": 14,
+    "known_female_non_elected_before": 3,
+    "unknown_non_elected_before": 19,
+    "remaining_unknown_after": 0
+  },
+  "integrity": {
+    "district_count": 7,
+    "registered_voters": 360037,
+    "ballots_cast": 275659,
+    "valid_votes": 271015,
+    "invalid_votes": 4644,
+    "immutable_candidate_projection_sha256": "f79b2ae88f7941cc01c9ce30b2e3a614be6e8db7cfcd8a5ce60f86ce97c2f321"
+  },
+  "proof": "全縣七區完整73候選、37當選；逐區候選票數及當選席與原表精確一致。官方全縣9名女候選、6名女當選，故36名未當選中恰3女、33男。3名女未當選者均已有獨立身份性別證據，其餘19個性別空欄均未當選；未當選已知14男，剩餘33−14=19男，且女剩餘3−3=0，故19欄唯一可確定為男。不按姓名、票數或黨籍推測，不依靠六名當選者個別性別或在任推定。",
+  "limitations": "復用既有已驗官方原始統計行及其原件哈希；本輪未重新下載RAR，不聲稱逐人原公報明載。本次只補數學唯一確定的性別值，不填票數、黨籍、現任或其他選區；如果原始完整候選/當選名單或任一三位已知女性身份被新證據推翻，应重新计算。",
+  "targets": [
+    {
+      "district": 1,
+      "electorate": "regional",
+      "ballot_number": 4,
+      "name": "陳志永",
+      "votes": 935,
+      "party": "無黨籍",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 1,
+      "electorate": "regional",
+      "ballot_number": 5,
+      "name": "簡朝日",
+      "votes": 1470,
+      "party": "無黨籍",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 1,
+      "electorate": "regional",
+      "ballot_number": 8,
+      "name": "蔡玉祥",
+      "votes": 634,
+      "party": "無黨籍",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 1,
+      "electorate": "regional",
+      "ballot_number": 13,
+      "name": "賴光復",
+      "votes": 3453,
+      "party": "中國國民黨",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 1,
+      "electorate": "regional",
+      "ballot_number": 14,
+      "name": "陳俊廷",
+      "votes": 2884,
+      "party": "中國國民黨",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 1,
+      "electorate": "regional",
+      "ballot_number": 17,
+      "name": "李哲昕",
+      "votes": 422,
+      "party": "民主進步黨",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 1,
+      "electorate": "regional",
+      "ballot_number": 21,
+      "name": "陳宗文",
+      "votes": 240,
+      "party": "無黨籍",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 2,
+      "electorate": "regional",
+      "ballot_number": 1,
+      "name": "林朝瀥",
+      "votes": 3799,
+      "party": "無黨籍",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 2,
+      "electorate": "regional",
+      "ballot_number": 6,
+      "name": "許國芳",
+      "votes": 1900,
+      "party": "無黨籍",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 2,
+      "electorate": "regional",
+      "ballot_number": 8,
+      "name": "黃樹潭",
+      "votes": 1562,
+      "party": "無黨籍",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 3,
+      "electorate": "regional",
+      "ballot_number": 8,
+      "name": "彭貴呈",
+      "votes": 3462,
+      "party": "民主進步黨",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 3,
+      "electorate": "regional",
+      "ballot_number": 9,
+      "name": "陳元道",
+      "votes": 2849,
+      "party": "無黨籍",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 4,
+      "electorate": "regional",
+      "ballot_number": 1,
+      "name": "賴慶輝",
+      "votes": 256,
+      "party": "中國國民黨",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 4,
+      "electorate": "regional",
+      "ballot_number": 7,
+      "name": "林漢梁",
+      "votes": 4056,
+      "party": "中國國民黨",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 5,
+      "electorate": "regional",
+      "ballot_number": 1,
+      "name": "童誌誠",
+      "votes": 2757,
+      "party": "中國國民黨",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 5,
+      "electorate": "regional",
+      "ballot_number": 3,
+      "name": "童木相",
+      "votes": 1181,
+      "party": "無黨籍",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 5,
+      "electorate": "regional",
+      "ballot_number": 11,
+      "name": "蔡文華",
+      "votes": 1229,
+      "party": "中國國民黨",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 5,
+      "electorate": "regional",
+      "ballot_number": 14,
+      "name": "徐仁和",
+      "votes": 3298,
+      "party": "民主進步黨",
+      "previous_gender": "",
+      "elected": false
+    },
+    {
+      "district": 6,
+      "electorate": "mountain",
+      "ballot_number": 3,
+      "name": "邵陽正華",
+      "votes": 1165,
+      "party": "無黨籍",
+      "previous_gender": "",
+      "elected": false
+    }
+  ]
+}

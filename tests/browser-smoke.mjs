@@ -6180,3 +6180,44 @@ test('Village multi-ballot export lays out equal effective labels and locally ca
  assert.equal(panels[0].km,2);assert.equal(panels[1].km,5);assert.equal(panels[2].km,5);assert.ok(Math.max(...panels.map(p=>p.length))-Math.min(...panels.map(p=>p.length))<8);
  for(const p of panels){assert.ok(p.fonts.length>0);assert.ok(p.fonts.every(f=>Math.abs(f-13)<.05));assert.equal(p.north,13);assert.ok(p.length>=70&&p.length<=174.001);assert.ok(Number.isInteger(p.km<1?Math.round(p.km*1000000)/1000:p.km));assert.ok(Math.abs(p.length-p.km*p.step)<1e-6)}
 });
+
+test('T1994 township partial source records are visible without fabricating votes or colors',async t=>{
+ const page=await pageFor(t,{width:1440,height:920},false);
+ await page.goto(base+'#/history/township/1994/'+encodeURIComponent('台南县')+'?level=town');
+ await page.waitForFunction(()=>History2022View.routeReady({office:'township',year:1994})&&document.querySelector('#historyCounty').value==='台南县',{},{timeout:90000});
+ const partial=page.locator('#historyPartialTownshipReturns');
+ await partial.waitFor({state:'visible'});
+ assert.equal(await partial.evaluate(n=>n.open),true);
+ const profile=partial.locator('tr').filter({hasText:'七股乡'}).filter({hasText:'19,927'}).first();
+ await profile.waitFor({state:'visible'});
+ assert.match(await profile.innerText(),/19,927\s+16,494\s+16,271\s+223\s+82\.77%/);
+ assert.match(await profile.innerText(),/陈启明/);
+ const candidate=partial.locator('tr').filter({hasText:'七股乡'}).filter({hasText:'陈启明'}).filter({hasText:'当选'}).first();
+ assert.deepEqual(await candidate.locator('td').allTextContents(),['七股乡','—','陈启明','男','否','—','—','当选']);
+ await page.locator('#historyViewCandidates').click();assert.equal(await profile.isVisible(),true);
+ await page.locator('#historyViewOverview').click();assert.equal(await profile.isVisible(),true);
+ await page.locator('#historyTownFocus').selectOption('七股乡');
+ await page.waitForFunction(()=>History2022View.items().length===1&&History2022View.items()[0].name==='七股乡');
+ assert.equal(await page.evaluate(()=>History2022View.comparisonRows().length),0);
+ assert.equal(await partial.getByText('仁德乡',{exact:true}).count(),0);
+ const feature=await page.evaluate(()=>{const f=History2022View.items()[0];History2022View.openRegion(f);return {id:f.id,name:f.name}});
+ assert.equal(feature.name,'七股乡');
+ assert.ok(['missing','unresolved'].includes(await page.locator('#regions path[data-region="'+feature.id+'"]').getAttribute('data-map-status')),'partial record must remain uncolored');
+ const dialog=page.locator('#historyPartialTownshipDialog');await dialog.waitFor({state:'visible'});
+ assert.match(await dialog.innerText(),/19,927/);assert.match(await dialog.innerText(),/陈启明/);
+ assert.equal(await page.locator('#historyDialogRows tr').count(),0);
+ assert.match(await page.locator('#historyDialogMessage').innerText(),/完整票表待核/);
+ await page.locator('#closeHistoryResult').click();
+ await page.locator('#historyCounty').selectOption('南投县');
+ await page.waitForFunction(()=>document.querySelector('#historyPartialTownshipReturns')?.textContent.includes('南投县'));
+ assert.equal(await partial.getByText('七股乡',{exact:true}).count(),0);
+ assert.match(await partial.innerText(),/南投市|埔里镇/);
+ await page.locator('#historyCounty').selectOption('花莲县');
+ await page.waitForFunction(()=>document.querySelector('#historyPartialTownshipReturns')?.textContent.includes('光复乡'));
+ assert.match(await partial.locator('tr').filter({hasText:'花莲市'}).filter({hasText:'68,793'}).first().innerText(),/68,793/,'mixed winner + profile record retains both tables');
+ await page.locator('#historyCounty').selectOption('');
+ await page.locator('#historyScale').selectOption('town');
+ await page.locator('#historyTownFocus').selectOption(JSON.stringify(['台南县','七股乡']));
+ await page.waitForFunction(()=>document.querySelector('#historyCounty').value==='台南县'&&document.querySelector('#historyTownFocus').value==='七股乡');
+ assert.match(await partial.innerText(),/19,927/);
+});

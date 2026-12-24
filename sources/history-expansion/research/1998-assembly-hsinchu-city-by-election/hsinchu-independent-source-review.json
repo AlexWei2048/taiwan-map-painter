@@ -1,0 +1,66 @@
+{
+  "status": "research-preview-not-production",
+  "targetRecordStore": "sources/history-expansion/national-assembly-by-elections-staging.json",
+  "formalAndActualPagesBytesSha256": "c75e5ee03fac01e6c98684ecef56eb58b5edf21fa211094bcf67c86fe45c5f52",
+  "newVoteCells": 0,
+  "selector": {
+    "date": "1998-04-25",
+    "county": "新竹市",
+    "district": "新竹市選舉區"
+  },
+  "proposal": {
+    "field": "officialReturnEvidence.status",
+    "expected": "research-primary-transcription-crosschecked; independent-original-review-pending",
+    "value": "independent-official-minutes-original-and-facts-replayed"
+  },
+  "sameSourceAsPR502": true,
+  "source": {
+    "landingUrl": "https://web.cec.gov.tw/central/article/17480",
+    "pdfUrl": "https://web.cec.gov.tw/api/file/e55806e9-56a4-4447-acf3-f98db9beeb00.pdf",
+    "meeting": 242,
+    "meetingDate": "1998-04-30",
+    "pdfPages": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "printedPages": [
+      37,
+      39,
+      40,
+      41
+    ],
+    "sha256": "00ff92dab2811c3cf556e8995a1ffaa18dce053e7e794c31a7381b7db51a9109",
+    "bytes": 340537,
+    "locator": "甲第三项第一组选举概况；乙第三案审定当选人；第四案通过公告稿",
+    "method": "直接取得中选会附件，文字提取并对读印刷第37、40页原图",
+    "verifiedPageImages": [
+      1,
+      4
+    ]
+  },
+  "direct": {
+    "registered_voters": 234589,
+    "ballots_cast": 35240,
+    "turnout_percent": 15.02,
+    "seats": 2,
+    "candidateCount": 2,
+    "electedCount": 2,
+    "candidateVotes": [
+      22363,
+      12162
+    ],
+    "minimumVotesToWin": 11730
+  },
+  "derived": {
+    "valid_votes": 34525,
+    "invalid_votes": 715
+  },
+  "approvedNoticeDraftDateNotIssuedDocument": "1998-05-02",
+  "protected": [
+    "do not rewrite votes or result values",
+    "keep top-level verification and missing fields separate",
+    "no inference of original ballot numbers, party recommendation, gender, incumbency or town data"
+  ]
+}
