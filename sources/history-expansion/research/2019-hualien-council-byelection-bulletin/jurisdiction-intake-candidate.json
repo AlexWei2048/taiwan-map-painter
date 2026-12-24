@@ -1,0 +1,63 @@
+{
+  "baselineFormalAndPagesSha256": "0fb96157557d81fa8d028fea730fff65ac8c2b1799e5a90bf18ba818a9abafe2",
+  "status": "research-preview-not-production",
+  "newVotes": 0,
+  "contestId": "by:council:2019-10-26:花莲县:8",
+  "office": "council",
+  "electorate": "mountain",
+  "actualVoteDate": "2019-10-26",
+  "tasks": [
+    "by:council:2019-10-26:花莲县:8#town",
+    "village:by:council:2019-10-26:花莲县:8"
+  ],
+  "retainedTaskStatus": "missingVoteReturns",
+  "proposal": {
+    "scopeOnly": true,
+    "proposedEvidenceKey": "precinctJurisdictionEvidence",
+    "expected": "absent-in-both-mirrors",
+    "candidateRowsFile": "polling-jurisdiction.json",
+    "candidateRowsSha256": "2f55c411957f30cc8892c27c5a65b169108445e7f71fee7cd3b844d0cc789488",
+    "rows": {
+      "stations": 28,
+      "distinctTownVillageLabels": 94,
+      "stationVillageLinks": 103,
+      "stationKinds": {
+        "multi-village": 10,
+        "single-village": 18
+      }
+    },
+    "source": {
+      "url": "https://web.cec.gov.tw/api/file/a35c21d9-0dc6-4ee6-abea-0055f49b73d1.pdf",
+      "sha256": "78b2eb88e4c34789111d9e5af6933738ace3723a116c06f6a51a878ec15f9821",
+      "pdfPage": 2
+    }
+  },
+  "winnerAlreadyAccepted": {
+    "researchPR": 539,
+    "sealedNoticeExact": true,
+    "sourceSha256": "9f4e739d2054ce252022d9af572408d3ba6f1919fda5ed61ef824398248234e3"
+  },
+  "resultSheetDistrictControl": {
+    "sha256": "ff9cdefea732f33285e8028f2994dc6089d4bddb9abc44c25bb8820d02ab9c1d",
+    "pages": [
+      1
+    ],
+    "votes": [
+      2730,
+      3308
+    ],
+    "turnout": {
+      "electorate": 15693,
+      "ballots": 6098,
+      "valid": 6038,
+      "invalid": 60
+    }
+  },
+  "prohibitedInterpretations": [
+    "precinct vote returns",
+    "known individual neighborhood voter mapping for all neighborhoods",
+    "production village codes",
+    "historic polygon geometry",
+    "allocated cross-village votes"
+  ]
+}
