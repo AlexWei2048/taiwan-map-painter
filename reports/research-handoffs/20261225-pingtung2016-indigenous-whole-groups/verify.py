@@ -40,7 +40,7 @@ for f in P['ris']['sources']:
 tot=[0,0,0,0]
 for k,rows in P['cases'].items():
  ballot,co=k.split('-');kind='L2'if ballot=='plains'else'L3'
- s=local('assets/village-elections/2016-legislative-'+ballot+'/'+co+'.json');T=D[kind+'-'+co+'-tickets.json'];S=D[kind+'-'+co+'-profiles.json'];nums={c['id']:int(c['number'])for c in s['candidates']};U={u['id']:u for u in s['units']}
+ s=local('assets/village-elections/2016-legislative-'+ballot+'/'+co+'.json');T=D[kind+'-tickets.json'];S=D[kind+'-profiles.json'];nums={c['id']:int(c['number'])for c in s['candidates']};U={u['id']:u for u in s['units']}
  for row in rows:
   u=U[row['id']];assert all(u[z]==v for z,v in row.items());assert u['unitType']=='combined'and u['sourceCode']is None
   k2=u['id'].split(':');k2[2]='00';kk='_'.join(k2[:4])+'_0000';v=[r for r in T[kk]if r['li_code']==k2[-1]];p=[r for r in S[kk]if r['li_code']==k2[-1]]
