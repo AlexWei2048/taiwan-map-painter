@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "status": "verified_narrow_scope_post_release",
+  "reviewedMain": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
+  "release": {
+    "releasePR": 1354,
+    "releaseHead": "58c4670a",
+    "mergeSha": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
+    "regressionRun": 51614932135,
+    "visualRun": 51614932365,
+    "pagesRun": 51617638009,
+    "verifyLiveRun": 51617640118
+  },
+  "netNewVotes": 0,
+  "netNewStatistics": 0,
+  "netNewMaps": 0,
+  "closureApproved": true,
+  "freezeApproved": true,
+  "closureCondition": "仅固定PR原交付范围；本回执候选仍须正式发布者归档后核验当前依赖再行受控调度；不代表已关闭/冻结，不得完成保留任务。",
+  "researchPR": 172,
+  "fixedHead": "508052526edcb096be1272ab71a5ecbe79654d5b",
+  "originalDelivery": "1998新竹市補選日期、两席、两名审定候选资格、同期报道票及独立重取官方审定来源；仅此范围，不扩大一般公开审计分母。",
+  "scopeKey": "by:national-assembly:1998-04-25:新竹市:新竹市選舉區",
+  "originalSources": {
+    "prior": {
+      "n240.pdf": {
+        "url": "https://web.cec.gov.tw/api/file/dcef8c2e-f566-4d38-8a82-ee7c3600f61d.pdf",
+        "sha256": "6d1abd2f4f422c2419aec892609135b62bd5996d55e168c162c665b1f190f6eb",
+        "bytes": 356931
+      },
+      "n241.pdf": {
+        "url": "https://web.cec.gov.tw/api/file/5d1c781a-2da6-48dd-9cd0-df7b2d83ef1b.pdf",
+        "sha256": "46681c987e448ec9f0dd2abc010793ce92f8fb47163c2b4d3a6b29f3c83c57a0",
+        "bytes": 299822
+      },
+      "n242.pdf": {
+        "url": "https://web.cec.gov.tw/api/file/e55806e9-56a4-4447-acf3-f98db9beeb00.pdf",
+        "sha256": "00ff92dab2811c3cf556e8995a1ffaa18dce053e7e794c31a7381b7db51a9109",
+        "bytes": 340537
+      },
+      "chrono.pdf": {
+        "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf",
+        "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+        "bytes": 1410841
+      },
+      "constitution.html": {
+        "url": "https://www.president.gov.tw/Page/294/34079",
+        "sha256": "2460158b2495cc9ceff13fe6a5a2ed941e5ea26ab80c24c60d71dd4d9d5ef4f3",
+        "bytes": 41194
+      },
+      "cts.html": {
+        "url": "https://news.cts.com.tw/cts/general/199804/199804250015195.html",
+        "sha256": "23ae90409e084e90b40d227937480810ecabf5c06e064ede1e72ec260b96e8d8",
+        "bytes": 146291,
+        "note": "Direct publisher original returned HTTP200. Archived Wayback snapshot URL returned HTTP503, not claimed recovered. Fresh same dated news text independently matches names and vote cells; affiliation still not formal nomination."
+      }
+    },
+    "fresh": {
+      "n240.pdf": "6d1abd2f4f422c2419aec892609135b62bd5996d55e168c162c665b1f190f6eb",
+      "n241.pdf": "46681c987e448ec9f0dd2abc010793ce92f8fb47163c2b4d3a6b29f3c83c57a0",
+      "n242.pdf": "00ff92dab2811c3cf556e8995a1ffaa18dce053e7e794c31a7381b7db51a9109",
+      "chrono.pdf": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+      "constitution.html": "2460158b2495cc9ceff13fe6a5a2ed941e5ea26ab80c24c60d71dd4d9d5ef4f3",
+      "cts.html": "98d3722917227de961068a7a4b0eadaebfd13cfc1d1433af4f9d752254959f9c"
+    },
+    "ctsFreshBytes": 146456,
+    "ctsSemantics": "Exact original publisher dated text parsed; wrapper changed, not Wayback original."
+  },
+  "fixedFiles": [
+    {
+      "path": "reports/research-handoffs/1998-assembly-hsinchu-city-by-election.md",
+      "blob": "109072184e6889014df1d7d91be3a6da34a4257e",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/ORIGINAL-REPLAY-HANDOFF.md",
+      "blob": "a80dda9167adfd6761401333800c62bae943a0ee",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/candidate-evidence.csv",
+      "blob": "e1e1dfe433f7c0cd0e117f47207778cbd27f595d",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/evidence.json",
+      "blob": "5c2143d49bbfe0c46a215683d344068f36ca8d17",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/hsinchu-independent-source-review.json",
+      "blob": "c868eba87a21222d34e16e6c51197aa8b06289aa",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/replay-intake.py",
+      "blob": "bd22370a19fe781b0986ee494643a3325fa528d5",
+      "matched": true
+    }
+  ],
+  "archivedDependencies": [
+    {
+      "path": "reports/research-handoffs/1998-assembly-hsinchu-city-by-election.md",
+      "blob": "109072184e6889014df1d7d91be3a6da34a4257e"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/ORIGINAL-REPLAY-HANDOFF.md",
+      "blob": "a80dda9167adfd6761401333800c62bae943a0ee"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/candidate-evidence.csv",
+      "blob": "e1e1dfe433f7c0cd0e117f47207778cbd27f595d"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/evidence.json",
+      "blob": "5c2143d49bbfe0c46a215683d344068f36ca8d17"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/hsinchu-independent-source-review.json",
+      "blob": "c868eba87a21222d34e16e6c51197aa8b06289aa"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-assembly-hsinchu-city-by-election/replay-intake.py",
+      "blob": "bd22370a19fe781b0986ee494643a3325fa528d5"
+    },
+    {
+      "path": "reports/research-handoffs/20261224-pr172-hsinchu-assembly-scope-replay/verify.py",
+      "blob": "cebad5d3370a045f7a945eb4243786012ed90027"
+    },
+    {
+      "path": "tests/history-assembly-hsinchu1998-source-provenance.test.cjs",
+      "blob": "8c89cdcf37c687bc0ff82be456c9cfdd0784f8a2"
+    },
+    {
+      "path": "reports/research-handoffs/20261224-pr172-hsinchu-assembly-scope-replay/review.json",
+      "blob": "666162c113410eb38b03aef141a3e8d74dee2564"
+    }
+  ],
+  "formalMatches": {
+    "date": "1998-04-25",
+    "candidateVotes": [
+      {
+        "name": "李榮勝",
+        "votes": 22363,
+        "elected": true
+      },
+      {
+        "name": "魏秀珍",
+        "votes": 12162,
+        "elected": true
+      }
+    ],
+    "seats": 2,
+    "printedStatistics": {
+      "registered_voters": 234589,
+      "ballots_cast": 35240,
+      "turnout_percent_printed": 15.02
+    },
+    "derivedStatistics": {
+      "valid_votes": {
+        "value": 34525,
+        "rule": "全部两名候选人票数相加"
+      },
+      "invalid_votes": {
+        "value": 715,
+        "rule": "实投人数减全部候选人票数合计"
+      }
+    },
+    "derivedWomenReservedSeats": 0,
+    "scheduledNoticeDraftDateNotIssuedDocument": "1998-05-02"
+  },
+  "currentPublicFiles": [
+    {
+      "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+      "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+      "sha256": "b4ec93c5fe7cf2c2312ba3d7cda2b0871921269e06cd7fb56892a00da239438b",
+      "matched": true
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "5fb843a5714887758d4f8c76a0bd465e2c9e211f",
+      "sha256": "a3bf810fe80b63d8a3ee5b1aa7fcffbb4764afdeb85eb3a64ecc5828c1ddd075",
+      "matched": true
+    }
+  ],
+  "test": "Published exact verify.py re-run with fresh 4 official PDF originals, constitution, direct CTS, actual Pages and audit. PASS. Runtime official candidate/results metric1, town/tenure0, archiveOnly true, source/town pending, partial, stale provenance note false.",
+  "onlineVerification": {
+    "independentScopePublicFilesMatched": 2,
+    "verified": {
+      "tickets": "verified",
+      "archiveOnly": true,
+      "town": "pending",
+      "sourceReview": "pending",
+      "status": "partial",
+      "officialResultMetric": 1,
+      "townMetric": 0,
+      "incumbentMetric": 0,
+      "knownStaleCoverageNote": false
+    },
+    "parentCUA": "Root actual 1998新竹市 coverage: corrected official-candidate, elected, registered and cast evidence; valid/invalid derived. Official metric rendered."
+  },
+  "retainedTasks": [
+    {
+      "date": "1998-04-25",
+      "county": "新竹市",
+      "name": "李榮勝",
+      "field": "gender",
+      "status": "open",
+      "reason": "当届原件不载性别，后年医生履历及转载关系称谓不够独立；保留空值"
+    }
+  ],
+  "retainedMissingFields": [
+    "ballot_number",
+    "party",
+    "gender",
+    "incumbent",
+    "townVotes"
+  ],
+  "taskDependency": {
+    "path": "reports/assembly-by-election-staging-audit-20261209.json",
+    "blob": "a9ded315e8b1497f18741471b81219dd83adee9d",
+    "sha256": "8bd38e259d41d9fe323e12580d6b2d5ccd9dcaa2a390a542068c76cb1d0c72a0"
+  },
+  "exclusions": "当届正式号次及推荐公告、李榮勝性别、两人选举时现任、完整当选签发公告、分乡票表与地理范围仍待核；当前 archiveOnly=true,town/sourceReview=pending,status=partial；保留原专项目录与独立审计状态。不得将既存票数和派生统计当新增。"
+}
