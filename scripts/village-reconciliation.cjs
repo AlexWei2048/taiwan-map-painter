@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib');
 const fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
-const cache=new Map();
+const cache=new Map(),verifiedRawByteCache=new Map();
 // Only these exact post-admission source blobs add a trailing map-reference
 // annotation. Reconstruct and verify the previous bytes against the original
 // unchanged 1993 bracket proof. No vote, roster or original map pin is relaxed.
@@ -177,7 +177,9 @@ function reconcilePresident2004Initial(s){
  const decUnits=new Map((dec?.units||[]).map(u=>[u.id,u]));
  const rosterSpec=proof.mapProof.rosterSupplement;
  if(rosterSpec){
-  const verifyFile=(file,hash)=>read(file,p=>{const raw=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(raw).digest('hex')!==hash)throw Error('2004 roster supplement proof hash mismatch');return raw;});
+  // The general cache can already contain parsed JSON from the same evidence file
+  // during an all-dataset audit. Hash the original bytes in a separate typed cache.
+  const verifyFile=(file,hash)=>{const k=file+'|'+hash;if(!verifiedRawByteCache.has(k)){const raw=fs.readFileSync(path.resolve(__dirname,'..',file));if(require('node:crypto').createHash('sha256').update(raw).digest('hex')!==hash)throw Error('2004 roster supplement proof hash mismatch');verifiedRawByteCache.set(k,raw);}return verifiedRawByteCache.get(k);};
   const rp=JSON.parse(verifyFile(rosterSpec.proofFile,rosterSpec.sha256)),r=rp.counties[s.countyCode];
   if(r){
    const original=JSON.parse(verifyFile('reports/research-handoffs/20261222-2004-legislative-regional/20261224-raw-roster-proof.json',rp.sourceRosterProofSHA256));

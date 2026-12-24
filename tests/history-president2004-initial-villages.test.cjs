@@ -2,6 +2,14 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p)));
 const manifest=read('assets/village-elections/manifest.json'),registry=read('assets/village-geography.json'),proof=JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(__dirname,'../reports/research-handoffs/20261223-president2004-initial-village-and-judicial-preflight/proof-expanded.json.gz'))));
 const d=manifest.datasets.find(d=>d.id==='2004-president-regional');
+test('2004 bracketed roster audit hashes raw bytes after legislative parsed-cache reuse in a single process',()=>{
+ for(const co of ['10006','10001']){
+  const legislative=read('assets/village-elections/2004-legislative-regional/'+co+'.json'),president=read('assets/village-elections/2004-president-regional/'+co+'.json');
+  assert.deepEqual(rec.reconcile(legislative).issues,[]);
+  assert.deepEqual(rec.reconcile(president).issues,[]);
+ }
+});
+
 test('2004 presidential original village records retain whole verified towns and exact references without reallocating judicial totals',()=>{
  let rows=0,votes=0,stats=0,maps=0,groups=0,checks=0;assert.equal(d.counties.length,25);
  for(const co of fs.readdirSync(path.join(__dirname,'../assets/village-elections/2004-president-regional'))){
