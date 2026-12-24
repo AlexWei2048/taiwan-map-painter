@@ -4,7 +4,7 @@
   "reviewedMain": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
   "release": {
     "releasePR": 1354,
-    "releaseHead": "58c4670a",
+    "releaseHead": "58c4670af8ace83e95067f185db60e12c46d948e",
     "mergeSha": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
     "regressionRun": 51614932135,
     "visualRun": 51614932365,
@@ -374,5 +374,27 @@
     "blob": "dd5289397369e55d6754e9c63ee4fa3093270987",
     "sha256": "ab84033c79c1ba83ffcdebe0a943c96e7ebe76ac38ef6858fa5334e3cf7e2bf7"
   },
-  "exclusions": "不确认正式公告原件或全部当选名册、最终资格、递补、票数、投票日现任、几何和分乡票表；仍保留上述全部县级任务（含原 source_verification）。"
+  "exclusions": "不确认正式公告原件或全部当选名册、最终资格、递补、票数、投票日现任、几何和分乡票表；仍保留上述全部县级任务（含原 source_verification）。",
+  "pendingCandidate": {
+    "head": "3851e0c137eb987bfb519799581eaf1933847dd1",
+    "notYetLive": true,
+    "scopeVerification": "Exact all Taitung district objects and #560 independent_source_checks metadata identical to deployed #1354; all 79 full task records identical; history-local.js two cache token changes only. Candidate is not yet deployed, controlled dispatcher must compare actual new public bytes and validate current scope after release.",
+    "formalDependencies": [
+      {
+        "path": "assets/history-local-1994-council.json",
+        "blob": "d6e248994076470b76bd2a2ca437ff1eb11dcf06",
+        "sha256": "a283365f5e6aceb83d2a5c001ae31650e875e1b491fdf60ba2668601a2183a41"
+      },
+      {
+        "path": "history-local.js",
+        "blob": "e19c47ec333b4e712a6ebae14fbc50d7843113aa",
+        "sha256": "34beefae60be2642918670c8307c15f1148688b39ac9362c79333851f8972b81"
+      },
+      {
+        "path": "reports/backfill-task-library.json",
+        "blob": "dd5289397369e55d6754e9c63ee4fa3093270987",
+        "sha256": "ab84033c79c1ba83ffcdebe0a943c96e7ebe76ac38ef6858fa5334e3cf7e2bf7"
+      }
+    ]
+  }
 }
