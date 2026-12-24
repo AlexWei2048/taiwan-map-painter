@@ -101,12 +101,12 @@ test('Offshore maps bind only date-specific legal ballots, never split returns, 
    assert.equal(d.year,2016);assert.ok(['plains','mountain'].includes(d.ballot));assert.ok(['09020','10016'].includes(c.code));
    const spec=read('reports/research-handoffs/20261223-2016-native-direct/offshore-map-proof.json')[s.ballot+'-'+c.code];
    assert.ok(spec);
-   let expectedCombined={...spec.combinedCodes},held=[...spec.held],memberFeatures=f;
+   let expectedCombined={...spec.combinedCodes},held=[...spec.held],memberFeatures=f,labelEvidence=null;
    if(c.code==='10016'){
     const proof=read('reports/research-handoffs/20261225-penghu2016-indigenous-whole-groups/proof.json'),view=proof.views[c.code],rows=proof.cases[s.ballot+'-'+c.code];
     assert.equal(a.files[0],view.file);assert.equal(a.sha256,view.sha256);assert.equal(view.oldFile,spec.source);assert.equal(view.oldSHA256,spec.sourceSHA256);
     assert.equal(rows.length,2);assert.deepEqual(rows.map(x=>x.id).sort(),held.slice().sort());assert.deepEqual(view.unchangedCombinedCodes,spec.combinedCodes);
-    memberFeatures=read(spec.source);
+    memberFeatures=read(spec.source);labelEvidence=proof.labelEvidence;assert.deepEqual([labelEvidence.id,labelEvidence.townId,labelEvidence.rawLabel,labelEvidence.officialName],['10016010031','10016010','?裡里','嵵裡里']);
     for(const row of rows){
      const original=s.units.find(x=>x.id===row.id),q=view.groups.find(x=>x.id===row.id),g=b.get(row.id);
      assert.ok(g?.wholeGroupOnly===true);assert.deepEqual(g.memberIds,q.memberIds);assert.deepEqual(original.votes,row.votes);assert.deepEqual(original.statistics,row.statistics);assert.ok(f.every(x=>!g.memberIds.includes(x.id)));expectedCombined[row.id]=q.memberIds;
@@ -123,7 +123,7 @@ test('Offshore maps bind only date-specific legal ballots, never split returns, 
     if(u.unitType==='combined'){
      assert.ok(!m.has(u.id));
      if(held.includes(u.id)){assert.ok(!b.has(u.id));continue}
-     const members=b.get(u.id).memberIds.map(id=>memberFeatures.find(g=>g.id===id));assert.deepEqual(members.map(g=>g.nameOfficial),u.nameOfficial.split('、'));assert.ok(members.every(g=>g.townId===u.townCode&&g.county===s.county));
+     const members=b.get(u.id).memberIds.map(id=>memberFeatures.find(g=>g.id===id));assert.deepEqual(members.map(g=>{if(labelEvidence&&g.id===labelEvidence.id){assert.equal(g.townId,labelEvidence.townId);assert.equal(g.nameOfficial,labelEvidence.rawLabel);return labelEvidence.officialName}return g.nameOfficial}),u.nameOfficial.split('、'));assert.ok(members.every(g=>g.townId===u.townCode&&g.county===s.county));
     }else{const x=m.get(u.id);assert.ok(x);assert.equal(x.townId,u.townCode);assert.equal(x.nameOfficial,u.nameOfficial)}
    }
    files++;singles+=m.size;groups+=b.size;continue;
