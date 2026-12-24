@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
-  "revision": "d9d0b751e600f73cc383c22af5274e38fa1ccbdb",
+  "revision": "718bcd4f53ce46eda1fca5a8e21776813075a08f",
   "scope": "所有县市",
   "before": {
-    "partial": 2,
+    "conflict": 13,
     "core": 30,
-    "conflict": 12,
-    "partial_verified": 12
+    "partial_verified": 12,
+    "partial": 1
   },
   "after": {
-    "partial": 2,
+    "conflict": 13,
     "core": 42,
-    "conflict": 12
+    "partial": 1
   },
   "conflictScopeCounts": {
     "core": 11,
     "ancillary": 1,
-    "unclassified": 0
+    "unclassified": 1
   },
   "rows": [
     {
       "office": "mayor",
       "year": 1989,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
-      "conflictScope": null,
+      "before": "conflict",
+      "status": "conflict",
+      "conflictScope": "unclassified",
       "conflictBreakdown": {
         "core": 0,
         "ancillary": 0
       },
       "composedCountyRoster": false,
       "source": null,
-      "conflictNote": "",
+      "conflictNote": "1989嘉义市1号张荣藏：二手资料列无党籍，何金铭同期研究与2022选举公报候选自述均支持民进党提名；当届正式推荐登记待核。暂列推荐待核，保留两种原值，不改变票数、当选或其他字段。",
       "coverageGaps": [
         {
           "group": "coverage",
@@ -52,7 +52,7 @@
         {
           "group": "identity",
           "label": "推荐政党",
-          "complete": 54,
+          "complete": 53,
           "total": 69
         },
         {
@@ -183,7 +183,7 @@
         },
         {
           "county": "嘉义市",
-          "status": "partial_verified"
+          "status": "conflict"
         }
       ]
     },

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "kind": "fresh_original_scope_replay_candidate",
+  "researchPR": 147,
+  "fixedHead": "0766d2eb98afab1ac9d7fcde845cb6ccc3330d9f",
+  "reviewedMain": "a287b1b0350272341da2dbe4ba4f5b27f03d4040",
+  "originalDelivery": "2005年金门县及五乡镇72项名单票与22项投票统计，以及原台北县回溯汇编12名单票及12比例的交叉核验，不是当届签章县票表。",
+  "fixedFiles": [
+    {
+      "path": "reports/research-handoffs/2005-assembly-kinmen-taipei-crosscheck.md",
+      "blob": "de9c966ffaced4550b81a88cbd4a12863970092b",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/evidence.json",
+      "blob": "81d118f686e1b00d151f2aca7781ea45aa74ed52",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/kinmen-press.tsv",
+      "blob": "096ad68c82ffe6f1d36e48f272ec845f4e554301",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/taipei-county.tsv",
+      "blob": "43fe7aeab1f0d088774643dffd9d50fa2114c29e",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/verify.py",
+      "blob": "94c9a7ee57df46f4ad39f5dc227dd1ef9641c750",
+      "matched": true
+    }
+  ],
+  "freshSources": [
+    {
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/126518/?cprint=pt",
+      "sha256": "c3712aa741c036e72b51da48dc59f8385a0bf97e5c9ba1f06f2062ad3d975c10",
+      "originalPublishedDate": "2005-05-15",
+      "kind": "next-day report, not signed return",
+      "sourceRead": true
+    },
+    {
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/126523",
+      "sha256": "2788fbeba17eb059760302278f6328e3be152e296908a43ae7607b69401bd526",
+      "originalPublishedDate": "2005-05-15",
+      "kind": "next-day township reports, not signed return",
+      "sourceRead": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/9ef97230-0f2d-4fd5-a3b3-c7dbd844a50c.pdf",
+      "sha256": "5986b81df5cf95d9d5cea5abc34cb3697402ffe5a6c930e7ec1fb18786ac2996",
+      "pdfPage": 24,
+      "visual": true,
+      "kind": "2010 retrospective official county return"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/72500233-eb30-47c6-a013-72cf3802b520.pdf",
+      "sha256": "22290956a88f166dbe15149cd7422d9eda279a4eddc2aa6fd2c31ce11bc11776",
+      "pdfPage": 6,
+      "visual": true,
+      "kind": "official registration bulletin confirms 张亚中 list name"
+    }
+  ],
+  "formalMatches": {
+    "listCells": 84,
+    "kinmenListCells": 72,
+    "taipeiCountyListCells": 12,
+    "matchingStatistics": 22,
+    "taipeiPrintedShares": 12,
+    "kinmenPrintedCast": 12991,
+    "kinmenCurrentCast": 12990,
+    "kinmenValid": 12820,
+    "kinmenInvalid": 170,
+    "taipeiDerivedValid": 599235,
+    "lieyuElectorateNotSourcePrinted": true,
+    "wuqiuReportRateOnly": true,
+    "jinshaIssued2322Cast2321": true
+  },
+  "currentPublicFiles": [
+    {
+      "path": "history-national-assembly.js",
+      "blob": "d24c10864992af8ce380be981ee98428820251c5",
+      "sha256": "74a816773179a793797176d50986f23f80c78ede96912b7242da668e5c589f5f",
+      "matched": true
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "5fb843a5714887758d4f8c76a0bd465e2c9e211f",
+      "sha256": "a3bf810fe80b63d8a3ee5b1aa7fcffbb4764afdeb85eb3a64ecc5828c1ddd075",
+      "matched": true
+    },
+    {
+      "path": "assets/history-national-assembly-2005.json",
+      "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045",
+      "sha256": "6b7ee49cb17d39e991d466f3e98f6b339ea2ae8b261f75a476bf38299076475b",
+      "matched": true
+    }
+  ],
+  "test": "Fresh source text controls and exact official PDF page text/visual PASS, original fixed archived verifier PASS 84+22+12, 3/3 actual public bytes, executed actual nationalAssemblyCoverage -> 金门6乡72票 rows, 新北／台北29乡348票 rows, both verificationStatus partial; these total formal current rows not all source-verified.",
+  "taskDependency": {
+    "path": "reports/backfill-task-library.json",
+    "blob": "9049474251446335cb72ee1d7ede63d688a1c68e",
+    "sha256": "f2d5344816882e97b1c8e2ea1ed2677b5c4fa9601f0f20ebbe0a04b60ca35896"
+  },
+  "originalTaskKeys": [
+    "ca08076e3af18b23384a3e48",
+    "4079d6b0b27619d0b09bf33a",
+    "89943e3cebf41e323041deee"
+  ],
+  "originalTaskKeyStatus": "Current regular library does not contain these older keys; no task changes or claimed closure.",
+  "retainedTasks": [
+    "1a2bc41a22075b07e2f7bf82",
+    "27b2294a2baf7de6db32c70b",
+    "462e94dd541d345b2a5114c2",
+    "5b1d453ae24d4b92dd4e3a5d"
+  ],
+  "exclusions": "不推烈屿选民人数、乌坵票值、县差一的因果或精确选举日边界，不把历史报纸、2010汇编称当届县签章原表；台北县乡镇票和实投非本次来源独立核实。原名异文保留。",
+  "netNewVotes": 0,
+  "netNewStatistics": 0,
+  "netNewMaps": 0,
+  "closureApproved": false,
+  "freezeApproved": false,
+  "eligibleAfterReceiptPublication": true
+}

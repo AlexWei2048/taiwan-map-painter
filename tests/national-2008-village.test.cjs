@@ -7,7 +7,12 @@ test('2008 original five ballots and pre-merger scope tied to independently chec
   for(const e of d.counties){const s=require('../'+e.file),p=V.shardGeometrySelection(g,s),f=p.files.flatMap(file=>require('../'+file)),ref=originalReferenceMatches(V,s,f),q=R.reconcile(s);
    a.deepEqual(V.validate(s),[]);a.deepEqual(q.issues,[]);a.equal(s.electionDate,s.office==='president'?'2008-03-22':'2008-01-12');
    if(e.code==='10020'){a.equal(p.status,'boundary_pending');held++;}else{a.equal(p.date,'2011-01-01');a.equal(p.status,'historical_reference');a.equal(p.exactElectionDayBoundary,false)}
-   a.equal(V.shardGeometrySelection(g,{...s,electionDate:'2008-01-15'}).status,'boundary_pending');a.equal(V.shardCombinedReferences(s,f).size,['matsu2004_2012_verified_whole_group_reference','matsu2008_2014_verified_whole_group_reference'].includes(s.coverageScope)?7:0);
+   a.equal(V.shardGeometrySelection(g,{...s,electionDate:'2008-01-15'}).status,'boundary_pending');const groups=V.shardCombinedReferences(s,f);
+   if(e.code==='10013'){
+    const proof=require('../reports/research-handoffs/20261225-pingtung2008-whole-groups/proof.json'),rows=proof.cases[s.office+'-'+s.ballot],ids=proof.roster.membersByElectionKind[s.office];
+    a.equal(groups.size,s.office==='legislative'?12:11);a.equal(rows.length,ids.length);a.equal(ref.size,proof.sourceGeometry.views[s.office].oldSingles);
+    for(const [i,row] of rows.entries()){const x=groups.get(row.id);a.ok(x?.wholeGroupOnly);a.deepEqual(x.memberIds,ids[i].map(q=>q[0]));a.ok(!ref.has(row.id));a.ok(f.every(z=>!x.memberIds.includes(z.id)));const u=s.units.find(z=>z.id===row.id);a.deepEqual(u.votes,row.votes);a.deepEqual(u.statistics,row.statistics);if(u.statistics.valid_votes===0)a.equal(V.result(u,s.candidates).leaders.length,0);}
+   }else a.equal(groups.size,['matsu2004_2012_verified_whole_group_reference','matsu2008_2014_verified_whole_group_reference'].includes(s.coverageScope)?7:0);
    for(const u of s.units){a.equal(u.sourceCode,null);a.equal(u.boundaryStatus,'missing');const x=ref.get(u.id);if(x){a.equal(x.id,s.historicalReferenceScope.unitCodes[u.id]);a.equal(x.nameOfficial,u.nameOfficial);a.equal(x.townId,u.townCode);a.notEqual(x.id,'10013280006');a.equal(u.unitType,'village')}
     else if(u.unitType!=='village')a.ok(!Object.hasOwn(s.historicalReferenceScope.unitCodes,u.id));
     if(s.office==='legislative'&&s.ballot==='regional')a.ok(u.votes.every(([id])=>s.candidates.find(c=>c.id===id).districtCode===u.districtCode));

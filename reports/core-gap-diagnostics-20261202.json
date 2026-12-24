@@ -568,7 +568,7 @@
       "office": "mayor",
       "county": "嘉义市",
       "year": 1989,
-      "status": "partial_verified",
+      "status": "conflict",
       "coreGaps": [],
       "rosterVerified": null,
       "direct": [],
@@ -576,6 +576,12 @@
       "rosterDifferences": null,
       "verificationSummary": null,
       "metrics": [
+        {
+          "group": "identity",
+          "label": "推荐政党",
+          "complete": 6,
+          "total": 7
+        },
         {
           "group": "identity",
           "label": "现任身份",
