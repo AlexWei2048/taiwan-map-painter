@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "status": "verified_original_scope",
+  "researchPR": 294,
+  "fixedHead": "89b6620d60a8d330f163f0b5c936a8441fcace34",
+  "reviewedMain": "579d9defc0ca3a806a27be856fc1b902b05e80e4",
+  "originalDelivery": "1989金门连江联合区域选区：连江四乡四候选票16格、两项县级原印统计、黄武仁独立现任旁证、三项电话初报冲突及公告日期线索；原研究明确不承诺金门全乡县票、原始登记/当选附件及准确边界。",
+  "originalSources": [
+    {
+      "id": "matsuPress",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1989_12.pdf",
+      "downloadedName": "matsu-dec.pdf",
+      "sha256": "d8e4c6dbbaf2dc67c67f852f25d4f145fb0ba76f8f1d497ad9cd7b18a77fc6ca",
+      "bytes": 50576837,
+      "locator": "目视p5右下「二號候選人」16分乡票、县候选四小计与选民2846/实投2101、73.82；p7「電話」初报、12月9日以中选会公布为准、黃武仁現任和10736票。"
+    },
+    {
+      "id": "kinmenChronicle",
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf",
+      "downloadedName": "kinmen.pdf",
+      "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "bytes": 6032454,
+      "locator": "目视PDF103/印309明确黃武仁现任、党内初选；PDF106/印312载12月2日四人参选、黃武仁10,736票连任。"
+    },
+    {
+      "id": "lienchiangChronicle",
+      "url": "https://board.matsu.idv.tw/board_view.php?board=142&link=69967&pid=69967&start=14",
+      "downloadedName": "county.html",
+      "sha256": "36cce69e6873528828026bc49510dd6584d39c9b7f87c42c4a97d7971294cffc",
+      "bytes": 21920,
+      "locator": "重新取得第六节正文：四人县级小计188/1611/94/172、15所、12月2日、金马合设一席；标题79年误记，正文78年。"
+    },
+    {
+      "id": "taipeiGazette",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/ROC1989-12-15%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E6%A8%99%E8%AA%8C%E6%A8%99%E7%B7%9A%E8%99%9F%E8%AA%8C%E8%A8%AD%E7%BD%AE%E8%A6%8F%E5%89%876.pdf#page=5",
+      "downloadedName": "gazette.pdf",
+      "sha256": "e4a4b9c6810a9604e32931e685e811298fb976322918292d23869523b2af1bc3",
+      "bytes": 129549,
+      "locator": "目视PDF5/印6：第136次委员会会议、12月9日名单发布、12月19日内民字第76641号转知；未附当选名册。"
+    }
+  ],
+  "originalReplay": "Same-round independently downloaded and visually reviewed source controls as formal merged review; all original fingerprints archived. Current re-run of exact archived verify.py passed 16 vote cells, 4 county subtotals, 3 district discrepancies; no imputation. No duplicate source download needed.",
+  "fixedFiles": [
+    {
+      "path": "reports/research-handoffs/1989-legislative-kinmen-lienchiang-returns.md",
+      "blob": "62a47efb8750f507749522e96ee2f92ae1325de8",
+      "sha256": "34fa05246c51543b9688a62cc89a758efafb6530e59ff34dfa4d9048c36d0eb5",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-kinmen-lienchiang/evidence.json",
+      "blob": "0cec4813daf455d6adbd8ccfb5e1fa5e1e4eb59f",
+      "sha256": "2d5232e193383449958e026bd1f66fe4e2b7da1cf3aff7b004b2bf76aee6bf0e",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-kinmen-lienchiang/verify.py",
+      "blob": "99ba5ad91a31c39de9420ffb85bfc1532fa95b84",
+      "sha256": "58c475af6a775cc9125c2d31544f23577efff1664f496ee095693a4590d80a3e",
+      "matched": true
+    }
+  ],
+  "archivedDependencies": [
+    {
+      "path": "reports/research-handoffs/20261224-pr294-scope-replay/review.json",
+      "blob": "82e01074e1ff029283e37f839556687d55902e59",
+      "sha256": "e8e492e924c6fdba4d5d6c1d121066669f5a198494db61d28deeeac27f020b6c"
+    },
+    {
+      "path": "reports/research-handoffs/20261224-pr294-scope-replay/verify.py",
+      "blob": "1b9a02b5ccdec57eb602db1344387a8e156dc9a3",
+      "sha256": "dabc7774893c98a7f7de47c2472db6ebc829e011b903dd4b03c5c8a716bfda3e"
+    },
+    {
+      "path": "tests/history-1989-lienchiang-pr294-display.test.cjs",
+      "blob": "ed833009b428c124c8803fca7f2bdb9f942ea054",
+      "sha256": "5a5d5bc20dc3dad4c351051a6504d90367b64619ebec1f2fc64b7847b3c777ac"
+    },
+    {
+      "path": "tests/history-1989-lienchiang-town-map.test.cjs",
+      "blob": "4b331f6dc7e5a34cd5a45a44b4a0f94b081c842d",
+      "sha256": "cf9ebc1634340821b041e2f10a26166104d034084dfc1aba07ffa889fa0c3b42"
+    },
+    {
+      "path": "tests/lienchiang-1989-town-browser.mjs",
+      "blob": "564b84a7bb1c96f88c79790ba05868e1c954a1a2",
+      "sha256": "aac2d40880e54d1ff0a541461165d12aee97cda8319e2eb6cc1ff477e0281b4a"
+    }
+  ],
+  "formalMatches": {
+    "townVotes": 16,
+    "countyPrintedStatistics": 2,
+    "countyElectorate": 2846,
+    "countyCast": 2101,
+    "countyReportedRate": 73.82,
+    "countyCandidateSums": [
+      188,
+      1611,
+      94,
+      172
+    ],
+    "candidateTotalDerivedOnly": 2065,
+    "unclassifiedCountDifference": 36,
+    "countyValidVotes": null,
+    "countyInvalidVotes": null,
+    "jointDistrictVotes": [
+      2109,
+      10736,
+      6463,
+      560
+    ],
+    "jointDistrictPreliminaryDeltas": [
+      70,
+      0,
+      -99,
+      1
+    ],
+    "huangWurenIncumbentRaw": true,
+    "townMapHistoricalReferenceOnly": 4,
+    "newVotes": 0,
+    "newStatistics": 0,
+    "newMapReferences": 0
+  },
+  "formalScope": "1989-12-02 regional Fujian joint single-seat district treated separately from Lienchiang county report; 16 town candidate votes, 4 county subtotals, 2 county printed stats, 1 positive exact candidate incumbent displayed; county formal valid/invalid unknown, 2065 candidate sum derived separately; 36 unexplained difference not imputed; joint totals and 3 discrepancies unchanged.",
+  "currentPublicFiles": [
+    {
+      "path": "assets/legislative-1989-bulletin-metadata-176.json",
+      "blob": "92db7ac63b978d27d5ee15d53da92600c8adb2c2",
+      "sha256": "2564caeb6116caab105c107839e50bdc3868c890ae50a664b553e60acc9fa433",
+      "matched": true
+    },
+    {
+      "path": "assets/opencc.js",
+      "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "sha256": "dd83e327be1845bf30cae59b5c4a365f2ea883fcf4934080caf340e356243707",
+      "matched": true
+    },
+    {
+      "path": "assets/village-history/2011-01-01/09007-whole-six-village-union-reference.json",
+      "blob": "595f060fc85d15c7d315dc81d066eb021b4a5115",
+      "sha256": "6548f9c98845b04055076ce1a2d067da3b8e8942bf82038796ac49076110d9f7",
+      "matched": true
+    },
+    {
+      "path": "history-candidate-archive.js",
+      "blob": "3a70e226d7d62bc90ef9b53f05dbcd32f4477932",
+      "sha256": "ea5ef834b17ed7e8bd2128a9e0a341fe596768a9cdc3d81b1d94d04cc6a519ec",
+      "matched": true
+    },
+    {
+      "path": "history-early-workspace.js",
+      "blob": "6615c49f3e46bea89c5bc9565c2945e5ff999d1e",
+      "sha256": "b54193d53446c345660c272d956a6a429b962e0b48bc404205fd5bdea2b66888",
+      "matched": true
+    },
+    {
+      "path": "history-election-catalog.js",
+      "blob": "8b77623fe643e3a9b280298424526ad58a256745",
+      "sha256": "7ada364e9bdfd6063491a79d25cc60d61eafc8c49d2a6922eaf24b635781a485",
+      "matched": true
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "4b6192d37f2f20af812212494d487e1f3dfc7cde",
+      "sha256": "591bb1d9b3e48abe3d76e31c6bae6e712b55d4123793de34840501e257f47cd0",
+      "matched": true
+    },
+    {
+      "path": "index.html",
+      "blob": "e7b7eb7f5433c455e4615546e0f6eddc286fbfff",
+      "sha256": "b4e4f08820f75093c750818ba888841effd652bee897f24e30667dad65d0a3b7",
+      "matched": true
+    },
+    {
+      "path": "map-v60.html",
+      "blob": "19268498895e378cc2e30714a4d34a41b0004341",
+      "sha256": "55d743dc62b263603113f4e0a76c226623c2cf3c78152049463ab85a6d693013",
+      "matched": true
+    },
+    {
+      "path": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+      "blob": "ed1a97655f69cc1827b890f63f10837a7cede509",
+      "sha256": "db5be3c7cfb722d6efcb34fd11d393493a997508bd82920fb75ffd518f3a90bd",
+      "matched": true
+    },
+    {
+      "path": "reports/research-handoffs/20261223-lienchiang1989-town-map.json",
+      "blob": "e921a97e8a179ae5db99fa581852d50192545327",
+      "sha256": "705e080fc37450f795777bf27a23eb2325645787d677402ddfdf0100f3b01aa6",
+      "matched": true
+    },
+    {
+      "path": "reports/research-handoffs/20261224-pr294-scope-replay/review.json",
+      "blob": "82e01074e1ff029283e37f839556687d55902e59",
+      "sha256": "e8e492e924c6fdba4d5d6c1d121066669f5a198494db61d28deeeac27f020b6c",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+      "blob": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603",
+      "sha256": "d08ab2a12bb754d42327d29792531cd7b616ecce5954c2e3e2bcb2e7da64dd18",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/legislative-1989-yilan-official-text.json",
+      "blob": "c8694fe3a42927f68e1d47cc4f8d105414d47a54",
+      "sha256": "97c4d5a09ed65131a1b375117103bd64de6ad2c0172831fe72e9b8dfbc32bdb6",
+      "matched": true
+    }
+  ],
+  "test": "Original archived Python verifier passed. Current exact main targeted node --test tests/history-1989-lienchiang-pr294-display.test.cjs tests/history-1989-lienchiang-town-map.test.cjs passed 4/4, including absent/tampered proof guard and county/town scope isolation. Full release regression and visual success.",
+  "onlineVerification": {
+    "parentActualPublicFilesMatched": 45,
+    "independentScopePublicFilesMatched": 14,
+    "parentCUA": "Actual county 1989 view: Huang Wuren incumbent 是, 10,736 joint votes; cards 2,846 / 2,101 / 73.82%, valid / invalid 待核. Actual switch to town view: exactly four paths, candidate sum 2,065 without county totals, 南竿 actual 834 row. Root verified actual public pages independently; this candidate records that parent-observed browser result, not a second browser observation."
+  },
+  "retainedTasks": [
+    {
+      "taskId": "d1f30fa9c36ed515d5bbf71c",
+      "field": "source_conflict",
+      "auditStatus": "conflict",
+      "county": "全部地区",
+      "recordId": "选区内部候选人票数对账"
+    },
+    {
+      "taskId": "7cad37e4c90bc681b7de54e1",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": "新增分乡镇候选票格（部分档案）"
+    },
+    {
+      "taskId": "d7b54ec5eb5cbc259aa2ef97",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": "新增地方非区域票四项统计（非全域票）"
+    },
+    {
+      "taskId": "0e639931e7aa432c4c76d9be",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "county": "全部地区",
+      "recordId": "已收录候选人（应有名录待核）"
+    },
+    {
+      "taskId": "12095af996a4284d6369e8ec",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": "正式当选标记独立核实"
+    },
+    {
+      "taskId": "631b5eab73bc14502c9a57f5",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": ""
+    },
+    {
+      "taskId": "6f8ac86b7a328a79889944af",
+      "field": "county_returns",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": "已收录县市级少数民族候选票格（部分档案）"
+    },
+    {
+      "taskId": "7ece053d5bf8ca488e701da6",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": "已收录候选人（应有名录待核）"
+    },
+    {
+      "taskId": "862ce54029744ed7a848be29",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": ""
+    },
+    {
+      "taskId": "9e778833992f68fcc5ee8541",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": "原计票清册候选与当选标记核对"
+    },
+    {
+      "taskId": "c07481fb5f5783136797355b",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": ""
+    },
+    {
+      "taskId": "e228b513d37e952074b78651",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": "已收录选区票表（应有目录待核）"
+    },
+    {
+      "taskId": "f3dbda22e42e712b43a3cf48",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": ""
+    },
+    {
+      "taskId": "fca598ed5b3ab14e5ae31bd5",
+      "field": "party",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": "正式推荐政党"
+    },
+    {
+      "taskId": "15fbb3439a4cb22de7424b0c",
+      "field": "gender",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": "候选人性别"
+    },
+    {
+      "taskId": "9a8bd1c6496ce30739362625",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified",
+      "county": "金门县、连江县",
+      "recordId": "当届现任身份"
+    }
+  ],
+  "retainedTaskCount": 16,
+  "taskDependency": {
+    "path": "reports/backfill-task-library.json",
+    "blob": "58fd8c34fb2c6a527f32fb457bd11bd3da1966a0",
+    "sha256": "bfbffdf6da1185b3da5572b8dfadcab422097d1b657326842d2136ee95bd60e7"
+  },
+  "netNewVotes": 0,
+  "netNewStatistics": 0,
+  "netNewMaps": 0,
+  "release": {
+    "releasePR": 1353,
+    "releaseHead": "e8560d6c9296d36a5e9af93cd01f5b79ec661bca",
+    "mergeSha": "579d9defc0ca3a806a27be856fc1b902b05e80e4",
+    "regressionRun": 51606022789,
+    "visualRun": 51606022722,
+    "pagesRun": 51608965610,
+    "verifyLiveRun": 51608967071
+  },
+  "exclusions": [
+    "完整金马分乡票、正式县级票统计、候选原始登记/首次当选公告、三项初报差异、性别推荐、其他现任身份及精确历史边界均仍待核；不得从合报、县候选合计或当选信息反推。",
+    "原14县范围及2全国任务全部保持。仅正式归档原研究精确文件与独立复放验收证据；不改正式数据、地图、审计或任务状态。"
+  ],
+  "closureApproved": true,
+  "freezeApproved": true,
+  "closureCondition": "仅固定研究PR #294的原始交付范围，保护、合并、线上及16项任务已复验；此为受控结案候选回执，仍须由唯一正式发布者合规归档并核对最新依赖后调度，不是已结案/已冻结。不得标记任何上述未结任务完成。"
+}
