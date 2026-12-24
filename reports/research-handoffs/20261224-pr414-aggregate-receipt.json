@@ -1,0 +1,88 @@
+{
+  "research_pr": 414,
+  "original_head": "855465b675fd84f58c1f13413b61fd1dea6d5d52",
+  "reviewed_base": "d24e0ef87776d2d7272df20b6b77d628ec26d79e",
+  "reviewed_runtime_file": "assets/history-local-1994.json",
+  "reviewed_runtime_blob": "a5f1a528356a95d0ba605d46f144afbd9fe7aab7",
+  "scope": "county-wide aggregate of regular township election, not county mayor or any individual township",
+  "formal_existing_fields": 16,
+  "new_formal_fields": 0,
+  "closure_authorized": false,
+  "remaining": "苗栗與彰化原件本輪未能重新讀取；原四份SHA未重算；不核准結案、不更改正式資料或任務範圍。",
+  "matched": [
+    {
+      "key": "regular:1994-01-29:township:桃園縣:county",
+      "county": "桃園縣",
+      "values": {
+        "registered_voters": 891365,
+        "ballots_cast": 646373,
+        "valid_votes": 612280,
+        "invalid_votes": 34093
+      },
+      "candidate_count": 29,
+      "current_profile_candidate_count": 29,
+      "current_source_url": "https://ws.tycg.gov.tw/Download.ashx?n=MDAzLTk35bm06KGM5pS%2F57WE57mULnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTUyL1JlbEZpbGUvMTg1NjAvMTI0MDIyNy8wMDMtOTflubTooYzmlL%2FntYTnuZQucGRm",
+      "source_validation": "official PDF text row re-read, bytes not independently re-downloaded in this round"
+    },
+    {
+      "key": "regular:1994-01-29:township:苗栗縣:county",
+      "county": "苗栗縣",
+      "values": {
+        "registered_voters": 363697,
+        "ballots_cast": 295196,
+        "valid_votes": 284990,
+        "invalid_votes": 10206
+      },
+      "candidate_count": 44,
+      "current_profile_candidate_count": null,
+      "current_source_url": "https://webws.miaoli.gov.tw/Download.ashx?icon=.pdf&n=MTEy5bm057Wx6KiI5bm05aCxICg3MykucGRm&u=LzAwMS9VcGxvYWQvNDE1L3JlbGZpbGUvOTczMi83ODg4NjUvMWUwOGIxN2ItZGI1My00ZDJkLWE5MDAtODA4YjlhMWNjYzRlLnBkZg%3D%3D",
+      "source_validation": "historical PR original hash and locator only; current public original inaccessible"
+    },
+    {
+      "key": "regular:1994-01-29:township:彰化縣:county",
+      "county": "彰化縣",
+      "values": {
+        "registered_voters": 804094,
+        "ballots_cast": 643674,
+        "valid_votes": 614539,
+        "invalid_votes": 29135
+      },
+      "candidate_count": 55,
+      "current_profile_candidate_count": 55,
+      "current_source_url": "https://ctrl.chcg.gov.tw/files/101%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1_16_1081217_2025.pdf",
+      "source_validation": "historical PR original hash and locator only; current public original inaccessible"
+    },
+    {
+      "key": "regular:1994-01-29:township:臺南縣:county",
+      "county": "臺南縣",
+      "values": {
+        "registered_voters": 703292,
+        "ballots_cast": 564270,
+        "valid_votes": 552266,
+        "invalid_votes": 12004
+      },
+      "candidate_count": 86,
+      "current_profile_candidate_count": 86,
+      "current_source_url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/1010718stat001.pdf",
+      "source_validation": "official PDF text row re-read, bytes not independently re-downloaded in this round"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "reports/research-handoffs/20261208-township1994-four-county-aggregates.md",
+      "blob_sha": "068083f60569bf7274c4892f50b67c1067113137"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-township-four-county-aggregate/county-turnout.csv",
+      "blob_sha": "b3311e22ab5b183705db0f9ee87c4095ce6bc780"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-township-four-county-aggregate/provenance.json",
+      "blob_sha": "4812f44ca61d37b1ad2fe48edb6dd59e83fbccf5"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-township-four-county-aggregate/verify.py",
+      "blob_sha": "fec7be7598e8c8ea4a7f4e0a161ad33213c35218"
+    }
+  ]
+}
