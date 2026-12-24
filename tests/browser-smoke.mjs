@@ -6184,7 +6184,7 @@ test('Village multi-ballot export lays out equal effective labels and locally ca
 test('T1994 township partial source records are visible without fabricating votes or colors',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
  await page.goto(base+'#/history/township/1994/'+encodeURIComponent('台南县')+'?level=town');
- await page.waitForFunction(()=>History2022View.routeReady({office:'township',year:1994})&&document.querySelector('#historyCounty').value==='台南县',{},{timeout:90000});
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'township',year:1994})&&document.querySelector('#historyCounty')?.value==='台南县',{},{timeout:90000});
  const partial=page.locator('#historyPartialTownshipReturns');
  await partial.waitFor({state:'visible'});
  assert.equal(await partial.evaluate(n=>n.open),true);
