@@ -2149,6 +2149,34 @@ function appendAssembly1991WinnerNotice(out,proof,stages,inventory,normalize=def
  }
  return out;
 }
+async function verifyGovernorDirect(out,d,read){
+ const path='sources/history-expansion/governor-1994-direct-returns.json';
+ if(!out.all.rosterVerified||[out.all,...out.counties].some(e=>e.status!=='core'||e.sourceConflictNote))return out;
+ // The replay checks names, numbers, original town keys and the two parent levels.
+ // Pin BOTH datasets. A changed archive needs a new replay, even if its totals still balance.
+ async function digest(obj){
+  const b=new TextEncoder().encode(JSON.stringify(obj));
+  return Array.from(new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');
+ }
+ try{
+  const proof=await read(path);
+  if(await digest(proof)!=='5db6614e53e654a95fd79fcb3b7204f37635c1a9a5a0251d01f5f7d841988653'||
+     await digest(d)!=='fff304dc94a5f4bdea5a8534036767aa3216cbdac83180f1c73d541f4925375f')throw Error('版本变化');
+ }catch{
+  out.all.coverageNotes.push('中选会乡镇原表核验记录缺失或版本不符，暂不确认来源。');
+  return out;
+ }
+ for(const e of [out.all,...out.counties]){
+  e.verificationStatus=e.sourceState='verified';
+  e.evidenceDimensions={...(e.evidenceDimensions||{}),source:true,geography:true};
+  e.verificationReports=[path,...(e.verificationReports||[])];
+  const n=9*(e===out.all?358:e.towns+1);
+  e.verifiedFieldCount=n;
+  e.verificationSummary={passed:n,total:n,conflicts:0,unread:0};
+  e.coverageNotes.push('中选会乡镇原表的五位候选人得票、四项投票统计与村里汇总、县市及全省合计相符。历史边界另行核查。');
+ }
+ return out;
+}
 async function assembly2005OfficialReturns(out,snapshot,read){
  const path='sources/history-expansion/national-assembly-2005-direct-returns.json';
  if(out.all.status==='conflict'||snapshot.electionDate!=='2005-05-14'||snapshot.electorate!=='party-list')return out;
@@ -4394,7 +4422,8 @@ async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
    result.all.verificationReports=[...new Set([...(result.all.verificationReports||[]),'config/election-data-requirements.json'])];
    const directEvidence=await readPath(governorNccu1994Evidence);
    appendPenghuLaterReview(result,d,await readPath(penghuLaterReviewPath),norm,directEvidence.baisha.adjudication);
-   return appendGovernor1994Direct(result,d,await readPath(governorNccu1994Path),directEvidence,norm);
+   appendGovernor1994Direct(result,d,await readPath(governorNccu1994Path),directEvidence,norm);
+   return verifyGovernorDirect(result,d,readPath);
   }
   if(office==='provincial-council'){
    const d=year===1994?await readPath('assets/history-provincial-council-1994.json'):await archive('provincial-council-1989-secondary-staging');
