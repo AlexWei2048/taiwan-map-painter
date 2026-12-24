@@ -462,7 +462,40 @@ function checkedCouncil2005IndRosterReference(s){
  }
  return Object.keys(p.additions).length===Object.keys(m.mapRows).length&&used.size===p.after;
 }
+
+function checkedTaoyuan2009RosterReference(s){
+ const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex'),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+ const proofSHA='0df67787f67cf1c489f5615a9f3cfd6ad0ffcd95f8b71c275619a8eb9065402c';
+ const q=read('reports/research-handoffs/20261224-taoyuan2009-roster-reference/proof.json',f=>{const b=fs.readFileSync(f);if(hash(b)!==proofSHA)throw Error('Taoyuan 2009 proof digest');return JSON.parse(b)});
+ const group=s.office+'-'+s.ballot,p=q.files[group],m=s.taoyuan2009RosterReference;
+ const valid=(x,r)=>{if(!r||!x||!eq(x.taoyuan2009RosterReference,{schemaVersion:1,proofSHA256:proofSHA,date:'2011-01-01',exactElectionDayBoundary:false,mapRows:r.mapRows}))return false;
+  const raw={...x};delete raw.taoyuan2009RosterReference;if(Object.hasOwn(raw,'file')){if(raw.file!==r.path)return false;delete raw.file;}
+  return hash(JSON.stringify(raw)+'\n')===r.sourceSHA256;};
+ if(!p||s.year!==2009||s.electionDate!=='2009-12-05'||s.nature!=='regular'||s.countyCode!=='10003'||s.county!=='桃园县'||!valid(s,p)||Object.keys(s.historicalReferenceScope.unitCodes).length!==149||q.exactElectionDayBoundary!==false||q.sourcePins.length!==8||q.summary.strictReferences!==605||q.summary.physicalVillages!==121)return false;
+ if(read(q.officialRosterArchive,f=>hash(fs.readFileSync(f)))!==q.officialRosterArchiveSHA256)return false;
+ const readGeo=(path,digest)=>read(path,f=>{const b=fs.readFileSync(f);if(hash(b)!==digest)throw Error('Taoyuan 2009 dated geometry digest');return JSON.parse(b)});
+ const o=readGeo(q.geometry.oldPath,q.geometry.oldSHA256),source=readGeo(q.geometry.sourcePath,q.geometry.sourceSHA256),extra=readGeo(q.geometry.extraPath,q.geometry.extraSHA256);
+ const base=new Map(o.map(x=>[x.id,x])),sr=new Map(source.map(x=>[x.id,x])),es=new Map(extra.map(x=>[x.id,x]));
+ const gp=read(q.geometry.sourceProof,f=>JSON.parse(fs.readFileSync(f))).counties['10003'];
+ if(o.length!==149||source.length!==321||extra.length!==121||es.size!==121||gp.sourceSHA256!==q.geometry.sourceOriginalSHA256||gp.renderSHA256!==q.geometry.sourceSHA256||gp.exactElectionDayBoundary!==false||gp.referenceDate!=='2011-01')return false;
+ if(o.some(x=>!sr.has(x.id)||x.d!==sr.get(x.id).d||!eq(x.box,sr.get(x.id).box)))return false;
+ const shards=Object.fromEntries(Object.entries(q.files).map(([k,v])=>[k,k===group?s:read(v.path,f=>JSON.parse(fs.readFileSync(f)))]));
+ if(Object.entries(shards).some(([k,x])=>!valid(x,q.files[k])))return false;
+ for(const [tc,t] of Object.entries(q.towns)){
+  const names=Object.values(t.oldRoster).sort();if(names.length!==(tc==='10003020'?81:46)||Object.keys(t.accepted).length!==(tc==='10003020'?77:44))return false;
+  for(const x of Object.values(shards)){const us=x.units.filter(v=>v.townCode===tc);if(us.some(v=>v.unitType!=='village')||!eq(us.map(v=>v.nameOfficial).sort(),names))return false;}
+ }
+ const own=new Map(s.units.map(u=>[u.id,u])),used=new Set(Object.values(s.historicalReferenceScope.unitCodes));
+ for(const [uid,[id,tc,town,name,rc]] of Object.entries(p.mapRows)){
+  const u=own.get(uid),v=es.get(id),raw=sr.get(id),t=q.towns[tc],a=p.additions[uid],st=u?.statistics;
+  if(!u||!v||!raw||!a||!t||t.accepted[id]!==name||t.oldRoster[id]!==name||Object.hasOwn(t.excludedParents,name)||u.unitType!=='village'||u.sourceCode!==null||u.countyCode!=='10003'||u.countyOfficial!=='桃園縣'||u.townCode!==tc||u.townOfficial!==town||u.nameOfficial!==name||u.originalReportingCode!==rc||u.verification!=='source_and_parent_reconciled'||!eq(st,a.statistics)||!['registered_voters','ballots_cast','valid_votes','invalid_votes'].every(k=>Number.isSafeInteger(st[k])&&st[k]>=0)||st.valid_votes+st.invalid_votes!==st.ballots_cast||st.ballots_cast>st.registered_voters||!u.votes.every(x=>Number.isSafeInteger(x[1])&&x[1]>=0)||u.votes.reduce((n,x)=>n+x[1],0)!==st.valid_votes||u.votes.length!==a.voteCells||used.has(id)||base.has(id)||v.townId!==tc||v.townOfficial!==town||v.nameOfficial!==name||v.geoNameOfficial!==name||v.originalReportingKey?.split(':').at(-1)!==rc||!Object.keys(raw).every(k=>eq(raw[k],v[k])))return false;
+  for(const [k,x] of Object.entries(shards)){const rows=Object.entries(q.files[k].mapRows).filter(([,r])=>r[0]===id);if(rows.length!==1||!eq(rows[0][1],[id,tc,town,name,rc])||!x.units.some(w=>w.id===rows[0][0]&&w.nameOfficial===name&&w.originalReportingCode===rc))return false;}
+  used.add(id);
+ }
+ return used.size===270&&Object.keys(p.mapRows).length===121;
+}
 function reconcile(s){
+ if(s?.taoyuan2009RosterReference&&!checkedTaoyuan2009RosterReference(s))return {checks:0,issues:[{scope:s.county,field:"taoyuan2009_roster_reference",state:"conflict"}]};
  if(s?.council2005IndRosterReference&&!checkedCouncil2005IndRosterReference(s))return {checks:0,issues:[{scope:s.county,field:"council2005_indigenous_roster_reference",state:"conflict"}]};
  if(s?.kaohsiung2006RosterReference&&!checkedKaohsiung2006RosterReference(s))return {checks:0,issues:[{scope:s.county,field:'kaohsiung2006_roster_reference',state:'conflict'}]};
  if(s?.year===2004&&s.office==='president'&&s.countyCode==='09007'&&s.coverageScope==='matsu2004_2012_verified_whole_group_reference')return reconcilePresident2004Lienchiang(s);
