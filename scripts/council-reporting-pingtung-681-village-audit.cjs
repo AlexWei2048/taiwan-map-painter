@@ -3,7 +3,7 @@ const A=require('node:assert/strict'),fs=require('node:fs'),path=require('node:p
 const F=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
 const root=path.resolve(__dirname,'..'),src='sources/history-expansion/research/2026-pingtung-council-precincts/';
 const dir='reports/research-handoffs/20261222-pingtung-2026-indigenous-villages/';
-const expected={plains:{units:223,map:222,held:110,partial:31,combined:32,zero:217},mountain:{units:294,map:293,held:103,partial:29,combined:15,zero:108}};
+const expected={plains:{units:223,map:222,held:110,partial:31,combined:32,zero:217,whole:24},mountain:{units:294,map:293,held:103,partial:29,combined:15,zero:108,whole:9}};
 const csv=(file)=>{const b=fs.readFileSync(path.join(root,file)),[hdr,...rows]=b.toString('utf8').trimEnd().split(/\r?\n/),k=hdr.split(',');return {hash:crypto.createHash('sha256').update(b).digest('hex'),rows:rows.map((l,i)=>{const v=l.split(',');A.equal(v.length,k.length);return {...Object.fromEntries(k.map((x,j)=>[x,v[j]])),line:i+2}})}};
 const key=(t,n)=>JSON.stringify([t,n]);
 const norm=(t,n)=>t==='林邊鄉'&&n==='崎峰村'?'崎峯村':n;
@@ -12,7 +12,7 @@ const counts=rs=>Object.fromEntries(F.map(k=>[k,rs.reduce((n,r)=>n+Number(r[k]),
 const votes=(rs,nums)=>Object.fromEntries(nums.map(k=>[k,rs.reduce((n,r)=>n+(parse(r)[k]??0),0)]));
 function audit(read,s,main){
  const b=s.ballot,e=expected[b],scope=read(dir+b+'-scope-sanitized.json'),summary=read(dir+'summary.json')[b];
- A.ok(e);A.deepEqual([s.year,s.office,s.countyCode,s.electionDate,s.coverageScope,s.mapRenderable,s.units.length],[2026,'council','10013','2026-11-28','pt681_'+b+'_disjoint_verified_villages',false,e.units]);
+ A.ok(e);A.deepEqual([s.year,s.office,s.countyCode,s.electionDate,s.coverageScope,s.mapRenderable,s.units.length],[2026,'council','10013','2026-11-28','pt681_'+b+'_disjoint_verified_villages',false,e.units+e.whole]);
  A.equal(s.acceptance.partialCoverage,true);A.equal(s.acceptance.sourceScopeSha256,scope.sha256);
  const source=csv(src+b+'.csv'),parents=csv(src+'town-crosscheck.csv').rows;
  A.equal(source.rows.length,740);A.equal(source.hash,s.acceptance.sourceCsvSha256);
@@ -49,7 +49,7 @@ function audit(read,s,main){
  A.deepEqual(s.candidates.map(c=>[c.id,c.contestId,c.number,c.name,c.party,c.gender,c.incumbent,c.officialElected]).sort(),roster.map(c=>[c.candidacy_id,c.contest_id,c.ballot_number,c.candidate_name,c.party_name,c.gender,c.incumbent_at_election,c.elected_official]).sort());
  const tv=read(dir+b+'-tv-replay.json');A.equal(Object.keys(tv.matched).length,e.units);A.equal(s.provenance.find(x=>x.id==='taiwanvotes').sha256,tv.sha256);
  const seen=new Set(),refs={},geometry=new Map(read('assets/map-villages-current-3.json').map(f=>[f.id,f]));
- for(const u of s.units){
+ for(const u of s.units.filter(u=>u.unitType==='village')){
   const a=accepted.get(u.id);A.ok(a&&!seen.has(u.id));seen.add(u.id);const v=village.get(a.k);A.ok(v);
   A.deepEqual([u.contestId,u.townOfficial,u.nameOfficial,u.townCode,u.town,u.name,u.cecVillageId,u.sourceCode,u.unitType,u.boundaryStatus],[a.cid,a.t,a.n,v.townCode,v.town,v.name,code.get(a.k),null,'village','missing']);
   A.deepEqual(u.stationIds,a.rows.map(r=>r.station));A.deepEqual(u.sourceRows,a.rows.map(r=>r.line));A.deepEqual(u.statistics,counts(a.rows));const nums=Object.keys(parse(a.rows[0])).sort((x,y)=>Number(x)-Number(y));const vt=votes(a.rows,nums);
@@ -60,6 +60,39 @@ function audit(read,s,main){
   if(g&&g.townId===v.townCode&&g.town===v.town&&(g.name===v.name||glyph))refs[u.id]=[ref,g.name];
  }
  A.equal(seen.size,accepted.size);A.deepEqual(s.scopedReference.unitCodes,refs);A.equal(Object.keys(refs).length,e.map);A.equal(s.scopedReference.electionDayLegalBoundary,false);
+ const proofPath='reports/research-handoffs/20261224-pingtung-whole-groups/proof.json',proof=read(proofPath);
+ A.equal(proof.electionDayLegalBoundary,false);A.equal(proof.sourceSHA256,s.scopedReference.sha256);
+ A.equal(proof.sourceCrosscheck[b].sourceCsvSha256,source.hash);A.equal(proof.sourceCrosscheck[b].scopeSha256,scope.sha256);
+ A.equal(s.acceptance.selectedWholeGroups,e.whole);A.equal(s.coverage.selectedWholeGroups,e.whole);A.equal(s.coverage.remainingWithheldCombinedStations,e.combined-e.whole);
+ const groups=s.units.filter(u=>u.unitType==='combined'),proofGroups=proof.ballots[b].accepted;
+ A.equal(groups.length,e.whole);A.equal(proofGroups.length,e.whole);
+ const usedStations=new Set(s.units.filter(u=>u.unitType==='village').flatMap(u=>u.stationIds)),usedCodes=new Set(Object.values(refs).map(x=>x[0]));
+ const occupied=new Set(s.units.filter(u=>u.unitType==='village').map(u=>key(u.townOfficial,u.nameOfficial)));
+ const shapeByCode=new Map(read('assets/village-history/2026-11-26-council-canonical/10013.json').map(f=>[f.id,f]));
+ const labels=r=>r.reported_scope.split('、').map(n=>key(r.historical_town,n.trim()));
+ const positive=r=>F.some(k=>Number(r[k])>0)||Object.values(parse(r)).some(v=>v>0);
+ const eligibleGroups=new Map();
+ for(const r of source.rows){
+  const names=labels(r),members=new Set(names);
+  if(names.length<2||Number(r.registered_voters)<=0||names.some(k=>occupied.has(k)||!village.has(k)||!code.has(k))||usedStations.has(r.station)||names.some(k=>/林邊鄉.*崎[峰峯]村/.test(k)))continue;
+  if(JSON.stringify([...members].sort())!==JSON.stringify([...(active.get(r.station)||[])].sort()))continue;
+  if(source.rows.some(q=>q!==r&&[...new Set([...labels(q),...(active.get(q.station)||[])])].some(k=>members.has(k))&&(positive(q)||usedStations.has(q.station)||[...new Set([...labels(q),...(active.get(q.station)||[])])].some(k=>!members.has(k)))))continue;
+  eligibleGroups.set(r.station,r);
+ }
+ A.equal(eligibleGroups.size,e.whole);
+ const seenGroups=new Set(),m={};
+ for(const u of groups){
+  const st=u.stationIds?.[0],r=eligibleGroups.get(st),a=proofGroups.find(x=>x.row.station===st);
+  A.ok(r&&a&&!seenGroups.has(st)&&!usedStations.has(st));seenGroups.add(st);usedStations.add(st);
+  const names=r.reported_scope.split('、'),t=r.historical_town,keys=labels(r),v0=village.get(keys[0]),rawRow=station.get(st);
+  A.deepEqual(u,a.unit);A.deepEqual(a.raw,rawRow);A.deepEqual([u.id,u.contestId,u.townOfficial,u.nameOfficial,u.sourceCode,u.townCode,u.printedVillageLabels,u.stationIds,u.sourceRows],['2026-11-28:'+r.contest_id+':'+t+':'+r.reported_scope,r.contest_id,t,r.reported_scope,null,v0.townCode,names,[st],[r.line]]);
+  A.deepEqual(u.statistics,counts([r]));A.deepEqual(u.votes,Object.entries(parse(r)).map(([n,v])=>[ids.get(key(r.contest_id,n)),v]));
+  A.deepEqual(a.taiwanVotes.candidateTotals,parse(r));A.equal(a.taiwanVotes.matchesOriginalGroupTotals,true);
+  const members=keys.map((k,i)=>{const row=village.get(k),c=row.townCode+code.get(k),g=shapeByCode.get(c);A.ok(row&&g&&!usedCodes.has(c)&&g.canonicalSource==='nlsc-2026-11-26-unsimplified');A.equal(g.townId,u.townCode);A.equal(g.name,row.name);usedCodes.add(c);return [c,g.name,names[i]]});
+  A.deepEqual(a.referencePins,members);m[u.id]=members;checks+=F.length+u.votes.length+members.length;
+ }
+ A.deepEqual(s.wholeGroupReference2026.unitCodes,m);A.equal(s.wholeGroupReference2026.electionDayLegalBoundary,false);
+
  for(const [cid,rs] of byContest){
   const c=main.contests.find(x=>x.contest_id===cid),cr=roster.filter(x=>x.contest_id===cid);A.ok(c&&cr.length);
   A.deepEqual(counts(rs),Object.fromEntries(F.map(k=>[k,c[k]])));A.deepEqual(votes(rs,cr.map(x=>x.ballot_number)),Object.fromEntries(cr.map(x=>[x.ballot_number,x.votes])));checks+=F.length+cr.length;

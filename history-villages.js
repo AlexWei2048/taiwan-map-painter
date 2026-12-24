@@ -373,6 +373,8 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
   const scope=note('新竹县少数民族议员：平地167个单村及3个合报；山地176个单村及2个合报，不是全乡或全选区合计。着色采用2026-11-26参考图资，非投票日法定边界；合报整组着色、不拆票。');
   scope.id='villageHsinchu811Scope';host.append(scope);
  }
+ const pt681=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^pt681_(plains|mountain)_disjoint_verified_villages$/.test(s.coverageScope||''));
+ if(pt681){const scope=note('屏东县少数民族议员：平地223个单村里及24组合报，山地294个单村里及9组合报，仅显示已核范围而非县或选区总票；使用2026-11-26参考图资，非投票日法定边界，合报整组显示、不拆票；其余范围继续待核。');scope.id='villagePingtung681Scope';host.append(scope);}
  const hsinchuMountainScope=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='hc777_ten_disjoint_source_villages');
  if(hsinchuMountainScope){
   const scope=note('新竹县山地少数民族议员：这里只列尖石、宝山、五峰共10个已核实的村里，不是全乡或全选区合计。着色仅用 2026-11-26 参考图资，非投票日法定边界；不把原印合报分给单里，剩余范围待核。');

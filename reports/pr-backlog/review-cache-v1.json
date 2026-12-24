@@ -4748,14 +4748,14 @@
     },
     {
       "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewedAtMain": "fee4045fdf9a5a1c854349a9a28c01a246a955d7",
+      "reviewedBy": "蛋卷（正式发布执行者；独立原件复验）",
+      "reviewedAtMain": "2997c57f108fbef0e1cf465c8d3f074459d6f49b",
       "disposition": "verified",
-      "closureApproved": false,
-      "freezeApproved": false,
+      "closureApproved": true,
+      "freezeApproved": true,
       "number": 406,
       "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
-      "reviewId": "20261220-406-yunlin-20-adopted",
+      "reviewId": "20261224-pr406-original-and-current-live-verified",
       "scope": "data",
       "taskKeys": [
         "regular:68c6499eda0fef1011661ab0",
@@ -4779,9 +4779,7 @@
         "regular:7ce95349ead774b1b160f3a9",
         "regular:bebdf5125fd4cbfe57633981"
       ],
-      "remaining": [
-        "早期追加六条已有旧生产运行成功及现行文件复核，但未找到该次正式发布PR；不纳入自动结案。"
-      ],
+      "remaining": [],
       "dependencies": [
         {
           "kind": "rule",
@@ -4811,7 +4809,7 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
         },
         {
           "kind": "rule",
@@ -4851,22 +4849,27 @@
         {
           "kind": "production",
           "path": "assets/history-local-1994-council.json",
-          "blob": "375bfc108768623311cc14695886ea66ba752e4e"
+          "blob": "eef23139f6c85e8b5910cb38f07ad4f9be26eebb"
         },
         {
           "kind": "runtime",
           "path": "index.html",
-          "blob": "f090ee15d5647892c19d43369601795aeb9ad36c"
+          "blob": "1a2598c5c6d64d9f6d91ad1d6bd5928e7d365ea5"
         },
         {
           "kind": "runtime",
           "path": "history-loader.js",
-          "blob": "a40c9642a9ccad4b758e807463e97e183e88e2f1"
+          "blob": "3f618d4c61339e688f70bceaafa360d57ce19313"
         },
         {
           "kind": "runtime",
           "path": "history-provincial-council.js",
-          "blob": "57de5c5ec7f2e1dbc803e0b7b396cdb4a5866287"
+          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261224-pr406-original-and-current-live-revalidation.json",
+          "blob": "04f1e4029e75bdfbe53a2fd80b31480e02c6f041"
         }
       ],
       "initialRelease": {
@@ -5065,11 +5068,26 @@
             "incumbent": true,
             "sourceSha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
           }
-        ]
+        ],
+        "scopeProof": "reports/pr-backlog/20261224-pr406-original-and-current-live-revalidation.json",
+        "currentLiveCheckpointNotOriginalAdoption": true,
+        "originalImagesReacquiredExact": 5,
+        "originalImagesVisuallyReviewed": 5,
+        "onlineFileExact": true
       },
       "exclusions": [
-        "主库另两条不属于原头；不改第六区末席争议或表决、票数，不由缺席推定非现任。"
-      ]
+        "主库另两条不属于原头；不改第六区末席争议或表决、票数，不由缺席推定非现任。",
+        "原件为投票前议事录而非投票日人事簿，保留证据置信及限制；现行20项来源及既有附加2条均保持。#1335是经保护的当前正式文件版本检查点，不冒称六条首次引入PR。"
+      ],
+      "release": {
+        "releasePR": 1335,
+        "releaseHead": "b6e4ea2182fc5b2fb174b19b2cbf19c422d8de1d",
+        "mergeSha": "ab2907411c20a54dbe5858b20c786b59c27a4f33",
+        "regressionRun": 51460028687,
+        "visualRun": 51460028663,
+        "pagesRun": 51463465983,
+        "verifyLiveRun": 51463468537
+      }
     },
     {
       "number": 409,

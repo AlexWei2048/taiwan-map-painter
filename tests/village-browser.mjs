@@ -547,19 +547,20 @@ test('Village 2026 general returns use distinct contests and never substitute re
  }
  // Pingtung now has independently verified, partial returns for both ballots.
  const pt=await page(t,route('council',2026,'屏东县'));
- for(const [value,units,matched,valid,contests] of [
-  ['plains',223,222,1064,['08']],['mountain',294,293,27257,['09','10','11','12','13','14','15','16']]
+ for(const [value,units,matched,groups,valid,contests] of [
+  ['plains',247,222,24,1118,['08']],['mountain',303,293,9,27273,['09','10','11','12','13','14','15','16']]
  ]){
   await pt.selectOption('#villageBallot',value);
-  await pt.waitForFunction(([b,n])=>HistoryVillages.getData()?.d.ballot===b&&document.querySelectorAll('#villageMap path[data-unit]').length===n,[value,matched]);
+  await pt.waitForFunction(([b,n,g])=>HistoryVillages.getData()?.d.ballot===b&&HistoryVillages.getData().matches.size===n&&HistoryVillages.getData().combined.size===g&&document.querySelectorAll('#villageMap path[data-unit]').length===n+g,[value,matched,groups]);
   const data=await pt.evaluate(()=>{
    const d=HistoryVillages.getData(),s=d.shards[0],g=d.geometryByCounty.get('10013');
-   return {units:d.units.length,matches:d.matches.size,valid:d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),
+   return {units:d.units.length,matches:d.matches.size,combined:d.combined.size,valid:d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),
     contests:[...new Set(d.units.map(u=>u.districtCode))].sort(),partial:s.coverage.status,
     reference:g.status,legal:g.exactElectionDayBoundary,
-    distinct:d.units.every(u=>u.unitType==='village'&&u.votes.every(([id])=>id.startsWith('council:10013:'+u.districtCode+':')))};
+    distinct:d.units.every(u=>['village','combined'].includes(u.unitType)&&u.votes.every(([id])=>id.startsWith('council:10013:'+u.districtCode+':')))&&(d.units.filter(u=>u.unitType==='combined').every(u=>d.combined.has(u.id)&&!d.matches.has(u.id)))};
   });
-  assert.deepEqual(data,{units,matches:matched,valid,contests,partial:'partial',reference:'current_reference',legal:false,distinct:true});
+  assert.deepEqual(data,{units,matches:matched,combined:groups,valid,contests,partial:'partial',reference:'current_reference',legal:false,distinct:true});
+  assert.match(await pt.locator('#villagePingtung681Scope').innerText(),/223个单村里及24组合报.*294个单村里及9组合报.*不拆票/);
  }
  // Penghu has no included minority-ballot council returns; never substitute its regional results.
  const missing=await page(t,route('council',2026,'澎湖县'));
@@ -692,7 +693,7 @@ test('Village all council maps preserve separate partial Pingtung returns and mi
  await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('[data-village-ballot-map]').length===3);
  assert.equal(await p.locator('#villageBallot option[value=all]').textContent(),'所有议员');
  assert.equal(await p.locator('[data-village-ballot=regional] [data-village-ballot-map]').count(),1);
- for(const [ballot,matched] of [['plains',222],['mountain',293]]){
+ for(const [ballot,matched] of [['plains',246],['mountain',302]]){
   const q=p.locator('[data-village-ballot="'+ballot+'"]');
   assert.equal(await q.locator('[data-village-ballot-map] path[data-unit]').count(),matched);
   assert.match(await q.innerText(),/部分合报、历史边界或个别字段仍待核/);
