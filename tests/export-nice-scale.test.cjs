@@ -6,7 +6,8 @@ test('whole-unit export map scale bars prefer readable multiples without distort
   A.ok(Math.abs(unit-Math.round(unit))<1e-8,'integer metres or kilometres');
   A.ok(km*px>=60&&km*px<=145.00001,'bar remains close to the intended physical width');
  }
- A.equal(C.niceScaleDistance(28.34,100),5);
+ A.equal(C.niceScaleDistance(28.34,120),5);
+ A.equal(C.niceScaleDistance(16.6,120),7);
  A.equal(C.niceScaleDistance(44.66,100),2);
  A.equal(C.niceScaleDistance(2000,100),.05);
  A.equal(C.niceScaleDistance(28.34,100,115),4);

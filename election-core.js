@@ -131,7 +131,7 @@
   if(!(pixelsPerKm>0&&target>0&&max>0))return 0;
   const unit=target/pixelsPerKm<1?.001:1,desired=target/(pixelsPerKm*unit),maxValue=max/(pixelsPerKm*unit);
   const preferred=[5,10,15,20,25,30,40,50,75,100,150,200,250,300,400,500,750,1000,1500,2000,2500,3000,4000,5000];
-  const ranked=preferred.filter(v=>v<=maxValue&&v>=desired*.62&&v<=desired*1.45).sort((a,b)=>Math.abs(a-desired)-Math.abs(b-desired)||b-a);
+  const ranked=preferred.filter(v=>v<=maxValue&&v>=desired*.8&&v<=desired*1.2).sort((a,b)=>Math.abs(a-desired)-Math.abs(b-desired)||b-a);
   const whole=ranked[0]??Math.max(1,Math.min(Math.floor(maxValue),Math.round(desired)));
   return whole*unit;
  }
