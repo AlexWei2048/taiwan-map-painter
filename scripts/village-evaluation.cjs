@@ -614,7 +614,7 @@ function publish(read,save,report,tasks,recorded,summary){
     const checked=spec.auditArchive(read,read(r.file),g.file);
     r.reportingArchiveRowsIncludedInFormal=checked.linked;
     r.reportingArchiveOnlyRows=checked.archiveOnly;
-    r.reportingArchiveStatisticsAlreadyPublished=0;
+    r.reportingArchiveStatisticsAlreadyPublished=checked.linked*4;
     r.state='partial';r.status.votes=r.status.statistics='partial_verified';
     tasks.push({id:'village:'+r.id+':remaining-print-scope',year:r.year,office:r.office,ballot:r.ballot,county:r.county,state:'pending',
       fields:['remaining_village_returns','remaining_village_statistics','combined_units','ballot_specific_station_mapping'],dataFile:r.file});

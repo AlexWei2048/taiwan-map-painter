@@ -5,7 +5,7 @@ const oldFile=b=>'assets/village-precincts/2026-council-reporting-10002-'+b+'.js
 const dataFile=b=>'assets/village-elections/2026-council-'+b+'/10002.json';
 const acc=(rows,field,keys)=>Object.fromEntries(keys.map(k=>[k,rows.reduce((n,r)=>n+(r[field]?.[k]??0),0)]));
 const members=lines=>[...new Set(lines.join('').split(/[、，,]+/u).map(s=>s.trim()).filter(Boolean))].sort();
-function audit(read,s,main){
+function auditExisting(read,s,main){
  const proof=read(dir+'reconcile-result.json'), geom=read(dir+'geometry-result.json');
  const expected=s.ballot==='plains'?[123,140,['11'],29]:[109,110,['12','13'],15];
  const ext=read('reports/research-handoffs/20261223-yilan-807-extension/proof.json'), direct=new Map(ext.candidate.filter(x=>x.ballot===s.ballot).map(x=>[x.id,x]));
@@ -75,4 +75,6 @@ function localTown(read,town){
  const p=read('assets/village-elections/2026-council-regional/10002.json');
  return p.units.find(u=>u.townOfficial===town)?.town;
 }
+const whole=require('./council-reporting-hcyl-whole-groups.cjs');
+function audit(read,s,main){const {base,groups}=whole.check(read,s,main);const old=auditExisting(read,base,main);return {checks:old.checks+groups.reduce((n,u)=>n+u.votes.length+4,0),issues:old.issues};}
 module.exports={audit,dataFile,oldFile};

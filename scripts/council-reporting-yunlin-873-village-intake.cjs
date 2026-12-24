@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const stats=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
 const expected={plains:{district:'07',rows:162,stations:226,cells:486,adopted:545,county:679},mountain:{district:'08',rows:139,stations:191,cells:556,adopted:539,county:703}};
 const evidence='sources/villages/2026-yunlin-indigenous-village-intake/replay.json';
-function audit(read,s,parent){
+function auditSingles(read,s,parent){
  const w=expected[s.ballot],c='council:10009:'+w.district;
  const raw=read('assets/village-precincts/2026-council-'+s.ballot+'-10009.json');
  const p=read(evidence).ballots[s.ballot];
@@ -35,6 +35,28 @@ function audit(read,s,parent){
  for(const k of fields){const n=contest[k]??cand.find(i=>i.candidacy_id===k).votes;assert.equal(subset[k]+remaining[k],n);assert.deepEqual(s.coverage.checks[k],{adopted:subset[k],withheld:remaining[k],county:n});assert.deepEqual(p.coverage.checks[k],s.coverage.checks[k]);}
  return {checks:fields.length,issues:[]};
 }
+const groupProof='reports/research-handoffs/20261224-yunlin-whole-groups/proof.json';
+function audit(read,s,parent){
+ const groups=s.units.filter(u=>u.unitType==='combined');
+ if(!groups.length)return auditSingles(read,s,parent);
+ assert.equal(groups.length,1);const u=groups[0],e=read(groupProof),p=e.ballots[s.ballot];
+ assert.equal(e.source.sha256,'2c8424c927872bcdcd7148b99321f9e6c46781652575c2a03ae254ed74c56a2f');assert.equal(e.noElectionDayBoundaryCertified,true);
+ assert.deepEqual(u,p.unit);assert.equal(u.sourceCode,null);assert.equal(u.originalReportingKey,p.sourceArchiveReportingKey);
+ const r=read('assets/village-precincts/2026-council-'+s.ballot+'-10009.json');
+ const station=r.stations.find(x=>x.station===u.stationIds[0]),zero=r.stations.find(x=>x.station===p.zeroStation.station);
+ assert.deepEqual(station,p.rawStation);assert.deepEqual(zero,p.zeroStation);
+ assert.deepEqual(u.statistics,station.statistics);assert.deepEqual(u.votes,station.votes.map(v=>[v[0],v[2]]));
+ assert.ok(stats.every(k=>zero.statistics[k]===0)&&zero.votes.every(v=>v[2]===0));
+ assert.equal(station.originalVillageLabel,u.nameOfficial);assert.equal(station.townOfficial,u.townOfficial);
+ assert.ok(s.units.filter(x=>x.id!==u.id).every(x=>!x.stationIds.includes(station.station)&&!x.stationIds.includes(zero.station)&&!(x.townOfficial===u.townOfficial&&[...p.memberNamesAsDirectory,...u.printedVillageLabels].includes(x.nameOfficial))));
+ assert.deepEqual(Object.keys(s.wholeGroupReference2026.unitCodes),[u.id]);assert.deepEqual(s.wholeGroupReference2026.unitCodes[u.id].map(x=>x[0]),p.geometryCodes);
+ assert.equal(s.wholeGroupReference2026.electionDayLegalBoundary,false);assert.equal(s.coverage.selectedWholeGroups,1);
+ const base=structuredClone(s);base.units=base.units.filter(x=>x.id!==u.id);delete base.coverage.selectedWholeGroups;
+ for(const [k,v] of Object.entries({...u.statistics,...Object.fromEntries(u.votes)})){assert.ok(Number.isSafeInteger(v)&&v>=0);base.coverage.checks[k].adopted-=v;base.coverage.checks[k].withheld+=v;assert.ok(base.coverage.checks[k].adopted>=0);}
+ const old=auditSingles(read,base,parent);assert.deepEqual(old.issues,[]);
+ return {checks:old.checks+stats.length+u.votes.length,issues:[]};
+}
+
 function auditArchive(read,s,file){
  const expectedFile='assets/village-precincts/2026-council-reporting-10009-'+s.ballot+'-873-original.json';
  assert.equal(file,expectedFile);assert.equal(s.coverage.status,'partial');
@@ -45,6 +67,13 @@ function auditArchive(read,s,file){
  assert.deepEqual(u.stationEvidence.map(e=>e.station),[station]);
  const members=s.ballot==='plains'?['七座里','公舘里','公館里']:['瓦磘村','鹿北村'];
  assert.ok(u.originalMembers.length>1&&u.originalMembers.every(m=>members.includes(m)));
+ const linked=s.units.filter(x=>x.originalReportingKey===u.reportingKey);
+ if(linked.length){
+  assert.equal(linked.length,1);const v=linked[0];assert.equal(v.unitType,'combined');assert.deepEqual(v.stationIds,[station]);
+  assert.deepEqual(v.statistics,u.statisticsAfter);assert.deepEqual(Object.fromEntries(v.votes),u.candidateVotesControlOnly);
+  assert.ok(s.units.filter(x=>x.id!==v.id).every(x=>!x.stationIds.includes(station)&&!(x.townOfficial===u.townOfficial&&members.includes(x.nameOfficial))));
+  return {linked:1,archiveOnly:0};
+ }
  assert.ok(s.units.every(x=>!x.stationIds.includes(station)&&!(x.townOfficial===u.townOfficial&&members.includes(x.nameOfficial))));
  return {linked:0,archiveOnly:a.units.length};
 }
