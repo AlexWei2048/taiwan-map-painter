@@ -170,7 +170,7 @@
  versions['history-local.js']='20261223-mayor-town-label-v1';
  versions['history-candidate-archive.js']='20261223-assembly169-variants-v1';
  Object.assign(versions,{'history-presidential.js':'20261223-president2004-initial-v1','history-2022.js':'20261223-president2004-initial-v1'});
- versions['history-2022.js']='20261223-archive-observer-v1';
+ versions['history-2022.js']='20261224-partial-township-display-v1';
  Object.assign(versions,{'history-early-workspace.js':'20261223-all-map-layout-v1','history-by-election-ui.js':'20261223-history-scope-fit1','history-villages.css':'20261223-all-map-layout-v1'});
  Object.assign(versions,{'history-by-election-core.js':'20261224-four-whole-groups-v1','history-by-election-ui.js':'20261224-four-whole-groups-v1'});
  Object.assign(versions,{'history-by-election-core.js':'20261224-yangmei-legacy-groups-v1','history-by-election-ui.js':'20261224-yangmei-legacy-groups-v1'});
