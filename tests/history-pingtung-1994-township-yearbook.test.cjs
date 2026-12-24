@@ -385,7 +385,7 @@ test('source-mirror and evidence queue retain all incomplete scopes, source-deri
  assert.deepEqual(knownVotes.sort(),derived.map(x=>x[0]).sort());
  const counts={};for(const t of queue.tasks)for(const f of t.known)counts[f]=(counts[f]||0)+1;
  assert.deepEqual(queue.evidence_coverage,counts);
- assert.equal(counts.profile_record,130);assert.equal(counts.complete_turnout_profile,130);assert.equal(counts.candidate_count,131);assert.equal(counts.winner_vote_record,24);
+ assert.equal(counts.profile_record,151);assert.equal(counts.complete_turnout_profile,151);assert.equal(counts.candidate_count,152);assert.equal(counts.winner_vote_record,25);
  assert.equal(queue.pingtung_yearbook_partial_review.complete_candidate_returns_added,0);
 });
 

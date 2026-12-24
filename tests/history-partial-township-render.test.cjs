@@ -109,3 +109,13 @@ test('Tainan newly sourced 30 township profiles display without duplicated Qigu 
  const focus=render('',JSON.stringify(['臺南縣','永康市']),true);
  assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='永康市'));
 });
+
+
+test('Taichung new partial profiles and Shinshe sole-candidate source marker; Dongshi variant remains unknown',()=>{
+ const county=render('臺中縣');const rows=county.rows.filter(r=>r.length===10);assert.equal(rows.length,21);assert.equal(new Set(rows.map(r=>r[0])).size,21);
+ assert.ok(county.rows.some(r=>r[0]==='新社鄉'&&r.includes('陳萬通')&&r[1]==='—'&&r[5]==='—'&&r[6]==='13,477推'));
+ assert.ok(county.rows.some(r=>r[0]==='東勢鎮'&&r.includes('楊明諭')&&r[6]==='—'));
+ assert.ok(county.rows.some(r=>r[0]==='清水鎮'&&r.includes('吳金生')&&r[6]==='22,567'));
+ assert.ok(county.links.some(l=>l.includes('00000159.pdf')));
+ const focus=render('',JSON.stringify(['臺中縣','新社鄉']),true);assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='新社鄉'));
+});
