@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "4ee4299a1a437250eefe08f67af56b35f9bae1f0",
+  "revision": "9dd9886cdffed30c57dea9ee040835542d3a3e9c",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5600,
+  "taskCount": 5581,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 193,
     "P3": 3716,
-    "P4": 815
+    "P4": 796
   },
   "byYear": {
     "1989": 639,
     "1990": 250,
     "1991": 259,
     "1992": 115,
-    "1994": 1796,
+    "1994": 1777,
     "1995": 78,
     "1996": 170,
     "1998": 279,
@@ -42,7 +42,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1793,
+    "council": 1774,
     "legislative": 1128,
     "provincial-council": 298,
     "township": 906,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 51,
-    "missing": 1172,
+    "missing": 1153,
     "unverified": 4137,
     "partial": 240
   },
@@ -124338,28 +124338,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "0393cc0dfc33b659746657b7",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:南投县:regional:第4选举区:7",
-      "name": "林汉梁",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "03ce0699823e910a12c6dce7",
       "year": 1994,
       "office": "council",
@@ -124568,28 +124546,6 @@
       "recordId": "1994-council-counties:花莲县:regional:第1选举区:9",
       "name": "许家琛",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "0782884336f2b137ba3b2058",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:南投县:regional:第1选举区:21",
-      "name": "陈宗文",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -125086,28 +125042,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "0ef9b4559f1f1192dd87f4e1",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:南投县:regional:第1选举区:14",
-      "name": "陈俊廷",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "0f45f1c6cf17fa9f2b8fe161",
       "year": 1994,
       "office": "council",
@@ -125504,28 +125438,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "13cc0f84a30bd43691f0cc78",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:南投县:regional:第5选举区:3",
-      "name": "童木相",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "14260602d98e3147ce837158",
       "year": 1994,
       "office": "council",
@@ -125624,28 +125536,6 @@
       "recordId": "1994-council-counties:台南县:regional:第10选举区:4",
       "name": "王敏星",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "15d2e6227c45c908feb4b764",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:南投县:regional:第2选举区:1",
-      "name": "林朝瀥",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -125998,28 +125888,6 @@
       "recordId": "1994-council-counties:云林县:regional:第1选举区:2",
       "name": "江春生",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "1bee31b875e689b3993ca35e",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:南投县:regional:第4选举区:1",
-      "name": "赖庆辉",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -126570,28 +126438,6 @@
       "recordId": "1994-council-counties:台南县:regional:第6选举区:3",
       "name": "陈永昌",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "27d53c1ac133b785e5d300e5",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:南投县:regional:第1选举区:13",
-      "name": "赖光复",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -127352,28 +127198,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "33f0a6ff42743fe7c43092b9",
-      "year": 1994,
-      "office": "council",
-      "electorate": "mountain",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:南投县:mountain:第6选举区:3",
-      "name": "邵阳正华",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "348ae1b91bbd05d454228adc",
       "year": 1994,
       "office": "council",
@@ -127384,28 +127208,6 @@
       "recordId": "1994-council-counties:台南县:regional:第6选举区:2",
       "name": "林文定",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "34b5125fb0352bd4f6489a59",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:南投县:regional:第1选举区:8",
-      "name": "蔡玉祥",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -129288,28 +129090,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "554b7a580d74f9b2eb20cbf4",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:南投县:regional:第1选举区:5",
-      "name": "简朝日",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "55823a87f48f5eb7ea3ba8d8",
       "year": 1994,
       "office": "council",
@@ -129552,28 +129332,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "5942dfdf9dd68df6bd8297a6",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:南投县:regional:第1选举区:17",
-      "name": "李哲昕",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "59ab67986740215b9e8260b8",
       "year": 1994,
       "office": "council",
@@ -129606,28 +129364,6 @@
       "recordId": "1994-council-counties:花莲县:regional:第2选举区:1",
       "name": "林沧淯",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "59fa9f84b139eb10ee7a25cc",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:南投县:regional:第3选举区:8",
-      "name": "彭贵呈",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -129716,28 +129452,6 @@
       "recordId": "1994-council-counties:台南县:regional:第2选举区:7",
       "name": "吴逢麟",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "5b24d2b32aa6522c7c14671b",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:南投县:regional:第3选举区:9",
-      "name": "陈元道",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -131114,50 +130828,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "74cd332486d03ac4820da52f",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:南投县:regional:第2选举区:6",
-      "name": "许国芳",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "770333e9cec53d3ca02a11ed",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:南投县:regional:第5选举区:14",
-      "name": "徐仁和",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "779133ca63338f27366c413a",
       "year": 1994,
       "office": "council",
@@ -131586,28 +131256,6 @@
       "recordId": "1994-council-counties:屏东县:regional:第1选举区:16",
       "name": "张燕云",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "8055910db90e5548693abc44",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:南投县:regional:第1选举区:4",
-      "name": "陈志永",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -137868,28 +137516,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "eef57c79f64a720dc9b2329d",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:南投县:regional:第2选举区:8",
-      "name": "黄树潭",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "eefc92a958643adefade6c32",
       "year": 1994,
       "office": "council",
@@ -138340,28 +137966,6 @@
       "recordId": "1994-council-counties:台南县:regional:第3选举区:5",
       "name": "岩顺天",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "f437afb67556b57bd85a5a9b",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:南投县:regional:第5选举区:1",
-      "name": "童志诚",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -138912,28 +138516,6 @@
       "recordId": "1994-council-counties:台东县:plains:第8选举区:1",
       "name": "阳金元",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ff31ae0dfbb66d8b600207f9",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:南投县:regional:第5选举区:11",
-      "name": "蔡文华",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
