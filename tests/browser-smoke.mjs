@@ -6076,7 +6076,15 @@ test('Presidential 2004 Taichung West original 23 village rows and 22 reference 
  const s=JSON.parse(await readFile(new URL('../assets/village-elections/2004-president-regional/10019.json',import.meta.url),'utf8'));
  const p=await pageFor(t,{width:1200,height:840},false);await p.goto(base+'#/history/president/2004/'+encodeURIComponent('台中市')+'?level=village&villageBallot=regional');
  await p.waitForFunction(()=>window.HistoryVillages?.getData()?.geometryByCounty?.get('10019')?.status==='historical_reference');
- assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.geometryByCounty.get('10019').exactElectionDayBoundary]}),[211,172,false]);
+ // Two North District original records receive independently proven historical references in this batch.
+ const broad=JSON.parse(await readFile(new URL('../reports/research-handoffs/20261224-president2004-broad-ris-reference/proof.json',import.meta.url),'utf8')).counties['10019'];
+ assert.equal(broad.mapsBefore,172);assert.equal(broad.mapsAfter,174);
+ const added=Object.entries(broad.added).map(([id,row])=>[id,row.mapId]);
+ assert.deepEqual(added,[['10:019:00:050:0080','10019050022'],['10:019:00:050:0081','10019050024']]);
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.geometryByCounty.get('10019').exactElectionDayBoundary]}),[211,174,false]);
+ assert.deepEqual(await p.evaluate(rows=>rows.map(([id])=>[id,HistoryVillages.getData().matches.get(id)?.id]),added),added);
+ const west=await p.evaluate(()=>{const d=HistoryVillages.getData(),u=d.units.filter(x=>x.townCode==='10019040');return [u.length,u.filter(x=>d.matches.has(x.id)).length,d.matches.has('10:019:00:040:0035')]});
+ assert.deepEqual(west,[23,22,false]);
  const u=s.units.find(x=>x.townCode==='10019040'&&x.originalReportingCode==='0026');await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
  assert.deepEqual(await p.evaluate(id=>HistoryVillages.getData().units.find(u=>u.id===id).votes,u.id),u.votes);
 });
