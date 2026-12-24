@@ -512,7 +512,32 @@ function checkedTaoyuan2009YangmeiReference(s){
  }
  return used.size===299;
 }
+function checkedMiaoli2009ZhunanReference(s){
+ try{
+  const crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex'),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),proofSHA='4b6728dd76677e413aaf7bed11bcb7aa0b5a5347858dc9fbd8e30d52c7cff365',dir='reports/research-handoffs/20261224-miaoli2009-zhunan-reference/';
+  const q=read(dir+'proof.json',f=>{const b=fs.readFileSync(f);if(hash(b)!==proofSHA)throw Error('Zhunan proof digest');return JSON.parse(b)});
+  const p=q.files[s.office+'-'+s.ballot],m=s.miaoli2009ZhunanReference;
+  if(!p||s.year!==2009||s.electionDate!=='2009-12-05'||s.nature!=='regular'||s.countyCode!=='10005'||s.county!=='苗栗县'||!eq(m,{schemaVersion:1,proofSHA256:proofSHA,date:'2011-01-01',exactElectionDayBoundary:false,mapRows:p.mapRows})||q.exactElectionDayBoundary!==false||q.summary.strictCandidates!==105||q.summary.physicalVillages!==21)return false;
+  const raw={...s};delete raw.miaoli2009ZhunanReference;if(Object.hasOwn(raw,'file')){if(raw.file!==p.path)return false;delete raw.file}
+  const bytes=Buffer.from(JSON.stringify(raw)+'\n');if(crypto.createHash('sha1').update(Buffer.concat([Buffer.from('blob '+bytes.length+'\0'),bytes])).digest('hex')!==p.baseBlob)return false;
+  if(read(q.officialRosterArchive,f=>hash(fs.readFileSync(f)))!==q.officialRosterArchiveSHA256)return false;
+  const readHash=(path,digest)=>read(path,f=>{const b=fs.readFileSync(f);if(hash(b)!==digest)throw Error('Zhunan source digest');return JSON.parse(b)});
+  const roster=readHash(dir+q.officialRosterSubset,'a1ec19ba0992d98d86b9e1825df58b000602d787a3bf78b750667d07b9099366'),profile=readHash(dir+p.sourceFile,p.sourceSHA256);
+  if(Object.keys(roster).length!==8||Object.keys(roster['98-06.zip'].rows).length!==23||Object.keys(roster['98-12.zip'].rows).length!==25)return false;
+  const src=readHash(q.geometry.sourcePath,q.geometry.proofRecord.renderSHA256),extra=readHash('assets/village-history/2011-01-01/10005-2009-zhunan-reference.json','7f487e98530c90c6b8c83a3f1084598c0e071297f76ce17640fd20d7957194b1'),source=new Map(src.map(x=>[x.id,x])),es=new Map(extra.map(x=>[x.id,x]));
+  const units=new Map(s.units.map(u=>[u.id,u])),used=new Set(Object.values(s.historicalReferenceScope.unitCodes));
+  const town=s.units.filter(u=>u.townCode==='10005040'),keys=['registered_voters','ballots_cast','valid_votes','invalid_votes'],profileRows=Object.values(profile).flat().filter(r=>r.area_name==='竹南鎮'&&r.dept_code==='040');
+  if(src.length!==242||extra.length!==21||es.size!==21||used.size!==211||p.mapRows.length!==21||town.length!==23||profileRows.length!==1||!eq(town.map(u=>u.statistics).reduce((s,u)=>keys.map((k,i)=>s[i]+u[k]),[0,0,0,0]),p.townTotals)||!eq(['votable_population','vote_ticket','valid_ticket','invalid_ticket'].map(k=>profileRows[0][k]),p.townTotals))return false;
+  for(const [uid,id,name,valid] of p.mapRows){
+   const u=units.get(uid),v=es.get(id),r=source.get(id),st=u?.statistics;
+   if(!u||!v||!r||!st||st.valid_votes!==valid||u.votes.reduce((a,x)=>a+x[1],0)!==valid||u.countyCode!=='10005'||u.townCode!=='10005040'||u.townOfficial!=='竹南鎮'||u.nameOfficial!==name||u.unitType!=='village'||used.has(id)||Object.hasOwn(s.historicalReferenceScope.unitCodes,uid)||v.townId!=='10005040'||v.nameOfficial!==name||!eq(v,r)||!Object.values(roster).every(x=>x.rows[id]===name)||q.held.some(x=>x.code===id))return false;
+   used.add(id);
+  }
+  return used.size===232;
+ }catch(e){return false}
+}
 function reconcile(s){
+ if(s?.miaoli2009ZhunanReference&&!checkedMiaoli2009ZhunanReference(s))return {checks:0,issues:[{scope:s.county,field:'miaoli2009_zhunan_reference',state:'conflict'}]};
  if(s?.taoyuan2009YangmeiReference&&!checkedTaoyuan2009YangmeiReference(s))return {checks:0,issues:[{scope:s.county,field:'taoyuan2009_yangmei_reference',state:'conflict'}]};
  if(s?.taoyuan2009RosterReference&&!checkedTaoyuan2009RosterReference(s))return {checks:0,issues:[{scope:s.county,field:"taoyuan2009_roster_reference",state:"conflict"}]};
  if(s?.council2005IndRosterReference&&!checkedCouncil2005IndRosterReference(s))return {checks:0,issues:[{scope:s.county,field:"council2005_indigenous_roster_reference",state:"conflict"}]};
