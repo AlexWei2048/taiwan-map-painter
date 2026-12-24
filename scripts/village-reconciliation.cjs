@@ -175,6 +175,23 @@ function reconcilePresident2004Initial(s){
  ok(s.historicalReferenceScope?.version==='atlas-segis-201101-2004-presidential-initial-corroborated'&&s.historicalReferenceScope?.date==='2011-01-01'&&Object.keys(map).length===Object.keys(refs).length,s.county,'reference_scope');
  const dec=(Object.keys(refs).length||proof.pengChiayiOriginalAdjudication&&['10016','10020'].includes(s.countyCode)||proof.remaining2004OriginalAdjudication&&['64000','10010','10013','10015','10018'].includes(s.countyCode))?read('assets/village-elections/2004-legislative-regional/'+s.countyCode+'.json',p=>JSON.parse(fs.readFileSync(p))):null;
  const decUnits=new Map((dec?.units||[]).map(u=>[u.id,u]));
+ const rosterSpec=proof.mapProof.rosterSupplement;
+ if(rosterSpec){
+  const verifyFile=(file,hash)=>read(file,p=>{const raw=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(raw).digest('hex')!==hash)throw Error('2004 roster supplement proof hash mismatch');return raw;});
+  const rp=JSON.parse(verifyFile(rosterSpec.proofFile,rosterSpec.sha256)),r=rp.counties[s.countyCode];
+  if(r){
+   const original=JSON.parse(verifyFile('reports/research-handoffs/20261222-2004-legislative-regional/20261224-raw-roster-proof.json',rp.sourceRosterProofSHA256));
+   const ri=JSON.parse(zlib.gunzipSync(verifyFile('reports/research-handoffs/20261222-2004-legislative-regional/scope-index.json.gz',rp.sourceLegislativeIndexSHA256)));
+   const byId=new Map(s.units.map(u=>[u.id,u]));
+   ok(rp.exactElectionDayBoundary===false&&rp.tallyBasis===s.tallyBasis&&rp.sourceElection===s.electionDate&&r.mapsAfter===Object.keys(map).length&&r.mapsAfter-r.mapsBefore===Object.keys(r.added).length&&rosterSpec.count===462&&Object.values(rp.counties).reduce((n,x)=>n+Object.keys(x.added).length,0)===462,s.county,'bracketed_roster_scope');
+   for(const [id,a] of Object.entries(r.added)){
+    const u=byId.get(id),v=decUnits.get(a.legislativeUnitId),old=ri[s.countyCode]?.[a.legislativeUnitId],t=original.towns[a.townCode],key=id.split(':').slice(-2).join(':');
+    const march=s.units.filter(x=>x.townCode===a.townCode),readable=Object.entries(t?.rows||{}).filter(([k])=>!t.undecodable.includes(k)).map(([,x])=>x.name);
+    ok(!!u&&u.unitType==='village'&&u.sourceCode===null&&u.nameOfficial===a.name&&u.townCode===a.townCode&&u.sameYearLegislativeUnitId===a.legislativeUnitId&&u.historicalHouseholdVillageCode===a.mapId&&map[id]===a.mapId&&same(refs[key],a)&&v?.nameOfficial===a.name&&v.townCode===a.townCode&&old?.[0]===a.name&&old?.[1]===a.townCode&&original.counties[s.countyCode]?.added[a.legislativeUnitId]===a.mapId&&t?.snapshotHashes&&Object.keys(t.snapshotHashes).length===13&&t.rows[a.mapId]?.name===a.name&&!t.undecodable.includes(a.mapId)&&march.length===Object.keys(t.rows).length&&march.every(x=>x.unitType==='village')&&new Set(march.map(x=>x.nameOfficial)).size===march.length&&readable.every(name=>march.some(x=>x.nameOfficial===name)),id,'bracketed_roster_exact_historical_reference');
+   }
+  }
+ }
+
  const neihuProof=s.countyCode==='63000'?read('reports/research-handoffs/20261223-president2004-neihu-roster-adjudication/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==proof.neihuRosterAdjudication.sourceSHA256)throw Error('Neihu proof source hash mismatch');return JSON.parse(b)}):null;
  const nextYearUnits=neihuProof?new Map(read('assets/village-elections/2005-national-assembly-party/63000.json',p=>JSON.parse(fs.readFileSync(p))).units.map(u=>[u.id,u])):new Map();
  const northProof=s.countyCode==='10001'?read('reports/research-handoffs/20261223-2004-north-taipei-original-town-reconciliation/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==proof.northTaipeiOriginalTownAdjudication.sha256)throw Error('North Taipei original proof hash mismatch');return JSON.parse(b)}):null;
