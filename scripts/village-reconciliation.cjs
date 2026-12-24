@@ -536,7 +536,36 @@ function checkedMiaoli2009ZhunanReference(s){
   return used.size===232;
  }catch(e){return false}
 }
+function checkedPenghu2009MagongHuxiReference(s){
+ try{
+  const crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex'),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),gitHash=b=>crypto.createHash('sha1').update(Buffer.concat([Buffer.from('blob '+b.length+'\0'),b])).digest('hex'),proofSHA='bfbb616a5e6577803a2f231ffe08702258c7dcf9698eaeb0f59f9ad7494d908d',dir='reports/research-handoffs/20261224-penghu2009-magong-huxi-reference/';
+  const q=read(dir+'proof.json',f=>{const b=fs.readFileSync(f);if(hash(b)!==proofSHA)throw Error('Penghu 2009 proof digest');return JSON.parse(b)});
+  const p=q.files[s.office+'-'+s.ballot],m=s.penghu2009MagongHuxiReference;
+  if(!p||s.year!==2009||s.electionDate!=='2009-12-05'||s.nature!=='regular'||s.countyCode!=='10016'||s.county!=='澎湖县'||!eq(m,{schemaVersion:1,proofSHA256:proofSHA,date:'2011-01-01',exactElectionDayBoundary:false,mapRows:p.mapRows})||q.exactElectionDayBoundary!==false||q.summary.strictCandidates!==96||q.summary.physicalVillages!==32)return false;
+  const raw={...s};delete raw.penghu2009MagongHuxiReference;if(Object.hasOwn(raw,'file')){if(raw.file!==p.path)return false;delete raw.file}
+  if(gitHash(Buffer.from(JSON.stringify(raw)+'\n'))!==p.baseBlob||read(q.officialRosterArchive,f=>hash(fs.readFileSync(f)))!==q.officialRosterArchiveSHA256)return false;
+  for(const e of q.priorEvidence)if(gitHash(fs.readFileSync(path.resolve(__dirname,'..',e.path)))!==e.blob)return false;
+  const readHash=(path,digest)=>read(path,f=>{const b=fs.readFileSync(f);if(hash(b)!==digest)throw Error('Penghu source digest');return JSON.parse(b)});
+  const roster=readHash(dir+q.roster,'f6a7ec6deb5c781803717544d0e0ba076c7e959b98a1b338ae9f704bdb7fc536'),profile=readHash(dir+p.sourceFile,p.sourceSHA256);
+  if(Object.keys(roster).length!==8||roster['98-06.zip'].rows['10016010001']!=='新復里'||Object.hasOwn(roster['99-03.zip'].rows,'10016010001'))return false;
+  const src=readHash(q.geometry.sourcePath,q.geometry.sourceSHA256),extra=readHash('assets/village-history/2011-01-01/10016-2009-magong-huxi-reference.json','a4d5b0c03c12f213380600244170e1a445ea30268c667199b9b7007f91147130'),source=new Map(src.map(x=>[x.id,x])),es=new Map(extra.map(x=>[x.id,x]));
+  const units=new Map(s.units.map(u=>[u.id,u])),used=new Set(Object.values(s.historicalReferenceScope.unitCodes)),keys=['registered_voters','ballots_cast','valid_votes','invalid_votes'],profileRows=Object.values(profile).flat().filter(r=>['010','020'].includes(r.dept_code));
+  if(src.length!==94||extra.length!==32||es.size!==32||used.size!==62||p.mapRows.length!==32||units.size!==96||profileRows.length!==2)return false;
+  for(const [i,tc] of ['10016010','10016020'].entries()){
+   const town=s.units.filter(u=>u.townCode===tc),profileRow=profileRows.find(r=>r.dept_code===(i===0?'010':'020'));
+   if(town.length!==(i===0?33:22)||!profileRow||!eq(town.map(u=>u.statistics).reduce((s,u)=>keys.map((k,j)=>s[j]+u[k]),[0,0,0,0]),p.townTotals[i])||!eq(['votable_population','vote_ticket','valid_ticket','invalid_ticket'].map(k=>profileRow[k]),p.townTotals[i]))return false;
+  }
+  for(const [uid,id,tc,name,geoName,valid] of p.mapRows){
+   const u=units.get(uid),v=es.get(id),r=source.get(id),st=u?.statistics;
+   if(!u||!v||!r||!st||st.valid_votes!==valid||u.votes.reduce((a,x)=>a+x[1],0)!==valid||u.countyCode!=='10016'||u.townCode!==tc||u.nameOfficial!==name||u.unitType!=='village'||used.has(id)||Object.hasOwn(s.historicalReferenceScope.unitCodes,uid)||v.townId!==tc||v.nameOfficial!==geoName||!eq(v,r)||q.held.some(x=>x.code===id))return false;
+   if(!Object.values(roster).every(x=>id==='10016010031'?x.rows[id]==='■裡里':id==='10016020022'?x.rows[id]?.rawHex==='99d9b8ada7f8a140':x.rows[id]===name))return false;
+   used.add(id);
+  }
+  return used.size===94;
+ }catch(e){return false}
+}
 function reconcile(s){
+ if(s?.penghu2009MagongHuxiReference&&!checkedPenghu2009MagongHuxiReference(s))return {checks:0,issues:[{scope:s.county,field:'penghu2009_magong_huxi_reference',state:'conflict'}]};
  if(s?.miaoli2009ZhunanReference&&!checkedMiaoli2009ZhunanReference(s))return {checks:0,issues:[{scope:s.county,field:'miaoli2009_zhunan_reference',state:'conflict'}]};
  if(s?.taoyuan2009YangmeiReference&&!checkedTaoyuan2009YangmeiReference(s))return {checks:0,issues:[{scope:s.county,field:'taoyuan2009_yangmei_reference',state:'conflict'}]};
  if(s?.taoyuan2009RosterReference&&!checkedTaoyuan2009RosterReference(s))return {checks:0,issues:[{scope:s.county,field:"taoyuan2009_roster_reference",state:"conflict"}]};
