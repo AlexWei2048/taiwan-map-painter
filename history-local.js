@@ -19,7 +19,7 @@
   return splitYear?CYCLES[year]+separator+year:String(year);
  }
  const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1993?'20261218-yangmei1993-ballots162':year===1994?'20261218-township1994-ballots184':(year===1997||year===2001)?'20261224-town-returns-v2':year===2018?'7':year===2002?'8':year===2006?'6':'5');
- const legacyCouncilUrl='assets/history-local-1994-council.json?v=20261218-taipei1994-ballot159',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261207-metro-quota-v7';
+ const legacyCouncilUrl='assets/history-local-1994-council.json?v=20261224-taoyuan1994-incumbency-v1',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261207-metro-quota-v7';
  // The 1993 Hsinchu incumbent-only correction changes candidate identity metadata, not any cached trend projection. Keep its aggregate input version unchanged; the full regression compares every generated summary.
  // Nantou 1994 adds county-only turnout evidence; no candidate votes, seats, or party trend inputs change. Keep the aggregate projection version stable; regression tests compare actual generated summaries.
  // The v7 supplement updates quota provenance only, not trend inputs; retain v6 trend signature until values change.

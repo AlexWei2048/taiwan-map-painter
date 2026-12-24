@@ -1,7 +1,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const by='20261224-wanli-zhongpu-notices-v1',v='20261224-taoyuan2009-yangmei-v1',read=p=>fs.readFileSync(p,'utf8');
 test('New historical map and official announcement data are loaded without stale asset revisions',async()=>{
- for(const f of ['index.html','map-v60.html'])assert.ok(read(f).includes('history-loader.js?v='+v),f);
+ for(const f of ['index.html','map-v60.html'])assert.ok(read(f).includes('history-loader.js?v=20261224-taoyuan1994-incumbency-v1'),f);
  const loader=read('history-loader.js'),map=read('history-villages.js');
  for(const name of ['history-village-core.js','history-villages.js','history-by-election-core.js','history-by-election-ui.js']){
   const last=[...loader.matchAll(new RegExp("'"+name.replaceAll('.','\\.')+"':'([^']+)'",'g'))].at(-1);assert.equal(last?.[1],name.includes('by-election')?by:v,name);

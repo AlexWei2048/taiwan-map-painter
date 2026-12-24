@@ -12,7 +12,8 @@ test('1994 Nantou identity crosswalk adds two runtime incumbencies without chang
   return {ok:true,json:async()=>JSON.parse(await fs.readFile(path.join(__dirname,'..',url.split('?')[0]),'utf8'))};
  });
  assert.equal(reqs.filter(x=>/^assets\/history-local-1994-council\.json\?v=[^&]+$/.test(x)).length,1);
- assert.match(local.trendSummarySourceVersion(),/history-local-1994-council\.json\?v=74"/);
+ assert.match(local.trendSummarySourceVersion(),/history-local-1994-council\.json\?v=20261224-taoyuan1994-incumbency-v1"/);
+ assert.equal(local.trendSummarySourceVersion(),JSON.parse(await fs.readFile(path.join(__dirname,'..','assets/history-trend-summary-v1/council-0.json'),'utf8')).sourceVersion);
  const ids=new Set(evidence.rows.map(r=>r.recordId));
  assert.equal(ids.size,2);
  const winners=shard.candidacies.filter(c=>c.contest_id.startsWith("1994-council-counties:南投县:")&&c.elected_official);
