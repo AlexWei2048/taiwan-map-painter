@@ -68,7 +68,7 @@ for co,v in P['views'].items():
  def rawgeom(f):
   pol=[f['arcs']]if f['type']=='Polygon'else f['arcs']
   return rd(('MULTIPOLYGON ('+','.join('('+','.join('('+','.join(f'{x} {y}'for x,y in ring(r))+')'for r in p)+')'for p in pol)+')').encode())
- raw={x['properties']['id']:x for x in t['objects'][co]['geometries']};assert len(raw)==len(old)
+ raw={x['properties']['id']:x for x in t['objects'][co]['geometries']};assert len(raw)==v['rawFeatures'] and set(raw)-{x['id'] for x in old}==set(v['rawExcludedIds']) and not ({x['id'] for x in old}-set(raw))
  same={(r[3],r[4],r[5])for r in base if r[:2]==['10','013']and r[4]!='0000'}
  for g in v['groups']:
   assert ('010',g['id'].split(':')[-1],'、'.join(g['memberNames']))in same
