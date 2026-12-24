@@ -17,3 +17,5 @@ test('1994 Taoyuan 12 positive incumbent fields from two dated attendance record
  }
  const held=rows.find(d=>d.number===9).incumbent_sources['2'];assert.equal(held.original_name,'黃仁杞');assert.equal(held.value,null);
 });
+
+test('new 1994 source and loader are consistently versioned',async()=>{ const fs=require('node:fs'),read=p=>fs.readFileSync(p,'utf8'); for(const f of ['index.html','map-v60.html'])assert.ok(read(f).includes('history-loader.js?v=20261224-taoyuan1994-incumbency-v1')); assert.ok(read('history-local.js').includes('assets/history-local-1994-council.json?v=20261224-taoyuan1994-incumbency-v1')); const loader=require('../history-loader.js'); const actual=[],pre=[];const doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{actual.push(n.src);n.onload()}}}; loader.domScriptPreloader(doc)(['history-local.js']); await loader.domScriptLoader(doc)('history-local.js'); assert.deepEqual(actual,['history-local.js?v=20261224-taoyuan1994-incumbency-v1']);assert.deepEqual(pre,actual); });
