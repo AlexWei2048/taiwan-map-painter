@@ -6090,8 +6090,10 @@ test('Presidential 2004 north Taipei original town reconciliation preserves Wugu
  assert.equal(Object.keys(proof.added).length,114);assert.equal(proof.mapsBefore,115);assert.equal(proof.mapsAfter,229);
  const supplement=JSON.parse(await readFile(new URL('../reports/research-handoffs/20261224-president2004-wanli-zhongpu-reference/proof.json',import.meta.url),'utf8')).counties['10001'];
  assert.equal(Object.keys(supplement.added).length,9);assert.equal(supplement.mapsBefore,proof.mapsAfter);assert.equal(supplement.mapsAfter,238);
- assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size,d.geometryByCounty.get('10001').exactElectionDayBoundary]}),[1013,238,0,false]);
- const expected=Object.entries({...proof.added,...supplement.added}).map(([id,row])=>[id,row.mapId]);
+ const broad=JSON.parse(await readFile(new URL('../reports/research-handoffs/20261224-president2004-broad-ris-reference/proof.json',import.meta.url),'utf8')).counties['10001'];
+ assert.equal(Object.keys(broad.added).length,142);assert.equal(broad.mapsBefore,supplement.mapsAfter);assert.equal(broad.mapsAfter,380);
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size,d.geometryByCounty.get('10001').exactElectionDayBoundary]}),[1013,380,0,false]);
+ const expected=Object.entries({...proof.added,...supplement.added,...broad.added}).map(([id,row])=>[id,row.mapId]);
  assert.deepEqual(await p.evaluate(rows=>rows.map(([id])=>[id,HistoryVillages.getData().matches.get(id)?.id]),expected),expected);
  const wanli=s.units.find(x=>x.nameOfficial==='萬里村'&&Object.hasOwn(supplement.added,x.id));assert.ok(wanli);await p.selectOption('#villageTownFilter',wanli.townCode);const wanliPath=p.locator('#villageMap path[data-unit="'+wanli.id+'"]');await wanliPath.waitFor();await wanliPath.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(wanli.name));assert.deepEqual(await p.evaluate(id=>HistoryVillages.getData().units.find(u=>u.id===id).votes,wanli.id),wanli.votes);await p.locator('#closeHistoryResult').click();
  const added=s.units.find(x=>x.nameOfficial==='祖田里'&&x.townOfficial==='土城市');

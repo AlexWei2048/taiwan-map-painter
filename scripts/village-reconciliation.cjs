@@ -170,7 +170,9 @@ function reconcilePresident2004Initial(s){
  const con=H.contests.find(c=>c.county_name===s.county),ca=H.candidacies.filter(c=>c.contest_id===con?.contest_id).sort((a,b)=>Number(a.ballot_number)-Number(b.ballot_number));
  const addSpec=read('reports/research-handoffs/20261224-president2004-wanli-zhongpu-reference/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!=='f45426044aaa33df8704706e5831e56a2a683a219ee1b728f0bc6af131ea6da8')throw Error('2004 Wanli/Zhongpu reference supplement proof hash mismatch');return JSON.parse(b)});
  const add=addSpec.counties[s.countyCode], extra=Object.fromEntries(Object.entries(add?.added||{}).map(([id,a])=>[id.split(':').slice(-2).join(':'),a]));
- const refs={...mp.refs,...extra}, map=s.historicalReferenceScope?.unitCodes||{}, expectedStats=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+ const broadSpec=read('reports/research-handoffs/20261224-president2004-broad-ris-reference/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!=='ad1a1c2f7b94e2125b3ca86d314c156b3891db417a8905ee48a0d681dd006013')throw Error('2004 broad RIS reference proof hash mismatch');return JSON.parse(b)});
+ const broad=broadSpec.counties[s.countyCode], broadRefs=Object.fromEntries(Object.entries(broad?.added||{}).map(([id,a])=>[id.split(':').slice(-2).join(':'),a]));
+ const refs={...mp.refs,...extra,...broadRefs}, map=s.historicalReferenceScope?.unitCodes||{}, expectedStats=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
  const towns=new Map(), seen=new Set(), matches=new Map();
  ok(ca.length===2&&s.candidates.length===2&&s.candidates.every((c,i)=>c.id===ca[i].candidacy_id&&c.number===ca[i].ballot_number&&c.nameOfficial===ca[i].candidate_name_official&&c.officialElected===ca[i].elected_official),s.county,'candidate_roster');
  ok(s.units.length===q.acceptedUnits&&s.coverage.includedOriginalUnits===q.acceptedUnits&&s.coverage.excludedOriginalUnits===q.heldOriginalUnits+q.nccuRejectedUnits&&same(s.coverage.remainingTowns,[...new Set([...Object.keys(q.held),...q.nccuHeldTowns])].sort()),s.county,'accepted_and_held_scope');
@@ -187,7 +189,7 @@ function reconcilePresident2004Initial(s){
    const original=JSON.parse(verifyFile('reports/research-handoffs/20261222-2004-legislative-regional/20261224-raw-roster-proof.json',rp.sourceRosterProofSHA256));
    const ri=JSON.parse(zlib.gunzipSync(verifyFile('reports/research-handoffs/20261222-2004-legislative-regional/scope-index.json.gz',rp.sourceLegislativeIndexSHA256)));
    const byId=new Map(s.units.map(u=>[u.id,u]));
-   ok(rp.exactElectionDayBoundary===false&&rp.tallyBasis===s.tallyBasis&&rp.sourceElection===s.electionDate&&r.mapsAfter===Object.keys(map).length-Object.keys(extra).length&&r.mapsAfter-r.mapsBefore===Object.keys(r.added).length&&rosterSpec.count===462&&Object.values(rp.counties).reduce((n,x)=>n+Object.keys(x.added).length,0)===462,s.county,'bracketed_roster_scope');
+   ok(rp.exactElectionDayBoundary===false&&rp.tallyBasis===s.tallyBasis&&rp.sourceElection===s.electionDate&&r.mapsAfter===Object.keys(map).length-Object.keys(extra).length-Object.keys(broadRefs).length&&r.mapsAfter-r.mapsBefore===Object.keys(r.added).length&&rosterSpec.count===462&&Object.values(rp.counties).reduce((n,x)=>n+Object.keys(x.added).length,0)===462,s.county,'bracketed_roster_scope');
    for(const [id,a] of Object.entries(r.added)){
     const u=byId.get(id),v=decUnits.get(a.legislativeUnitId),old=ri[s.countyCode]?.[a.legislativeUnitId],t=original.towns[a.townCode],key=id.split(':').slice(-2).join(':');
     const march=s.units.filter(x=>x.townCode===a.townCode),readable=Object.entries(t?.rows||{}).filter(([k])=>!t.undecodable.includes(k)).map(([,x])=>x.name);
@@ -201,11 +203,22 @@ function reconcilePresident2004Initial(s){
   const loadPinned=(file,sha)=>{const raw=fs.readFileSync(path.resolve(__dirname,'..',file));if(hash('sha256').update(raw).digest('hex')!==sha)throw Error('2004 Wanli/Zhongpu source hash mismatch');return raw;};
   const r=JSON.parse(loadPinned(addSpec.sourceRoster,addSpec.sourceRosterProofSHA256)),i=JSON.parse(zlib.gunzipSync(loadPinned(addSpec.sourceLegislativeIndex,addSpec.sourceLegislativeIndexSHA256)));
   const byId=new Map(s.units.map(u=>[u.id,u]));
-  ok(addSpec.exactElectionDayBoundary===false&&addSpec.sourceElection===s.electionDate&&addSpec.tallyBasis===s.tallyBasis&&Object.keys(extra).length===(s.countyCode==='10001'?9:20)&&add.mapsBefore===Object.keys(mp.refs).length&&add.mapsAfter===Object.keys(map).length&&Object.keys(extra).every(k=>!Object.hasOwn(mp.refs,k)),s.county,'wanli_zhongpu_reference_scope');
+  ok(addSpec.exactElectionDayBoundary===false&&addSpec.sourceElection===s.electionDate&&addSpec.tallyBasis===s.tallyBasis&&Object.keys(extra).length===(s.countyCode==='10001'?9:20)&&add.mapsBefore===Object.keys(mp.refs).length&&add.mapsAfter===Object.keys(map).length-Object.keys(broadRefs).length&&Object.keys(extra).every(k=>!Object.hasOwn(mp.refs,k)),s.county,'wanli_zhongpu_reference_scope');
   for(const [id,a] of Object.entries(add.added)){
    const u=byId.get(id),d=decUnits.get(a.legislativeUnitId),e=u?.northTaipeiOriginalEvidence||u?.remaining2004OriginalEvidence,t=r.towns[a.townCode],old=i[s.countyCode]?.[a.legislativeUnitId],whole=s.units.filter(x=>x.townCode===a.townCode);
    const names=new Set(whole.map(x=>x.nameOfficial));
    ok(!!u&&u.unitType==='village'&&u.sourceCode===null&&u.verification==='source_and_parent_reconciled'&&u.sourceGrain==='official_aggregate_village_record'&&e?.nccuName===a.name&&e.decRosterId===a.legislativeUnitId&&d?.nameOfficial===a.name&&d?.townCode===a.townCode&&d?.townOfficial===a.townOfficial&&d?.historicalHouseholdVillageCode===a.mapId&&old?.[0]===a.name&&old?.[1]===a.townCode&&r.counties[s.countyCode]?.added[a.legislativeUnitId]===a.mapId&&t?.snapshotHashes?.length===13&&t.rows[a.mapId]?.name===a.name&&!t.undecodable.includes(a.mapId)&&Object.keys(t.rows).length===whole.length&&names.size===whole.length&&whole.every(x=>x.unitType==='village')&&Object.entries(t.rows).filter(([k])=>!t.undecodable.includes(k)).every(([,v])=>names.has(v.name)),id,'wanli_zhongpu_original_reference');
+  }
+ }
+ if(broad){
+  const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex');
+  const raw=fs.readFileSync(path.resolve(__dirname,'..',broad.decFile));if(hash(raw)!==broad.decSHA256)throw Error('2004 broad RIS exact December source digest');
+  const uids=new Map(s.units.map(u=>[u.id,u]));
+  ok(broadSpec.exactElectionDayBoundary===false&&broadSpec.sourceElection===s.electionDate&&broadSpec.tallyBasis===s.tallyBasis&&broadSpec.sourcePins.length===13&&Object.keys(broadSpec.towns).length===55&&Object.values(broadSpec.counties).reduce((n,x)=>n+Object.keys(x.added).length,0)===672&&broad.mapsBefore===Object.keys(mp.refs).length+Object.keys(extra).length&&broad.mapsAfter===Object.keys(map).length&&Object.keys(broadRefs).every(k=>!Object.hasOwn(mp.refs,k)&&!Object.hasOwn(extra,k)),s.county,'broad_ris_reference_scope');
+  for(const [id,a] of Object.entries(broad.added)){
+   const u=uids.get(id),v=decUnits.get(a.legislativeUnitId),t=broadSpec.towns[a.townCode],whole=s.units.filter(x=>x.townCode===a.townCode),names=new Set(whole.map(x=>x.nameOfficial));
+   const rawHash=t&&hash(Buffer.from(JSON.stringify(Object.fromEntries(Object.entries(t.rows).sort(([k],[j])=>k.localeCompare(j)).map(([k,v])=>[k,v.rawHex])))));
+   ok(!!u&&u.unitType==='village'&&u.sourceCode===null&&u.nameOfficial===a.name&&u.townCode===a.townCode&&u.townOfficial===a.townOfficial&&u.verification==='source_and_parent_reconciled'&&v?.unitType==='village'&&v?.nameOfficial===a.name&&v?.townCode===a.townCode&&norm(v?.townOfficial)===norm(a.townOfficial)&&v?.historicalHouseholdVillageCode===a.mapId&&dec?.historicalReferenceScope?.unitCodes?.[v.id]===a.mapId&&t?.snapshotHashes.length===13&&t.snapshotHashes.every((x,i)=>x[0]===broadSpec.sourcePins[i][0]&&x[1]===rawHash)&&t.rows[a.mapId]?.name===a.name&&!t.undecodable.includes(a.mapId)&&Object.keys(t.rows).length===whole.length&&names.size===whole.length&&whole.every(x=>x.unitType==='village')&&Object.entries(t.rows).filter(([k])=>!t.undecodable.includes(k)).every(([,v])=>names.has(v.name)),id,'broad_ris_bracketed_reference');
   }
  }
  const neihuProof=s.countyCode==='63000'?read('reports/research-handoffs/20261223-president2004-neihu-roster-adjudication/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==proof.neihuRosterAdjudication.sourceSHA256)throw Error('Neihu proof source hash mismatch');return JSON.parse(b)}):null;

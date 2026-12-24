@@ -45,7 +45,18 @@ test('Generated audit records reconstructed singles and unsplit groups without u
   assert.deepEqual(gm.sort(),spec.links.filter(x=>x[6]!=='village').map(x=>x[0]).sort());
   assert.equal(c.towns.reduce((n,t)=>n+t.exactBoundaryCount,0),0);singles+=sm;combined+=gm.length;
  }
- assert.deepEqual([cases,singles,combined],[36,1481,2]);
+ assert.deepEqual([cases,singles,combined],[24,1461,2]);
+ const replacements=Object.keys(pack.cases).filter(k=>k.endsWith('-10021'));
+ assert.equal(replacements.length,12);
+ const ann=require('../assets/village-history/partial-10021.json');
+ for(const k of replacements){
+  const d=audit.datasets.find(d=>d.dataset===k.slice(0,-6)),c=d.counties.find(c=>c.countyCode==='10021');
+  assert.equal(c.geometryVersion,'partial-historical-10021');
+  const ids=new Set(ann.cases[k][2].map(x=>x[0]));
+  for(const [id] of pack.cases[k].links)assert.ok(ids.has(id));
+  assert.equal(c.towns.reduce((n,t)=>n+t.referenceMatched,0),ids.size);
+  assert.equal(c.towns.reduce((n,t)=>n+t.exactBoundaryCount,0),0);
+ }
  for(const d of audit.datasets.filter(x=>/^202[04]-legislative-(plains|mountain)$/.test(x.dataset))){
   const c=d.counties.find(x=>x.countyCode==='10020');assert.equal(c.towns.reduce((n,t)=>n+t.referenceMatched,0),0);
   assert.equal(c.towns.flatMap(t=>t.combinedReferenceUnits||[]).length,2);
