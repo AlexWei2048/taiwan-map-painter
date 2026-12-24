@@ -1,0 +1,572 @@
+{
+  "schema_version": 1,
+  "date": "1994-01-29",
+  "checked_date": "2026-12-25",
+  "base_commit": "4c6478c899fd6ee6b6bbd5afdf3d22c6775da129",
+  "office": "township",
+  "nature": "regular",
+  "county": "宜蘭縣",
+  "source": {
+    "publisher": "宜蘭縣政府主計單位",
+    "origin_agency": "宜蘭縣選舉委員會",
+    "title": "民國83年宜蘭縣統計要覽",
+    "edition": "民國84年09月",
+    "catalog_url": "https://stat.ncl.edu.tw/detail.jsp?d=T1039821",
+    "source_locator": "表3-14 鄉鎮市長選舉概況，印刷第136–137頁，第十二屆，投票日83年1月29日",
+    "pages": [
+      {
+        "page": 136,
+        "sha256": "e620812c7935b36ed8f0b305c21685ac6fba332e172597f5c17cb53f3cae6de1",
+        "file": "sources/history-expansion/research/1994-yilan-township-yearbook/source-page-136.pdf",
+        "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00240954&vol=84090000&cd=sd0999&page=00000136.pdf"
+      },
+      {
+        "page": 137,
+        "sha256": "34d462e06f128eb5d486cd9b02bcb31f29574e000f9e4efdb44410739e535a74",
+        "file": "sources/history-expansion/research/1994-yilan-township-yearbook/source-page-137.pdf",
+        "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00240954&vol=84090000&cd=sd0999&page=00000137.pdf"
+      }
+    ]
+  },
+  "crosscheck_source": {
+    "publisher": "宜蘭縣政府主計單位",
+    "origin_agency": "宜蘭縣選舉委員會",
+    "title": "民國84年宜蘭縣統計要覽",
+    "edition": "民國85年09月",
+    "catalog_url": "https://stat.ncl.edu.tw/detail.jsp?d=T1040077",
+    "source_locator": "表3-14 鄉鎮市長選舉概況，印刷第124–125頁，第十二屆，投票日83年1月29日",
+    "pages": [
+      {
+        "page": 124,
+        "sha256": "485f39c9de1d397eabe129966c7707d9a64887e1c9d829b05710f72afbefaa91",
+        "file": "sources/history-expansion/research/1994-yilan-township-yearbook/source-1995-page-124.pdf",
+        "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00240954&vol=85090000&cd=sd0999&page=00000124.pdf"
+      },
+      {
+        "page": 125,
+        "sha256": "724fd0839947a6b635871c633344e8c129627b43f440d4ed0a639ec5a4d2a4c5",
+        "file": "sources/history-expansion/research/1994-yilan-township-yearbook/source-1995-page-125.pdf",
+        "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00240954&vol=85090000&cd=sd0999&page=00000125.pdf"
+      }
+    ],
+    "scope": "後版逐鄉同表，選民及候選人數不變，頭城有效票修正18069（前版誤印18669），其餘投票及無效票皆一致。"
+  },
+  "county_totals_printed": {
+    "registered_voters": 300950,
+    "ballots_cast": 217578,
+    "valid_votes": 210947,
+    "invalid_votes": 6631,
+    "issued_not_cast": 28,
+    "candidate_count": 25,
+    "male_candidates": 25,
+    "female_candidates": 0,
+    "elected_count": 12
+  },
+  "records": [
+    {
+      "contest_id": "1994-township:宜兰县:regional:宜兰市",
+      "geography": "宜蘭市",
+      "registered_voters": 57101,
+      "ballots_cast": 41196,
+      "valid_votes": 40382,
+      "valid_votes_as_printed": 40382,
+      "invalid_votes": 814,
+      "issued_not_cast": 4,
+      "issued_not_cast_as_printed": 4,
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "林建榮",
+      "printed_turnout_pct": 72.15,
+      "crosscheck_valid_votes": 40382,
+      "crosscheck_ballots_cast": 41196,
+      "crosscheck_invalid_votes": 814,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "林建榮",
+          "votes": 21128,
+          "elected": true
+        },
+        {
+          "ballot_number": "2",
+          "name": "郭時南",
+          "votes": 19254,
+          "elected": false
+        }
+      ],
+      "task_ids": {
+        "registered_voters": "0863e82e364fffd81488923e",
+        "invalid_votes": "2ddd7e4adee75bdddcad3558",
+        "ballots_cast": "f4928f7f630717b6515b53b9"
+      }
+    },
+    {
+      "contest_id": "1994-township:宜兰县:regional:罗东镇",
+      "geography": "羅東鎮",
+      "registered_voters": 41426,
+      "ballots_cast": 27905,
+      "valid_votes": 27289,
+      "valid_votes_as_printed": 27289,
+      "invalid_votes": 616,
+      "issued_not_cast": 0,
+      "issued_not_cast_as_printed": "-",
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "游榮華",
+      "printed_turnout_pct": 67.36,
+      "crosscheck_valid_votes": 27289,
+      "crosscheck_ballots_cast": 27905,
+      "crosscheck_invalid_votes": 616,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "游榮華",
+          "votes": 14071,
+          "elected": true
+        },
+        {
+          "ballot_number": "2",
+          "name": "陳國賢",
+          "votes": 13218,
+          "elected": false
+        }
+      ],
+      "task_ids": {}
+    },
+    {
+      "contest_id": "1994-township:宜兰县:regional:苏澳镇",
+      "geography": "蘇澳鎮",
+      "registered_voters": 33459,
+      "ballots_cast": 24511,
+      "valid_votes": 23900,
+      "valid_votes_as_printed": 23900,
+      "invalid_votes": 611,
+      "issued_not_cast": 1,
+      "issued_not_cast_as_printed": 1,
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "林棋山",
+      "printed_turnout_pct": 73.26,
+      "crosscheck_valid_votes": 23900,
+      "crosscheck_ballots_cast": 24511,
+      "crosscheck_invalid_votes": 611,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "李德發",
+          "votes": 8563,
+          "elected": false
+        },
+        {
+          "ballot_number": "2",
+          "name": "林棋山",
+          "votes": 15337,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "registered_voters": "4f6d271ca48901085a7525a9",
+        "ballots_cast": "637b1b03d4197b45bfa578fe",
+        "invalid_votes": "a94c93ff70562d5521b9b1fc"
+      }
+    },
+    {
+      "contest_id": "1994-township:宜兰县:regional:头城镇",
+      "geography": "頭城鎮",
+      "registered_voters": 22798,
+      "ballots_cast": 18255,
+      "valid_votes": 18069,
+      "valid_votes_as_printed": 18669,
+      "invalid_votes": 186,
+      "issued_not_cast": 0,
+      "issued_not_cast_as_printed": "-",
+      "candidate_count": 3,
+      "male_candidate_count": 3,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "陳忠茂",
+      "printed_turnout_pct": 80.07,
+      "crosscheck_valid_votes": 18069,
+      "crosscheck_ballots_cast": 18255,
+      "crosscheck_invalid_votes": 186,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "陳忠茂",
+          "votes": 8339,
+          "elected": true
+        },
+        {
+          "ballot_number": "2",
+          "name": "賴義村",
+          "votes": 6591,
+          "elected": false
+        },
+        {
+          "ballot_number": "3",
+          "name": "林正泰",
+          "votes": 3139,
+          "elected": false
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "5082f3af6df776350e5778cd",
+        "registered_voters": "c4f60f46bfe67f1b1b9b3548",
+        "ballots_cast": "e82f7d4c87460b3831843065"
+      },
+      "valid_votes_adjudication": {
+        "old_print": 18669,
+        "correct_existing_value": 18069,
+        "corrected_later_print": 18069,
+        "method": "later_official_yearbook_corrected_print_and_reconciliation",
+        "checks": [
+          "18255−186=18069",
+          "8339+6591+3139=18069",
+          "十二鄉市有效票加總210947與縣計同值"
+        ],
+        "later_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00240954&vol=85090000&cd=sd0999&page=00000125.pdf",
+        "later_source_sha256": "724fd0839947a6b635871c633344e8c129627b43f440d4ed0a639ec5a4d2a4c5"
+      }
+    },
+    {
+      "contest_id": "1994-township:宜兰县:regional:礁溪乡",
+      "geography": "礁溪鄉",
+      "registered_voters": 25184,
+      "ballots_cast": 19931,
+      "valid_votes": 19673,
+      "valid_votes_as_printed": 19673,
+      "invalid_votes": 258,
+      "issued_not_cast": 4,
+      "issued_not_cast_as_printed": 4,
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "吳正連",
+      "printed_turnout_pct": 79.14,
+      "crosscheck_valid_votes": 19673,
+      "crosscheck_ballots_cast": 19931,
+      "crosscheck_invalid_votes": 258,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "吳正連",
+          "votes": 10560,
+          "elected": true
+        },
+        {
+          "ballot_number": "2",
+          "name": "黃太平",
+          "votes": 9113,
+          "elected": false
+        }
+      ],
+      "task_ids": {}
+    },
+    {
+      "contest_id": "1994-township:宜兰县:regional:壮围乡",
+      "geography": "壯圍鄉",
+      "registered_voters": 16860,
+      "ballots_cast": 13696,
+      "valid_votes": 12861,
+      "valid_votes_as_printed": 12861,
+      "invalid_votes": 835,
+      "issued_not_cast": 10,
+      "issued_not_cast_as_printed": 10,
+      "candidate_count": 1,
+      "male_candidate_count": 1,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "張樟琳",
+      "printed_turnout_pct": 81.24,
+      "crosscheck_valid_votes": 12861,
+      "crosscheck_ballots_cast": 13696,
+      "crosscheck_invalid_votes": 835,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "張樟琳",
+          "votes": 12861,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "registered_voters": "4947af261bf613e43365ff7e",
+        "ballots_cast": "533b62f443690d495b748f57",
+        "invalid_votes": "a0bb79558e835eae64fb91a7"
+      }
+    },
+    {
+      "contest_id": "1994-township:宜兰县:regional:员山乡",
+      "geography": "員山鄉",
+      "registered_voters": 21760,
+      "ballots_cast": 15525,
+      "valid_votes": 15250,
+      "valid_votes_as_printed": 15250,
+      "invalid_votes": 275,
+      "issued_not_cast": 2,
+      "issued_not_cast_as_printed": 2,
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "廖明灶",
+      "printed_turnout_pct": 71.35,
+      "crosscheck_valid_votes": 15250,
+      "crosscheck_ballots_cast": 15525,
+      "crosscheck_invalid_votes": 275,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "黃松壽",
+          "votes": 7143,
+          "elected": false
+        },
+        {
+          "ballot_number": "2",
+          "name": "廖明灶",
+          "votes": 8107,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "ballots_cast": "3feac0a0215e2b082acd3459",
+        "registered_voters": "63bb3dcc4b4f827c9a2aaf84",
+        "invalid_votes": "a370d4f2338c4729fd29e0d1"
+      }
+    },
+    {
+      "contest_id": "1994-township:宜兰县:regional:冬山乡",
+      "geography": "冬山鄉",
+      "registered_voters": 33534,
+      "ballots_cast": 22144,
+      "valid_votes": 19784,
+      "valid_votes_as_printed": 19784,
+      "invalid_votes": 2360,
+      "issued_not_cast": 3,
+      "issued_not_cast_as_printed": 3,
+      "candidate_count": 1,
+      "male_candidate_count": 1,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "林定國",
+      "printed_turnout_pct": 66.03,
+      "crosscheck_valid_votes": 19784,
+      "crosscheck_ballots_cast": 22144,
+      "crosscheck_invalid_votes": 2360,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "林定國",
+          "votes": 19784,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "registered_voters": "4133d13e8d18cb5b9eb9b477",
+        "ballots_cast": "80aec9d43accd7d848d93b0b",
+        "invalid_votes": "d6575552dde84e3d55019428"
+      }
+    },
+    {
+      "contest_id": "1994-township:宜兰县:regional:五结乡",
+      "geography": "五結鄉",
+      "registered_voters": 25054,
+      "ballots_cast": 17525,
+      "valid_votes": 17237,
+      "valid_votes_as_printed": 17237,
+      "invalid_votes": 288,
+      "issued_not_cast": 2,
+      "issued_not_cast_as_printed": 2,
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "沈德茂",
+      "printed_turnout_pct": 69.95,
+      "crosscheck_valid_votes": 17237,
+      "crosscheck_ballots_cast": 17525,
+      "crosscheck_invalid_votes": 288,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "林慶郎",
+          "votes": 7122,
+          "elected": false
+        },
+        {
+          "ballot_number": "2",
+          "name": "沈德茂",
+          "votes": 10115,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "8589c6ce65f80099fb2cfc36",
+        "ballots_cast": "94011b38cad9e76dcb039a82",
+        "registered_voters": "9d86b2f1ee35407266e7f9fb"
+      }
+    },
+    {
+      "contest_id": "1994-township:宜兰县:regional:三星乡",
+      "geography": "三星鄉",
+      "registered_voters": 16624,
+      "ballots_cast": 11499,
+      "valid_votes": 11199,
+      "valid_votes_as_printed": 11199,
+      "invalid_votes": 300,
+      "issued_not_cast": 2,
+      "issued_not_cast_as_printed": 2,
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "林永爍",
+      "printed_turnout_pct": 69.17,
+      "crosscheck_valid_votes": 11199,
+      "crosscheck_ballots_cast": 11499,
+      "crosscheck_invalid_votes": 300,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "林永爍",
+          "votes": 5963,
+          "elected": true
+        },
+        {
+          "ballot_number": "2",
+          "name": "魏榮勝",
+          "votes": 5236,
+          "elected": false
+        }
+      ],
+      "task_ids": {
+        "registered_voters": "56d01570b562a10d6cac344f",
+        "ballots_cast": "ef07c436563a4688557e716a",
+        "invalid_votes": "f828667a39aa1680cc2c9f75"
+      }
+    },
+    {
+      "contest_id": "1994-township:宜兰县:regional:大同乡",
+      "geography": "大同鄉",
+      "registered_voters": 3519,
+      "ballots_cast": 2624,
+      "valid_votes": 2577,
+      "valid_votes_as_printed": 2577,
+      "invalid_votes": 47,
+      "issued_not_cast": 0,
+      "issued_not_cast_as_printed": "-",
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "陳政聰",
+      "printed_turnout_pct": 74.57,
+      "crosscheck_valid_votes": 2577,
+      "crosscheck_ballots_cast": 2624,
+      "crosscheck_invalid_votes": 47,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "李文達",
+          "votes": 1084,
+          "elected": false
+        },
+        {
+          "ballot_number": "2",
+          "name": "陳政聰",
+          "votes": 1493,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "ac0f232b60b286b6fcf62992",
+        "registered_voters": "ba5ea448629dc1a2c374fbc2",
+        "ballots_cast": "c3ed78280f92c54f33c11182"
+      }
+    },
+    {
+      "contest_id": "1994-township:宜兰县:regional:南澳乡",
+      "geography": "南澳鄉",
+      "registered_voters": 3631,
+      "ballots_cast": 2767,
+      "valid_votes": 2726,
+      "valid_votes_as_printed": 2726,
+      "invalid_votes": 41,
+      "issued_not_cast": 0,
+      "issued_not_cast_as_printed": "-",
+      "candidate_count": 4,
+      "male_candidate_count": 4,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "白天斌",
+      "printed_turnout_pct": 76.2,
+      "crosscheck_valid_votes": 2726,
+      "crosscheck_ballots_cast": 2767,
+      "crosscheck_invalid_votes": 41,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "李聰明",
+          "votes": 457,
+          "elected": false
+        },
+        {
+          "ballot_number": "2",
+          "name": "游成義",
+          "votes": 303,
+          "elected": false
+        },
+        {
+          "ballot_number": "3",
+          "name": "平朝福",
+          "votes": 912,
+          "elected": false
+        },
+        {
+          "ballot_number": "4",
+          "name": "白天斌",
+          "votes": 1054,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "registered_voters": "8939dedc6476dd5795267ce7",
+        "ballots_cast": "ee77043ed68d460afe92afb2",
+        "invalid_votes": "f96c30746ea244288dc10868"
+      }
+    }
+  ],
+  "adopted_task_ids": [
+    "0863e82e364fffd81488923e",
+    "f4928f7f630717b6515b53b9",
+    "2ddd7e4adee75bdddcad3558",
+    "4f6d271ca48901085a7525a9",
+    "637b1b03d4197b45bfa578fe",
+    "a94c93ff70562d5521b9b1fc",
+    "c4f60f46bfe67f1b1b9b3548",
+    "e82f7d4c87460b3831843065",
+    "5082f3af6df776350e5778cd",
+    "4947af261bf613e43365ff7e",
+    "533b62f443690d495b748f57",
+    "a0bb79558e835eae64fb91a7",
+    "63bb3dcc4b4f827c9a2aaf84",
+    "3feac0a0215e2b082acd3459",
+    "a370d4f2338c4729fd29e0d1",
+    "4133d13e8d18cb5b9eb9b477",
+    "80aec9d43accd7d848d93b0b",
+    "d6575552dde84e3d55019428",
+    "9d86b2f1ee35407266e7f9fb",
+    "94011b38cad9e76dcb039a82",
+    "8589c6ce65f80099fb2cfc36",
+    "56d01570b562a10d6cac344f",
+    "ef07c436563a4688557e716a",
+    "f828667a39aa1680cc2c9f75",
+    "ba5ea448629dc1a2c374fbc2",
+    "c3ed78280f92c54f33c11182",
+    "ac0f232b60b286b6fcf62992",
+    "8939dedc6476dd5795267ce7",
+    "ee77043ed68d460afe92afb2",
+    "f96c30746ea244288dc10868"
+  ],
+  "limitations": [
+    "本次只補10鄉30個原null選民、投票、無效票字段；羅東、礁溪已正式核實的三字段完全一致，保留原值和來源。",
+    "頭城83年要覽有效票原印18,669與同表投票18,255、無效186不一致；84年要覽明印18,069，且現有候選票8,339+6,591+3,139=18,069以及縣計同時一致。保留原印與後版更正，不改正式有效票。",
+    "候選人、個別票數、推薦政黨、現任和性別字段不更動。原表印已領未投，破折號按無解讀，僅留核驗控制證據，不加入訪客顯示。",
+    "其他屆次不納入本次。"
+  ]
+}
