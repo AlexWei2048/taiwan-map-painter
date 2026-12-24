@@ -13954,7 +13954,7 @@
           "吳鐘鋈",
           3554,
           "中國國民黨",
-          "",
+          "男",
           false
         ],
         [
@@ -14026,7 +14026,7 @@
           "劉國財",
           2495,
           "民主進步黨",
-          "",
+          "男",
           false
         ]
       ],
@@ -14123,6 +14123,20 @@
         }
       },
       "gender_sources": {
+        "1": {
+          "value": "男",
+          "method": "official_district_candidate_gender_exact_residual",
+          "confidence": "exact_residual_not_original_candidate_print",
+          "source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "source_sha256": "ff887a5faa1ebf1d15c7362ee9c769eaf4e62067caedf7f42034567ab270620e",
+          "source_locator": "表3-12，印刷頁118–119（PDF159–160）",
+          "secondary_source": "https://www.chcc.gov.tw/form/Details.aspx?Parser=2,4,34,,,,37",
+          "evidence_path": "sources/history-expansion/research/1994-changhua-council-district-gender-residual/evidence.json",
+          "original_name": "吳鐘鋈",
+          "ballot_number": 1,
+          "votes": 3554,
+          "basis": "原表全選區候選男7女3，已知男5女3，剩餘2名均為男性；當選性別及選票數相符。"
+        },
         "4": {
           "method": "cross-election exact official name, same county/electorate/district, unique per county, consistent gender",
           "years": [
@@ -14146,6 +14160,20 @@
           "source_locator": "第十二屆議員名錄，性別欄",
           "original_name": "施王阿勤",
           "value": "女"
+        },
+        "10": {
+          "value": "男",
+          "method": "official_district_candidate_gender_exact_residual",
+          "confidence": "exact_residual_not_original_candidate_print",
+          "source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "source_sha256": "ff887a5faa1ebf1d15c7362ee9c769eaf4e62067caedf7f42034567ab270620e",
+          "source_locator": "表3-12，印刷頁118–119（PDF159–160）",
+          "secondary_source": "https://www.chcc.gov.tw/form/Details.aspx?Parser=2,4,34,,,,37",
+          "evidence_path": "sources/history-expansion/research/1994-changhua-council-district-gender-residual/evidence.json",
+          "original_name": "劉國財",
+          "ballot_number": 10,
+          "votes": 2495,
+          "basis": "原表全選區候選男7女3，已知男5女3，剩餘2名均為男性；當選性別及選票數相符。"
         }
       },
       "issued_not_cast": 0,
@@ -15049,7 +15077,7 @@
           "葉木傳",
           5159,
           "民主進步黨",
-          "",
+          "男",
           false
         ],
         [
@@ -15089,7 +15117,7 @@
           "徐中山",
           2056,
           "無黨籍",
-          "",
+          "男",
           false
         ]
       ],
@@ -15223,6 +15251,34 @@
             "埤頭鄉",
             "溪州鄉"
           ]
+        },
+        "4": {
+          "value": "男",
+          "method": "official_district_candidate_gender_exact_residual",
+          "confidence": "exact_residual_not_original_candidate_print",
+          "source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "source_sha256": "ff887a5faa1ebf1d15c7362ee9c769eaf4e62067caedf7f42034567ab270620e",
+          "source_locator": "表3-12，印刷頁118–119（PDF159–160）",
+          "secondary_source": "https://www.chcc.gov.tw/form/Details.aspx?Parser=2,4,34,,,,37",
+          "evidence_path": "sources/history-expansion/research/1994-changhua-council-district-gender-residual/evidence.json",
+          "original_name": "葉木傳",
+          "ballot_number": 4,
+          "votes": 5159,
+          "basis": "原表全選區候選男7女2，已知男5女2，剩餘2名均為男性；當選性別及選票數相符。"
+        },
+        "9": {
+          "value": "男",
+          "method": "official_district_candidate_gender_exact_residual",
+          "confidence": "exact_residual_not_original_candidate_print",
+          "source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "source_sha256": "ff887a5faa1ebf1d15c7362ee9c769eaf4e62067caedf7f42034567ab270620e",
+          "source_locator": "表3-12，印刷頁118–119（PDF159–160）",
+          "secondary_source": "https://www.chcc.gov.tw/form/Details.aspx?Parser=2,4,34,,,,37",
+          "evidence_path": "sources/history-expansion/research/1994-changhua-council-district-gender-residual/evidence.json",
+          "original_name": "徐中山",
+          "ballot_number": 9,
+          "votes": 2056,
+          "basis": "原表全選區候選男7女2，已知男5女2，剩餘2名均為男性；當選性別及選票數相符。"
         }
       },
       "issued_not_cast": 2,
@@ -15271,7 +15327,7 @@
           "曾進源",
           3279,
           "民主進步黨",
-          "",
+          "男",
           false
         ],
         [
@@ -15279,7 +15335,7 @@
           "陳有福",
           104,
           "無黨籍",
-          "",
+          "男",
           false
         ],
         [
@@ -15311,7 +15367,7 @@
           "林六四",
           3660,
           "中國國民黨",
-          "",
+          "男",
           false
         ],
         [
@@ -15319,7 +15375,7 @@
           "廖春興",
           383,
           "中國國民黨",
-          "",
+          "男",
           false
         ],
         [
@@ -15496,6 +15552,62 @@
             "芳苑鄉",
             "竹塘鄉"
           ]
+        },
+        "3": {
+          "value": "男",
+          "method": "official_district_candidate_gender_exact_residual",
+          "confidence": "exact_residual_not_original_candidate_print",
+          "source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "source_sha256": "ff887a5faa1ebf1d15c7362ee9c769eaf4e62067caedf7f42034567ab270620e",
+          "source_locator": "表3-12，印刷頁118–119（PDF159–160）",
+          "secondary_source": "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=94",
+          "evidence_path": "sources/history-expansion/research/1994-changhua-council-district-gender-residual/evidence.json",
+          "original_name": "曾進源",
+          "ballot_number": 3,
+          "votes": 3279,
+          "basis": "原表候選9男3女、當選3男3女；已知5男3女，剩4男。網路議會名錄誤列陳鳳珠男，1998中選會同名同第8選區且現任資料及1994原表當選3女交叉核實為女，謝玉盞及吳淑娟由名錄核實。"
+        },
+        "4": {
+          "value": "男",
+          "method": "official_district_candidate_gender_exact_residual",
+          "confidence": "exact_residual_not_original_candidate_print",
+          "source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "source_sha256": "ff887a5faa1ebf1d15c7362ee9c769eaf4e62067caedf7f42034567ab270620e",
+          "source_locator": "表3-12，印刷頁118–119（PDF159–160）",
+          "secondary_source": "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=94",
+          "evidence_path": "sources/history-expansion/research/1994-changhua-council-district-gender-residual/evidence.json",
+          "original_name": "陳有福",
+          "ballot_number": 4,
+          "votes": 104,
+          "basis": "原表候選9男3女、當選3男3女；已知5男3女，剩4男。網路議會名錄誤列陳鳳珠男，1998中選會同名同第8選區且現任資料及1994原表當選3女交叉核實為女，謝玉盞及吳淑娟由名錄核實。"
+        },
+        "8": {
+          "value": "男",
+          "method": "official_district_candidate_gender_exact_residual",
+          "confidence": "exact_residual_not_original_candidate_print",
+          "source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "source_sha256": "ff887a5faa1ebf1d15c7362ee9c769eaf4e62067caedf7f42034567ab270620e",
+          "source_locator": "表3-12，印刷頁118–119（PDF159–160）",
+          "secondary_source": "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=94",
+          "evidence_path": "sources/history-expansion/research/1994-changhua-council-district-gender-residual/evidence.json",
+          "original_name": "林六四",
+          "ballot_number": 8,
+          "votes": 3660,
+          "basis": "原表候選9男3女、當選3男3女；已知5男3女，剩4男。網路議會名錄誤列陳鳳珠男，1998中選會同名同第8選區且現任資料及1994原表當選3女交叉核實為女，謝玉盞及吳淑娟由名錄核實。"
+        },
+        "9": {
+          "value": "男",
+          "method": "official_district_candidate_gender_exact_residual",
+          "confidence": "exact_residual_not_original_candidate_print",
+          "source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "source_sha256": "ff887a5faa1ebf1d15c7362ee9c769eaf4e62067caedf7f42034567ab270620e",
+          "source_locator": "表3-12，印刷頁118–119（PDF159–160）",
+          "secondary_source": "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=94",
+          "evidence_path": "sources/history-expansion/research/1994-changhua-council-district-gender-residual/evidence.json",
+          "original_name": "廖春興",
+          "ballot_number": 9,
+          "votes": 383,
+          "basis": "原表候選9男3女、當選3男3女；已知5男3女，剩4男。網路議會名錄誤列陳鳳珠男，1998中選會同名同第8選區且現任資料及1994原表當選3女交叉核實為女，謝玉盞及吳淑娟由名錄核實。"
         },
         "11": {
           "method": "cross-election exact official name, county and overlapping historical geographic scope; reviewed district renumbering or township candidacy",

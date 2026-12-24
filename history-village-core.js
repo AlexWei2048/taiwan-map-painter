@@ -2324,7 +2324,28 @@ function pingtung2009WholeGroups(s,features){
  }
  return out;
 }
+// Only station 124: both 2009 Hsinchu City ballots report West Gate and Central together.
+const hsinchuCity2009WholeGroupPins=Object.freeze({"council-regional":[{"id":"10:018:03:020:0053","originalReportingKey":"10018:03:020:0053","archiveReportingKey":"03018:03:002:0053","originalReportingCode":"0053","contestId":"2009-council:新竹市:regional:第3选举区","nameOfficial":"西門里、中央里","name":"西门里、中央里","votes":[["2009-council:新竹市:regional:第3选举区:1",71],["2009-council:新竹市:regional:第3选举区:2",52],["2009-council:新竹市:regional:第3选举区:3",170],["2009-council:新竹市:regional:第3选举区:4",43],["2009-council:新竹市:regional:第3选举区:5",114]],"statistics":{"registered_voters":960,"ballots_cast":463,"valid_votes":450,"invalid_votes":13}}],"mayor-regional":[{"id":"10:018:00:020:0053","originalReportingKey":"10018:020:0053","archiveReportingKey":"03018:002:0053","originalReportingCode":"0053","contestId":"2009-mayor:新竹市:regional:新竹市","nameOfficial":"西門里、中央里","name":"西门里、中央里","votes":[["2009-mayor:新竹市:regional:新竹市:1",183],["2009-mayor:新竹市:regional:新竹市:2",11],["2009-mayor:新竹市:regional:新竹市:3",260]],"statistics":{"registered_voters":967,"ballots_cast":464,"valid_votes":454,"invalid_votes":10}}]});
+const hsinchuCity2009WholeGroupShape=Object.freeze({"id":"10018020-2009-whole-group-1","county":"新竹市","town":"北区","townId":"10018020","name":"西门里、中央里","nameOfficial":"西門里、中央里","memberIds":["10018020001","10018020004"],"memberNames":["西門里","中央里"],"d":"M274.299637,89.72778L274.276214,89.546081L274.132868,89.606642L273.993307,89.489228L273.873136,89.572625L274.090282,89.879188L274.233621,90.087203L274.473965,89.91693L274.493365,89.829805L274.268398,89.754091L274.299637,89.72778Z","box":[273.873136,89.489228,274.493365,90.087203],"center":[274.1878867224938,89.77866128128933],"labelAnchor":[274.2046846472185,89.79194799999999],"wholeGroupOnly":true,"exactElectionDayBoundary":false,"historicalReferenceDate":"2011-01-01"});
+const hsinchuCity2009WholeGroupFile='assets/village-history/2011-01-01/10018-2009-whole-group.json';
+const hsinchuCity2009WholeGroupSHA='42d009ebbb6d0d8e089307c396aec6a91a793245dfe60cec49bec88804a38c66';
+function checkedHsinchuCity2009Group(s){
+ const p=hsinchuCity2009WholeGroupPins[s?.office+'-'+s?.ballot]?.[0];
+ if(!p||s.year!==2009||s.electionDate!=='2009-12-05'||s.nature!=='regular'||s.countyCode!=='10018'||s.county!=='新竹市'||s.mapRenderable!==false||s.units.length!==119)return null;
+ if(!(s.office==='mayor'?checkedCounty2009MayorReference(s):checkedCounty2009CouncilReference(s))||Object.keys(s.historicalReferenceScope.unitCodes).length!==117)return null;
+ const u=s.units.filter(x=>x.id===p.id);if(u.length!==1)return null;const x=u[0];
+ if(Object.keys(p).some(k=>JSON.stringify(x[k])!==JSON.stringify(p[k]))||x.townCode!=='10018020'||x.townOfficial!=='北區'||x.town!=='北区'||x.sourceCode!==null||x.unitType!=='village'||x.memberSourceCodes?.length||x.scopeReason||x.verification!=='source_and_parent_reconciled'||Object.hasOwn(s.historicalReferenceScope.unitCodes,x.id)||s.units.some(z=>z.townCode===x.townCode&&hsinchuCity2009WholeGroupShape.memberNames.includes(z.nameOfficial)))return null;
+ return x;
+}
+function hsinchuCity2009WholeGroup(s,features){
+ const out=new Map(),u=checkedHsinchuCity2009Group(s),p=hsinchuCity2009WholeGroupShape;if(!u||features.length!==118||new Set(features.map(x=>x.id)).size!==118||shardReferenceMatches(s,features).size!==117)return out;
+ const g=features.filter(x=>x.wholeGroupOnly===true);if(g.length!==1)return out;const f=g[0];
+ if(Object.keys(p).some(k=>JSON.stringify(f[k])!==JSON.stringify(p[k]))||features.some(x=>p.memberIds.includes(x.id)))return out;
+ out.set(u.id,{id:u.id,county:u.county,town:u.town,name:u.name,box:f.box,center:f.center,labelAnchor:f.labelAnchor,memberIds:[...f.memberIds],d:f.d,wholeGroupOnly:true});return out;
+}
 function shardGeometrySelection(registry,s){
+ if(checkedHsinchuCity2009Group(s)){const plan=shardGeometrySelectionBase(registry,s);if(plan.status==='historical_reference'&&plan.date==='2011-01-01'&&plan.exactElectionDayBoundary===false&&plan.files.length===1&&plan.files[0]==='assets/village-history/2011-01-01/10018-2009-mayor-reference.json')return {...plan,files:[...plan.files,hsinchuCity2009WholeGroupFile],supplementalReferenceSHA256:hsinchuCity2009WholeGroupSHA,wholeGroupOnlyReference:true};return plan;}
+
  if(checkedPingtung2009Groups(s)){const plan=shardGeometrySelectionBase(registry,s);if(plan.status==='historical_reference'&&plan.date==='2011-01-01'&&plan.exactElectionDayBoundary===false&&plan.files.length===1&&plan.files[0]==='assets/village-history/2011-01-01/10013-2009-mayor-reference.json')return {...plan,files:[...plan.files,pingtung2009WholeGroupFile],supplementalReferenceSHA256:pingtung2009WholeGroupSHA,wholeGroupOnlyReference:true};return plan;}
 
  if(checkedHualien2009Groups(s)){const plan=shardGeometrySelectionBase(registry,s);if(plan.status==='historical_reference'&&plan.date==='2011-01-01'&&plan.exactElectionDayBoundary===false&&plan.files.length===1&&plan.files[0]==='assets/village-history/2011-01-01/10015-2009-mayor-reference.json')return {...plan,files:[...plan.files,hualien2009WholeGroupFile],supplementalReferenceSHA256:hualien2009WholeGroupSHA,wholeGroupOnlyReference:true};return plan;}
@@ -2345,6 +2366,8 @@ function shardGeometrySelection(registry,s){
  return {...plan,files:[d.file],sha256:d.sha256,displayDate:plan.displayDate+'·六村整组并集',wholeGroupOnlyReference:true};
 }
 function shardCombinedReferences(s,features){
+ if(s?.year===2009&&s?.countyCode==='10018'&&Object.hasOwn(hsinchuCity2009WholeGroupPins,s.office+'-'+s.ballot))return hsinchuCity2009WholeGroup(s,features);
+
  if(s?.year===2009&&s?.countyCode==='10013'&&Object.hasOwn(pingtung2009WholeGroupPins,s.office+'-'+s.ballot))return pingtung2009WholeGroups(s,features);
 
  if(s?.year===2009&&s?.countyCode==='10015'&&Object.hasOwn(hualien2009WholeGroupPins,s.office+'-'+s.ballot))return hualien2009WholeGroups(s,features);

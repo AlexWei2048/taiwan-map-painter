@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "status": "original_scope_replayed_candidate",
+  "researchPR": 293,
+  "fixedHead": "67b6cca5659843d28d1ed4b0e5e68bf63d337526",
+  "reviewedMain": "e9b30f30315ecc9474a5bdc3036f12e4f4be0c43",
+  "priorArchiveReport": "reports/pr-backlog/20261215-lifecycle-293-301-383-archive-candidate.json",
+  "originalDelivery": "1989新竹市市志本地票表和6名区域候选人号次、性别、名单、当选及两项原值异文；9个统计组，包括8个非区域本地统计及法定名额公告原条与组级；非当届逐人原始清册。",
+  "originalSources": {
+    "817.jpg": {
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/fddc350e-8401-40db-9820-afdfb053776b/c9d3ee88-5f82-4a7b-aaa6-01600b9095ff.jpg",
+      "sha256": "2b719d41e461e176afa755bd1263f74610e83add141ca24b2e65a9b6e8b839d2",
+      "printedPage": 817
+    },
+    "819.jpg": {
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/0f972c54-d311-4418-991b-ee50f2f35329/c1057bf5-aed5-4b2d-946d-dd1658a48c46.jpg",
+      "sha256": "92a90a2d725d6bc74997a3fbc24d90a834a720c9eddd10f564d2783acf085e60",
+      "printedPage": 819
+    },
+    "law.html": {
+      "url": "https://www.president.gov.tw/Page/294/37039",
+      "sha256": "086477dff307666133709d031720051651477b3d96e1611ce15b6a9a190dbfcc",
+      "article": 7,
+      "appendices": [
+        4,
+        5
+      ],
+      "gazetteIssue": 5054
+    }
+  },
+  "sourceRevalidation": "全部3原件重新公开获取与旧指纹完全一致；817、819原页目读全部六名及九统计组、2票差、唯一当选；总统府原文第7条及附表四/五按原文明确核对。不是1990选务实录395原页。",
+  "fixedFiles": [
+    {
+      "path": "reports/research-handoffs/1989-legislative-hsinchu-city-and-seats.md",
+      "blob": "ee5e1e8d9167d3ac72cc3f5a6d07c0816cb7fdd7",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-hsinchu-city-and-seats/evidence.json",
+      "blob": "6cba794e4f409485d9b79fc1d6fc6c698817ac56",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-hsinchu-city-and-seats/verify.py",
+      "blob": "8efc9a10f49ff2da6bb649f82b5b75017062d71b",
+      "matched": true
+    }
+  ],
+  "currentPublicFiles": [
+    {
+      "path": "history-coverage.js",
+      "blob": "5fb843a5714887758d4f8c76a0bd465e2c9e211f",
+      "sha256": "a3bf810fe80b63d8a3ee5b1aa7fcffbb4764afdeb85eb3a64ecc5828c1ddd075",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+      "blob": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603",
+      "sha256": "d08ab2a12bb754d42327d29792531cd7b616ecce5954c2e3e2bcb2e7da64dd18",
+      "matched": true
+    }
+  ],
+  "currentPendingCandidate": {
+    "head": "64c1101181ab21340a46cabf9a5a70153e7f63c2",
+    "sameTwoPublicDependencyBlobs": true,
+    "notYetLive": true
+  },
+  "formalMatches": {
+    "candidateIdentities": 6,
+    "gender": 6,
+    "nonregionalLocalStats": 32,
+    "regionalExistingStats": 4,
+    "sourceDifferences": [
+      [
+        2,
+        52893,
+        52898
+      ],
+      [
+        4,
+        1493,
+        1439
+      ]
+    ],
+    "sourceSum": 117539,
+    "retainedFormalSum": 117490,
+    "nomination": null,
+    "incumbency": null,
+    "regionalSeats": 79,
+    "minoritySeats": 4,
+    "occupationalSeats": 18,
+    "overseasSeparate": 29,
+    "actualRuntime": "partial_verified; gender6/6, nonregional 32, nomination0, incumbent0, official winner0, town0; #96 mountain 6 county cells independent and excluded"
+  },
+  "test": "New verify.py executed PASS against exact current main and actual Pages, all 3 raw fingerprints, both original source numbers retained, current gender field now adopted (original archived pre-adoption test expected null; unchanged archive retained).",
+  "retainedTasks": [
+    {
+      "taskId": "d1f30fa9c36ed515d5bbf71c",
+      "field": "source_conflict",
+      "auditStatus": "conflict",
+      "verificationState": "conflict"
+    },
+    {
+      "taskId": "27af7a38bbb4db576fbf152c",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "f488a483e7c0b917baa6050a",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "136f4fa78d6e869fa24b867d",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "165c80eff05194ad491cf538",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "1a2823f47cd3adb41598379b",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "2f591360b6b11bc283960542",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "39c21ce6a589895fe9ab9c73",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "47b128db3970de08d3825882",
+      "field": "party",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "4e142477d725c3857151142d",
+      "field": "county_returns",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "75217cd9b22a69b97f60e360",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "cbd396bd097bf9b1bb5972d3",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "f937ec7cc095bddcdafaa042",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    },
+    {
+      "taskId": "ca90fadff3c6bdad3178365d",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified",
+      "verificationState": "pending"
+    }
+  ],
+  "retainedTaskCount": 14,
+  "inactiveGenderTask": {
+    "taskId": "c5d68ebab681f383d320f7db2",
+    "state": "not_in_current_audit_needs_acceptance",
+    "previousResearchState": "unresolved"
+  },
+  "taskDependency": {
+    "path": "reports/backfill-task-library.json",
+    "blob": "1f1a24ee81e0384b44ba9815290bb9362c9e2fe0",
+    "sha256": "e3065ea15337783afdafff14e5e6dd809b91ce5a75f34516e27f097fbe6f18f4"
+  },
+  "netNewVotes": 0,
+  "netNewStatistics": 0,
+  "netNewMaps": 0,
+  "exclusions": "不核定原始计票册、正式推荐、当届在任、最终签发名单或当日几何，不用市志原表中的“任期公告”当正式当选公告；两项票数异文不得覆盖；8组地方统计不当全国票或本地席；#96独立山地县级票不在范围。",
+  "closureApproved": false,
+  "freezeApproved": false,
+  "eligibleAfterReceiptPublication": true,
+  "closureCondition": "现为重新独立复核证明候选。待唯一正式发布者归档新证明并验证最新依赖和任务后，才可限定原研究范围生成受控结案回执。"
+}
