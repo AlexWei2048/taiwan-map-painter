@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 96,
+  "fixedHead": "b00c657a0a14fc864ba6fda7c4c4e3c3af76c618",
+  "reviewBaseline": "e25945322d21de3c1cb06770378fb724cbb38719",
+  "actualPublicMain": "ef7cb15e9184e95f10dece5e65852f057bd2c98f",
+  "office": "legislative",
+  "year": 1989,
+  "date": "1989-12-02",
+  "scope": "one national plains candidate positive identity field; not a district or village vote",
+  "sourceControls": [
+    {
+      "printed_page": 817,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/fddc350e-8401-40db-9820-afdfb053776b/c9d3ee88-5f82-4a7b-aaa6-01600b9095ff.jpg",
+      "sha256": "2b719d41e461e176afa755bd1263f74610e83add141ca24b2e65a9b6e8b839d2",
+      "independentRefetch": "exact SHA256",
+      "observed": "independent visual review"
+    },
+    {
+      "printed_page": 818,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/0f610b50-3cab-487b-8429-7bbb33fbd7ab/84fc6e5b-38b6-476d-a778-7dbd829e356b.jpg",
+      "sha256": "9950d9d1f5ac38dcb561b4cdad1b0e6fe3c41851524593f273b7713bb0bd45fe",
+      "independentRefetch": "exact SHA256",
+      "observed": "independent visual review"
+    },
+    {
+      "printed_page": 819,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/0f972c54-d311-4418-991b-ee50f2f35329/c1057bf5-aed5-4b2d-946d-dd1658a48c46.jpg",
+      "sha256": "92a90a2d725d6bc74997a3fbc24d90a834a720c9eddd10f564d2783acf085e60",
+      "independentRefetch": "exact SHA256",
+      "observed": "independent byte check"
+    },
+    {
+      "printed_page": 820,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/a5052ec1-0a3f-4342-a3fa-e79ea643f2e1/99ac1b5d-d062-43ff-85d0-6e9da9b1ac00.jpg",
+      "sha256": "0caf5123b654800ba6df97bd8fb8fb81a70e2df259ab2fd521795c79622ead8a",
+      "independentRefetch": "exact SHA256",
+      "observed": "independent byte check"
+    }
+  ],
+  "sourceTier": "local_government_chronicle_transcribing_bulletin_and_official_record_not_original_bulletin_images",
+  "incumbent": {
+    "electorate": "plains",
+    "district": "平地山胞選舉區",
+    "county": null,
+    "number": 2,
+    "name": "蔡中涵",
+    "votes": 10947,
+    "electedAsListed": true,
+    "previous": null,
+    "value": true,
+    "page": 818,
+    "exactPrintedProfession": "立法委員",
+    "printedSource": "新竹市選舉委員會編印，《78年增額立法委員選舉選舉公報》"
+  },
+  "independentCorroboration": {
+    "url": "https://www.ly.gov.tw/EngPages/List.aspx?nodeid=1268",
+    "sha256": "288159a5bc9410209cb68d98e30d5df8713d21c8d5538a334e73544a74a9d5c7",
+    "bytes": 28785,
+    "locator": "第5屆蔡中涵委員，經歷",
+    "exactText": "立法委員（連任五屆）",
+    "limitation": "later official profile corroborates identity and tenure; not nomination or party for 1989"
+  },
+  "pendingNominationEvidence": {
+    "page": 817,
+    "source": "same government chronicle explicitly cites election commission bulletin; original ballot-registration bulletin not obtained",
+    "printedColumn": "黨籍",
+    "printedNarrative": "中國國民黨與民進黨各推薦一人參與選舉，其餘四位均屬無黨籍者",
+    "rows": [
+      {
+        "number": 2,
+        "name": "蔡仁堅",
+        "party": "民主進步黨",
+        "formalNomination": null
+      },
+      {
+        "number": 5,
+        "name": "許武勝",
+        "party": "中國國民黨",
+        "formalNomination": null
+      }
+    ],
+    "status": "hold for root independent review; no changes to these or four other candidate fields"
+  },
+  "retainedHsinchuTaskIds": [
+    "27af7a38bbb4db576fbf152c",
+    "f488a483e7c0b917baa6050a",
+    "136f4fa78d6e869fa24b867d",
+    "165c80eff05194ad491cf538",
+    "1a2823f47cd3adb41598379b",
+    "2f591360b6b11bc283960542",
+    "39c21ce6a589895fe9ab9c73",
+    "47b128db3970de08d3825882",
+    "4e142477d725c3857151142d",
+    "75217cd9b22a69b97f60e360",
+    "cbd396bd097bf9b1bb5972d3",
+    "f937ec7cc095bddcdafaa042",
+    "ca90fadff3c6bdad3178365d"
+  ],
+  "preserve": [
+    "No new Hsinchu city vote: mountain [2,68,1,7,7,3] already formal.",
+    "Plains city table totals 48 vs 57 valid: no split/estimate/promote.",
+    "Regional two discrepancies unchanged: 蔡仁堅 52893 vs 52898, 趙福龍 1493 vs 1439.",
+    "No other nominations, incumbent fields, votes, seats, maps, boundary claims, fields or task deletions."
+  ],
+  "actualPublicBefore": [
+    {
+      "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+      "blob": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603",
+      "sha256": "d08ab2a12bb754d42327d29792531cd7b616ecce5954c2e3e2bcb2e7da64dd18"
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "7d2aa395ffd51f27737306e2aaaebc86fa302890",
+      "sha256": "2b2db9451bb55869d6531a144e794abff942bcd4ef3f09a1ad3c9764dd503092"
+    },
+    {
+      "path": "history-candidate-archive.js",
+      "blob": "3a70e226d7d62bc90ef9b53f05dbcd32f4477932",
+      "sha256": "ea5ef834b17ed7e8bd2128a9e0a341fe596768a9cdc3d81b1d94d04cc6a519ec"
+    }
+  ]
+}
