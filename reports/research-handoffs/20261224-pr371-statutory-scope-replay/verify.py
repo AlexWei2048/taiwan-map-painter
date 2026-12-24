@@ -2,7 +2,7 @@
 """Recheck exact text scope against the 2024 official CEC alternative. Original PDF read-only."""
 import json,hashlib,pathlib,subprocess,importlib.util,sys
 here=pathlib.Path(__file__).resolve().parent
-root=here.parents[3]
+root=here.parents[2]
 old=root/'sources/history-expansion/research/2020-2024-legislative-legal-crosswalk'
 s=importlib.util.spec_from_file_location('v',old/'verify.py');v=importlib.util.module_from_spec(s);s.loader.exec_module(v)
 p=json.loads((old/'evidence.json').read_text()); q=json.loads((here/'review.json').read_text());d=pathlib.Path(sys.argv[1])
