@@ -1,14 +1,16 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261224-2026-hcyl-yunlin-whole-groups",
+  "reviewRevision": "20261224-2026-hcyl-yunlin-whole-groups-r2",
   "release": "release/20261224-2026-hcyl-yunlin-whole-groups",
   "base": "1f8b2ad2f3d31a909295d488f935c93d604bb276",
   "acceptedCandidates": [
-    "18c46c3355d4130f98a9a4fe1c7bd60951f3037d"
+    "18c46c3355d4130f98a9a4fe1c7bd60951f3037d",
+    "e4bf65af9ae2b2e731d8c3ad081ef60aacda77e9"
   ],
   "remaining": [
     "2026-11-28新竹县5、宜兰14、云林2组，21官方原印整组合报统计单元、45候选得票、84四统计、42村里成员21整组参考图；精确原印工作簿/PDF、分票种辖里、迁出真零、父级对账、同版NLSC原图拓扑与既有重复检查；未闭合组及单村保持待核，不拆票。",
     "9项本地测试及6分片 R.reconcile 对账通过，0问题；旧原印档统计入正式后去重计量；非投票日法定边界，原任务仅部分完成，待正式审计及CI。",
-    "#1336保护及Pages51469362647、verify-live51469364590、31/31公共文件和5实际浏览器弹窗独立核验一致；dispatcher51469760929实际acceptance成功，freeze/reconcile skipped无关闭。Open114研究106，当前唯一release，无并行。"
+    "#1336保护及Pages51469362647、verify-live51469364590、31/31公共文件和5实际浏览器弹窗独立核验一致；dispatcher51469760929实际acceptance成功，freeze/reconcile skipped无关闭。Open114研究106，当前唯一release，无并行。",
+    "预检固定计数错误：两个2026票种总计按6分片精确增加8/13原单位、13/32得票，父级检查+45/+84；老919/920归档验收新增仅13条已独立复放、固定原印键、逐站和票格完全一致的整组合报匹配分支，绝不允许其他范围重叠，不改投票数据或几何。"
   ]
 }
