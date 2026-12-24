@@ -1,0 +1,48 @@
+{
+  "scope": "1994-01-29定期乡镇市区长选举；各县县级汇总，不是县长选举，不拆分乡镇",
+  "repositoryBase": "df36a8189c5a47bce017f782b57ee21c51aea0f4",
+  "taskLibrary": "reports/1994-township-backfill-queue.json",
+  "sources": {
+    "taoyuan": {
+      "title": "桃园县95年统计要览，行政组织表3-10",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=MDAzLTk15bm06KGM5pS%2F57WE57mULnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTUyL1JlbEZpbGUvMTg1NjIvMTI0MDI1Ny8wMDMtOTXlubTooYzmlL%2FntYTnuZQucGRm",
+      "pages": [20,21],
+      "printedPages": "106–107",
+      "locator": "第十二届83/1/29；左右两页同一行",
+      "file": "t95.pdf",
+      "sha256": "ca4ab165512374e63eba69d9eaa77b1146044292c653c1c5ebc0cfb13c2c4eed",
+      "queuePendingTowns": 13
+    },
+    "miaoli": {
+      "title": "苗栗县112年统计年报，行政组织表3-11",
+      "url": "https://webws.miaoli.gov.tw/Download.ashx?icon=.pdf&n=MTEy5bm057Wx6KiI5bm05aCxICg3MykucGRm&u=LzAwMS9VcGxvYWQvNDE1L3JlbGZpbGUvOTczMi83ODg4NjUvMWUwOGIxN2ItZGI1My00ZDJkLWE5MDAtODA4YjlhMWNjYzRlLnBkZg%3D%3D",
+      "pages": [122,123],
+      "printedPages": "108–109",
+      "locator": "第十二届83/1/29，表第3条；左右两页同一行",
+      "file": "m112.pdf",
+      "sha256": "ed9d9b32816f98901f8198ea24e21ac5ec6eda49116e4553c779e5b33f0abecb",
+      "queuePendingTowns": 18
+    },
+    "changhua": {
+      "title": "彰化县101年统计年报，行政组织表3-11",
+      "url": "https://ctrl.chcg.gov.tw/files/101%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1_16_1081217_2025.pdf",
+      "pages": [173,174],
+      "printedPages": "124–125",
+      "locator": "第十二届83/1/29，表第1条；左右两页同一行",
+      "file": "c101.pdf",
+      "sha256": "995c5bcd28ad8d4d9e82c551316aafb2713f6f01410fb1b0837a920a61ae3a3f",
+      "queuePendingTowns": 20
+    },
+    "tainan": {
+      "title": "原台南县99年统计要览（第62期，台南市政府编印），行政组织表3-11",
+      "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/1010718stat001.pdf",
+      "pages": [166,167],
+      "locator": "第2、5、8、12届 83/1/29，表第2条；左右两页同一行，不用页脚各乡镇跨届明细",
+      "file": "tn.pdf",
+      "sha256": "09fb323c6fae286f92905e64ea2fa6c1155098ab6f91b974555d995c6a819381",
+      "queuePendingTowns": 31
+    }
+  },
+  "sourceClass": "各地方政府据选委会资料编印的县级统计年报，不是当届选举实录或候选人名单",
+  "limitation": "候选人数仅作名录对账总量，不等于逐人结果、号次、性别或党籍；未关闭乡镇票表任务，不代替已存乡镇统计"
+}
