@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261224-2004-pingtung-village-reference-batches",
-  "release": "release/20261224-2004-pingtung-village-reference-batches",
-  "base": "ab2907411c20a54dbe5858b20c786b59c27a4f33",
+  "reviewRevision": "20261224-2026-hcyl-yunlin-whole-groups",
+  "release": "release/20261224-2026-hcyl-yunlin-whole-groups",
+  "base": "1f8b2ad2f3d31a909295d488f935c93d604bb276",
   "acceptedCandidates": [
-    "df854a383e1ada598c7c01cce52516a47ec5e075"
+    "18c46c3355d4130f98a9a4fe1c7bd60951f3037d"
   ],
   "remaining": [
-    "2004-12-11屏东平地满州、山地屏东市/万丹/长治/枋寮/满州/牡丹原表复放：七乡镇×票种148原统计单位、1332得票、592四项统计，旧658原单位及正式上级票保持；36历史参考图严格关联；三乡票种冲突保持，投开票所不计新增数据。",
-    "RIS 13版原始全乡名册字节逐码完全一致，排除不可解码及真实变更范围；屏东万丹/满州35村×3票种追加105历史参考关联，另12县30乡715区域民代参考关联，合计856图关联（36+105+715），未新增当届法定边界。全国25县原数据及地图、屏东原行独立重算/地图证据/核心匹配本地5/5，浏览器正式CI待完成。",
-    "#1335全保护、Pages51463465983、verify-live51463468537、11/11公开文件与真实线上台南5字段/花莲2地图交互核验通过；dispatcher51463819141 acceptance/freeze/reconcile实际成功，806/882 closed_verified。Open114 research106，无其他release，main ab2907411c，四库5669/101/26604/175；仅实际再生成审计后统计净减。"
+    "2026-11-28新竹县5、宜兰14、云林2组，21官方原印整组合报统计单元、45候选得票、84四统计、42村里成员21整组参考图；精确原印工作簿/PDF、分票种辖里、迁出真零、父级对账、同版NLSC原图拓扑与既有重复检查；未闭合组及单村保持待核，不拆票。",
+    "9项本地测试及6分片 R.reconcile 对账通过，0问题；旧原印档统计入正式后去重计量；非投票日法定边界，原任务仅部分完成，待正式审计及CI。",
+    "#1336保护及Pages51469362647、verify-live51469364590、31/31公共文件和5实际浏览器弹窗独立核验一致；dispatcher51469760929实际acceptance成功，freeze/reconcile skipped无关闭。Open114研究106，当前唯一release，无并行。"
   ]
 }
