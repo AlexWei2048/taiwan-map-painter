@@ -27,3 +27,22 @@ test('supplement-only Taichung county shows the new candidates without another c
  for(const name of ['余振瑩','洪皇琳','謝扶憲'])assert.ok(text.includes(name),name);
  assert.doesNotMatch(text,/麥寮鄉|太麻里鄉|黃國光/);
 });
+test('1994 Qigu official township profile displays four stats while winner-only record remains separate',()=>{
+ const text=render('臺南縣');
+ for(const v of ['七股鄉','陳啟明','19,927','16,494','16,271','223'])assert.ok(text.includes(v),v);
+ const source=require('../sources/history-1994-township.json'),queue=require('../reports/1994-township-backfill-queue.json');
+ assert.deepEqual(source.partial_counties,snapshot.partialTownshipReturns);
+ const t=queue.tasks.find(x=>x.county==='臺南縣'&&x.town==='七股鄉');
+ const records=t.partial_archive_indices.map(i=>source.partial_counties[i]);
+ const profile=records.flatMap(x=>x.profiles||[]).find(x=>x.town==='七股鄉');
+ assert.deepEqual([profile.registered_voters,profile.ballots_cast,profile.valid_votes,profile.invalid_votes],[19927,16494,16271,223]);
+ assert.equal(profile.valid_votes+profile.invalid_votes,profile.ballots_cast);
+ assert.equal(profile.male_candidates,3);
+ const winner=records.flatMap(x=>x.winners||[]).find(x=>x.town==='七股鄉');
+ assert.equal(winner.votes,null);
+ assert.equal(winner.ballot_number,null);
+ assert.equal(winner.party_recommendation,null);
+ assert.equal(t.status,'missing_complete_candidate_returns');
+ assert.ok(t.known.includes('complete_turnout_profile'));
+ assert.equal(queue.missing_complete_candidate_returns,214);
+});

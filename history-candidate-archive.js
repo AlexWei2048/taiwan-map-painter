@@ -84,6 +84,25 @@ function annotateLegislative1989Bulletins(rows,proof,raw){
     bulletinSource:sources.get(x.source).url,sourceStatus:r.sourceStatus+'；性别与明印推荐已核公报，票数及当选口径不变'};
  });
 }
+// The 1989 joint Kinmen/Lienchiang candidate has a single positive identity finding.
+function annotateLegislative1989PR294Incumbent(rows,proof,raw){
+ const fail=()=>{throw Error('1989金马共同选区现任证据不符')};
+ if(proof?.schemaVersion!==1||proof.researchPR!==294||proof.fixedHead!=='89b6620d60a8d330f163f0b5c936a8441fcace34'||
+    raw?.office!=='legislative'||raw.year!==1989||raw.date!=='1989-12-02'||proof.formalMatches?.huangWurenIncumbentRaw!==true||
+    JSON.stringify(proof.formalMatches?.jointDistrictVotes)!=='[2109,10736,6463,560]')fail();
+ const origins=proof.sourceControls||[],press=origins.find(x=>x.id==='matsuPress'),chronicle=origins.find(x=>x.id==='kinmenChronicle');
+ if(origins.length!==4||press?.sha256!=='d8e4c6dbbaf2dc67c67f852f25d4f145fb0ba76f8f1d497ad9cd7b18a77fc6ca'||
+    chronicle?.sha256!=='c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59'||
+    press.url!=='https://client.matsu.idv.tw/literature/matsunews/1989_12.pdf'||
+    chronicle.url!=='https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf')fail();
+ const key=x=>x.electorate==='regional'&&x.district==='福建省選舉區'&&x.county==='金門縣、連江縣';
+ const scope=raw.contests.filter(key);if(scope.length!==1||scope[0].candidates.length!==4)fail();
+ const c=scope[0].candidates.find(x=>x.number===2);
+ if(!c||c.name!=='黃武仁'||c.votes!==10736||c.incumbent!==true||c.elected_as_listed!==true)fail();
+ const matches=rows.filter(r=>r.office==='legislative'&&r.year===1989&&r.date==='1989-12-02'&&r.ballot==='regional'&&r.district===scope[0].district&&r.county===scope[0].county&&r.number===2);
+ if(matches.length!==1||matches[0].name!==c.name||matches[0].votes!==c.votes||matches[0].incumbent!==null||matches[0].elected!==null||matches[0].reportedElected!==true)fail();
+ return rows.map(r=>r===matches[0]?{...r,incumbent:true,incumbentSource:chronicle.url+'#page=103',sourceStatus:r.sourceStatus+'；选前县志及同期报纸明载现任'}:r);
+}
 function assemblyLists(s){
  if(s.year===2005){
   const stats=g=>({national:true,partyVotes:valid(g.votes)?g.votes:null,partyShare:valid(g.votes)&&valid(s.national?.valid_votes)&&s.national.valid_votes>0?g.votes/s.national.valid_votes*100:null,partySeats:valid(g.seats)?g.seats:null,partyNominations:s.nominationRosterStatus==='final-gazette-transcribed-and-certified-winners-reconciled'&&Array.isArray(g.nominees)?g.nominees.length:null,partyVoteBasis:'party'});
@@ -258,7 +277,7 @@ async function undatedRecords(office,year){
  if(office==='national-assembly'&&year===1991)return load1991();
  if(office==='provincial-council'&&year===1989)return root.HistoryEarlySeatMap.loadProvincial();
  if(office==='mayor'&&year===1989){const c=await root.HistoryCoverage.loadEarlyLocalCoverage(office,year,typeof simplify==='function'?simplify:String);return root.HistoryEarlyMayorMap.records(c.all.earlyMayor1989,typeof simplify==='function'?simplify:String)}
- const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const raw=await res.json();const rows=stagedRecords(raw,office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');const contextual=annotateLegislative1989(rows,await p.json());try{const e=await root.fetch('assets/legislative-1989-bulletin-metadata-176.json',{cache:'no-cache'});return e.ok?annotateLegislative1989Bulletins(contextual,await e.json(),raw):contextual}catch{return contextual}}return rows}
+ const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const raw=await res.json();const rows=stagedRecords(raw,office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');let contextual=annotateLegislative1989(rows,await p.json());try{const e=await root.fetch('assets/legislative-1989-bulletin-metadata-176.json',{cache:'no-cache'});if(e.ok)contextual=annotateLegislative1989Bulletins(contextual,await e.json(),raw)}catch{/* preserve the existing archive view */}try{const e=await root.fetch('reports/research-handoffs/20261224-pr294-scope-replay/review.json',{cache:'no-cache'});if(e.ok)contextual=annotateLegislative1989PR294Incumbent(contextual,await e.json(),raw)}catch{/* do not promote unpinned incumbent evidence */}return contextual}return rows}
  const s=await snapshot(office,year),core=root.HistoryObservationCore;
  let rows=core.candidateRecords(s,office);
  if(office==='president')return withPollingDates(nationalCandidateRecords(withPollingDates(rows,office,year,s),root.HistoryDiscovery.presidentSearchRecords(s)),office,year,s);
@@ -272,6 +291,6 @@ async function undatedRecords(office,year){
  return withPollingDates(rows,office,year,s);
 }
 async function records(office,year){return withPollingDates(await undatedRecords(office,year),office,year)}
-const api={years,withPollingDates,validPollingDate,candidateDateLabel,nationalCandidateRecords,stagedRecords,annotateLegislative1989,annotateLegislative1989Bulletins,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
+const api={years,withPollingDates,validPollingDate,candidateDateLabel,nationalCandidateRecords,stagedRecords,annotateLegislative1989,annotateLegislative1989Bulletins,annotateLegislative1989PR294Incumbent,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCandidateArchive=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

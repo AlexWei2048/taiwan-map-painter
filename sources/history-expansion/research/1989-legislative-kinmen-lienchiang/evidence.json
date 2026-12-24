@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "493b9b61a6848eef0bfb92a11f7a918672cef1a6",
+  "office": "legislative",
+  "electorate": "regional",
+  "date": "1989-12-02",
+  "district": "福建省選舉區",
+  "taskIds": ["0e639931e7aa432c4c76d9be", "d1f30fa9c36ed515d5bbf71c"],
+  "sources": {
+    "matsuPress": {
+      "type": "contemporary-newspaper-scan",
+      "title": "馬祖日報，1989-12-03、1989-12-04，均第2版",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1989_12.pdf",
+      "sha256": "d8e4c6dbbaf2dc67c67f852f25d4f145fb0ba76f8f1d497ad9cd7b18a77fc6ca",
+      "pages": {"localCount": 5, "jointTelephoneReport": 7}
+    },
+    "kinmenChronicle": {
+      "type": "official-local-retrospective",
+      "title": "金門縣志，卷二大事志",
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf",
+      "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "pages": {"incumbentAndPartyPrimary": {"pdf": 103, "printed": 309}, "registration": {"pdf": 105, "printed": 311}, "winner": {"pdf": 106, "printed": 312}}
+    },
+    "lienchiangChronicle": {
+      "type": "official-local-retrospective-web-transcription",
+      "title": "連江縣志・政事志，第六節（網頁標題誤寫民國79年；正文起始民國78年9月20日，投票12月2日）",
+      "url": "https://board.matsu.idv.tw/board_view.php?board=142&link=69967&pid=69967&start=14"
+    },
+    "taipeiGazette": {
+      "type": "original-official-gazette-scan-rehosted",
+      "title": "臺北市政府公報七十九年春字第六期",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/ROC1989-12-15%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E6%A8%99%E8%AA%8C%E6%A8%99%E7%B7%9A%E8%99%9F%E8%AA%8C%E8%A8%AD%E7%BD%AE%E8%A6%8F%E5%89%876.pdf#page=5",
+      "sha256": "e4a4b9c6810a9604e32931e685e811298fb976322918292d23869523b2af1bc3",
+      "pdfPage": 5,
+      "printedPage": 6,
+      "cecMeetingNumber": 136,
+      "publicAnnouncementDate": "1989-12-09",
+      "ministryDispatch": "1989-12-19 臺（78）內民字第七六六四一一號",
+      "scope": "转知公告，不含当选人附件"
+    }
+  },
+  "candidateNumbers": [1, 2, 3, 4],
+  "ballotRoster": ["陳永財", "黃武仁", "楊成家", "翁明志"],
+  "county": "連江縣",
+  "townReturns": [
+    {"town": "南竿鄉", "votes": [155, 834, 60, 86]},
+    {"town": "北竿鄉", "votes": [13, 368, 30, 28]},
+    {"town": "莒光鄉", "votes": [16, 126, 2, 12]},
+    {"town": "東引鄉", "votes": [4, 283, 2, 46]}
+  ],
+  "countyReturns": {
+    "matsuPressPdf5Reported": [188, 1611, 94, 172],
+    "lienchiangChronicleReported": [188, 1611, 94, 172],
+    "registeredVotersReported": 2846,
+    "ballotsCastReported": 2101,
+    "stationsReported": 15,
+    "regionalTurnoutPctReported": 73.82,
+    "validVotesDerivedFromCandidateSum": 2065,
+    "unclassifiedCastMinusCandidateSum": 36,
+    "invalidVotesReported": null,
+    "townElectorateStatisticsReported": null
+  },
+  "jointDistrictSourceComparison": {
+    "mainSecondaryStaging": [2109, 10736, 6463, 560],
+    "matsuPressPdf7TelephonePreliminary": [2179, 10736, 6364, 561],
+    "kinmenInMatsuPressPdf7TelephonePreliminary": [1991, 9125, 6270, 389],
+    "deltaPreliminaryMinusMain": [70, 0, -99, 1],
+    "decision": "报纸明确为电话初报，以9日中选会公布为准；三个区级差异及金门县级数字仅留作线索，不覆盖既有值、不作正式数据导入。"
+  },
+  "incumbencyEvidence": {
+    "number": 2,
+    "name": "黃武仁",
+    "confirmed": true,
+    "evidence": "金門縣志印页309称现任；12月4日馬祖日報仍明确指为现任、连任；金門縣志印页312核对全区得票10736及连任。"
+  },
+  "nominationReview": "《金門縣志》记黄武仁赢得党内初选、将获提名，且报纸报道执政党提名背景；本批不代替选举公报正式推荐栏，不把其他候选人党籍当作推荐。"
+}

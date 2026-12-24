@@ -13998,6 +13998,39 @@
         46483,
         1254
       ]
+    },
+    {
+      "county": "臺南縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://w3fs.tainan.gov.tw/Download.ashx?n=MTAy5bm05bqm5LiD6IKh5Y2A57Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDEvcmVsZmlsZS8yNTYxMS83OTQzMDkzLzliZWNjZjAyLWU1YzAtNGQ0NC1hN2Q1LTNlMTQwYmNiNDU2ZS5wZGY%3D#page=57",
+      "source_locator": "102年七股區統計年報，表3-2 鄉長選舉概況，PDF 57，第12屆83/1/29。資料來源：原台南縣選委會。",
+      "source_sha256": "9480f1cb6e84130e86ce3805c8b94c5385874daa72ae2bf433d1c254764e7640",
+      "crosscheck_url": "https://w3fs.tainan.gov.tw/Download.ashx?n=MTAx5bm05bqm5LiD6IKh5Y2A57Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDEvcmVsZmlsZS8yNTYxMS83OTQzMDkzL2JiMjEwYWQwLWY0MWQtNDA4Mi05MmRhLTQ2ZjNhNDBiNTc1NC5wZGY%3D#page=62",
+      "crosscheck_sha256": "aa46f1c29974ead8722eaa56a36343b1a145ae01e9a34bc3e520798291022f08",
+      "profile_totals": [
+        19927,
+        16494,
+        16271,
+        223
+      ],
+      "profiles": [
+        {
+          "town": "七股鄉",
+          "registered_voters": 19927,
+          "ballots_cast": 16494,
+          "valid_votes": 16271,
+          "invalid_votes": 223,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "陳啟明",
+          "turnout_pct_as_printed": 82.77,
+          "recomputed_turnout_pct": 82.77
+        }
+      ],
+      "validation_note": "102、101年公所統計年報兩版（同原臺南縣選委會來源）原表互核一致；無效票+有效票=實投，投票率閉合。當選人與既有勝者一致；原表女欄印「─」，總數與男性數均為3；已領未投欄空白，不推定。逐人票表、號次與推薦政黨仍待查。",
+      "evidence_report": "sources/history-expansion/research/1994-tainan-qigu/evidence.json"
     }
   ],
   "reviewed_backfill_notes": [
