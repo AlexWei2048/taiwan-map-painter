@@ -1,0 +1,551 @@
+{
+  "schema_version": 1,
+  "date": "1994-01-29",
+  "checked_date": "2026-12-25",
+  "base_commit": "18afa85277be854e973ea0b1ec887cae569b06ae",
+  "office": "township",
+  "nature": "regular",
+  "county": "新竹縣",
+  "source": {
+    "publisher": "新竹縣政府主計室",
+    "title": "民國83年新竹縣統計要覽",
+    "edition": "民國84年09月",
+    "catalog_url": "https://stat.ncl.edu.tw/detail.jsp?d=T1231815",
+    "source_locator": "表3-14 鄉鎮市長選舉概況（續五完），印刷第116–117頁，第十二屆鄉鎮市長（竹北市第三屆），投票日83.01.29",
+    "pages": [
+      {
+        "page": 116,
+        "sha256": "fe9c94d346507505054429e21be37ea67c89404cbbd83a97c4429a1d509bfa30",
+        "file": "sources/history-expansion/research/1994-hsinchu-county-township-yearbook/source-page-116.pdf",
+        "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00243334&vol=84090000&cd=sd0999&page=00000116.pdf"
+      },
+      {
+        "page": 117,
+        "sha256": "e089d00e89112f34f5f8e3735dcaec5c6c5599ca98962e3e3d4dfd2b1dc7fc43",
+        "file": "sources/history-expansion/research/1994-hsinchu-county-township-yearbook/source-page-117.pdf",
+        "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00243334&vol=84090000&cd=sd0999&page=00000117.pdf"
+      }
+    ],
+    "original_printed_election_date": "83.01.29",
+    "scope": "第116頁選民及候選人數；第117頁投票數、有效無效票、已領未投、當選姓名。兩頁同一選區固定行順序。"
+  },
+  "county_sums_derived": {
+    "registered_voters": 251803,
+    "ballots_cast": 199463,
+    "valid_votes": 187454,
+    "invalid_votes": 12009,
+    "issued_not_cast": 33,
+    "candidate_count": 27,
+    "reason": "十三鄉市全部原表數值的逐列加總，並非本表單列縣計。"
+  },
+  "records": [
+    {
+      "contest_id": "1994-township:新竹县:regional:竹北市",
+      "geography": "竹北市",
+      "registered_voters": 43461,
+      "ballots_cast": 33192,
+      "valid_votes": 30281,
+      "invalid_votes": 2911,
+      "issued_not_cast": 5,
+      "issued_not_cast_as_printed": 5,
+      "candidate_count": 1,
+      "male_candidate_count": 1,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "陳煙標",
+      "elected_name_existing": "陳煙標",
+      "printed_turnout_pct": 76.4,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "陳煙標",
+          "votes": 30281,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "34aed04940c67b6500f85f10",
+        "ballots_cast": "7fb936e154fa5d26c4bc98f7",
+        "registered_voters": "99ed61596c052f39173de9ec"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:竹东镇",
+      "geography": "竹東鎮",
+      "registered_voters": 50643,
+      "ballots_cast": 36694,
+      "valid_votes": 32726,
+      "invalid_votes": 3968,
+      "issued_not_cast": 21,
+      "issued_not_cast_as_printed": 21,
+      "candidate_count": 1,
+      "male_candidate_count": 1,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "羅善光",
+      "elected_name_existing": "羅善光",
+      "printed_turnout_pct": 72.5,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "羅善光",
+          "votes": 32726,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "ballots_cast": "0a0fa7e765aaf8d2122715a6",
+        "registered_voters": "5988f947fc161a1c36ad4976",
+        "invalid_votes": "77751d448d3f828ea7d1ea50"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:新埔镇",
+      "geography": "新埔鎮",
+      "registered_voters": 23786,
+      "ballots_cast": 18583,
+      "valid_votes": 16407,
+      "invalid_votes": 2176,
+      "issued_not_cast": 2,
+      "issued_not_cast_as_printed": 2,
+      "candidate_count": 1,
+      "male_candidate_count": 1,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "蔡文正",
+      "elected_name_existing": "蔡文正",
+      "printed_turnout_pct": 78.1,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "蔡文正",
+          "votes": 16407,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "registered_voters": "5d3122dbc5337e85061472f9",
+        "invalid_votes": "6713072ec6ac933f78146b48",
+        "ballots_cast": "eda8d14f62fd1864cf4a4cb8"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:关西镇",
+      "geography": "關西鎮",
+      "registered_voters": 22285,
+      "ballots_cast": 18263,
+      "valid_votes": 17924,
+      "invalid_votes": 339,
+      "issued_not_cast": 0,
+      "issued_not_cast_as_printed": "-",
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "黃國憲",
+      "elected_name_existing": "黃國憲",
+      "printed_turnout_pct": 82,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "李勝隆",
+          "votes": 6608,
+          "elected": false
+        },
+        {
+          "ballot_number": "2",
+          "name": "黃國憲",
+          "votes": 11316,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "ballots_cast": "1a19e371ce20c18d1ede6df2",
+        "registered_voters": "366164b13a503579a73606e5",
+        "invalid_votes": "b49392646e8e3ab9f7bb1845"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:湖口乡",
+      "geography": "湖口鄉",
+      "registered_voters": 35973,
+      "ballots_cast": 30290,
+      "valid_votes": 29592,
+      "invalid_votes": 698,
+      "issued_not_cast": 2,
+      "issued_not_cast_as_printed": 2,
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "范錦標",
+      "elected_name_existing": "范錦標",
+      "printed_turnout_pct": 84.2,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "范錦標",
+          "votes": 15702,
+          "elected": true
+        },
+        {
+          "ballot_number": "2",
+          "name": "黃德共",
+          "votes": 13890,
+          "elected": false
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "0ea4bfb367cedddb2c9967f5",
+        "ballots_cast": "3199c7208b3ba129f059798f",
+        "registered_voters": "3f70ce88654fadda78e116e2"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:新丰乡",
+      "geography": "新豐鄉",
+      "registered_voters": 24073,
+      "ballots_cast": 20284,
+      "valid_votes": 19884,
+      "invalid_votes": 400,
+      "issued_not_cast": 1,
+      "issued_not_cast_as_printed": 1,
+      "candidate_count": 3,
+      "male_candidate_count": 3,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "李錦復",
+      "elected_name_existing": "李錦復",
+      "printed_turnout_pct": 84.3,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "李錦復",
+          "votes": 8767,
+          "elected": true
+        },
+        {
+          "ballot_number": "2",
+          "name": "盧朝杭",
+          "votes": 4578,
+          "elected": false
+        },
+        {
+          "ballot_number": "3",
+          "name": "徐進財",
+          "votes": 6539,
+          "elected": false
+        }
+      ],
+      "task_ids": {
+        "ballots_cast": "63f8faf52b27a0481cb3010c",
+        "registered_voters": "d80af0677a1cab1b5b0d8116",
+        "invalid_votes": "f7a04fe961598388a85db1a6"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:芎林乡",
+      "geography": "芎林鄉",
+      "registered_voters": 12109,
+      "ballots_cast": 9968,
+      "valid_votes": 9764,
+      "invalid_votes": 204,
+      "issued_not_cast": 0,
+      "issued_not_cast_as_printed": "-",
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "鄭安治",
+      "elected_name_existing": "鄭安治",
+      "printed_turnout_pct": 82.3,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "鄭安治",
+          "votes": 5131,
+          "elected": true
+        },
+        {
+          "ballot_number": "2",
+          "name": "陳達村",
+          "votes": 4633,
+          "elected": false
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "44df13f34d852eb01c531b6d",
+        "registered_voters": "8993edc0de30eae663d90fd9",
+        "ballots_cast": "eeb38652b2d6a17670fa6e4b"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:横山乡",
+      "geography": "橫山鄉",
+      "registered_voters": 10997,
+      "ballots_cast": 8687,
+      "valid_votes": 7904,
+      "invalid_votes": 783,
+      "issued_not_cast": 1,
+      "issued_not_cast_as_printed": 1,
+      "candidate_count": 1,
+      "male_candidate_count": 1,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "古榮曜",
+      "elected_name_existing": "古榮耀",
+      "printed_turnout_pct": 79,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "古榮耀",
+          "votes": 7904,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "571b92145be3f7b957cd3dc9",
+        "ballots_cast": "6cdf61d3bc9ba9ab944dde33",
+        "registered_voters": "a8fd581b688f4d1134d64280"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:北埔乡",
+      "geography": "北埔鄉",
+      "registered_voters": 7729,
+      "ballots_cast": 6675,
+      "valid_votes": 6523,
+      "invalid_votes": 152,
+      "issued_not_cast": 0,
+      "issued_not_cast_as_printed": "-",
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "陳正順",
+      "elected_name_existing": "陳正順",
+      "printed_turnout_pct": 86.4,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "溫振瑩",
+          "votes": 2803,
+          "elected": false
+        },
+        {
+          "ballot_number": "2",
+          "name": "陳正順",
+          "votes": 3720,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "registered_voters": "66d588a895e6e2faf355a907",
+        "invalid_votes": "93efffb2990b6d3f0bcfe759",
+        "ballots_cast": "eb294eb912c1e283fc1f575c"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:宝山乡",
+      "geography": "寶山鄉",
+      "registered_voters": 7353,
+      "ballots_cast": 6281,
+      "valid_votes": 6164,
+      "invalid_votes": 117,
+      "issued_not_cast": 0,
+      "issued_not_cast_as_printed": "-",
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "李文榜",
+      "elected_name_existing": "李文榜",
+      "printed_turnout_pct": 85.4,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "李文榜",
+          "votes": 3134,
+          "elected": true
+        },
+        {
+          "ballot_number": "2",
+          "name": "呂豐孝",
+          "votes": 3030,
+          "elected": false
+        }
+      ],
+      "task_ids": {
+        "registered_voters": "00df9be4d96fe766810c7d10",
+        "ballots_cast": "ab6f49d5aaf00e1b4f461dc6",
+        "invalid_votes": "dafedf908cbeaf5f5978af23"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:峨眉乡",
+      "geography": "峨眉鄉",
+      "registered_voters": 5079,
+      "ballots_cast": 3842,
+      "valid_votes": 3706,
+      "invalid_votes": 136,
+      "issued_not_cast": 0,
+      "issued_not_cast_as_printed": "-",
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "溫宏隆",
+      "elected_name_existing": "溫宏隆",
+      "printed_turnout_pct": 75.6,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "溫宏隆",
+          "votes": 2166,
+          "elected": true
+        },
+        {
+          "ballot_number": "2",
+          "name": "莊秀堂",
+          "votes": 1540,
+          "elected": false
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "252302446a2c1d0a907fe072",
+        "registered_voters": "97fc8cf0b43dc51512cdb440",
+        "ballots_cast": "f5d7ec4aa6fdb3b1945755df"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:尖石乡",
+      "geography": "尖石鄉",
+      "registered_voters": 5093,
+      "ballots_cast": 3959,
+      "valid_votes": 3887,
+      "invalid_votes": 72,
+      "issued_not_cast": 1,
+      "issued_not_cast_as_printed": 1,
+      "candidate_count": 6,
+      "male_candidate_count": 6,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "江瑞乾",
+      "elected_name_existing": "江瑞乾",
+      "printed_turnout_pct": 77.7,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "田錦福",
+          "votes": 238,
+          "elected": false
+        },
+        {
+          "ballot_number": "2",
+          "name": "陳添水",
+          "votes": 299,
+          "elected": false
+        },
+        {
+          "ballot_number": "3",
+          "name": "黃照發",
+          "votes": 732,
+          "elected": false
+        },
+        {
+          "ballot_number": "4",
+          "name": "葉家春",
+          "votes": 817,
+          "elected": false
+        },
+        {
+          "ballot_number": "5",
+          "name": "邱德臣",
+          "votes": 727,
+          "elected": false
+        },
+        {
+          "ballot_number": "6",
+          "name": "江瑞乾",
+          "votes": 1074,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "registered_voters": "25d510be9c19a4fffbdd9acc",
+        "ballots_cast": "5f7b38b339cc374b7f54c8bd",
+        "invalid_votes": "88ed468f051abd182634c646"
+      }
+    },
+    {
+      "contest_id": "1994-township:新竹县:regional:五峰乡",
+      "geography": "五峰鄉",
+      "registered_voters": 3222,
+      "ballots_cast": 2745,
+      "valid_votes": 2692,
+      "invalid_votes": 53,
+      "issued_not_cast": 0,
+      "issued_not_cast_as_printed": "-",
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name_as_printed": "楊世傑",
+      "elected_name_existing": "楊世傑",
+      "printed_turnout_pct": 85.2,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "秋振昌",
+          "votes": 1282,
+          "elected": false
+        },
+        {
+          "ballot_number": "2",
+          "name": "楊世傑",
+          "votes": 1410,
+          "elected": true
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "046a9ae5c0f6f942236d2336",
+        "ballots_cast": "cea7fc42a7a4f7b1b3dd8d85",
+        "registered_voters": "f444f6e64d0fa1e7f0369986"
+      }
+    }
+  ],
+  "adopted_task_ids": [
+    "99ed61596c052f39173de9ec",
+    "7fb936e154fa5d26c4bc98f7",
+    "34aed04940c67b6500f85f10",
+    "5988f947fc161a1c36ad4976",
+    "0a0fa7e765aaf8d2122715a6",
+    "77751d448d3f828ea7d1ea50",
+    "5d3122dbc5337e85061472f9",
+    "eda8d14f62fd1864cf4a4cb8",
+    "6713072ec6ac933f78146b48",
+    "366164b13a503579a73606e5",
+    "1a19e371ce20c18d1ede6df2",
+    "b49392646e8e3ab9f7bb1845",
+    "3f70ce88654fadda78e116e2",
+    "3199c7208b3ba129f059798f",
+    "0ea4bfb367cedddb2c9967f5",
+    "d80af0677a1cab1b5b0d8116",
+    "63f8faf52b27a0481cb3010c",
+    "f7a04fe961598388a85db1a6",
+    "8993edc0de30eae663d90fd9",
+    "eeb38652b2d6a17670fa6e4b",
+    "44df13f34d852eb01c531b6d",
+    "a8fd581b688f4d1134d64280",
+    "6cdf61d3bc9ba9ab944dde33",
+    "571b92145be3f7b957cd3dc9",
+    "66d588a895e6e2faf355a907",
+    "eb294eb912c1e283fc1f575c",
+    "93efffb2990b6d3f0bcfe759",
+    "00df9be4d96fe766810c7d10",
+    "ab6f49d5aaf00e1b4f461dc6",
+    "dafedf908cbeaf5f5978af23",
+    "97fc8cf0b43dc51512cdb440",
+    "f5d7ec4aa6fdb3b1945755df",
+    "252302446a2c1d0a907fe072",
+    "25d510be9c19a4fffbdd9acc",
+    "5f7b38b339cc374b7f54c8bd",
+    "88ed468f051abd182634c646",
+    "f444f6e64d0fa1e7f0369986",
+    "cea7fc42a7a4f7b1b3dd8d85",
+    "046a9ae5c0f6f942236d2336"
+  ],
+  "limitations": [
+    "原表不列個別候選人得票、推薦政黨或現任；本次僅補已證實的選民、投票及無效票39正式缺值。",
+    "原表橫山當選姓名古榮曜，現有正式候選資料古榮耀；唯一候選、有效票7,904及當選狀態一致。保留原印異文，不裁改正式姓名。",
+    "已領未投數僅作核驗控制證據，不增訪客顯示欄位。原印破折號按無已領未投解讀，原始PDF保留。",
+    "原表亦列1990及以前數據，本次不納入其他屆次。"
+  ]
+}

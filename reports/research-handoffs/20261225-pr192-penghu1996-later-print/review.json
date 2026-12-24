@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "pr": 192,
+  "originalHead": "bec311fb0cacabcd3a1c9a567956c67b186f8fa4",
+  "candidateBase": "4e2a18e884a795454a848053d08074710bbd757a",
+  "reviewedPublishedMain": "99a1f3ac91e25350430146927385664d4853476f",
+  "closureApproved": false,
+  "freezeApproved": false,
+  "disposition": "archive_and_new_corroboration_pending_release",
+  "archive": [
+    {
+      "path": "reports/research-handoffs/1996-penghu-two-ballots-period.md",
+      "blob": "7041d122d9c300e3080fefed77898b02ee52231c"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-penghu-two-ballots-period/check.py",
+      "blob": "f8bb9571057d91e3aa008fc26eeab68cc0953e4f"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-penghu-two-ballots-period/comparison.csv",
+      "blob": "596f6fccb906dfe20ae59b9b992fa7e65594e819"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-penghu-two-ballots-period/printed-summaries.csv",
+      "blob": "b148d9d6e10298e1058599ea20c7cc174277778c"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-penghu-two-ballots-period/sources.json",
+      "blob": "928c50288b5d7c6b843c930dcc248ffb68d30c46"
+    }
+  ],
+  "publicDependencies": [
+    {
+      "path": "assets/history-president-1996.json",
+      "blob": "882d40af307e8bc80fbeb0ae0c4e425332d7c7a9",
+      "sha256": "33841fb657282ee999d12d2ca53526286b924e75bae46322ff262b471afdd0f4"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+      "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+      "sha256": "61162fe1b6f2d8f5153991de834eb39daf39e80c566e517f6b6e0fcb2441ccf7"
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "7d2aa395ffd51f27737306e2aaaebc86fa302890",
+      "sha256": "2b2db9451bb55869d6531a144e794abff942bcd4ef3f09a1ad3c9764dd503092"
+    }
+  ],
+  "verification": {
+    "originalComparisonRows": 70,
+    "printedVoteComparisons": 53,
+    "laterPrintValues": 28,
+    "laterCitizensCounts": 7,
+    "countyControls": 4,
+    "winners": 2,
+    "result": "PASS",
+    "newlyConfirmedCroppedCells": [
+      [
+        "西嶼鄉",
+        4,
+        937
+      ],
+      [
+        "望安鄉",
+        4,
+        205
+      ],
+      [
+        "澎湖縣",
+        4,
+        7940
+      ]
+    ],
+    "laterPrintColumns": [
+      "area",
+      "printedCitizens",
+      "votes1",
+      "votes2",
+      "votes3",
+      "votes4"
+    ],
+    "laterPrintRows": [
+      [
+        "馬公市",
+        35171,
+        9072,
+        5950,
+        3386,
+        5076
+      ],
+      [
+        "湖西鄉",
+        9666,
+        2265,
+        1653,
+        1449,
+        845
+      ],
+      [
+        "白沙鄉",
+        6788,
+        1812,
+        848,
+        646,
+        622
+      ],
+      [
+        "西嶼鄉",
+        6500,
+        1262,
+        962,
+        562,
+        937
+      ],
+      [
+        "望安鄉",
+        2739,
+        562,
+        204,
+        213,
+        205
+      ],
+      [
+        "七美鄉",
+        2240,
+        534,
+        86,
+        295,
+        255
+      ],
+      [
+        "澎湖縣",
+        63104,
+        15507,
+        9703,
+        6551,
+        7940
+      ]
+    ],
+    "countyFooter": {
+      "registered_voters_printed": 63104,
+      "issued_printed": 40923,
+      "valid_votes": 39701,
+      "invalid_votes": 1222
+    },
+    "priorPrintedDifferenceByTown": [
+      37,
+      5,
+      1,
+      8,
+      1,
+      3
+    ],
+    "priorPrintedCountyDifference": 55,
+    "decision": "Later printed table gives the same integer counts as formal data, including six towns (previous 55-person discrepancy); the earlier print is retained, not silently overwritten. Footer prints issued 40923, and formal cast equals valid+invalid=40923; do not generalize issued=cast to other rows or elections."
+  },
+  "sourceReplay": {
+    "originalMarch": "all three exact source SHA256 matched (no new image transcription claimed for previously archived pages)",
+    "newApril": [
+      {
+        "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19960410_165/rb19960410_12.jpg",
+        "printedPage": 12,
+        "sha256": "b055b6282afb7503c3a325583d201361dc18f7d2472b5c486f9b1c9ce05c64ca",
+        "bytes": 941461,
+        "visualRead": "Baisha, Xiyu, Wangan, Qimei subtotals, county votes and footer"
+      },
+      {
+        "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19960410_165/rb19960410_13.jpg",
+        "printedPage": 13,
+        "sha256": "0b6d89f7aa8ed3cff03069ad3b6f21ca27ffb21e3875da9a49f5ffd5ba45e22b",
+        "bytes": 950870,
+        "visualRead": "Magong and Huxi subtotals"
+      }
+    ],
+    "catalog": "https://ens.phlib.nat.gov.tw/rb/index-1.asp?Parser=99,8,23,,,,19960410,165,,,7",
+    "newSourceType": "contemporaneous later print, not signed electoral return; do not count two publications as two independently generated original ballots",
+    "otherNewPages": "President pages 6/7 available, not transcribed or claimed added."
+  },
+  "remaining": {
+    "baseQueueBlob": "aa959e01b79b1a72427929ca1990e5bd0ff3175a",
+    "baseQueueSha256": "b87e8776e2ed57639eed9a7fd0202aee89d2f0a5d3a271c28b74207a8252ae91",
+    "currentQueueBlob": "b068afe3ece0524d8427d6cdf42e867641dadb86",
+    "retainedTaskIds": [
+      "134101bc6aee80e0b00baf09",
+      "4ec02cf38cb362df83bdbc3f",
+      "84f690a925d0aaba6abe8e28",
+      "c4c1eb228fc9dd86ad5597af",
+      "6cd48edf1423c729c34753ef"
+    ],
+    "exclusions": [
+      "Historical legal boundaries, independent source verification and geographic checks remain pending.",
+      "1991 regional research #193/#194/#195/#196 unchanged; no adjudication or new candidate.",
+      "108 precinct data are intermediate potential sources only; not transcribed or classified, no village result inferred.",
+      "No official signed first winner notice or three-source confirmation is claimed. All existing data unchanged; no counted formal increment or closed tasks."
+    ]
+  },
+  "newFormalRows": 0
+}
