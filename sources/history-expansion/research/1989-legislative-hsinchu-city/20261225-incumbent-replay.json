@@ -7,7 +7,7 @@
   "office": "legislative",
   "year": 1989,
   "date": "1989-12-02",
-  "scope": "one national plains candidate positive identity field; not a district or village vote",
+  "scope": "one national plains positive incumbent and two Hsinchu City regional positive recommendation fields; no new vote or map",
   "sourceControls": [
     {
       "printed_page": 817,
@@ -61,27 +61,6 @@
     "exactText": "立法委員（連任五屆）",
     "limitation": "later official profile corroborates identity and tenure; not nomination or party for 1989"
   },
-  "pendingNominationEvidence": {
-    "page": 817,
-    "source": "same government chronicle explicitly cites election commission bulletin; original ballot-registration bulletin not obtained",
-    "printedColumn": "黨籍",
-    "printedNarrative": "中國國民黨與民進黨各推薦一人參與選舉，其餘四位均屬無黨籍者",
-    "rows": [
-      {
-        "number": 2,
-        "name": "蔡仁堅",
-        "party": "民主進步黨",
-        "formalNomination": null
-      },
-      {
-        "number": 5,
-        "name": "許武勝",
-        "party": "中國國民黨",
-        "formalNomination": null
-      }
-    ],
-    "status": "hold for root independent review; no changes to these or four other candidate fields"
-  },
   "retainedHsinchuTaskIds": [
     "27af7a38bbb4db576fbf152c",
     "f488a483e7c0b917baa6050a",
@@ -101,7 +80,7 @@
     "No new Hsinchu city vote: mountain [2,68,1,7,7,3] already formal.",
     "Plains city table totals 48 vs 57 valid: no split/estimate/promote.",
     "Regional two discrepancies unchanged: 蔡仁堅 52893 vs 52898, 趙福龍 1493 vs 1439.",
-    "No other nominations, incumbent fields, votes, seats, maps, boundary claims, fields or task deletions."
+    "The four other city nomination fields remain null; no other incumbent fields, votes, seats, maps, boundary claims, fields or task deletions."
   ],
   "actualPublicBefore": [
     {
@@ -119,5 +98,41 @@
       "blob": "3a70e226d7d62bc90ef9b53f05dbcd32f4477932",
       "sha256": "ea5ef834b17ed7e8bd2128a9e0a341fe596768a9cdc3d81b1d94d04cc6a519ec"
     }
-  ]
+  ],
+  "nominationEvidence": {
+    "page": 817,
+    "source": "same government chronicle explicitly cites election commission bulletin; original ballot-registration bulletin not obtained",
+    "printedColumn": "黨籍",
+    "printedNarrative": "中國國民黨與民進黨各推薦一人參與選舉，其餘四位均屬無黨籍者",
+    "rows": [
+      {
+        "number": 2,
+        "name": "蔡仁堅",
+        "party": "民主進步黨",
+        "formalNomination": "民主進步黨",
+        "previous": null
+      },
+      {
+        "number": 5,
+        "name": "許武勝",
+        "party": "中國國民黨",
+        "formalNomination": "中國國民黨",
+        "previous": null
+      }
+    ],
+    "status": "adjudicated explicit two positive recommendations by government chronicle and independent same-election academic corroboration; not signed registration or three-source confirmation",
+    "independentAcademic": {
+      "url": "https://ntupoli.s3.amazonaws.com/wp-content/uploads/2014/07/finalP01322008.pdf#page=35",
+      "sha256": "92d4070818644b538783b9a48f6c49df4fee0757a694dcfd10ef32cf959733b6",
+      "bytes": 1056133,
+      "pdfPage": 35,
+      "printedPage": 35,
+      "author": "黃鎮臺",
+      "title": "政黨輪替與臺灣工業技術研究院的轉型",
+      "institution": "國立臺灣大學社會科學院政治學系",
+      "year": 2014,
+      "section": "第四章第三節 參與公職人員選舉",
+      "semanticCheck": "1989 Hsinchu City simultaneous mayor, provincial councillor and legislative polls; paragraph names KMT's recruitment and Hsu Wu-sheng's legislative run, and DPP Tsai Ren-chien's legislative run; no formal registration list provided"
+    }
+  }
 }
