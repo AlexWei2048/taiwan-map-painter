@@ -29605,11 +29605,11 @@
         {
           "town": "竹崎鄉",
           "name": "游吉森",
-          "gender": null,
+          "gender": "男",
           "incumbent_at_election": true,
           "incumbent_method": "historical_successive_term_roster_inference",
           "previous_term_holder": "游吉森",
-          "votes": null,
+          "votes": 20396,
           "ballot_number": null,
           "party_recommendation": null,
           "source_url": "https://zh.wikipedia.org/wiki/竹崎鄉",
@@ -29617,7 +29617,17 @@
           "officeholder_additional_source": {
             "url": "https://www.gvm.com.tw/article/4419",
             "locator": "1996年遠見雜誌報導，明稱竹崎鄉鄉長游吉森，為第12屆任期內同時代旁證。"
-          }
+          },
+          "votes_method": "derivedSingleCandidate",
+          "votes_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00244034-01&vol=84080000&cd=sd0999&page=00000119.pdf",
+          "votes_source_sha256": "ce71e4fac56d8b9bd6069868f3a2290e1a683276f5f6559592fc5326690d8c50",
+          "votes_evidence_report": "sources/history-expansion/research/1994-chiayi-township-yearbook/evidence.json",
+          "votes_source_locator": "民83年嘉義縣統計要覽（84.8）表3-14，印刷118–119頁；資料來源：嘉義縣選委會。 當屆候選1人且當選姓名完全一致，個人票數等於原表有效票，非逐人原印得票。",
+          "gender_method": "official_same_election_unanimous_candidate_gender_counts",
+          "gender_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00244034-01&vol=84080000&cd=sd0999&page=00000118.pdf",
+          "gender_source_locator": "民83年嘉義縣統計要覽（84.8）表3-14，印刷118–119頁；資料來源：嘉義縣選委會。當屆竹崎鄉候選1人、男1女0，正式當選人姓名與既有獨立身份一致；性別由完整集合唯一確定，非逐人原印。",
+          "gender_source_sha256": "f6a6f11ab4422a0047949163d7f30640d8dc7972d23120e02453612e07cecb8d",
+          "gender_evidence_report": "sources/history-expansion/research/1994-chiayi-township-yearbook/evidence.json"
         }
       ],
       "corroboration_url": "https://tw.news.yahoo.com/從公所到縣政府共30多年行政歷練-人稱邱祕仔決定参選竹崎鄉長-144731140.html"
@@ -29921,14 +29931,19 @@
           "incumbent_at_election": true,
           "incumbent_method": "historical_successive_term_roster_inference",
           "previous_term_holder": "游泰山",
-          "votes": null,
+          "votes": 5578,
           "ballot_number": null,
           "party_recommendation": null,
           "source_url": "https://zh.wikipedia.org/wiki/番路鄉",
           "corroboration_url": "https://lawplayer.com/valuable-judgment/646b350fc3e2a9cc78b21385",
           "gender_source_url": "https://tw.news.yahoo.com/%E6%9C%80%E5%98%89%E4%B8%BB%E8%A7%92-%E5%98%89%E7%BE%A9%E7%B8%A3%E8%A1%A8%E6%8F%9A38%E4%BD%8D%E6%A8%A1%E7%AF%84%E7%88%B6%E8%A6%AA%E5%8F%8A%E5%A5%BD%E4%BA%BA%E5%A5%BD%E4%BA%8B-121113896.html",
           "gender_source_locator": "2026年嘉義縣模範父親表揚名單列番路鄉游泰山；姓名及鄉鎮與前鄉長史料吻合，屬跨時期身份比對，非1994原始登記。",
-          "gender_method": "cross_source_same_name_and_town_inference"
+          "gender_method": "cross_source_same_name_and_town_inference",
+          "votes_method": "derivedSingleCandidate",
+          "votes_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00244034-01&vol=84080000&cd=sd0999&page=00000119.pdf",
+          "votes_source_sha256": "ce71e4fac56d8b9bd6069868f3a2290e1a683276f5f6559592fc5326690d8c50",
+          "votes_evidence_report": "sources/history-expansion/research/1994-chiayi-township-yearbook/evidence.json",
+          "votes_source_locator": "民83年嘉義縣統計要覽（84.8）表3-14，印刷118–119頁；資料來源：嘉義縣選委會。 當屆候選1人且當選姓名完全一致，個人票數等於原表有效票，非逐人原印得票。"
         }
       ],
       "corroboration_url": "https://lawplayer.com/valuable-judgment/646b350fc3e2a9cc78b21385"
@@ -34263,6 +34278,225 @@
       ],
       "validation_note": "21鄉鎮四項原表逐行及縣合計全部閉合，與既有縣總一致。新社單一候選姓名確證，個人票精確派生且非逐人原印；東勢原印楊明論與既有楊明諭異文未裁，暫不派生。大雅蔡柏林與既有蔡栢林異文保留。清水既有22567票保留；其他逐人票、號次與推薦待核。",
       "evidence_report": "sources/history-expansion/research/1994-taichung-township-yearbook/evidence.json"
+    },
+    {
+      "county": "嘉義縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00244034-01&vol=84080000&cd=sd0999&page=00000119.pdf",
+      "source_locator": "民83年嘉義縣統計要覽（84.8）表3-14，印刷118–119頁；資料來源：嘉義縣選委會。",
+      "source_sha256": "ce71e4fac56d8b9bd6069868f3a2290e1a683276f5f6559592fc5326690d8c50",
+      "electorate_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00244034-01&vol=84080000&cd=sd0999&page=00000118.pdf",
+      "electorate_source_sha256": "f6a6f11ab4422a0047949163d7f30640d8dc7972d23120e02453612e07cecb8d",
+      "profile_totals": [
+        385233,
+        302082,
+        295007,
+        7075
+      ],
+      "profiles": [
+        {
+          "town": "太保市",
+          "registered_voters": 18814,
+          "ballots_cast": 15976,
+          "valid_votes": 15710,
+          "invalid_votes": 266,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "盧嘉竹"
+        },
+        {
+          "town": "朴子市",
+          "registered_voters": 30237,
+          "ballots_cast": 22535,
+          "valid_votes": 22078,
+          "invalid_votes": 457,
+          "candidate_count": 5,
+          "male_candidates": 5,
+          "female_candidates": 0,
+          "winner_name": "吳國禎"
+        },
+        {
+          "town": "布袋鎮",
+          "registered_voters": 25018,
+          "ballots_cast": 19577,
+          "valid_votes": 19264,
+          "invalid_votes": 313,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "蔡長雄"
+        },
+        {
+          "town": "大林鎮",
+          "registered_voters": 25639,
+          "ballots_cast": 19659,
+          "valid_votes": 19345,
+          "invalid_votes": 314,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "簡和清"
+        },
+        {
+          "town": "民雄鄉",
+          "registered_voters": 40790,
+          "ballots_cast": 31600,
+          "valid_votes": 30851,
+          "invalid_votes": 749,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "涂文生"
+        },
+        {
+          "town": "溪口鄉",
+          "registered_voters": 13518,
+          "ballots_cast": 10691,
+          "valid_votes": 10567,
+          "invalid_votes": 124,
+          "candidate_count": 4,
+          "male_candidates": 3,
+          "female_candidates": 1,
+          "winner_name": "劉邦詩"
+        },
+        {
+          "town": "新港鄉",
+          "registered_voters": 25067,
+          "ballots_cast": 19032,
+          "valid_votes": 18714,
+          "invalid_votes": 318,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "鄭友信"
+        },
+        {
+          "town": "六腳鄉",
+          "registered_voters": 23024,
+          "ballots_cast": 17162,
+          "valid_votes": 16861,
+          "invalid_votes": 301,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "楊再興"
+        },
+        {
+          "town": "東石鄉",
+          "registered_voters": 22997,
+          "ballots_cast": 17786,
+          "valid_votes": 17493,
+          "invalid_votes": 293,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "蔡炳欽"
+        },
+        {
+          "town": "義竹鄉",
+          "registered_voters": 18215,
+          "ballots_cast": 16095,
+          "valid_votes": 15834,
+          "invalid_votes": 261,
+          "candidate_count": 2,
+          "male_candidates": 1,
+          "female_candidates": 1,
+          "winner_name_as_printed": "翁陳蘭英",
+          "winner_name_existing": "陳翁蘭英"
+        },
+        {
+          "town": "鹿草鄉",
+          "registered_voters": 14565,
+          "ballots_cast": 11712,
+          "valid_votes": 11490,
+          "invalid_votes": 222,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "蔡遜章"
+        },
+        {
+          "town": "水上鄉",
+          "registered_voters": 34975,
+          "ballots_cast": 28858,
+          "valid_votes": 28297,
+          "invalid_votes": 561,
+          "candidate_count": 3,
+          "male_candidates": 2,
+          "female_candidates": 1,
+          "winner_name": "林崑山"
+        },
+        {
+          "town": "中埔鄉",
+          "registered_voters": 30439,
+          "ballots_cast": 23561,
+          "valid_votes": 22881,
+          "invalid_votes": 680,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "鄭炳琨"
+        },
+        {
+          "town": "竹崎鄉",
+          "registered_voters": 28467,
+          "ballots_cast": 21710,
+          "valid_votes": 20396,
+          "invalid_votes": 1314,
+          "candidate_count": 1,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "winner_name": "游吉森"
+        },
+        {
+          "town": "梅山鄉",
+          "registered_voters": 16967,
+          "ballots_cast": 13227,
+          "valid_votes": 12924,
+          "invalid_votes": 303,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "林洋一"
+        },
+        {
+          "town": "番路鄉",
+          "registered_voters": 8143,
+          "ballots_cast": 6095,
+          "valid_votes": 5578,
+          "invalid_votes": 517,
+          "candidate_count": 1,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "winner_name": "游泰山"
+        },
+        {
+          "town": "大埔鄉",
+          "registered_voters": 3961,
+          "ballots_cast": 3609,
+          "valid_votes": 3570,
+          "invalid_votes": 39,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "許俊昇"
+        },
+        {
+          "town": "阿里山鄉",
+          "registered_voters": 4397,
+          "ballots_cast": 3197,
+          "valid_votes": 3154,
+          "invalid_votes": 43,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "石信忠"
+        }
+      ],
+      "validation_note": "18鄉鎮四項原表逐行閉合，實投、有效、無效縣合計相符；選民鄉合計385233與縣印385231差2，後版亦同印；已領未投鄉合計36與縣印36相符，保留原印、不改既有縣總。義竹翁陳蘭英與既有陳翁蘭英異文保留；竹崎、番路唯一候選姓名完全一致，精確派生票，非逐人原印。竹崎男1女0為當屆完整候選集合唯一確定；其餘逐人票、號次、推薦及未證字段保留待核。",
+      "evidence_report": "sources/history-expansion/research/1994-chiayi-township-yearbook/evidence.json"
     }
   ]
 }

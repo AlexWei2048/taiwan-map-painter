@@ -119,3 +119,13 @@ test('Taichung new partial profiles and Shinshe sole-candidate source marker; Do
  assert.ok(county.links.some(l=>l.includes('00000159.pdf')));
  const focus=render('',JSON.stringify(['臺中縣','新社鄉']),true);assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='新社鄉'));
 });
+
+test('Chiayi profiles retain 18 scopes, two exact sole-candidate vote markers and unknown other votes',()=>{
+ const county=render('嘉義縣');const rows=county.rows.filter(r=>r.length===10);assert.equal(rows.length,18);assert.equal(new Set(rows.map(r=>r[0])).size,18);
+ assert.deepEqual(rows.find(r=>r[0]==='太保市'),['太保市','18,814','15,976','15,710','266','84.92%','2','2','0','盧嘉竹']);
+ assert.ok(county.rows.some(r=>r[0]==='竹崎鄉'&&r.includes('游吉森')&&r[1]==='—'&&r[3]==='男'&&r[5]==='—'&&r[6]==='20,396推'));
+ assert.ok(county.rows.some(r=>r[0]==='番路鄉'&&r.includes('游泰山')&&r[6]==='5,578推'));
+ assert.ok(county.rows.some(r=>r[0]==='義竹鄉'&&r.includes('陳翁蘭英')&&r[6]==='—'));
+ assert.ok(county.links.some(l=>l.includes('00000119.pdf')));
+ const focus=render('',JSON.stringify(['嘉義縣','竹崎鄉']),true);assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='竹崎鄉'));
+});
