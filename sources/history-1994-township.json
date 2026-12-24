@@ -8697,7 +8697,7 @@
           "incumbent_method": "historical_successive_term_roster_inference",
           "previous_term_holder": "李德良",
           "gender": "男",
-          "votes": null,
+          "votes": 914,
           "ballot_number": null,
           "party_recommendation": null,
           "source_url": "https://zh.wikipedia.org/wiki/綠島鄉",
@@ -8711,7 +8711,12 @@
             "blob_sha": "c48d770280f510f24869cc3ca72f2f878215abdc",
             "birth_year": 1953,
             "incumbent_at_election": true
-          }
+          },
+          "votes_method": "derivedSingleCandidate",
+          "votes_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00239824&vol=84090000&cd=sd0999&page=00000119.pdf",
+          "votes_source_sha256": "ed0f1140ba99204e8cac75ef9c5b034f143dd6f154ee88c092f113e2a08765b2",
+          "votes_evidence_report": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json",
+          "votes_source_locator": "民83年臺東縣統計要覽（84.9）表3-14，印刷118–119頁；資料來源：縣選委會。當屆候選1人且當選姓名完全一致，個人得票等於原表有效票，非逐人原印。"
         }
       ]
     },
@@ -15489,6 +15494,115 @@
       ],
       "validation_note": "13鄉四項均原印逐行與縣總閉合。蘆竹、龜山既有4項悉吻合不重複；僅新增11鄉44項。龜山候選2男1女原印—，與既有原始《龜山區志》男1女1異文，原印破折號留在證據、不覆蓋。平鎮及大園各1人、當選姓名一致，以原印有效票精確派生個人得票、非逐人原印；中壢既有49096票保留；其餘未知逐人得票與號次推薦原樣待核。",
       "evidence_report": "sources/history-expansion/research/1994-taoyuan-township-yearbook/evidence.json"
+    },
+    {
+      "county": "臺東縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00239824&vol=84090000&cd=sd0999&page=00000119.pdf",
+      "source_locator": "民83年臺東縣統計要覽（84.9）表3-14，印刷118–119頁；資料來源：縣選委會。",
+      "source_sha256": "ed0f1140ba99204e8cac75ef9c5b034f143dd6f154ee88c092f113e2a08765b2",
+      "electorate_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00239824&vol=84090000&cd=sd0999&page=00000118.pdf",
+      "electorate_source_sha256": "0bc52bcedf2c6ee714ea3b55e52a24ce56af14ec1f43c073cf58b50a0df52de9",
+      "profile_totals": [
+        124349,
+        80524,
+        78183,
+        2341
+      ],
+      "profiles": [
+        {
+          "town": "臺東市",
+          "registered_voters": 71937,
+          "ballots_cast": 48683,
+          "valid_votes": 47036,
+          "invalid_votes": 1647,
+          "candidate_count": 4,
+          "male_candidates": 4,
+          "female_candidates": 0,
+          "winner_name": "李輝芳"
+        },
+        {
+          "town": "成功鎮",
+          "registered_voters": 13528,
+          "ballots_cast": 7842,
+          "valid_votes": 7723,
+          "invalid_votes": 119,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name_as_printed": "侯威武",
+          "winner_name_existing": "侯武成"
+        },
+        {
+          "town": "卑南鄉",
+          "registered_voters": 14879,
+          "ballots_cast": 9742,
+          "valid_votes": 9478,
+          "invalid_votes": 264,
+          "candidate_count": 5,
+          "male_candidates": 5,
+          "female_candidates": 0,
+          "winner_name": "張卓然"
+        },
+        {
+          "town": "池上鄉",
+          "registered_voters": 8188,
+          "ballots_cast": 5076,
+          "valid_votes": 4974,
+          "invalid_votes": 102,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "林慶堂"
+        },
+        {
+          "town": "長濱鄉",
+          "registered_voters": 8587,
+          "ballots_cast": 4556,
+          "valid_votes": 4465,
+          "invalid_votes": 91,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "潘榮宗"
+        },
+        {
+          "town": "綠島鄉",
+          "registered_voters": 1870,
+          "ballots_cast": 945,
+          "valid_votes": 914,
+          "invalid_votes": 31,
+          "candidate_count": 1,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "winner_name": "陳進文"
+        },
+        {
+          "town": "延平鄉",
+          "registered_voters": 2489,
+          "ballots_cast": 1389,
+          "valid_votes": 1361,
+          "invalid_votes": 28,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "邱勝英"
+        },
+        {
+          "town": "達仁鄉",
+          "registered_voters": 2871,
+          "ballots_cast": 2291,
+          "valid_votes": 2232,
+          "invalid_votes": 59,
+          "candidate_count": 5,
+          "male_candidates": 5,
+          "female_candidates": 0,
+          "winner_name": "王光清"
+        }
+      ],
+      "validation_note": "16鄉四項逐行與縣總閉合，五鄉已有partial與三鄉已正式票表四項一致不重複，僅新增8鄉32項。成功原印侯威武與既有侯武成異文，不改姓名或據異文派生。綠島單一候選陳進文，1998年中選會同鄉同名現任身份佐證，精確派生914票；海端、金峰已入正表不重複；其餘逐人票及號次推薦未知。",
+      "evidence_report": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json"
     }
   ],
   "reviewed_backfill_notes": [

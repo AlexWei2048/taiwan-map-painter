@@ -6065,10 +6065,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        91
+        91,
+        243
       ],
       "required": [
         "complete_candidate_roster",
@@ -6081,7 +6085,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json"
     },
     {
       "county": "臺東縣",
@@ -6090,10 +6095,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        83
+        83,
+        243
       ],
       "required": [
         "complete_candidate_roster",
@@ -6106,7 +6115,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json"
     },
     {
       "county": "臺東縣",
@@ -6145,10 +6155,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        88
+        88,
+        243
       ],
       "required": [
         "complete_candidate_roster",
@@ -6161,7 +6175,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json"
     },
     {
       "county": "臺東縣",
@@ -6199,10 +6214,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        20
+        20,
+        243
       ],
       "required": [
         "complete_candidate_roster",
@@ -6215,7 +6234,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json"
     },
     {
       "county": "臺東縣",
@@ -6253,10 +6273,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        85
+        85,
+        243
       ],
       "required": [
         "complete_candidate_roster",
@@ -6269,7 +6293,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json"
     },
     {
       "county": "臺東縣",
@@ -6337,10 +6362,15 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count",
+        "winner_vote_record"
       ],
       "partial_archive_indices": [
-        86
+        86,
+        243
       ],
       "required": [
         "complete_candidate_roster",
@@ -6353,7 +6383,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json"
     },
     {
       "county": "臺東縣",
@@ -6362,10 +6393,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        89
+        89,
+        243
       ],
       "required": [
         "complete_candidate_roster",
@@ -6378,7 +6413,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json"
     },
     {
       "county": "臺東縣",
@@ -6388,10 +6424,13 @@
       "status": "missing_complete_candidate_returns",
       "known": [
         "winner_record",
-        "candidate_count"
+        "candidate_count",
+        "profile_record",
+        "complete_turnout_profile"
       ],
       "partial_archive_indices": [
-        87
+        87,
+        243
       ],
       "required": [
         "complete_candidate_roster",
@@ -6414,7 +6453,8 @@
         "female_candidates": 0,
         "conflict": "1994三项票数及投票率疑串1998，不采纳",
         "complete_turnout_profile": false
-      }
+      },
+      "reviewed_profile_source": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json"
     },
     {
       "county": "金門縣",
@@ -6576,10 +6616,10 @@
   "base_archive_note": "2026-11-30: rechecked actual source and deployed-input snapshot; six Changhua single-candidate full vote returns already present, moved out of full-return queue; party and original ballot-number evidence remain unresolved. Expected 319 remains provisional. 2026-12-08: six Penghu townships (14 candidates) promoted to full candidate returns from contemporary newspaper; original official returns and remaining fields pending. 2026-12-10: 金峰鄉 single-candidate return promoted from previously reviewed 112/113 official yearbook rows; party and original ballot-number evidence pending.",
   "evidence_coverage": {
     "winner_record": 213,
-    "profile_record": 180,
-    "complete_turnout_profile": 180,
-    "candidate_count": 181,
-    "winner_vote_record": 29,
+    "profile_record": 188,
+    "complete_turnout_profile": 188,
+    "candidate_count": 188,
+    "winner_vote_record": 30,
     "other_candidate_record": 10,
     "unverified_winner_lead": 1,
     "complete_candidate_roster": 3,
@@ -6906,6 +6946,15 @@
     "core_turnout_fields_added": 44,
     "gender_fields_added": 0,
     "derived_sole_candidate_votes": 2,
+    "complete_candidate_returns_added": 0,
+    "remaining_candidate_returns": 13
+  },
+  "taitung_yearbook_partial_review": {
+    "source_report": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json",
+    "profile_count": 8,
+    "core_turnout_fields_added": 32,
+    "gender_fields_added": 0,
+    "derived_sole_candidate_votes": 1,
     "complete_candidate_returns_added": 0,
     "remaining_candidate_returns": 13
   }

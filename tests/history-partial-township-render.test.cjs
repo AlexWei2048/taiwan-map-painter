@@ -131,11 +131,20 @@ test('Chiayi profiles retain 18 scopes, two exact sole-candidate vote markers an
 });
 
 test('Taoyuan 11 added profiles leave two existing exact scopes intact and display two sole-candidate vote markers',()=>{
- const county=render('桃園縣');const rows=county.rows.filter(r=>r.length===10&&r[0]!=='全縣合計');assert.equal(rows.length,13);assert.equal(new Set(rows.map(r=>r[0])).size,13);
+ const county=render('桃園縣');const rows=county.rows.filter(r=>r.length>=10&&r[0]!=='全縣合計');assert.equal(rows.length,13);assert.equal(new Set(rows.map(r=>r[0])).size,13);assert.equal(rows.filter(r=>r.length===10).length,11);assert.deepEqual(rows.find(r=>r[0]==='蘆竹鄉'),['蘆竹鄉','61,718','39,776','38,308','1,468','64.45%','2','2','0','曾文敬','曾文敬']);assert.deepEqual(rows.find(r=>r[0]==='龜山鄉'),['龜山鄉','53,373','38,228','37,261','967','71.62%','2','1','1','曾忠義','曾忠義']);
  assert.deepEqual(rows.find(r=>r[0]==='大園鄉'),['大園鄉','86,986','59,880','52,168','7,712','68.84%','1','1','0','劉春生']);
  assert.ok(county.rows.some(r=>r[0]==='大園鄉'&&r.includes('劉春生')&&r[6]==='52,168推'));
  assert.ok(county.rows.some(r=>r[0]==='平鎮市'&&r.includes('莊玉光')&&r[6]==='58,536推'));
  assert.ok(county.rows.some(r=>r[0]==='中壢市'&&r.includes('方力脩')&&r[6]==='49,096'));
  assert.ok(county.links.some(l=>l.includes('00000138.pdf')));
  const focus=render('',JSON.stringify(['桃園縣','平鎮市']),true);assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='平鎮市'));
+});
+test('Taitung eight new profiles and Green Island sole vote display without duplicate earlier profiles',()=>{
+ const county=render('臺東縣');const rows=county.rows.filter(r=>r.length>=7&&/^\d+\.\d+%$/.test(r[5]));assert.equal(rows.length,14);assert.equal(new Set(rows.map(r=>r[0])).size,14);assert.deepEqual(rows.find(r=>r[0]==='太麻里鄉'),['太麻里鄉','9,852','6,679','6,556','123','67.79%','2']);assert.deepEqual(rows.find(r=>r[0]==='關山鎮'),['關山鎮','8,044','4,978','4,889','89','61.88%','2','2','0','許瑞貴']);
+ assert.deepEqual(rows.find(r=>r[0]==='綠島鄉'),['綠島鄉','1,870','945','914','31','50.53%','1','1','0','陳進文']);
+ assert.ok(county.rows.some(r=>r[0]==='綠島鄉'&&r.includes('陳進文')&&r[6]==='914推'));
+ assert.ok(county.rows.some(r=>r[0]==='成功鎮'&&r.includes('侯武成')&&r[6]==='—'));
+ assert.ok(county.rows.some(r=>r[0]==='金峰鄉'&&r.includes('蘇忠春')&&r[6]==='1,383'));
+ assert.ok(county.links.some(l=>l.includes('00000119.pdf')));
+ const focus=render('',JSON.stringify(['臺東縣','綠島鄉']),true);assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='綠島鄉'));
 });
