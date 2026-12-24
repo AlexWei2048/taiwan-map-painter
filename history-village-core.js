@@ -2628,6 +2628,44 @@ function shardCombinedReferencesBase(s,features){
 
 // Supplement only empty historical layers. Reconstructed footprints are
 // display-only, separate from the verified source codes and cross-year joins.
+const supplementalScopes=Object.freeze({"1993-mayor-regional-09020":["1993-11-27",22,21],"1993-mayor-regional-10003":["1993-11-27",356,63],"2002-council-regional-10003":["2002-01-26",316,41],"2004-president-regional-10003":["2004-03-20",461,73],"1997-mayor-regional-10017":["1997-11-29",24,24],"2001-mayor-regional-10017":["2001-12-01",25,25],"2002-council-regional-10017":["2002-01-26",149,149],"2002-council-plains-10017":["2002-01-26",149,149],"1993-mayor-regional-10018":["1993-11-27",110,63],"2002-council-regional-10018":["2002-01-26",24,24],"2004-president-regional-10018":["2004-03-20",118,68],"1993-mayor-regional-10019":["1993-11-27",196,192],"1997-mayor-regional-10019":["1997-11-29",86,86],"2001-mayor-regional-10019":["2001-12-01",16,16],"2002-council-regional-10019":["2002-01-26",164,161],"2002-council-plains-10019":["2002-01-26",195,192],"1992-legislative-regional-10020":["1992-12-19",109,100],"1993-mayor-regional-10020":["1993-11-27",110,100],"1994-governor-regional-10020":["1994-12-03",110,100],"1994-provincial-council-regional-10020":["1994-12-03",110,100],"1995-legislative-regional-10020":["1995-12-02",109,97],"1996-president-regional-10020":["1996-03-23",110,100],"1996-national-assembly-regional-10020":["1996-03-23",110,100],"1997-mayor-regional-10020":["1997-11-29",110,100],"1998-legislative-regional-10020":["1998-12-05",110,100],"1998-council-regional-10020":["1998-01-24",110,100],"2000-president-regional-10020":["2000-03-18",108,98],"2001-legislative-regional-10020":["2001-12-01",108,100],"2001-mayor-regional-10020":["2001-12-01",108,100],"2002-council-regional-10020":["2002-01-26",53,51],"2004-legislative-regional-10020":["2004-12-11",108,100],"2005-mayor-regional-10020":["2005-12-03",108,100],"2005-council-regional-10020":["2005-12-03",108,100],"2005-national-assembly-party-10020":["2005-05-14",108,100],"2008-legislative-plains-10020":["2008-01-12",110,2],"2008-legislative-mountain-10020":["2008-01-12",110,2],"1993-mayor-regional-10021":["1993-11-27",248,48],"2002-council-regional-10021":["2002-01-26",260,50],"1996-president-regional-10021":["1996-03-23",252,48],"2000-president-regional-10021":["2000-03-18",262,50],"1997-mayor-regional-10021":["1997-11-29",252,48],"2001-mayor-regional-10021":["2001-12-01",220,50],"1998-legislative-regional-10021":["1998-12-05",262,50],"2001-legislative-regional-10021":["2001-12-01",260,50],"1995-legislative-regional-10021":["1995-12-02",251,48],"1994-governor-regional-10021":["1994-12-03",252,48],"1996-national-assembly-regional-10021":["1996-03-23",252,48],"1994-provincial-council-regional-10021":["1994-12-03",252,48],"1992-legislative-regional-10021":["1992-12-19",249,48],"1998-council-regional-10021":["1998-01-24",252,48]});
+function supplementalPlan(s){
+ const key=[s.year,s.office,s.ballot,s.countyCode].join('-');
+ if(!Object.hasOwn(supplementalScopes,key)||s.nature!=='regular')return null;
+ const tc=s.countyCode==='10019',cy=s.countyCode==='10020';
+ return {status:tc?'archived_reference':'reconstructed',version:'partial-historical-'+s.countyCode,
+  date:tc?'1996年典藏版':s.countyCode==='10021'?'安南区旧图，测绘日期未明':cy?'2010年调整前，测绘日期未明':'2011-01-01',
+  attribution:tc?'台中市政府1996年区里界典藏图，非当届法定线':s.countyCode==='10021'?'运研所旧里界开放镜像（g0v）及主计部门分里记录，按原表合并':cy?'运研所调整前里界开放镜像（g0v），建国里、大业里未确认，保留空白':'主计部门村里异动表及 SEGIS 历史参考图，非当届法定线',
+  exactElectionDayBoundary:false,files:['assets/village-history/partial-'+s.countyCode+'.json']};
+}
+function supplementalMatches(s,p){
+ const key=[s.year,s.office,s.ballot,s.countyCode].join('-'),spec=p.cases?.[key],pin=supplementalScopes[key];
+ const rows=new Map(s.units.map(u=>[u.id,u])),single=new Map(),combined=new Map(),used=new Set();
+ if(!pin||!spec||s.nature!=='regular'||p.county!==s.countyCode||spec[0]!==s.electionDate||spec[1]!==rows.size||
+    rows.size!==s.units.length||spec[2].length!==pin[2]||s.electionDate!==pin[0]||rows.size!==pin[1])throw Error('历史参考图票表版本不符');
+ const totals=s.countyCode==='10020'&&s.year===2008;
+ for(const [id,code,fk] of spec[2]){
+  const u=rows.get(id),[t,n,parts,d,box,center]=p.geos[fk]||[];
+  const parent=({'source:1992:ec3c8e41924c03':'10020010','source:1993:f4d4dac844457b912515':'09020050'})[code]||code.replace(/^source:/,'');
+  if(!u||u.county!==s.county||u.countyCode!==s.countyCode||u.townCode!==code||u.townOfficial!==t||u.nameOfficial!==n||
+    u.verification!=='source_and_parent_reconciled'||u.unitType!=='village'||single.has(id)||combined.has(id)||
+    !parent.startsWith(s.countyCode)||!parts?.length||new Set(parts).size!==parts.length||parts.some(x=>!x.startsWith(parent)||used.has(x))||
+    !d?.startsWith('M')||!d.endsWith('Z')||box?.length!==4||!box.every(Number.isFinite)||center?.length!==2||!center.every(Number.isFinite))
+   throw Error('历史图形与原始统计单元不符');
+  if(totals){
+   const others=s.units.filter(r=>r.townCode===code&&r.id!==id);
+   if(n!==t+'各里原住民'||fk!==code+'-aggregate'||parts.length!==others.length-1||
+    !others.every(r=>r.votes.length&&r.votes.every(([,v])=>v===0)&&['valid_votes','invalid_votes','ballots_cast','registered_voters'].every(k=>r.statistics?.[k]===0)))
+    throw Error('嘉义市原表不适用全区统计');
+  }else if(fk!==parts.join('+'))throw Error('历史图形成员错误');
+  for(const x of parts)used.add(x);
+  const item={id:'partial:'+key+':'+id,county:u.county,town:u.town,townId:parent,name:totals?u.town+'合计':u.name,
+   d,box,center,labelAnchor:center,reconstructed:true,boundaryApproximate:true,reportingLevel:totals?'town':'village',
+   ...(s.countyCode==='10019'?{archiveReference:true}:{}),...(totals?{memberIds:parts}:{})};
+  (totals?combined:single).set(id,item);
+ }
+ return {single,combined};
+}
 function reconstructedReferences(s,pack){
  const key=[s.year,s.office,s.ballot,s.countyCode].join('-'),spec=pack.cases[key];
  const raster=pack.schemaVersion===1&&pack.source?.figure==='2.2',archive=pack.schemaVersion===1&&pack.source?.kind==='taichung-1996-official-archive';
@@ -2779,5 +2817,5 @@ function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:integer(s.ballots_cast)&&s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{displayLocations,reconstructedReferences,usableVillageFeatures,integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
+return{supplementalPlan,supplementalMatches,displayLocations,reconstructedReferences,usableVillageFeatures,integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
 });

@@ -161,6 +161,19 @@ async function loadDataset(d,run,registry,geometryRunCache){
  }
  for(const s of shards){
   if(run!==request)return;
+  const supplemental=C.supplementalPlan(s);
+  if(supplemental&&geometryByCounty.get(s.countyCode)?.status==='boundary_pending'){
+   try{
+    const url=supplemental.files[0]+'?v=20261224-returns1';
+    if(!geometryRunCache.has(url))geometryRunCache.set(url,json(url));
+    const refs=C.supplementalMatches(s,await geometryRunCache.get(url));
+    if(run!==request)return;
+    for(const [id,f] of refs.single)matches.set(id,f);
+    for(const [id,f] of refs.combined)combined.set(id,f);
+    geometryByCounty.set(s.countyCode,supplemental);
+   }catch(e){unavailable(s,e)}
+   continue;
+  }
   const raster=(s.countyCode==='10020'&&s.year===2008&&s.office==='legislative'&&s.ballot==='party')||s.countyCode==='10020'&&s.ballot==='regional'&&((s.year===2008&&['president','legislative'].includes(s.office))||(s.year===2009&&['mayor','council'].includes(s.office)));
   const archive=s.countyCode==='10019'&&s.ballot==='regional'&&['1992-legislative','1994-governor','1994-provincial-council','1995-legislative','1996-national-assembly','1996-president','1998-council','1998-legislative','2000-president','2001-legislative'].includes(s.year+'-'+s.office);
   if((!raster&&!archive&&(s.year>2005||(s.ballot!=='regional'&&s.office!=='council')||!['10003','10018','10019','10021','09007','10017','10005'].includes(s.countyCode)))||
@@ -875,7 +888,7 @@ function drawMap(rs,controls,panel=null,scopeNotes=document.createDocumentFragme
   scopeNotes.append(note((rs.some(r=>loaded.features.get(r.unit.id)?.archiveReference)?'含台中市1996年原典藏图层。':'历史重建参考图。')+'仅显示能核对范围的统计单元，空白地区不代表零票。'+
    (rs.some(r=>r.unit.countyCode==='09007'&&loaded.combined.get(r.unit.id)?.reportingLevel==='town')?'东引乡按全乡合计显示，不拆分中柳村和乐华村。':'')));
  if(rs.some(r=>r.unit.countyCode==='10020'&&loaded.combined.get(r.unit.id)?.reportingLevel==='town'))
-  scopeNotes.append(note('嘉义市东区、西区各按全区合计显示。区内各里没有单独得票，颜色仅表示全区结果。'));
+  scopeNotes.append(note((loaded.d.year===2008?'建国里、大业里边界未核，图形留白。':'')+'嘉义市东区、西区各按全区合计显示。区内各里没有单独得票，颜色仅表示全区结果。'));
  villageAppearance(controls);
  if(!panel){
  select(controls,'地图显示内容','villageMetric',[['party',villagePartyOnlyLegend()?'得票领先政党':regionalLegislativeCandidateScope()?'得票领先候选人':'村里领先'],...(villageDualLeadingMetrics()?[['candidate','最高票候选人所属政党']]:[]),['share','得票率'],['votes','得票数'],['turnout','投票率'],['validRate','有效率']],state.metric,v=>{state.metric=v;if(['party','candidate'].includes(v)){state.candidate='';state.party=''}changed()});

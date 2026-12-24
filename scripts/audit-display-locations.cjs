@@ -9,7 +9,9 @@ for(const d of read('assets/village-elections/manifest.json').datasets)for(const
  const s=read(c.file),plan=C.shardGeometrySelection(g,s),key=d.id+'-'+c.code;
  let features=C.usableVillageFeatures(s,plan.files.flatMap(geo)).filter(f=>f.county===s.county),singles=new Map(),groups=new Map();
  if(plan.status==='boundary_pending'){
-  for(const p of packs){const j=C.reconstructedReferences(s,p);if(j){singles=j.single;groups=j.combined;break}}
+  const extraPlan=C.supplementalPlan(s);
+  if(extraPlan){const j=C.supplementalMatches(s,read(extraPlan.files[0]));singles=j.single;groups=j.combined}
+  else for(const p of packs){const j=C.reconstructedReferences(s,p);if(j){singles=j.single;groups=j.combined;break}}
  }else{
  if(!features.length)throw Error('empty');
  singles=C.shardReferenceMatches(s,features);groups=C.shardCombinedReferences(s,features);
