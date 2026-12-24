@@ -1,0 +1,730 @@
+{
+  "status": "candidate_only_not_production",
+  "base": "bb7a016cc3f32aca0d99d7a48c930cd0666c501b",
+  "scope": "2009-12-05 five ballots; three original whole reporting ranges only. No vote splitting, no independent member coloring, no legal election-day boundary.",
+  "date": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "sourceGeometry": {
+    "url": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10015.json",
+    "sha256": "44b54f531b703a4b19596e65033c2eb997093ff18eaed26f0b0c1561be8feb53",
+    "sourceVersion": "10012 (2011 December atlas; existing project reference identifier 2011-01)",
+    "priorGroupAsset": "assets/by-election-village-reference/2011-10012/10015-2010-hualien-groups.json",
+    "priorGroupSHA256": "3fc361bc7132a8f8e83ab22aa8c595de9dd621e3514c96b3bf648557a61e0bd4",
+    "existingRegularAsset": "assets/village-history/2011-01-01/10015-2009-mayor-reference.json",
+    "existingRegularSHA256": "470731c3a4dbc715276a9a6b9a2db4e29c40e975b26333a95bccfc4d37902d67",
+    "precision": 6,
+    "rawProjectedUnionValid": [
+      true,
+      true,
+      true
+    ],
+    "renderedUnionValid": [
+      true,
+      true,
+      true
+    ],
+    "projectedSymmetricDifference": [
+      0,
+      0,
+      0
+    ],
+    "projectedArea": [
+      0.634395529319514,
+      1.1853802276959782,
+      0.20257483957350575
+    ],
+    "materialOverlapWithSiblingPaths": 0,
+    "maximumProjectedOverlapMeasured": 0,
+    "priorReferencePathsRetained": 169,
+    "newGeometryPath": "assets/village-history/2011-01-01/10015-2009-whole-groups.json",
+    "newGeometrySHA256": "bb835c850279d1230a311ff6416c08c7d88358ee2fd8c8f08d4fb535b70b5b25"
+  },
+  "roster": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "snapshots": {
+      "101-12.zip": "eb1e4992f4cec6058657317d73d8b9e3b58cdb58c5d75d3f8ccebba8e5e0db44",
+      "98-06.zip": "4b6e4d8dba87ee315f2211583a93341b5b9566b1eea367832da1db0fd7abf7c2",
+      "98-12.zip": "492facf39fae0e4f9ce4705b59ef6a96d3926a21babe99ab5c2f3e5233f4bb88",
+      "99-03.zip": "949d7b91de0c96846348b3dd2739723f84d33cf95970c6ab06651e7f3b032dd5",
+      "99-06.zip": "a1daba08b3184467c79fa53bf8cd8fc4990e0557776723add19c41383e694de9",
+      "99-07.zip": "15af20482b8d624d4a73ce155eefcad15ab29c0b81d994d133fe9eef0e74972a",
+      "99-10.zip": "3105dec6a59bc22b48eb85cfe732c413e141ef0701b4325c163220b1b59b798e",
+      "99-11.zip": "8830cbe98893cf60ea72ff45655f1f37c43b30b25cf0682545c348b8339d8d36"
+    },
+    "members": [
+      [
+        [
+          "10015010027",
+          "民主里"
+        ],
+        [
+          "10015010011",
+          "民治里"
+        ]
+      ],
+      [
+        [
+          "10015010003",
+          "民族里"
+        ],
+        [
+          "10015010035",
+          "民權里"
+        ]
+      ],
+      [
+        [
+          "10015010012",
+          "主義里"
+        ],
+        [
+          "10015010005",
+          "主睦里"
+        ]
+      ]
+    ]
+  },
+  "cecSources": [
+    {
+      "name": "council-mountain-0",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T3/98cb3b9425094191c481e6c467b3a26f/L/10_015_00_000_0000.json",
+      "sha": "8baa8c1b5986fb7a638f3d740b85566a73cfd00cf242a56d0274be1b4631cd07"
+    },
+    {
+      "name": "council-mountain-1",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T3/98cb3b9425094191c481e6c467b3a26f/L/10_015_00_000_0000.json",
+      "sha": "a0f1b78590bb68ae252c3031723b2d33061dc16f448b7344d67cef845e056666"
+    },
+    {
+      "name": "council-plains-0",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T2/aeee6c746ad3d5c9a58aa6f6289dec5d/L/10_015_00_000_0000.json",
+      "sha": "9272dfc5059cbed96dfcf273bd9b009d2fdcaa87247997c5f29638c4ee425840"
+    },
+    {
+      "name": "council-plains-1",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T2/aeee6c746ad3d5c9a58aa6f6289dec5d/L/10_015_00_000_0000.json",
+      "sha": "3bf00dd171fcac59162941a1713b5efea8766b52db815a5e8b83052f46e88dfa"
+    },
+    {
+      "name": "council-regional-0",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/L/10_015_00_000_0000.json",
+      "sha": "404a33e5ee32ead7dddc0b913d0eabf68afcd0a9c9bcf79f1b3f7cdaae0b5a7d"
+    },
+    {
+      "name": "council-regional-1",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/L/10_015_00_000_0000.json",
+      "sha": "d26155386ecf91bbc17cca800a73b041ca3cf2e6c85c9e67e7c78e37cd4b5064"
+    },
+    {
+      "name": "mayor-regional-0",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/L/10_015_00_000_0000.json",
+      "sha": "9217db88c5ea8dfe9aefd9c1263e6b6d881d7ac92c55d1f1dfe86646a7a59db7"
+    },
+    {
+      "name": "mayor-regional-1",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/L/10_015_00_000_0000.json",
+      "sha": "4fcf06d3a044cfac133a7c23d717226a55f41611b0d2d548e06bc6caf4faaaf8"
+    },
+    {
+      "name": "township-regional-0",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_015_00_000_0000.json",
+      "sha": "9b8e0337c17f226a0beedc141361ea407bbe748e4bb018d698d1597f6ebc51f0"
+    },
+    {
+      "name": "township-regional-1",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_015_00_000_0000.json",
+      "sha": "632af2ab5fc97a16a6f227dacf087309bc28b5e0e8df3796dfc89f75674d5266"
+    }
+  ],
+  "cases": {
+    "council-mountain": [
+      {
+        "id": "10:015:08:010:0012",
+        "originalReportingKey": "10015:08:010:0012",
+        "archiveReportingKey": "03015:08:001:0012",
+        "originalReportingCode": "0012",
+        "contestId": "2009-council:花莲县:mountain:第8选举区",
+        "nameOfficial": "民主里、民治里",
+        "name": "民主里、民治里",
+        "votes": [
+          [
+            "2009-council:花莲县:mountain:第8选举区:1",
+            0
+          ],
+          [
+            "2009-council:花莲县:mountain:第8选举区:2",
+            8
+          ],
+          [
+            "2009-council:花莲县:mountain:第8选举区:3",
+            3
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 19,
+          "ballots_cast": 11,
+          "valid_votes": 11,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:015:08:010:0013",
+        "originalReportingKey": "10015:08:010:0013",
+        "archiveReportingKey": "03015:08:001:0013",
+        "originalReportingCode": "0013",
+        "contestId": "2009-council:花莲县:mountain:第8选举区",
+        "nameOfficial": "民族里、民權里",
+        "name": "民族里、民权里",
+        "votes": [
+          [
+            "2009-council:花莲县:mountain:第8选举区:1",
+            0
+          ],
+          [
+            "2009-council:花莲县:mountain:第8选举区:2",
+            1
+          ],
+          [
+            "2009-council:花莲县:mountain:第8选举区:3",
+            2
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 8,
+          "ballots_cast": 3,
+          "valid_votes": 3,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:015:08:010:0019",
+        "originalReportingKey": "10015:08:010:0019",
+        "archiveReportingKey": "03015:08:001:0019",
+        "originalReportingCode": "0019",
+        "contestId": "2009-council:花莲县:mountain:第8选举区",
+        "nameOfficial": "主義里、主睦里",
+        "name": "主义里、主睦里",
+        "votes": [
+          [
+            "2009-council:花莲县:mountain:第8选举区:1",
+            1
+          ],
+          [
+            "2009-council:花莲县:mountain:第8选举区:2",
+            0
+          ],
+          [
+            "2009-council:花莲县:mountain:第8选举区:3",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 2,
+          "ballots_cast": 1,
+          "valid_votes": 1,
+          "invalid_votes": 0
+        }
+      }
+    ],
+    "council-plains": [
+      {
+        "id": "10:015:05:010:0012",
+        "originalReportingKey": "10015:05:010:0012",
+        "archiveReportingKey": "03015:05:001:0012",
+        "originalReportingCode": "0012",
+        "contestId": "2009-council:花莲县:plains:第5选举区",
+        "nameOfficial": "民主里、民治里",
+        "name": "民主里、民治里",
+        "votes": [
+          [
+            "2009-council:花莲县:plains:第5选举区:1",
+            8
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:2",
+            2
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:3",
+            3
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:4",
+            6
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:5",
+            2
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 52,
+          "ballots_cast": 21,
+          "valid_votes": 21,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:015:05:010:0013",
+        "originalReportingKey": "10015:05:010:0013",
+        "archiveReportingKey": "03015:05:001:0013",
+        "originalReportingCode": "0013",
+        "contestId": "2009-council:花莲县:plains:第5选举区",
+        "nameOfficial": "民族里、民權里",
+        "name": "民族里、民权里",
+        "votes": [
+          [
+            "2009-council:花莲县:plains:第5选举区:1",
+            3
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:2",
+            2
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:3",
+            1
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:4",
+            3
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:5",
+            2
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 27,
+          "ballots_cast": 11,
+          "valid_votes": 11,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:015:05:010:0019",
+        "originalReportingKey": "10015:05:010:0019",
+        "archiveReportingKey": "03015:05:001:0019",
+        "originalReportingCode": "0019",
+        "contestId": "2009-council:花莲县:plains:第5选举区",
+        "nameOfficial": "主義里、主睦里",
+        "name": "主义里、主睦里",
+        "votes": [
+          [
+            "2009-council:花莲县:plains:第5选举区:1",
+            2
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:2",
+            2
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:3",
+            0
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:4",
+            3
+          ],
+          [
+            "2009-council:花莲县:plains:第5选举区:5",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 23,
+          "ballots_cast": 7,
+          "valid_votes": 7,
+          "invalid_votes": 0
+        }
+      }
+    ],
+    "council-regional": [
+      {
+        "id": "10:015:01:010:0012",
+        "originalReportingKey": "10015:01:010:0012",
+        "archiveReportingKey": "03015:01:001:0012",
+        "originalReportingCode": "0012",
+        "contestId": "2009-council:花莲县:regional:第1选举区",
+        "nameOfficial": "民主里、民治里",
+        "name": "民主里、民治里",
+        "votes": [
+          [
+            "2009-council:花莲县:regional:第1选举区:1",
+            12
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:2",
+            28
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:3",
+            19
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:4",
+            28
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:5",
+            25
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:6",
+            9
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:7",
+            26
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:8",
+            34
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:9",
+            87
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:10",
+            29
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:11",
+            20
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:12",
+            51
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 591,
+          "ballots_cast": 372,
+          "valid_votes": 368,
+          "invalid_votes": 4
+        }
+      },
+      {
+        "id": "10:015:01:010:0013",
+        "originalReportingKey": "10015:01:010:0013",
+        "archiveReportingKey": "03015:01:001:0013",
+        "originalReportingCode": "0013",
+        "contestId": "2009-council:花莲县:regional:第1选举区",
+        "nameOfficial": "民族里、民權里",
+        "name": "民族里、民权里",
+        "votes": [
+          [
+            "2009-council:花莲县:regional:第1选举区:1",
+            34
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:2",
+            65
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:3",
+            42
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:4",
+            30
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:5",
+            43
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:6",
+            28
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:7",
+            24
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:8",
+            47
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:9",
+            54
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:10",
+            33
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:11",
+            32
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:12",
+            105
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 863,
+          "ballots_cast": 542,
+          "valid_votes": 537,
+          "invalid_votes": 5
+        }
+      },
+      {
+        "id": "10:015:01:010:0019",
+        "originalReportingKey": "10015:01:010:0019",
+        "archiveReportingKey": "03015:01:001:0019",
+        "originalReportingCode": "0019",
+        "contestId": "2009-council:花莲县:regional:第1选举区",
+        "nameOfficial": "主義里、主睦里",
+        "name": "主义里、主睦里",
+        "votes": [
+          [
+            "2009-council:花莲县:regional:第1选举区:1",
+            20
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:2",
+            123
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:3",
+            66
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:4",
+            43
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:5",
+            69
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:6",
+            26
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:7",
+            22
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:8",
+            53
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:9",
+            37
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:10",
+            49
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:11",
+            67
+          ],
+          [
+            "2009-council:花莲县:regional:第1选举区:12",
+            60
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1032,
+          "ballots_cast": 649,
+          "valid_votes": 635,
+          "invalid_votes": 14
+        }
+      }
+    ],
+    "mayor-regional": [
+      {
+        "id": "10:015:00:010:0012",
+        "originalReportingKey": "10015:010:0012",
+        "archiveReportingKey": "03015:001:0012",
+        "originalReportingCode": "0012",
+        "contestId": "2009-mayor:花莲县:regional:花莲县",
+        "nameOfficial": "民主里、民治里",
+        "name": "民主里、民治里",
+        "votes": [
+          [
+            "2009-mayor:花莲县:regional:花莲县:1",
+            168
+          ],
+          [
+            "2009-mayor:花莲县:regional:花莲县:2",
+            97
+          ],
+          [
+            "2009-mayor:花莲县:regional:花莲县:3",
+            124
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 664,
+          "ballots_cast": 405,
+          "valid_votes": 389,
+          "invalid_votes": 16
+        }
+      },
+      {
+        "id": "10:015:00:010:0013",
+        "originalReportingKey": "10015:010:0013",
+        "archiveReportingKey": "03015:001:0013",
+        "originalReportingCode": "0013",
+        "contestId": "2009-mayor:花莲县:regional:花莲县",
+        "nameOfficial": "民族里、民權里",
+        "name": "民族里、民权里",
+        "votes": [
+          [
+            "2009-mayor:花莲县:regional:花莲县:1",
+            224
+          ],
+          [
+            "2009-mayor:花莲县:regional:花莲县:2",
+            136
+          ],
+          [
+            "2009-mayor:花莲县:regional:花莲县:3",
+            180
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 901,
+          "ballots_cast": 556,
+          "valid_votes": 540,
+          "invalid_votes": 16
+        }
+      },
+      {
+        "id": "10:015:00:010:0019",
+        "originalReportingKey": "10015:010:0019",
+        "archiveReportingKey": "03015:001:0019",
+        "originalReportingCode": "0019",
+        "contestId": "2009-mayor:花莲县:regional:花莲县",
+        "nameOfficial": "主義里、主睦里",
+        "name": "主义里、主睦里",
+        "votes": [
+          [
+            "2009-mayor:花莲县:regional:花莲县:1",
+            291
+          ],
+          [
+            "2009-mayor:花莲县:regional:花莲县:2",
+            188
+          ],
+          [
+            "2009-mayor:花莲县:regional:花莲县:3",
+            165
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1061,
+          "ballots_cast": 659,
+          "valid_votes": 644,
+          "invalid_votes": 15
+        }
+      }
+    ],
+    "township-regional": [
+      {
+        "id": "10:015:00:010:0012",
+        "originalReportingKey": "10015:010:0012",
+        "archiveReportingKey": "03015:001:0012",
+        "originalReportingCode": "0012",
+        "contestId": "2009-township:花莲县:regional:花莲市",
+        "nameOfficial": "民主里、民治里",
+        "name": "民主里、民治里",
+        "votes": [
+          [
+            "2009-township:花莲县:regional:花莲市:1",
+            170
+          ],
+          [
+            "2009-township:花莲县:regional:花莲市:2",
+            33
+          ],
+          [
+            "2009-township:花莲县:regional:花莲市:3",
+            195
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 662,
+          "ballots_cast": 404,
+          "valid_votes": 398,
+          "invalid_votes": 6
+        }
+      },
+      {
+        "id": "10:015:00:010:0013",
+        "originalReportingKey": "10015:010:0013",
+        "archiveReportingKey": "03015:001:0013",
+        "originalReportingCode": "0013",
+        "contestId": "2009-township:花莲县:regional:花莲市",
+        "nameOfficial": "民族里、民權里",
+        "name": "民族里、民权里",
+        "votes": [
+          [
+            "2009-township:花莲县:regional:花莲市:1",
+            259
+          ],
+          [
+            "2009-township:花莲县:regional:花莲市:2",
+            52
+          ],
+          [
+            "2009-township:花莲县:regional:花莲市:3",
+            234
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 896,
+          "ballots_cast": 555,
+          "valid_votes": 545,
+          "invalid_votes": 10
+        }
+      },
+      {
+        "id": "10:015:00:010:0019",
+        "originalReportingKey": "10015:010:0019",
+        "archiveReportingKey": "03015:001:0019",
+        "originalReportingCode": "0019",
+        "contestId": "2009-township:花莲县:regional:花莲市",
+        "nameOfficial": "主義里、主睦里",
+        "name": "主义里、主睦里",
+        "votes": [
+          [
+            "2009-township:花莲县:regional:花莲市:1",
+            377
+          ],
+          [
+            "2009-township:花莲县:regional:花莲市:2",
+            67
+          ],
+          [
+            "2009-township:花莲县:regional:花莲市:3",
+            203
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1057,
+          "ballots_cast": 657,
+          "valid_votes": 647,
+          "invalid_votes": 10
+        }
+      }
+    ]
+  },
+  "summary": {
+    "combinedReferences": 15,
+    "strictSingleVillageReferencesAdded": 0,
+    "oldSingleReferencesPerBallot": 169,
+    "preservedOriginalReportingRows": 15,
+    "positive": 15,
+    "existingVoteCells": 78,
+    "existingStatisticsFields": 60,
+    "underlyingMembers": 6,
+    "unresolvedSingleUnitsPerBallot": 2,
+    "noDataChanges": true
+  }
+}

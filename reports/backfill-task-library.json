@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "9dd9886cdffed30c57dea9ee040835542d3a3e9c",
+  "revision": "4988f2f4b8aa44c7286f74fa5cbed315408f2651",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5581,
+  "taskCount": 5558,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 193,
     "P3": 3716,
-    "P4": 796
+    "P4": 773
   },
   "byYear": {
     "1989": 639,
     "1990": 250,
     "1991": 259,
     "1992": 115,
-    "1994": 1777,
+    "1994": 1754,
     "1995": 78,
     "1996": 170,
     "1998": 279,
@@ -42,7 +42,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1774,
+    "council": 1751,
     "legislative": 1128,
     "provincial-council": 298,
     "township": 906,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 51,
-    "missing": 1153,
+    "missing": 1130,
     "unverified": 4137,
     "partial": 240
   },
@@ -124250,28 +124250,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "0288b3cce65ad1bddabc57af",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台南县:regional:第4选举区:3",
-      "name": "陈宝珍",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "02e2282c09e126a02faf8d89",
       "year": 1994,
       "office": "council",
@@ -125130,28 +125108,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "0fa5f4e20b5a90ace7389b4a",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台南县:regional:第4选举区:7",
-      "name": "黄张阿利",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "1029436180512cfca88bd1bb",
       "year": 1994,
       "office": "council",
@@ -125381,28 +125337,6 @@
       "district": "第9选举区",
       "recordId": "1994-council-counties:屏东县:mountain:第9选举区:1",
       "name": "赖定常",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "12a9d6b4c4e2f4662908c00a",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:台南县:regional:第2选举区:1",
-      "name": "郑碧琴",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -125922,28 +125856,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "1c84bc1626695761963c06b3",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第9选举区",
-      "recordId": "1994-council-counties:台南县:regional:第9选举区:16",
-      "name": "林水吉",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "1d2a87bb9c1d714f256da2e3",
       "year": 1994,
       "office": "council",
@@ -126428,50 +126340,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "27d213f0c7b7b372db922a6b",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台南县:regional:第6选举区:3",
-      "name": "陈永昌",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "2817283eccb5d03a8294082f",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台南县:regional:第1选举区:6",
-      "name": "刘桂妙",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "28952450cda1ec0afac26c51",
       "year": 1994,
       "office": "council",
@@ -126943,28 +126811,6 @@
       "district": "第6选举区",
       "recordId": "1994-council-counties:桃园县:regional:第6选举区:1",
       "name": "陈秀娇",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "3081c193f8dd5d96f4fcce1d",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台南县:regional:第1选举区:9",
-      "name": "连清泰",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -128122,28 +127968,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "4718eb6ed5895144004945c1",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第9选举区",
-      "recordId": "1994-council-counties:台南县:regional:第9选举区:11",
-      "name": "谢清受",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "47712fcd654201d7d91e94ec",
       "year": 1994,
       "office": "council",
@@ -128329,28 +128153,6 @@
       "district": "第5选举区",
       "recordId": "1994-council-counties:花莲县:plains:第5选举区:6",
       "name": "林清照",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "4acb4a34139c0eca9b28d5d9",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第9选举区",
-      "recordId": "1994-council-counties:台南县:regional:第9选举区:14",
-      "name": "杨金月",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -129310,28 +129112,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "5931748bd7030fd1681f18e9",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台南县:regional:第4选举区:1",
-      "name": "黄振隆",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "59ab67986740215b9e8260b8",
       "year": 1994,
       "office": "council",
@@ -129706,28 +129486,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "5fe909bd8d00c4d4fbcff345",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台南县:regional:第1选举区:4",
-      "name": "王国雄",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "607274b260bb0d92a28a22bd",
       "year": 1994,
       "office": "council",
@@ -129869,28 +129627,6 @@
       "district": "第6选举区",
       "recordId": "1994-council-counties:桃园县:regional:第6选举区:4",
       "name": "吕诚谊",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "61b7ab0bff780d3a1b84f02f",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第10选举区",
-      "recordId": "1994-council-counties:台南县:regional:第10选举区:5",
-      "name": "郭瑞南",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -130652,28 +130388,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "71bf307bdeb6e0e879f3c845",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第10选举区",
-      "recordId": "1994-council-counties:台南县:regional:第10选举区:14",
-      "name": "郑仁义",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "71d9d0a689c1800249ea7907",
       "year": 1994,
       "office": "council",
@@ -130969,28 +130683,6 @@
       "district": "第3选举区",
       "recordId": "1994-council-counties:台南县:regional:第3选举区:8",
       "name": "胡贵凤",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "7b3ec7ff47053c34a025661b",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:台南县:regional:第3选举区:4",
-      "name": "陈沛然",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -131563,28 +131255,6 @@
       "district": "第10选举区",
       "recordId": "1994-council-counties:台东县:mountain:第10选举区:1",
       "name": "余金故",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "84ed5a610826662579f3eb85",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:台南县:regional:第2选举区:6",
-      "name": "郑鸿权",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -132874,28 +132544,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "9917128eda3633df732ccce8",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台南县:regional:第5选举区:1",
-      "name": "杨清田",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "99a9f6d47fb253dd21395fc3",
       "year": 1994,
       "office": "council",
@@ -133279,28 +132927,6 @@
       "district": "第7选举区",
       "recordId": "1994-council-counties:台南县:regional:第7选举区:1",
       "name": "蔡清章",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "a14a63a94597dc0aeeeb6848",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第10选举区",
-      "recordId": "1994-council-counties:台南县:regional:第10选举区:8",
-      "name": "谢锦川",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -135074,28 +134700,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "c2a0da0a5c809fe6fe768488",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台南县:regional:第1选举区:10",
-      "name": "何丽华",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "c2fde5fd85e10c44a1115553",
       "year": 1994,
       "office": "council",
@@ -135194,28 +134798,6 @@
       "recordId": "1994-council-counties:嘉义县:regional:第2选举区:5",
       "name": "刘苏断",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "c47d0cf0a1152ca37ce8f3bf",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:台南县:regional:第3选举区:1",
-      "name": "沈明贤",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -137780,28 +137362,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "f28b4bb9cf58e96bf84f698e",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第7选举区",
-      "recordId": "1994-council-counties:台南县:regional:第7选举区:4",
-      "name": "王荣志",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "f2bf9ac79903397e4bdb46f7",
       "year": 1994,
       "office": "council",
@@ -137890,28 +137450,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "f38d5f3a57f8515e313a7596",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第10选举区",
-      "recordId": "1994-council-counties:台南县:regional:第10选举区:3",
-      "name": "林进旺",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "f3949529fab0e9c1fb35bf35",
       "year": 1994,
       "office": "council",
@@ -137944,28 +137482,6 @@
       "recordId": "1994-council-counties:苗栗县:regional:第3选举区:2",
       "name": "陈荣喜",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "f423f24aa8af65e595efd52a",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:台南县:regional:第3选举区:5",
-      "name": "岩顺天",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -138537,28 +138053,6 @@
       "district": "第5选举区",
       "recordId": "1994-council-counties:基隆市:regional:第5选举区:2",
       "name": "李树森",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ff4945ab44439dfb53ae6e42",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南县",
-      "district": "第7选举区",
-      "recordId": "1994-council-counties:台南县:regional:第7选举区:5",
-      "name": "梁水上",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",

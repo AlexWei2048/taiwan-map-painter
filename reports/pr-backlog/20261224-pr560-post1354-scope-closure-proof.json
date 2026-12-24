@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 1,
+  "status": "verified_narrow_scope_post_release",
+  "reviewedMain": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
+  "release": {
+    "releasePR": 1354,
+    "releaseHead": "58c4670af8ace83e95067f185db60e12c46d948e",
+    "mergeSha": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
+    "regressionRun": 51614932135,
+    "visualRun": 51614932365,
+    "pagesRun": 51617638009,
+    "verifyLiveRun": 51617640118
+  },
+  "netNewVotes": 0,
+  "netNewStatistics": 0,
+  "netNewMaps": 0,
+  "closureApproved": true,
+  "freezeApproved": true,
+  "closureCondition": "仅固定PR原交付范围；本回执候选仍须正式发布者归档后核验当前依赖再行受控调度；不代表已关闭/冻结，不得完成保留任务。",
+  "researchPR": 560,
+  "fixedHead": "a40332eb30bdd968b876adaed6d8f0301de00e1b",
+  "originalDelivery": "仅司法旁证证实1994-01-29台东县议员投票、1994-02-05首次公告日期及四名初始当选者；不认定完整名册、票数、投票日现任、后续资格或审计达标。",
+  "originalSources": {
+    "prior": {
+      "url": "https://lawplayer.com/valuable-judgment/646b3d4cc3e2a9cc78b30ed6",
+      "kind": "fresh independently retrieved published judicial transcript (not the missing official election notice)",
+      "sha256": "85a46ea536ddf7f1912f73b9c3b5fb7bfeb322374a678078b024eb8bd9fdfc95",
+      "bytes": 310623,
+      "docket": "臺灣高等法院花蓮分院86年度上更（一）字第4號",
+      "locator": "事实一首句，理由壹三，末署1997-07-10",
+      "citedLetter": "1994-07-04 83東選一字第1889號",
+      "originalNoticeObtained": false
+    },
+    "fresh": {
+      "url": "https://lawplayer.com/valuable-judgment/646b3d4cc3e2a9cc78b30ed6",
+      "sha256": "70bbed0c1fd578af659c558e802a7d11f46a47ad7e85dc259c3c65de3281e062",
+      "bytes": 310623,
+      "match": "semantic exact from independently downloaded judgment; dynamic HTML wrapper may differ",
+      "originalNoticeObtained": false
+    }
+  },
+  "fixedFiles": [
+    {
+      "path": "reports/research-handoffs/20261209-taitung-1994-first-announcement.md",
+      "blob": "ec7f0eb9f1c0b918ec17c734e7ee5b62fa0a5810",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1994-taitung-council-announcement/evidence.json",
+      "blob": "b1b8d583147310123aa93eb2adb4901fcfa72f43",
+      "matched": true
+    },
+    {
+      "path": "sources/history-expansion/research/1994-taitung-council-announcement/verify.py",
+      "blob": "c1023ce141cf79120bfda03bc543ab12a702f6eb",
+      "matched": true
+    }
+  ],
+  "archivedDependencies": [
+    {
+      "path": "reports/research-handoffs/20261209-taitung-1994-first-announcement.md",
+      "blob": "ec7f0eb9f1c0b918ec17c734e7ee5b62fa0a5810"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-taitung-council-announcement/evidence.json",
+      "blob": "b1b8d583147310123aa93eb2adb4901fcfa72f43"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-taitung-council-announcement/verify.py",
+      "blob": "c1023ce141cf79120bfda03bc543ab12a702f6eb"
+    },
+    {
+      "path": "reports/research-handoffs/20261224-pr560-initial-winner-scope-replay/verify.py",
+      "blob": "2874bede629aff0c84c1936eea7e36d4873d95f8"
+    },
+    {
+      "path": "reports/research-handoffs/20261224-pr560-initial-winner-scope-replay/revalidate-1353.py",
+      "blob": "e22179ddc140c8af2e4804c770b377ec682f499a"
+    },
+    {
+      "path": "reports/research-handoffs/20261224-pr560-initial-winner-scope-replay/review.json",
+      "blob": "aa5cb304189cf833ef20d933aacad796153a0413"
+    },
+    {
+      "path": "reports/research-handoffs/20261224-pr560-initial-winner-scope-replay/candidate1353-revalidation.json",
+      "blob": "10ee00e688b16fc532cfea91b1d674dd3978b67f"
+    },
+    {
+      "path": "reports/pr-backlog/20261224-pr560-post1353-scope-revalidation.json",
+      "blob": "eeaaa4c08cd94d31eaa50f5d88e6c84283a66393"
+    }
+  ],
+  "formalMatches": {
+    "independent_source_checks_researchPR": 560,
+    "initialElectionDate": "1994-01-29",
+    "initialNoticeDate": "1994-02-05",
+    "originalRowsMatched": [
+      {
+        "district": 1,
+        "electorate": "regional",
+        "number": 5,
+        "name": "涂成財",
+        "elected_initial": true,
+        "existing_votes_not_reverified": 2658
+      },
+      {
+        "district": 1,
+        "electorate": "regional",
+        "number": 13,
+        "name": "尤憲榮",
+        "elected_initial": true,
+        "existing_votes_not_reverified": 3030
+      },
+      {
+        "district": 2,
+        "electorate": "regional",
+        "number": 4,
+        "name": "張清忠",
+        "elected_initial": true,
+        "existing_votes_not_reverified": 2556
+      },
+      {
+        "district": 6,
+        "electorate": "plains",
+        "number": 4,
+        "name": "郭玉明",
+        "elected_initial": true,
+        "existing_votes_not_reverified": 1141
+      }
+    ],
+    "narrowRowsMatched": 4,
+    "existingSourceReviewRows": 8,
+    "netNewVotes": 0,
+    "netNewStatistics": 0,
+    "netNewGeometry": 0,
+    "publishedAssetAndRuntimeByteMatched": true,
+    "runtimeInterpretation": "legacyCouncilUrl loads exact public asset; addLegacyCouncil maps each candidate elected flag to elected_official; source check metadata remains archived, not a claim of public notice-date display or final legal outcome."
+  },
+  "currentPublicFiles": [
+    {
+      "path": "assets/history-local-1994-council.json",
+      "blob": "95dfa393e4c31d6c8a3bc6a8ed01926e4d22e09c",
+      "sha256": "403dfc5ca3780b936ff17c4322dafc4d2ad52b4d3dcebf03bd38b5e45a728eff",
+      "matched": true
+    },
+    {
+      "path": "history-local.js",
+      "blob": "24923486c984303b64177131a4e466ec25bd9c03",
+      "sha256": "db8b3a2adfafae2bf61f7a336ca9b1a44e02bd19953f1834d9f578fe7a113c0a",
+      "matched": true
+    }
+  ],
+  "test": "Published exact verify.py re-run with fresh court and fixed current main/Pages, PASS. Original four joins and 79 retained task IDs exact; original judicial text not formal notice.",
+  "onlineVerification": {
+    "independentScopePublicFilesMatched": 2,
+    "verified": {
+      "courtFreshSha256": "70bbed0c1fd578af659c558e802a7d11f46a47ad7e85dc259c3c65de3281e062",
+      "currentFormalSha256": "403dfc5ca3780b936ff17c4322dafc4d2ad52b4d3dcebf03bd38b5e45a728eff",
+      "currentFormalGitBlob": "95dfa393e4c31d6c8a3bc6a8ed01926e4d22e09c",
+      "currentRuntimeSha256": "db8b3a2adfafae2bf61f7a336ca9b1a44e02bd19953f1834d9f578fe7a113c0a",
+      "currentRuntimeGitBlob": "24923486c984303b64177131a4e466ec25bd9c03",
+      "publicAssetMatch": true,
+      "publicRuntimeMatch": true,
+      "initialElectionDate": "1994-01-29",
+      "initialNoticeDate": "1994-02-05",
+      "newDataValues": 0,
+      "observations": [
+        {
+          "district": 1,
+          "electorate": "regional",
+          "number": 5,
+          "name": "涂成財",
+          "elected_initial": true,
+          "existing_votes_not_reverified": 2658
+        },
+        {
+          "district": 1,
+          "electorate": "regional",
+          "number": 13,
+          "name": "尤憲榮",
+          "elected_initial": true,
+          "existing_votes_not_reverified": 3030
+        },
+        {
+          "district": 2,
+          "electorate": "regional",
+          "number": 4,
+          "name": "張清忠",
+          "elected_initial": true,
+          "existing_votes_not_reverified": 2556
+        },
+        {
+          "district": 6,
+          "electorate": "plains",
+          "number": 4,
+          "name": "郭玉明",
+          "elected_initial": true,
+          "existing_votes_not_reverified": 1141
+        }
+      ],
+      "remainingCountyTaskIds": [
+        "02e2282c09e126a02faf8d89",
+        "049f8995e7cdfdd0ec76a6ea",
+        "0dd3c4423454ebdf336665a4",
+        "0f7ae8cdc33ccc6f106deeb4",
+        "0f907b14d37a3869a96065fc",
+        "1edeb059d50053f515c3dcb0",
+        "20963d8cf7ebb1a31b1245c5",
+        "22d26832fa8cefb11878dea5",
+        "243aa94de540051f4ce3de18",
+        "2945ab22c0781f9c1fa6a40d",
+        "2a93b1f2792c2f6c83822f6b",
+        "2aafc79725ff3719c342d091",
+        "2d4481c8477e1f22857667a0",
+        "2e46e15b3aa11b3079bae076",
+        "322451b637affcbb7812e9b9",
+        "33cef44b804d47640f2fa5c8",
+        "39e2b2c7f8a479795151ada4",
+        "3dac72fc520df1386a6f0f66",
+        "3fff95e2abbecbf11193815c",
+        "420082247b65d4a11b2706c3",
+        "42935256cd46b7d60bcb2468",
+        "45556862a7f1635ad3facc0b",
+        "49d77c4c78f81733e453e2a4",
+        "4e05260e4edc8a79cb8a9134",
+        "50e319772b691ebb7f5263ff",
+        "5238c8977414392ab599a572",
+        "58b4996bd63aa9e26e85b556",
+        "5e89ae16c05487fddb9e2d87",
+        "60742c106156b4719442a8eb",
+        "62baedb86b92086fdc47fb6a",
+        "6b0e29551ae3ed406d6c61cd",
+        "6daee15e02692e9a5dbe38aa",
+        "6e5acf985256c3f5dbaceaea",
+        "73f51fa73fa710dd10241d88",
+        "75cde248945689569df10c78",
+        "779133ca63338f27366c413a",
+        "79719fc481ec67da787224e8",
+        "7a648569242226f3af000337",
+        "7b88a1d8b0d0c5ff151d80ed",
+        "7c1a33a5889e888580740792",
+        "80a39e61d7d2e18c1c7d26ac",
+        "839f9a539cc647b96a836750",
+        "84bc51af9b5ad20c6f56f8b1",
+        "8787fd2216542d5bd88f68f0",
+        "884d7fc859146c675091aace",
+        "88c11d79f712ce0cd3710907",
+        "898a98c334c95d54e440eaa0",
+        "8bbfd5d30470a593e3b74352",
+        "8dc1319d54f402733fa136ea",
+        "8e4b9421533990ad027886be",
+        "92ec27f33376a24e0f2c7e78",
+        "99b23e18f69f98c612891e7e",
+        "9cefca9d98d89a68fafd9184",
+        "9e78a7f15ebd6e2a6623fa5b",
+        "9f319f731c2266e8ae2af8df",
+        "a6640c9142558f861730bac6",
+        "ae85a637f3f808e0bcb10a50",
+        "b04a03821c85f91fffacac2a",
+        "b58a5d08fc303faeb4cc13d3",
+        "b5ce61b85e66facb60e04cb8",
+        "b9d062d842a9898f32fce7da",
+        "bc0c320248d9f3330e1fe86b",
+        "be46e487c96c7199e25265e3",
+        "c2460c40d2bf064dfa6012c0",
+        "cda3c8e6dcbfec4614754c24",
+        "d07ace42a07bdef5740268ad",
+        "d0fe1ab1d52e0f6d983f8a69",
+        "d293f586ebd6e6796a6d0237",
+        "d63420c68be3d3126e8f59ec",
+        "db8d574a24d778ca720b9dfb",
+        "dd37659cbbc7f72843886dc4",
+        "deee07d7ba251408f2ac4bb9",
+        "e160b078630781872ff15221",
+        "e2cd3b170d39f37d7cd074ff",
+        "e4abbb458934cc44772b4a20",
+        "eb47d0d8b6fb27931b3d8128",
+        "f36f2f38803d58c8d9224b13",
+        "f54747930f34e7d9cfb4e183",
+        "ff297d6ac6ff47259534db6b"
+      ],
+      "remainingCountyTaskCount": 79,
+      "sourceVerificationTask": "deee07d7ba251408f2ac4bb9",
+      "originalNoticeObtained": false,
+      "finalWinnerGeometryVerified": false
+    },
+    "scope": "source metadata and exact runtime implementation; no unsupported notice-date display/final qualification claim"
+  },
+  "retainedTasks": [
+    "02e2282c09e126a02faf8d89",
+    "049f8995e7cdfdd0ec76a6ea",
+    "0dd3c4423454ebdf336665a4",
+    "0f7ae8cdc33ccc6f106deeb4",
+    "0f907b14d37a3869a96065fc",
+    "1edeb059d50053f515c3dcb0",
+    "20963d8cf7ebb1a31b1245c5",
+    "22d26832fa8cefb11878dea5",
+    "243aa94de540051f4ce3de18",
+    "2945ab22c0781f9c1fa6a40d",
+    "2a93b1f2792c2f6c83822f6b",
+    "2aafc79725ff3719c342d091",
+    "2d4481c8477e1f22857667a0",
+    "2e46e15b3aa11b3079bae076",
+    "322451b637affcbb7812e9b9",
+    "33cef44b804d47640f2fa5c8",
+    "39e2b2c7f8a479795151ada4",
+    "3dac72fc520df1386a6f0f66",
+    "3fff95e2abbecbf11193815c",
+    "420082247b65d4a11b2706c3",
+    "42935256cd46b7d60bcb2468",
+    "45556862a7f1635ad3facc0b",
+    "49d77c4c78f81733e453e2a4",
+    "4e05260e4edc8a79cb8a9134",
+    "50e319772b691ebb7f5263ff",
+    "5238c8977414392ab599a572",
+    "58b4996bd63aa9e26e85b556",
+    "5e89ae16c05487fddb9e2d87",
+    "60742c106156b4719442a8eb",
+    "62baedb86b92086fdc47fb6a",
+    "6b0e29551ae3ed406d6c61cd",
+    "6daee15e02692e9a5dbe38aa",
+    "6e5acf985256c3f5dbaceaea",
+    "73f51fa73fa710dd10241d88",
+    "75cde248945689569df10c78",
+    "779133ca63338f27366c413a",
+    "79719fc481ec67da787224e8",
+    "7a648569242226f3af000337",
+    "7b88a1d8b0d0c5ff151d80ed",
+    "7c1a33a5889e888580740792",
+    "80a39e61d7d2e18c1c7d26ac",
+    "839f9a539cc647b96a836750",
+    "84bc51af9b5ad20c6f56f8b1",
+    "8787fd2216542d5bd88f68f0",
+    "884d7fc859146c675091aace",
+    "88c11d79f712ce0cd3710907",
+    "898a98c334c95d54e440eaa0",
+    "8bbfd5d30470a593e3b74352",
+    "8dc1319d54f402733fa136ea",
+    "8e4b9421533990ad027886be",
+    "92ec27f33376a24e0f2c7e78",
+    "99b23e18f69f98c612891e7e",
+    "9cefca9d98d89a68fafd9184",
+    "9e78a7f15ebd6e2a6623fa5b",
+    "9f319f731c2266e8ae2af8df",
+    "a6640c9142558f861730bac6",
+    "ae85a637f3f808e0bcb10a50",
+    "b04a03821c85f91fffacac2a",
+    "b58a5d08fc303faeb4cc13d3",
+    "b5ce61b85e66facb60e04cb8",
+    "b9d062d842a9898f32fce7da",
+    "bc0c320248d9f3330e1fe86b",
+    "be46e487c96c7199e25265e3",
+    "c2460c40d2bf064dfa6012c0",
+    "cda3c8e6dcbfec4614754c24",
+    "d07ace42a07bdef5740268ad",
+    "d0fe1ab1d52e0f6d983f8a69",
+    "d293f586ebd6e6796a6d0237",
+    "d63420c68be3d3126e8f59ec",
+    "db8d574a24d778ca720b9dfb",
+    "dd37659cbbc7f72843886dc4",
+    "deee07d7ba251408f2ac4bb9",
+    "e160b078630781872ff15221",
+    "e2cd3b170d39f37d7cd074ff",
+    "e4abbb458934cc44772b4a20",
+    "eb47d0d8b6fb27931b3d8128",
+    "f36f2f38803d58c8d9224b13",
+    "f54747930f34e7d9cfb4e183",
+    "ff297d6ac6ff47259534db6b"
+  ],
+  "retainedTaskCount": 79,
+  "requiredSourceTaskRemains": "deee07d7ba251408f2ac4bb9",
+  "taskDependency": {
+    "path": "reports/backfill-task-library.json",
+    "blob": "dd5289397369e55d6754e9c63ee4fa3093270987",
+    "sha256": "ab84033c79c1ba83ffcdebe0a943c96e7ebe76ac38ef6858fa5334e3cf7e2bf7"
+  },
+  "exclusions": "不确认正式公告原件或全部当选名册、最终资格、递补、票数、投票日现任、几何和分乡票表；仍保留上述全部县级任务（含原 source_verification）。",
+  "pendingCandidate": {
+    "head": "3851e0c137eb987bfb519799581eaf1933847dd1",
+    "notYetLive": true,
+    "scopeVerification": "Exact all Taitung district objects and #560 independent_source_checks metadata identical to deployed #1354; all 79 full task records identical; history-local.js two cache token changes only. Candidate is not yet deployed, controlled dispatcher must compare actual new public bytes and validate current scope after release.",
+    "formalDependencies": [
+      {
+        "path": "assets/history-local-1994-council.json",
+        "blob": "d6e248994076470b76bd2a2ca437ff1eb11dcf06",
+        "sha256": "a283365f5e6aceb83d2a5c001ae31650e875e1b491fdf60ba2668601a2183a41"
+      },
+      {
+        "path": "history-local.js",
+        "blob": "e19c47ec333b4e712a6ebae14fbc50d7843113aa",
+        "sha256": "34beefae60be2642918670c8307c15f1148688b39ac9362c79333851f8972b81"
+      },
+      {
+        "path": "reports/backfill-task-library.json",
+        "blob": "dd5289397369e55d6754e9c63ee4fa3093270987",
+        "sha256": "ab84033c79c1ba83ffcdebe0a943c96e7ebe76ac38ef6858fa5334e3cf7e2bf7"
+      }
+    ]
+  }
+}

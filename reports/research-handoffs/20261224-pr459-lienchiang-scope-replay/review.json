@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "kind": "scope-replay-candidate-not-closure",
+  "researchPr": 459,
+  "researchHead": "f8559f1e44ff67b214ce2338f460140202d823d7",
+  "baseMain": "579d9defc0ca3a806a27be856fc1b902b05e80e4",
+  "closureApproved": false,
+  "freezeApproved": false,
+  "closureEligibleAfter": "formal archive release and current public dependency verification; controlled dispatcher only",
+  "scope": "1993 Lienchiang mayor seven station-to-whole-combined-village evidence and 1994 council four district seat/initial boundaries supporting records only",
+  "sourceReplay": [
+    {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1993_11.pdf",
+      "sha256": "6a8d71803a10c1cbea6d687f9785360e137200a49aca6790ed18f7699adf6000",
+      "pages": [
+        53,
+        55
+      ],
+      "visual": true
+    },
+    {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1994_07.pdf",
+      "sha256": "f730d13747462643c211df70643870a7c430aa43be7f6ae9393f1f1205e398a0",
+      "pages": [
+        33
+      ],
+      "visual": true
+    },
+    {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+      "sha256": "ea1322889810ad3c1299997e610a230154d2fa789907641b137dc01cf8ce7d82",
+      "pages": [
+        1
+      ],
+      "visual": true
+    }
+  ],
+  "originalArchive": {
+    "reports/research-handoffs/1993-lienchiang-mayor-poll-returns.md": "c4c1c87517e421db5b99db3d59784b501edd80d9",
+    "sources/history-expansion/research/1993-lienchiang-mayor-poll-returns/evidence.json": "2be22cb443f449ccb6893d50f2b5d46fba0e2148",
+    "sources/history-expansion/research/1993-lienchiang-mayor-poll-returns/verify.py": "1a8abc23e9dd48cb3b6b4f4b769347febed5942d"
+  },
+  "formalDependencies": {
+    "history-villages.js": "1afb6211ebbb29ee8a73f248b9a9cd03ffe4cacd",
+    "history-local.js": "bde55db9fc6bb29f795212dfa6623b00d590cd6b",
+    "assets/history-local-1994-council.json": "0f7059453f26755bae1d0336eea8bca8c9e07890",
+    "assets/history-local-1993.json": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+    "assets/village-elections/1993-mayor-regional/09007.json": "cd4c71932030b10f9c86570a96dead5b27165126",
+    "assets/historical-election-returns/1993-lienchiang-mayor.json": "3aa30e61d7fe2352bf92932dbd481da76dcb2faa"
+  },
+  "verification": {
+    "originalVerifier": "PASS",
+    "independentCurrentVerifier": "PASS",
+    "publicFiles": "6/6 byte identical",
+    "stationRows": 7,
+    "fields": 35,
+    "printedAssignments": 22,
+    "county": [
+      3515,
+      2285,
+      2001,
+      284
+    ],
+    "towns": 4,
+    "councilSeats": [
+      [
+        1,
+        5,
+        1
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        1,
+        0
+      ],
+      [
+        4,
+        1,
+        0
+      ]
+    ],
+    "southernPrintedElectorate": 1977,
+    "southernReconciledElectorate": 1997,
+    "currentReferenceCombinedCodes": 6,
+    "legalBoundary": false,
+    "increment": 0
+  },
+  "remaining": {
+    "preserveAll": true,
+    "explicitTaskIds": [
+      "b3c5ce8396863f24b8577484",
+      "2b03187ec5a592b34d2c467e",
+      "71df45b73779eca613439870"
+    ],
+    "notes": [
+      "No gender inferred from 1994 July township representative table.",
+      "No January 1994 council ballots-cast/invalid or legal boundaries inferred from July election or preliminary district announcement.",
+      "1992 Kinmen township/precinct data, 1994 council source and geography remain subject to existing tasks.",
+      "All 7 groups remain combined; no village individual votes, six reference groups in current shard, not legal boundary."
+    ]
+  }
+}
