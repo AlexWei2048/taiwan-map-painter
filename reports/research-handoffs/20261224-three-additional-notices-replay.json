@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-24",
+  "candidateBase": "f87377ad3bc72a1268e2aefc503c9a3a4f79a429",
+  "method": "官方公开PDF重新下载，计算SHA256，与留档逐字节一致；渲染首页核对原印姓名、性别、党别标题和值、得票、日期及文号。",
+  "records": [
+    {
+      "contestId": "by:township:2020-08-22:台中市:和平區",
+      "taskId": "by:township:2020-08-22:台中市:和平區#winner-announcement",
+      "previousState": "pending",
+      "newState": "resolved",
+      "previousEvidenceLevel": "research-transcription-pending-independent-review",
+      "acceptedEvidenceLevel": "original-notice",
+      "date": "2020-08-28",
+      "documentNumber": "中市選一字第1093150348號",
+      "winnerAsPrinted": {
+        "name": "吳萬福",
+        "gender": "男",
+        "partyRaw": "無",
+        "partyHeadingRaw": "推薦之政黨",
+        "votes": 2240
+      },
+      "source": "https://web.cec.gov.tw/api/file/2e971a6c-915d-4c41-8783-0294a0fa2a86.pdf",
+      "sha256": "0498365531cf10f7413b1256dd327d2b85cf1908c7d83f917d62d2025455a573",
+      "page": 1,
+      "originalStoredBytesMatch": true,
+      "visualReview": true,
+      "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印推薦之政黨：無。"
+    },
+    {
+      "contestId": "by:township:2020-07-11:屏东县:崁頂鄉",
+      "taskId": "by:township:2020-07-11:屏东县:崁頂鄉#winner-announcement",
+      "previousState": "pending",
+      "newState": "resolved",
+      "previousEvidenceLevel": "research-transcription-pending-independent-review",
+      "acceptedEvidenceLevel": "sealed-original-notice",
+      "date": "2020-07-17",
+      "documentNumber": "屏選一字第10931502081號",
+      "winnerAsPrinted": {
+        "name": "曾輝地",
+        "gender": "男",
+        "partyRaw": "無",
+        "partyHeadingRaw": "推薦之政黨",
+        "votes": 2838
+      },
+      "source": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1",
+      "sha256": "bfd8fd84682d1e97f95faea59678541f484a9653994f33a71b1cea5a41a602ef",
+      "page": 1,
+      "originalStoredBytesMatch": true,
+      "visualReview": true,
+      "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印推薦之政黨：無；同公告另有里长，不纳入项目。"
+    },
+    {
+      "contestId": "by:township:2016-08-06:南投县:仁愛鄉",
+      "taskId": "by:township:2016-08-06:南投县:仁愛鄉#winner-announcement",
+      "previousState": "pending",
+      "newState": "resolved",
+      "previousEvidenceLevel": "research-transcription-pending-independent-review",
+      "acceptedEvidenceLevel": "original-notice",
+      "date": "2016-08-10",
+      "documentNumber": "投選一字第1053150197號",
+      "winnerAsPrinted": {
+        "name": "江子信",
+        "gender": "男",
+        "partyRaw": "無",
+        "partyHeadingRaw": "黨籍",
+        "votes": 3616
+      },
+      "source": "https://web.cec.gov.tw/api/file/d3c86806-c862-4c6f-9906-45d788cbb1d2.pdf#page=1",
+      "sha256": "c4176b1973d7cb1552919f15b798d734571c56095b6ace7bcc83dd7d08325093",
+      "page": 1,
+      "originalStoredBytesMatch": true,
+      "visualReview": true,
+      "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印字段标题為黨籍，值無，不推定为正式推荐。"
+    }
+  ],
+  "limits": [
+    "三项公告任务从pending转resolved；其他逐所范围任务、候选身份和票数统计不改变。",
+    "保留仁爱原印党籍标题，与正式推荐不等同；不纳入村里长。",
+    "兰屿2025及寿丰2020仍缺正式公告原件，保留待核。"
+  ]
+}
