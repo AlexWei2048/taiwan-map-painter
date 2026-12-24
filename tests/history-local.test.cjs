@@ -205,7 +205,15 @@ test('The partial 1994 township archive reconciles all 105 contests across eleve
     assert.equal(contest.registered_voters_source?.county_total,3514);
     assert.match(contest.registered_voters_source?.source_url||'',/1994_01\.pdf#page=47$/);
     if(contest.ballots_cast!=null)assert.equal(contest.ballots_cast,contest.valid_votes+contest.invalid_votes);
-   }else assert.equal(contest.registered_voters,null);
+   }else{
+    // The 1994 Hsinchu yearbook now independently supplies the formerly unknown three statistics.
+    const expected={'竹北市':[43461,33192,30281,2911],'竹东镇':[50643,36694,32726,3968],'新埔镇':[23786,18583,16407,2176],'关西镇':[22285,18263,17924,339],'湖口乡':[35973,30290,29592,698],'新丰乡':[24073,20284,19884,400],'芎林乡':[12109,9968,9764,204],'横山乡':[10997,8687,7904,783],'北埔乡':[7729,6675,6523,152],'宝山乡':[7353,6281,6164,117],'峨眉乡':[5079,3842,3706,136],'尖石乡':[5093,3959,3887,72],'五峰乡':[3222,2745,2692,53]};
+    assert.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>contest[k]),expected[contest.district_name]);
+    for(const f of ['registered_voters','ballots_cast','invalid_votes']){
+     assert.equal(contest[f+'_evidence'].value,contest[f]);
+     assert.equal(contest[f+'_evidence'].source_report,'sources/history-expansion/research/1994-hsinchu-county-township-yearbook/evidence.json');
+    }
+   }
    assert.ok(contest.source_url&&geometry.towns.some(t=>t.county===county&&t.name===contest.district_name),contest.district_name);
   }
  }
