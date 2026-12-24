@@ -50,7 +50,7 @@ for key,rows in P['cases'].items():
   assert [int(stt[0][i])for i in (9,8,6,7)]==[u['statistics'][k]for k in ('registered_voters','ballots_cast','valid_votes','invalid_votes')]
   v+=len(vv);st+=4
 assert (v,st)==(297,220)
-g=P['sourceGeometry'];raw=(H/'source-2011-10015.topo.json').read_bytes();assert sha(raw)==g['sha256']
+g=P['sourceGeometry'];raw=(H/'source-2011-10013.topo.json').read_bytes();assert sha(raw)==g['sha256']
 t=json.loads(raw);scale,translate=t['transform']['scale'],t['transform']['translate']
 old=(ROOT/g['existingRegularAsset']).read_bytes();new=(ROOT/g['newGeometryPath']).read_bytes()
 assert sha(old)==g['existingRegularSHA256'] and sha(new)==g['newGeometrySHA256']
