@@ -77,3 +77,45 @@ test('nationwide supplemental panel is accessible and initially collapsed, with 
  assert.ok(rows.length>200);
  assert.ok(rows.some(r=>r[0]==='七股鄉'&&r.includes('19,927')));
 });
+
+
+test('Pingtung 33 original statistics and four sole-candidate vote values render with concise derived-source markers',()=>{
+ const county=render('屏東縣');
+ assert.equal(county.rows.filter(r=>r.length===10).length,33);
+ assert.equal(county.rows.filter(r=>r.length===8).length,33);
+ assert.equal(county.open,true);assert.equal(county.hidden,false);
+ for(const [town,name,votes] of [['霧臺鄉','柯啟川','1,632'],['瑪家鄉','馮寶成','2,819'],['春日鄉','李清標','2,361'],['獅子鄉','簡東明','2,066']]){
+  const row=county.rows.find(r=>r[0]===town&&r[2]===name);
+  assert.equal(row[1],'—');assert.equal(row[5],'—');assert.equal(row[6],votes+'推');assert.equal(row[7],'当选');
+ }
+ assert.equal(county.rows.filter(r=>r.length===8&&r[6]==='—').length,29);
+ assert.equal(county.links.filter(url=>url.includes('00000117.pdf')).length,5);
+ const focus=render('',JSON.stringify(['屏東縣','霧臺鄉']),true);
+ assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='霧臺鄉'));
+ assert.deepEqual(focus.rows.find(r=>r.length===10),['霧臺鄉','2,196','1,779','1,632','147','81.01%','1','1','0','柯啟川']);
+});
+
+
+test('Tainan newly sourced 30 township profiles display without duplicated Qigu or false full results',()=>{
+ const county=render('臺南縣');
+ const profiles=county.rows.filter(r=>r.length===10);
+ assert.equal(profiles.length,31);assert.equal(new Set(profiles.map(r=>r[0])).size,31);
+ assert.deepEqual(profiles.find(r=>r[0]==='新營市'),['新營市','47,942','37,050','36,256','794','77.28%','3','3','0','黃金鏞']);
+ assert.deepEqual(profiles.find(r=>r[0]==='永康市'),['永康市','94,808','73,054','70,353','2,701','77.05%','4','4','0','曾文錡']);
+ assert.equal(profiles.filter(r=>r[0]==='七股鄉').length,1);
+ assert.ok(county.rows.some(r=>r.includes('鄭天德')&&r[3]==='男'&&r[6]==='—'));
+ assert.ok(county.rows.some(r=>r.includes('曾中山')&&r[3]==='—'&&r[6]==='—'));
+ assert.ok(county.links.some(l=>l.includes('00000145.pdf')));assert.ok(county.links.some(l=>l.includes('00000147.pdf')));
+ const focus=render('',JSON.stringify(['臺南縣','永康市']),true);
+ assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='永康市'));
+});
+
+
+test('Taichung new partial profiles and Shinshe sole-candidate source marker; Dongshi variant remains unknown',()=>{
+ const county=render('臺中縣');const rows=county.rows.filter(r=>r.length===10);assert.equal(rows.length,21);assert.equal(new Set(rows.map(r=>r[0])).size,21);
+ assert.ok(county.rows.some(r=>r[0]==='新社鄉'&&r.includes('陳萬通')&&r[1]==='—'&&r[5]==='—'&&r[6]==='13,477推'));
+ assert.ok(county.rows.some(r=>r[0]==='東勢鎮'&&r.includes('楊明諭')&&r[6]==='—'));
+ assert.ok(county.rows.some(r=>r[0]==='清水鎮'&&r.includes('吳金生')&&r[6]==='22,567'));
+ assert.ok(county.links.some(l=>l.includes('00000159.pdf')));
+ const focus=render('',JSON.stringify(['臺中縣','新社鄉']),true);assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='新社鄉'));
+});
