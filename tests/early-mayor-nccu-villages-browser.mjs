@@ -9,8 +9,8 @@ for(const y of [1997,2001])for(const e of m.datasets.find(d=>d.id===y+'-mayor-re
  const combined=Object.keys(expected.historicalReferenceScope.combinedCodes||{}).length+(e.code==='09007'?1:0),links=rebuilt?.links||[],single=links.filter(a=>a[6]==='village').length;
  const got=await p.evaluate(({code,id})=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get(code),u=d.units.find(x=>x.id===id);return [d.shards[0].electionDate,d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.combined.size,g?.status,u?.votes,u?.statistics]},{code:e.code,id:u.id});
  assert.deepEqual(got,[expected.electionDate,expected.units.length,expected.units.reduce((n,u)=>n+u.votes.length,0),maps+single,links.length-single+combined,rebuilt?'reconstructed':maps||combined?'historical_reference':'boundary_pending',u.votes,u.statistics]);assert.equal(await p.locator('#villageMap path[data-unit]').count(),maps+links.length+combined);
- assert.match(await p.locator('#villageEarlyMayorScope').innerText(),/不以现代区界着色/);await p.selectOption('#villageTownFilter',u.townCode);assert.equal(await p.locator('#villageTownFilter').inputValue(),u.townCode);
+ assert.match(await p.locator('#villageEarlyMayorScope').textContent(),/不以现代区界着色/);await p.selectOption('#villageTownFilter',u.townCode);assert.equal(await p.locator('#villageTownFilter').inputValue(),u.townCode);
  if(Object.hasOwn(expected.historicalReferenceScope.unitCodes,u.id)){const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));}
- if(e.code==='09007'){assert.match(await p.locator('#villageMatsuMayorScope').innerText(),/整组着色不拆票/);}
+ if(e.code==='09007'){assert.match(await p.locator('#villageMatsuMayorScope').textContent(),/整组着色不拆票/);}
  assert.deepEqual(errs,[]);
 });

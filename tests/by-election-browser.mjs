@@ -519,11 +519,14 @@ test('2023 Taipei district 3 displays official village tabulations with labeled 
  const contest='by:legislative:2023-01-08:台北市:3';
  await page.goto(base+'#/history/legislative/2023?level=district&nature=by-election&byContest='+encodeURIComponent(contest));
  const block=page.locator('#byElectionPrintedVillageReturns');
- await block.locator('summary').click({timeout:10000});
+ await block.locator(':scope > summary').click({timeout:10000});
  await block.locator('tbody tr').nth(61).waitFor({timeout:9000});
  assert.equal(await block.locator('tbody tr').count(),62);
  assert.match(await block.textContent(),/正守里/);
  await block.locator('[data-by-village-reference]').waitFor({timeout:9000});
+ assert.equal(await block.locator('.by-village-reference > .data-help:visible').count(),0,'No visible reference methodology paragraph');
+ assert.match(await block.locator('.by-village-reference .village-boundary-badge').innerText(),/非投票日法定界线/);
+ assert.equal(await block.locator('.by-village-reference .village-source-info').evaluate(e=>e.open),false);
  assert.match(await block.textContent(),/非投票日法定界线/);
  assert.equal(await block.locator('[data-reference-village]').count(),62);
  await block.locator('[data-by-village-label]').first().waitFor();
@@ -531,7 +534,7 @@ test('2023 Taipei district 3 displays official village tabulations with labeled 
  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
  await page.locator('#byElectionLevel').selectOption('town');
  await page.locator('#byElectionTown').selectOption('松山區');
- await block.locator('summary').click();
+ await block.locator(':scope > summary').click();
  await block.locator('tbody tr').nth(19).waitFor();
  assert.equal(await block.locator('tbody tr').count(),20);
 });
@@ -549,17 +552,19 @@ test('Official Form 8 grouped village results preserve five district scopes',{ti
  ]){
   await page.goto(base+'#/history/legislative/'+year+'?level=district&nature=by-election&byContest='+encodeURIComponent(contest));
   const block=page.locator('#byElectionPrintedVillageReturns');
-  await block.locator('summary').click();
+  await block.locator(':scope > summary').click();
   await block.locator('tbody tr').nth(count-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),count);
   await block.locator('[data-reference-village]').nth(count-1).waitFor();
   assert.equal(await block.locator('[data-reference-village]').count(),count);
   assert.match(await block.textContent(),/非投票日法定界线/);
+  const sourceInfo=block.locator('.by-village-reference .village-source-info');assert.equal(await sourceInfo.evaluate(e=>e.open),false);await sourceInfo.locator(':scope > summary').click();
   assert.equal(await block.getByRole('link',{name:'内政部统计地理资讯平台'}).getAttribute('href'),'https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482');
+  await sourceInfo.locator(':scope > summary').click();
   assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
   await page.locator('#byElectionLevel').selectOption('town');
   await page.locator('#byElectionTown').selectOption(town);
-  await block.locator('summary').click();
+  await block.locator(':scope > summary').click();
   await block.locator('tbody tr').nth(townCount-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),townCount);
   await block.locator('[data-reference-village]').nth(townCount-1).waitFor();
@@ -582,7 +587,7 @@ test('All five audited 2019 Form 8 contests show villages and matching reference
   await page.goto(base+'#/history/legislative/2019?level=district&nature=by-election&byContest='+encodeURIComponent(contest));
   await page.reload();
   const block=page.locator('#byElectionPrintedVillageReturns');
-  await block.locator('summary').click();
+  await block.locator(':scope > summary').click();
   await block.locator('tbody tr').nth(count-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),count);
   const kinmen=contest.includes(':金门县:');
@@ -599,7 +604,7 @@ test('All five audited 2019 Form 8 contests show villages and matching reference
   if(kinmen){
    await page.locator('#byElectionLevel').selectOption('town');
    await page.locator('#byElectionTown').selectOption('烏坵鄉');
-   await block.locator('summary').click();
+   await block.locator(':scope > summary').click();
    await block.locator('[data-reference-village]').last().waitFor();
    assert.equal(await block.locator('[data-reference-village]').count(),2);
    assert.equal(await block.locator('tbody tr').count(),2);
@@ -620,7 +625,7 @@ test('2011 official database village results retain historical labels and town s
   await page.goto(base+'#/history/legislative/2011?level=district&nature=by-election&byContest='+encodeURIComponent(contest));
   await page.reload();
   const block=page.locator('#byElectionPrintedVillageReturns');
-  await block.locator('summary').click();
+  await block.locator(':scope > summary').click();
   await block.locator('tbody tr').nth(count-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),count);
   await block.locator('[data-reference-village]').nth(count-1).waitFor();
@@ -629,7 +634,7 @@ test('2011 official database village results retain historical labels and town s
   assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
   await page.locator('#byElectionLevel').selectOption('town');
   await page.locator('#byElectionTown').selectOption(town);
-  await block.locator('summary').click();
+  await block.locator(':scope > summary').click();
   await block.locator('tbody tr').nth(townCount-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),townCount);
   await block.locator('[data-reference-village]').nth(townCount-1).waitFor();
@@ -651,13 +656,13 @@ test('Four archival Form 8 cases render exact tables and township filters',{time
   await page.goto(base+'#/history/legislative/'+year+'?level=district&nature=by-election&byContest='+encodeURIComponent(id));
   await page.reload();
   const block=page.locator('#byElectionPrintedVillageReturns');
-  await block.locator('summary').click();
+  await block.locator(':scope > summary').click();
   await block.locator('tbody tr').nth(n-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),n);
   assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
   await page.locator('#byElectionLevel').selectOption('town');
   await page.locator('#byElectionTown').selectOption(town);
-  await block.locator('summary').click();
+  await block.locator(':scope > summary').click();
   await block.locator('tbody tr').nth(nt-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),nt);
   if(year===2009||year===2010){
@@ -679,7 +684,7 @@ test('Daan and Zhongli by-election reference shapes honor both historical legal 
   await page.goto(base+'#/history/legislative/'+year+'?level=district&nature=by-election&byContest='+encodeURIComponent(id));
   await page.reload();
   const b=page.locator('#byElectionPrintedVillageReturns');
-  await b.locator('summary').click();
+  await b.locator(':scope > summary').click();
   await b.locator('[data-reference-village]').nth(count-1).waitFor();
   assert.equal(await b.locator('[data-reference-village]').count(),count);
   assert.equal(await b.locator('tbody tr').count(),count);
@@ -704,7 +709,7 @@ test('Partial official village results never claim complete village or map cover
   await page.locator('#byElectionYear').selectOption(year);
   await page.locator('#byElectionContest').selectOption(id);
   const panel=page.locator('#byElectionPrintedVillageReturns');
-  await panel.locator('summary').click();
+  await panel.locator(':scope > summary').click();
   const single=panel.getByRole('region',{name:'村里得票与投票统计'});
   await single.locator('tbody tr').nth(count-1).waitFor();
   assert.equal(await single.locator('tbody tr').count(),count);
@@ -760,7 +765,7 @@ test('Chiayi 2006 official workbook reports 108 villages and preserves the rare 
  const id='by:legislative:2006-03-11:嘉义市:all';
  await page.goto(base+'#/history/legislative/2006?level=district&nature=by-election&byContest='+encodeURIComponent(id));
  const block=page.locator('#byElectionPrintedVillageReturns');
- await block.locator('summary').click();
+ await block.locator(':scope > summary').click();
  await block.locator('tbody tr').nth(107).waitFor();
  assert.equal(await block.locator('tbody tr').count(),108);
  assert.match(await block.textContent(),/[磚砖]磘里/);
@@ -778,7 +783,7 @@ test('Zhongli 2010 district publishes the legal 73-village table, not modern geo
  const id="by:legislative:2010-02-27:桃園县:3";
  await page.goto(base+'#/history/legislative/2010?level=district&nature=by-election&byContest='+encodeURIComponent(id));
  const block=page.locator('#byElectionPrintedVillageReturns');
- await block.locator('summary').click();
+ await block.locator(':scope > summary').click();
  await block.locator('tbody tr').nth(72).waitFor();
  assert.equal(await block.locator('tbody tr').count(),73);
  assert.match(await block.textContent(),/[龍龙]慈里/);
@@ -795,7 +800,7 @@ test('January 2010 shows scope-locked reference geometry for partial Taoyuan and
  for(const [id,count,partial] of [["by:legislative:2010-01-09:桃園县:2",93,true],["by:legislative:2010-01-09:台中县:3",64,false]]){
   await page.goto(base+'#/history/legislative/2010?level=district&nature=by-election&byContest='+encodeURIComponent(id));
   const block=page.locator('#byElectionPrintedVillageReturns');
-  await block.locator('summary').click();
+  await block.locator(':scope > summary').click();
   await block.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').nth(count-1).waitFor();
   assert.equal(await block.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),count);
   if(partial){
@@ -813,7 +818,7 @@ test('January 2010 shows scope-locked reference geometry for partial Taoyuan and
    assert.match(await block.textContent(),/非投票日法定界线/);
    await page.locator('#byElectionLevel').selectOption('town');
    await page.locator('#byElectionTown').selectOption('大里市');
-   await block.locator('summary').click();
+   await block.locator(':scope > summary').click();
    await geom.nth(24).waitFor();
    assert.equal(await geom.count(),25);
    assert.equal(await block.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),25);
@@ -833,7 +838,7 @@ test('Taitung January 2010 shows 110 safe village rows without allocating mixed 
  const id="by:legislative:2010-01-09:台东县:all";
  await page.goto(base+'#/history/legislative/2010?level=district&nature=by-election&byContest='+encodeURIComponent(id));
  const block=page.locator('#byElectionPrintedVillageReturns');
- await block.locator('summary').click();
+ await block.locator(':scope > summary').click();
  await block.locator('tbody tr').nth(109).waitFor();
  assert.equal(await block.locator('tbody tr').count(),110);
  assert.match(await block.textContent(),/公[舘館馆]村/);
@@ -854,7 +859,7 @@ test('Daan 2009 shows 53 direct official village rows without historic polygons'
  const id="by:legislative:2009-03-28:台北市:6";
  await page.goto(base+'#/history/legislative/2009?level=district&nature=by-election&byContest='+encodeURIComponent(id));
  const block=page.locator('#byElectionPrintedVillageReturns');
- await block.locator('summary').click();
+ await block.locator(':scope > summary').click();
  await block.locator('tbody tr').nth(52).waitFor();
  assert.equal(await block.locator('tbody tr').count(),53);
  assert.match(await block.textContent(),/德安里/);
@@ -892,7 +897,7 @@ test('Three by-election village reference maps agree with the printed tables and
   await page.goto(base+'#/history/legislative/'+year+'?level=district&nature=by-election&byContest='+encodeURIComponent(id));
   await page.reload();
   const block=page.locator('#byElectionPrintedVillageReturns');
-  await block.locator('summary').click();
+  await block.locator(':scope > summary').click();
   const shapes=block.locator('path[data-reference-village]');
   await shapes.last().waitFor();
   assert.equal(await shapes.count(),count);assert.equal(await block.locator('tbody tr').count(),count);
@@ -907,7 +912,7 @@ test('Three by-election village reference maps agree with the printed tables and
  await page.route('**/assets/by-election-village-reference/66000.json?*',route=>route.fulfill({status:503,body:''}));
  await page.reload();
  const block=page.locator('#byElectionPrintedVillageReturns');
- await block.locator('summary').click();
+ await block.locator(':scope > summary').click();
  await block.getByText('历史参考图暂不可用',{exact:false}).waitFor();
  assert.equal(await block.locator('path[data-reference-village]').count(),0);
  assert.equal(await block.locator('tbody tr').count(),90);
@@ -923,7 +928,7 @@ test('Official 2009 Miaoli village calls show 130 results, 130 reference shapes,
  await page.goto(base+'#/history/legislative/2009?level=district&nature=by-election&byContest='+encodeURIComponent(id));
  await page.reload();
  const block=page.locator('#byElectionPrintedVillageReturns');
- await block.locator('summary').click();
+ await block.locator(':scope > summary').click();
  await block.locator('tbody tr').nth(129).waitFor();
  assert.equal(await block.locator('tbody tr').count(),130);
  assert.match(await block.textContent(),/竹南里/);
@@ -936,12 +941,12 @@ test('Official 2009 Miaoli village calls show 130 results, 130 reference shapes,
  assert.match(await block.locator('[data-by-village-detail]').textContent(),/选举人数.*有效票/);
  await page.locator('#byElectionLevel').selectOption('town');
  await page.locator('#byElectionTown').selectOption('竹南鎮');
- if(!await block.evaluate(n=>n.open))await block.locator('summary').click();
+ if(!await block.evaluate(n=>n.open))await block.locator(':scope > summary').click();
  await block.locator('tbody tr').nth(22).waitFor();assert.equal(await block.locator('tbody tr').count(),23);
  assert.match(await block.textContent(),/2010 年分里前/);
  await shapes.nth(22).waitFor(); assert.equal(await shapes.count(),23);
  await page.locator('#byElectionTown').selectOption('通霄鎮');
- if(!await block.evaluate(n=>n.open))await block.locator('summary').click();
+ if(!await block.evaluate(n=>n.open))await block.locator(':scope > summary').click();
  await shapes.nth(23).waitFor();assert.equal(await shapes.count(),24);
  assert.equal(await block.locator('tbody tr').count(),24);
  assert.deepEqual(errors,[]);
@@ -954,7 +959,7 @@ test('Official Miaoli 2015 Zhuolan renders only its nine verifiable village shap
  await page.goto(base+'#/history/legislative/2015?level=district&nature=by-election&byContest='+encodeURIComponent(id));
  await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionTown').selectOption('卓蘭鎮');
  const b=page.locator('#byElectionPrintedVillageReturns');
- if(!await b.evaluate(n=>n.open))await b.locator('summary').click();
+ if(!await b.evaluate(n=>n.open))await b.locator(':scope > summary').click();
  const s=b.locator('[data-reference-village]');await s.nth(8).waitFor();assert.equal(await s.count(),9);
  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计'}).locator('tbody tr').count(),9);
  const g=b.getByRole('region',{name:'跨村里合报得票与投票统计'});assert.equal(await g.locator('tbody tr').count(),1);assert.match(await g.textContent(),/259/);
@@ -968,12 +973,12 @@ test('Official Pingtung 2015 shows 148 independent villages and six whole report
  const id='by:legislative:2015-02-07:屏东县:3';
  await page.goto(base+'#/history/legislative/2015?level=district&nature=by-election&byContest='+encodeURIComponent(id));
  const b=page.locator('#byElectionPrintedVillageReturns'),s=b.locator('[data-reference-village]');
- const open=async()=>{await b.waitFor();if(!await b.evaluate(n=>n.open))await b.locator('summary').click();};
+ const open=async()=>{await b.waitFor();if(!await b.evaluate(n=>n.open))await b.locator(':scope > summary').click();};
  await open();await s.nth(147).waitFor();assert.equal(await s.count(),148);
  assert.match(await b.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不作单村里着色/);
  const g=b.getByRole('region',{name:'跨村里合报得票与投票统计'});assert.equal(await g.locator('tbody tr').count(),6);const groups=b.locator('[data-reference-group]');await groups.nth(5).waitFor();assert.equal(await groups.count(),6);
  await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionTown').selectOption('來義鄉');await open();
- await g.locator('tbody tr').first().waitFor();assert.match(await b.textContent(),/来义乡缺完整的独立村里票表/);assert.equal(await s.count(),0);await groups.nth(1).waitFor();assert.equal(await groups.count(),2);
+ await g.locator('tbody tr').first().waitFor();await b.getByText(/来义乡缺完整的独立村里票表/).waitFor();assert.match(await b.textContent(),/来义乡缺完整的独立村里票表/);assert.equal(await s.count(),0);await groups.nth(1).waitFor();assert.equal(await groups.count(),2);
  await page.locator('#byElectionTown').selectOption('新園鄉');await open();
  await s.nth(14).waitFor();assert.equal(await s.count(),15);
  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计'}).locator('tbody tr').count(),15);
@@ -1006,7 +1011,7 @@ test('Official Taoyuan 2010 D2 colors 93 coded historical references without cha
  const id='by:legislative:2010-01-09:桃園县:2';
  await page.goto(base+'#/history/legislative/2010?level=district&nature=by-election&byContest='+encodeURIComponent(id));
  const block=page.locator('#byElectionPrintedVillageReturns');
- await block.locator('summary').click();
+ await block.locator(':scope > summary').click();
  const shapes=block.locator('[data-reference-village]');
  await shapes.nth(92).waitFor();
  assert.equal(await shapes.count(),93);
@@ -1037,7 +1042,7 @@ test('Lanyu by-elections keep four coded villages and separate ballot types', {t
   ['township',2025,'by:township:2025-02-15:台东县:兰嶼鄉',/37 票.*33 票.*212 票.*131 票/]
  ]){
   await page.goto(base+'#/history/'+office+'/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
-  const block=page.locator('#byElectionPrintedVillageReturns'); await block.locator('summary').click();
+  const block=page.locator('#byElectionPrintedVillageReturns'); await block.locator(':scope > summary').click();
   const shape=block.locator('[data-reference-village="10014160004"]');await shape.waitFor();
   assert.equal(await block.locator('[data-reference-village]').count(),4);
   assert.equal(await block.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),4);
@@ -1056,7 +1061,7 @@ test('Dawu reference map preserves five whole villages and the exact combined Da
  const page=await browser.newPage({viewport:{width:1300,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
  const id='by:township:2024-04-13:台东县:大武鄉';
  await page.goto(base+'#/history/township/2024?nature=by-election&byContest='+encodeURIComponent(id));
- const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+ const b=page.locator('#byElectionPrintedVillageReturns');await b.locator(':scope > summary').click();
  const shape=b.locator('[data-reference-village="10014100001"]');await shape.waitFor();
  assert.equal(await b.locator('[data-reference-village]').count(),5);
  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),5);
@@ -1079,7 +1084,7 @@ test('Baisha and three 2024 local by-elections use the exact original village ro
   ['township',2024,'by:township:2024-04-13:云林县:虎尾鎮',29,'10009030019',/130 票.*238 票.*25 票.*3 票/],
  ]){
   await page.goto(base+'#/history/'+office+'/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
-  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator(':scope > summary').click();
   const all=b.locator('[data-reference-village]'),shape=code?b.locator('[data-reference-village="'+code+'"]'):all.first();
   await shape.waitFor();
   assert.equal(await all.count(),count);
@@ -1102,7 +1107,7 @@ test('Yilan and Hsinchu council by-elections match their official residential vi
   ['council',2024,'by:council:2024-06-01:新竹县:7',12,'10004070011',/809 票.*897 票/],
  ]){
   await page.goto(base+'#/history/'+office+'/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
-  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator(':scope > summary').click();
   const all=b.locator('[data-reference-village]'),shape=code?b.locator('[data-reference-village="'+code+'"]'):all.first();
   await shape.waitFor();
   assert.equal(await all.count(),count);
@@ -1126,7 +1131,7 @@ test('Taichung two independent villages and Mailiao Caotun full villages match o
   ['township',2025,'by:township:2025-01-18:南投县:草屯鎮',27,'10008030001',/381 票.*688 票/],
  ]){
   await page.goto(base+'#/history/'+office+'/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
-  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator(':scope > summary').click();
   const all=b.locator('[data-reference-village]'),shape=code?b.locator('[data-reference-village="'+code+'"]'):all.first();
   await shape.waitFor();
   assert.equal(await all.count(),count);
@@ -1156,7 +1161,7 @@ test('Beidou, Xinpi and Fuli maps preserve separate dated village evidence', {ti
   ['township',2025,'by:township:2025-01-11:屏东县:新埤鄉',7,'10013150001',/364 票.*403 票/],
  ]){
   await page.goto(base+'#/history/'+office+'/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
-  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator(':scope > summary').click();
   const all=b.locator('[data-reference-village]'),shape=code?b.locator('[data-reference-village="'+code+'"]'):all.first();
   await shape.waitFor();
   assert.equal(await all.count(),count);
@@ -1171,7 +1176,7 @@ test('Beidou, Xinpi and Fuli maps preserve separate dated village evidence', {ti
  const id='by:township:2023-06-18:花蓮县:富里鄉';
  await page.goto(base+'#/history/township/2023?nature=by-election&byContest='+encodeURIComponent(id));
  const fuli=page.locator('#byElectionPrintedVillageReturns');
- await fuli.locator('summary').click();
+ await fuli.locator(':scope > summary').click();
  const t0=fuli.getByRole('region',{name:'村里得票与投票统计',exact:true});
  await t0.locator('tbody tr').first().waitFor();
  assert.equal(await t0.locator('tbody tr').count(),13);
@@ -1192,7 +1197,7 @@ test('Taichung D5 2019 verified village map and turnout retain dated reference l
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:1300,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base+'#/history/legislative/2019?nature=by-election&byContest='+encodeURIComponent('by:legislative:2019-01-27:台中市:5'));
- const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+ const b=page.locator('#byElectionPrintedVillageReturns');await b.locator(':scope > summary').click();
  const shape=b.locator('[data-reference-village="66000080013"]');await shape.waitFor();
  assert.equal(await b.locator('[data-reference-village]').count(),78);
  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),78);
@@ -1212,7 +1217,7 @@ test('Fuxing 2023 by-election maps ten official village rolls', {timeout:70000},
  const id='by:township:2023-10-21:桃園市:復興區';
  await page.goto(base+'#/history/township/2023?nature=by-election&byContest='+encodeURIComponent(id));
  const p=page.locator('#byElectionPrintedVillageReturns');
- await p.locator('summary').click({timeout:9000});
+ await p.locator(':scope > summary').click({timeout:9000});
  const shape=p.locator('[data-reference-village="68000130001"]');
  await shape.waitFor();
  assert.equal(await p.locator('[data-reference-village]').count(),10);
@@ -1233,7 +1238,7 @@ test('Kaohsiung 2020 by-election shows all 891 village results and colors verifi
  page.on('pageerror',e=>errors.push(e.message));
  const id='by:mayor:2020-08-15:高雄市:all';
  await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent(id));
- const box=page.locator('#byElectionPrintedVillageReturns'); await box.locator('summary').click();
+ const box=page.locator('#byElectionPrintedVillageReturns'); await box.locator(':scope > summary').click();
  const shapes=box.locator('[data-reference-village]'); await shapes.first().waitFor();
  assert.equal(await shapes.count(),891);
  assert.equal(await box.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),891);
@@ -1254,7 +1259,7 @@ test('Chiayi 2006 by-election colors 106 old-boundary villages without borrowing
  page.on('pageerror',e=>errors.push(e.message));
  const id='by:legislative:2006-03-11:嘉义市:all';
  await page.goto(base+'#/history/legislative/2006?nature=by-election&byContest='+encodeURIComponent(id));
- const box=page.locator('#byElectionPrintedVillageReturns');await box.locator('summary').click();
+ const box=page.locator('#byElectionPrintedVillageReturns');await box.locator(':scope > summary').click();
  const shape=box.locator('[data-reference-village="10020020018"]');await shape.waitFor();
  assert.equal(await box.locator('[data-reference-village]').count(),106);
  assert.equal(await box.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),108);
@@ -1271,7 +1276,7 @@ test('Official Hengchun 2020 village map and table link the printed station scop
  const page=await browser.newPage({viewport:{width:390,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
  const id="by:township:2020-08-22:屏东县:恆春鎮";
  await page.goto(base+'#/history/township/2020?nature=by-election&byContest='+encodeURIComponent(id));
- const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+ const b=page.locator('#byElectionPrintedVillageReturns');await b.locator(':scope > summary').click();
  const shape=b.locator('[data-reference-village="10013040001"]');await shape.waitFor();
  assert.equal(await b.locator('[data-reference-village]').count(),17);
  assert.equal(await b.locator('tbody tr').count(),17);
@@ -1287,7 +1292,7 @@ test('Official Kanding 2020 village map uses the assigned village, not the polli
  const page=await browser.newPage({viewport:{width:1200,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
  const id="by:township:2020-07-11:屏东县:崁頂鄉";
  await page.goto(base+'#/history/township/2020?nature=by-election&byContest='+encodeURIComponent(id));
- const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+ const b=page.locator('#byElectionPrintedVillageReturns');await b.locator(':scope > summary').click();
  const shape=b.locator('[data-reference-village="10013180002"]');await shape.waitFor();
  assert.equal(await b.locator('[data-reference-village]').count(),8);
  assert.equal(await b.locator('tbody tr').count(),8);

@@ -5232,6 +5232,20 @@ test('Mobile canvas legend is readable below the map, with no duplicate or chang
  }
 });
 
+test('Export historical multi-ballot maps place the complete legend beside the map without a blank footer',{timeout:90000},async t=>{
+ const page=await pageFor(t,{width:1440,height:900},false);await page.goto(base+'#/history/council/2026');
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'council',year:2026})&&document.querySelector('#legend [data-seat-dot]'));
+ const stats=await page.evaluate(()=>{
+  const previous=state.exportSettings.winnerTable;state.exportSettings.winnerTable=false;let source;try{source=preparedExportSvg()}finally{state.exportSettings.winnerTable=previous}const doc=new DOMParser().parseFromString(source,'image/svg+xml'),root=doc.documentElement,map=doc.querySelector('svg[x][y][viewBox]'),legend=doc.querySelector('[data-export-map-legend]'),rail=doc.querySelector('[data-export-legend-side]');
+  const num=(el,key)=>Number(el?.getAttribute(key)),tr=rail?.getAttribute('transform')?.match(/^translate\(([-+.\deE]+),([-+.\deE]+)\) scale\(([-+.\deE]+)\)$/),r=legend?.querySelector('rect'),lx=Number(tr?.[1])+num(r,'x')*Number(tr?.[3]),ly=Number(tr?.[2])+num(r,'y')*Number(tr?.[3]);
+  return {width:num(root,'width'),height:num(root,'height'),mapX:num(map,'x'),mapY:num(map,'y'),mapW:num(map,'width'),mapH:num(map,'height'),lx,ly,legendRight:lx+num(r,'width')*Number(tr?.[3]),legendBottom:ly+num(r,'height')*Number(tr?.[3]),legendCount:doc.querySelectorAll('[data-export-map-legend]').length,dots:legend?.querySelectorAll('[data-seat-dot]').length,rows:legend?.querySelectorAll('[data-seat-legend-row]').length,panels:map?.querySelectorAll('[data-electorate-labels]').length,scale:!!map?.querySelector('[data-decoration="scale-bar"]'),north:!!map?.querySelector('[data-decoration="north-arrow"]')};
+ });
+ assert.equal(stats.legendCount,1);assert.equal(stats.dots,919);assert.ok(stats.rows>=10&&stats.panels===3&&stats.scale&&stats.north);
+ assert.ok(stats.lx>=stats.mapX+stats.mapW+12&&stats.ly>=stats.mapY&&stats.ly<=stats.mapY+20,'Legend is top-aligned outside map');
+ assert.ok(stats.legendRight<stats.width&&stats.legendBottom<stats.height,'Full legend fits the output');
+ assert.ok(stats.height-Math.max(stats.mapY+stats.mapH,stats.legendBottom)<90,'No oversized blank footer');
+ assert.ok(stats.width/stats.height>1.15,'Combined map uses compact landscape composition');
+});
 test('Mobile historical seat legend stays complete outside the map camera and avoids hint overlap',async t=>{
  for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
   const page=await pageFor(t,viewport,false);
@@ -5745,7 +5759,7 @@ for(const width of [1200,430])test('National assembly 1991 Lienchiang original v
  const context=await browser.newContext({viewport:{width,height:840}});t.after(()=>context.close());
  const p=await context.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/national-assembly/1991/'+encodeURIComponent('连江县')+'?level=village&villageBallot=regional');
- await p.locator('#villageMatsu1991Scope').waitFor({timeout:90000});
+ await p.locator('#villageMatsu1991Scope').waitFor({state:'attached',timeout:90000});
  // Wait for the visible scope heading and actual map together, not a transient text node while geometry is loading.
  await p.waitForFunction(()=>/1991.*马祖.*村里/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===5&&window.HistoryVillages?.getData()?.shards?.some(s=>s.countyCode==='09007'&&s.coverageScope==='matsu1991_contemporary_village_group_returns'));
  assert.match(await p.locator('#scopeTitle').innerText(),/1991.*马祖.*村里/);
@@ -5754,7 +5768,7 @@ for(const width of [1200,430])test('National assembly 1991 Lienchiang original v
  assert.equal(await p.locator('#villageMap [data-combined-members]').count(),5);
  await p.selectOption('#villageTownFilter','09007010');const loc=p.locator('#villageMap path[data-unit="matsu:1991:assembly:0001"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const n of ['354','61','84'])assert.ok(d.includes(n),d);assert.match(d,/1991/);assert.ok(!d.includes('300席仅全国分配'));
  await p.locator('#closeHistoryResult').click();await p.selectOption('#historyScale','county');await p.locator('#earlyHistoryMap').waitFor();await p.locator('#villageWorkspace').waitFor({state:'hidden'});assert.equal(await p.locator('#villageWorkspace').isVisible(),false);
- await p.selectOption('#historyScale','village');await p.locator('#villageMatsu1991Scope').waitFor();await p.waitForFunction(()=>/1991.*马祖.*村里/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===5);assert.match(await p.locator('#scopeTitle').innerText(),/1991.*马祖.*村里/);assert.deepEqual(errs,[]);
+ await p.selectOption('#historyScale','village');await p.locator('#villageMatsu1991Scope').waitFor({state:'attached'});await p.waitForFunction(()=>/1991.*马祖.*村里/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===5);assert.match(await p.locator('#scopeTitle').innerText(),/1991.*马祖.*村里/);assert.deepEqual(errs,[]);
 });
 test('National assembly 1991 Lienchiang four township returns use whole historical township reference without seats',{timeout:90000},async t=>{
  const context=await browser.newContext({viewport:{width:1200,height:850}});t.after(()=>context.close());
@@ -5820,7 +5834,7 @@ test('Matsu 1993 mayor village combined groups are integrated into the 1993/94 e
  const context=await browser.newContext({viewport:{width:1200,height:850}});t.after(()=>context.close());
  const p=await context.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/mayor/1994/'+encodeURIComponent('连江县')+'?level=village&villageBallot=regional');
- await p.locator('#villageMatsu1993MayorScope').waitFor({timeout:90000});
+ await p.locator('#villageMatsu1993MayorScope').waitFor({state:'attached',timeout:90000});
  await p.waitForFunction(()=>window.HistoryVillages?.getData()?.shards?.some(s=>s.countyCode==='09007'&&s.year===1993&&s.coverageScope==='matsu1993_mayor_official_combined_scope'));
  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return [d.units.length,d.matches.size,d.combined.size,g.status,g.exactElectionDayBoundary]}),[7,0,7,'historical_reference',false]);
  await p.waitForFunction(()=>document.querySelectorAll('#villageMap [data-combined-members]').length===7);
@@ -5901,7 +5915,7 @@ test('Taipei 2001 indigenous legislative historical maps preserve whole reportin
   const s=JSON.parse(await readFile(new URL('../assets/village-elections/2001-legislative-'+ballot+'/63000.json',import.meta.url),'utf8'));
   const p=await pageFor(t,{width:ballot==='mountain'?430:1200,height:840},false);
   await p.goto(base+'#/history/legislative/2001/'+encodeURIComponent('台北市')+'?level=village&villageBallot='+ballot);
-  await p.locator('#villageTaipei2001IndigenousScope').waitFor();
+  await p.locator('#villageTaipei2001IndigenousScope').waitFor({state:'attached'});
   await p.waitForFunction(b=>HistoryVillages.getData()?.shards?.[0]?.ballot===b,ballot);
   const observed=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('63000');return {units:d.units.length,single:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
   assert.deepEqual(observed,{units:s.units.length,single:ballot==='mountain'?332:295,combined:4,status:'historical_reference',exact:false});
@@ -5915,8 +5929,8 @@ test('Taipei 2001 indigenous legislative historical maps preserve whole reportin
   assert.deepEqual(members.filter(m=>!actualGroups.includes(m.id)).map(m=>m.id.split(':').at(-1)).sort(),['0381','1160','1176']);
   assert.equal(members.length,7);
   assert.ok(members.every(m=>m.n>=2));
-  assert.match(await p.locator('#villageTaipei2001IndigenousScope').innerText(),/合报不拆票/);
-  assert.match(await p.locator('#villageTaipei2001IndigenousScope').innerText(),/选举人数、实投、无效未印/);
+  assert.match(await p.locator('#villageTaipei2001IndigenousScope').textContent(),/合报不拆票/);
+  assert.match(await p.locator('#villageTaipei2001IndigenousScope').textContent(),/选举人数、实投、无效未印/);
   const u=s.units.find(x=>Object.hasOwn(s.historicalReferenceScope.combinedCodes,x.id)&&x.statistics.valid_votes>0);
   assert.ok(u);await p.selectOption('#villageTownFilter',u.townCode);
   const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');
@@ -5936,11 +5950,11 @@ test('Presidential 2004 village initial count stays separate from national judic
  const s=JSON.parse(await readFile(new URL('../assets/village-elections/2004-president-regional/63000.json',import.meta.url),'utf8'));
  const p=await pageFor(t,{width:1200,height:840},false);
  await p.goto(base+'#/history/president/2004/'+encodeURIComponent('台北市')+'?level=village');
- await p.locator('#villagePresident2004InitialScope').waitFor();
+ await p.locator('#villagePresident2004InitialScope').waitFor({state:'attached'});
  const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('63000');return {units:d.units.length,matches:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
  assert.deepEqual(d,{units:449,matches:442,combined:0,status:'historical_reference',exact:false});
- assert.match(await p.locator('#villagePresident2004InitialScope').innerText(),/6,461,177.*6,435,614/);
- assert.match(await p.locator('#villagePresident2004InitialScope').innerText(),/下级司法重验票数未取得/);
+ assert.match(await p.locator('#villagePresident2004InitialScope').textContent(),/6,461,177.*6,435,614/);
+ assert.match(await p.locator('#villagePresident2004InitialScope').textContent(),/下级司法重验票数未取得/);
  const u=s.units.find(x=>Object.hasOwn(s.historicalReferenceScope.unitCodes,x.id)&&x.statistics.valid_votes>0);
  await p.selectOption('#villageTownFilter',u.townCode);
  const path=p.locator('#villageMap path[data-unit="'+u.id+'"]');await path.waitFor();await path.focus();await p.keyboard.press('Enter');
@@ -5958,7 +5972,7 @@ test('Presidential 2004 Lienchiang original groups never split votes and dispute
  const s=JSON.parse(await readFile(new URL('../assets/village-elections/2004-president-regional/09007.json',import.meta.url),'utf8'));
  const p=await pageFor(t,{width:430,height:840},false);
  await p.goto(base+'#/history/president/2004/'+encodeURIComponent('连江县')+'?level=village');
- await p.locator('#villagePresident2004InitialScope').waitFor();
+ await p.locator('#villagePresident2004InitialScope').waitFor({state:'attached'});
  const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return {units:d.units.length,matches:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
  assert.deepEqual(d,{units:8,matches:1,combined:6,status:'historical_reference',exact:false});
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),7);
@@ -5976,14 +5990,14 @@ test('Historical Penghu Huxi variant, Shili corroborated reference and Magong un
   const s=JSON.parse(await readFile(new URL('../assets/village-elections/'+year+'-legislative-'+ballot+'/10016.json',import.meta.url),'utf8'));
   const p=await pageFor(t,{width:year===2008?430:1200,height:840},false);
   await p.goto(base+'#/history/legislative/'+year+'/'+encodeURIComponent('澎湖县')+'?level=village&villageBallot='+ballot);
-  await p.locator('#villagePenghuHistoricReferenceSupplement').waitFor();
+  await p.locator('#villagePenghuHistoricReferenceSupplement').waitFor({state:'attached'});
   const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('10016');return {units:d.units.length,matches:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
   assert.deepEqual(d,{units:97,matches:94,combined:0,status:'historical_reference',exact:false});
   assert.equal(await p.locator('#villageMap path[data-unit]').count(),94);
   const shili=s.units.find(u=>u.id===s.penghuShiliReferenceSupplement.unitId);assert.ok(shili&&['時裡里','嵵裡里'].includes(shili.nameOfficial));
   assert.equal(await p.evaluate(id=>HistoryVillages.getData().matches.get(id)?.id,shili.id),'10016010031');
   assert.equal(await p.locator('#villageMap path[data-unit="'+shili.id+'"]').count(),1);
-  assert.match(await p.locator('#villagePenghuHistoricReferenceSupplement').innerText(),/非当届法定边界/);
+  assert.match(await p.locator('#villagePenghuHistoricReferenceSupplement').textContent(),/非当届法定边界/);
   const held=s.units.filter(u=>['新復里','復興里','長安里'].includes(u.nameOfficial));
   for(const u of held)assert.equal(await p.locator('#villageMap path[data-unit="'+u.id+'"]').count(),0);
   for(const name of [year===1992?'果葉村':'菓葉村','西文里',shili.nameOfficial]){

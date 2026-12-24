@@ -18,7 +18,7 @@ for(const [ballot,n] of [['plains',10],['mountain',11]])for(const [county,units,
  if(county==='嘉义市'){
   const nodes=p.locator('#villageMap path[data-reporting-level=town]');
   assert.deepEqual(await nodes.evaluateAll(ns=>ns.map(n=>[n.dataset.combinedMembers,n.getBoundingClientRect().width>0,n.getAttribute('d').split('M').length-1])),[['39',true,1],['45',true,1]]);
-  assert.match(await p.locator('#villageWorkspace').innerText(),/颜色仅表示全区结果/);
+  assert.match(await p.locator('.village-source-info').textContent(),/颜色仅表示全区结果/);
  }
  assert.equal(Boolean(state.plan?.exactElectionDayBoundary),false);
  if(!maps){assert.deepEqual(state.types,['unresolved','unresolved']);assert.match(await p.locator('#villageWorkspace').innerText(),/未核实|暂不着色|边界|不着色/);}
