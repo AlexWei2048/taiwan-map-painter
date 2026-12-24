@@ -1,0 +1,67 @@
+{
+  "status": "archive-candidate-only",
+  "pr": 365,
+  "fixedHead": "726b53a6958621e56b193eac86abe3b648a9dd41",
+  "base": "3d56805322d8de22abaa6f0806988370d84aff64",
+  "source": "https://web.cec.gov.tw/api/file/a35c21d9-0dc6-4ee6-abea-0055f49b73d1.pdf",
+  "sourceSha256": "78b2eb88e4c34789111d9e5af6933738ace3723a116c06f6a51a878ec15f9821",
+  "independentReplay": "Actual PDF byte SHA match; ran existing extractor with 28/28 exact station scopes, 103 station-village links, 94 distinct labels, 18 single and 10 multi; existing output byte-for-byte reproduced.",
+  "formal": "main assets/history-by-elections.json and live identical SHA256 a66833aefb0242e9a56f3e4fd3d5a82bdd3ad9a8887d0fb77dbd44617e016819; contest.precinctScopeEvidence already carries all counts, original link and PR365. Candidate votes 2730/3308 and turnout 15693/6098/6038/60 unchanged.",
+  "existingExact": [
+    [
+      "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/evidence.json",
+      "ffc718090b104f8b362c1ebd0a6273f55faf180c"
+    ],
+    [
+      "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/extract-village-scope.py",
+      "17c6b60c6040b54fe3a4ea29fc7e46c71800a410"
+    ],
+    [
+      "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/polling-jurisdiction.json",
+      "6dbb72ea5f69e1a5b1f4444662a22955388ff2e3"
+    ]
+  ],
+  "archiveMissing": [
+    {
+      "path": "reports/research-handoffs/20261207-hualien2019-d8-byelection-bulletin.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b41cb719bd2165e9d45417dabc95f36dfd8d0c9c"
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/EVIDENCE-INTAKE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5d07f2febd4f8290ea24b9c6a3fc46b00f4dffd"
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/build-candidates.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c463971b5f0909a733b8ef36af9e246a1d46c9d8"
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/jurisdiction-intake-candidate.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8a2a215443cc0abad6613a3dff0a2744551a238"
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/polling-jurisdiction-handoff.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9afd96f15a09e088acfd78d23e4c515eb05f4ba2"
+    },
+    {
+      "path": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/verify.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2812d3f92a0a8a94e5f5268ab3ecfdec6ae4818f"
+    }
+  ],
+  "remainingTasks": [
+    "by:council:2019-10-26:花莲县:8#town",
+    "village:by:council:2019-10-26:花莲县:8"
+  ],
+  "remaining": "Actual town/village votes, original statistics and boundary still missing; no inferred vote allocation; task rows remain. Candidate archives six exact missing research files only. No production data/geometry changes. Controlled closure only after formal archive and receipt."
+}

@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
-const by='20261224-wanli-zhongpu-notices-v1',v='20261224-verified-returns-broad-maps-v1',read=p=>fs.readFileSync(p,'utf8');
+const by='20261224-wanli-zhongpu-notices-v1',v='20261224-kaohsiung2006-roster-maps-v1',read=p=>fs.readFileSync(p,'utf8');
 test('New historical map and official announcement data are loaded without stale asset revisions',async()=>{
  for(const f of ['index.html','map-v60.html'])assert.ok(read(f).includes('history-loader.js?v='+v),f);
  const loader=read('history-loader.js'),map=read('history-villages.js');
@@ -7,6 +7,7 @@ test('New historical map and official announcement data are loaded without stale
   const last=[...loader.matchAll(new RegExp("'"+name.replaceAll('.','\\.')+"':'([^']+)'",'g'))].at(-1);assert.equal(last?.[1],name.includes('by-election')?by:v,name);
  }
  for(const c of ['10001', '10004', '10005', '10008', '10010', '10011', '10012', '10013', '10014', '10015', '10019'])assert.ok(map.includes('assets/village-elections/2004-president-regional/'+c+'.json'));
+ for(const office of ['mayor','council'])assert.ok(map.includes('assets/village-elections/2006-'+office+'-regional/64000.json'));
  assert.ok(map.includes(".includes(entry.file)?'?v="+v+"'"));
  let url;const l=require('../history-loader.js').createHistoryLoader({loadStyle:async()=>{},loadScript:async()=>{},getView:()=>({activate(){}}),getByElectionCore:()=>({completeness(){},activeManifest:x=>x,validate:()=>[]}),fetchByElection:async p=>{url=p;return {ok:true,json:async()=>({contests:[]})}}});
  await l.loadByElectionData();assert.equal(url,'assets/history-by-elections.json?v='+by);

@@ -412,7 +412,32 @@ function reconcilePresident2004Lienchiang(s){
  return {checks,issues};
 }
 
+// Verify new map-only associations against the unmodified original source file,
+ // both same-day ballot rows, and the independently replayed exact official roster.
+function checkedKaohsiung2006RosterReference(s){
+ const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex'),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+ const proofSHA='2740f1c1177b3257ab798a09a4c3128ea569275aedac72627971a638276ede4b';
+ const proof=read('reports/research-handoffs/20261224-kaohsiung2006-stable-roster-maps/proof.json',f=>{const b=fs.readFileSync(f);if(hash(b)!==proofSHA)throw Error('Kaohsiung 2006 map supplement proof digest');return JSON.parse(b)});
+ const p=proof.files[s.office],otherOffice=s.office==='mayor'?'council':'mayor',q=proof.files[otherOffice],m=s.kaohsiung2006RosterReference;
+ const valid=(x,record)=>{if(!record||!x||!eq(x.kaohsiung2006RosterReference,{schemaVersion:1,proofSHA256:proofSHA,date:'2011-01-01',exactElectionDayBoundary:false,mapRows:record.mapRows}))return false;
+  const raw={...x};delete raw.kaohsiung2006RosterReference;if(Object.hasOwn(raw,'file')){if(raw.file!==record.path)return false;delete raw.file;}return hash(JSON.stringify(raw)+'\n')===record.sourceSHA256;};
+ if(s.year!==2006||s.electionDate!=='2006-12-09'||s.countyCode!=='64000'||s.office!=='mayor'&&s.office!=='council'||s.ballot!=='regional'||s.nature!=='regular'||!valid(s,p))return false;
+ const other=read(q.path,f=>JSON.parse(fs.readFileSync(f)));if(!valid(other,q))return false;
+ const geo=read(proof.geometryPath,f=>{const b=fs.readFileSync(f);if(hash(b)!==proof.geometrySha256)throw Error('Kaohsiung 2006 geometry digest');return JSON.parse(b)});
+ const features=new Map(geo.map(x=>[x.id,x])),own=new Map(s.units.map(x=>[x.id,x])),opposite=new Map(other.units.map(x=>[x.id,x])),used=new Set(),ids=new Set();
+ if(proof.exactElectionDayBoundary!==false||proof.sourcePins.length!==13||proof.pairs.length!==89||Object.keys(p.mapRows).length!==89||Object.keys(q.mapRows).length!==89||Object.keys(s.historicalReferenceScope.unitCodes).length!==200)return false;
+ for(const a of proof.pairs){const uid=s.office==='mayor'?a.mayorId:a.councilId,oid=s.office==='mayor'?a.councilId:a.mayorId,u=own.get(uid),v=opposite.get(oid),g=features.get(a.code),r=proof.usedTownRosters[a.townCode],printed=s.office==='mayor'?a.nameOfficial:a.councilPrintedName,op=s.office==='mayor'?a.councilPrintedName:a.nameOfficial;
+  if(!u||!v||!g||!r||ids.has(uid)||used.has(a.code)||r.snapshotHashes.length!==13||new Set(r.snapshotHashes.map(x=>x[1])).size!==1||r.rows[a.code]?.name!==a.nameOfficial||
+   u.unitType!=='village'||v.unitType!=='village'||u.sourceCode!==null||v.sourceCode!==null||u.townCode!==a.townCode||v.townCode!==a.townCode||u.nameOfficial!==printed||v.nameOfficial!==op||u.townOfficial!==v.townOfficial||u.countyCode!==s.countyCode||v.countyCode!==s.countyCode||
+   a.councilPrintedName.replace(/ +$/,'')!==a.nameOfficial||g.nameOfficial!==a.nameOfficial||g.townId!==a.townCode||g.townOfficial!==u.townOfficial||!g.d||s.historicalReferenceScope.unitCodes[uid]||other.historicalReferenceScope.unitCodes[oid]||Object.values(s.historicalReferenceScope.unitCodes).includes(a.code)||Object.values(other.historicalReferenceScope.unitCodes).includes(a.code)||
+   !eq(m.mapRows[uid],[a.code,a.townCode,u.townOfficial,printed,a.nameOfficial,oid])||!eq(q.mapRows[oid],[a.code,a.townCode,v.townOfficial,op,a.nameOfficial,uid]))return false;
+  const mayor=s.office==='mayor'?u:v,council=s.office==='council'?u:v;if(mayor.archiveReportingKey[2]!==a.originalReportingCode||council.originalReportingCode!==a.originalReportingCode)return false;
+  ids.add(uid);used.add(a.code);
+ }
+ return ids.size===89&&used.size===89;
+}
 function reconcile(s){
+ if(s?.kaohsiung2006RosterReference&&!checkedKaohsiung2006RosterReference(s))return {checks:0,issues:[{scope:s.county,field:'kaohsiung2006_roster_reference',state:'conflict'}]};
  if(s?.year===2004&&s.office==='president'&&s.countyCode==='09007'&&s.coverageScope==='matsu2004_2012_verified_whole_group_reference')return reconcilePresident2004Lienchiang(s);
  if(s?.coverageScope==='president2004_initial_three_source_towns')return reconcilePresident2004Initial(s);
  if(s?.coverageScope==='taipei2001_indigenous_official_scope')return reconcileTaipei2001Ind(s);
