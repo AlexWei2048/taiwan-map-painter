@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+"""Recheck exact text scope against the 2024 official CEC alternative. Original PDF read-only."""
+import json,hashlib,pathlib,subprocess,importlib.util,sys
+here=pathlib.Path(__file__).resolve().parent
+root=here.parents[3]
+old=root/'sources/history-expansion/research/2020-2024-legislative-legal-crosswalk'
+s=importlib.util.spec_from_file_location('v',old/'verify.py');v=importlib.util.module_from_spec(s);s.loader.exec_module(v)
+p=json.loads((old/'evidence.json').read_text()); q=json.loads((here/'review.json').read_text());d=pathlib.Path(sys.argv[1])
+for y,name in [('2020','2020.pdf'),('2024','2024-cec.pdf')]:
+ b=(d/name).read_bytes();expected=q['verifiedSources'][y]['sha256']if y=='2020'else q['verifiedSources'][y]['officialAlternative']['sha256']
+ assert hashlib.sha256(b).hexdigest()==expected
+ rows=v.parse(subprocess.check_output(['pdftotext','-layout',str(d/name),'-'],text=True));assert len(rows)==73
+ formal=json.loads((root/f'assets/history-legislative-{y}.json').read_text())['contests'];ids={r['contest_id']:r for r in formal if r['electorate']=='regional'};assert len(ids)==73
+ for r in p['regional']:
+  assert rows[(r['county_original'],r['district'])]['scope']==r['sources'][y]['scope']
+  assert ids[r['canonicalContestIds'][y]]['seats']==1
+for y,name in [('minutes','minutes.pdf'),('city','city.pdf')]:
+ assert hashlib.sha256((d/name).read_bytes()).hexdigest()==q['verifiedSources'][y]['sha256']
+print('146 exact text scopes and 146 formal contest IDs and seats, independent government sources; no geometry, vote, or closure inferred')
