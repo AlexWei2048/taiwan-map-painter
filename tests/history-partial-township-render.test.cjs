@@ -1,34 +1,41 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const snapshot=require('../assets/history-local-1994.json');
-function render(county=''){
+function render(county='',townFocus='',dialog=false){
  const elements=new Map();
- function element(){return {children:[],textContent:'',append(...children){this.children.push(...children)},after(child){elements.set(child.id,child)},replaceChildren(){this.children=[]},createTHead(){const e=element();this.append(e);return e},createTBody(){const e=element();this.append(e);return e},insertRow(){const e=element();this.append(e);return e},insertCell(){const e=element();this.append(e);return e}}}
- elements.set('historyBoundaryNote',element());
+ function element(tag=''){return {tag,children:[],textContent:'',open:false,hidden:false,append(...children){this.children.push(...children)},after(child){elements.set(child.id,child)},replaceChildren(){this.children=[];this.textContent=''},createTHead(){const e=element('thead');this.append(e);return e},createTBody(){const e=element('tbody');this.append(e);return e},insertRow(){const e=element('tr');this.append(e);return e},insertCell(){const e=element('td');this.append(e);return e}}}
+ elements.set('historySummary',element('div'));elements.set('historyDialogMessage',element('p'));
  const code=fs.readFileSync(require.resolve('../history-2022.js'),'utf8');
- const start=code.indexOf(' function renderPartialTownshipReturns(){'),end=code.indexOf(' // Reuse option DOM nodes',start);
- const ctx={snapshotData:snapshot,county,norm:x=>x,normCandidate:x=>x,partialTownship:()=>true,el:id=>elements.get(id),document:{createElement:element}};
- vm.runInNewContext(code.slice(start,end)+'\nrenderPartialTownshipReturns();',ctx);
+ const start=code.indexOf(' function partialTownshipScope('),end=code.indexOf(' // Reuse option DOM nodes',start);
+ assert.ok(start>=0&&end>start,'extract the actual runtime helpers');
+ const ctx={snapshotData:snapshot,county,townFocus,dialog,norm:x=>x,normCandidate:x=>x,partialTownship:()=>true,el:id=>elements.get(id),document:{createElement:element}};
+ vm.runInNewContext(code.slice(start,end)+'\nrenderPartialTownshipReturns(county,townFocus,dialog);',ctx);
+ const node=elements.get(dialog?'historyPartialTownshipDialog':'historyPartialTownshipReturns');
  const text=e=>typeof e==='string'?e:[e.textContent,...e.children.map(text)].join('\n');
- return text(elements.get('historyPartialTownshipReturns'));
+ const walk=(e,tag)=>typeof e==='string'?[]:[...(e.tag===tag?[e]:[]),...e.children.flatMap(c=>walk(c,tag))];
+ return {text:text(node),open:node.open,hidden:node.hidden,rows:walk(node,'tr').map(r=>walk(r,'td').map(c=>c.textContent)).filter(r=>r.length),links:walk(node,'a').map(a=>a.href)};
 }
 test('1994 supplement renders every archive variant and labels unverified leads honestly',()=>{
- const text=render();
+ const {text}=render();
  assert.match(text,/待核名单线索，尚未确认为当届当选人/);
  assert.match(text,/黃國光/);
  for(const value of ['麥寮鄉','太麻里鄉','金峰鄉','21,012','6,679','1,383'])assert.ok(text.includes(value),value);
 });
 test('county filtering keeps turnout profiles and winner votes in their own county',()=>{
- const text=render('臺東縣');assert.match(text,/蘇忠春 · 1,383票/);assert.match(text,/太麻里鄉/);assert.doesNotMatch(text,/麥寮鄉|黃國光/);
+ const {text,rows}=render('臺東縣');assert.ok(rows.some(r=>r.includes('蘇忠春')&&r.includes('1,383')),'retain the actual winner vote in the same candidate row');assert.match(text,/太麻里鄉/);assert.doesNotMatch(text,/麥寮鄉|黃國光/);
 });
 
 test('supplement-only Taichung county shows the new candidates without another county archive',()=>{
- const text=render('臺中縣');
+ const {text}=render('臺中縣');
  for(const name of ['余振瑩','洪皇琳','謝扶憲'])assert.ok(text.includes(name),name);
  assert.doesNotMatch(text,/麥寮鄉|太麻里鄉|黃國光/);
 });
 test('1994 Qigu official township profile displays four stats while winner-only record remains separate',()=>{
- const text=render('臺南縣');
+ const {text,rows,links,open,hidden}=render('臺南縣');
+ assert.equal(open,true);assert.equal(hidden,false);
+ assert.deepEqual(rows.find(r=>r[0]==='七股鄉'&&r.includes('當選'))||rows.find(r=>r[0]==='七股鄉'&&r.includes('当选')),['七股鄉','—','陳啟明','男','否','—','—','当选']);
+ assert.deepEqual(rows.find(r=>r[0]==='七股鄉'&&r.includes('19,927')),['七股鄉','19,927','16,494','16,271','223','82.77%','3','3','0','陳啟明']);
+ assert.ok(links.some(l=>l.includes('w3fs.tainan.gov.tw')&&l.endsWith('#page=57')));
  for(const v of ['七股鄉','陳啟明','19,927','16,494','16,271','223'])assert.ok(text.includes(v),v);
  const source=require('../sources/history-1994-township.json'),queue=require('../reports/1994-township-backfill-queue.json');
  assert.deepEqual(source.partial_counties,snapshot.partialTownshipReturns);
@@ -45,4 +52,22 @@ test('1994 Qigu official township profile displays four stats while winner-only 
  assert.equal(t.status,'missing_complete_candidate_returns');
  assert.ok(t.known.includes('complete_turnout_profile'));
  assert.equal(queue.missing_complete_candidate_returns,214);
+});
+
+test('encoded national scope and dialog render only selected Qigu evidence',()=>{
+ const a=render('臺南縣','七股鄉'),b=render('',JSON.stringify(['臺南縣','七股鄉']),true);
+ assert.deepEqual(a.rows,b.rows);assert.equal(b.open,true);
+ assert.equal(a.rows.length,2);assert.ok(a.rows.every(r=>r[0]==='七股鄉'));
+ assert.doesNotMatch(a.text,/仁德鄉|全縣合計/);
+});
+test('mixed Hualien archive retains both candidate and profile evidence',()=>{
+ const {rows}=render('花蓮縣');
+ assert.ok(rows.some(r=>r[0]==='光復鄉'&&r.includes('陳文光')));
+ assert.ok(rows.some(r=>r[0]==='花蓮市'&&r.includes('68,793')));
+});
+test('nationwide supplemental panel is accessible and initially collapsed, with all county records intact',()=>{
+ const {open,hidden,rows}=render();
+ assert.equal(open,false);assert.equal(hidden,false);
+ assert.ok(rows.length>200);
+ assert.ok(rows.some(r=>r[0]==='七股鄉'&&r.includes('19,927')));
 });
