@@ -2,7 +2,7 @@
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),loader=require('../history-loader.js');
 test('2009 Miaoli, Penghu and Changhua reference updates use new shard revisions without invalidating unrelated historical sources',async()=>{
  const read=p=>fs.readFileSync(p,'utf8'),src=read('history-villages.js');
- for(const name of ['index.html','map-v60.html'])a.ok(read(name).includes('history-loader.js?v=20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1'));
+ for(const name of ['index.html','map-v60.html'])a.ok(read(name).includes('history-loader.js?v=20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1-chiayi2006-hold-v1'));
  for(const [p,key] of [['20261224-miaoli2009-zhunan-reference','20261224-miaoli2009-toufen-v1'],['20261224-miaoli2009-toufen-reference','20261224-miaoli2009-toufen-v1'],['20261224-penghu2009-magong-huxi-reference','20261224-penghu2009-magong-huxi-v1'],['20261224-changhua2009-yuanlin-reference','20261224-changhua2009-yuanlin-v1'],['20261224-taoyuan2009-rural-reference','20261224-taoyuan2009-rural-v1'],['20261224-taoyuan2009-longtan-reference','20261224-taoyuan2009-longtan-v1']]){
  const proof=JSON.parse(read('reports/research-handoffs/'+p+'/proof.json'));
  for(const f of Object.values(proof.files))a.ok(src.includes(f.path),f.path);
