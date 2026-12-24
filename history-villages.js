@@ -518,15 +518,32 @@ function combinedPanel(p,target,first=false){
  return panel;
 }
 function combinedExport(panels,extraNotes=[]){
- const gap=20,primary=1080,secondary=700;
- const tiles=panels.map((p,i)=>{
-  if(!p.builder){const width=i?secondary:primary,out=svg('svg',{viewBox:'0 0 '+width+' 180',width,height:180});out.append(svg('rect',{width,height:180,fill:'#fff'}),svg('text',{x:24,y:38,'font-size':18,'font-weight':650,fill:'#294a3a'},p.label),svg('text',{x:24,y:82,'font-size':12,fill:'#64776b'},p.readError?'资料读取失败，请重试':'当前范围暂无可绘制资料'));return {out,width,height:180}}
-  const tile=p.builder(extraNotes,{width:i?secondary:primary}),ids=new Map([...tile.out.querySelectorAll('[id]')].map(n=>[n.id,'ballot-'+i+'-'+n.id]));
+ const gap=20,secondary=700;
+ function makeTile(p,width){
+  if(p.builder)return p.builder(extraNotes,{width});
+  const out=svg('svg',{viewBox:'0 0 '+width+' 180',width,height:180});out.append(svg('rect',{width,height:180,fill:'#fff'}),svg('text',{x:24,y:38,'font-size':18,'font-weight':650,fill:'#294a3a'},p.label),svg('text',{x:24,y:82,'font-size':12,fill:'#64776b'},p.readError?'资料读取失败，请重试':'当前范围暂无可绘制资料'));return {out,width,height:180};
+ }
+ const others=panels.slice(1).map(p=>makeTile(p,secondary)),otherHeight=others.reduce((sum,t)=>sum+t.height,0)+Math.max(0,others.length-1)*gap;
+ // Build the primary map at its final width, keeping its geographic aspect
+ // ratio and stable fonts. With two stacked secondary panels, match the
+ // complete right column instead of leaving a large empty area below it.
+ let primary=1080,main=makeTile(panels[0],primary);
+ if(others.length>=2&&panels[0].builder&&otherHeight>main.height){
+  for(let attempt=0;attempt<4;attempt++){
+   const map=main.out.querySelector('[data-export-village-map]'),aspect=Number(map?.getAttribute('height'))/Number(map?.getAttribute('width'));
+   if(!(aspect>0))break;
+   const delta=otherHeight-main.height;if(Math.abs(delta)<=3)break;
+   const next=Math.max(700,Math.min(2600,Math.round(primary+delta/aspect)));
+   if(next===primary)break;primary=next;main=makeTile(panels[0],primary);
+  }
+ }
+ const tiles=[main,...others];
+ tiles.forEach((tile,i)=>{
+  const ids=new Map([...tile.out.querySelectorAll('[id]')].map(n=>[n.id,'ballot-'+i+'-'+n.id]));
   for(const n of tile.out.querySelectorAll('*')){if(ids.has(n.id))n.id=ids.get(n.id);for(const a of [...n.attributes]){const value=a.value.replace(/url\(#([^)]*)\)/g,(m,id)=>ids.has(id)?'url(#'+ids.get(id)+')':m);if(value!==a.value)n.setAttribute(a.name,value);else if(a.value.startsWith('#')&&ids.has(a.value.slice(1)))n.setAttribute(a.name,'#'+ids.get(a.value.slice(1)))}}
-  return tile;
  });
- const mainHeight=tiles[0].height*primary/tiles[0].width,otherHeight=tiles.slice(1).reduce((sum,t)=>sum+t.height*secondary/t.width+gap,0),width=primary+secondary+gap*3,height=Math.max(mainHeight,otherHeight)+78,out=svg('svg',{xmlns:ns,viewBox:'0 0 '+width+' '+height,width,height,'font-family':'Microsoft YaHei,sans-serif'});out.append(svg('rect',{width,height,fill:'#fff'}),svg('text',{x:gap,y:35,'font-size':24,'font-weight':700,fill:'#233d39'},context.year+'年 '+officeLabel(loaded.d)+' · '+(context.county||'所有县市')+' · 村里（分票种）'));
- let y=58;tiles.forEach((tile,i)=>{const w=i?secondary:primary,h=tile.height*w/tile.width;tile.out.setAttribute('x',i?primary+gap*2:gap);tile.out.setAttribute('y',i?y:58);tile.out.setAttribute('width',w);tile.out.setAttribute('height',h);out.append(tile.out);if(i)y+=h+gap});return {out,width,height};
+ const width=primary+secondary+gap*3,height=Math.max(main.height,otherHeight)+78,out=svg('svg',{xmlns:ns,viewBox:'0 0 '+width+' '+height,width,height,'font-family':'Microsoft YaHei,sans-serif'});out.append(svg('rect',{width,height,fill:'#fff'}),svg('text',{x:gap,y:35,'font-size':24,'font-weight':700,fill:'#233d39'},context.year+'年 '+officeLabel(loaded.d)+' · '+(context.county||'所有县市')+' · 村里（分票种）'));
+ let y=58;tiles.forEach((tile,i)=>{tile.out.setAttribute('data-export-ballot-tile',i);tile.out.setAttribute('x',i?primary+gap*2:gap);tile.out.setAttribute('y',i?y:58);tile.out.setAttribute('width',tile.width);tile.out.setAttribute('height',tile.height);out.append(tile.out);if(i)y+=tile.height+gap});return {out,width,height};
 }
 function drawAllBallots(display,audit,scopeNotes){
  const back=backActions();if(back)host.append(back);
@@ -617,8 +634,8 @@ function mapLabelItems(rows){const tier=labelTier(),groups=new Map();for(const r
 function drawVillageFurniture(group,b,px,layout=null){
  const w=b[2]*px,h=b[3]*px;
  if(!px||w<116||h<104){group.replaceChildren();return}
- const step=px*10000/6371.0088*(layout?Math.cosh((layout.projectionY-b[1]-b[3]/2)/10000):1),target=Math.min(layout?100:88,w*.24);
- const km=layout?Number((target/step).toPrecision(4)):[.001,.002,.005,.01,.02,.05,.1,.2,.5,1,2,5,10,20,50,100].reduce((a,k)=>Math.abs(k*step-target)<Math.abs(a*step-target)?k:a);
+ const step=px*10000/6371.0088*(layout?Math.cosh((layout.projectionY-b[1]-b[3]/2)/10000):1),target=Math.min(layout?120:88,w*.24);
+ const km=layout?root.ElectionCore.niceScaleDistance(step,target,Math.min(target*1.45,w*.38)):[.001,.002,.005,.01,.02,.05,.1,.2,.5,1,2,5,10,20,50,100].reduce((a,k)=>Math.abs(k*step-target)<Math.abs(a*step-target)?k:a);
  const length=km*step,ink='#365d49';
  group.setAttribute('transform','translate('+b[0]+' '+b[1]+') scale('+(1/px)+')');
  const north=svg('g',{'data-decoration':'north-arrow',transform:'translate('+(w-14)+' 15)'});
@@ -675,7 +692,7 @@ function updateMapLabels(layer,g,items,b,islands,index,interaction,layout=null){
  const focusedKey=index.contains(document.activeElement)?document.activeElement.dataset.villageIndexKey:null;
  index.replaceChildren();index.hidden=true;g.dataset.villageIndex='';
  if($('showLabels')?.checked===false){g.dataset.labelTier=tier;interaction.refresh();return}
- occupied.push([width-26,0,width,41],[0,height-31,Math.min(width*.27+20,125),height]);
+ occupied.push([width-26,0,width,41],[0,height-31,layout?Math.min(width,Number(g.querySelector('[data-decoration="scale-bar"]')?.dataset.length||100)+25):Math.min(width*.27+20,125),height]);
  // Small administrative areas receive space first. Offsets stay short and capped;
  // dense village names are suppressed until zoom provides room, never given a forest of leaders.
  const captions=[];

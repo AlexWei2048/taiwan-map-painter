@@ -26,7 +26,7 @@ function normalizeMapAnnotations(graph,{scale}){
  for(const bar of graph.querySelectorAll('[data-decoration="scale-bar"]')){
   const z=effective(bar),rect=bar.querySelectorAll(':scope > rect')[1],oldLength=Number(bar.dataset.length),oldKm=Number(bar.dataset.distanceKm);
   if(!rect||!(z>0&&oldLength>0&&oldKm>0))continue;
-  const px=Number(bar.dataset.pixelsPerKm)||oldLength/oldKm,km=Number((100/z/px).toPrecision(4)),length=km*px,x=Number(rect.getAttribute('x')||0),y=Number(rect.getAttribute('y')||0),u=1/z,ink='#365d49';
+  const px=Number(bar.dataset.pixelsPerKm)||oldLength/oldKm,km=root.ElectionCore.niceScaleDistance(px,120/z,174/z),length=km*px,x=Number(rect.getAttribute('x')||0),y=Number(rect.getAttribute('y')||0),u=1/z,ink='#365d49';
   bar.dataset.distanceKm=km;bar.dataset.length=length;bar.dataset.pixelsPerKm=px;
   bar.replaceChildren(make('rect',{x:x-5*u,y:y-20*u,width:length+10*u,height:29*u,fill:'#ffffffed',rx:3*u}),make('rect',{x,y,width:length,height:5*u,fill:'#fff',stroke:ink,'stroke-width':.7*u}),make('rect',{x,y,width:length/2,height:5*u,fill:ink}),make('text',{x,y:y-5*u,'font-size':13*u,fill:ink},km<1?Number((km*1000).toPrecision(4))+' 米':km+' 公里'));
  }
