@@ -129,3 +129,13 @@ test('Chiayi profiles retain 18 scopes, two exact sole-candidate vote markers an
  assert.ok(county.links.some(l=>l.includes('00000119.pdf')));
  const focus=render('',JSON.stringify(['嘉義縣','竹崎鄉']),true);assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='竹崎鄉'));
 });
+
+test('Taoyuan 11 added profiles leave two existing exact scopes intact and display two sole-candidate vote markers',()=>{
+ const county=render('桃園縣');const rows=county.rows.filter(r=>r.length===10&&r[0]!=='全縣合計');assert.equal(rows.length,13);assert.equal(new Set(rows.map(r=>r[0])).size,13);
+ assert.deepEqual(rows.find(r=>r[0]==='大園鄉'),['大園鄉','86,986','59,880','52,168','7,712','68.84%','1','1','0','劉春生']);
+ assert.ok(county.rows.some(r=>r[0]==='大園鄉'&&r.includes('劉春生')&&r[6]==='52,168推'));
+ assert.ok(county.rows.some(r=>r[0]==='平鎮市'&&r.includes('莊玉光')&&r[6]==='58,536推'));
+ assert.ok(county.rows.some(r=>r[0]==='中壢市'&&r.includes('方力脩')&&r[6]==='49,096'));
+ assert.ok(county.links.some(l=>l.includes('00000138.pdf')));
+ const focus=render('',JSON.stringify(['桃園縣','平鎮市']),true);assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='平鎮市'));
+});

@@ -5814,12 +5814,17 @@
           "evidence_type": "ministry_justice_official_term_record_plus_later_roster",
           "confidence": "corroborated_legal_and_historical",
           "gender": "男",
-          "votes": null,
+          "votes": 52168,
           "party_recommendation": null,
           "ballot_number": null,
           "gender_source_url": "https://votetw.com/data/candidate/%E5%8A%89%E6%98%A5%E7%94%9F",
           "gender_source_locator": "1998年大園鄉長當選者，2002年桃園縣議員資料明載男；既有任期證據確認同名同鄉首長。",
-          "gender_method": "cross_election_identity"
+          "gender_method": "cross_election_identity",
+          "votes_method": "derivedSingleCandidate",
+          "votes_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00242061&vol=84080000&cd=sd0999&page=00000138.pdf",
+          "votes_source_sha256": "d524531766c173847130d303e8713e92e3fd6ee8887f8c24659e377a451f8663",
+          "votes_evidence_report": "sources/history-expansion/research/1994-taoyuan-township-yearbook/evidence.json",
+          "votes_source_locator": "民83年桃園縣統計要覽（84.8）表3-12，印刷138頁，資料來源：本縣選委會。當屆候選1人且當選人姓名完全一致；個人得票等於原表有效票，非逐人原印。"
         },
         {
           "town": "八德鄉",
@@ -6833,7 +6838,15 @@
           "gender_source_url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/103%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82/%E6%A1%83%E5%9C%92%E5%B8%82%E7%AC%AC8%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
           "gender_source_locator": "2014年桃園第8區公報11號，性別男、曾任平鎮第1及2屆市長；PDF文字可讀，截圖請求超時。",
           "gender_method": "documented_office_biography_crosscheck",
-          "gender_corroboration_url": "https://www.pingzhen.tycg.gov.tw/cp.aspx?n=7196"
+          "gender_corroboration_url": "https://www.pingzhen.tycg.gov.tw/cp.aspx?n=7196",
+          "votes": 58536,
+          "votes_method": "derivedSingleCandidate",
+          "votes_source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00242061&vol=84080000&cd=sd0999&page=00000138.pdf",
+          "votes_source_sha256": "d524531766c173847130d303e8713e92e3fd6ee8887f8c24659e377a451f8663",
+          "votes_evidence_report": "sources/history-expansion/research/1994-taoyuan-township-yearbook/evidence.json",
+          "votes_source_locator": "民83年桃園縣統計要覽（84.8）表3-12，印刷138頁，資料來源：本縣選委會。當屆候選1人且當選人姓名完全一致；個人得票等於原表有效票，非逐人原印。",
+          "ballot_number": null,
+          "party_recommendation": null
         }
       ]
     },
@@ -15337,6 +15350,145 @@
       ],
       "validation_note": "18鄉鎮四項原表逐行閉合，實投、有效、無效縣合計相符；選民鄉合計385233與縣印385231差2，後版亦同印；已領未投鄉合計36與縣印36相符，保留原印、不改既有縣總。義竹翁陳蘭英與既有陳翁蘭英異文保留；竹崎、番路唯一候選姓名完全一致，精確派生票，非逐人原印。竹崎男1女0為當屆完整候選集合唯一確定；其餘逐人票、號次、推薦及未證字段保留待核。",
       "evidence_report": "sources/history-expansion/research/1994-chiayi-township-yearbook/evidence.json"
+    },
+    {
+      "county": "桃園縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00242061&vol=84080000&cd=sd0999&page=00000138.pdf",
+      "source_locator": "民83年桃園縣統計要覽（84.8）表3-12，印刷138頁，資料來源：本縣選委會。",
+      "source_sha256": "d524531766c173847130d303e8713e92e3fd6ee8887f8c24659e377a451f8663",
+      "profile_totals": [
+        776274,
+        568369,
+        536711,
+        31658
+      ],
+      "profiles": [
+        {
+          "town": "桃園市",
+          "registered_voters": 152205,
+          "ballots_cast": 107352,
+          "valid_votes": 103789,
+          "invalid_votes": 3563,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "李信宏"
+        },
+        {
+          "town": "中壢市",
+          "registered_voters": 180354,
+          "ballots_cast": 129025,
+          "valid_votes": 123556,
+          "invalid_votes": 5469,
+          "candidate_count": 4,
+          "male_candidates": 4,
+          "female_candidates": 0,
+          "winner_name": "方力脩"
+        },
+        {
+          "town": "平鎮市",
+          "registered_voters": 94619,
+          "ballots_cast": 66863,
+          "valid_votes": 58536,
+          "invalid_votes": 8327,
+          "candidate_count": 1,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "winner_name": "莊玉光"
+        },
+        {
+          "town": "大溪鎮",
+          "registered_voters": 50779,
+          "ballots_cast": 36317,
+          "valid_votes": 35241,
+          "invalid_votes": 1076,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "林熺達"
+        },
+        {
+          "town": "楊梅鎮",
+          "registered_voters": 64116,
+          "ballots_cast": 45610,
+          "valid_votes": 43069,
+          "invalid_votes": 2541,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "宋明雄"
+        },
+        {
+          "town": "大園鄉",
+          "registered_voters": 86986,
+          "ballots_cast": 59880,
+          "valid_votes": 52168,
+          "invalid_votes": 7712,
+          "candidate_count": 1,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "winner_name": "劉春生"
+        },
+        {
+          "town": "八德鄉",
+          "registered_voters": 37802,
+          "ballots_cast": 30708,
+          "valid_votes": 29775,
+          "invalid_votes": 933,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "李金水"
+        },
+        {
+          "town": "龍潭鄉",
+          "registered_voters": 39965,
+          "ballots_cast": 33427,
+          "valid_votes": 32688,
+          "invalid_votes": 739,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "林忠正"
+        },
+        {
+          "town": "新屋鄉",
+          "registered_voters": 31586,
+          "ballots_cast": 27886,
+          "valid_votes": 27335,
+          "invalid_votes": 551,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "陳江順"
+        },
+        {
+          "town": "觀音鄉",
+          "registered_voters": 30578,
+          "ballots_cast": 25851,
+          "valid_votes": 25258,
+          "invalid_votes": 593,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "郭榮宗"
+        },
+        {
+          "town": "復興鄉",
+          "registered_voters": 7284,
+          "ballots_cast": 5450,
+          "valid_votes": 5296,
+          "invalid_votes": 154,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "游金紱"
+        }
+      ],
+      "validation_note": "13鄉四項均原印逐行與縣總閉合。蘆竹、龜山既有4項悉吻合不重複；僅新增11鄉44項。龜山候選2男1女原印—，與既有原始《龜山區志》男1女1異文，原印破折號留在證據、不覆蓋。平鎮及大園各1人、當選姓名一致，以原印有效票精確派生個人得票、非逐人原印；中壢既有49096票保留；其餘未知逐人得票與號次推薦原樣待核。",
+      "evidence_report": "sources/history-expansion/research/1994-taoyuan-township-yearbook/evidence.json"
     }
   ],
   "reviewed_backfill_notes": [
