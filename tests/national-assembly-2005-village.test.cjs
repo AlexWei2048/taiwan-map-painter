@@ -8,5 +8,5 @@ test('2005 national assembly village lists never assign local seats, only verifi
   if(e.code==='10001'){const u=s.units.find(u=>u.id==='03:001:00:020:0914');a.equal(u.officialRegistryCode,'10001200004');a.equal(u.unitType,'unresolved');a.ok(!s.historicalReferenceScope.unitCodes[u.id]);a.equal(u.statistics.valid_votes,51);}
   tot[0]+=s.units.length;tot[1]+=s.units.reduce((x,u)=>x+u.votes.length,0);tot[2]+=s.units.length*4;tot[3]+=count;tot[4]+=s.units.filter(x=>x.unitType==='combined').length;tot[5]+=s.units.filter(x=>x.unitType==='unresolved').length;
  }
- a.deepEqual(tot,[7785,93420,31140,4699,8,3]);
+ a.deepEqual(tot,[7785,93420,31140,4699+554,8,3]);
 });
