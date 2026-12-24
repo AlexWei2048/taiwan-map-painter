@@ -1,5 +1,7 @@
 // node scripts/check-named-mayor-returns.cjs [directory-for-pinned-NCCU-pages] [--apply]
-// --apply only accepts the original, fully closed permutation. No village inference.
+// --apply only accepts source-verified complete county/election permutations. No village inference.
+// Two temporarily unavailable source pairs remain unchanged, awaiting original byte verification.
+const deferred=new Set(["1997-10019","2001-10007"]);
 const fs=require('node:fs'),a=require('node:assert/strict'),crypto=require('node:crypto'),path=require('node:path');
 const proof=require('../reports/research-handoffs/20261223-1997-2001-town-label-adjudication/proof.json');
 const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
@@ -21,7 +23,7 @@ async function verify(dir,apply=false) {
  }
  if(apply)a.ok(dir,'Original files required');
  for(const [key,{county,heldCycles}] of Object.entries(proof.cycleScreen)){
-  if(!heldCycles.length)continue;
+  if(!heldCycles.length||deferred.has(key))continue;
   const [year,code]=key.split('-'),src=proof.directTownProfiles[key];
   const profiles=await page(key+'-p',src.sourceURL,src.sha256);
   const h=data[year]??=JSON.parse(fs.readFileSync('assets/history-local-'+year+'.json'));
