@@ -82,7 +82,7 @@ test('Historical reference layers are restricted to the relevant dates and ballo
  assert.equal(wholeUnionCases,60);assert.deepEqual(wholeUnionCaseCounts,{'09007':24,'10015':5,'10013':17,'10018':4,'64000':2,'10007':2,'10010':2,'67000':2,'10016':2});
  // 2005 roster proof adds 531 mayor + 531 regional council + 554 assembly + 525 township strict links; 2004 adds 29 Wanli/Zhongpu and 672 bracketed references; whole-group logic unchanged.
  // 2009 Zhunan 21 × 5 and Penghu 32 × 3: 105 + 96 new individually verified reference links, zero combined-group change.
- assert.deepEqual([gains,groups],[326944+531+531+554+525+29+672+178+111+605+145+105+96+160+145+640+145,277+15+55+59+60+2+120+16+4]);
+ assert.deepEqual([gains,groups],[326944+531+531+554+525+29+672+178+111+605+145+105+96+160+145+640+145,277+15+55+59+60+2+120+16+4+20]);
 });
 test('Offshore maps bind only date-specific legal ballots, never split returns, and check every member',()=>{
  const reconcile=require('../scripts/village-reconciliation.cjs').reconcile;
@@ -100,18 +100,30 @@ test('Offshore maps bind only date-specific legal ballots, never split returns, 
   if(s.coverageScope==='cec2016_direct_indigenous_village_returns'){
    assert.equal(d.year,2016);assert.ok(['plains','mountain'].includes(d.ballot));assert.ok(['09020','10016'].includes(c.code));
    const spec=read('reports/research-handoffs/20261223-2016-native-direct/offshore-map-proof.json')[s.ballot+'-'+c.code];
-   assert.ok(spec);assert.equal(a.files[0],spec.source);assert.equal(a.sha256,spec.sourceSHA256);
+   assert.ok(spec);
+   let expectedCombined={...spec.combinedCodes},held=[...spec.held],memberFeatures=f;
+   if(c.code==='10016'){
+    const proof=read('reports/research-handoffs/20261225-penghu2016-indigenous-whole-groups/proof.json'),view=proof.views[c.code],rows=proof.cases[s.ballot+'-'+c.code];
+    assert.equal(a.files[0],view.file);assert.equal(a.sha256,view.sha256);assert.equal(view.oldFile,spec.source);assert.equal(view.oldSHA256,spec.sourceSHA256);
+    assert.equal(rows.length,2);assert.deepEqual(rows.map(x=>x.id).sort(),held.slice().sort());assert.deepEqual(view.unchangedCombinedCodes,spec.combinedCodes);
+    memberFeatures=read(spec.source);
+    for(const row of rows){
+     const original=s.units.find(x=>x.id===row.id),q=view.groups.find(x=>x.id===row.id),g=b.get(row.id);
+     assert.ok(g?.wholeGroupOnly===true);assert.deepEqual(g.memberIds,q.memberIds);assert.deepEqual(original.votes,row.votes);assert.deepEqual(original.statistics,row.statistics);assert.ok(f.every(x=>!g.memberIds.includes(x.id)));expectedCombined[row.id]=q.memberIds;
+    }
+    held=held.filter(id=>!rows.some(x=>x.id===id));
+   }else{assert.equal(a.files[0],spec.source);assert.equal(a.sha256,spec.sourceSHA256);}
    assert.deepEqual(Object.fromEntries([...m].map(([id,x])=>[id,x.id])),spec.unitCodes);
-   assert.deepEqual(Object.fromEntries([...b].map(([id,x])=>[id,x.memberIds])),spec.combinedCodes);
-   assert.deepEqual(ids.sort(),[...Object.values(spec.unitCodes),...Object.values(spec.combinedCodes).flat()].sort());
+   assert.deepEqual(Object.fromEntries([...b].map(([id,x])=>[id,x.memberIds])),expectedCombined);
+   assert.deepEqual(ids.sort(),[...Object.values(spec.unitCodes),...Object.values(expectedCombined).flat()].sort());
    assert.equal(new Set(ids).size,ids.length);
-   assert.deepEqual([...s.units.filter(u=>!m.has(u.id)&&!b.has(u.id)).map(u=>u.id)].sort(),[...spec.held].sort());
-   assert.deepEqual([m.size,b.size,spec.held.length],c.code==='09020'?[0,6,0]:[7,6,2]);
+   assert.deepEqual([...s.units.filter(u=>!m.has(u.id)&&!b.has(u.id)).map(u=>u.id)].sort(),held.sort());
+   assert.deepEqual([m.size,b.size,held.length],c.code==='09020'?[0,6,0]:[7,8,0]);
    for(const u of s.units){
     if(u.unitType==='combined'){
      assert.ok(!m.has(u.id));
-     if(spec.held.includes(u.id)){assert.ok(!b.has(u.id));continue}
-     const members=b.get(u.id).memberIds.map(id=>f.find(g=>g.id===id));assert.deepEqual(members.map(g=>g.nameOfficial),u.nameOfficial.split('、'));assert.ok(members.every(g=>g.townId===u.townCode&&g.county===s.county));
+     if(held.includes(u.id)){assert.ok(!b.has(u.id));continue}
+     const members=b.get(u.id).memberIds.map(id=>memberFeatures.find(g=>g.id===id));assert.deepEqual(members.map(g=>g.nameOfficial),u.nameOfficial.split('、'));assert.ok(members.every(g=>g.townId===u.townCode&&g.county===s.county));
     }else{const x=m.get(u.id);assert.ok(x);assert.equal(x.townId,u.townCode);assert.equal(x.nameOfficial,u.nameOfficial)}
    }
    files++;singles+=m.size;groups+=b.size;continue;
@@ -127,7 +139,7 @@ test('Offshore maps bind only date-specific legal ballots, never split returns, 
   }
   files++;singles+=m.size;groups+=b.size;
  }
- assert.deepEqual([files,singles,groups],[24,816,84]);assert.ok(checks>1500);
+ assert.deepEqual([files,singles,groups],[24,816,88]);assert.ok(checks>1500);
 });
 test('Dayuan reused Zhuwei name does not bridge the five-district Taoyuan reorganization',()=>{
  const event=registry.administrativeEvents.find(e=>e.id==='taoyuan-2026-03-01-splits-merger');
