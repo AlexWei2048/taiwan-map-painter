@@ -1,0 +1,10 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto');
+const V=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),P=require('../reports/research-handoffs/20261225-pingtung2012-whole-groups/proof.json'),reg=require('../assets/village-geography.json');
+const H=P.sourceGeometry,read=p=>JSON.parse(fs.readFileSync(p)),old=read(H.existingRegularAsset),group=read(H.groupFile),features=old.concat(group),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+for(const [key,rows] of Object.entries(P.cases))test('2012 Pingtung '+key+' exact whole reference without splitting',()=>{
+ const s=read('assets/village-elections/2012-'+key+'/10013.json'),plan=V.shardGeometrySelection(reg,s);
+ assert.deepEqual(plan.files,[H.existingRegularAsset,H.groupFile]);assert.equal(plan.sha256,sha(H.existingRegularAsset));assert.equal(plan.supplementalReferenceSHA256,sha(H.groupFile));assert.equal(plan.exactElectionDayBoundary,false);assert.equal(plan.date,'2011-01-01');
+ const m=V.shardReferenceMatches(s,features),b=V.shardCombinedReferences(s,features);assert.equal(m.size,434);assert.equal(b.size,12);assert.deepEqual([...m],[...V.shardReferenceMatches(s,old)]);assert.equal(s.units.length-m.size-b.size,4);assert.equal(new Set(group.flatMap(f=>f.memberIds)).size,26);
+ for(const row of rows){const u=s.units.find(q=>q.id===row.id),g=b.get(row.id);assert.ok(g.wholeGroupOnly);assert.deepEqual(g.memberIds,group.find(f=>f.nameOfficial===u.nameOfficial).memberIds);assert.deepEqual(u.votes,row.votes);assert.deepEqual(u.statistics,row.statistics);assert.ok(!m.has(row.id));if(!u.statistics.valid_votes)assert.equal(V.result(u,s.candidates).leaders.length,0)}
+ assert.deepEqual(R.reconcile(s).issues,[]);const bad=structuredClone(s);bad.units.find(u=>u.id===rows[0].id).statistics.registered_voters++;assert.equal(V.shardCombinedReferences(bad,features).size,0);assert.equal(V.shardCombinedReferences(s,features.slice(0,-1)).size,0);const badGeo=structuredClone(features);badGeo.at(-1).d+='M0,0Z';assert.equal(V.shardCombinedReferences(s,badGeo).size,0);
+});

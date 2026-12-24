@@ -1,0 +1,3 @@
+# 2012屏東市原始合報
+
+60 existing reporting groups (12 × 5), 384 vote values and 240 statistics replayed from all 12 archived original electronic files and 10 CEC direct originals. 55 positive, 5 true-zero. The 26 member villages occur only in 12 whole original returns. 12 dated RIS rosters 2007–2012 show identical 79 names/codes; 2011 atlas reproduces all 53 existing city shapes exactly, group union valid with zero overlap. No redistribution, vote changes, or claim of legal election-day geometry. 434 existing strict references and four unmatched rows per ballot preserved. Use `python3 reports/research-handoffs/20261225-pingtung2012-whole-groups/verify.py --archive-dir DIR --cec-dir DIR` to replay original files and GIS.
