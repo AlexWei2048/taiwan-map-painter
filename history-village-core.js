@@ -2635,7 +2635,7 @@ function supplementalPlan(s){
  const tc=s.countyCode==='10019',cy=s.countyCode==='10020';
  return {status:tc?'archived_reference':'reconstructed',version:'partial-historical-'+s.countyCode,
   date:tc?'1996年典藏版':s.countyCode==='10021'?'安南区旧图，测绘日期未明':cy?'2010年调整前，测绘日期未明':'2011-01-01',
-  attribution:tc?'台中市政府1996年区里界典藏图，非当届法定线':s.countyCode==='10021'?'运研所旧里界开放镜像（g0v）及主计部门分里记录，按原表合并':cy?'运研所调整前里界开放镜像（g0v），建国里、大业里未确认，保留空白':'主计部门村里异动表及 SEGIS 历史参考图，非当届法定线',
+  attribution:tc?'台中市政府1996年区里界典藏图，非当届法定线':s.countyCode==='10021'?'运研所旧里界开放镜像（g0v）、安南区公所里沿革及原始票表名册，历史参考，非法定线':cy?'运研所调整前里界开放镜像（g0v），建国里、大业里未确认，保留空白':'主计部门村里异动表及 SEGIS 历史参考图，非当届法定线',
   exactElectionDayBoundary:false,files:['assets/village-history/partial-'+s.countyCode+'.json']};
 }
 function supplementalMatches(s,p){

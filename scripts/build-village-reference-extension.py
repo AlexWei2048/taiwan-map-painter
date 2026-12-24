@@ -97,7 +97,10 @@ for co,datasets in targets.items():
     v=(townid(code,t),t,n)
     assert refs.setdefault(v,k)==k
   features=q['geos']
- if co=='10021':sources[url]=sha(source)
+ if co=='10021':
+  sources[url]=sha(source)
+  splitProof=load('reports/research-handoffs/20261224-annan-split-correction/proof.json')
+  assert [(x['name'],x['parent']) for x in splitProof['authority']]==[('國安里','海佃里'),('安富里','溪東里'),('大安里','理想里')]
  if co not in ('10019','10020','10021'):
   raw=load('assets/village-history/2011-01-01/'+co+'-2008-reference.json')
  for ds in datasets:
@@ -129,7 +132,9 @@ for co,datasets in targets.items():
     if code!='10021060':continue
     assert d<'2002-02-04'
     children={'理想里':['大安里']}
-    if d<='1998-01-24':children['溪東里']=['國安里','安富里']
+    if d<='1998-01-24':
+     children['溪東里']=['安富里']
+     children['海佃里']=['國安里']
     assert Counter(n for u in units for n in [u['nameOfficial']]+children.get(u['nameOfficial'],[]))==Counter(list(annan))
     for u in units:
      assert u['townOfficial']=='安南區' and u['unitType']=='village' and u['verification']=='source_and_parent_reconciled'
@@ -137,6 +142,7 @@ for co,datasets in targets.items():
      ids=sorted(code+':IOT-'+q for q,_ in rows0);fk='+'.join(ids)
      g=union_all([p for _,p in rows0]);pt=g.representative_point()
      assert g.is_valid and abs(sum(p.area for _,p in rows0)-g.area)<1e-7
+     if name in ('溪東里','海佃里','理想里') and len(rows0)>1:assert g.geom_type=='Polygon',name
      extra[fk]=[u['townOfficial'],name,ids,svg(g),list(g.bounds),[pt.x,pt.y]]
      geometries.append(g);links.append([u['id'],u['townCode'],fk])
     continue
