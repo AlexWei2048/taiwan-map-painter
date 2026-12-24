@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "scope": "2004 judicial national vote source revalidation only",
+  "baseline": "2265b87efa79ace33e228c4b223bf393f37be06e",
+  "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV,93,%E9%81%B8,2,20041104,1",
+  "http": 200,
+  "case": {
+    "court": "台湾高等法院",
+    "case": "93年度選字第2號",
+    "date": "2004-11-04",
+    "locator": "理由，乙、实体方面，肆、一、（六）綜前所述",
+    "retrievedAt": "2026-12-24T17:38:33Z",
+    "rawHtmlSha256": "02bfb1deb53a807a8b6321b87ac25c7547b1598e8bf6f6afc6aa35f795148a80",
+    "normalizedExcerptSha256": "5270d27ab14f14c5d9effb9051910687e65fbd6ae7cbb853f9283bf3d343a1e4",
+    "appendixCountyTable": "not_present_in_public_html",
+    "recountNationwideCandidateVotes": [
+      6461177,
+      6435614
+    ]
+  },
+  "originalCEC": {
+    "votes": [
+      6471970,
+      6442452
+    ],
+    "validVotes": 12914422,
+    "registered": 16507179,
+    "cast": 13251719,
+    "invalid": 337297
+  },
+  "adjudicated": {
+    "vote1": 6461177,
+    "vote2": 6435614,
+    "validVotes": 12896791,
+    "margin": 25563,
+    "uncontested": [
+      6446900,
+      6423906
+    ],
+    "disputedRecognized": [
+      11875,
+      9949
+    ],
+    "misfiledRecognizedDerived": [
+      2402,
+      1759
+    ]
+  },
+  "sourceBoundaries": [
+    "The official published judgment body expressly references appendix one (county table), but that actual table is not in the retrieved public HTML; no county, district or village value can be inferred.",
+    "Public judgment history list shows Supreme Court 94年度台上字第1117號 2005-06-17; the direct judgment lookup returned no record, and no original appellate text or CEC recertification is claimed.",
+    "Existing national judicial and local initial values unchanged; only evidence source link/version strengthened."
+  ]
+}

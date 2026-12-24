@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "date": "1994-01-29",
+  "checked_date": "2026-12-25",
+  "base_commit": "2265b87efa79ace33e228c4b223bf393f37be06e",
+  "office": "township",
+  "nature": "regular",
+  "county": "澎湖縣",
+  "source": {
+    "publisher": "澎湖縣政府主計單位",
+    "origin_agency": "澎湖縣選舉委員會",
+    "title": "民國83年澎湖縣統計要覽",
+    "edition": "84.9",
+    "source_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00156450-01&vol=84090000&cd=sd0999&page=00000080.pdf",
+    "catalog_url": "https://stat.ncl.edu.tw/browseContent.jsp?p=00156450-01,45,7.65736524E8&v=84090000",
+    "source_locator": "《民國83年澎湖縣統計要覽》印刷第80頁，表3-14 鄉鎮市長選舉概況，第五屆市長／第十二屆鄉長（原表誤印83年7月16日）；資料來源：澎湖縣選委會。",
+    "source_sha256": "8e02928d7224814958900448863de4eb2d070af31ffba5b23c9df6c3ced6d7c7",
+    "archived_pdf": "sources/history-expansion/research/1994-penghu-township-yearbook/source-page-80.pdf",
+    "original_printed_election_date": "83/7/16",
+    "date_adjudication": {
+      "date": "1994-01-29",
+      "reason": "中選會歷屆選舉說明明列1994-01-29全省縣市議員及第十二屆鄉鎮縣轄市長同日舉行；同期1994-01-26建國日報引用選委會公告選民數及1994-01-30開票結果和此表的六鄉、市得票與選民數完全一致。原印日期保留，不改正式選舉日期。",
+      "official_cec_url": "https://web.cec.gov.tw/central/article/18789",
+      "electorate_source_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940126_02.jpg",
+      "results_source_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg"
+    }
+  },
+  "county_totals": {
+    "registered_voters": 64068,
+    "ballots_cast": 46170,
+    "valid_votes": 44187,
+    "invalid_votes": 1983,
+    "issued_not_cast": 6,
+    "candidates": 14,
+    "male_candidates": 14,
+    "female_candidates": 0
+  },
+  "records": [
+    {
+      "contest_id": "1994-township:澎湖县:regional:马公市",
+      "geography": "馬公市",
+      "registered_voters": 34985,
+      "ballots_cast": 25783,
+      "ballots_cast_as_printed": 25783,
+      "valid_votes": 24138,
+      "invalid_votes": 1645,
+      "issued_not_cast": 4,
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name": "楊國夫",
+      "printed_turnout_pct": 73.71,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "謝明璋",
+          "votes": 10838
+        },
+        {
+          "ballot_number": "2",
+          "name": "楊國夫",
+          "votes": 13300
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "16dcc0287639e6baa4de1a43",
+        "ballots_cast": "9b89af05dd60adccb487c219"
+      },
+      "crosscheck_2001_ballots_cast": 25783,
+      "crosscheck_2001_invalid_votes": 1645,
+      "crosscheck_2001_turnout_pct": 73.7
+    },
+    {
+      "contest_id": "1994-township:澎湖县:regional:湖西乡",
+      "geography": "湖西鄉",
+      "registered_voters": 10281,
+      "ballots_cast": 6870,
+      "ballots_cast_as_printed": 6870,
+      "valid_votes": 6688,
+      "invalid_votes": 182,
+      "issued_not_cast": 0,
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name": "吳明浩",
+      "printed_turnout_pct": 66.82,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "吳明浩",
+          "votes": 5255
+        },
+        {
+          "ballot_number": "2",
+          "name": "李春氣",
+          "votes": 1433
+        }
+      ],
+      "task_ids": {},
+      "crosscheck_2001_ballots_cast": 6870,
+      "crosscheck_2001_invalid_votes": 182,
+      "crosscheck_2001_turnout_pct": 66.82
+    },
+    {
+      "contest_id": "1994-township:澎湖县:regional:白沙乡",
+      "geography": "白沙鄉",
+      "registered_voters": 6880,
+      "ballots_cast": 4957,
+      "ballots_cast_as_printed": 4957,
+      "valid_votes": 4912,
+      "invalid_votes": 45,
+      "issued_not_cast": 1,
+      "candidate_count": 3,
+      "male_candidate_count": 3,
+      "female_candidate_count": 0,
+      "elected_name": "魏長源",
+      "printed_turnout_pct": 72.06,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "宋國進",
+          "votes": 2124
+        },
+        {
+          "ballot_number": "2",
+          "name": "鄭英治",
+          "votes": 581
+        },
+        {
+          "ballot_number": "3",
+          "name": "魏長源",
+          "votes": 2207
+        }
+      ],
+      "task_ids": {},
+      "crosscheck_2001_ballots_cast": 4957,
+      "crosscheck_2001_invalid_votes": 45,
+      "crosscheck_2001_turnout_pct": 72.05
+    },
+    {
+      "contest_id": "1994-township:澎湖县:regional:西屿乡",
+      "geography": "西嶼鄉",
+      "registered_voters": 6595,
+      "ballots_cast": 4781,
+      "ballots_cast_as_printed": 4781,
+      "valid_votes": 4722,
+      "invalid_votes": 59,
+      "issued_not_cast": 0,
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name": "呂正黨",
+      "printed_turnout_pct": 72.49,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "楊石龍",
+          "votes": 2186
+        },
+        {
+          "ballot_number": "2",
+          "name": "呂正黨",
+          "votes": 2536
+        }
+      ],
+      "task_ids": {
+        "ballots_cast": "576bc79904f61181bc1dd26a",
+        "invalid_votes": "60d3a1e273cecc217227e53e"
+      },
+      "crosscheck_2001_ballots_cast": 4781,
+      "crosscheck_2001_invalid_votes": 59,
+      "crosscheck_2001_turnout_pct": 72.49
+    },
+    {
+      "contest_id": "1994-township:澎湖县:regional:望安乡",
+      "geography": "望安鄉",
+      "registered_voters": 2899,
+      "ballots_cast": 1971,
+      "ballots_cast_as_printed": 1901,
+      "valid_votes": 1948,
+      "invalid_votes": 23,
+      "issued_not_cast": 1,
+      "candidate_count": 2,
+      "male_candidate_count": 2,
+      "female_candidate_count": 0,
+      "elected_name": "許龍富",
+      "printed_turnout_pct": 68.02,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "許有竹",
+          "votes": 946
+        },
+        {
+          "ballot_number": "2",
+          "name": "許龍富",
+          "votes": 1002
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "0590d0701831c7548c7eea82",
+        "ballots_cast": "dd366886dad04c53ec47eb70"
+      },
+      "ballots_adjudication": {
+        "method": "later_official_yearbook_corrected_print_and_arithmetic_reconciliation",
+        "original_value": 1901,
+        "adopted_value": 1971,
+        "checks": [
+          "民90年要覽第120頁望安明印1,971；121頁有效1,948、無效23、投票率67.99%。",
+          "1948 + 23 = 1971",
+          "县总46170 − (25783+6870+4957+4781+1808) = 1971",
+          "原印投票率68.02% = (1971+1)/2899×100四舍五入（含已領未投1）；只作佐证，不替代票數。"
+        ],
+        "crosscheck_url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00156450-01&vol=91100000&cd=sd0999&page=00000120.pdf",
+        "crosscheck_sha256": "0032d21dbaf8ae9d63552b60ad9bbd74da31ed40011f1edc34fb5e59bf2196c0"
+      },
+      "crosscheck_2001_ballots_cast": 1971,
+      "crosscheck_2001_invalid_votes": 23,
+      "crosscheck_2001_turnout_pct": 67.99
+    },
+    {
+      "contest_id": "1994-township:澎湖县:regional:七美乡",
+      "geography": "七美鄉",
+      "registered_voters": 2428,
+      "ballots_cast": 1808,
+      "ballots_cast_as_printed": 1808,
+      "valid_votes": 1779,
+      "invalid_votes": 29,
+      "issued_not_cast": 0,
+      "candidate_count": 3,
+      "male_candidate_count": 3,
+      "female_candidate_count": 0,
+      "elected_name": "許福存",
+      "printed_turnout_pct": 74.46,
+      "candidate_votes": [
+        {
+          "ballot_number": "1",
+          "name": "許福存",
+          "votes": 873
+        },
+        {
+          "ballot_number": "2",
+          "name": "呂明廣",
+          "votes": 626
+        },
+        {
+          "ballot_number": "3",
+          "name": "陳萬允",
+          "votes": 280
+        }
+      ],
+      "task_ids": {
+        "invalid_votes": "21d0c0a263e1f31a8998524c",
+        "ballots_cast": "d51f52ce8b0f112c52b21b02"
+      },
+      "crosscheck_2001_ballots_cast": 1808,
+      "crosscheck_2001_invalid_votes": 29,
+      "crosscheck_2001_turnout_pct": 74.46
+    }
+  ],
+  "limitations": [
+    "候選票、當選 status、推薦黨、性別及現任字段原值不變。",
+    "原表亦列1986、1990選舉，本次裁定僅1994六鄉市，不擴大。",
+    "望安投票合計83年表原印1,901與同表統計矛盾；90年要覽明列1,971，與有效、無效及全縣總數一致，採後版官方修正，保留前版原印和算式。",
+    "已領未投僅作原件控制證據保留，不增加訪客顯示字段。"
+  ],
+  "adopted_task_ids": [
+    "9b89af05dd60adccb487c219",
+    "16dcc0287639e6baa4de1a43",
+    "576bc79904f61181bc1dd26a",
+    "60d3a1e273cecc217227e53e",
+    "dd366886dad04c53ec47eb70",
+    "0590d0701831c7548c7eea82",
+    "d51f52ce8b0f112c52b21b02",
+    "21d0c0a263e1f31a8998524c"
+  ],
+  "crosscheck_source": {
+    "publisher": "澎湖縣政府主計單位",
+    "origin_agency": "澎湖縣選舉委員會",
+    "title": "民國90年澎湖縣統計要覽第56期",
+    "source_locator": "表3-11 鄉鎮市長選舉概況，第120–121頁，第五屆市長／第十二屆鄉長",
+    "edition": "91.10",
+    "pages": [
+      {
+        "page": 120,
+        "sha": "0032d21dbaf8ae9d63552b60ad9bbd74da31ed40011f1edc34fb5e59bf2196c0",
+        "file": "sources/history-expansion/research/1994-penghu-township-yearbook/source-2001-page-120.pdf",
+        "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00156450-01&vol=91100000&cd=sd0999&page=00000120.pdf"
+      },
+      {
+        "page": 121,
+        "sha": "e6e7465a8fe859c1713cec9f63fb3474412fd291c76e96f711e272072c05fded",
+        "file": "sources/history-expansion/research/1994-penghu-township-yearbook/source-2001-page-121.pdf",
+        "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00156450-01&vol=91100000&cd=sd0999&page=00000121.pdf"
+      }
+    ],
+    "original_printed_election_date": "83/7/16",
+    "scope": "與83年要覽逐鄉數字相符，修正望安原印1,901為1,971。投票率計算不含已領未投，與票數一致。"
+  }
+}
