@@ -19,7 +19,7 @@ for(const office of ['council','township'])test('2002 Lienchiang '+office+' eigh
  const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return {units:d.units.length,single:d.matches.size,combined:d.combined.size,reference:g.status,legal:g.exactElectionDayBoundary,held:d.units.filter(u=>!d.matches.has(u.id)&&!d.combined.has(u.id)).map(u=>u.stationIds[0])}});
  assert.deepEqual(d,{units:8,single:1,combined:7,reference:'historical_reference',legal:false,held:[]});
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),8);assert.equal(await p.locator('#villageMap [data-combined-members]').count(),7);
- assert.match(await p.locator('#villageMatsu2002Scope').innerText(),/整组着色不拆票/);
+ assert.match(await p.locator('#villageMatsu2002Scope').textContent(),/整组着色不拆票/);
  await p.selectOption('#villageTownFilter','09007010');
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),3);
  const u=s.units[1];await p.selectOption('#villageFilter',u.id);const detail=p.locator('#villageDetail');await detail.waitFor();
@@ -32,7 +32,7 @@ test('Changhua 2002 regional village table and dated reference map preserve sour
  const p=await b.newPage({viewport:{width:1280,height:920}}),errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/council/2002/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');
  await p.locator('#villageChanghua2002Scope').waitFor({state:'attached',timeout:25000});
- assert.match(await p.locator('#villageChanghua2002Scope').innerText(),/中选会未提供本县直接村里票表/);
+ assert.match(await p.locator('#villageChanghua2002Scope').textContent(),/中选会未提供本县直接村里票表/);
  assert.match(await p.locator('#villageCoverage').innerText(),/326\/586/);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),326);
  const u=s.units.find(u=>s.historicalReferenceScope.unitCodes[u.id]);
@@ -46,7 +46,7 @@ for(const code of ['10001','10006'])test('2002 plains '+code+' candidate and unk
  const s=read('../assets/village-elections/2002-council-plains/'+code+'.json'),b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH});t.after(()=>b.close());
  const p=await b.newPage({viewport:{width:1280,height:920}});await p.goto(base+'#/history/council/2002/'+encodeURIComponent(s.county)+'?level=village&villageBallot=plains');
  await p.locator('#villagePlains2002Variant').waitFor({state:'attached',timeout:25000});
- assert.match(await p.locator('#villagePlains2002Variant').innerText(),/各差1张/);
+ assert.match(await p.locator('#villagePlains2002Variant').textContent(),/各差1张/);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),Object.keys(s.historicalReferenceScope.unitCodes).length);
  const u=s.units.find(u=>s.historicalReferenceScope.unitCodes[u.id]&&u.statistics.valid_votes===null);
  assert.ok(u);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');assert.equal(await loc.count(),1);assert.match(await loc.getAttribute('aria-label'),/原印有效票|未知/);

@@ -14,6 +14,7 @@ test('Village map presentation keeps methodology out of the workspace and export
   assert.equal(await p.locator('.village-map-main > .village-note:visible').count(),0,'No verbose map footer');
   assert.match(await p.locator('.village-boundary-badge:visible').first().innerText(),/非投票日法定边界/);
   assert.equal(await p.locator('.village-source-info').evaluate(e=>e.open),false);
+  if(url.includes('president'))assert.match(await p.locator('.village-tally-badge').innerText(),/初次开票/);
   assert.ok(await p.locator('#villageWorkspace path[data-unit]').count()>0);
   const download=p.waitForEvent('download');await p.getByRole('button',{name:url.includes('council')?'导出全部票种 SVG':'导出 SVG',exact:true}).click();const file=await download,raw=await readFile(await file.path(),'utf8');
   assert.doesNotMatch(raw,/仅供参考定位，非已核实当届准确边界|离岛移位示意。合并统计单元整组着色|领先数量仅统计地图已匹配地区/);
@@ -101,7 +102,7 @@ test('Village 2026 mayor intake labels partial coverage, original sources, new v
  for(const known of ['新北市','苗栗县','云林县','屏东县','澎湖县','宜兰县','花莲县','台东县','金门县','连江县'])assert.ok(names.includes(known),known+' must remain covered');
  assert.equal(dataset.coverage.includedCounties,names.length);
  assert.deepEqual(await p.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),names);
- if(names.length<expected){assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(names.length+'/'+expected));assert.match(await p.locator('#villagePartialCoverage').innerText(),/其余县市待核/)}
+ if(names.length<expected){assert.match(await p.locator('#villagePartialCoverage').textContent(),new RegExp(names.length+'/'+expected));assert.match(await p.locator('#villagePartialCoverage').textContent(),/其余县市待核/)}
  else assert.equal(await p.locator('#villagePartialCoverage').count(),0);
  const town=await p.locator('#villageTownFilter option').evaluateAll(os=>os.find(o=>o.textContent==='林口区')?.value);assert.ok(town);await p.selectOption('#villageTownFilter',town);await p.locator('#villageResultsSection').waitFor();
  assert.equal(await p.locator('#villageFilter option').count(),22);
@@ -539,7 +540,7 @@ test('Village 2026 general returns use distinct contests and never substitute re
  assert.equal(new Set(names).size,names.length);assert.equal(regional.coverage.expectedCounties,22);assert.equal(regional.coverage.includedCounties,names.length);
  for(const known of ['新北市','苗栗县','云林县','屏东县','澎湖县','宜兰县','花莲县','台东县','金门县','连江县'])assert.ok(names.includes(known),known+' must remain covered');
  assert.deepEqual(await p.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),names);
- if(names.length<22){assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(names.length+'/22'));assert.match(await p.locator('#villagePartialCoverage').innerText(),/其余县市待核/)}
+ if(names.length<22){assert.match(await p.locator('#villagePartialCoverage').textContent(),new RegExp(names.length+'/22'));assert.match(await p.locator('#villagePartialCoverage').textContent(),/其余县市待核/)}
  else assert.equal(await p.locator('#villagePartialCoverage').count(),0);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),277);
  assert.equal(await p.locator('#villageDistrictFilter option').count(),7);
@@ -574,7 +575,7 @@ test('Village 2026 general returns use distinct contests and never substitute re
     distinct:d.units.every(u=>['village','combined'].includes(u.unitType)&&u.votes.every(([id])=>id.startsWith('council:10013:'+u.districtCode+':')))&&(d.units.filter(u=>u.unitType==='combined').every(u=>d.combined.has(u.id)&&!d.matches.has(u.id)))};
   });
   assert.deepEqual(data,{units,matches:matched,combined:groups,valid,contests,partial:'partial',reference:'current_reference',legal:false,distinct:true});
-  assert.match(await pt.locator('#villagePingtung681Scope').innerText(),/223个单村里及24组合报.*294个单村里及9组合报.*不拆票/);
+  assert.match(await pt.locator('#villagePingtung681Scope').textContent(),/223个单村里及24组合报.*294个单村里及9组合报.*不拆票/);
  }
  // Penghu has no included minority-ballot council returns; never substitute its regional results.
  const missing=await page(t,route('council',2026,'澎湖县'));
@@ -595,8 +596,8 @@ test('Village 2026 general returns use distinct contests and never substitute re
  assert.equal(township.coverage.includedCounties,townCounties.length);
  assert.deepEqual(await q.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),townCounties);
  if(townCounties.length<13){
-  assert.match(await q.locator('#villagePartialCoverage').innerText(),new RegExp(townCounties.length+'/13'));
-  assert.match(await q.locator('#villagePartialCoverage').innerText(),/其余县市待核/);
+  assert.match(await q.locator('#villagePartialCoverage').textContent(),new RegExp(townCounties.length+'/13'));
+  assert.match(await q.locator('#villagePartialCoverage').textContent(),/其余县市待核/);
  }else assert.equal(await q.locator('#villagePartialCoverage').count(),0);
  assert.match(await q.locator('#villageCoverage').textContent(),/4 个单村里 · 7 个合并统计单元/);
  assert.equal(await q.locator('#villageMap path[data-unit]').count(),11);
@@ -613,8 +614,8 @@ test('Village 2026 New Taipei separates regional, plains and mountain reporting 
   assert.equal(coverage.included,coverage.count);
   if(coverage.included<coverage.expected){
    assert.equal(coverage.status,'partial');
-   assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(label));
-   assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(coverage.included+'/'+coverage.expected));
+   assert.match(await p.locator('#villagePartialCoverage').textContent(),new RegExp(label));
+   assert.match(await p.locator('#villagePartialCoverage').textContent(),new RegExp(coverage.included+'/'+coverage.expected));
   }else{
    assert.equal(coverage.included,coverage.expected);
    if(value==='regional'){
@@ -623,7 +624,7 @@ test('Village 2026 New Taipei separates regional, plains and mountain reporting 
    }else{
     // All applicable counties are present, but individual reporting groups remain partial.
     assert.equal(coverage.status,'partial');
-    const notice=await p.locator('#villagePartialCoverage').innerText();
+    const notice=await p.locator('#villagePartialCoverage').textContent();
     assert.match(notice,new RegExp(coverage.included+'/'+coverage.expected));
     assert.match(notice,/部分合报、历史边界或个别字段仍待核/);
     assert.doesNotMatch(notice,/其余县市待核/);
@@ -710,7 +711,7 @@ test('Village all council maps preserve separate partial Pingtung returns and mi
  for(const [ballot,matched] of [['plains',246],['mountain',302]]){
   const q=p.locator('[data-village-ballot="'+ballot+'"]');
   assert.equal(await q.locator('[data-village-ballot-map] path[data-unit]').count(),matched);
-  assert.match(await q.innerText(),/部分合报、历史边界或个别字段仍待核/);
+  const evidence=p.locator('.village-source-info [data-village-ballot-coverage="'+ballot+'"]');assert.match(await evidence.textContent(),/部分合报、历史边界或个别字段仍待核/);assert.equal(await evidence.isVisible(),false);
  }
  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  await p.selectOption('#historyCounty','澎湖县');
@@ -734,7 +735,7 @@ test('Village 2026 Yunlin renders both partial minority ballots without splittin
     acceptedRows:rows.length,name:u?.name,kind:u?.unitType,groupValid:u?.statistics.valid_votes,members:group?.memberIds.length,singleMapped:d.matches.has(u?.id)};
   },accepted);
   assert.deepEqual(d,{rows:singles+1,singles,combined:1,reference:'current_reference',legal:false,partial:'partial',sum:valid,districts:[district],acceptedRows:1,name:groupName,kind:'combined',groupValid,members:2,singleMapped:false});
-  assert.match(await p.locator('#villageYunlin873Scope').innerText(),/非投票日法定边界/);
+  assert.match(await p.locator('#villageYunlin873Scope').textContent(),/非投票日法定边界/);
   assert.ok(await p.locator('#villageMap path[data-unit]').count()>0);
  }
  const m=await page(t,route('council',2026,'云林县',''),{width:390,height:844});
@@ -860,7 +861,7 @@ test('Taipei 2026 Indigenous village maps keep both ballots and do not color com
   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
   const scope=p.locator('#villageTaipei786ReferenceScope');await scope.waitFor({state:'attached'});
-  assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界.*整组着色.*不拆分票数/);
+  assert.match(await scope.textContent(),/2026-11-26.*非投票日法定边界.*整组着色.*不拆分票数/);
   const info=await p.evaluate(()=>{const z=HistoryVillages.getData();return [z.units.length,z.matches.size,z.units.filter(x=>x.unitType==='combined').length,z.units.filter(x=>x.unitType==='combined'&&z.matches.has(x.id)).length,z.combined.size]});
   assert.deepEqual(info,[total,shapes,combined,0,combined]);
   await p.locator('#villageMap path[data-unit]').first().waitFor();
@@ -873,7 +874,7 @@ test('Taoyuan 2026 Indigenous village tables keep the original Ta-yuan joint res
   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
   const scope=p.locator('#villageTaoyuan790Scope');await scope.waitFor({state:'attached'});
-  assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界；合报整组显示，不拆票/);
+  assert.match(await scope.textContent(),/2026-11-26.*非投票日法定边界；合报整组显示，不拆票/);
   await p.locator('#villageResultsSection tbody tr').first().waitFor();
   const actual=await p.evaluate(()=>{const x=HistoryVillages.getData(),u=x.units.find(q=>q.unitType==='combined');return [x.units.length,x.matches.size,x.units.filter(y=>y.unitType==='combined').length,u?.statistics.valid_votes??null,u?.stationIds??null]});
   assert.deepEqual(actual,[total,shapes,combined,combined?10:null,combined?['0673']:null]);
@@ -886,8 +887,8 @@ test('Hsinchu County 2026 maps show only amendment-qualified partial scopes',{ti
   await p.selectOption('#villageBallot',b);
   await p.waitForFunction(([b,n])=>HistoryVillages.getData()?.d?.ballot===b&&HistoryVillages.getData().matches.size===n,[b,n]);
   const scope=p.locator('#villageHsinchu811Scope');await scope.waitFor({state:'attached'});
-  assert.match(await scope.innerText(),/167个单村及3个合报.*176个单村及2个合报.*不是全乡或全选区合计/);
-  assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界/);
+  assert.match(await scope.textContent(),/167个单村及3个合报.*176个单村及2个合报.*不是全乡或全选区合计/);
+  assert.match(await scope.textContent(),/2026-11-26.*非投票日法定边界/);
   const x=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,d.matches.size,d.combined.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),[...d.combined.values()].every(f=>f.memberIds.length===2)]});
   assert.deepEqual(x,[b,n+groups,n,groups,total,true]);
   await p.locator('#villageMap path[data-unit]').first().waitFor();
@@ -896,7 +897,7 @@ test('Hsinchu County 2026 maps show only amendment-qualified partial scopes',{ti
 
 test('Chiayi County 2026 mountain map is explicitly limited to 42 verified single villages',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'嘉义县','mountain'));
- const scope=p.locator('#villageChiayi772Scope');await scope.waitFor({state:'attached'});assert.match(await scope.innerText(),/42个已核实.*不是全乡或全选区合计.*2026-11-26.*非投票日法定边界/);
+ const scope=p.locator('#villageChiayi772Scope');await scope.waitFor({state:'attached'});assert.match(await scope.textContent(),/42个已核实.*不是全乡或全选区合计.*2026-11-26.*非投票日法定边界/);
  const x=await p.evaluate(()=>{const g=HistoryVillages.getData();return [g.d.ballot,g.units.length,g.matches.size,g.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]});
  assert.deepEqual(x,['mountain',42,42,227]);
  await p.locator('#villageMap path[data-unit]').first().waitFor();
@@ -920,7 +921,7 @@ test('Keelung mountain and plains show only the validated partial village maps',
    if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
    await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
    const note=p.locator('#villageKeelung762Scope');await note.waitFor({state:'attached'});
-   assert.match(await note.innerText(),/平地73个单村里及3组合报、山地59个单村里及5组合报.*不代表全市或选区总票.*2026-11-26.*非投票日法定边界/);
+   assert.match(await note.textContent(),/平地73个单村里及3组合报、山地59个单村里及5组合报.*不代表全市或选区总票.*2026-11-26.*非投票日法定边界/);
    assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]}),[count,singles,whole,valid]);
    await p.locator('#villageMap path[data-unit]').first().waitFor();
  }
@@ -932,7 +933,7 @@ test('Taichung verified indigenous whole groups render without allocating vote t
   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
   const note=p.locator('#villageTaichung796Scope');await note.waitFor({state:'attached'});
-  assert.match(await note.innerText(),/平地567个单村里及27组合报，山地593个单村里及13组合报.*2026-11-26.*非投票日法定边界/);
+  assert.match(await note.textContent(),/平地567个单村里及27组合报，山地593个单村里及13组合报.*2026-11-26.*非投票日法定边界/);
   assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size]}),[count,singles,whole]);
   const townKey=await p.evaluate(n=>HistoryVillages.getData().units.find(u=>u.town===n&&u.unitType==='combined').townCode,town);
   await p.selectOption('#villageTownFilter',townKey);
@@ -948,7 +949,7 @@ test('Hsinchu City verified indigenous whole groups render without allocating vo
   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
   const note=p.locator('#villageHsinchuCity761Scope');await note.waitFor({state:'attached'});
-  assert.match(await note.innerText(),/平地112个单村里及4组合报，山地114个单村里及4组合报.*2026-11-26.*非投票日法定边界/);
+  assert.match(await note.textContent(),/平地112个单村里及4组合报，山地114个单村里及4组合报.*2026-11-26.*非投票日法定边界/);
   assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size]}),[count,singles,whole]);
   const townKey=await p.evaluate(n=>HistoryVillages.getData().units.find(u=>u.town===n&&u.unitType==='combined').townCode,town);
   await p.selectOption('#villageTownFilter',townKey);
@@ -964,7 +965,7 @@ test('New Taipei verified partial indigenous whole groups render without allocat
   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
   const note=p.locator('#villageNewTaipeiWholeGroupScope');await note.waitFor({state:'attached'});
-  assert.match(await note.innerText(),/平地975个单村里及21组合报，山地940个单村里及39组合报.*12组合报范围待核.*2026-11-26.*非投票日法定边界/);
+  assert.match(await note.textContent(),/平地975个单村里及21组合报，山地940个单村里及39组合报.*12组合报范围待核.*2026-11-26.*非投票日法定边界/);
   assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size]}),[count,singles,whole]);
   const townKey=await p.evaluate(n=>HistoryVillages.getData().units.find(u=>u.town===n&&u.unitType==='combined').townCode,town);
   await p.selectOption('#villageTownFilter',townKey);
@@ -980,7 +981,7 @@ test('Nantou verified indigenous whole groups use intact printed station totals 
   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
   const note=p.locator('#villageNantouWholeGroupScope');await note.waitFor({state:'attached'});
-  assert.match(await note.innerText(),/平地104个单村里及27组合报，山地132个单村里及12组合报.*10组合报范围.*2026-11-26.*非投票日法定边界/);
+  assert.match(await note.textContent(),/平地104个单村里及27组合报，山地132个单村里及12组合报.*10组合报范围.*2026-11-26.*非投票日法定边界/);
   assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size]}),[count,singles,whole]);
   const townKey=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.town==='南投市'&&u.unitType==='combined').townCode);
   await p.selectOption('#villageTownFilter',townKey);
@@ -994,7 +995,7 @@ test('Hualien mountain two original reporting groups color without allocating th
  const p=await page(t,route('council',2026,'花莲县','mountain'));
  await p.waitForFunction(()=>HistoryVillages.getData()?.d?.ballot==='mountain');
  const note=p.locator('#villageHualien808Scope');await note.waitFor({state:'attached'});
- assert.match(await note.innerText(),/174个单村里及2组合报.*2026-11-26.*非投票日法定边界/);
+ assert.match(await note.textContent(),/174个单村里及2组合报.*2026-11-26.*非投票日法定边界/);
  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size]}),[176,174,2]);
  for(const [town,id,v] of [['凤林镇','長橋里、森榮里',40],['富里乡','東里村、萬寧村',8]]){
   const code=await p.evaluate(n=>HistoryVillages.getData().units.find(u=>u.town===n&&u.unitType==='combined').townCode,town);
@@ -1009,7 +1010,7 @@ test('Changhua verified plains and mountain villages appear on the reference map
    if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
    await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
    const note=p.locator('#villageChanghua783Scope');await note.waitFor({state:'attached'});
-   assert.match(await note.innerText(),/平地408个单村里及26组合报，山地425个单村里及25组合报.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界/);
+   assert.match(await note.textContent(),/平地408个单村里及26组合报，山地425个单村里及25组合报.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界/);
    assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size,d.units.reduce((a,u)=>a+u.statistics.valid_votes,0)]}),[count,singles,whole,valid]);
    const town=await p.evaluate(()=>HistoryVillages.getData().units[0].townCode);
    await p.selectOption('#villageTownFilter',town);
@@ -1061,7 +1062,7 @@ test('Scoped recount comparison shows announced county totals, does not leak int
 test('Tainan plains retains combined tables and colors only the documented single-village references',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'台南市','plains'));
  const scope=p.locator('#villageTainan798PlainsRefScope');await scope.waitFor({state:'attached'});
- assert.match(await scope.innerText(),/421.*2026-11-26.*非投票日法定边界.*47组合报/);
+ assert.match(await scope.textContent(),/421.*2026-11-26.*非投票日法定边界.*47组合报/);
  assert.deepEqual(await p.evaluate(()=>{const x=HistoryVillages.getData();return [x.units.length,x.matches.size,x.units.filter(u=>u.unitType==='combined'&&x.matches.has(u.id)).length]}),[468,421,0]);
  const town=await p.evaluate(()=>{const x=HistoryVillages.getData();return x.units.find(u=>x.matches.has(u.id)).townCode});
  await p.selectOption('#villageTownFilter',town);
@@ -1122,7 +1123,7 @@ test('Majia historical dispute retains returns without coloring either disputed 
   const p=await page(t,route('president',year,'屏东县'));
   await p.locator('#villageMap path[data-unit]').first().waitFor();
   assert.equal(await p.locator('#villageMap path[data-unit][aria-label*="排湾村"],#villageMap path[data-unit][aria-label*="三和村"]').count(),0);
-  await p.getByText(/玛家乡三和村、排湾村的历史图形位置有疑义/).waitFor({timeout:5000});await p.close()
+  const evidence=p.locator('.village-source-info').getByText(/玛家乡三和村、排湾村的历史图形位置有疑义/);await evidence.waitFor({state:'attached',timeout:5000});assert.equal(await evidence.isVisible(),false);await p.close()
  }
 });
 
@@ -1299,7 +1300,7 @@ for(const [county,code,units,votes] of [['台北市','63000',456,2280],['花莲�
   await p.click('#villageView-results');
   assert.ok(await p.locator('#villageResultsSection tbody tr').count()>0);
   assert.equal(await p.locator('#villageCertifiedRecount').count(),code==='63000'?1:0);
-  if(code==='63000')assert.match(await p.locator('#villageCertifiedRecount').innerText(),/验票后结果/);
+  if(code==='63000')assert.match(await p.locator('#villageCertifiedRecount').textContent(),/验票后结果/);
   assert.equal(await p.locator('#villageMap path[data-unit]').count(),code==='63000'?454:176);
  });
 }
@@ -1320,7 +1321,7 @@ test('Village 2022 township restored glyph labels color all 13 exact dated villa
 });
 test('Village scope distinguishes complete county coverage from remaining row and boundary checks',{timeout:50000},async t=>{
  const p=await page(t,route('legislative',2020,'宜兰县','party')), scope=p.locator('#villagePartialCoverage');
- await scope.waitFor({state:"attached"});const msg=await scope.innerText();
+ await scope.waitFor({state:"attached"});const msg=await scope.textContent();
  assert.match(msg,/22\/22 县市/);assert.doesNotMatch(msg,/其余县市待核|其他县市待核/);
  assert.match(msg,/合报|历史边界/);
  assert.equal(await p.locator('#historyCounty option').first().innerText(),'所有县市');
@@ -1330,11 +1331,13 @@ test('Village scope in combined mode reports coverage for each ballot independen
  const party=p.locator('.village-ballot-panel[data-village-ballot="party"]');
  const plains=p.locator('.village-ballot-panel[data-village-ballot="plains"]');
  await party.waitFor();await plains.waitFor();
- const msg=await party.innerText();
+ const coverage=ballot=>p.locator('.village-source-info [data-village-ballot-coverage="'+ballot+'"]');
+ const msg=await coverage('party').textContent();
  assert.match(msg,/22\/22 县市/);assert.doesNotMatch(msg,/其余县市待核|其他县市待核/);
- assert.match(await plains.innerText(),/22\/22 县市.*部分合报、历史边界或个别字段仍待核/);assert.doesNotMatch(await plains.innerText(),/其余县市待核|其他县市待核/);
- const mountain=p.locator('.village-ballot-panel[data-village-ballot="mountain"]');
- assert.match(await mountain.innerText(),/22\/22 县市.*部分合报、历史边界或个别字段仍待核/);assert.doesNotMatch(await mountain.innerText(),/其余县市待核|其他县市待核/);
+ assert.match(await coverage('plains').textContent(),/22\/22 县市.*部分合报、历史边界或个别字段仍待核/);assert.doesNotMatch(await coverage('plains').textContent(),/其余县市待核|其他县市待核/);
+ const mountain=p.locator('.village-ballot-panel[data-village-ballot="mountain"]');await mountain.waitFor();
+ assert.match(await coverage('mountain').textContent(),/22\/22 县市.*部分合报、历史边界或个别字段仍待核/);assert.doesNotMatch(await coverage('mountain').textContent(),/其余县市待核|其他县市待核/);
+ for(const ballot of ['party','plains','mountain'])assert.equal(await coverage(ballot).isVisible(),false);
 });
 
 for(const co of ['09020','10001','10005','10008','10009','10010','10015'])test('2002 regional council '+co+' new whole-village reference actually colors and opens original results',{timeout:90000},async t=>{

@@ -535,7 +535,7 @@ function drawAllBallots(display,audit,scopeNotes){
  // Match the township overview's shared geographic framing without filling missing ballot data.
  for(const p of allData){if(!p.data)continue;const panel=combinedPanel(p,grid);withPanel(panel,()=>{for(const u of filtered()){const f=loaded.features.get(u.id);if(f)extent.push(f)}if(!state.town&&!state.unit)for(const fs of loaded.countyGeometry.values())extent.push(...fs)})}
  let first=true;for(const p of allData){const panelHost=el('section',undefined,'village-ballot-panel');panelHost.dataset.villageBallot=p.ballot;panelHost.append(el('h3',p.label,'village-ballot-heading'));grid.append(panelHost);if(!p.data){panelHost.append(note(p.readError?'资料读取失败：'+p.readError:'当前范围的该票种村里资料尚未收录或核实。'));panels.push(p);continue}
-  const scopeNotice=coverageNotice(p.dataset);if(scopeNotice)scopeNotes.append(note(p.label+" · "+scopeNotice));
+  const scopeNotice=coverageNotice(p.dataset);if(scopeNotice){const status=note(p.label+" · "+scopeNotice);status.dataset.villageBallotCoverage=p.ballot;scopeNotes.append(status)}
   const panel=combinedPanel(p,panelHost,first);panel.extent=extent;withPanel(panel,()=>{panel.rs=results();panel.singleRegionalContest=singleRegionalContest;drawMap(panel.rs,display,panel,scopeNotes)});
   if(panel.builder)first=false;panels.push(panel);
  }

@@ -5915,8 +5915,8 @@ test('Taipei 2001 indigenous legislative historical maps preserve whole reportin
   assert.deepEqual(members.filter(m=>!actualGroups.includes(m.id)).map(m=>m.id.split(':').at(-1)).sort(),['0381','1160','1176']);
   assert.equal(members.length,7);
   assert.ok(members.every(m=>m.n>=2));
-  assert.match(await p.locator('#villageTaipei2001IndigenousScope').innerText(),/合报不拆票/);
-  assert.match(await p.locator('#villageTaipei2001IndigenousScope').innerText(),/选举人数、实投、无效未印/);
+  assert.match(await p.locator('#villageTaipei2001IndigenousScope').textContent(),/合报不拆票/);
+  assert.match(await p.locator('#villageTaipei2001IndigenousScope').textContent(),/选举人数、实投、无效未印/);
   const u=s.units.find(x=>Object.hasOwn(s.historicalReferenceScope.combinedCodes,x.id)&&x.statistics.valid_votes>0);
   assert.ok(u);await p.selectOption('#villageTownFilter',u.townCode);
   const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');
@@ -5939,8 +5939,8 @@ test('Presidential 2004 village initial count stays separate from national judic
  await p.locator('#villagePresident2004InitialScope').waitFor({state:'attached'});
  const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('63000');return {units:d.units.length,matches:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
  assert.deepEqual(d,{units:449,matches:442,combined:0,status:'historical_reference',exact:false});
- assert.match(await p.locator('#villagePresident2004InitialScope').innerText(),/6,461,177.*6,435,614/);
- assert.match(await p.locator('#villagePresident2004InitialScope').innerText(),/下级司法重验票数未取得/);
+ assert.match(await p.locator('#villagePresident2004InitialScope').textContent(),/6,461,177.*6,435,614/);
+ assert.match(await p.locator('#villagePresident2004InitialScope').textContent(),/下级司法重验票数未取得/);
  const u=s.units.find(x=>Object.hasOwn(s.historicalReferenceScope.unitCodes,x.id)&&x.statistics.valid_votes>0);
  await p.selectOption('#villageTownFilter',u.townCode);
  const path=p.locator('#villageMap path[data-unit="'+u.id+'"]');await path.waitFor();await path.focus();await p.keyboard.press('Enter');
@@ -5983,7 +5983,7 @@ test('Historical Penghu Huxi variant, Shili corroborated reference and Magong un
   const shili=s.units.find(u=>u.id===s.penghuShiliReferenceSupplement.unitId);assert.ok(shili&&['時裡里','嵵裡里'].includes(shili.nameOfficial));
   assert.equal(await p.evaluate(id=>HistoryVillages.getData().matches.get(id)?.id,shili.id),'10016010031');
   assert.equal(await p.locator('#villageMap path[data-unit="'+shili.id+'"]').count(),1);
-  assert.match(await p.locator('#villagePenghuHistoricReferenceSupplement').innerText(),/非当届法定边界/);
+  assert.match(await p.locator('#villagePenghuHistoricReferenceSupplement').textContent(),/非当届法定边界/);
   const held=s.units.filter(u=>['新復里','復興里','長安里'].includes(u.nameOfficial));
   for(const u of held)assert.equal(await p.locator('#villageMap path[data-unit="'+u.id+'"]').count(),0);
   for(const name of [year===1992?'果葉村':'菓葉村','西文里',shili.nameOfficial]){

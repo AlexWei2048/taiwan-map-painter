@@ -558,7 +558,9 @@ test('Official Form 8 grouped village results preserve five district scopes',{ti
   await block.locator('[data-reference-village]').nth(count-1).waitFor();
   assert.equal(await block.locator('[data-reference-village]').count(),count);
   assert.match(await block.textContent(),/非投票日法定界线/);
+  const sourceInfo=block.locator('.by-village-reference .village-source-info');assert.equal(await sourceInfo.evaluate(e=>e.open),false);await sourceInfo.locator(':scope > summary').click();
   assert.equal(await block.getByRole('link',{name:'内政部统计地理资讯平台'}).getAttribute('href'),'https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482');
+  await sourceInfo.locator(':scope > summary').click();
   assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
   await page.locator('#byElectionLevel').selectOption('town');
   await page.locator('#byElectionTown').selectOption(town);
@@ -976,7 +978,7 @@ test('Official Pingtung 2015 shows 148 independent villages and six whole report
  assert.match(await b.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不作单村里着色/);
  const g=b.getByRole('region',{name:'跨村里合报得票与投票统计'});assert.equal(await g.locator('tbody tr').count(),6);const groups=b.locator('[data-reference-group]');await groups.nth(5).waitFor();assert.equal(await groups.count(),6);
  await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionTown').selectOption('來義鄉');await open();
- await g.locator('tbody tr').first().waitFor();assert.match(await b.textContent(),/来义乡缺完整的独立村里票表/);assert.equal(await s.count(),0);await groups.nth(1).waitFor();assert.equal(await groups.count(),2);
+ await g.locator('tbody tr').first().waitFor();await b.getByText(/来义乡缺完整的独立村里票表/).waitFor();assert.match(await b.textContent(),/来义乡缺完整的独立村里票表/);assert.equal(await s.count(),0);await groups.nth(1).waitFor();assert.equal(await groups.count(),2);
  await page.locator('#byElectionTown').selectOption('新園鄉');await open();
  await s.nth(14).waitFor();assert.equal(await s.count(),15);
  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计'}).locator('tbody tr').count(),15);

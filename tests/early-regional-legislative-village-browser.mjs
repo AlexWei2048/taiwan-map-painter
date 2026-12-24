@@ -17,7 +17,7 @@ test('2001 Lienchiang corrected nine groups preserve all votes, nine reference s
  assert.deepEqual(observed,{units:9,single:3,groups:6,valid:4552,reference:'historical_reference',legal:false,held:[]});
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),9);
  assert.equal(await p.locator('#villageMap [data-combined-members]').count(),6);
- assert.match(await p.locator('#villageMatsu2001Scope').innerText(),/整组着色不拆票/);
+ assert.match(await p.locator('#villageMatsu2001Scope').textContent(),/整组着色不拆票/);
  await p.selectOption('#villageTownFilter','09007010');
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),4);
  const loc=p.locator('#villageMap path[data-unit="04:002:01:001:0002"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
@@ -30,7 +30,7 @@ for(const year of [1995,1998])test(year+' Lienchiang regional: original whole re
  const s=JSON.parse(await readFile(new URL('../assets/village-elections/'+year+'-legislative-regional/09007.json',import.meta.url)));
  await p.goto(base+'#/history/legislative/'+year+'/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');await p.locator('#villageMatsuEarlyScope').waitFor({state:'attached'});
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),year===1995?7:8);assert.equal(await p.locator('#villageMap [data-combined-members]').count(),7);
- assert.match(await p.locator('#villageMatsuEarlyScope').innerText(),/整组着色不拆票|完整组着色不拆票/);
+ assert.match(await p.locator('#villageMatsuEarlyScope').textContent(),/整组着色不拆票|完整组着色不拆票/);
  await p.selectOption('#villageTownFilter','09007010');
  const u=s.units[year===1995?0:1];await p.selectOption('#villageFilter',u.id);const d=p.locator('#villageDetail');await d.waitFor();const txt=await d.innerText();assert.match(txt,year===1995?/经泽村/:/福澳村/);assert.ok(txt.includes(String(u.statistics.valid_votes)));assert.equal(await d.locator('a[href*="matsunews/'+year+'_12.pdf"]').count(),1);assert.deepEqual(errs,[]);
 });
