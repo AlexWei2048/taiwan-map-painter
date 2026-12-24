@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "reviewedMain": "579d9defc0ca3a806a27be856fc1b902b05e80e4",
+  "candidate": "fe5330868fbbb39f3b819404f01967cd2dc23f67",
+  "scope": "1994-01-29 南投县议员完整73候选、37当选，性别字段19个空值，及归仁乡获选人一个空值",
+  "originalOfficialCountyProfile": {
+    "pin": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+    "path": "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json",
+    "originalMemberSHA256": "b83b963dbfd685f880cf221197b54cb2bc7548d0df47978fdb228074e6bf2d3b",
+    "sourceArchiveSHA256": "b2e35ae198d922e3cb1a09c6d4515689d82f68a4f0151a316644f46f2153726d",
+    "exact1994Row": [
+      "第13屆",
+      "The 13th Term",
+      83,
+      1,
+      29,
+      360037,
+      73,
+      64,
+      9,
+      275659,
+      271015,
+      4644,
+      37,
+      31,
+      6,
+      76.56,
+      50.68
+    ],
+    "sourceReplay": "现存已验原表记录及哈希逐字段复核一致；本次未重新下载RAR，不宣称重新取得原表。"
+  },
+  "independentSourceReplays": [
+    {
+      "name": "簡慈慧",
+      "family": "CEC",
+      "sha256": "278d993b60ffa7ec820b6877d9e455526c6c74c2cccd964fafbff0cc0068dee2",
+      "bytes": 9767636,
+      "locator": "1996国大代表南投县第一选区公报固定原件；独立下载指纹与先前视觉核验完全相同。非1994逐人原公报。"
+    },
+    {
+      "name": "張文霙",
+      "family": "regional_public_reporting",
+      "sha256": "f842600aa3bcdb8f53f37f1f9750dd488a876e735138c797db24cead51f21136",
+      "bytes": 67514,
+      "locator": "同一地方报告列中寮模范母亲暨前县议员身份，文字实际核对。"
+    },
+    {
+      "name": "莊顏金鶯",
+      "family": "CEC local commission",
+      "sha256": "d318ecae7f27ed3d18ba40dab67a32378190b8fe8a451eef41e6ea2cee30a32f",
+      "bytes": 263635,
+      "locator": "地方选委会第315次会议第3页女性代词，实际PDF逐字复放。"
+    }
+  ],
+  "primarySourceStatus": {
+    "NCCU": {
+      "status": "unchecked",
+      "scope": "本轮未取得目标19人1994同场逐人性别值；已核簡慈慧1996名册女，不冒称1994同值"
+    },
+    "TaiwanVotes": {
+      "status": "unchecked",
+      "scope": "目标同场逐人性别未获独立原始记录，本次不宣称无记录"
+    },
+    "CEC": {
+      "status": "unchecked",
+      "scope": "目标19人当届逐人登记性别未独立取得；前述不同届公报、同姓名身份及地方官方原件仅作独立旁证"
+    }
+  },
+  "adjudication": "只在原官方完整候选、当选、逐区总票精确闭合及三位唯一女落选身份独立支持的前提下，采用全县女落选9−6=3、男落选64−31=33，已明确女落选全部3、男落选14，剩19项唯一数学确定。保留原缺项、来源、推导方法，不把推导称作逐人原印；不改票、推荐、现任、当选或边界。",
+  "runtimeVerification": "Root independently fetched exact candidate files, executed actual Local.loadCycle and official county source test, 3/3 passed including Guiren."
+}
