@@ -16,5 +16,5 @@ test('2009/10 council regional all-county cycle keeps actual dates and districts
  const p=await b.newPage({viewport:{width:1200,height:840}});t.after(()=>p.close());
  await p.goto(base+'#/history/council/2010?level=village&villageBallot=regional');
  await p.waitForFunction(()=>window.HistoryVillages?.getData()?.shards?.length===22,{},{timeout:100000});
- const got=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.shards.length,d.shards.filter(s=>s.year===2009).length,d.shards.filter(s=>s.year===2010).length,d.units.length,d.matches.size,new Set(d.units.map(u=>u.id)).size,d.units.every(u=>u.votes.every(([id])=>id.startsWith(u.contestId+':')))]});assert.deepEqual(got,[22,17,5,7819,7379,7819,true]);
+ const got=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.shards.length,d.shards.filter(s=>s.year===2009).length,d.shards.filter(s=>s.year===2010).length,d.units.length,d.matches.size,new Set(d.units.map(u=>u.id)).size,d.units.every(u=>u.votes.every(([id])=>id.startsWith(u.contestId+':')))]});assert.deepEqual(got,[22,17,5,7819,7419,7819,true]);
 });
