@@ -2836,17 +2836,26 @@ function appendExportLabelCoverage(root,rows,x,y,width){
 
 function exportSvg(){
  const spec=sceneSpec(),winnerRows=exportPredictionWinnerRows(),tableLayout=winnerRows.length?exportPredictionTableLayout(winnerRows):null;
- const coreWidth=tableLayout?tableLayout.width+80:1200,contentWidth=coreWidth-80,contentHeight=Math.round(contentWidth*spec.height/spec.width);
- const titleLines=wrapExportText(exportMapTitle(),(contentWidth-40)/26),titleExtra=Math.max(0,titleLines.length-1)*34;
+ const coreWidth=tableLayout?tableLayout.width+80:1200,contentWidth=coreWidth-80;
+ // Historical exports lay out the legend beside the fitted map, rather than
+ // exporting the empty on-screen footer that was reserved for the legend.
+ const compactHistory=typeof History2022View!=='undefined'&&History2022View.active()&&!!$('legend')?.querySelector('rect');
+ const mapSceneHeight=compactHistory?Math.min(spec.height,spec.height-furnitureFooterHeight()+64):spec.height;
+ const contentHeight=Math.round(contentWidth*mapSceneHeight/spec.width);
+ const titleText=exportMapTitle(),titleParts=compactHistory?titleText.split(' · '):[titleText];
+ const titleLines=wrapExportText(titleParts[0],(contentWidth-40)/(compactHistory?30:26)),subtitleLines=titleParts.length>1?wrapExportText(titleParts.slice(1).join(' · '),(contentWidth-40)/17):[];
+ const titleExtra=Math.max(0,titleLines.length-1)*36+subtitleLines.length*24;
  const noteLayout=exportNoteLayout(state.exportSettings.note,contentWidth);
  const mapY=(noteLayout.height?88+noteLayout.height:78)+titleExtra;
  const root=svgEl('svg',{xmlns:NS,width:coreWidth,height:1,viewBox:'0 0 '+coreWidth+' 1'});
  root.append(svgEl('rect',{width:coreWidth,height:1,fill:'#fff'}));
  const style=svgEl('style');style.textContent='path{stroke-linejoin:round}text{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif}';root.append(style);
- const title=svgEl('text',{x:60,y:54,fill:'#294a3a','font-size':26,'font-weight':500});
- title.setAttribute('data-export-title','true');titleLines.forEach((line,i)=>{const span=svgEl('tspan',{x:60,dy:i?34:0});span.textContent=line;title.append(span)});root.append(title);
+ const title=svgEl('text',{x:60,y:54,fill:'#294a3a','font-size':compactHistory?30:26,'font-weight':compactHistory?650:500});
+ title.setAttribute('data-export-title','true');title.setAttribute('aria-label',titleText);titleLines.forEach((line,i)=>{const span=svgEl('tspan',{x:60,dy:i?36:0});span.textContent=line;title.append(span)});root.append(title);
+ if(subtitleLines.length){const sub=svgEl('text',{x:60,y:54+(titleLines.length-1)*36+24,fill:'#62796d','font-size':17,'font-weight':500,'data-export-subtitle':'true'});subtitleLines.forEach((line,i)=>{const span=svgEl('tspan',{x:60,dy:i?24:0});span.textContent=line;sub.append(span)});root.append(sub)}
+ const divider=compactHistory?svgEl('line',{x1:40,x2:coreWidth-40,y1:mapY-10,y2:mapY-10,stroke:'#dce5df','stroke-width':1,'data-export-heading-rule':'true'}):null;if(divider)root.append(divider);
  if(noteLayout.height)appendExportNote(root,noteLayout,72+titleExtra);
- const map=svgEl('svg',{x:40,y:mapY,width:contentWidth,height:contentHeight,viewBox:'0 0 '+spec.width+' '+spec.height,preserveAspectRatio:'xMidYMid meet'});
+ const map=svgEl('svg',{x:40,y:mapY,width:contentWidth,height:contentHeight,viewBox:'0 0 '+spec.width+' '+mapSceneHeight,preserveAspectRatio:'xMidYMid meet'});
  exportNumberRows=[];exportLabelExpected=[];
  try{
   for(const id of ['seatTiePatterns','predictionPatterns','insetFrames','canvasCoasts','regions','townBorders','districtBorders','borders','labels','mapFurniture','legend']){
@@ -2900,6 +2909,18 @@ function exportSvg(){
     wrapper.append(legend);root.append(wrapper);
     sidebarHeight=legendTop+legendHeight+24;
    }else sidebarHeight=ly+keyHeight+24;
+  }else if(compactHistory){
+   const legend=map.querySelector('[data-export-map-legend]'),values=legend?.dataset.historyBox?.split(',').map(Number);
+   const box=values?.length===4&&values.every(Number.isFinite)?{x:values[0],y:values[1],width:values[2],height:values[3]}:legendBox(spec);
+   if(legend&&state.legend.show&&box.width>0&&box.height>0){
+    const factor=contentWidth/spec.width,desiredWidth=Math.max(285,Math.min(Math.max(365,contentWidth*.28),box.width*factor*1.25));
+    // Scale the complete legend as a single vector block. If a particularly
+    // long candidate list cannot fit, expand the page rather than clip a row.
+    const legendScale=Math.min(desiredWidth/box.width,Math.max(factor,(contentHeight-16)/box.height));
+    const lx=40+contentWidth+24,legendTop=mapY+8;
+    legend.remove();const wrapper=svgEl('g',{transform:'translate('+(lx-box.x*legendScale)+','+(legendTop-box.y*legendScale)+') scale('+legendScale+')','data-export-legend-side':'true'});wrapper.append(legend);root.append(wrapper);
+    sidebarWidth=Math.max(0,Math.ceil(lx+box.width*legendScale+40-coreWidth));sidebarHeight=legendTop+box.height*legendScale+24;
+   }
   }
   const originalItems=exportLabelExpected.length?exportLabelExpected:currentItems();
   const detailY=mapY+contentHeight+(appendixHeight?appendixHeight+24:14);
@@ -2911,7 +2932,8 @@ function exportSvg(){
   const actualWidth=coreWidth+sidebarWidth;
   const winnerLayout=tableLayout?expandExportWinnerLayout(tableLayout,actualWidth-80):null;
   if(winnerRows.length)appendExportPredictionTable(root,winnerRows,tableY,winnerLayout);
-  let height=Math.max(sidebarHeight,mapY+contentHeight+72,coverageY+coverageHeight+32,winnerRows.length?tableY+winnerLayout.height+24:0);
+  let height=compactHistory?Math.ceil(Math.max(sidebarHeight,mapY+contentHeight+28,coverageHeight?coverageY+coverageHeight+24:0,winnerRows.length?tableY+winnerLayout.height+24:0)):Math.max(sidebarHeight,mapY+contentHeight+72,coverageY+coverageHeight+32,winnerRows.length?tableY+winnerLayout.height+24:0);
+  if(divider)divider.setAttribute('x2',actualWidth-40);
   root.setAttribute('width',actualWidth);root.setAttribute('height',height);root.setAttribute('viewBox','0 0 '+actualWidth+' '+height);
   root.firstChild?.setAttribute('width',actualWidth);root.firstChild?.setAttribute('height',height);
   return new XMLSerializer().serializeToString(root);

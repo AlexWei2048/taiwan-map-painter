@@ -5232,6 +5232,20 @@ test('Mobile canvas legend is readable below the map, with no duplicate or chang
  }
 });
 
+test('Export historical multi-ballot maps place the complete legend beside the map without a blank footer',{timeout:90000},async t=>{
+ const page=await pageFor(t,{width:1440,height:900},false);await page.goto(base+'#/history/council/2026');
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'council',year:2026})&&document.querySelector('#legend [data-seat-dot]'));
+ const stats=await page.evaluate(()=>{
+  const previous=state.exportSettings.winnerTable;state.exportSettings.winnerTable=false;let source;try{source=preparedExportSvg()}finally{state.exportSettings.winnerTable=previous}const doc=new DOMParser().parseFromString(source,'image/svg+xml'),root=doc.documentElement,map=doc.querySelector('svg[x][y][viewBox]'),legend=doc.querySelector('[data-export-map-legend]'),rail=doc.querySelector('[data-export-legend-side]');
+  const num=(el,key)=>Number(el?.getAttribute(key)),tr=rail?.getAttribute('transform')?.match(/^translate\(([-+.\deE]+),([-+.\deE]+)\) scale\(([-+.\deE]+)\)$/),r=legend?.querySelector('rect'),lx=Number(tr?.[1])+num(r,'x')*Number(tr?.[3]),ly=Number(tr?.[2])+num(r,'y')*Number(tr?.[3]);
+  return {width:num(root,'width'),height:num(root,'height'),mapX:num(map,'x'),mapY:num(map,'y'),mapW:num(map,'width'),mapH:num(map,'height'),lx,ly,legendRight:lx+num(r,'width')*Number(tr?.[3]),legendBottom:ly+num(r,'height')*Number(tr?.[3]),legendCount:doc.querySelectorAll('[data-export-map-legend]').length,dots:legend?.querySelectorAll('[data-seat-dot]').length,rows:legend?.querySelectorAll('[data-seat-legend-row]').length,panels:map?.querySelectorAll('[data-electorate-labels]').length,scale:!!map?.querySelector('[data-decoration="scale-bar"]'),north:!!map?.querySelector('[data-decoration="north-arrow"]')};
+ });
+ assert.equal(stats.legendCount,1);assert.equal(stats.dots,919);assert.ok(stats.rows>=10&&stats.panels===3&&stats.scale&&stats.north);
+ assert.ok(stats.lx>=stats.mapX+stats.mapW+12&&stats.ly>=stats.mapY&&stats.ly<=stats.mapY+20,'Legend is top-aligned outside map');
+ assert.ok(stats.legendRight<stats.width&&stats.legendBottom<stats.height,'Full legend fits the output');
+ assert.ok(stats.height-Math.max(stats.mapY+stats.mapH,stats.legendBottom)<90,'No oversized blank footer');
+ assert.ok(stats.width/stats.height>1.15,'Combined map uses compact landscape composition');
+});
 test('Mobile historical seat legend stays complete outside the map camera and avoids hint overlap',async t=>{
  for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
   const page=await pageFor(t,viewport,false);
