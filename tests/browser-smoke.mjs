@@ -6212,4 +6212,12 @@ test('T1994 township partial source records are visible without fabricating vote
  await page.waitForFunction(()=>document.querySelector('#historyPartialTownshipReturns')?.textContent.includes('南投县'));
  assert.equal(await partial.getByText('七股乡',{exact:true}).count(),0);
  assert.match(await partial.innerText(),/南投市|埔里镇/);
+ await page.locator('#historyCounty').selectOption('花莲县');
+ await page.waitForFunction(()=>document.querySelector('#historyPartialTownshipReturns')?.textContent.includes('光复乡'));
+ assert.match(await partial.locator('tr').filter({hasText:'花莲市'}).filter({hasText:'68,793'}).first().innerText(),/68,793/,'mixed winner + profile record retains both tables');
+ await page.locator('#historyCounty').selectOption('');
+ await page.locator('#historyScale').selectOption('town');
+ await page.locator('#historyTownFocus').selectOption(JSON.stringify(['台南县','七股乡']));
+ await page.waitForFunction(()=>document.querySelector('#historyCounty').value==='台南县'&&document.querySelector('#historyTownFocus').value==='七股乡');
+ assert.match(await partial.innerText(),/19,927/);
 });

@@ -1635,8 +1635,13 @@
   }
  }
  // Supplemental evidence is view-only: never append it to db, snapshot.rows, seats or map aggregates.
+ function partialTownshipScope(scopeCounty='',scopeTown=''){
+  if(!scopeCounty&&scopeTown.startsWith('[')){try{const [c,t]=JSON.parse(scopeTown);if(typeof c==='string'&&typeof t==='string')return [c,t]}catch(e){/* retain literal scope */}}
+  return [scopeCounty,scopeTown];
+ }
  function partialTownshipRecords(scopeCounty='',scopeTown=''){
   if(!partialTownship())return [];
+  [scopeCounty,scopeTown]=partialTownshipScope(scopeCounty,scopeTown);
   return (snapshotData.partialTownshipReturns||[]).filter(r=>!scopeCounty||norm(r.county)===scopeCounty).map(record=>{
    if(!scopeTown)return record;
    const selected=Object.fromEntries(['winners','other_candidates','unverified_winners','profiles'].filter(k=>Array.isArray(record[k])).map(k=>[k,record[k].filter(x=>norm(x.town)===scopeTown)]));
@@ -1645,6 +1650,7 @@
   }).filter(Boolean);
  }
  function renderPartialTownshipReturns(scopeCounty=county,scopeTown=townFocus,dialog=false){
+  [scopeCounty,scopeTown]=partialTownshipScope(scopeCounty,scopeTown);
   const anchor=el(dialog?'historyDialogMessage':'historySummary');if(!anchor)return;
   const id=dialog?'historyPartialTownshipDialog':'historyPartialTownshipReturns';
   let details=el(id);
@@ -1695,15 +1701,17 @@
      list.append(item);
     }
     details.append(intro,list);
-   }else if(record.profiles?.length){
+   }
+   if(record.profiles?.length){
+    const profileIntro=document.createElement('p');
     const countywide=record.summary_scope==='county';
     const hasWinners=record.profiles.some(profile=>profile.winner_name);
     const hasCandidateCounts=record.profiles.some(profile=>Number.isFinite(profile.candidate_count));
     const hasCandidateNames=record.profiles.some(profile=>profile.candidate_names?.length);
     const hasGenderCounts=record.profiles.some(p=>Number.isInteger(p.male_candidates)&&Number.isInteger(p.female_candidates));
     const hasPreviousWinner=record.profiles.some(p=>p.previous_election_winner);
-    intro.textContent=norm(record.county)+' · '+record.election_date+' 投票 · '+(countywide?'全县投票统计。':'乡镇市投票统计。')+'部分候选人得票待核。';
-    if(record.profile_candidate_total)intro.append(' 全县 '+record.profile_candidate_total+' 人参选。');
+    profileIntro.textContent=norm(record.county)+' · '+record.election_date+' 投票 · '+(countywide?'全县投票统计。':'乡镇市投票统计。')+'部分候选人得票待核。';
+    if(record.profile_candidate_total)profileIntro.append(' 全县 '+record.profile_candidate_total+' 人参选。');
     const wrap=document.createElement('div');wrap.className='history-table-wrap';
     const table=document.createElement('table');table.className='history-candidate-table';
     const head=table.createTHead().insertRow();
@@ -1729,7 +1737,7 @@
       row.insertCell().textContent=value==null||value===''?'—':typeof value==='number'?value.toLocaleString('zh-CN'):value;
      }
     }
-    wrap.append(table);details.append(intro,wrap);
+    wrap.append(table);details.append(profileIntro,wrap);
    }
    const citation=document.createElement('p');
    for(const evidence of [record,record.county_summary,record.candidate_roster_source,record.profile_detail_source,...(record.winners||[]),...(record.other_candidates||[])].filter(Boolean)){
