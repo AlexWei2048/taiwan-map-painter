@@ -10,7 +10,7 @@ test('village preload and script execution both use the same released cache keys
  const doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{actual.push(n.src);n.onload()}}};
  loader.domScriptPreloader(doc)(files);
  for(const f of files)await loader.domScriptLoader(doc)(f);
- const requiredVersions=['20261224-penghu-nantou-v1','20261224-clean-map-notes-v1','20261224-verified-indigenous-v8','20261223-all-map-layout-v1'];
+ const requiredVersions=['20261224-four-office-maps-v1','20261224-export-typography-v1','20261224-verified-indigenous-v8','20261224-export-typography-v1'];
  // Runtime references changed; the election data manifest itself did not.
  const manifestVersion='20261224-verified-indigenous-v8';
  A.ok(read('history-villages.js').includes('manifest.json?v='+manifestVersion),'village manifest uses the newly released cache key');
@@ -18,7 +18,7 @@ test('village preload and script execution both use the same released cache keys
  const expected=files.map((f,i)=>f+'?v='+requiredVersions[i]);
  const bootstrap=read('index.html');
  const repair=bootstrap.indexOf('<script defer src="village-geometry-repair.js?v=20261221-geometry-precision2">');
- const app=bootstrap.indexOf('<script defer src="app.js?v=20261224-export-layout-v2-bottom">');
+ const app=bootstrap.indexOf('<script defer src="app.js?v=20261224-export-layout-v3-typography">');
  A.ok(repair>=0&&app>repair,'versioned village repair runs before the app');
  A.deepEqual(pre,expected);A.deepEqual(actual,expected);
 });

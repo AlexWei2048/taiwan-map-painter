@@ -5118,9 +5118,10 @@ test('Early historical province and assembly map geometry, badges and fitted SVG
  const exported=await page.evaluate(({svg,fitted})=>{
   const doc=new DOMParser().parseFromString(svg,'image/svg+xml');
   const map=[...doc.querySelectorAll('svg')].find(n=>n.getAttribute('id')==='earlyHistoryMap')||[...doc.querySelectorAll('svg')].find(n=>n.querySelector('[data-early-seat-badges]')&&n.getAttribute('viewBox')===fitted);
-  return {valid:!doc.querySelector('parsererror'),hasFit:!!map&&map.getAttribute('viewBox')===fitted,badges:doc.querySelectorAll('[data-early-seat-badges]').length,scale:doc.querySelectorAll('[data-decoration="scale-bar"]').length};
+  return {valid:!doc.querySelector('parsererror'),hasFit:!!map&&map.getAttribute('viewBox')===fitted,badges:doc.querySelectorAll('[data-early-seat-badges]').length,scale:doc.querySelectorAll('[data-decoration="scale-bar"]').length,calibrated:[...doc.querySelectorAll('[data-decoration="scale-bar"]')].every(b=>Math.abs(Number(b.dataset.length)-Number(b.dataset.distanceKm)*Number(b.dataset.pixelsPerKm))<1e-7),northFont:doc.querySelector('[data-decoration="north-arrow"] text')?.getAttribute('font-size')};
  },{svg,fitted});
  assert.ok(exported.valid&&exported.hasFit&&exported.badges>0&&exported.scale>0,'SVG uses complete fitted map and includes seats and scale');
+ assert.ok(exported.calibrated);assert.equal(exported.northFont,'13');
  assert.equal(await page.locator('#earlyHistoryMap').getAttribute('viewBox'),zoomed,'Export does not change live zoom');
  await openEarly('national-assembly',1991);
  await page.locator('#historyCounty').selectOption('台北市');
@@ -6130,4 +6131,20 @@ test('Archive all twenty-two counties retain fitted extent and every township re
   assert.ok(c.extent/town.extent>.82&&c.extent/town.extent<1.18,county+' no drastic default extent change');zones+=town.paths;printed+=town.names;
  }
  assert.equal(zones,368);assert.ok(printed>=340,'full place names should dominate reference indices');
+});
+
+test('Village multi-ballot export lays out equal effective labels and locally calibrated scale bars',{timeout:120000},async t=>{
+ const page=await pageFor(t,{width:1440,height:900},false);
+ await page.goto(base+'#/history/council/2026/台北市?level=village&villageBallot=all');
+ await page.waitForFunction(()=>document.querySelectorAll('[data-village-ballot-map]').length===3&&window.HistoryVillages?.preparedSvg,{},{timeout:90000});
+ const panels=await page.evaluate(()=>{
+  const d=new DOMParser().parseFromString(window.HistoryVillages.preparedSvg(),'image/svg+xml');
+  return [...d.querySelectorAll('[data-export-village-map]')].map(m=>{
+   const scale=Number(m.getAttribute('width'))/Number(m.getAttribute('viewBox').split(' ')[2]);
+   const b=m.querySelector('[data-decoration="scale-bar"]'),n=m.querySelector('[data-decoration="north-arrow"] text');
+   return {fonts:[...m.querySelectorAll('text[data-label-tier]')].map(n=>Number(n.getAttribute('font-size'))*scale),north:Number(n.getAttribute('font-size')),length:Number(b.dataset.length),km:Number(b.dataset.distanceKm),step:Number(b.dataset.pixelsPerKm),scale};
+  });
+ });
+ assert.equal(panels.length,3);
+ for(const p of panels){assert.ok(p.fonts.length>0);assert.ok(p.fonts.every(f=>Math.abs(f-13)<.05));assert.equal(p.north,13);assert.ok(Math.abs(p.length-100)<.1);assert.ok(Math.abs(p.length-p.km*p.step)<1e-6)}
 });
