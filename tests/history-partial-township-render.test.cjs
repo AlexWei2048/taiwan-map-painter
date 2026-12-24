@@ -77,3 +77,20 @@ test('nationwide supplemental panel is accessible and initially collapsed, with 
  assert.ok(rows.length>200);
  assert.ok(rows.some(r=>r[0]==='七股鄉'&&r.includes('19,927')));
 });
+
+
+test('Pingtung 33 original statistics and four sole-candidate vote values render with concise derived-source markers',()=>{
+ const county=render('屏東縣');
+ assert.equal(county.rows.filter(r=>r.length===10).length,33);
+ assert.equal(county.rows.filter(r=>r.length===8).length,33);
+ assert.equal(county.open,true);assert.equal(county.hidden,false);
+ for(const [town,name,votes] of [['霧臺鄉','柯啟川','1,632'],['瑪家鄉','馮寶成','2,819'],['春日鄉','李清標','2,361'],['獅子鄉','簡東明','2,066']]){
+  const row=county.rows.find(r=>r[0]===town&&r[2]===name);
+  assert.equal(row[1],'—');assert.equal(row[5],'—');assert.equal(row[6],votes+'推');assert.equal(row[7],'当选');
+ }
+ assert.equal(county.rows.filter(r=>r.length===8&&r[6]==='—').length,29);
+ assert.equal(county.links.filter(url=>url.includes('00000117.pdf')).length,5);
+ const focus=render('',JSON.stringify(['屏東縣','霧臺鄉']),true);
+ assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='霧臺鄉'));
+ assert.deepEqual(focus.rows.find(r=>r.length===10),['霧臺鄉','2,196','1,779','1,632','147','81.01%','1','1','0','柯啟川']);
+});
