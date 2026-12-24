@@ -1,0 +1,20 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const src = require('../sources/history-1994-township.json');
+const asset = require('../assets/history-local-1994.json');
+test('Guiren 1994 historical winner gender, source and runtime agree without inventing missing fields', () => {
+  assert.deepEqual(asset.partialTownshipReturns, src.partial_counties);
+  const rows = src.partial_counties.filter(c => c.county === '臺南縣').flatMap(c => c.winners || []).filter(w => w.town === '歸仁鄉' && w.name === '黃朝明');
+  assert.equal(rows.length, 1);
+  const w = rows[0];
+  assert.equal(w.gender, '男');
+  assert.equal(w.incumbent_at_election, true);
+  assert.equal(w.incumbent_method, 'historical_successive_term_roster_inference');
+  assert.equal(w.previous_term_holder, '黃朝明');
+  assert.equal(w.votes, null);
+  assert.equal(w.ballot_number, null);
+  assert.equal(w.party_recommendation, null);
+  assert.match(w.gender_source_url, /^https:\/\/old\.grps\.tn\.edu\.tw\//);
+  assert.match(w.gender_corroboration_url, /^https:\/\/judgment\.judicial\.gov\.tw\//);
+  assert.equal(w.gender_method, 'official_school_honorific_judicial_office_identity');
+});
