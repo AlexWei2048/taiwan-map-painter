@@ -13,6 +13,6 @@ test('2004 all legislative ballots separated, no pre-2008 party ballot',{timeout
  const p=await b.newPage({viewport:{width:1200,height:900}});t.after(()=>p.close());
  await p.goto(base+'#/history/legislative/2004/'+encodeURIComponent('屏东县')+'?level=village&villageBallot=all');
  await p.locator('.village-ballot-grid[data-ballot-count="3"]').waitFor();assert.equal(await p.locator('.village-ballot-panel').count(),3);
- for(const [b,n] of [['regional',326],['plains',324],['mountain',256]])assert.equal(await p.locator('.village-ballot-panel[data-village-ballot="'+b+'"] path[data-unit]').count(),n);
+ for(const [b,n] of [['regional',361],['plains',359],['mountain',327]])assert.equal(await p.locator('.village-ballot-panel[data-village-ballot="'+b+'"] path[data-unit]').count(),n);
  assert.equal(await p.locator('.village-ballot-panel[data-village-ballot="party"]').count(),0);
 });
