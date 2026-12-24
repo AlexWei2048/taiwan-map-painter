@@ -1,0 +1,8144 @@
+{
+  "status": "candidate_only_not_production",
+  "base": "d24e0ef87776d2d7272df20b6b77d628ec26d79e",
+  "scope": "2009-12-05 Pingtung City five ballots, eleven original compound village reporting ranges; no vote apportionment and no election-day legal boundary.",
+  "date": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "sourceGeometry": {
+    "url": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10013.json",
+    "sha256": "d5dd7d04bbf054d7ec0879df6a606cb9a8f7ccfd9ce66578ab74adecdbe4ecd1",
+    "sourceVersion": "10012 (2011 December atlas; existing project reference identifier 2011-01)",
+    "existingRegularAsset": "assets/village-history/2011-01-01/10013-2009-mayor-reference.json",
+    "existingRegularSHA256": "411c3d7c35fbb545ac058ce4216827e706ffc8f219579b592f9bad554a9e50a7",
+    "precision": 6,
+    "rawCityGeometries": 79,
+    "existingCitySingleGeometries": 55,
+    "existingCountySingleGeometries": 436,
+    "oldCitySymmetricDifferences": [],
+    "groupOverlaps": [],
+    "groupAreas": [
+      {
+        "name": "端正里、武廟里、大同里",
+        "area": 0.3858324244119954,
+        "memberAreaSum": 0.38583242441199533,
+        "unionType": "Polygon",
+        "symmetricDifference": 0
+      },
+      {
+        "name": "光榮里、民權里",
+        "area": 0.34721555605300225,
+        "memberAreaSum": 0.34721555605300225,
+        "unionType": "Polygon",
+        "symmetricDifference": 0
+      },
+      {
+        "name": "文明里、泰安里",
+        "area": 0.5302023068095051,
+        "memberAreaSum": 0.5302023068095051,
+        "unionType": "Polygon",
+        "symmetricDifference": 0
+      },
+      {
+        "name": "大埔里、必信里",
+        "area": 0.27762395288199715,
+        "memberAreaSum": 0.27762395288199715,
+        "unionType": "Polygon",
+        "symmetricDifference": 0
+      },
+      {
+        "name": "崇智里、崇禮里",
+        "area": 0.28773318417000193,
+        "memberAreaSum": 0.28773318417000204,
+        "unionType": "Polygon",
+        "symmetricDifference": 0
+      },
+      {
+        "name": "慶春里、楠樹里、扶風里",
+        "area": 0.3533637269095121,
+        "memberAreaSum": 0.3533637269095122,
+        "unionType": "Polygon",
+        "symmetricDifference": 0
+      },
+      {
+        "name": "安樂里、平和里",
+        "area": 0.20985771720698682,
+        "memberAreaSum": 0.20985771720698684,
+        "unionType": "Polygon",
+        "symmetricDifference": 0
+      },
+      {
+        "name": "金泉里、勝豐里",
+        "area": 0.3214299210724991,
+        "memberAreaSum": 0.3214299210724991,
+        "unionType": "Polygon",
+        "symmetricDifference": 0
+      },
+      {
+        "name": "永順里、永昌里",
+        "area": 0.22403936610948483,
+        "memberAreaSum": 0.22403936610948483,
+        "unionType": "Polygon",
+        "symmetricDifference": 0
+      },
+      {
+        "name": "一心里、義勇里",
+        "area": 2.2525649272820267,
+        "memberAreaSum": 2.2525649272820263,
+        "unionType": "Polygon",
+        "symmetricDifference": 0
+      },
+      {
+        "name": "興樂里、明正里",
+        "area": 1.0365900574319837,
+        "memberAreaSum": 1.036590057431984,
+        "unionType": "Polygon",
+        "symmetricDifference": 0
+      }
+    ],
+    "otherTownBoundingBoxIntersections": 0,
+    "newGeometryPath": "assets/village-history/2011-01-01/10013-2009-whole-groups.json",
+    "newGeometrySHA256": "e5fe96cf2c1de87411f009c29552c37ce7d548a5802d4309b12320d246a842ba"
+  },
+  "roster": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "snapshots": {
+      "101-12.zip": "eb1e4992f4cec6058657317d73d8b9e3b58cdb58c5d75d3f8ccebba8e5e0db44",
+      "98-06.zip": "4b6e4d8dba87ee315f2211583a93341b5b9566b1eea367832da1db0fd7abf7c2",
+      "98-12.zip": "492facf39fae0e4f9ce4705b59ef6a96d3926a21babe99ab5c2f3e5233f4bb88",
+      "99-03.zip": "949d7b91de0c96846348b3dd2739723f84d33cf95970c6ab06651e7f3b032dd5",
+      "99-06.zip": "a1daba08b3184467c79fa53bf8cd8fc4990e0557776723add19c41383e694de9",
+      "99-07.zip": "15af20482b8d624d4a73ce155eefcad15ab29c0b81d994d133fe9eef0e74972a",
+      "99-10.zip": "3105dec6a59bc22b48eb85cfe732c413e141ef0701b4325c163220b1b59b798e",
+      "99-11.zip": "8830cbe98893cf60ea72ff45655f1f37c43b30b25cf0682545c348b8339d8d36"
+    },
+    "wholeTownStableAcrossAllSnapshots": 79,
+    "members": [
+      [
+        [
+          "10013010006",
+          "端正里"
+        ],
+        [
+          "10013010003",
+          "武廟里"
+        ],
+        [
+          "10013010004",
+          "大同里"
+        ]
+      ],
+      [
+        [
+          "10013010001",
+          "光榮里"
+        ],
+        [
+          "10013010007",
+          "民權里"
+        ]
+      ],
+      [
+        [
+          "10013010002",
+          "文明里"
+        ],
+        [
+          "10013010005",
+          "泰安里"
+        ]
+      ],
+      [
+        [
+          "10013010008",
+          "大埔里"
+        ],
+        [
+          "10013010009",
+          "必信里"
+        ]
+      ],
+      [
+        [
+          "10013010010",
+          "崇智里"
+        ],
+        [
+          "10013010011",
+          "崇禮里"
+        ]
+      ],
+      [
+        [
+          "10013010017",
+          "慶春里"
+        ],
+        [
+          "10013010015",
+          "楠樹里"
+        ],
+        [
+          "10013010016",
+          "扶風里"
+        ]
+      ],
+      [
+        [
+          "10013010013",
+          "安樂里"
+        ],
+        [
+          "10013010014",
+          "平和里"
+        ]
+      ],
+      [
+        [
+          "10013010018",
+          "金泉里"
+        ],
+        [
+          "10013010019",
+          "勝豐里"
+        ]
+      ],
+      [
+        [
+          "10013010057",
+          "永順里"
+        ],
+        [
+          "10013010058",
+          "永昌里"
+        ]
+      ],
+      [
+        [
+          "10013010036",
+          "一心里"
+        ],
+        [
+          "10013010038",
+          "義勇里"
+        ]
+      ],
+      [
+        [
+          "10013010061",
+          "興樂里"
+        ],
+        [
+          "10013010062",
+          "明正里"
+        ]
+      ]
+    ],
+    "laterOfficialAmendment": {
+      "url": "https://web.cec.gov.tw/api/file/6fd29519-09b4-4103-8a56-c34daf39f5da.pdf#page=135",
+      "indexedOriginalExcerpt": "屏東市原79里1,549鄰，調整為59里1,320鄰，自110年9月6日起實施。",
+      "binaryDownloadReverified": false,
+      "scope": "2021 change, not 2009–2011; no present-day geometry substituted"
+    }
+  },
+  "originalArchiveFiles": [
+    {
+      "blob": "3010e9ff820bf10ccbc1238eb27689a2583d6203",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E5%B1%B1%E5%9C%B0%E8%AD%B0%E5%93%A1/elbase.csv",
+      "file": "elbase.csv",
+      "sha": "a00644e47aa7e0bc913f86439cb2c62077be49ff05c8241d8c77729278a76de1",
+      "size": 129889
+    },
+    {
+      "blob": "9828d9d68b9c9469641c76d5833535b2aa2e8ad6",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E5%B1%B1%E5%9C%B0%E8%AD%B0%E5%93%A1/elctks.csv",
+      "file": "elctks.csv",
+      "sha": "672568493a81c0ff3413e9e3a8bde5d9cb14cab8cfc40b634334a4d3362b0936",
+      "size": 1004894
+    },
+    {
+      "blob": "f70800f54ebe3ca04d1ab297eae35ee225ed97bb",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E5%B1%B1%E5%9C%B0%E8%AD%B0%E5%93%A1/elprof.csv",
+      "file": "elprof.csv",
+      "sha": "f5d87b7ba7b49522e5e233fe9e586c7591095016063e21fbec078f663a1a3d93",
+      "size": 703903
+    },
+    {
+      "blob": "35be6936fe0e89ea4caf9c89a45eb4b9de1de813",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E5%B9%B3%E5%9C%B0%E8%AD%B0%E5%93%A1/elbase.csv",
+      "file": "elbase.csv",
+      "sha": "177f03f975cfe46a195c6eb96daceef1b8ba9bab46dea6dae8c9fae2c6f0677a",
+      "size": 135240
+    },
+    {
+      "blob": "259f4ebf3cee81c0e184faf071f11ed996c6abf1",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E5%B9%B3%E5%9C%B0%E8%AD%B0%E5%93%A1/elctks.csv",
+      "file": "elctks.csv",
+      "sha": "780e2261ba618558a572cbcfec44dab4da715fec36a13a1f63d93e2f7a8fed7a",
+      "size": 1192247
+    },
+    {
+      "blob": "2177770e0596fe2ea3372bc69cd579dcc8a8839d",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E5%B9%B3%E5%9C%B0%E8%AD%B0%E5%93%A1/elprof.csv",
+      "file": "elprof.csv",
+      "sha": "27bcf02c0de286de79ebfb1545fdcf2fe26e1da7676e8477306a91312ac6aca1",
+      "size": 722547
+    },
+    {
+      "blob": "85161e8fa421bf2ba3628bc373bb0bccf57c5f95",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E5%8D%80%E5%9F%9F%E8%AD%B0%E5%93%A1/elbase.csv",
+      "file": "elbase.csv",
+      "sha": "36f5865a81c209457a92b5cbd7556091962d3637d7749d40d31dd81a9e205f7f",
+      "size": 204413
+    },
+    {
+      "blob": "c22730dca4ad4265d5283a155c55b5571e4e1548",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E5%8D%80%E5%9F%9F%E8%AD%B0%E5%93%A1/elctks.csv",
+      "file": "elctks.csv",
+      "sha": "2e7dc48f1f11a46eaeca08b105e0770fecb66c843e308daa1c6b7f85f92e46eb",
+      "size": 3898745
+    },
+    {
+      "blob": "95dbe67030196468b338179c88078a8f40a324f6",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E5%8D%80%E5%9F%9F%E8%AD%B0%E5%93%A1/elprof.csv",
+      "file": "elprof.csv",
+      "sha": "3a6439cfb26320da0b9607e0b9d677081dcf5d1ee23e7ce4fcde115f30065a2c",
+      "size": 721608
+    },
+    {
+      "blob": "87d393e1075b83ab69b31d43ac8ac7a2c42d8be8",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/elbase.csv",
+      "file": "elbase.csv",
+      "sha": "0a308e713ff14625a50d57b4792aa5e4004c0eaaf8e91747adcdca0535950dcb",
+      "size": 202644
+    },
+    {
+      "blob": "8947f5c6a309b2e51049a9c1fbc712f471bea1d9",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E7%B8%A3%E5%B8%82%E9%95%B7/elctks.csv",
+      "file": "elctks.csv",
+      "sha": "5b65fc1566a42b285644b318644f7e5acf30db3f57151385f94c41b71d87fdc8",
+      "size": 1930219
+    },
+    {
+      "blob": "c8d6f9cd6b2b1b77896fc63a4acc995dc85ff49c",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E7%B8%A3%E5%B8%82%E9%95%B7/elprof.csv",
+      "file": "elprof.csv",
+      "sha": "a713fefe5c6440ff5fba023b636c073adb3fc5ad54c7502f95670046249a524d",
+      "size": 1181917
+    },
+    {
+      "blob": "c61abeb0751e3004298640e35ca13a0f6361c745",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/elctks.csv",
+      "file": "elctks.csv",
+      "sha": "606968e595b85419017b6ef3f806cf9d094a6b23b955c3c59bec43d93e97cc02",
+      "size": 1333027
+    },
+    {
+      "blob": "e91e73f269b0aba37d79fd40e98abd32ba282b75",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/master/voteData/20091205-%E7%B8%A3%E5%B8%82%E9%95%B7%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E9%84%89%E9%8E%AE%E9%95%B7/%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/elprof.csv",
+      "file": "elprof.csv",
+      "sha": "c848016b1297b8b56f08182b4b8735958358f119ac48c017ed899c4de95ba3bc",
+      "size": 1055265
+    }
+  ],
+  "directCECSourcePinsNotRefetched": [
+    {
+      "name": "council-mountain-0",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T3/98cb3b9425094191c481e6c467b3a26f/L/10_013_00_000_0000.json",
+      "sha": "c6eb35986f5dd9dacbb11a5fe03ceb0702185c01f5d1def32abfa3ca793054c4"
+    },
+    {
+      "name": "council-mountain-1",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T3/98cb3b9425094191c481e6c467b3a26f/L/10_013_00_000_0000.json",
+      "sha": "a0bf956c79fbbdff5d9be3b93ba5d7579d364c6ff5e61c52ee54c4c2bf7aeac5"
+    },
+    {
+      "name": "council-plains-0",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T2/aeee6c746ad3d5c9a58aa6f6289dec5d/L/10_013_00_000_0000.json",
+      "sha": "2195eb834807c311555f91ac82d0c4afe05d157c4da8d9550226a21ea24ba486"
+    },
+    {
+      "name": "council-plains-1",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T2/aeee6c746ad3d5c9a58aa6f6289dec5d/L/10_013_00_000_0000.json",
+      "sha": "e64cf7cc847d8676a7f1a8b08626251962845196d15eba281ac045f7029e08bf"
+    },
+    {
+      "name": "council-regional-0",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/L/10_013_00_000_0000.json",
+      "sha": "7cbe2a9627258552fbed159de37765f17302aa2d33e86e735016fd9bfc5866ad"
+    },
+    {
+      "name": "council-regional-1",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/L/10_013_00_000_0000.json",
+      "sha": "7f9b57e8ce887ce8bae7ad6760ef0fe1b71d18c7e69df020983eb843d1a100f2"
+    },
+    {
+      "name": "mayor-regional-0",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/L/10_013_00_000_0000.json",
+      "sha": "5ff49065e84a0188cb51800fd98f05c0de4ce24ed76dd52507acdea362fb1929"
+    },
+    {
+      "name": "mayor-regional-1",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/L/10_013_00_000_0000.json",
+      "sha": "b2bbef0dd75d7f45aa86cfbb19914fee771af8970ee0af5679a7afa884879851"
+    },
+    {
+      "name": "township-regional-0",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_013_00_000_0000.json",
+      "sha": "150c761dfbfbf2e098d4685f6a6d29f0ab7eaab229ed08004b6e7cbeee0e7481"
+    },
+    {
+      "name": "township-regional-1",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_013_00_000_0000.json",
+      "sha": "901ec894cb52365a462f9152bc55187c4bd7903411f1c4aabacf1e5788647b2e"
+    }
+  ],
+  "sourceMethod": "Direct CEC fetch timed out; archived official electronic source mirrored in pinned GitHub blobs, independently retrieved and SHA256 verified for 14 files, exact row replay. Previous formal CEC direct/TaiwanVotes crosschecks unchanged.",
+  "rawRowReplay": [
+    {
+      "path": "assets/village-elections/2009-council-mountain/10013.json",
+      "id": "10:013:10:010:0001",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0001",
+        "端正里、武廟里、大同里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0001",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0001",
+          "0",
+          "2",
+          "0",
+          "0",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0001",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-mountain/10013.json",
+      "id": "10:013:10:010:0002",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0002",
+        "光榮里、民權里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0002",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0002",
+          "0",
+          "2",
+          "2",
+          "100",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0002",
+        "0",
+        "2",
+        "0",
+        "2",
+        "2",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "100",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-mountain/10013.json",
+      "id": "10:013:10:010:0003",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0003",
+        "文明里、泰安里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0003",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0003",
+          "0",
+          "2",
+          "0",
+          "0",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0003",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-mountain/10013.json",
+      "id": "10:013:10:010:0005",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0005",
+        "大埔里、必信里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0005",
+          "0",
+          "1",
+          "2",
+          "100",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0005",
+          "0",
+          "2",
+          "0",
+          "0",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0005",
+        "0",
+        "2",
+        "0",
+        "2",
+        "4",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "50",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-mountain/10013.json",
+      "id": "10:013:10:010:0006",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0006",
+        "崇智里、崇禮里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0006",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0006",
+          "0",
+          "2",
+          "1",
+          "100",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0006",
+        "0",
+        "1",
+        "0",
+        "1",
+        "1",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "100",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-mountain/10013.json",
+      "id": "10:013:10:010:0007",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0007",
+        "慶春里、楠樹里、扶風里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0007",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0007",
+          "0",
+          "2",
+          "1",
+          "100",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0007",
+        "0",
+        "1",
+        "0",
+        "1",
+        "1",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "100",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-mountain/10013.json",
+      "id": "10:013:10:010:0008",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0008",
+        "安樂里、平和里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0008",
+          "0",
+          "1",
+          "1",
+          "50",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0008",
+          "0",
+          "2",
+          "1",
+          "50",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0008",
+        "0",
+        "2",
+        "0",
+        "2",
+        "2",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "100",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-mountain/10013.json",
+      "id": "10:013:10:010:0009",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0009",
+        "金泉里、勝豐里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0009",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0009",
+          "0",
+          "2",
+          "1",
+          "100",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0009",
+        "0",
+        "1",
+        "0",
+        "1",
+        "2",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "50",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-mountain/10013.json",
+      "id": "10:013:10:010:0025",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0025",
+        "永順里、永昌里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0025",
+          "0",
+          "1",
+          "3",
+          "33.33",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0025",
+          "0",
+          "2",
+          "6",
+          "66.66",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0025",
+        "0",
+        "9",
+        "0",
+        "9",
+        "17",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "52.94",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-mountain/10013.json",
+      "id": "10:013:10:010:0044",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0044",
+        "一心里、義勇里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0044",
+          "0",
+          "1",
+          "5",
+          "55.55",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0044",
+          "0",
+          "2",
+          "4",
+          "44.44",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0044",
+        "0",
+        "9",
+        "0",
+        "9",
+        "17",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "52.94",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-mountain/10013.json",
+      "id": "10:013:10:010:0063",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0063",
+        "興樂里、明正里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0063",
+          "0",
+          "1",
+          "2",
+          "50",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "10",
+          "001",
+          "0063",
+          "0",
+          "2",
+          "2",
+          "50",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "10",
+        "001",
+        "0063",
+        "0",
+        "4",
+        "0",
+        "4",
+        "15",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "0",
+        "1",
+        "0",
+        "26.67",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-plains/10013.json",
+      "id": "10:013:08:010:0001",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0001",
+        "端正里、武廟里、大同里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "08",
+          "001",
+          "0001",
+          "0",
+          "1",
+          "1",
+          "100",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0001",
+        "0",
+        "1",
+        "0",
+        "1",
+        "1",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "100",
+        "100"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-plains/10013.json",
+      "id": "10:013:08:010:0002",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0002",
+        "光榮里、民權里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "08",
+          "001",
+          "0002",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0002",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "100"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-plains/10013.json",
+      "id": "10:013:08:010:0003",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0003",
+        "文明里、泰安里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "08",
+          "001",
+          "0003",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0003",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "100"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-plains/10013.json",
+      "id": "10:013:08:010:0005",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0005",
+        "大埔里、必信里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "08",
+          "001",
+          "0005",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0005",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "100"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-plains/10013.json",
+      "id": "10:013:08:010:0006",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0006",
+        "崇智里、崇禮里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "08",
+          "001",
+          "0006",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0006",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "100"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-plains/10013.json",
+      "id": "10:013:08:010:0007",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0007",
+        "慶春里、楠樹里、扶風里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "08",
+          "001",
+          "0007",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0007",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "100",
+        "100"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-plains/10013.json",
+      "id": "10:013:08:010:0008",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0008",
+        "安樂里、平和里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "08",
+          "001",
+          "0008",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0008",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "100"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-plains/10013.json",
+      "id": "10:013:08:010:0009",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0009",
+        "金泉里、勝豐里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "08",
+          "001",
+          "0009",
+          "0",
+          "1",
+          "1",
+          "100",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0009",
+        "0",
+        "1",
+        "0",
+        "1",
+        "1",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "100",
+        "100"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-plains/10013.json",
+      "id": "10:013:08:010:0025",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0025",
+        "永順里、永昌里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "08",
+          "001",
+          "0025",
+          "0",
+          "1",
+          "3",
+          "100",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0025",
+        "0",
+        "3",
+        "0",
+        "3",
+        "3",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "100",
+        "100"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-plains/10013.json",
+      "id": "10:013:08:010:0044",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0044",
+        "一心里、義勇里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "08",
+          "001",
+          "0044",
+          "0",
+          "1",
+          "1",
+          "100",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0044",
+        "0",
+        "1",
+        "0",
+        "1",
+        "4",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "25",
+        "100"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-plains/10013.json",
+      "id": "10:013:08:010:0063",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0063",
+        "興樂里、明正里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "08",
+          "001",
+          "0063",
+          "0",
+          "1",
+          "0",
+          "0",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "08",
+        "001",
+        "0063",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "100"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10013.json",
+      "id": "10:013:01:010:0001",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0001",
+        "端正里、武廟里、大同里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "1",
+          "19",
+          "2.14",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "2",
+          "91",
+          "10.25",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "3",
+          "53",
+          "5.97",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "4",
+          "9",
+          "1.01",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "5",
+          "48",
+          "5.41",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "6",
+          "49",
+          "5.52",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "7",
+          "79",
+          "8.9",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "8",
+          "31",
+          "3.49",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "9",
+          "5",
+          "0.56",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "10",
+          "13",
+          "1.46",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "11",
+          "73",
+          "8.22",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "12",
+          "31",
+          "3.49",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "13",
+          "17",
+          "1.91",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "14",
+          "40",
+          "4.5",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "15",
+          "34",
+          "3.83",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "16",
+          "23",
+          "2.59",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "17",
+          "75",
+          "8.45",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "18",
+          "32",
+          "3.6",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "19",
+          "48",
+          "5.41",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "20",
+          "117",
+          "13.19",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0001",
+        "0",
+        "887",
+        "5",
+        "892",
+        "1402",
+        "0",
+        "20",
+        "12",
+        "13",
+        "7",
+        "9",
+        "3",
+        "0",
+        "63.62",
+        "60"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10013.json",
+      "id": "10:013:01:010:0002",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0002",
+        "光榮里、民權里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "1",
+          "28",
+          "3.05",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "2",
+          "83",
+          "9.06",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "3",
+          "32",
+          "3.49",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "4",
+          "24",
+          "2.62",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "5",
+          "40",
+          "4.36",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "6",
+          "68",
+          "7.42",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "7",
+          "80",
+          "8.73",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "8",
+          "36",
+          "3.93",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "9",
+          "7",
+          "0.76",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "10",
+          "3",
+          "0.32",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "11",
+          "62",
+          "6.76",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "12",
+          "23",
+          "2.51",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "13",
+          "12",
+          "1.31",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "14",
+          "44",
+          "4.8",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "15",
+          "53",
+          "5.78",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "16",
+          "15",
+          "1.63",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "17",
+          "54",
+          "5.89",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "18",
+          "23",
+          "2.51",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "19",
+          "120",
+          "13.1",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "20",
+          "109",
+          "11.89",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0002",
+        "0",
+        "916",
+        "9",
+        "925",
+        "1419",
+        "0",
+        "20",
+        "12",
+        "13",
+        "7",
+        "9",
+        "3",
+        "0",
+        "65.19",
+        "60"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10013.json",
+      "id": "10:013:01:010:0003",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0003",
+        "文明里、泰安里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "1",
+          "21",
+          "3.58",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "2",
+          "23",
+          "3.92",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "3",
+          "25",
+          "4.26",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "4",
+          "42",
+          "7.16",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "5",
+          "44",
+          "7.5",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "6",
+          "59",
+          "10.06",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "7",
+          "49",
+          "8.36",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "8",
+          "33",
+          "5.63",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "9",
+          "0",
+          "0",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "10",
+          "4",
+          "0.68",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "11",
+          "54",
+          "9.21",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "12",
+          "25",
+          "4.26",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "13",
+          "17",
+          "2.9",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "14",
+          "26",
+          "4.43",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "15",
+          "32",
+          "5.46",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "16",
+          "33",
+          "5.63",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "17",
+          "34",
+          "5.8",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "18",
+          "9",
+          "1.53",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "19",
+          "11",
+          "1.87",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "20",
+          "45",
+          "7.67",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0003",
+        "0",
+        "586",
+        "3",
+        "589",
+        "981",
+        "0",
+        "20",
+        "12",
+        "13",
+        "7",
+        "9",
+        "3",
+        "0",
+        "60.04",
+        "60"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10013.json",
+      "id": "10:013:01:010:0005",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0005",
+        "大埔里、必信里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "1",
+          "14",
+          "1.53",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "2",
+          "93",
+          "10.18",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "3",
+          "14",
+          "1.53",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "4",
+          "16",
+          "1.75",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "5",
+          "36",
+          "3.94",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "6",
+          "51",
+          "5.58",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "7",
+          "55",
+          "6.02",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "8",
+          "48",
+          "5.25",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "9",
+          "5",
+          "0.54",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "10",
+          "39",
+          "4.27",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "11",
+          "62",
+          "6.79",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "12",
+          "35",
+          "3.83",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "13",
+          "18",
+          "1.97",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "14",
+          "12",
+          "1.31",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "15",
+          "17",
+          "1.86",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "16",
+          "15",
+          "1.64",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "17",
+          "61",
+          "6.68",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "18",
+          "35",
+          "3.83",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "19",
+          "164",
+          "17.96",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "20",
+          "123",
+          "13.47",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0005",
+        "0",
+        "913",
+        "10",
+        "923",
+        "1407",
+        "0",
+        "20",
+        "12",
+        "13",
+        "7",
+        "9",
+        "3",
+        "0",
+        "65.6",
+        "60"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10013.json",
+      "id": "10:013:01:010:0006",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0006",
+        "崇智里、崇禮里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "1",
+          "8",
+          "1.51",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "2",
+          "36",
+          "6.8",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "3",
+          "34",
+          "6.42",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "4",
+          "13",
+          "2.45",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "5",
+          "15",
+          "2.83",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "6",
+          "14",
+          "2.64",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "7",
+          "35",
+          "6.61",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "8",
+          "9",
+          "1.7",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "9",
+          "1",
+          "0.18",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "10",
+          "3",
+          "0.56",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "11",
+          "44",
+          "8.31",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "12",
+          "41",
+          "7.75",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "13",
+          "8",
+          "1.51",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "14",
+          "12",
+          "2.26",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "15",
+          "25",
+          "4.72",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "16",
+          "1",
+          "0.18",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "17",
+          "31",
+          "5.86",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "18",
+          "31",
+          "5.86",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "19",
+          "111",
+          "20.98",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "20",
+          "57",
+          "10.77",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0006",
+        "0",
+        "529",
+        "4",
+        "533",
+        "787",
+        "0",
+        "20",
+        "12",
+        "13",
+        "7",
+        "9",
+        "3",
+        "0",
+        "67.73",
+        "60"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10013.json",
+      "id": "10:013:01:010:0007",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0007",
+        "慶春里、楠樹里、扶風里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "1",
+          "17",
+          "1.68",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "2",
+          "135",
+          "13.39",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "3",
+          "41",
+          "4.06",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "4",
+          "18",
+          "1.78",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "5",
+          "54",
+          "5.35",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "6",
+          "39",
+          "3.86",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "7",
+          "93",
+          "9.22",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "8",
+          "23",
+          "2.28",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "9",
+          "10",
+          "0.99",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "10",
+          "6",
+          "0.59",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "11",
+          "61",
+          "6.05",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "12",
+          "109",
+          "10.81",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "13",
+          "16",
+          "1.58",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "14",
+          "28",
+          "2.77",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "15",
+          "45",
+          "4.46",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "16",
+          "18",
+          "1.78",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "17",
+          "99",
+          "9.82",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "18",
+          "68",
+          "6.74",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "19",
+          "30",
+          "2.97",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "20",
+          "98",
+          "9.72",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0007",
+        "0",
+        "1008",
+        "11",
+        "1019",
+        "1445",
+        "0",
+        "20",
+        "12",
+        "13",
+        "7",
+        "9",
+        "3",
+        "0",
+        "70.52",
+        "60"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10013.json",
+      "id": "10:013:01:010:0008",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0008",
+        "安樂里、平和里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "1",
+          "19",
+          "2.29",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "2",
+          "75",
+          "9.05",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "3",
+          "36",
+          "4.34",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "4",
+          "5",
+          "0.6",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "5",
+          "33",
+          "3.98",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "6",
+          "49",
+          "5.91",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "7",
+          "75",
+          "9.05",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "8",
+          "36",
+          "4.34",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "9",
+          "1",
+          "0.12",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "10",
+          "8",
+          "0.96",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "11",
+          "57",
+          "6.88",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "12",
+          "47",
+          "5.67",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "13",
+          "12",
+          "1.44",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "14",
+          "26",
+          "3.14",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "15",
+          "52",
+          "6.28",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "16",
+          "12",
+          "1.44",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "17",
+          "146",
+          "17.63",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "18",
+          "18",
+          "2.17",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "19",
+          "14",
+          "1.69",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "20",
+          "107",
+          "12.92",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0008",
+        "0",
+        "828",
+        "7",
+        "835",
+        "1336",
+        "0",
+        "20",
+        "12",
+        "13",
+        "7",
+        "9",
+        "3",
+        "0",
+        "62.5",
+        "60"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10013.json",
+      "id": "10:013:01:010:0009",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0009",
+        "金泉里、勝豐里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "1",
+          "15",
+          "1.81",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "2",
+          "75",
+          "9.06",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "3",
+          "52",
+          "6.28",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "4",
+          "8",
+          "0.96",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "5",
+          "25",
+          "3.02",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "6",
+          "43",
+          "5.19",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "7",
+          "51",
+          "6.16",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "8",
+          "27",
+          "3.26",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "9",
+          "91",
+          "11",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "10",
+          "11",
+          "1.33",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "11",
+          "46",
+          "5.56",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "12",
+          "26",
+          "3.14",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "13",
+          "12",
+          "1.45",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "14",
+          "18",
+          "2.17",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "15",
+          "29",
+          "3.5",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "16",
+          "41",
+          "4.95",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "17",
+          "62",
+          "7.49",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "18",
+          "79",
+          "9.55",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "19",
+          "37",
+          "4.47",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "20",
+          "79",
+          "9.55",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0009",
+        "0",
+        "827",
+        "8",
+        "835",
+        "1202",
+        "0",
+        "20",
+        "12",
+        "13",
+        "7",
+        "9",
+        "3",
+        "0",
+        "69.47",
+        "60"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10013.json",
+      "id": "10:013:01:010:0025",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0025",
+        "永順里、永昌里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "1",
+          "7",
+          "1.73",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "2",
+          "33",
+          "8.16",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "3",
+          "24",
+          "5.94",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "4",
+          "12",
+          "2.97",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "5",
+          "22",
+          "5.44",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "6",
+          "9",
+          "2.22",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "7",
+          "17",
+          "4.2",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "8",
+          "6",
+          "1.48",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "9",
+          "2",
+          "0.49",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "10",
+          "4",
+          "0.99",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "11",
+          "6",
+          "1.48",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "12",
+          "8",
+          "1.98",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "13",
+          "6",
+          "1.48",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "14",
+          "24",
+          "5.94",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "15",
+          "19",
+          "4.7",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "16",
+          "3",
+          "0.74",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "17",
+          "17",
+          "4.2",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "18",
+          "10",
+          "2.47",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "19",
+          "149",
+          "36.88",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "20",
+          "26",
+          "6.43",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0025",
+        "0",
+        "404",
+        "14",
+        "418",
+        "605",
+        "0",
+        "20",
+        "12",
+        "13",
+        "7",
+        "9",
+        "3",
+        "0",
+        "69.09",
+        "60"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10013.json",
+      "id": "10:013:01:010:0044",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0044",
+        "一心里、義勇里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "1",
+          "43",
+          "3.57",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "2",
+          "84",
+          "6.98",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "3",
+          "110",
+          "9.14",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "4",
+          "40",
+          "3.32",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "5",
+          "50",
+          "4.15",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "6",
+          "108",
+          "8.97",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "7",
+          "74",
+          "6.15",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "8",
+          "65",
+          "5.4",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "9",
+          "4",
+          "0.33",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "10",
+          "6",
+          "0.49",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "11",
+          "67",
+          "5.56",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "12",
+          "62",
+          "5.15",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "13",
+          "17",
+          "1.41",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "14",
+          "55",
+          "4.57",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "15",
+          "62",
+          "5.15",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "16",
+          "41",
+          "3.4",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "17",
+          "54",
+          "4.48",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "18",
+          "78",
+          "6.48",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "19",
+          "85",
+          "7.06",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "20",
+          "98",
+          "8.14",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0044",
+        "0",
+        "1203",
+        "6",
+        "1209",
+        "1949",
+        "0",
+        "20",
+        "12",
+        "13",
+        "7",
+        "9",
+        "3",
+        "0",
+        "62.03",
+        "60"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10013.json",
+      "id": "10:013:01:010:0063",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0063",
+        "興樂里、明正里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "1",
+          "31",
+          "3.25",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "2",
+          "69",
+          "7.24",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "3",
+          "57",
+          "5.98",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "4",
+          "17",
+          "1.78",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "5",
+          "37",
+          "3.88",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "6",
+          "123",
+          "12.9",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "7",
+          "70",
+          "7.34",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "8",
+          "49",
+          "5.14",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "9",
+          "5",
+          "0.52",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "10",
+          "14",
+          "1.46",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "11",
+          "84",
+          "8.81",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "12",
+          "35",
+          "3.67",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "13",
+          "33",
+          "3.46",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "14",
+          "25",
+          "2.62",
+          "!"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "15",
+          "56",
+          "5.87",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "16",
+          "10",
+          "1.04",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "17",
+          "60",
+          "6.29",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "18",
+          "22",
+          "2.3",
+          "-"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "19",
+          "24",
+          "2.51",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "20",
+          "132",
+          "13.85",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0063",
+        "0",
+        "953",
+        "3",
+        "956",
+        "1534",
+        "0",
+        "20",
+        "12",
+        "13",
+        "7",
+        "9",
+        "3",
+        "0",
+        "62.32",
+        "60"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10013.json",
+      "id": "10:013:00:010:0001",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0001",
+        "端正里、武廟里、大同里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "1",
+          "606",
+          "68.94",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "2",
+          "273",
+          "31.05",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0001",
+        "0",
+        "879",
+        "14",
+        "893",
+        "1403",
+        "0",
+        "2",
+        "1",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "63.65",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10013.json",
+      "id": "10:013:00:010:0002",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0002",
+        "光榮里、民權里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "1",
+          "551",
+          "60.08",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "2",
+          "366",
+          "39.91",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0002",
+        "0",
+        "917",
+        "11",
+        "928",
+        "1421",
+        "0",
+        "2",
+        "1",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "65.31",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10013.json",
+      "id": "10:013:00:010:0003",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0003",
+        "文明里、泰安里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "1",
+          "257",
+          "44.46",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "2",
+          "321",
+          "55.53",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0003",
+        "0",
+        "578",
+        "11",
+        "589",
+        "986",
+        "0",
+        "2",
+        "1",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "59.74",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10013.json",
+      "id": "10:013:00:010:0005",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0005",
+        "大埔里、必信里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "1",
+          "631",
+          "69.34",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "2",
+          "279",
+          "30.65",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0005",
+        "0",
+        "910",
+        "15",
+        "925",
+        "1415",
+        "0",
+        "2",
+        "1",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "65.37",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10013.json",
+      "id": "10:013:00:010:0006",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0006",
+        "崇智里、崇禮里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "1",
+          "377",
+          "71.94",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "2",
+          "147",
+          "28.05",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0006",
+        "0",
+        "524",
+        "10",
+        "534",
+        "789",
+        "0",
+        "2",
+        "1",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "67.68",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10013.json",
+      "id": "10:013:00:010:0007",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0007",
+        "慶春里、楠樹里、扶風里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "1",
+          "699",
+          "69.48",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "2",
+          "307",
+          "30.51",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0007",
+        "0",
+        "1006",
+        "19",
+        "1025",
+        "1451",
+        "0",
+        "2",
+        "1",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "70.64",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10013.json",
+      "id": "10:013:00:010:0008",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0008",
+        "安樂里、平和里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "1",
+          "556",
+          "67.72",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "2",
+          "265",
+          "32.27",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0008",
+        "0",
+        "821",
+        "17",
+        "838",
+        "1340",
+        "0",
+        "2",
+        "1",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "62.54",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10013.json",
+      "id": "10:013:00:010:0009",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0009",
+        "金泉里、勝豐里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "1",
+          "557",
+          "68",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "2",
+          "262",
+          "31.99",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0009",
+        "0",
+        "819",
+        "18",
+        "837",
+        "1205",
+        "0",
+        "2",
+        "1",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "69.46",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10013.json",
+      "id": "10:013:00:010:0025",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0025",
+        "永順里、永昌里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "1",
+          "190",
+          "46.34",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "2",
+          "220",
+          "53.65",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0025",
+        "0",
+        "410",
+        "20",
+        "430",
+        "627",
+        "0",
+        "2",
+        "1",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "68.58",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10013.json",
+      "id": "10:013:00:010:0044",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0044",
+        "一心里、義勇里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "1",
+          "555",
+          "46.63",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "2",
+          "635",
+          "53.36",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0044",
+        "0",
+        "1190",
+        "31",
+        "1221",
+        "1975",
+        "0",
+        "2",
+        "1",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "61.82",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10013.json",
+      "id": "10:013:00:010:0063",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0063",
+        "興樂里、明正里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "1",
+          "550",
+          "57.77",
+          "*"
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "2",
+          "402",
+          "42.22",
+          " "
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0063",
+        "0",
+        "952",
+        "8",
+        "960",
+        "1550",
+        "0",
+        "2",
+        "1",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "61.94",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10013.json",
+      "id": "10:013:00:010:0001",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0001",
+        "端正里、武廟里、大同里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "1",
+          "555",
+          "62.99",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0001",
+          "0",
+          "2",
+          "326",
+          "37",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0001",
+        "0",
+        "881",
+        "11",
+        "892",
+        "1402",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "63.62",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10013.json",
+      "id": "10:013:00:010:0002",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0002",
+        "光榮里、民權里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "1",
+          "503",
+          "54.73",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0002",
+          "0",
+          "2",
+          "416",
+          "45.26",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0002",
+        "0",
+        "919",
+        "9",
+        "928",
+        "1421",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "65.31",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10013.json",
+      "id": "10:013:00:010:0003",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0003",
+        "文明里、泰安里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "1",
+          "215",
+          "36.94",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0003",
+          "0",
+          "2",
+          "367",
+          "63.05",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0003",
+        "0",
+        "582",
+        "7",
+        "589",
+        "983",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "59.92",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10013.json",
+      "id": "10:013:00:010:0005",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0005",
+        "大埔里、必信里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "1",
+          "575",
+          "62.97",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0005",
+          "0",
+          "2",
+          "338",
+          "37.02",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0005",
+        "0",
+        "913",
+        "12",
+        "925",
+        "1411",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "65.56",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10013.json",
+      "id": "10:013:00:010:0006",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0006",
+        "崇智里、崇禮里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "1",
+          "333",
+          "63.54",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0006",
+          "0",
+          "2",
+          "191",
+          "36.45",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0006",
+        "0",
+        "524",
+        "10",
+        "534",
+        "788",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "67.77",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10013.json",
+      "id": "10:013:00:010:0007",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0007",
+        "慶春里、楠樹里、扶風里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "1",
+          "629",
+          "62.64",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0007",
+          "0",
+          "2",
+          "375",
+          "37.35",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0007",
+        "0",
+        "1004",
+        "18",
+        "1022",
+        "1446",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "70.68",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10013.json",
+      "id": "10:013:00:010:0008",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0008",
+        "安樂里、平和里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "1",
+          "503",
+          "61.04",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0008",
+          "0",
+          "2",
+          "321",
+          "38.95",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0008",
+        "0",
+        "824",
+        "13",
+        "837",
+        "1339",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "62.51",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10013.json",
+      "id": "10:013:00:010:0009",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0009",
+        "金泉里、勝豐里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "1",
+          "479",
+          "58.2",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0009",
+          "0",
+          "2",
+          "344",
+          "41.79",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0009",
+        "0",
+        "823",
+        "14",
+        "837",
+        "1205",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "69.46",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10013.json",
+      "id": "10:013:00:010:0025",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0025",
+        "永順里、永昌里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "1",
+          "169",
+          "40.72",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0025",
+          "0",
+          "2",
+          "246",
+          "59.27",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0025",
+        "0",
+        "415",
+        "15",
+        "430",
+        "625",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "68.8",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10013.json",
+      "id": "10:013:00:010:0044",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0044",
+        "一心里、義勇里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "1",
+          "466",
+          "38.83",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0044",
+          "0",
+          "2",
+          "734",
+          "61.16",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0044",
+        "0",
+        "1200",
+        "19",
+        "1219",
+        "1970",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "61.88",
+        "50"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10013.json",
+      "id": "10:013:00:010:0063",
+      "ok": true,
+      "base": [
+        "03",
+        "013",
+        "00",
+        "001",
+        "0063",
+        "興樂里、明正里"
+      ],
+      "voteRows": [
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "1",
+          "485",
+          "51.21",
+          " "
+        ],
+        [
+          "03",
+          "013",
+          "01",
+          "001",
+          "0063",
+          "0",
+          "2",
+          "462",
+          "48.78",
+          "*"
+        ]
+      ],
+      "statisticsRow": [
+        "03",
+        "013",
+        "01",
+        "001",
+        "0063",
+        "0",
+        "947",
+        "13",
+        "960",
+        "1549",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "61.98",
+        "50"
+      ]
+    }
+  ],
+  "cases": {
+    "council-mountain": [
+      {
+        "id": "10:013:10:010:0001",
+        "originalReportingKey": "10013:10:010:0001",
+        "archiveReportingKey": "03013:10:001:0001",
+        "originalReportingCode": "0001",
+        "contestId": "2009-council:屏东县:mountain:第10选举区",
+        "nameOfficial": "端正里、武廟里、大同里",
+        "name": "端正里、武庙里、大同里",
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第10选举区:1",
+            0
+          ],
+          [
+            "2009-council:屏东县:mountain:第10选举区:2",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:10:010:0002",
+        "originalReportingKey": "10013:10:010:0002",
+        "archiveReportingKey": "03013:10:001:0002",
+        "originalReportingCode": "0002",
+        "contestId": "2009-council:屏东县:mountain:第10选举区",
+        "nameOfficial": "光榮里、民權里",
+        "name": "光荣里、民权里",
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第10选举区:1",
+            0
+          ],
+          [
+            "2009-council:屏东县:mountain:第10选举区:2",
+            2
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 2,
+          "ballots_cast": 2,
+          "valid_votes": 2,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:10:010:0003",
+        "originalReportingKey": "10013:10:010:0003",
+        "archiveReportingKey": "03013:10:001:0003",
+        "originalReportingCode": "0003",
+        "contestId": "2009-council:屏东县:mountain:第10选举区",
+        "nameOfficial": "文明里、泰安里",
+        "name": "文明里、泰安里",
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第10选举区:1",
+            0
+          ],
+          [
+            "2009-council:屏东县:mountain:第10选举区:2",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 2,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:10:010:0005",
+        "originalReportingKey": "10013:10:010:0005",
+        "archiveReportingKey": "03013:10:001:0005",
+        "originalReportingCode": "0005",
+        "contestId": "2009-council:屏东县:mountain:第10选举区",
+        "nameOfficial": "大埔里、必信里",
+        "name": "大埔里、必信里",
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第10选举区:1",
+            2
+          ],
+          [
+            "2009-council:屏东县:mountain:第10选举区:2",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 4,
+          "ballots_cast": 2,
+          "valid_votes": 2,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:10:010:0006",
+        "originalReportingKey": "10013:10:010:0006",
+        "archiveReportingKey": "03013:10:001:0006",
+        "originalReportingCode": "0006",
+        "contestId": "2009-council:屏东县:mountain:第10选举区",
+        "nameOfficial": "崇智里、崇禮里",
+        "name": "崇智里、崇礼里",
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第10选举区:1",
+            0
+          ],
+          [
+            "2009-council:屏东县:mountain:第10选举区:2",
+            1
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1,
+          "ballots_cast": 1,
+          "valid_votes": 1,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:10:010:0007",
+        "originalReportingKey": "10013:10:010:0007",
+        "archiveReportingKey": "03013:10:001:0007",
+        "originalReportingCode": "0007",
+        "contestId": "2009-council:屏东县:mountain:第10选举区",
+        "nameOfficial": "慶春里、楠樹里、扶風里",
+        "name": "庆春里、楠树里、扶风里",
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第10选举区:1",
+            0
+          ],
+          [
+            "2009-council:屏东县:mountain:第10选举区:2",
+            1
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1,
+          "ballots_cast": 1,
+          "valid_votes": 1,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:10:010:0008",
+        "originalReportingKey": "10013:10:010:0008",
+        "archiveReportingKey": "03013:10:001:0008",
+        "originalReportingCode": "0008",
+        "contestId": "2009-council:屏东县:mountain:第10选举区",
+        "nameOfficial": "安樂里、平和里",
+        "name": "安乐里、平和里",
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第10选举区:1",
+            1
+          ],
+          [
+            "2009-council:屏东县:mountain:第10选举区:2",
+            1
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 2,
+          "ballots_cast": 2,
+          "valid_votes": 2,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:10:010:0009",
+        "originalReportingKey": "10013:10:010:0009",
+        "archiveReportingKey": "03013:10:001:0009",
+        "originalReportingCode": "0009",
+        "contestId": "2009-council:屏东县:mountain:第10选举区",
+        "nameOfficial": "金泉里、勝豐里",
+        "name": "金泉里、胜丰里",
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第10选举区:1",
+            0
+          ],
+          [
+            "2009-council:屏东县:mountain:第10选举区:2",
+            1
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 2,
+          "ballots_cast": 1,
+          "valid_votes": 1,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:10:010:0025",
+        "originalReportingKey": "10013:10:010:0025",
+        "archiveReportingKey": "03013:10:001:0025",
+        "originalReportingCode": "0025",
+        "contestId": "2009-council:屏东县:mountain:第10选举区",
+        "nameOfficial": "永順里、永昌里",
+        "name": "永顺里、永昌里",
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第10选举区:1",
+            3
+          ],
+          [
+            "2009-council:屏东县:mountain:第10选举区:2",
+            6
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 17,
+          "ballots_cast": 9,
+          "valid_votes": 9,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:10:010:0044",
+        "originalReportingKey": "10013:10:010:0044",
+        "archiveReportingKey": "03013:10:001:0044",
+        "originalReportingCode": "0044",
+        "contestId": "2009-council:屏东县:mountain:第10选举区",
+        "nameOfficial": "一心里、義勇里",
+        "name": "一心里、义勇里",
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第10选举区:1",
+            5
+          ],
+          [
+            "2009-council:屏东县:mountain:第10选举区:2",
+            4
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 17,
+          "ballots_cast": 9,
+          "valid_votes": 9,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:10:010:0063",
+        "originalReportingKey": "10013:10:010:0063",
+        "archiveReportingKey": "03013:10:001:0063",
+        "originalReportingCode": "0063",
+        "contestId": "2009-council:屏东县:mountain:第10选举区",
+        "nameOfficial": "興樂里、明正里",
+        "name": "兴乐里、明正里",
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第10选举区:1",
+            2
+          ],
+          [
+            "2009-council:屏东县:mountain:第10选举区:2",
+            2
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 15,
+          "ballots_cast": 4,
+          "valid_votes": 4,
+          "invalid_votes": 0
+        }
+      }
+    ],
+    "council-plains": [
+      {
+        "id": "10:013:08:010:0001",
+        "originalReportingKey": "10013:08:010:0001",
+        "archiveReportingKey": "03013:08:001:0001",
+        "originalReportingCode": "0001",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "nameOfficial": "端正里、武廟里、大同里",
+        "name": "端正里、武庙里、大同里",
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            1
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1,
+          "ballots_cast": 1,
+          "valid_votes": 1,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:08:010:0002",
+        "originalReportingKey": "10013:08:010:0002",
+        "archiveReportingKey": "03013:08:001:0002",
+        "originalReportingCode": "0002",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "nameOfficial": "光榮里、民權里",
+        "name": "光荣里、民权里",
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:08:010:0003",
+        "originalReportingKey": "10013:08:010:0003",
+        "archiveReportingKey": "03013:08:001:0003",
+        "originalReportingCode": "0003",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "nameOfficial": "文明里、泰安里",
+        "name": "文明里、泰安里",
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:08:010:0005",
+        "originalReportingKey": "10013:08:010:0005",
+        "archiveReportingKey": "03013:08:001:0005",
+        "originalReportingCode": "0005",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "nameOfficial": "大埔里、必信里",
+        "name": "大埔里、必信里",
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:08:010:0006",
+        "originalReportingKey": "10013:08:010:0006",
+        "archiveReportingKey": "03013:08:001:0006",
+        "originalReportingCode": "0006",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "nameOfficial": "崇智里、崇禮里",
+        "name": "崇智里、崇礼里",
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:08:010:0007",
+        "originalReportingKey": "10013:08:010:0007",
+        "archiveReportingKey": "03013:08:001:0007",
+        "originalReportingCode": "0007",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "nameOfficial": "慶春里、楠樹里、扶風里",
+        "name": "庆春里、楠树里、扶风里",
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1,
+          "ballots_cast": 1,
+          "valid_votes": 0,
+          "invalid_votes": 1
+        }
+      },
+      {
+        "id": "10:013:08:010:0008",
+        "originalReportingKey": "10013:08:010:0008",
+        "archiveReportingKey": "03013:08:001:0008",
+        "originalReportingCode": "0008",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "nameOfficial": "安樂里、平和里",
+        "name": "安乐里、平和里",
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 2,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:08:010:0009",
+        "originalReportingKey": "10013:08:010:0009",
+        "archiveReportingKey": "03013:08:001:0009",
+        "originalReportingCode": "0009",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "nameOfficial": "金泉里、勝豐里",
+        "name": "金泉里、胜丰里",
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            1
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1,
+          "ballots_cast": 1,
+          "valid_votes": 1,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:08:010:0025",
+        "originalReportingKey": "10013:08:010:0025",
+        "archiveReportingKey": "03013:08:001:0025",
+        "originalReportingCode": "0025",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "nameOfficial": "永順里、永昌里",
+        "name": "永顺里、永昌里",
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            3
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 3,
+          "ballots_cast": 3,
+          "valid_votes": 3,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:08:010:0044",
+        "originalReportingKey": "10013:08:010:0044",
+        "archiveReportingKey": "03013:08:001:0044",
+        "originalReportingCode": "0044",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "nameOfficial": "一心里、義勇里",
+        "name": "一心里、义勇里",
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            1
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 4,
+          "ballots_cast": 1,
+          "valid_votes": 1,
+          "invalid_votes": 0
+        }
+      },
+      {
+        "id": "10:013:08:010:0063",
+        "originalReportingKey": "10013:08:010:0063",
+        "archiveReportingKey": "03013:08:001:0063",
+        "originalReportingCode": "0063",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "nameOfficial": "興樂里、明正里",
+        "name": "兴乐里、明正里",
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      }
+    ],
+    "council-regional": [
+      {
+        "id": "10:013:01:010:0001",
+        "originalReportingKey": "10013:01:010:0001",
+        "archiveReportingKey": "03013:01:001:0001",
+        "originalReportingCode": "0001",
+        "contestId": "2009-council:屏东县:regional:第1选举区",
+        "nameOfficial": "端正里、武廟里、大同里",
+        "name": "端正里、武庙里、大同里",
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第1选举区:1",
+            19
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:2",
+            91
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:3",
+            53
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:4",
+            9
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:5",
+            48
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:6",
+            49
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:7",
+            79
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:8",
+            31
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:9",
+            5
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:10",
+            13
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:11",
+            73
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:12",
+            31
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:13",
+            17
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:14",
+            40
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:15",
+            34
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:16",
+            23
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:17",
+            75
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:18",
+            32
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:19",
+            48
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:20",
+            117
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1402,
+          "ballots_cast": 892,
+          "valid_votes": 887,
+          "invalid_votes": 5
+        }
+      },
+      {
+        "id": "10:013:01:010:0002",
+        "originalReportingKey": "10013:01:010:0002",
+        "archiveReportingKey": "03013:01:001:0002",
+        "originalReportingCode": "0002",
+        "contestId": "2009-council:屏东县:regional:第1选举区",
+        "nameOfficial": "光榮里、民權里",
+        "name": "光荣里、民权里",
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第1选举区:1",
+            28
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:2",
+            83
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:3",
+            32
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:4",
+            24
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:5",
+            40
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:6",
+            68
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:7",
+            80
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:8",
+            36
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:9",
+            7
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:10",
+            3
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:11",
+            62
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:12",
+            23
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:13",
+            12
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:14",
+            44
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:15",
+            53
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:16",
+            15
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:17",
+            54
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:18",
+            23
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:19",
+            120
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:20",
+            109
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1419,
+          "ballots_cast": 925,
+          "valid_votes": 916,
+          "invalid_votes": 9
+        }
+      },
+      {
+        "id": "10:013:01:010:0003",
+        "originalReportingKey": "10013:01:010:0003",
+        "archiveReportingKey": "03013:01:001:0003",
+        "originalReportingCode": "0003",
+        "contestId": "2009-council:屏东县:regional:第1选举区",
+        "nameOfficial": "文明里、泰安里",
+        "name": "文明里、泰安里",
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第1选举区:1",
+            21
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:2",
+            23
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:3",
+            25
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:4",
+            42
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:5",
+            44
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:6",
+            59
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:7",
+            49
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:8",
+            33
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:9",
+            0
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:10",
+            4
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:11",
+            54
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:12",
+            25
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:13",
+            17
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:14",
+            26
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:15",
+            32
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:16",
+            33
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:17",
+            34
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:18",
+            9
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:19",
+            11
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:20",
+            45
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 981,
+          "ballots_cast": 589,
+          "valid_votes": 586,
+          "invalid_votes": 3
+        }
+      },
+      {
+        "id": "10:013:01:010:0005",
+        "originalReportingKey": "10013:01:010:0005",
+        "archiveReportingKey": "03013:01:001:0005",
+        "originalReportingCode": "0005",
+        "contestId": "2009-council:屏东县:regional:第1选举区",
+        "nameOfficial": "大埔里、必信里",
+        "name": "大埔里、必信里",
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第1选举区:1",
+            14
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:2",
+            93
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:3",
+            14
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:4",
+            16
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:5",
+            36
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:6",
+            51
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:7",
+            55
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:8",
+            48
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:9",
+            5
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:10",
+            39
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:11",
+            62
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:12",
+            35
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:13",
+            18
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:14",
+            12
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:15",
+            17
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:16",
+            15
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:17",
+            61
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:18",
+            35
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:19",
+            164
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:20",
+            123
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1407,
+          "ballots_cast": 923,
+          "valid_votes": 913,
+          "invalid_votes": 10
+        }
+      },
+      {
+        "id": "10:013:01:010:0006",
+        "originalReportingKey": "10013:01:010:0006",
+        "archiveReportingKey": "03013:01:001:0006",
+        "originalReportingCode": "0006",
+        "contestId": "2009-council:屏东县:regional:第1选举区",
+        "nameOfficial": "崇智里、崇禮里",
+        "name": "崇智里、崇礼里",
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第1选举区:1",
+            8
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:2",
+            36
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:3",
+            34
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:4",
+            13
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:5",
+            15
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:6",
+            14
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:7",
+            35
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:8",
+            9
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:9",
+            1
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:10",
+            3
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:11",
+            44
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:12",
+            41
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:13",
+            8
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:14",
+            12
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:15",
+            25
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:16",
+            1
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:17",
+            31
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:18",
+            31
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:19",
+            111
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:20",
+            57
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 787,
+          "ballots_cast": 533,
+          "valid_votes": 529,
+          "invalid_votes": 4
+        }
+      },
+      {
+        "id": "10:013:01:010:0007",
+        "originalReportingKey": "10013:01:010:0007",
+        "archiveReportingKey": "03013:01:001:0007",
+        "originalReportingCode": "0007",
+        "contestId": "2009-council:屏东县:regional:第1选举区",
+        "nameOfficial": "慶春里、楠樹里、扶風里",
+        "name": "庆春里、楠树里、扶风里",
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第1选举区:1",
+            17
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:2",
+            135
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:3",
+            41
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:4",
+            18
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:5",
+            54
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:6",
+            39
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:7",
+            93
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:8",
+            23
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:9",
+            10
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:10",
+            6
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:11",
+            61
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:12",
+            109
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:13",
+            16
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:14",
+            28
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:15",
+            45
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:16",
+            18
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:17",
+            99
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:18",
+            68
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:19",
+            30
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:20",
+            98
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1445,
+          "ballots_cast": 1019,
+          "valid_votes": 1008,
+          "invalid_votes": 11
+        }
+      },
+      {
+        "id": "10:013:01:010:0008",
+        "originalReportingKey": "10013:01:010:0008",
+        "archiveReportingKey": "03013:01:001:0008",
+        "originalReportingCode": "0008",
+        "contestId": "2009-council:屏东县:regional:第1选举区",
+        "nameOfficial": "安樂里、平和里",
+        "name": "安乐里、平和里",
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第1选举区:1",
+            19
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:2",
+            75
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:3",
+            36
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:4",
+            5
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:5",
+            33
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:6",
+            49
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:7",
+            75
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:8",
+            36
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:9",
+            1
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:10",
+            8
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:11",
+            57
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:12",
+            47
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:13",
+            12
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:14",
+            26
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:15",
+            52
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:16",
+            12
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:17",
+            146
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:18",
+            18
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:19",
+            14
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:20",
+            107
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1336,
+          "ballots_cast": 835,
+          "valid_votes": 828,
+          "invalid_votes": 7
+        }
+      },
+      {
+        "id": "10:013:01:010:0009",
+        "originalReportingKey": "10013:01:010:0009",
+        "archiveReportingKey": "03013:01:001:0009",
+        "originalReportingCode": "0009",
+        "contestId": "2009-council:屏东县:regional:第1选举区",
+        "nameOfficial": "金泉里、勝豐里",
+        "name": "金泉里、胜丰里",
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第1选举区:1",
+            15
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:2",
+            75
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:3",
+            52
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:4",
+            8
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:5",
+            25
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:6",
+            43
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:7",
+            51
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:8",
+            27
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:9",
+            91
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:10",
+            11
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:11",
+            46
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:12",
+            26
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:13",
+            12
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:14",
+            18
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:15",
+            29
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:16",
+            41
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:17",
+            62
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:18",
+            79
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:19",
+            37
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:20",
+            79
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1202,
+          "ballots_cast": 835,
+          "valid_votes": 827,
+          "invalid_votes": 8
+        }
+      },
+      {
+        "id": "10:013:01:010:0025",
+        "originalReportingKey": "10013:01:010:0025",
+        "archiveReportingKey": "03013:01:001:0025",
+        "originalReportingCode": "0025",
+        "contestId": "2009-council:屏东县:regional:第1选举区",
+        "nameOfficial": "永順里、永昌里",
+        "name": "永顺里、永昌里",
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第1选举区:1",
+            7
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:2",
+            33
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:3",
+            24
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:4",
+            12
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:5",
+            22
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:6",
+            9
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:7",
+            17
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:8",
+            6
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:9",
+            2
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:10",
+            4
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:11",
+            6
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:12",
+            8
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:13",
+            6
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:14",
+            24
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:15",
+            19
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:16",
+            3
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:17",
+            17
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:18",
+            10
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:19",
+            149
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:20",
+            26
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 605,
+          "ballots_cast": 418,
+          "valid_votes": 404,
+          "invalid_votes": 14
+        }
+      },
+      {
+        "id": "10:013:01:010:0044",
+        "originalReportingKey": "10013:01:010:0044",
+        "archiveReportingKey": "03013:01:001:0044",
+        "originalReportingCode": "0044",
+        "contestId": "2009-council:屏东县:regional:第1选举区",
+        "nameOfficial": "一心里、義勇里",
+        "name": "一心里、义勇里",
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第1选举区:1",
+            43
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:2",
+            84
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:3",
+            110
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:4",
+            40
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:5",
+            50
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:6",
+            108
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:7",
+            74
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:8",
+            65
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:9",
+            4
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:10",
+            6
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:11",
+            67
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:12",
+            62
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:13",
+            17
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:14",
+            55
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:15",
+            62
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:16",
+            41
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:17",
+            54
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:18",
+            78
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:19",
+            85
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:20",
+            98
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1949,
+          "ballots_cast": 1209,
+          "valid_votes": 1203,
+          "invalid_votes": 6
+        }
+      },
+      {
+        "id": "10:013:01:010:0063",
+        "originalReportingKey": "10013:01:010:0063",
+        "archiveReportingKey": "03013:01:001:0063",
+        "originalReportingCode": "0063",
+        "contestId": "2009-council:屏东县:regional:第1选举区",
+        "nameOfficial": "興樂里、明正里",
+        "name": "兴乐里、明正里",
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第1选举区:1",
+            31
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:2",
+            69
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:3",
+            57
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:4",
+            17
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:5",
+            37
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:6",
+            123
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:7",
+            70
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:8",
+            49
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:9",
+            5
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:10",
+            14
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:11",
+            84
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:12",
+            35
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:13",
+            33
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:14",
+            25
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:15",
+            56
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:16",
+            10
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:17",
+            60
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:18",
+            22
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:19",
+            24
+          ],
+          [
+            "2009-council:屏东县:regional:第1选举区:20",
+            132
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1534,
+          "ballots_cast": 956,
+          "valid_votes": 953,
+          "invalid_votes": 3
+        }
+      }
+    ],
+    "mayor-regional": [
+      {
+        "id": "10:013:00:010:0001",
+        "originalReportingKey": "10013:010:0001",
+        "archiveReportingKey": "03013:001:0001",
+        "originalReportingCode": "0001",
+        "contestId": "2009-mayor:屏东县:regional:屏东县",
+        "nameOfficial": "端正里、武廟里、大同里",
+        "name": "端正里、武庙里、大同里",
+        "votes": [
+          [
+            "2009-mayor:屏东县:regional:屏东县:1",
+            606
+          ],
+          [
+            "2009-mayor:屏东县:regional:屏东县:2",
+            273
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1403,
+          "ballots_cast": 893,
+          "valid_votes": 879,
+          "invalid_votes": 14
+        }
+      },
+      {
+        "id": "10:013:00:010:0002",
+        "originalReportingKey": "10013:010:0002",
+        "archiveReportingKey": "03013:001:0002",
+        "originalReportingCode": "0002",
+        "contestId": "2009-mayor:屏东县:regional:屏东县",
+        "nameOfficial": "光榮里、民權里",
+        "name": "光荣里、民权里",
+        "votes": [
+          [
+            "2009-mayor:屏东县:regional:屏东县:1",
+            551
+          ],
+          [
+            "2009-mayor:屏东县:regional:屏东县:2",
+            366
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1421,
+          "ballots_cast": 928,
+          "valid_votes": 917,
+          "invalid_votes": 11
+        }
+      },
+      {
+        "id": "10:013:00:010:0003",
+        "originalReportingKey": "10013:010:0003",
+        "archiveReportingKey": "03013:001:0003",
+        "originalReportingCode": "0003",
+        "contestId": "2009-mayor:屏东县:regional:屏东县",
+        "nameOfficial": "文明里、泰安里",
+        "name": "文明里、泰安里",
+        "votes": [
+          [
+            "2009-mayor:屏东县:regional:屏东县:1",
+            257
+          ],
+          [
+            "2009-mayor:屏东县:regional:屏东县:2",
+            321
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 986,
+          "ballots_cast": 589,
+          "valid_votes": 578,
+          "invalid_votes": 11
+        }
+      },
+      {
+        "id": "10:013:00:010:0005",
+        "originalReportingKey": "10013:010:0005",
+        "archiveReportingKey": "03013:001:0005",
+        "originalReportingCode": "0005",
+        "contestId": "2009-mayor:屏东县:regional:屏东县",
+        "nameOfficial": "大埔里、必信里",
+        "name": "大埔里、必信里",
+        "votes": [
+          [
+            "2009-mayor:屏东县:regional:屏东县:1",
+            631
+          ],
+          [
+            "2009-mayor:屏东县:regional:屏东县:2",
+            279
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1415,
+          "ballots_cast": 925,
+          "valid_votes": 910,
+          "invalid_votes": 15
+        }
+      },
+      {
+        "id": "10:013:00:010:0006",
+        "originalReportingKey": "10013:010:0006",
+        "archiveReportingKey": "03013:001:0006",
+        "originalReportingCode": "0006",
+        "contestId": "2009-mayor:屏东县:regional:屏东县",
+        "nameOfficial": "崇智里、崇禮里",
+        "name": "崇智里、崇礼里",
+        "votes": [
+          [
+            "2009-mayor:屏东县:regional:屏东县:1",
+            377
+          ],
+          [
+            "2009-mayor:屏东县:regional:屏东县:2",
+            147
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 789,
+          "ballots_cast": 534,
+          "valid_votes": 524,
+          "invalid_votes": 10
+        }
+      },
+      {
+        "id": "10:013:00:010:0007",
+        "originalReportingKey": "10013:010:0007",
+        "archiveReportingKey": "03013:001:0007",
+        "originalReportingCode": "0007",
+        "contestId": "2009-mayor:屏东县:regional:屏东县",
+        "nameOfficial": "慶春里、楠樹里、扶風里",
+        "name": "庆春里、楠树里、扶风里",
+        "votes": [
+          [
+            "2009-mayor:屏东县:regional:屏东县:1",
+            699
+          ],
+          [
+            "2009-mayor:屏东县:regional:屏东县:2",
+            307
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1451,
+          "ballots_cast": 1025,
+          "valid_votes": 1006,
+          "invalid_votes": 19
+        }
+      },
+      {
+        "id": "10:013:00:010:0008",
+        "originalReportingKey": "10013:010:0008",
+        "archiveReportingKey": "03013:001:0008",
+        "originalReportingCode": "0008",
+        "contestId": "2009-mayor:屏东县:regional:屏东县",
+        "nameOfficial": "安樂里、平和里",
+        "name": "安乐里、平和里",
+        "votes": [
+          [
+            "2009-mayor:屏东县:regional:屏东县:1",
+            556
+          ],
+          [
+            "2009-mayor:屏东县:regional:屏东县:2",
+            265
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1340,
+          "ballots_cast": 838,
+          "valid_votes": 821,
+          "invalid_votes": 17
+        }
+      },
+      {
+        "id": "10:013:00:010:0009",
+        "originalReportingKey": "10013:010:0009",
+        "archiveReportingKey": "03013:001:0009",
+        "originalReportingCode": "0009",
+        "contestId": "2009-mayor:屏东县:regional:屏东县",
+        "nameOfficial": "金泉里、勝豐里",
+        "name": "金泉里、胜丰里",
+        "votes": [
+          [
+            "2009-mayor:屏东县:regional:屏东县:1",
+            557
+          ],
+          [
+            "2009-mayor:屏东县:regional:屏东县:2",
+            262
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1205,
+          "ballots_cast": 837,
+          "valid_votes": 819,
+          "invalid_votes": 18
+        }
+      },
+      {
+        "id": "10:013:00:010:0025",
+        "originalReportingKey": "10013:010:0025",
+        "archiveReportingKey": "03013:001:0025",
+        "originalReportingCode": "0025",
+        "contestId": "2009-mayor:屏东县:regional:屏东县",
+        "nameOfficial": "永順里、永昌里",
+        "name": "永顺里、永昌里",
+        "votes": [
+          [
+            "2009-mayor:屏东县:regional:屏东县:1",
+            190
+          ],
+          [
+            "2009-mayor:屏东县:regional:屏东县:2",
+            220
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 627,
+          "ballots_cast": 430,
+          "valid_votes": 410,
+          "invalid_votes": 20
+        }
+      },
+      {
+        "id": "10:013:00:010:0044",
+        "originalReportingKey": "10013:010:0044",
+        "archiveReportingKey": "03013:001:0044",
+        "originalReportingCode": "0044",
+        "contestId": "2009-mayor:屏东县:regional:屏东县",
+        "nameOfficial": "一心里、義勇里",
+        "name": "一心里、义勇里",
+        "votes": [
+          [
+            "2009-mayor:屏东县:regional:屏东县:1",
+            555
+          ],
+          [
+            "2009-mayor:屏东县:regional:屏东县:2",
+            635
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1975,
+          "ballots_cast": 1221,
+          "valid_votes": 1190,
+          "invalid_votes": 31
+        }
+      },
+      {
+        "id": "10:013:00:010:0063",
+        "originalReportingKey": "10013:010:0063",
+        "archiveReportingKey": "03013:001:0063",
+        "originalReportingCode": "0063",
+        "contestId": "2009-mayor:屏东县:regional:屏东县",
+        "nameOfficial": "興樂里、明正里",
+        "name": "兴乐里、明正里",
+        "votes": [
+          [
+            "2009-mayor:屏东县:regional:屏东县:1",
+            550
+          ],
+          [
+            "2009-mayor:屏东县:regional:屏东县:2",
+            402
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1550,
+          "ballots_cast": 960,
+          "valid_votes": 952,
+          "invalid_votes": 8
+        }
+      }
+    ],
+    "township-regional": [
+      {
+        "id": "10:013:00:010:0001",
+        "originalReportingKey": "10013:010:0001",
+        "archiveReportingKey": "03013:001:0001",
+        "originalReportingCode": "0001",
+        "contestId": "2009-township:屏东县:regional:屏东市",
+        "nameOfficial": "端正里、武廟里、大同里",
+        "name": "端正里、武庙里、大同里",
+        "votes": [
+          [
+            "2009-township:屏东县:regional:屏东市:1",
+            555
+          ],
+          [
+            "2009-township:屏东县:regional:屏东市:2",
+            326
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1402,
+          "ballots_cast": 892,
+          "valid_votes": 881,
+          "invalid_votes": 11
+        }
+      },
+      {
+        "id": "10:013:00:010:0002",
+        "originalReportingKey": "10013:010:0002",
+        "archiveReportingKey": "03013:001:0002",
+        "originalReportingCode": "0002",
+        "contestId": "2009-township:屏东县:regional:屏东市",
+        "nameOfficial": "光榮里、民權里",
+        "name": "光荣里、民权里",
+        "votes": [
+          [
+            "2009-township:屏东县:regional:屏东市:1",
+            503
+          ],
+          [
+            "2009-township:屏东县:regional:屏东市:2",
+            416
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1421,
+          "ballots_cast": 928,
+          "valid_votes": 919,
+          "invalid_votes": 9
+        }
+      },
+      {
+        "id": "10:013:00:010:0003",
+        "originalReportingKey": "10013:010:0003",
+        "archiveReportingKey": "03013:001:0003",
+        "originalReportingCode": "0003",
+        "contestId": "2009-township:屏东县:regional:屏东市",
+        "nameOfficial": "文明里、泰安里",
+        "name": "文明里、泰安里",
+        "votes": [
+          [
+            "2009-township:屏东县:regional:屏东市:1",
+            215
+          ],
+          [
+            "2009-township:屏东县:regional:屏东市:2",
+            367
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 983,
+          "ballots_cast": 589,
+          "valid_votes": 582,
+          "invalid_votes": 7
+        }
+      },
+      {
+        "id": "10:013:00:010:0005",
+        "originalReportingKey": "10013:010:0005",
+        "archiveReportingKey": "03013:001:0005",
+        "originalReportingCode": "0005",
+        "contestId": "2009-township:屏东县:regional:屏东市",
+        "nameOfficial": "大埔里、必信里",
+        "name": "大埔里、必信里",
+        "votes": [
+          [
+            "2009-township:屏东县:regional:屏东市:1",
+            575
+          ],
+          [
+            "2009-township:屏东县:regional:屏东市:2",
+            338
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1411,
+          "ballots_cast": 925,
+          "valid_votes": 913,
+          "invalid_votes": 12
+        }
+      },
+      {
+        "id": "10:013:00:010:0006",
+        "originalReportingKey": "10013:010:0006",
+        "archiveReportingKey": "03013:001:0006",
+        "originalReportingCode": "0006",
+        "contestId": "2009-township:屏东县:regional:屏东市",
+        "nameOfficial": "崇智里、崇禮里",
+        "name": "崇智里、崇礼里",
+        "votes": [
+          [
+            "2009-township:屏东县:regional:屏东市:1",
+            333
+          ],
+          [
+            "2009-township:屏东县:regional:屏东市:2",
+            191
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 788,
+          "ballots_cast": 534,
+          "valid_votes": 524,
+          "invalid_votes": 10
+        }
+      },
+      {
+        "id": "10:013:00:010:0007",
+        "originalReportingKey": "10013:010:0007",
+        "archiveReportingKey": "03013:001:0007",
+        "originalReportingCode": "0007",
+        "contestId": "2009-township:屏东县:regional:屏东市",
+        "nameOfficial": "慶春里、楠樹里、扶風里",
+        "name": "庆春里、楠树里、扶风里",
+        "votes": [
+          [
+            "2009-township:屏东县:regional:屏东市:1",
+            629
+          ],
+          [
+            "2009-township:屏东县:regional:屏东市:2",
+            375
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1446,
+          "ballots_cast": 1022,
+          "valid_votes": 1004,
+          "invalid_votes": 18
+        }
+      },
+      {
+        "id": "10:013:00:010:0008",
+        "originalReportingKey": "10013:010:0008",
+        "archiveReportingKey": "03013:001:0008",
+        "originalReportingCode": "0008",
+        "contestId": "2009-township:屏东县:regional:屏东市",
+        "nameOfficial": "安樂里、平和里",
+        "name": "安乐里、平和里",
+        "votes": [
+          [
+            "2009-township:屏东县:regional:屏东市:1",
+            503
+          ],
+          [
+            "2009-township:屏东县:regional:屏东市:2",
+            321
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1339,
+          "ballots_cast": 837,
+          "valid_votes": 824,
+          "invalid_votes": 13
+        }
+      },
+      {
+        "id": "10:013:00:010:0009",
+        "originalReportingKey": "10013:010:0009",
+        "archiveReportingKey": "03013:001:0009",
+        "originalReportingCode": "0009",
+        "contestId": "2009-township:屏东县:regional:屏东市",
+        "nameOfficial": "金泉里、勝豐里",
+        "name": "金泉里、胜丰里",
+        "votes": [
+          [
+            "2009-township:屏东县:regional:屏东市:1",
+            479
+          ],
+          [
+            "2009-township:屏东县:regional:屏东市:2",
+            344
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1205,
+          "ballots_cast": 837,
+          "valid_votes": 823,
+          "invalid_votes": 14
+        }
+      },
+      {
+        "id": "10:013:00:010:0025",
+        "originalReportingKey": "10013:010:0025",
+        "archiveReportingKey": "03013:001:0025",
+        "originalReportingCode": "0025",
+        "contestId": "2009-township:屏东县:regional:屏东市",
+        "nameOfficial": "永順里、永昌里",
+        "name": "永顺里、永昌里",
+        "votes": [
+          [
+            "2009-township:屏东县:regional:屏东市:1",
+            169
+          ],
+          [
+            "2009-township:屏东县:regional:屏东市:2",
+            246
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 625,
+          "ballots_cast": 430,
+          "valid_votes": 415,
+          "invalid_votes": 15
+        }
+      },
+      {
+        "id": "10:013:00:010:0044",
+        "originalReportingKey": "10013:010:0044",
+        "archiveReportingKey": "03013:001:0044",
+        "originalReportingCode": "0044",
+        "contestId": "2009-township:屏东县:regional:屏东市",
+        "nameOfficial": "一心里、義勇里",
+        "name": "一心里、义勇里",
+        "votes": [
+          [
+            "2009-township:屏东县:regional:屏东市:1",
+            466
+          ],
+          [
+            "2009-township:屏东县:regional:屏东市:2",
+            734
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1970,
+          "ballots_cast": 1219,
+          "valid_votes": 1200,
+          "invalid_votes": 19
+        }
+      },
+      {
+        "id": "10:013:00:010:0063",
+        "originalReportingKey": "10013:010:0063",
+        "archiveReportingKey": "03013:001:0063",
+        "originalReportingCode": "0063",
+        "contestId": "2009-township:屏东县:regional:屏东市",
+        "nameOfficial": "興樂里、明正里",
+        "name": "兴乐里、明正里",
+        "votes": [
+          [
+            "2009-township:屏东县:regional:屏东市:1",
+            485
+          ],
+          [
+            "2009-township:屏东县:regional:屏东市:2",
+            462
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1549,
+          "ballots_cast": 960,
+          "valid_votes": 947,
+          "invalid_votes": 13
+        }
+      }
+    ]
+  },
+  "summary": {
+    "combinedReferences": 55,
+    "strictSingleVillageReferencesAdded": 0,
+    "oldSingleReferencesPerBallot": 436,
+    "preservedOriginalReportingRows": 55,
+    "positive": 46,
+    "trueZero": 9,
+    "existingVoteCells": 297,
+    "existingStatisticsFields": 220,
+    "underlyingMembers": 24,
+    "unresolvedSingleUnitsPerBallot": 4,
+    "noDataChanges": true
+  }
+}
