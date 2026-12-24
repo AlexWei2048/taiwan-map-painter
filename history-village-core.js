@@ -2404,7 +2404,13 @@ function checkedIndigenous2016WholeGroups(s){
  return {rows,v};
 }
 function indigenous2016WholeGroups(s,features){
- const b=checkedIndigenous2016WholeGroups(s),prior=s?.countyCode==='10016'?directIndigenousOffshoreCombined(s,features):new Map(),out=new Map(prior);if(!b||features.length!==b.v.newFeatures||new Set(features.map(f=>f.id)).size!==features.length||shardReferenceMatches(s,features).size!==b.v.oldSingles)return prior;
+ const b=checkedIndigenous2016WholeGroups(s),prior=s?.countyCode==='10016'?directIndigenousOffshoreCombined(s,features):new Map(),out=new Map(prior);if(!b)return prior;
+ // The real loader already excludes independently disputed historical polygons before this join.
+ // These specific unjoined legacy polygons are not any certified whole-group member.
+ const expectedLegacyExclusions=s.countyCode==='67000'?['67000150007','67000160018']:s.countyCode==='10016'?['10016040003']:[];
+ const safe=usableVillageFeatures(s,features),removed=features.filter(f=>!safe.includes(f));
+ if(removed.some(f=>!expectedLegacyExclusions.includes(f.id))||safe.length!==b.v.newFeatures-expectedLegacyExclusions.length||new Set(features.map(f=>f.id)).size!==features.length||shardReferenceMatches(s,safe).size!==b.v.oldSingles)return prior;
+ features=safe;
  if(b.v.oldCombined&&prior.size!==b.v.oldCombined)return prior;
  const groups=features.filter(f=>f.wholeGroupOnly===true);if(groups.length!==b.rows.length)return prior;
  for(const p of b.v.shapes){const f=groups.find(x=>x.id===p.id),u=b.rows.find(x=>x.id===p.reportingId);if(!f||!u||Object.keys(p).some(k=>JSON.stringify(f[k])!==JSON.stringify(p[k]))||features.some(x=>p.memberIds.includes(x.id)))return prior;
