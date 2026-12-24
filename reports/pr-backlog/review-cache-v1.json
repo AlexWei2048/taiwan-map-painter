@@ -19640,6 +19640,127 @@
       "exclusions": [
         "无新增正式票数、统计或地图；不拆合报，不冻结或关闭PR，不改任务库状态。"
       ]
+    },
+    {
+      "number": 371,
+      "head": "697c259f1f8c40f344d9c41b1fc237f027582eec",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261224-pr371-statutory-scope-closure",
+      "reviewedAtMain": "2139549ccf6629cba3b4ebfdf8ee53f707531e8e",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:legislative:2020-01-11:regional:all#statutory-scope-text",
+        "regular:legislative:2024-01-13:regional:all#statutory-scope-text"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-2024-legislative-legal-crosswalk/evidence.json",
+          "blob": "4ceaef1ff1d36ba61ecc51f819d44f811d2a9730"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-2024-legislative-legal-crosswalk/verify.py",
+          "blob": "1a5082dcae87e5f970732c97f674fd4b25134b10"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-legislative2020-2024-legal-crosswalk.md",
+          "blob": "87559b2a2ecc8e3ecf72fd190e565e56620075d4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261224-pr371-statutory-scope-replay/review.json",
+          "blob": "ca2d0a9ccd47a16ddc74b0ddd77e27410992e52b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261224-pr371-statutory-scope-replay/verify.py",
+          "blob": "75703d9998ac20e82d6f4712480f900a7ef54a0a"
+        },
+        {
+          "kind": "production",
+          "path": "assets/map-legislative.json",
+          "blob": "00f759ee25dcead050b2890ca67f2cbf3f4f3100"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-legislative-2020.json",
+          "blob": "0f737266ee80bf05a5d072120c71cb12811aa2f6"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-legislative-2024.json",
+          "blob": "8738b5206752b19e2b2be201b06d9584c8560afa"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261224-pr371-scope-closure-proof.json",
+          "blob": "8753a3de83ca8de396d81e4fecc022a26c48d71c"
+        }
+      ],
+      "release": {
+        "releasePR": 1351,
+        "releaseHead": "63d6a2b81323485fadf86aed669854b8e33b351f",
+        "mergeSha": "2139549ccf6629cba3b4ebfdf8ee53f707531e8e",
+        "regressionRun": 51593951922,
+        "visualRun": 51593951947,
+        "pagesRun": 51597718028,
+        "verifyLiveRun": 51597719787
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261224-pr371-scope-closure-proof.json",
+        "netNew": 0,
+        "notGeometry": true
+      },
+      "exclusions": [
+        "保留22县市边界任务、六个新里具体多边形及历史准确边界待核；不推票、不借图、不可视作地图已验收。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"
