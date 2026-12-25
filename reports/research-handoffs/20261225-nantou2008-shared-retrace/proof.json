@@ -1,0 +1,1205 @@
+{
+  "schemaVersion": 1,
+  "scope": "2008南投县信义乡東埔、雙龍原报五票种，共10条已有数据的2011历史参考。非当届法定界。",
+  "sourceGeometry": {
+    "url": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10008.json",
+    "sha256": "2fc600636e7cf0dee7859b2634fce182328a413408d9471ef2cd1d81e9130d4f",
+    "bytes": 174295,
+    "authority": "内政部SEGIS 2011-01；Kaz9487固定TopoJSON；政府资料开放授权条款第1版",
+    "oldAcceptedProof": "reports/research-handoffs/20261222-2008-national/geometry-proof.json.gz",
+    "oldAcceptedProofSHA256": "1396d5e67e161989391cb8cbbf13843d3f7164bf881c5327ff808b3c35229af8",
+    "oldAcceptedFile": "assets/village-history/2011-01-01/10008-2008-reference.json",
+    "oldSHA256": "3a734b72d8f24e78720c71a22adabb8bc62ec0ccdaa7a2ed4f95500886a1b763",
+    "oldGeometryCount": 257,
+    "newAsset": "assets/village-history/2011-01-01/10008-2008-shared-retrace-reference.json",
+    "newSHA256": "39376bf8162d30512ae99947914db16c9b908603851657de51850f6495957f4a",
+    "rawArcIndex": 136,
+    "arcPointsBefore": 179,
+    "arcPointsAfter": 177,
+    "retrace": [
+      [
+        73271,
+        18649
+      ],
+      [
+        73274,
+        18657
+      ],
+      [
+        73271,
+        18649
+      ]
+    ],
+    "projection": {
+      "generator": "reports/research-handoffs/20261222-2008-national/render-reference-2008.py",
+      "center": [
+        120.97,
+        23.6,
+        275,
+        300
+      ],
+      "precision": 6
+    },
+    "geometryEvidence": {
+      "10008120011": {
+        "rawOriginalValid": false,
+        "cleanValid": true,
+        "originalAreaDegree2": 0.034595989504535476,
+        "cleanAreaDegree2": 0.034595989504535476,
+        "makevalidSurfaceAreaDegree2": 0.03459598950453551,
+        "symmetricDifferenceDegree2": 0,
+        "rawBoundingPairs": 7,
+        "rawAreaOverlaps": [],
+        "rawInvalidNeighbors": [],
+        "renderArea": 965.9862436694002,
+        "render8Area": 965.9862482752077,
+        "renderRelativeDifference": 4.767984517459333e-9,
+        "renderBoundingPairs": 7,
+        "renderOverlap": [],
+        "renderInvalidNeighbors": []
+      },
+      "10008120012": {
+        "rawOriginalValid": false,
+        "cleanValid": true,
+        "originalAreaDegree2": 0.027062414210177566,
+        "cleanAreaDegree2": 0.027062414210177566,
+        "makevalidSurfaceAreaDegree2": 0.027062414210177643,
+        "symmetricDifferenceDegree2": 0,
+        "rawBoundingPairs": 9,
+        "rawAreaOverlaps": [],
+        "rawInvalidNeighbors": [],
+        "renderArea": 754.860631064829,
+        "render8Area": 754.860635238427,
+        "renderRelativeDifference": 5.5289649205170444e-9,
+        "renderBoundingPairs": 9,
+        "renderOverlap": [],
+        "renderInvalidNeighbors": []
+      }
+    },
+    "exactElectionDayBoundary": false
+  },
+  "cases": {
+    "president-regional": {
+      "date": "2008-03-22",
+      "count": 263,
+      "oldSingles": 257,
+      "rows": [
+        {
+          "unit": {
+            "id": "03:008:00:013:0259",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "东埔村",
+            "nameOfficial": "東埔村",
+            "sourceCode": null,
+            "originalReportingCode": "0259",
+            "originalReportingKey": "03:008:00:013:0259",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 856,
+              "ballots_cast": 568,
+              "valid_votes": 562,
+              "invalid_votes": 6
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                131
+              ],
+              [
+                "00:000:01:2",
+                431
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120011"
+        },
+        {
+          "unit": {
+            "id": "03:008:00:013:0262",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "双龙村",
+            "nameOfficial": "雙龍村",
+            "sourceCode": null,
+            "originalReportingCode": "0262",
+            "originalReportingKey": "03:008:00:013:0262",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 556,
+              "ballots_cast": 351,
+              "valid_votes": 346,
+              "invalid_votes": 5
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                36
+              ],
+              [
+                "00:000:01:2",
+                310
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120012"
+        }
+      ],
+      "roster": [
+        {
+          "id": "03:008:00:013:0250",
+          "nameOfficial": "明德村",
+          "geometry": "10008120004"
+        },
+        {
+          "id": "03:008:00:013:0251",
+          "nameOfficial": "愛國村",
+          "geometry": "10008120005"
+        },
+        {
+          "id": "03:008:00:013:0252",
+          "nameOfficial": "自強村",
+          "geometry": "10008120006"
+        },
+        {
+          "id": "03:008:00:013:0253",
+          "nameOfficial": "豐丘村",
+          "geometry": "10008120014"
+        },
+        {
+          "id": "03:008:00:013:0254",
+          "nameOfficial": "新鄉村",
+          "geometry": "10008120013"
+        },
+        {
+          "id": "03:008:00:013:0255",
+          "nameOfficial": "羅娜村",
+          "geometry": "10008120007"
+        },
+        {
+          "id": "03:008:00:013:0256",
+          "nameOfficial": "望美村",
+          "geometry": "10008120008"
+        },
+        {
+          "id": "03:008:00:013:0257",
+          "nameOfficial": "同富村",
+          "geometry": "10008120009"
+        },
+        {
+          "id": "03:008:00:013:0258",
+          "nameOfficial": "神木村",
+          "geometry": "10008120010"
+        },
+        {
+          "id": "03:008:00:013:0259",
+          "nameOfficial": "東埔村",
+          "geometry": null
+        },
+        {
+          "id": "03:008:00:013:0260",
+          "nameOfficial": "人和村",
+          "geometry": "10008120001"
+        },
+        {
+          "id": "03:008:00:013:0261",
+          "nameOfficial": "地利村",
+          "geometry": "10008120002"
+        },
+        {
+          "id": "03:008:00:013:0262",
+          "nameOfficial": "雙龍村",
+          "geometry": null
+        },
+        {
+          "id": "03:008:00:013:0263",
+          "nameOfficial": "潭南村",
+          "geometry": "10008120003"
+        }
+      ],
+      "priorHeldRows": [
+        [
+          "03:008:00:013:0259",
+          [
+            "南投縣",
+            "信義鄉",
+            "東埔村",
+            "geometry_validation_failed"
+          ]
+        ],
+        [
+          "03:008:00:013:0262",
+          [
+            "南投縣",
+            "信義鄉",
+            "雙龍村",
+            "geometry_validation_failed"
+          ]
+        ]
+      ],
+      "sourceGeometryHeld": "raw_geometry_invalid"
+    },
+    "legislative-regional": {
+      "date": "2008-01-12",
+      "count": 263,
+      "oldSingles": 257,
+      "rows": [
+        {
+          "unit": {
+            "id": "03:008:02:013:0259",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "东埔村",
+            "nameOfficial": "東埔村",
+            "sourceCode": null,
+            "originalReportingCode": "0259",
+            "originalReportingKey": "03:008:02:013:0259",
+            "districtCode": "02",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 294,
+              "ballots_cast": 115,
+              "valid_votes": 114,
+              "invalid_votes": 1
+            },
+            "votes": [
+              [
+                "legislative:2008:regional:南投县:南投县第02选区:1:林明溱",
+                61
+              ],
+              [
+                "legislative:2008:regional:南投县:南投县第02选区:2:汤火圣",
+                51
+              ],
+              [
+                "legislative:2008:regional:南投县:南投县第02选区:3:陈翠容",
+                2
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "contestId": "legislative:2008:regional:南投县:南投县第02选区"
+          },
+          "geoId": "10008120011"
+        },
+        {
+          "unit": {
+            "id": "03:008:02:013:0262",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "双龙村",
+            "nameOfficial": "雙龍村",
+            "sourceCode": null,
+            "originalReportingCode": "0262",
+            "originalReportingKey": "03:008:02:013:0262",
+            "districtCode": "02",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 15,
+              "ballots_cast": 11,
+              "valid_votes": 11,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "legislative:2008:regional:南投县:南投县第02选区:1:林明溱",
+                9
+              ],
+              [
+                "legislative:2008:regional:南投县:南投县第02选区:2:汤火圣",
+                1
+              ],
+              [
+                "legislative:2008:regional:南投县:南投县第02选区:3:陈翠容",
+                1
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "contestId": "legislative:2008:regional:南投县:南投县第02选区"
+          },
+          "geoId": "10008120012"
+        }
+      ],
+      "roster": [
+        {
+          "id": "03:008:02:013:0250",
+          "nameOfficial": "明德村",
+          "geometry": "10008120004"
+        },
+        {
+          "id": "03:008:02:013:0251",
+          "nameOfficial": "愛國村",
+          "geometry": "10008120005"
+        },
+        {
+          "id": "03:008:02:013:0252",
+          "nameOfficial": "自強村",
+          "geometry": "10008120006"
+        },
+        {
+          "id": "03:008:02:013:0253",
+          "nameOfficial": "豐丘村",
+          "geometry": "10008120014"
+        },
+        {
+          "id": "03:008:02:013:0254",
+          "nameOfficial": "新鄉村",
+          "geometry": "10008120013"
+        },
+        {
+          "id": "03:008:02:013:0255",
+          "nameOfficial": "羅娜村",
+          "geometry": "10008120007"
+        },
+        {
+          "id": "03:008:02:013:0256",
+          "nameOfficial": "望美村",
+          "geometry": "10008120008"
+        },
+        {
+          "id": "03:008:02:013:0257",
+          "nameOfficial": "同富村",
+          "geometry": "10008120009"
+        },
+        {
+          "id": "03:008:02:013:0258",
+          "nameOfficial": "神木村",
+          "geometry": "10008120010"
+        },
+        {
+          "id": "03:008:02:013:0259",
+          "nameOfficial": "東埔村",
+          "geometry": null
+        },
+        {
+          "id": "03:008:02:013:0260",
+          "nameOfficial": "人和村",
+          "geometry": "10008120001"
+        },
+        {
+          "id": "03:008:02:013:0261",
+          "nameOfficial": "地利村",
+          "geometry": "10008120002"
+        },
+        {
+          "id": "03:008:02:013:0262",
+          "nameOfficial": "雙龍村",
+          "geometry": null
+        },
+        {
+          "id": "03:008:02:013:0263",
+          "nameOfficial": "潭南村",
+          "geometry": "10008120003"
+        }
+      ],
+      "priorHeldRows": [
+        [
+          "03:008:02:013:0259",
+          [
+            "南投縣",
+            "信義鄉",
+            "東埔村",
+            "geometry_validation_failed"
+          ]
+        ],
+        [
+          "03:008:02:013:0262",
+          [
+            "南投縣",
+            "信義鄉",
+            "雙龍村",
+            "geometry_validation_failed"
+          ]
+        ]
+      ],
+      "sourceGeometryHeld": "raw_geometry_invalid"
+    },
+    "legislative-party": {
+      "date": "2008-01-12",
+      "count": 263,
+      "oldSingles": 257,
+      "rows": [
+        {
+          "unit": {
+            "id": "03:008:00:013:0259",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "东埔村",
+            "nameOfficial": "東埔村",
+            "sourceCode": null,
+            "originalReportingCode": "0259",
+            "originalReportingKey": "03:008:00:013:0259",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 851,
+              "ballots_cast": 323,
+              "valid_votes": 305,
+              "invalid_votes": 18
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                3
+              ],
+              [
+                "00:000:01:2",
+                1
+              ],
+              [
+                "00:000:01:3",
+                1
+              ],
+              [
+                "00:000:01:4",
+                2
+              ],
+              [
+                "00:000:01:5",
+                65
+              ],
+              [
+                "00:000:01:6",
+                2
+              ],
+              [
+                "00:000:01:7",
+                1
+              ],
+              [
+                "00:000:01:8",
+                0
+              ],
+              [
+                "00:000:01:9",
+                8
+              ],
+              [
+                "00:000:01:10",
+                218
+              ],
+              [
+                "00:000:01:11",
+                4
+              ],
+              [
+                "00:000:01:12",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120011"
+        },
+        {
+          "unit": {
+            "id": "03:008:00:013:0262",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "双龙村",
+            "nameOfficial": "雙龍村",
+            "sourceCode": null,
+            "originalReportingCode": "0262",
+            "originalReportingKey": "03:008:00:013:0262",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 559,
+              "ballots_cast": 275,
+              "valid_votes": 248,
+              "invalid_votes": 27
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                0
+              ],
+              [
+                "00:000:01:2",
+                0
+              ],
+              [
+                "00:000:01:3",
+                6
+              ],
+              [
+                "00:000:01:4",
+                1
+              ],
+              [
+                "00:000:01:5",
+                19
+              ],
+              [
+                "00:000:01:6",
+                3
+              ],
+              [
+                "00:000:01:7",
+                0
+              ],
+              [
+                "00:000:01:8",
+                1
+              ],
+              [
+                "00:000:01:9",
+                4
+              ],
+              [
+                "00:000:01:10",
+                213
+              ],
+              [
+                "00:000:01:11",
+                1
+              ],
+              [
+                "00:000:01:12",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120012"
+        }
+      ],
+      "roster": [
+        {
+          "id": "03:008:00:013:0250",
+          "nameOfficial": "明德村",
+          "geometry": "10008120004"
+        },
+        {
+          "id": "03:008:00:013:0251",
+          "nameOfficial": "愛國村",
+          "geometry": "10008120005"
+        },
+        {
+          "id": "03:008:00:013:0252",
+          "nameOfficial": "自強村",
+          "geometry": "10008120006"
+        },
+        {
+          "id": "03:008:00:013:0253",
+          "nameOfficial": "豐丘村",
+          "geometry": "10008120014"
+        },
+        {
+          "id": "03:008:00:013:0254",
+          "nameOfficial": "新鄉村",
+          "geometry": "10008120013"
+        },
+        {
+          "id": "03:008:00:013:0255",
+          "nameOfficial": "羅娜村",
+          "geometry": "10008120007"
+        },
+        {
+          "id": "03:008:00:013:0256",
+          "nameOfficial": "望美村",
+          "geometry": "10008120008"
+        },
+        {
+          "id": "03:008:00:013:0257",
+          "nameOfficial": "同富村",
+          "geometry": "10008120009"
+        },
+        {
+          "id": "03:008:00:013:0258",
+          "nameOfficial": "神木村",
+          "geometry": "10008120010"
+        },
+        {
+          "id": "03:008:00:013:0259",
+          "nameOfficial": "東埔村",
+          "geometry": null
+        },
+        {
+          "id": "03:008:00:013:0260",
+          "nameOfficial": "人和村",
+          "geometry": "10008120001"
+        },
+        {
+          "id": "03:008:00:013:0261",
+          "nameOfficial": "地利村",
+          "geometry": "10008120002"
+        },
+        {
+          "id": "03:008:00:013:0262",
+          "nameOfficial": "雙龍村",
+          "geometry": null
+        },
+        {
+          "id": "03:008:00:013:0263",
+          "nameOfficial": "潭南村",
+          "geometry": "10008120003"
+        }
+      ],
+      "priorHeldRows": [
+        [
+          "03:008:00:013:0259",
+          [
+            "南投縣",
+            "信義鄉",
+            "東埔村",
+            "geometry_validation_failed"
+          ]
+        ],
+        [
+          "03:008:00:013:0262",
+          [
+            "南投縣",
+            "信義鄉",
+            "雙龍村",
+            "geometry_validation_failed"
+          ]
+        ]
+      ],
+      "sourceGeometryHeld": "raw_geometry_invalid"
+    },
+    "legislative-plains": {
+      "date": "2008-01-12",
+      "count": 263,
+      "oldSingles": 257,
+      "rows": [
+        {
+          "unit": {
+            "id": "03:008:00:013:0259",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "东埔村",
+            "nameOfficial": "東埔村",
+            "sourceCode": null,
+            "originalReportingCode": "0259",
+            "originalReportingKey": "03:008:00:013:0259",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 5,
+              "ballots_cast": 3,
+              "valid_votes": 3,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                1
+              ],
+              [
+                "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                0
+              ],
+              [
+                "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                1
+              ],
+              [
+                "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                1
+              ],
+              [
+                "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120011"
+        },
+        {
+          "unit": {
+            "id": "03:008:00:013:0262",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "双龙村",
+            "nameOfficial": "雙龍村",
+            "sourceCode": null,
+            "originalReportingCode": "0262",
+            "originalReportingKey": "03:008:00:013:0262",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 2,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                0
+              ],
+              [
+                "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                0
+              ],
+              [
+                "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                0
+              ],
+              [
+                "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                0
+              ],
+              [
+                "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120012"
+        }
+      ],
+      "roster": [
+        {
+          "id": "03:008:00:013:0250",
+          "nameOfficial": "明德村",
+          "geometry": "10008120004"
+        },
+        {
+          "id": "03:008:00:013:0251",
+          "nameOfficial": "愛國村",
+          "geometry": "10008120005"
+        },
+        {
+          "id": "03:008:00:013:0252",
+          "nameOfficial": "自強村",
+          "geometry": "10008120006"
+        },
+        {
+          "id": "03:008:00:013:0253",
+          "nameOfficial": "豐丘村",
+          "geometry": "10008120014"
+        },
+        {
+          "id": "03:008:00:013:0254",
+          "nameOfficial": "新鄉村",
+          "geometry": "10008120013"
+        },
+        {
+          "id": "03:008:00:013:0255",
+          "nameOfficial": "羅娜村",
+          "geometry": "10008120007"
+        },
+        {
+          "id": "03:008:00:013:0256",
+          "nameOfficial": "望美村",
+          "geometry": "10008120008"
+        },
+        {
+          "id": "03:008:00:013:0257",
+          "nameOfficial": "同富村",
+          "geometry": "10008120009"
+        },
+        {
+          "id": "03:008:00:013:0258",
+          "nameOfficial": "神木村",
+          "geometry": "10008120010"
+        },
+        {
+          "id": "03:008:00:013:0259",
+          "nameOfficial": "東埔村",
+          "geometry": null
+        },
+        {
+          "id": "03:008:00:013:0260",
+          "nameOfficial": "人和村",
+          "geometry": "10008120001"
+        },
+        {
+          "id": "03:008:00:013:0261",
+          "nameOfficial": "地利村",
+          "geometry": "10008120002"
+        },
+        {
+          "id": "03:008:00:013:0262",
+          "nameOfficial": "雙龍村",
+          "geometry": null
+        },
+        {
+          "id": "03:008:00:013:0263",
+          "nameOfficial": "潭南村",
+          "geometry": "10008120003"
+        }
+      ],
+      "priorHeldRows": [
+        [
+          "03:008:00:013:0259",
+          [
+            "南投縣",
+            "信義鄉",
+            "東埔村",
+            "geometry_validation_failed"
+          ]
+        ],
+        [
+          "03:008:00:013:0262",
+          [
+            "南投縣",
+            "信義鄉",
+            "雙龍村",
+            "geometry_validation_failed"
+          ]
+        ]
+      ],
+      "sourceGeometryHeld": "raw_geometry_invalid"
+    },
+    "legislative-mountain": {
+      "date": "2008-01-12",
+      "count": 263,
+      "oldSingles": 257,
+      "rows": [
+        {
+          "unit": {
+            "id": "03:008:00:013:0259",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "东埔村",
+            "nameOfficial": "東埔村",
+            "sourceCode": null,
+            "originalReportingCode": "0259",
+            "originalReportingKey": "03:008:00:013:0259",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 548,
+              "ballots_cast": 309,
+              "valid_votes": 302,
+              "invalid_votes": 7
+            },
+            "votes": [
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                3
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                140
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                12
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                5
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                120
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                22
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120011"
+        },
+        {
+          "unit": {
+            "id": "03:008:00:013:0262",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "双龙村",
+            "nameOfficial": "雙龍村",
+            "sourceCode": null,
+            "originalReportingCode": "0262",
+            "originalReportingKey": "03:008:00:013:0262",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 540,
+              "ballots_cast": 270,
+              "valid_votes": 261,
+              "invalid_votes": 9
+            },
+            "votes": [
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                1
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                121
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                4
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                2
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                70
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                63
+              ],
+              [
+                "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120012"
+        }
+      ],
+      "roster": [
+        {
+          "id": "03:008:00:013:0250",
+          "nameOfficial": "明德村",
+          "geometry": "10008120004"
+        },
+        {
+          "id": "03:008:00:013:0251",
+          "nameOfficial": "愛國村",
+          "geometry": "10008120005"
+        },
+        {
+          "id": "03:008:00:013:0252",
+          "nameOfficial": "自強村",
+          "geometry": "10008120006"
+        },
+        {
+          "id": "03:008:00:013:0253",
+          "nameOfficial": "豐丘村",
+          "geometry": "10008120014"
+        },
+        {
+          "id": "03:008:00:013:0254",
+          "nameOfficial": "新鄉村",
+          "geometry": "10008120013"
+        },
+        {
+          "id": "03:008:00:013:0255",
+          "nameOfficial": "羅娜村",
+          "geometry": "10008120007"
+        },
+        {
+          "id": "03:008:00:013:0256",
+          "nameOfficial": "望美村",
+          "geometry": "10008120008"
+        },
+        {
+          "id": "03:008:00:013:0257",
+          "nameOfficial": "同富村",
+          "geometry": "10008120009"
+        },
+        {
+          "id": "03:008:00:013:0258",
+          "nameOfficial": "神木村",
+          "geometry": "10008120010"
+        },
+        {
+          "id": "03:008:00:013:0259",
+          "nameOfficial": "東埔村",
+          "geometry": null
+        },
+        {
+          "id": "03:008:00:013:0260",
+          "nameOfficial": "人和村",
+          "geometry": "10008120001"
+        },
+        {
+          "id": "03:008:00:013:0261",
+          "nameOfficial": "地利村",
+          "geometry": "10008120002"
+        },
+        {
+          "id": "03:008:00:013:0262",
+          "nameOfficial": "雙龍村",
+          "geometry": null
+        },
+        {
+          "id": "03:008:00:013:0263",
+          "nameOfficial": "潭南村",
+          "geometry": "10008120003"
+        }
+      ],
+      "priorHeldRows": [
+        [
+          "03:008:00:013:0259",
+          [
+            "南投縣",
+            "信義鄉",
+            "東埔村",
+            "geometry_validation_failed"
+          ]
+        ],
+        [
+          "03:008:00:013:0262",
+          [
+            "南投縣",
+            "信義鄉",
+            "雙龍村",
+            "geometry_validation_failed"
+          ]
+        ]
+      ],
+      "sourceGeometryHeld": "raw_geometry_invalid"
+    }
+  },
+  "runtimeReplay": [
+    [
+      "president-regional",
+      0,
+      257,
+      259,
+      2,
+      true,
+      1,
+      257,
+      0,
+      0
+    ],
+    [
+      "legislative-regional",
+      0,
+      257,
+      259,
+      2,
+      true,
+      1,
+      257,
+      0,
+      0
+    ],
+    [
+      "legislative-party",
+      0,
+      257,
+      259,
+      2,
+      true,
+      1,
+      257,
+      0,
+      0
+    ],
+    [
+      "legislative-plains",
+      0,
+      257,
+      259,
+      2,
+      true,
+      1,
+      257,
+      0,
+      0
+    ],
+    [
+      "legislative-mountain",
+      0,
+      257,
+      259,
+      2,
+      true,
+      1,
+      257,
+      0,
+      0
+    ]
+  ],
+  "limits": [
+    "原5票种各14原村里单元的12旧参考配对维持，另2只因原几何失败未配对；原票数据和统计完全不改",
+    "雙龍村平地数原2选民0实投0有效0无效，保留原真零，不冒充缺失",
+    "長福村10008100006原几何无效仍保留hold",
+    "所有几何参考为2011行政区，非2008选举日法定边界。"
+  ]
+}

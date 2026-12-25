@@ -1,0 +1,7007 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "d827102153dc290421c1a07aa7421eaa18541ace",
+  "sourceId": "20261225-yilan-mountain-807-exact",
+  "scope": "2026-11-28 宜蘭縣第12/13選舉區，75個原印完整單村；無跨村拆分或法律邊界主張",
+  "sources": {
+    "originalWorkbookGzipPath": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10002-table-3-2.xls.gz",
+    "originalWorkbookGzipSHA256": "63492dac886897a7dcf7cef80f4b59bebcc64432feea64eba64a33769366333c",
+    "originalWorkbookGzipBytes": 90145,
+    "workbookSHA256": "e0c5eb10ffea94abf4a61e4c913e2a02ffa509736f3609cdba823b9f90c67579",
+    "workbookBytes": 332288,
+    "officialProfileURL": "https://info.cec.gov.tw/vote2026/static/json/tbox/10002/0210002.json",
+    "officialProfileSHA256": "4e6bdc720028eaa32f2fd1d550c9f8a2056bd150180a0f0e2a47822d7849da8e",
+    "noticeURL": "https://web.cec.gov.tw/api/file/b269dba4-363c-421f-b0df-30c22c82e028.pdf",
+    "noticeSHA256": "7b603a8a02ba990ec96e9b2d3ff3f64315e83453fea916a5b7206a6f597c18d7",
+    "amendmentURL": "https://web.cec.gov.tw/api/file/6f24c1a8-abb0-4c21-89cd-a6594ceec72c.pdf",
+    "amendmentSHA256": "12bbb1b2578cf524e2753892e2a52b1f91ea4ba6ae774af473bfd96186c07f82",
+    "control": "sources/villages/2026-council-reporting-control-919-920.json",
+    "archive": "assets/village-precincts/2026-council-reporting-10002-mountain-807-original-expanded.json",
+    "scopeReplay": "sources/villages/2026-yilan-original-scope-807/20261218-807-ballot-scope-replay.json",
+    "allHTTP": 200
+  },
+  "county": {
+    "council:10002:12": {
+      "statistics": {
+        "registered_voters": 5493,
+        "invalid_votes": 110,
+        "valid_votes": 4124,
+        "ballots_cast": 4234
+      },
+      "votes": {
+        "council:10002:12:002": 2277,
+        "council:10002:12:001": 1847
+      }
+    },
+    "council:10002:13": {
+      "statistics": {
+        "registered_voters": 5847,
+        "invalid_votes": 133,
+        "valid_votes": 4223,
+        "ballots_cast": 4356
+      },
+      "votes": {
+        "council:10002:13:002": 1877,
+        "council:10002:13:001": 2346
+      }
+    }
+  },
+  "rows": [
+    {
+      "key": "ac6e9efa79ce3b8820f0d043",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "人和村",
+      "stat": {
+        "registered_voters": 3,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 1,
+        "council:10002:12:002": 2
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0403",
+          "members": [
+            "人和村"
+          ],
+          "votes": {
+            "council:10002:12:002": 2,
+            "council:10002:12:001": 1
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 3
+          },
+          "rows": [
+            236
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0403": [
+          {
+            "dept": "100",
+            "code": "005",
+            "name": "人和村",
+            "scope": "人和村",
+            "archivedProfileNeighbor": "人和村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:人和村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "人和村",
+      "referenceMapCode": "10002100005"
+    },
+    {
+      "key": "ec7a2e3c7e4b6b85f8d11b4c",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "員山村",
+      "stat": {
+        "registered_voters": 6,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 1,
+        "council:10002:12:002": 1
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0396",
+          "members": [
+            "員山村"
+          ],
+          "votes": {
+            "council:10002:12:002": 1,
+            "council:10002:12:001": 1
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 6
+          },
+          "rows": [
+            229
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0396": [
+          {
+            "dept": "100",
+            "code": "001",
+            "name": "員山村",
+            "scope": "員山村",
+            "archivedProfileNeighbor": "員山村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:員山村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "员山村",
+      "referenceMapCode": "10002100001"
+    },
+    {
+      "key": "0078124c79d2220477d5a6bf",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "大義村",
+      "stat": {
+        "registered_voters": 15,
+        "ballots_cast": 12,
+        "valid_votes": 11,
+        "invalid_votes": 1
+      },
+      "votes": {
+        "council:10002:12:001": 6,
+        "council:10002:12:002": 5
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0413",
+          "members": [
+            "大義村"
+          ],
+          "votes": {
+            "council:10002:12:002": 1,
+            "council:10002:12:001": 5
+          },
+          "statistics": {
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "ballots_cast": 6,
+            "registered_voters": 7
+          },
+          "rows": [
+            246
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0414",
+          "members": [
+            "大義村"
+          ],
+          "votes": {
+            "council:10002:12:002": 4,
+            "council:10002:12:001": 1
+          },
+          "statistics": {
+            "valid_votes": 5,
+            "invalid_votes": 1,
+            "ballots_cast": 6,
+            "registered_voters": 8
+          },
+          "rows": [
+            247
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0413": [
+          {
+            "dept": "100",
+            "code": "015",
+            "name": "大義村",
+            "scope": "大義村",
+            "archivedProfileNeighbor": "1-7"
+          }
+        ],
+        "0414": [
+          {
+            "dept": "100",
+            "code": "015",
+            "name": "大義村",
+            "scope": "大義村",
+            "archivedProfileNeighbor": "8-12"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:大義村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "大义村",
+      "referenceMapCode": "10002100015"
+    },
+    {
+      "key": "b3f68f6da86344fa1941eeae",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "大隱村",
+      "stat": {
+        "registered_voters": 96,
+        "ballots_cast": 62,
+        "valid_votes": 62,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 28,
+        "council:10002:12:002": 34
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0409",
+          "members": [
+            "大隱村"
+          ],
+          "votes": {
+            "council:10002:12:002": 9,
+            "council:10002:12:001": 1
+          },
+          "statistics": {
+            "valid_votes": 10,
+            "invalid_votes": 0,
+            "ballots_cast": 10,
+            "registered_voters": 18
+          },
+          "rows": [
+            242
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0410",
+          "members": [
+            "大隱村"
+          ],
+          "votes": {
+            "council:10002:12:002": 12,
+            "council:10002:12:001": 8
+          },
+          "statistics": {
+            "valid_votes": 20,
+            "invalid_votes": 0,
+            "ballots_cast": 20,
+            "registered_voters": 28
+          },
+          "rows": [
+            243
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0411",
+          "members": [
+            "大隱村"
+          ],
+          "votes": {
+            "council:10002:12:002": 4,
+            "council:10002:12:001": 4
+          },
+          "statistics": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 12
+          },
+          "rows": [
+            244
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0412",
+          "members": [
+            "大隱村"
+          ],
+          "votes": {
+            "council:10002:12:002": 9,
+            "council:10002:12:001": 15
+          },
+          "statistics": {
+            "valid_votes": 24,
+            "invalid_votes": 0,
+            "ballots_cast": 24,
+            "registered_voters": 38
+          },
+          "rows": [
+            245
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0409": [
+          {
+            "dept": "100",
+            "code": "010",
+            "name": "大隱村",
+            "scope": "大隱村",
+            "archivedProfileNeighbor": "1-7"
+          }
+        ],
+        "0410": [
+          {
+            "dept": "100",
+            "code": "010",
+            "name": "大隱村",
+            "scope": "大隱村",
+            "archivedProfileNeighbor": "8-13"
+          }
+        ],
+        "0411": [
+          {
+            "dept": "100",
+            "code": "010",
+            "name": "大隱村",
+            "scope": "大隱村",
+            "archivedProfileNeighbor": "14-21"
+          }
+        ],
+        "0412": [
+          {
+            "dept": "100",
+            "code": "010",
+            "name": "大隱村",
+            "scope": "大隱村",
+            "archivedProfileNeighbor": "22-28"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:大隱村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "大隐村",
+      "referenceMapCode": "10002100010"
+    },
+    {
+      "key": "ef2fdd90e407938f1b1548a9",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "天山村",
+      "stat": {
+        "registered_voters": 3,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 0,
+        "council:10002:12:002": 2
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0397",
+          "members": [
+            "天山村"
+          ],
+          "votes": {
+            "council:10002:12:002": 2,
+            "council:10002:12:001": 0
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 3
+          },
+          "rows": [
+            230
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0397": [
+          {
+            "dept": "100",
+            "code": "002",
+            "name": "天山村",
+            "scope": "天山村",
+            "archivedProfileNeighbor": "天山村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:天山村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "天山村",
+      "referenceMapCode": "10002100002"
+    },
+    {
+      "key": "a6e1043384f31fb1b978fc2f",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "天福村",
+      "stat": {
+        "registered_voters": 8,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 1,
+        "council:10002:12:002": 4
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0398",
+          "members": [
+            "天福村"
+          ],
+          "votes": {
+            "council:10002:12:002": 4,
+            "council:10002:12:001": 1
+          },
+          "statistics": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 8
+          },
+          "rows": [
+            231
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0398": [
+          {
+            "dept": "100",
+            "code": "003",
+            "name": "天福村",
+            "scope": "天福村",
+            "archivedProfileNeighbor": "天福村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:天福村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "天福村",
+      "referenceMapCode": "10002100003"
+    },
+    {
+      "key": "f0a6844585261646a11dfd57",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "拱照村",
+      "stat": {
+        "registered_voters": 14,
+        "ballots_cast": 5,
+        "valid_votes": 4,
+        "invalid_votes": 1
+      },
+      "votes": {
+        "council:10002:12:001": 2,
+        "council:10002:12:002": 2
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0407",
+          "members": [
+            "拱照村"
+          ],
+          "votes": {
+            "council:10002:12:002": 2,
+            "council:10002:12:001": 2
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 1,
+            "ballots_cast": 5,
+            "registered_voters": 14
+          },
+          "rows": [
+            240
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0407": [
+          {
+            "dept": "100",
+            "code": "009",
+            "name": "拱照村",
+            "scope": "拱照村",
+            "archivedProfileNeighbor": "拱照村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:拱照村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "拱照村",
+      "referenceMapCode": "10002100009"
+    },
+    {
+      "key": "5605e815816262f9e28bd018",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "月眉村",
+      "stat": {
+        "registered_voters": 13,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 8,
+        "council:10002:12:002": 3
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0406",
+          "members": [
+            "月眉村"
+          ],
+          "votes": {
+            "council:10002:12:002": 3,
+            "council:10002:12:001": 8
+          },
+          "statistics": {
+            "valid_votes": 11,
+            "invalid_votes": 0,
+            "ballots_cast": 11,
+            "registered_voters": 13
+          },
+          "rows": [
+            239
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0406": [
+          {
+            "dept": "100",
+            "code": "008",
+            "name": "月眉村",
+            "scope": "月眉村",
+            "archivedProfileNeighbor": "月眉村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:月眉村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "月眉村",
+      "referenceMapCode": "10002100008"
+    },
+    {
+      "key": "157758d0db09366a40dc1529",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "義德村",
+      "stat": {
+        "registered_voters": 26,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 8,
+        "council:10002:12:002": 3
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0404",
+          "members": [
+            "義德村"
+          ],
+          "votes": {
+            "council:10002:12:002": 3,
+            "council:10002:12:001": 8
+          },
+          "statistics": {
+            "valid_votes": 11,
+            "invalid_votes": 0,
+            "ballots_cast": 11,
+            "registered_voters": 26
+          },
+          "rows": [
+            237
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0404": [
+          {
+            "dept": "100",
+            "code": "006",
+            "name": "義德村",
+            "scope": "義德村",
+            "archivedProfileNeighbor": "義德村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:義德村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "义德村",
+      "referenceMapCode": "10002100006"
+    },
+    {
+      "key": "73afbb8d01533b09daa2341c",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "萬富村",
+      "stat": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 0,
+        "council:10002:12:002": 3
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0401",
+          "members": [
+            "萬富村"
+          ],
+          "votes": {
+            "council:10002:12:002": 3,
+            "council:10002:12:001": 0
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 4
+          },
+          "rows": [
+            234
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0401": [
+          {
+            "dept": "100",
+            "code": "014",
+            "name": "萬富村",
+            "scope": "萬富村",
+            "archivedProfileNeighbor": "萬富村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:萬富村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "万富村",
+      "referenceMapCode": "10002100014"
+    },
+    {
+      "key": "6887889edc1a7d4d5f792527",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "萬德村",
+      "stat": {
+        "registered_voters": 5,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 0,
+        "council:10002:12:002": 2
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0399",
+          "members": [
+            "萬德村"
+          ],
+          "votes": {
+            "council:10002:12:002": 2,
+            "council:10002:12:001": 0
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 5
+          },
+          "rows": [
+            232
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0399": [
+          {
+            "dept": "100",
+            "code": "012",
+            "name": "萬德村",
+            "scope": "萬德村",
+            "archivedProfileNeighbor": "萬德村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:萬德村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "万德村",
+      "referenceMapCode": "10002100012"
+    },
+    {
+      "key": "4504405ef0384178b993ec0d",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "行健村",
+      "stat": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 2,
+        "council:10002:12:002": 2
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0408",
+          "members": [
+            "行健村"
+          ],
+          "votes": {
+            "council:10002:12:002": 2,
+            "council:10002:12:001": 2
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 5
+          },
+          "rows": [
+            241
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0408": [
+          {
+            "dept": "100",
+            "code": "011",
+            "name": "行健村",
+            "scope": "行健村",
+            "archivedProfileNeighbor": "行健村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:行健村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "行健村",
+      "referenceMapCode": "10002100011"
+    },
+    {
+      "key": "1fa01872a5897ab148e5af21",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "貴林村",
+      "stat": {
+        "registered_voters": 12,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 4,
+        "council:10002:12:002": 4
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0400",
+          "members": [
+            "貴林村"
+          ],
+          "votes": {
+            "council:10002:12:002": 4,
+            "council:10002:12:001": 4
+          },
+          "statistics": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 12
+          },
+          "rows": [
+            233
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0400": [
+          {
+            "dept": "100",
+            "code": "013",
+            "name": "貴林村",
+            "scope": "貴林村",
+            "archivedProfileNeighbor": "貴林村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:貴林村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "贵林村",
+      "referenceMapCode": "10002100013"
+    },
+    {
+      "key": "e9b7e25e5a5fe868ce14e1d4",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "集慶村",
+      "stat": {
+        "registered_voters": 28,
+        "ballots_cast": 18,
+        "valid_votes": 18,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 7,
+        "council:10002:12:002": 11
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0405",
+          "members": [
+            "集慶村"
+          ],
+          "votes": {
+            "council:10002:12:002": 11,
+            "council:10002:12:001": 7
+          },
+          "statistics": {
+            "valid_votes": 18,
+            "invalid_votes": 0,
+            "ballots_cast": 18,
+            "registered_voters": 28
+          },
+          "rows": [
+            238
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0405": [
+          {
+            "dept": "100",
+            "code": "007",
+            "name": "集慶村",
+            "scope": "集慶村",
+            "archivedProfileNeighbor": "集慶村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:集慶村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "集庆村",
+      "referenceMapCode": "10002100007"
+    },
+    {
+      "key": "f3f2df2d91d83167e04ff2a1",
+      "contest": "council:10002:12",
+      "town": "三星鄉",
+      "name": "雙賢村",
+      "stat": {
+        "registered_voters": 20,
+        "ballots_cast": 15,
+        "valid_votes": 15,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 4,
+        "council:10002:12:002": 11
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "三星鄉",
+          "station": "0402",
+          "members": [
+            "雙賢村"
+          ],
+          "votes": {
+            "council:10002:12:002": 11,
+            "council:10002:12:001": 4
+          },
+          "statistics": {
+            "valid_votes": 15,
+            "invalid_votes": 0,
+            "ballots_cast": 15,
+            "registered_voters": 20
+          },
+          "rows": [
+            235
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0402": [
+          {
+            "dept": "100",
+            "code": "004",
+            "name": "雙賢村",
+            "scope": "雙賢村",
+            "archivedProfileNeighbor": "雙賢村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 276,
+          "invalid_votes": 3,
+          "valid_votes": 171,
+          "ballots_cast": 174
+        },
+        "votes": {
+          "council:10002:12:002": 97,
+          "council:10002:12:001": 74
+        }
+      },
+      "id": "2026-11-28:council:10002:12:三星鄉:雙賢村",
+      "townCode": "10002100",
+      "displayTown": "三星乡",
+      "displayName": "双贤村",
+      "referenceMapCode": "10002100004"
+    },
+    {
+      "key": "683dd9832b2dc5fed312e026",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "內城村",
+      "stat": {
+        "registered_voters": 38,
+        "ballots_cast": 12,
+        "valid_votes": 12,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 2,
+        "council:10002:12:002": 10
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0291",
+          "members": [
+            "內城村"
+          ],
+          "votes": {
+            "council:10002:12:002": 3,
+            "council:10002:12:001": 2
+          },
+          "statistics": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 19
+          },
+          "rows": [
+            208
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0292",
+          "members": [
+            "內城村"
+          ],
+          "votes": {
+            "council:10002:12:002": 7,
+            "council:10002:12:001": 0
+          },
+          "statistics": {
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "ballots_cast": 7,
+            "registered_voters": 19
+          },
+          "rows": [
+            209
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0291": [
+          {
+            "dept": "070",
+            "code": "007",
+            "name": "內城村",
+            "scope": "內城村",
+            "archivedProfileNeighbor": "1-8"
+          }
+        ],
+        "0292": [
+          {
+            "dept": "070",
+            "code": "007",
+            "name": "內城村",
+            "scope": "內城村",
+            "archivedProfileNeighbor": "9-16"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:內城村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "内城村",
+      "referenceMapCode": "10002070007"
+    },
+    {
+      "key": "d9cb272d1c170ed7894aa2f4",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "同樂村",
+      "stat": {
+        "registered_voters": 17,
+        "ballots_cast": 10,
+        "valid_votes": 10,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 4,
+        "council:10002:12:002": 6
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0302",
+          "members": [
+            "同樂村"
+          ],
+          "votes": {
+            "council:10002:12:002": 4,
+            "council:10002:12:001": 1
+          },
+          "statistics": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 9
+          },
+          "rows": [
+            219
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0303",
+          "members": [
+            "同樂村"
+          ],
+          "votes": {
+            "council:10002:12:002": 1,
+            "council:10002:12:001": 2
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 5
+          },
+          "rows": [
+            220
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0304",
+          "members": [
+            "同樂村"
+          ],
+          "votes": {
+            "council:10002:12:002": 1,
+            "council:10002:12:001": 1
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 3
+          },
+          "rows": [
+            221
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0302": [
+          {
+            "dept": "070",
+            "code": "012",
+            "name": "同樂村",
+            "scope": "同樂村",
+            "archivedProfileNeighbor": "1-14"
+          }
+        ],
+        "0303": [
+          {
+            "dept": "070",
+            "code": "012",
+            "name": "同樂村",
+            "scope": "同樂村",
+            "archivedProfileNeighbor": "15-22"
+          }
+        ],
+        "0304": [
+          {
+            "dept": "070",
+            "code": "012",
+            "name": "同樂村",
+            "scope": "同樂村",
+            "archivedProfileNeighbor": "23-33"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:同樂村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "同乐村",
+      "referenceMapCode": "10002070012"
+    },
+    {
+      "key": "488503b82c1cb30f3f740c97",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "員山村",
+      "stat": {
+        "registered_voters": 55,
+        "ballots_cast": 30,
+        "valid_votes": 30,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 17,
+        "council:10002:12:002": 13
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0279",
+          "members": [
+            "員山村"
+          ],
+          "votes": {
+            "council:10002:12:002": 1,
+            "council:10002:12:001": 3
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 8
+          },
+          "rows": [
+            196
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0280",
+          "members": [
+            "員山村"
+          ],
+          "votes": {
+            "council:10002:12:002": 10,
+            "council:10002:12:001": 2
+          },
+          "statistics": {
+            "valid_votes": 12,
+            "invalid_votes": 0,
+            "ballots_cast": 12,
+            "registered_voters": 15
+          },
+          "rows": [
+            197
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0281",
+          "members": [
+            "員山村"
+          ],
+          "votes": {
+            "council:10002:12:002": 2,
+            "council:10002:12:001": 12
+          },
+          "statistics": {
+            "valid_votes": 14,
+            "invalid_votes": 0,
+            "ballots_cast": 14,
+            "registered_voters": 32
+          },
+          "rows": [
+            198
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0279": [
+          {
+            "dept": "070",
+            "code": "001",
+            "name": "員山村",
+            "scope": "員山村",
+            "archivedProfileNeighbor": "1-6,11"
+          }
+        ],
+        "0280": [
+          {
+            "dept": "070",
+            "code": "001",
+            "name": "員山村",
+            "scope": "員山村",
+            "archivedProfileNeighbor": "7-10,12"
+          }
+        ],
+        "0281": [
+          {
+            "dept": "070",
+            "code": "001",
+            "name": "員山村",
+            "scope": "員山村",
+            "archivedProfileNeighbor": "13-17"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:員山村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "员山村",
+      "referenceMapCode": "10002070001"
+    },
+    {
+      "key": "b3134cce17b2372ce8675b6f",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "尚德村",
+      "stat": {
+        "registered_voters": 28,
+        "ballots_cast": 16,
+        "valid_votes": 16,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 11,
+        "council:10002:12:002": 5
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0282",
+          "members": [
+            "尚德村"
+          ],
+          "votes": {
+            "council:10002:12:002": 1,
+            "council:10002:12:001": 2
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 4
+          },
+          "rows": [
+            199
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0283",
+          "members": [
+            "尚德村"
+          ],
+          "votes": {
+            "council:10002:12:002": 4,
+            "council:10002:12:001": 9
+          },
+          "statistics": {
+            "valid_votes": 13,
+            "invalid_votes": 0,
+            "ballots_cast": 13,
+            "registered_voters": 24
+          },
+          "rows": [
+            200
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0282": [
+          {
+            "dept": "070",
+            "code": "002",
+            "name": "尚德村",
+            "scope": "尚德村",
+            "archivedProfileNeighbor": "1-13"
+          }
+        ],
+        "0283": [
+          {
+            "dept": "070",
+            "code": "002",
+            "name": "尚德村",
+            "scope": "尚德村",
+            "archivedProfileNeighbor": "14-30"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:尚德村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "尚德村",
+      "referenceMapCode": "10002070002"
+    },
+    {
+      "key": "0356d47506066b768d205bc0",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "惠好村",
+      "stat": {
+        "registered_voters": 17,
+        "ballots_cast": 16,
+        "valid_votes": 15,
+        "invalid_votes": 1
+      },
+      "votes": {
+        "council:10002:12:001": 7,
+        "council:10002:12:002": 8
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0284",
+          "members": [
+            "惠好村"
+          ],
+          "votes": {
+            "council:10002:12:002": 1,
+            "council:10002:12:001": 6
+          },
+          "statistics": {
+            "valid_votes": 7,
+            "invalid_votes": 1,
+            "ballots_cast": 8,
+            "registered_voters": 8
+          },
+          "rows": [
+            201
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0285",
+          "members": [
+            "惠好村"
+          ],
+          "votes": {
+            "council:10002:12:002": 7,
+            "council:10002:12:001": 1
+          },
+          "statistics": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 9
+          },
+          "rows": [
+            202
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0284": [
+          {
+            "dept": "070",
+            "code": "003",
+            "name": "惠好村",
+            "scope": "惠好村",
+            "archivedProfileNeighbor": "1-10"
+          }
+        ],
+        "0285": [
+          {
+            "dept": "070",
+            "code": "003",
+            "name": "惠好村",
+            "scope": "惠好村",
+            "archivedProfileNeighbor": "11-17"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:惠好村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "惠好村",
+      "referenceMapCode": "10002070003"
+    },
+    {
+      "key": "0fd817e425b9069840a10e25",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "永和村",
+      "stat": {
+        "registered_voters": 25,
+        "ballots_cast": 16,
+        "valid_votes": 16,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 9,
+        "council:10002:12:002": 7
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0295",
+          "members": [
+            "永和村"
+          ],
+          "votes": {
+            "council:10002:12:002": 3,
+            "council:10002:12:001": 9
+          },
+          "statistics": {
+            "valid_votes": 12,
+            "invalid_votes": 0,
+            "ballots_cast": 12,
+            "registered_voters": 18
+          },
+          "rows": [
+            212
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0296",
+          "members": [
+            "永和村"
+          ],
+          "votes": {
+            "council:10002:12:002": 4,
+            "council:10002:12:001": 0
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 7
+          },
+          "rows": [
+            213
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0295": [
+          {
+            "dept": "070",
+            "code": "009",
+            "name": "永和村",
+            "scope": "永和村",
+            "archivedProfileNeighbor": "1-13"
+          }
+        ],
+        "0296": [
+          {
+            "dept": "070",
+            "code": "009",
+            "name": "永和村",
+            "scope": "永和村",
+            "archivedProfileNeighbor": "14-21"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:永和村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "永和村",
+      "referenceMapCode": "10002070009"
+    },
+    {
+      "key": "a364bcd9c9f55bf00b2bc2b8",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "湖北村",
+      "stat": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 2,
+        "invalid_votes": 2
+      },
+      "votes": {
+        "council:10002:12:001": 1,
+        "council:10002:12:002": 1
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0307",
+          "members": [
+            "湖北村"
+          ],
+          "votes": {
+            "council:10002:12:002": 1,
+            "council:10002:12:001": 1
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 2,
+            "ballots_cast": 4,
+            "registered_voters": 5
+          },
+          "rows": [
+            225
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0307": [
+          {
+            "dept": "070",
+            "code": "015",
+            "name": "湖北村",
+            "scope": "湖北村",
+            "archivedProfileNeighbor": "湖北村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:湖北村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "湖北村",
+      "referenceMapCode": "10002070015"
+    },
+    {
+      "key": "4eb6b9f019367ba989ddb6eb",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "蓁巷村",
+      "stat": {
+        "registered_voters": 14,
+        "ballots_cast": 9,
+        "valid_votes": 9,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 1,
+        "council:10002:12:002": 8
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0290",
+          "members": [
+            "蓁巷村"
+          ],
+          "votes": {
+            "council:10002:12:002": 8,
+            "council:10002:12:001": 1
+          },
+          "statistics": {
+            "valid_votes": 9,
+            "invalid_votes": 0,
+            "ballots_cast": 9,
+            "registered_voters": 14
+          },
+          "rows": [
+            207
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0290": [
+          {
+            "dept": "070",
+            "code": "006",
+            "name": "蓁巷村",
+            "scope": "蓁巷村",
+            "archivedProfileNeighbor": "蓁巷村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:蓁巷村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "蓁巷村",
+      "referenceMapCode": "10002070006"
+    },
+    {
+      "key": "ed8931c73a4fc48678a32696",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "逸仙村",
+      "stat": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 1,
+        "council:10002:12:002": 0
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0306",
+          "members": [
+            "逸仙村"
+          ],
+          "votes": {
+            "council:10002:12:002": 0,
+            "council:10002:12:001": 1
+          },
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 2
+          },
+          "rows": [
+            224
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0306": [
+          {
+            "dept": "070",
+            "code": "014",
+            "name": "逸仙村",
+            "scope": "逸仙村",
+            "archivedProfileNeighbor": "逸仙村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:逸仙村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "逸仙村",
+      "referenceMapCode": "10002070014"
+    },
+    {
+      "key": "c3d30f0f44a2b9fa730b5be6",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "金古村",
+      "stat": {
+        "registered_voters": 12,
+        "ballots_cast": 10,
+        "valid_votes": 9,
+        "invalid_votes": 1
+      },
+      "votes": {
+        "council:10002:12:001": 4,
+        "council:10002:12:002": 5
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0276",
+          "members": [
+            "金古村"
+          ],
+          "votes": {
+            "council:10002:12:002": 5,
+            "council:10002:12:001": 4
+          },
+          "statistics": {
+            "valid_votes": 9,
+            "invalid_votes": 1,
+            "ballots_cast": 10,
+            "registered_voters": 12
+          },
+          "rows": [
+            193
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0276": [
+          {
+            "dept": "070",
+            "code": "017",
+            "name": "金古村",
+            "scope": "金古村",
+            "archivedProfileNeighbor": "金古村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:金古村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "金古村",
+      "referenceMapCode": "10002070017"
+    },
+    {
+      "key": "518645d7cab97827dcee0332",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "金泰村",
+      "stat": {
+        "registered_voters": 43,
+        "ballots_cast": 31,
+        "valid_votes": 30,
+        "invalid_votes": 1
+      },
+      "votes": {
+        "council:10002:12:001": 12,
+        "council:10002:12:002": 18
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0277",
+          "members": [
+            "金泰村"
+          ],
+          "votes": {
+            "council:10002:12:002": 7,
+            "council:10002:12:001": 7
+          },
+          "statistics": {
+            "valid_votes": 14,
+            "invalid_votes": 0,
+            "ballots_cast": 14,
+            "registered_voters": 17
+          },
+          "rows": [
+            194
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0278",
+          "members": [
+            "金泰村"
+          ],
+          "votes": {
+            "council:10002:12:002": 11,
+            "council:10002:12:001": 5
+          },
+          "statistics": {
+            "valid_votes": 16,
+            "invalid_votes": 1,
+            "ballots_cast": 17,
+            "registered_voters": 26
+          },
+          "rows": [
+            195
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0277": [
+          {
+            "dept": "070",
+            "code": "018",
+            "name": "金泰村",
+            "scope": "金泰村",
+            "archivedProfileNeighbor": "1-7"
+          }
+        ],
+        "0278": [
+          {
+            "dept": "070",
+            "code": "018",
+            "name": "金泰村",
+            "scope": "金泰村",
+            "archivedProfileNeighbor": "8-13"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:金泰村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "金泰村",
+      "referenceMapCode": "10002070018"
+    },
+    {
+      "key": "654f82fc3a5cee8c1a0f66c9",
+      "contest": "council:10002:12",
+      "town": "員山鄉",
+      "name": "頭分村",
+      "stat": {
+        "registered_voters": 9,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:12:001": 3,
+        "council:10002:12:002": 4
+      },
+      "stations": [
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0297",
+          "members": [
+            "頭分村"
+          ],
+          "votes": {
+            "council:10002:12:002": 3,
+            "council:10002:12:001": 0
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 4
+          },
+          "rows": [
+            214
+          ]
+        },
+        {
+          "contest": "council:10002:12",
+          "town": "員山鄉",
+          "station": "0298",
+          "members": [
+            "頭分村"
+          ],
+          "votes": {
+            "council:10002:12:002": 1,
+            "council:10002:12:001": 3
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 5
+          },
+          "rows": [
+            215
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0297": [
+          {
+            "dept": "070",
+            "code": "010",
+            "name": "頭分村",
+            "scope": "頭分村",
+            "archivedProfileNeighbor": "1-7"
+          }
+        ],
+        "0298": [
+          {
+            "dept": "070",
+            "code": "010",
+            "name": "頭分村",
+            "scope": "頭分村",
+            "archivedProfileNeighbor": "8-15"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 313,
+          "invalid_votes": 6,
+          "valid_votes": 179,
+          "ballots_cast": 185
+        },
+        "votes": {
+          "council:10002:12:002": 95,
+          "council:10002:12:001": 84
+        }
+      },
+      "id": "2026-11-28:council:10002:12:員山鄉:頭分村",
+      "townCode": "10002070",
+      "displayTown": "员山乡",
+      "displayName": "头分村",
+      "referenceMapCode": "10002070010"
+    },
+    {
+      "key": "35b0096fa46d6e6d950b7480",
+      "contest": "council:10002:13",
+      "town": "五結鄉",
+      "name": "三興村",
+      "stat": {
+        "registered_voters": 14,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 3,
+        "council:10002:13:002": 3
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0357",
+          "members": [
+            "三興村"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 10
+          },
+          "rows": [
+            164
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0358",
+          "members": [
+            "三興村"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 4
+          },
+          "rows": [
+            165
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0357": [
+          {
+            "dept": "090",
+            "code": "001",
+            "name": "三興村",
+            "scope": "三興村",
+            "archivedProfileNeighbor": "1-10,13-14"
+          }
+        ],
+        "0358": [
+          {
+            "dept": "090",
+            "code": "001",
+            "name": "三興村",
+            "scope": "三興村",
+            "archivedProfileNeighbor": "11-12,15-25"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 301,
+          "invalid_votes": 2,
+          "valid_votes": 151,
+          "ballots_cast": 153
+        },
+        "votes": {
+          "council:10002:13:002": 52,
+          "council:10002:13:001": 99
+        }
+      },
+      "id": "2026-11-28:council:10002:13:五結鄉:三興村",
+      "townCode": "10002090",
+      "displayTown": "五结乡",
+      "displayName": "三兴村",
+      "referenceMapCode": "10002090001"
+    },
+    {
+      "key": "e83d52c6224c05b207559156",
+      "contest": "council:10002:13",
+      "town": "五結鄉",
+      "name": "上四村",
+      "stat": {
+        "registered_voters": 9,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 2,
+        "council:10002:13:002": 2
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0364",
+          "members": [
+            "上四村"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 4
+          },
+          "rows": [
+            171
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0365",
+          "members": [
+            "上四村"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 5
+          },
+          "rows": [
+            172
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0364": [
+          {
+            "dept": "090",
+            "code": "004",
+            "name": "上四村",
+            "scope": "上四村",
+            "archivedProfileNeighbor": "1-11"
+          }
+        ],
+        "0365": [
+          {
+            "dept": "090",
+            "code": "004",
+            "name": "上四村",
+            "scope": "上四村",
+            "archivedProfileNeighbor": "12-19"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 301,
+          "invalid_votes": 2,
+          "valid_votes": 151,
+          "ballots_cast": 153
+        },
+        "votes": {
+          "council:10002:13:002": 52,
+          "council:10002:13:001": 99
+        }
+      },
+      "id": "2026-11-28:council:10002:13:五結鄉:上四村",
+      "townCode": "10002090",
+      "displayTown": "五结乡",
+      "displayName": "上四村",
+      "referenceMapCode": "10002090004"
+    },
+    {
+      "key": "64b335a515f22294a408a3c5",
+      "contest": "council:10002:13",
+      "town": "五結鄉",
+      "name": "中興村",
+      "stat": {
+        "registered_voters": 15,
+        "ballots_cast": 9,
+        "valid_votes": 9,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 4,
+        "council:10002:13:002": 5
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0366",
+          "members": [
+            "中興村"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 4
+          },
+          "statistics": {
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "ballots_cast": 6,
+            "registered_voters": 8
+          },
+          "rows": [
+            173
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0367",
+          "members": [
+            "中興村"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 7
+          },
+          "rows": [
+            174
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0366": [
+          {
+            "dept": "090",
+            "code": "005",
+            "name": "中興村",
+            "scope": "中興村",
+            "archivedProfileNeighbor": "1-8"
+          }
+        ],
+        "0367": [
+          {
+            "dept": "090",
+            "code": "005",
+            "name": "中興村",
+            "scope": "中興村",
+            "archivedProfileNeighbor": "9-17"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 301,
+          "invalid_votes": 2,
+          "valid_votes": 151,
+          "ballots_cast": 153
+        },
+        "votes": {
+          "council:10002:13:002": 52,
+          "council:10002:13:001": 99
+        }
+      },
+      "id": "2026-11-28:council:10002:13:五結鄉:中興村",
+      "townCode": "10002090",
+      "displayTown": "五结乡",
+      "displayName": "中兴村",
+      "referenceMapCode": "10002090005"
+    },
+    {
+      "key": "ce5a02aebdf328af86f8a83c",
+      "contest": "council:10002:13",
+      "town": "五結鄉",
+      "name": "二結村",
+      "stat": {
+        "registered_voters": 11,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 2,
+        "council:10002:13:002": 3
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0359",
+          "members": [
+            "二結村"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 4
+          },
+          "rows": [
+            166
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0360",
+          "members": [
+            "二結村"
+          ],
+          "votes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 7
+          },
+          "rows": [
+            167
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0359": [
+          {
+            "dept": "090",
+            "code": "002",
+            "name": "二結村",
+            "scope": "二結村",
+            "archivedProfileNeighbor": "1-9"
+          }
+        ],
+        "0360": [
+          {
+            "dept": "090",
+            "code": "002",
+            "name": "二結村",
+            "scope": "二結村",
+            "archivedProfileNeighbor": "10-17"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 301,
+          "invalid_votes": 2,
+          "valid_votes": 151,
+          "ballots_cast": 153
+        },
+        "votes": {
+          "council:10002:13:002": 52,
+          "council:10002:13:001": 99
+        }
+      },
+      "id": "2026-11-28:council:10002:13:五結鄉:二結村",
+      "townCode": "10002090",
+      "displayTown": "五结乡",
+      "displayName": "二结村",
+      "referenceMapCode": "10002090002"
+    },
+    {
+      "key": "c48f5e9ed7b2219310fbd0ed",
+      "contest": "council:10002:13",
+      "town": "五結鄉",
+      "name": "利澤村",
+      "stat": {
+        "registered_voters": 17,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 7,
+        "council:10002:13:002": 4
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0388",
+          "members": [
+            "利澤村"
+          ],
+          "votes": {
+            "council:10002:13:001": 3,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 8
+          },
+          "rows": [
+            195
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0389",
+          "members": [
+            "利澤村"
+          ],
+          "votes": {
+            "council:10002:13:001": 4,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "ballots_cast": 7,
+            "registered_voters": 9
+          },
+          "rows": [
+            196
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0388": [
+          {
+            "dept": "090",
+            "code": "013",
+            "name": "利澤村",
+            "scope": "利澤村",
+            "archivedProfileNeighbor": "6-16,19"
+          }
+        ],
+        "0389": [
+          {
+            "dept": "090",
+            "code": "013",
+            "name": "利澤村",
+            "scope": "利澤村",
+            "archivedProfileNeighbor": "1-5,17-18,20-21"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 301,
+          "invalid_votes": 2,
+          "valid_votes": 151,
+          "ballots_cast": 153
+        },
+        "votes": {
+          "council:10002:13:002": 52,
+          "council:10002:13:001": 99
+        }
+      },
+      "id": "2026-11-28:council:10002:13:五結鄉:利澤村",
+      "townCode": "10002090",
+      "displayTown": "五结乡",
+      "displayName": "利泽村",
+      "referenceMapCode": "10002090013"
+    },
+    {
+      "key": "f546a8cd1de3c10563fe98a1",
+      "contest": "council:10002:13",
+      "town": "五結鄉",
+      "name": "協和村",
+      "stat": {
+        "registered_voters": 34,
+        "ballots_cast": 15,
+        "valid_votes": 13,
+        "invalid_votes": 2
+      },
+      "votes": {
+        "council:10002:13:001": 11,
+        "council:10002:13:002": 2
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0377",
+          "members": [
+            "協和村"
+          ],
+          "votes": {
+            "council:10002:13:001": 3,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 1,
+            "ballots_cast": 5,
+            "registered_voters": 8
+          },
+          "rows": [
+            184
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0378",
+          "members": [
+            "協和村"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 4
+          },
+          "rows": [
+            185
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0379",
+          "members": [
+            "協和村"
+          ],
+          "votes": {
+            "council:10002:13:001": 6,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 7,
+            "invalid_votes": 1,
+            "ballots_cast": 8,
+            "registered_voters": 22
+          },
+          "rows": [
+            186
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0377": [
+          {
+            "dept": "090",
+            "code": "010",
+            "name": "協和村",
+            "scope": "協和村",
+            "archivedProfileNeighbor": "1-3,7-8"
+          }
+        ],
+        "0378": [
+          {
+            "dept": "090",
+            "code": "010",
+            "name": "協和村",
+            "scope": "協和村",
+            "archivedProfileNeighbor": "4-6,9,11-13"
+          }
+        ],
+        "0379": [
+          {
+            "dept": "090",
+            "code": "010",
+            "name": "協和村",
+            "scope": "協和村",
+            "archivedProfileNeighbor": "10,14-21"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 301,
+          "invalid_votes": 2,
+          "valid_votes": 151,
+          "ballots_cast": 153
+        },
+        "votes": {
+          "council:10002:13:002": 52,
+          "council:10002:13:001": 99
+        }
+      },
+      "id": "2026-11-28:council:10002:13:五結鄉:協和村",
+      "townCode": "10002090",
+      "displayTown": "五结乡",
+      "displayName": "协和村",
+      "referenceMapCode": "10002090010"
+    },
+    {
+      "key": "5c23167ba3017d73995ea32b",
+      "contest": "council:10002:13",
+      "town": "五結鄉",
+      "name": "四結村",
+      "stat": {
+        "registered_voters": 14,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 6,
+        "council:10002:13:002": 1
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0368",
+          "members": [
+            "四結村"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 3
+          },
+          "rows": [
+            175
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0369",
+          "members": [
+            "四結村"
+          ],
+          "votes": {
+            "council:10002:13:001": 4,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 7
+          },
+          "rows": [
+            176
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0370",
+          "members": [
+            "四結村"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 4
+          },
+          "rows": [
+            177
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0368": [
+          {
+            "dept": "090",
+            "code": "006",
+            "name": "四結村",
+            "scope": "四結村",
+            "archivedProfileNeighbor": "1-6"
+          }
+        ],
+        "0369": [
+          {
+            "dept": "090",
+            "code": "006",
+            "name": "四結村",
+            "scope": "四結村",
+            "archivedProfileNeighbor": "7-13"
+          }
+        ],
+        "0370": [
+          {
+            "dept": "090",
+            "code": "006",
+            "name": "四結村",
+            "scope": "四結村",
+            "archivedProfileNeighbor": "14-20"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 301,
+          "invalid_votes": 2,
+          "valid_votes": 151,
+          "ballots_cast": 153
+        },
+        "votes": {
+          "council:10002:13:002": 52,
+          "council:10002:13:001": 99
+        }
+      },
+      "id": "2026-11-28:council:10002:13:五結鄉:四結村",
+      "townCode": "10002090",
+      "displayTown": "五结乡",
+      "displayName": "四结村",
+      "referenceMapCode": "10002090006"
+    },
+    {
+      "key": "62d3156d29a9a693737cc634",
+      "contest": "council:10002:13",
+      "town": "五結鄉",
+      "name": "大吉村",
+      "stat": {
+        "registered_voters": 56,
+        "ballots_cast": 30,
+        "valid_votes": 30,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 19,
+        "council:10002:13:002": 11
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0380",
+          "members": [
+            "大吉村"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 7
+          },
+          "rows": [
+            187
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0381",
+          "members": [
+            "大吉村"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 6
+          },
+          "statistics": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 18
+          },
+          "rows": [
+            188
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0382",
+          "members": [
+            "大吉村"
+          ],
+          "votes": {
+            "council:10002:13:001": 9,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 12,
+            "invalid_votes": 0,
+            "ballots_cast": 12,
+            "registered_voters": 19
+          },
+          "rows": [
+            189
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0383",
+          "members": [
+            "大吉村"
+          ],
+          "votes": {
+            "council:10002:13:001": 7,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "ballots_cast": 7,
+            "registered_voters": 12
+          },
+          "rows": [
+            190
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0380": [
+          {
+            "dept": "090",
+            "code": "009",
+            "name": "大吉村",
+            "scope": "大吉村",
+            "archivedProfileNeighbor": "1-6,26"
+          }
+        ],
+        "0381": [
+          {
+            "dept": "090",
+            "code": "009",
+            "name": "大吉村",
+            "scope": "大吉村",
+            "archivedProfileNeighbor": "7-10"
+          }
+        ],
+        "0382": [
+          {
+            "dept": "090",
+            "code": "009",
+            "name": "大吉村",
+            "scope": "大吉村",
+            "archivedProfileNeighbor": "11-16"
+          }
+        ],
+        "0383": [
+          {
+            "dept": "090",
+            "code": "009",
+            "name": "大吉村",
+            "scope": "大吉村",
+            "archivedProfileNeighbor": "17-25"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 301,
+          "invalid_votes": 2,
+          "valid_votes": 151,
+          "ballots_cast": 153
+        },
+        "votes": {
+          "council:10002:13:002": 52,
+          "council:10002:13:001": 99
+        }
+      },
+      "id": "2026-11-28:council:10002:13:五結鄉:大吉村",
+      "townCode": "10002090",
+      "displayTown": "五结乡",
+      "displayName": "大吉村",
+      "referenceMapCode": "10002090009"
+    },
+    {
+      "key": "ec44f64371bd9e8987430302",
+      "contest": "council:10002:13",
+      "town": "五結鄉",
+      "name": "孝威村",
+      "stat": {
+        "registered_voters": 19,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 2
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0384",
+          "members": [
+            "孝威村"
+          ],
+          "votes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 12
+          },
+          "rows": [
+            191
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0385",
+          "members": [
+            "孝威村"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 7
+          },
+          "rows": [
+            192
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0384": [
+          {
+            "dept": "090",
+            "code": "011",
+            "name": "孝威村",
+            "scope": "孝威村",
+            "archivedProfileNeighbor": "1-10"
+          }
+        ],
+        "0385": [
+          {
+            "dept": "090",
+            "code": "011",
+            "name": "孝威村",
+            "scope": "孝威村",
+            "archivedProfileNeighbor": "11-18"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 301,
+          "invalid_votes": 2,
+          "valid_votes": 151,
+          "ballots_cast": 153
+        },
+        "votes": {
+          "council:10002:13:002": 52,
+          "council:10002:13:001": 99
+        }
+      },
+      "id": "2026-11-28:council:10002:13:五結鄉:孝威村",
+      "townCode": "10002090",
+      "displayTown": "五结乡",
+      "displayName": "孝威村",
+      "referenceMapCode": "10002090011"
+    },
+    {
+      "key": "77d8ccf0b315b957ceddb94f",
+      "contest": "council:10002:13",
+      "town": "五結鄉",
+      "name": "成興村",
+      "stat": {
+        "registered_voters": 34,
+        "ballots_cast": 18,
+        "valid_votes": 18,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 13,
+        "council:10002:13:002": 5
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0390",
+          "members": [
+            "成興村"
+          ],
+          "votes": {
+            "council:10002:13:001": 9,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 12,
+            "invalid_votes": 0,
+            "ballots_cast": 12,
+            "registered_voters": 21
+          },
+          "rows": [
+            197
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0391",
+          "members": [
+            "成興村"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 6
+          },
+          "rows": [
+            198
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0392",
+          "members": [
+            "成興村"
+          ],
+          "votes": {
+            "council:10002:13:001": 3,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 7
+          },
+          "rows": [
+            199
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0390": [
+          {
+            "dept": "090",
+            "code": "014",
+            "name": "成興村",
+            "scope": "成興村",
+            "archivedProfileNeighbor": "1,11,13-17"
+          }
+        ],
+        "0391": [
+          {
+            "dept": "090",
+            "code": "014",
+            "name": "成興村",
+            "scope": "成興村",
+            "archivedProfileNeighbor": "2-6,8-9,12"
+          }
+        ],
+        "0392": [
+          {
+            "dept": "090",
+            "code": "014",
+            "name": "成興村",
+            "scope": "成興村",
+            "archivedProfileNeighbor": "7,10,18-24"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 301,
+          "invalid_votes": 2,
+          "valid_votes": 151,
+          "ballots_cast": 153
+        },
+        "votes": {
+          "council:10002:13:002": 52,
+          "council:10002:13:001": 99
+        }
+      },
+      "id": "2026-11-28:council:10002:13:五結鄉:成興村",
+      "townCode": "10002090",
+      "displayTown": "五结乡",
+      "displayName": "成兴村",
+      "referenceMapCode": "10002090014"
+    },
+    {
+      "key": "0874de8a770886dba3e157ad",
+      "contest": "council:10002:13",
+      "town": "五結鄉",
+      "name": "錦眾村",
+      "stat": {
+        "registered_voters": 11,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 8,
+        "council:10002:13:002": 0
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0386",
+          "members": [
+            "錦眾村"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 4
+          },
+          "rows": [
+            193
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "五結鄉",
+          "station": "0387",
+          "members": [
+            "錦眾村"
+          ],
+          "votes": {
+            "council:10002:13:001": 6,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "ballots_cast": 6,
+            "registered_voters": 7
+          },
+          "rows": [
+            194
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0386": [
+          {
+            "dept": "090",
+            "code": "012",
+            "name": "錦眾村",
+            "scope": "錦眾村",
+            "archivedProfileNeighbor": "1-12"
+          }
+        ],
+        "0387": [
+          {
+            "dept": "090",
+            "code": "012",
+            "name": "錦眾村",
+            "scope": "錦眾村",
+            "archivedProfileNeighbor": "13-24"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 301,
+          "invalid_votes": 2,
+          "valid_votes": 151,
+          "ballots_cast": 153
+        },
+        "votes": {
+          "council:10002:13:002": 52,
+          "council:10002:13:001": 99
+        }
+      },
+      "id": "2026-11-28:council:10002:13:五結鄉:錦眾村",
+      "townCode": "10002090",
+      "displayTown": "五结乡",
+      "displayName": "锦众村",
+      "referenceMapCode": "10002090012"
+    },
+    {
+      "key": "3bdc027fa8402ca0c03c2907",
+      "contest": "council:10002:13",
+      "town": "南澳鄉",
+      "name": "南澳村",
+      "stat": {
+        "registered_voters": 996,
+        "ballots_cast": 829,
+        "valid_votes": 810,
+        "invalid_votes": 19
+      },
+      "votes": {
+        "council:10002:13:001": 245,
+        "council:10002:13:002": 565
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "南澳鄉",
+          "station": "0431",
+          "members": [
+            "南澳村"
+          ],
+          "votes": {
+            "council:10002:13:001": 245,
+            "council:10002:13:002": 565
+          },
+          "statistics": {
+            "valid_votes": 810,
+            "invalid_votes": 19,
+            "ballots_cast": 829,
+            "registered_voters": 996
+          },
+          "rows": [
+            205
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0431": [
+          {
+            "dept": "120",
+            "code": "001",
+            "name": "南澳村",
+            "scope": "南澳村",
+            "archivedProfileNeighbor": "南澳村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 4094,
+          "invalid_votes": 106,
+          "valid_votes": 3331,
+          "ballots_cast": 3437
+        },
+        "votes": {
+          "council:10002:13:002": 1521,
+          "council:10002:13:001": 1810
+        }
+      },
+      "id": "2026-11-28:council:10002:13:南澳鄉:南澳村",
+      "townCode": "10002120",
+      "displayTown": "南澳乡",
+      "displayName": "南澳村",
+      "referenceMapCode": "10002120001"
+    },
+    {
+      "key": "bb307367c7e6d2171c96d240",
+      "contest": "council:10002:13",
+      "town": "南澳鄉",
+      "name": "東岳村",
+      "stat": {
+        "registered_voters": 459,
+        "ballots_cast": 411,
+        "valid_votes": 406,
+        "invalid_votes": 5
+      },
+      "votes": {
+        "council:10002:13:001": 230,
+        "council:10002:13:002": 176
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "南澳鄉",
+          "station": "0430",
+          "members": [
+            "東岳村"
+          ],
+          "votes": {
+            "council:10002:13:001": 230,
+            "council:10002:13:002": 176
+          },
+          "statistics": {
+            "valid_votes": 406,
+            "invalid_votes": 5,
+            "ballots_cast": 411,
+            "registered_voters": 459
+          },
+          "rows": [
+            204
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0430": [
+          {
+            "dept": "120",
+            "code": "003",
+            "name": "東岳村",
+            "scope": "東岳村",
+            "archivedProfileNeighbor": "東岳村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 4094,
+          "invalid_votes": 106,
+          "valid_votes": 3331,
+          "ballots_cast": 3437
+        },
+        "votes": {
+          "council:10002:13:002": 1521,
+          "council:10002:13:001": 1810
+        }
+      },
+      "id": "2026-11-28:council:10002:13:南澳鄉:東岳村",
+      "townCode": "10002120",
+      "displayTown": "南澳乡",
+      "displayName": "东岳村",
+      "referenceMapCode": "10002120003"
+    },
+    {
+      "key": "2b2156b56afa62a68a4714af",
+      "contest": "council:10002:13",
+      "town": "南澳鄉",
+      "name": "武塔村",
+      "stat": {
+        "registered_voters": 317,
+        "ballots_cast": 262,
+        "valid_votes": 259,
+        "invalid_votes": 3
+      },
+      "votes": {
+        "council:10002:13:001": 123,
+        "council:10002:13:002": 136
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "南澳鄉",
+          "station": "0434",
+          "members": [
+            "武塔村"
+          ],
+          "votes": {
+            "council:10002:13:001": 123,
+            "council:10002:13:002": 136
+          },
+          "statistics": {
+            "valid_votes": 259,
+            "invalid_votes": 3,
+            "ballots_cast": 262,
+            "registered_voters": 317
+          },
+          "rows": [
+            208
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0434": [
+          {
+            "dept": "120",
+            "code": "005",
+            "name": "武塔村",
+            "scope": "武塔村",
+            "archivedProfileNeighbor": "武塔村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 4094,
+          "invalid_votes": 106,
+          "valid_votes": 3331,
+          "ballots_cast": 3437
+        },
+        "votes": {
+          "council:10002:13:002": 1521,
+          "council:10002:13:001": 1810
+        }
+      },
+      "id": "2026-11-28:council:10002:13:南澳鄉:武塔村",
+      "townCode": "10002120",
+      "displayTown": "南澳乡",
+      "displayName": "武塔村",
+      "referenceMapCode": "10002120005"
+    },
+    {
+      "key": "4db7a152bfe199626a8bb64c",
+      "contest": "council:10002:13",
+      "town": "南澳鄉",
+      "name": "澳花村",
+      "stat": {
+        "registered_voters": 641,
+        "ballots_cast": 534,
+        "valid_votes": 504,
+        "invalid_votes": 30
+      },
+      "votes": {
+        "council:10002:13:001": 318,
+        "council:10002:13:002": 186
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "南澳鄉",
+          "station": "0436",
+          "members": [
+            "澳花村"
+          ],
+          "votes": {
+            "council:10002:13:001": 318,
+            "council:10002:13:002": 186
+          },
+          "statistics": {
+            "valid_votes": 504,
+            "invalid_votes": 30,
+            "ballots_cast": 534,
+            "registered_voters": 641
+          },
+          "rows": [
+            210
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0436": [
+          {
+            "dept": "120",
+            "code": "007",
+            "name": "澳花村",
+            "scope": "澳花村",
+            "archivedProfileNeighbor": "澳花村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 4094,
+          "invalid_votes": 106,
+          "valid_votes": 3331,
+          "ballots_cast": 3437
+        },
+        "votes": {
+          "council:10002:13:002": 1521,
+          "council:10002:13:001": 1810
+        }
+      },
+      "id": "2026-11-28:council:10002:13:南澳鄉:澳花村",
+      "townCode": "10002120",
+      "displayTown": "南澳乡",
+      "displayName": "澳花村",
+      "referenceMapCode": "10002120007"
+    },
+    {
+      "key": "a261a10f41871a9429ec31a3",
+      "contest": "council:10002:13",
+      "town": "南澳鄉",
+      "name": "碧候村",
+      "stat": {
+        "registered_voters": 873,
+        "ballots_cast": 725,
+        "valid_votes": 696,
+        "invalid_votes": 29
+      },
+      "votes": {
+        "council:10002:13:001": 462,
+        "council:10002:13:002": 234
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "南澳鄉",
+          "station": "0432",
+          "members": [
+            "碧候村"
+          ],
+          "votes": {
+            "council:10002:13:001": 462,
+            "council:10002:13:002": 234
+          },
+          "statistics": {
+            "valid_votes": 696,
+            "invalid_votes": 29,
+            "ballots_cast": 725,
+            "registered_voters": 873
+          },
+          "rows": [
+            206
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0432": [
+          {
+            "dept": "120",
+            "code": "002",
+            "name": "碧候村",
+            "scope": "碧候村",
+            "archivedProfileNeighbor": "碧候村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 4094,
+          "invalid_votes": 106,
+          "valid_votes": 3331,
+          "ballots_cast": 3437
+        },
+        "votes": {
+          "council:10002:13:002": 1521,
+          "council:10002:13:001": 1810
+        }
+      },
+      "id": "2026-11-28:council:10002:13:南澳鄉:碧候村",
+      "townCode": "10002120",
+      "displayTown": "南澳乡",
+      "displayName": "碧候村",
+      "referenceMapCode": "10002120002"
+    },
+    {
+      "key": "c1166e41c10c557b593f5f57",
+      "contest": "council:10002:13",
+      "town": "南澳鄉",
+      "name": "金岳村",
+      "stat": {
+        "registered_voters": 364,
+        "ballots_cast": 311,
+        "valid_votes": 301,
+        "invalid_votes": 10
+      },
+      "votes": {
+        "council:10002:13:001": 186,
+        "council:10002:13:002": 115
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "南澳鄉",
+          "station": "0433",
+          "members": [
+            "金岳村"
+          ],
+          "votes": {
+            "council:10002:13:001": 186,
+            "council:10002:13:002": 115
+          },
+          "statistics": {
+            "valid_votes": 301,
+            "invalid_votes": 10,
+            "ballots_cast": 311,
+            "registered_voters": 364
+          },
+          "rows": [
+            207
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0433": [
+          {
+            "dept": "120",
+            "code": "004",
+            "name": "金岳村",
+            "scope": "金岳村",
+            "archivedProfileNeighbor": "金岳村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 4094,
+          "invalid_votes": 106,
+          "valid_votes": 3331,
+          "ballots_cast": 3437
+        },
+        "votes": {
+          "council:10002:13:002": 1521,
+          "council:10002:13:001": 1810
+        }
+      },
+      "id": "2026-11-28:council:10002:13:南澳鄉:金岳村",
+      "townCode": "10002120",
+      "displayTown": "南澳乡",
+      "displayName": "金岳村",
+      "referenceMapCode": "10002120004"
+    },
+    {
+      "key": "cb65b39910634031e0b001b9",
+      "contest": "council:10002:13",
+      "town": "南澳鄉",
+      "name": "金洋村",
+      "stat": {
+        "registered_voters": 444,
+        "ballots_cast": 365,
+        "valid_votes": 355,
+        "invalid_votes": 10
+      },
+      "votes": {
+        "council:10002:13:001": 246,
+        "council:10002:13:002": 109
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "南澳鄉",
+          "station": "0435",
+          "members": [
+            "金洋村"
+          ],
+          "votes": {
+            "council:10002:13:001": 246,
+            "council:10002:13:002": 109
+          },
+          "statistics": {
+            "valid_votes": 355,
+            "invalid_votes": 10,
+            "ballots_cast": 365,
+            "registered_voters": 444
+          },
+          "rows": [
+            209
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0435": [
+          {
+            "dept": "120",
+            "code": "006",
+            "name": "金洋村",
+            "scope": "金洋村",
+            "archivedProfileNeighbor": "金洋村"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 4094,
+          "invalid_votes": 106,
+          "valid_votes": 3331,
+          "ballots_cast": 3437
+        },
+        "votes": {
+          "council:10002:13:002": 1521,
+          "council:10002:13:001": 1810
+        }
+      },
+      "id": "2026-11-28:council:10002:13:南澳鄉:金洋村",
+      "townCode": "10002120",
+      "displayTown": "南澳乡",
+      "displayName": "金洋村",
+      "referenceMapCode": "10002120006"
+    },
+    {
+      "key": "61a55e4637b38aa91cd42c11",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "中山里",
+      "stat": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 2,
+        "council:10002:13:002": 1
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0103",
+          "members": [
+            "中山里"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 4
+          },
+          "rows": [
+            27
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0103": [
+          {
+            "dept": "020",
+            "code": "029",
+            "name": "中山里",
+            "scope": "中山里",
+            "archivedProfileNeighbor": "中山里"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:中山里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "中山里",
+      "referenceMapCode": "10002020029"
+    },
+    {
+      "key": "9aa972a93f728393f6a1b475",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "仁和里",
+      "stat": {
+        "registered_voters": 10,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 6,
+        "council:10002:13:002": 1
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0102",
+          "members": [
+            "仁和里"
+          ],
+          "votes": {
+            "council:10002:13:001": 6,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "ballots_cast": 7,
+            "registered_voters": 10
+          },
+          "rows": [
+            26
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0102": [
+          {
+            "dept": "020",
+            "code": "030",
+            "name": "仁和里",
+            "scope": "仁和里",
+            "archivedProfileNeighbor": "仁和里"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:仁和里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "仁和里",
+      "referenceMapCode": "10002020030"
+    },
+    {
+      "key": "86c8ed0561d9a9df17f7315f",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "仁德里",
+      "stat": {
+        "registered_voters": 7,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 0
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0101",
+          "members": [
+            "仁德里"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 7
+          },
+          "rows": [
+            25
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0101": [
+          {
+            "dept": "020",
+            "code": "011",
+            "name": "仁德里",
+            "scope": "仁德里",
+            "archivedProfileNeighbor": "仁德里"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:仁德里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "仁德里",
+      "referenceMapCode": "10002020011"
+    },
+    {
+      "key": "ef3fe557c03c377f072cd205",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "仁愛里",
+      "stat": {
+        "registered_voters": 35,
+        "ballots_cast": 23,
+        "valid_votes": 21,
+        "invalid_votes": 2
+      },
+      "votes": {
+        "council:10002:13:001": 12,
+        "council:10002:13:002": 9
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0134",
+          "members": [
+            "仁愛里"
+          ],
+          "votes": {
+            "council:10002:13:001": 5,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 8,
+            "invalid_votes": 1,
+            "ballots_cast": 9,
+            "registered_voters": 13
+          },
+          "rows": [
+            58
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0135",
+          "members": [
+            "仁愛里"
+          ],
+          "votes": {
+            "council:10002:13:001": 3,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 9
+          },
+          "rows": [
+            59
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0136",
+          "members": [
+            "仁愛里"
+          ],
+          "votes": {
+            "council:10002:13:001": 4,
+            "council:10002:13:002": 4
+          },
+          "statistics": {
+            "valid_votes": 8,
+            "invalid_votes": 1,
+            "ballots_cast": 9,
+            "registered_voters": 13
+          },
+          "rows": [
+            60
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0134": [
+          {
+            "dept": "020",
+            "code": "024",
+            "name": "仁愛里",
+            "scope": "仁愛里",
+            "archivedProfileNeighbor": "1,10,12-15,20-21"
+          }
+        ],
+        "0135": [
+          {
+            "dept": "020",
+            "code": "024",
+            "name": "仁愛里",
+            "scope": "仁愛里",
+            "archivedProfileNeighbor": "2-7,19"
+          }
+        ],
+        "0136": [
+          {
+            "dept": "020",
+            "code": "024",
+            "name": "仁愛里",
+            "scope": "仁愛里",
+            "archivedProfileNeighbor": "8-9,11,16-18"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:仁愛里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "仁爱里",
+      "referenceMapCode": "10002020024"
+    },
+    {
+      "key": "441efb3a2a4a9701b7dee6a2",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "信義里",
+      "stat": {
+        "registered_voters": 39,
+        "ballots_cast": 13,
+        "valid_votes": 13,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 8,
+        "council:10002:13:002": 5
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0125",
+          "members": [
+            "信義里"
+          ],
+          "votes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 5
+          },
+          "rows": [
+            49
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0126",
+          "members": [
+            "信義里"
+          ],
+          "votes": {
+            "council:10002:13:001": 8,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 10,
+            "invalid_votes": 0,
+            "ballots_cast": 10,
+            "registered_voters": 22
+          },
+          "rows": [
+            50
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0127",
+          "members": [
+            "信義里"
+          ],
+          "votes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 12
+          },
+          "rows": [
+            51
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0125": [
+          {
+            "dept": "020",
+            "code": "022",
+            "name": "信義里",
+            "scope": "信義里",
+            "archivedProfileNeighbor": "4,6,9-13,15-16,21-23,26"
+          }
+        ],
+        "0126": [
+          {
+            "dept": "020",
+            "code": "022",
+            "name": "信義里",
+            "scope": "信義里",
+            "archivedProfileNeighbor": "1,7-8,14,17-18"
+          }
+        ],
+        "0127": [
+          {
+            "dept": "020",
+            "code": "022",
+            "name": "信義里",
+            "scope": "信義里",
+            "archivedProfileNeighbor": "2-3,5,19-20,24-25"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:信義里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "信义里",
+      "referenceMapCode": "10002020022"
+    },
+    {
+      "key": "9f7bb55064e82caf3bb2b0cc",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "公正里",
+      "stat": {
+        "registered_voters": 28,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 6,
+        "council:10002:13:002": 1
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0122",
+          "members": [
+            "公正里"
+          ],
+          "votes": {
+            "council:10002:13:001": 4,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 14
+          },
+          "rows": [
+            46
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0123",
+          "members": [
+            "公正里"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 14
+          },
+          "rows": [
+            47
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0122": [
+          {
+            "dept": "020",
+            "code": "020",
+            "name": "公正里",
+            "scope": "公正里",
+            "archivedProfileNeighbor": "1-14"
+          }
+        ],
+        "0123": [
+          {
+            "dept": "020",
+            "code": "020",
+            "name": "公正里",
+            "scope": "公正里",
+            "archivedProfileNeighbor": "15-26"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:公正里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "公正里",
+      "referenceMapCode": "10002020020"
+    },
+    {
+      "key": "f5f9f7cfb06124f45688d9a1",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "南昌里",
+      "stat": {
+        "registered_voters": 69,
+        "ballots_cast": 33,
+        "valid_votes": 33,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 21,
+        "council:10002:13:002": 12
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0097",
+          "members": [
+            "南昌里"
+          ],
+          "votes": {
+            "council:10002:13:001": 9,
+            "council:10002:13:002": 9
+          },
+          "statistics": {
+            "valid_votes": 18,
+            "invalid_votes": 0,
+            "ballots_cast": 18,
+            "registered_voters": 50
+          },
+          "rows": [
+            21
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0098",
+          "members": [
+            "南昌里"
+          ],
+          "votes": {
+            "council:10002:13:001": 12,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 15,
+            "invalid_votes": 0,
+            "ballots_cast": 15,
+            "registered_voters": 19
+          },
+          "rows": [
+            22
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0097": [
+          {
+            "dept": "020",
+            "code": "008",
+            "name": "南昌里",
+            "scope": "南昌里",
+            "archivedProfileNeighbor": "10,12,14,17-23"
+          }
+        ],
+        "0098": [
+          {
+            "dept": "020",
+            "code": "008",
+            "name": "南昌里",
+            "scope": "南昌里",
+            "archivedProfileNeighbor": "1-9,11,13,15-16"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:南昌里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "南昌里",
+      "referenceMapCode": "10002020008"
+    },
+    {
+      "key": "75edb56634b5c3e02b274925",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "南豪里",
+      "stat": {
+        "registered_voters": 5,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 0,
+        "council:10002:13:002": 3
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0099",
+          "members": [
+            "南豪里"
+          ],
+          "votes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 5
+          },
+          "rows": [
+            23
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0099": [
+          {
+            "dept": "020",
+            "code": "009",
+            "name": "南豪里",
+            "scope": "南豪里",
+            "archivedProfileNeighbor": "南豪里"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:南豪里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "南豪里",
+      "referenceMapCode": "10002020009"
+    },
+    {
+      "key": "55d7239573e19199befa1929",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "大新里",
+      "stat": {
+        "registered_voters": 30,
+        "ballots_cast": 18,
+        "valid_votes": 18,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 13,
+        "council:10002:13:002": 5
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0085",
+          "members": [
+            "大新里"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 7
+          },
+          "rows": [
+            9
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0086",
+          "members": [
+            "大新里"
+          ],
+          "votes": {
+            "council:10002:13:001": 11,
+            "council:10002:13:002": 4
+          },
+          "statistics": {
+            "valid_votes": 15,
+            "invalid_votes": 0,
+            "ballots_cast": 15,
+            "registered_voters": 23
+          },
+          "rows": [
+            10
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0085": [
+          {
+            "dept": "020",
+            "code": "004",
+            "name": "大新里",
+            "scope": "大新里",
+            "archivedProfileNeighbor": "1-3,5,9-10,12-15,17,19"
+          }
+        ],
+        "0086": [
+          {
+            "dept": "020",
+            "code": "004",
+            "name": "大新里",
+            "scope": "大新里",
+            "archivedProfileNeighbor": "4,6-8,11,16,18"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:大新里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "大新里",
+      "referenceMapCode": "10002020004"
+    },
+    {
+      "key": "c50c7e550f879332aa4eb118",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "成功里",
+      "stat": {
+        "registered_voters": 12,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 3,
+        "council:10002:13:002": 5
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0100",
+          "members": [
+            "成功里"
+          ],
+          "votes": {
+            "council:10002:13:001": 3,
+            "council:10002:13:002": 5
+          },
+          "statistics": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 12
+          },
+          "rows": [
+            24
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0100": [
+          {
+            "dept": "020",
+            "code": "010",
+            "name": "成功里",
+            "scope": "成功里",
+            "archivedProfileNeighbor": "成功里"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:成功里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "成功里",
+      "referenceMapCode": "10002020010"
+    },
+    {
+      "key": "a9c58af818c12a0745f608a7",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "新群里",
+      "stat": {
+        "registered_voters": 33,
+        "ballots_cast": 17,
+        "valid_votes": 16,
+        "invalid_votes": 1
+      },
+      "votes": {
+        "council:10002:13:001": 14,
+        "council:10002:13:002": 2
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0091",
+          "members": [
+            "新群里"
+          ],
+          "votes": {
+            "council:10002:13:001": 3,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 6
+          },
+          "rows": [
+            15
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0092",
+          "members": [
+            "新群里"
+          ],
+          "votes": {
+            "council:10002:13:001": 5,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "ballots_cast": 7,
+            "registered_voters": 16
+          },
+          "rows": [
+            16
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0093",
+          "members": [
+            "新群里"
+          ],
+          "votes": {
+            "council:10002:13:001": 6,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 6,
+            "invalid_votes": 1,
+            "ballots_cast": 7,
+            "registered_voters": 11
+          },
+          "rows": [
+            17
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0091": [
+          {
+            "dept": "020",
+            "code": "006",
+            "name": "新群里",
+            "scope": "新群里",
+            "archivedProfileNeighbor": "1,2,13,14,15"
+          }
+        ],
+        "0092": [
+          {
+            "dept": "020",
+            "code": "006",
+            "name": "新群里",
+            "scope": "新群里",
+            "archivedProfileNeighbor": "3-7"
+          }
+        ],
+        "0093": [
+          {
+            "dept": "020",
+            "code": "006",
+            "name": "新群里",
+            "scope": "新群里",
+            "archivedProfileNeighbor": "8,9,10,11,12,16,17"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:新群里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "新群里",
+      "referenceMapCode": "10002020006"
+    },
+    {
+      "key": "a9e03e6e3b1878f6abb7565d",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "東安里",
+      "stat": {
+        "registered_voters": 53,
+        "ballots_cast": 24,
+        "valid_votes": 24,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 13,
+        "council:10002:13:002": 11
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0087",
+          "members": [
+            "東安里"
+          ],
+          "votes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 4
+          },
+          "rows": [
+            11
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0088",
+          "members": [
+            "東安里"
+          ],
+          "votes": {
+            "council:10002:13:001": 4,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "ballots_cast": 6,
+            "registered_voters": 11
+          },
+          "rows": [
+            12
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0089",
+          "members": [
+            "東安里"
+          ],
+          "votes": {
+            "council:10002:13:001": 4,
+            "council:10002:13:002": 5
+          },
+          "statistics": {
+            "valid_votes": 9,
+            "invalid_votes": 0,
+            "ballots_cast": 9,
+            "registered_voters": 16
+          },
+          "rows": [
+            13
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0090",
+          "members": [
+            "東安里"
+          ],
+          "votes": {
+            "council:10002:13:001": 5,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 22
+          },
+          "rows": [
+            14
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0087": [
+          {
+            "dept": "020",
+            "code": "005",
+            "name": "東安里",
+            "scope": "東安里",
+            "archivedProfileNeighbor": "4,7,9,11,13-16"
+          }
+        ],
+        "0088": [
+          {
+            "dept": "020",
+            "code": "005",
+            "name": "東安里",
+            "scope": "東安里",
+            "archivedProfileNeighbor": "2-3,8,17,18,21"
+          }
+        ],
+        "0089": [
+          {
+            "dept": "020",
+            "code": "005",
+            "name": "東安里",
+            "scope": "東安里",
+            "archivedProfileNeighbor": "1,19,23-26,28-29"
+          }
+        ],
+        "0090": [
+          {
+            "dept": "020",
+            "code": "005",
+            "name": "東安里",
+            "scope": "東安里",
+            "archivedProfileNeighbor": "5-6,10,12,20,22,27"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:東安里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "东安里",
+      "referenceMapCode": "10002020005"
+    },
+    {
+      "key": "ae161a91f92ec9f304e609d1",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "漢民里",
+      "stat": {
+        "registered_voters": 42,
+        "ballots_cast": 30,
+        "valid_votes": 30,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 20,
+        "council:10002:13:002": 10
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0104",
+          "members": [
+            "漢民里"
+          ],
+          "votes": {
+            "council:10002:13:001": 5,
+            "council:10002:13:002": 6
+          },
+          "statistics": {
+            "valid_votes": 11,
+            "invalid_votes": 0,
+            "ballots_cast": 11,
+            "registered_voters": 13
+          },
+          "rows": [
+            28
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0105",
+          "members": [
+            "漢民里"
+          ],
+          "votes": {
+            "council:10002:13:001": 8,
+            "council:10002:13:002": 4
+          },
+          "statistics": {
+            "valid_votes": 12,
+            "invalid_votes": 0,
+            "ballots_cast": 12,
+            "registered_voters": 20
+          },
+          "rows": [
+            29
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0106",
+          "members": [
+            "漢民里"
+          ],
+          "votes": {
+            "council:10002:13:001": 7,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "ballots_cast": 7,
+            "registered_voters": 9
+          },
+          "rows": [
+            30
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0104": [
+          {
+            "dept": "020",
+            "code": "016",
+            "name": "漢民里",
+            "scope": "漢民里",
+            "archivedProfileNeighbor": "3-6,8,20-22,25,26,32"
+          }
+        ],
+        "0105": [
+          {
+            "dept": "020",
+            "code": "016",
+            "name": "漢民里",
+            "scope": "漢民里",
+            "archivedProfileNeighbor": "2,10,18,23,27-31,33"
+          }
+        ],
+        "0106": [
+          {
+            "dept": "020",
+            "code": "016",
+            "name": "漢民里",
+            "scope": "漢民里",
+            "archivedProfileNeighbor": "1,7,9,11-17,19,24,34"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:漢民里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "汉民里",
+      "referenceMapCode": "10002020016"
+    },
+    {
+      "key": "87176598ec32e5dbd99f1704",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "維揚里",
+      "stat": {
+        "registered_voters": 43,
+        "ballots_cast": 24,
+        "valid_votes": 24,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 16,
+        "council:10002:13:002": 8
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0107",
+          "members": [
+            "維揚里"
+          ],
+          "votes": {
+            "council:10002:13:001": 4,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "ballots_cast": 7,
+            "registered_voters": 11
+          },
+          "rows": [
+            31
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0108",
+          "members": [
+            "維揚里"
+          ],
+          "votes": {
+            "council:10002:13:001": 7,
+            "council:10002:13:002": 4
+          },
+          "statistics": {
+            "valid_votes": 11,
+            "invalid_votes": 0,
+            "ballots_cast": 11,
+            "registered_voters": 22
+          },
+          "rows": [
+            32
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0109",
+          "members": [
+            "維揚里"
+          ],
+          "votes": {
+            "council:10002:13:001": 5,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "ballots_cast": 6,
+            "registered_voters": 10
+          },
+          "rows": [
+            33
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0107": [
+          {
+            "dept": "020",
+            "code": "027",
+            "name": "維揚里",
+            "scope": "維揚里",
+            "archivedProfileNeighbor": "1-7,9"
+          }
+        ],
+        "0108": [
+          {
+            "dept": "020",
+            "code": "027",
+            "name": "維揚里",
+            "scope": "維揚里",
+            "archivedProfileNeighbor": "12-14,18-20,24"
+          }
+        ],
+        "0109": [
+          {
+            "dept": "020",
+            "code": "027",
+            "name": "維揚里",
+            "scope": "維揚里",
+            "archivedProfileNeighbor": "8,10-11,15-17,21-23"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:維揚里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "维扬里",
+      "referenceMapCode": "10002020027"
+    },
+    {
+      "key": "23c71493db515ddf437d5ab1",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "羅莊里",
+      "stat": {
+        "registered_voters": 64,
+        "ballots_cast": 42,
+        "valid_votes": 41,
+        "invalid_votes": 1
+      },
+      "votes": {
+        "council:10002:13:001": 26,
+        "council:10002:13:002": 15
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0094",
+          "members": [
+            "羅莊里"
+          ],
+          "votes": {
+            "council:10002:13:001": 10,
+            "council:10002:13:002": 7
+          },
+          "statistics": {
+            "valid_votes": 17,
+            "invalid_votes": 1,
+            "ballots_cast": 18,
+            "registered_voters": 28
+          },
+          "rows": [
+            18
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0095",
+          "members": [
+            "羅莊里"
+          ],
+          "votes": {
+            "council:10002:13:001": 11,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 13,
+            "invalid_votes": 0,
+            "ballots_cast": 13,
+            "registered_voters": 20
+          },
+          "rows": [
+            19
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0096",
+          "members": [
+            "羅莊里"
+          ],
+          "votes": {
+            "council:10002:13:001": 5,
+            "council:10002:13:002": 6
+          },
+          "statistics": {
+            "valid_votes": 11,
+            "invalid_votes": 0,
+            "ballots_cast": 11,
+            "registered_voters": 16
+          },
+          "rows": [
+            20
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0094": [
+          {
+            "dept": "020",
+            "code": "007",
+            "name": "羅莊里",
+            "scope": "羅莊里",
+            "archivedProfileNeighbor": "1-10"
+          }
+        ],
+        "0095": [
+          {
+            "dept": "020",
+            "code": "007",
+            "name": "羅莊里",
+            "scope": "羅莊里",
+            "archivedProfileNeighbor": "11-15"
+          }
+        ],
+        "0096": [
+          {
+            "dept": "020",
+            "code": "007",
+            "name": "羅莊里",
+            "scope": "羅莊里",
+            "archivedProfileNeighbor": "16-22"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:羅莊里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "罗庄里",
+      "referenceMapCode": "10002020007"
+    },
+    {
+      "key": "59624d250d045aa2ad623eca",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "西安里",
+      "stat": {
+        "registered_voters": 48,
+        "ballots_cast": 20,
+        "valid_votes": 20,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 10,
+        "council:10002:13:002": 10
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0110",
+          "members": [
+            "西安里"
+          ],
+          "votes": {
+            "council:10002:13:001": 4,
+            "council:10002:13:002": 9
+          },
+          "statistics": {
+            "valid_votes": 13,
+            "invalid_votes": 0,
+            "ballots_cast": 13,
+            "registered_voters": 28
+          },
+          "rows": [
+            34
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0111",
+          "members": [
+            "西安里"
+          ],
+          "votes": {
+            "council:10002:13:001": 6,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "ballots_cast": 7,
+            "registered_voters": 20
+          },
+          "rows": [
+            35
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0110": [
+          {
+            "dept": "020",
+            "code": "017",
+            "name": "西安里",
+            "scope": "西安里",
+            "archivedProfileNeighbor": "1-5,7-8,12,19"
+          }
+        ],
+        "0111": [
+          {
+            "dept": "020",
+            "code": "017",
+            "name": "西安里",
+            "scope": "西安里",
+            "archivedProfileNeighbor": "6,9-11,13-18"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:西安里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "西安里",
+      "referenceMapCode": "10002020017"
+    },
+    {
+      "key": "d5be616b4a8eaa6d8c9a218c",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "開明里",
+      "stat": {
+        "registered_voters": 7,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 3
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0083",
+          "members": [
+            "開明里"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 3
+          },
+          "rows": [
+            7
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0084",
+          "members": [
+            "開明里"
+          ],
+          "votes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 4
+          },
+          "rows": [
+            8
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0083": [
+          {
+            "dept": "020",
+            "code": "028",
+            "name": "開明里",
+            "scope": "開明里",
+            "archivedProfileNeighbor": "1-13"
+          }
+        ],
+        "0084": [
+          {
+            "dept": "020",
+            "code": "028",
+            "name": "開明里",
+            "scope": "開明里",
+            "archivedProfileNeighbor": "14-26"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:開明里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "开明里",
+      "referenceMapCode": "10002020028"
+    },
+    {
+      "key": "79e5eda623e63d1c52c383f2",
+      "contest": "council:10002:13",
+      "town": "羅東鎮",
+      "name": "集祥里",
+      "stat": {
+        "registered_voters": 15,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 5,
+        "council:10002:13:002": 1
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "羅東鎮",
+          "station": "0124",
+          "members": [
+            "集祥里"
+          ],
+          "votes": {
+            "council:10002:13:001": 5,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "ballots_cast": 6,
+            "registered_voters": 15
+          },
+          "rows": [
+            48
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0124": [
+          {
+            "dept": "020",
+            "code": "021",
+            "name": "集祥里",
+            "scope": "集祥里",
+            "archivedProfileNeighbor": "集祥里"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 687,
+          "invalid_votes": 8,
+          "valid_votes": 351,
+          "ballots_cast": 359
+        },
+        "votes": {
+          "council:10002:13:002": 138,
+          "council:10002:13:001": 213
+        }
+      },
+      "id": "2026-11-28:council:10002:13:羅東鎮:集祥里",
+      "townCode": "10002020",
+      "displayTown": "罗东镇",
+      "displayName": "集祥里",
+      "referenceMapCode": "10002020021"
+    },
+    {
+      "key": "1adbbba3f3efa92b2690feb4",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "新城里",
+      "stat": {
+        "registered_voters": 17,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 3,
+        "council:10002:13:002": 4
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0153",
+          "members": [
+            "新城里"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 11
+          },
+          "rows": [
+            79
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0154",
+          "members": [
+            "新城里"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 6
+          },
+          "rows": [
+            80
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0153": [
+          {
+            "dept": "030",
+            "code": "008",
+            "name": "新城里",
+            "scope": "新城里",
+            "archivedProfileNeighbor": "2-6,12"
+          }
+        ],
+        "0154": [
+          {
+            "dept": "030",
+            "code": "008",
+            "name": "新城里",
+            "scope": "新城里",
+            "archivedProfileNeighbor": "1,7-11"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:新城里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "新城里",
+      "referenceMapCode": "10002030008"
+    },
+    {
+      "key": "2684d7224329b981bf6964bd",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "朝陽里",
+      "stat": {
+        "registered_voters": 10,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 5,
+        "council:10002:13:002": 0
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0182",
+          "members": [
+            "朝陽里"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 4
+          },
+          "rows": [
+            112
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0183",
+          "members": [
+            "朝陽里"
+          ],
+          "votes": {
+            "council:10002:13:001": 3,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 6
+          },
+          "rows": [
+            113
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0182": [
+          {
+            "dept": "030",
+            "code": "026",
+            "name": "朝陽里",
+            "scope": "朝陽里",
+            "archivedProfileNeighbor": "1-4"
+          }
+        ],
+        "0183": [
+          {
+            "dept": "030",
+            "code": "026",
+            "name": "朝陽里",
+            "scope": "朝陽里",
+            "archivedProfileNeighbor": "5-13"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:朝陽里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "朝阳里",
+      "referenceMapCode": "10002030026"
+    },
+    {
+      "key": "8d59c478918642b929009bad",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "永榮里",
+      "stat": {
+        "registered_voters": 24,
+        "ballots_cast": 14,
+        "valid_votes": 14,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 11,
+        "council:10002:13:002": 3
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0142",
+          "members": [
+            "永榮里"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 5
+          },
+          "rows": [
+            67
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0143",
+          "members": [
+            "永榮里"
+          ],
+          "votes": {
+            "council:10002:13:001": 4,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 9
+          },
+          "rows": [
+            68
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0144",
+          "members": [
+            "永榮里"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 4
+          },
+          "rows": [
+            69
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0145",
+          "members": [
+            "永榮里"
+          ],
+          "votes": {
+            "council:10002:13:001": 4,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 6
+          },
+          "rows": [
+            70
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0142": [
+          {
+            "dept": "030",
+            "code": "003",
+            "name": "永榮里",
+            "scope": "永榮里",
+            "archivedProfileNeighbor": "10,11,14,24-26"
+          }
+        ],
+        "0143": [
+          {
+            "dept": "030",
+            "code": "003",
+            "name": "永榮里",
+            "scope": "永榮里",
+            "archivedProfileNeighbor": "12,13,15,16"
+          }
+        ],
+        "0144": [
+          {
+            "dept": "030",
+            "code": "003",
+            "name": "永榮里",
+            "scope": "永榮里",
+            "archivedProfileNeighbor": "2-9,23"
+          }
+        ],
+        "0145": [
+          {
+            "dept": "030",
+            "code": "003",
+            "name": "永榮里",
+            "scope": "永榮里",
+            "archivedProfileNeighbor": "1,17-22"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:永榮里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "永荣里",
+      "referenceMapCode": "10002030003"
+    },
+    {
+      "key": "df5caff49d677929c03b0591",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "永樂里",
+      "stat": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 2,
+        "council:10002:13:002": 0
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0170",
+          "members": [
+            "永樂里"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 2
+          },
+          "rows": [
+            97
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0170": [
+          {
+            "dept": "030",
+            "code": "017",
+            "name": "永樂里",
+            "scope": "永樂里",
+            "archivedProfileNeighbor": "永樂里"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:永樂里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "永乐里",
+      "referenceMapCode": "10002030017"
+    },
+    {
+      "key": "3f4ad8b5af850b72760b7715",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "聖湖里",
+      "stat": {
+        "registered_voters": 33,
+        "ballots_cast": 19,
+        "valid_votes": 18,
+        "invalid_votes": 1
+      },
+      "votes": {
+        "council:10002:13:001": 13,
+        "council:10002:13:002": 5
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0158",
+          "members": [
+            "聖湖里"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 1,
+            "ballots_cast": 3,
+            "registered_voters": 3
+          },
+          "rows": [
+            84
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0159",
+          "members": [
+            "聖湖里"
+          ],
+          "votes": {
+            "council:10002:13:001": 10,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 13,
+            "invalid_votes": 0,
+            "ballots_cast": 13,
+            "registered_voters": 23
+          },
+          "rows": [
+            85
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0160",
+          "members": [
+            "聖湖里"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 7
+          },
+          "rows": [
+            86
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0158": [
+          {
+            "dept": "030",
+            "code": "009",
+            "name": "聖湖里",
+            "scope": "聖湖里",
+            "archivedProfileNeighbor": "1-5"
+          }
+        ],
+        "0159": [
+          {
+            "dept": "030",
+            "code": "009",
+            "name": "聖湖里",
+            "scope": "聖湖里",
+            "archivedProfileNeighbor": "6-10"
+          }
+        ],
+        "0160": [
+          {
+            "dept": "030",
+            "code": "009",
+            "name": "聖湖里",
+            "scope": "聖湖里",
+            "archivedProfileNeighbor": "11-17"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:聖湖里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "圣湖里",
+      "referenceMapCode": "10002030009"
+    },
+    {
+      "key": "2fc16226e81918b82694afc4",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "蘇北里",
+      "stat": {
+        "registered_voters": 7,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 4,
+        "council:10002:13:002": 1
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0164",
+          "members": [
+            "蘇北里"
+          ],
+          "votes": {
+            "council:10002:13:001": 4,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 7
+          },
+          "rows": [
+            90
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0164": [
+          {
+            "dept": "030",
+            "code": "011",
+            "name": "蘇北里",
+            "scope": "蘇北里",
+            "archivedProfileNeighbor": "蘇北里"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇北里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "苏北里",
+      "referenceMapCode": "10002030011"
+    },
+    {
+      "key": "68ef1f9256ff6292e2e4b27a",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "蘇南里",
+      "stat": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 0
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0165",
+          "members": [
+            "蘇南里"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 3
+          },
+          "rows": [
+            91
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0165": [
+          {
+            "dept": "030",
+            "code": "012",
+            "name": "蘇南里",
+            "scope": "蘇南里",
+            "archivedProfileNeighbor": "蘇南里"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇南里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "苏南里",
+      "referenceMapCode": "10002030012"
+    },
+    {
+      "key": "e6231c926aad2fb3625d4482",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "蘇東里",
+      "stat": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 0
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0166",
+          "members": [
+            "蘇東里"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 2
+          },
+          "rows": [
+            92
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0166": [
+          {
+            "dept": "030",
+            "code": "013",
+            "name": "蘇東里",
+            "scope": "蘇東里",
+            "archivedProfileNeighbor": "蘇東里"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇東里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "苏东里",
+      "referenceMapCode": "10002030013"
+    },
+    {
+      "key": "18b8de8126e998b422452ff3",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "蘇西里",
+      "stat": {
+        "registered_voters": 18,
+        "ballots_cast": 9,
+        "valid_votes": 9,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 4,
+        "council:10002:13:002": 5
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0161",
+          "members": [
+            "蘇西里"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 3
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 5
+          },
+          "rows": [
+            87
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0162",
+          "members": [
+            "蘇西里"
+          ],
+          "votes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 5
+          },
+          "rows": [
+            88
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0163",
+          "members": [
+            "蘇西里"
+          ],
+          "votes": {
+            "council:10002:13:001": 3,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 8
+          },
+          "rows": [
+            89
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0161": [
+          {
+            "dept": "030",
+            "code": "010",
+            "name": "蘇西里",
+            "scope": "蘇西里",
+            "archivedProfileNeighbor": "1-12,17-18"
+          }
+        ],
+        "0162": [
+          {
+            "dept": "030",
+            "code": "010",
+            "name": "蘇西里",
+            "scope": "蘇西里",
+            "archivedProfileNeighbor": "13-16,19-21"
+          }
+        ],
+        "0163": [
+          {
+            "dept": "030",
+            "code": "010",
+            "name": "蘇西里",
+            "scope": "蘇西里",
+            "archivedProfileNeighbor": "22-33"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇西里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "苏西里",
+      "referenceMapCode": "10002030010"
+    },
+    {
+      "key": "7a78578377bd73e434873156",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "隘丁里",
+      "stat": {
+        "registered_voters": 29,
+        "ballots_cast": 15,
+        "valid_votes": 14,
+        "invalid_votes": 1
+      },
+      "votes": {
+        "council:10002:13:001": 6,
+        "council:10002:13:002": 8
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0150",
+          "members": [
+            "隘丁里"
+          ],
+          "votes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 1
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 1,
+            "ballots_cast": 4,
+            "registered_voters": 10
+          },
+          "rows": [
+            76
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0151",
+          "members": [
+            "隘丁里"
+          ],
+          "votes": {
+            "council:10002:13:001": 3,
+            "council:10002:13:002": 5
+          },
+          "statistics": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 10
+          },
+          "rows": [
+            77
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0152",
+          "members": [
+            "隘丁里"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 9
+          },
+          "rows": [
+            78
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0150": [
+          {
+            "dept": "030",
+            "code": "007",
+            "name": "隘丁里",
+            "scope": "隘丁里",
+            "archivedProfileNeighbor": "6,10,11,13,16,18"
+          }
+        ],
+        "0151": [
+          {
+            "dept": "030",
+            "code": "007",
+            "name": "隘丁里",
+            "scope": "隘丁里",
+            "archivedProfileNeighbor": "1-4,7,8,12"
+          }
+        ],
+        "0152": [
+          {
+            "dept": "030",
+            "code": "007",
+            "name": "隘丁里",
+            "scope": "隘丁里",
+            "archivedProfileNeighbor": "5,9,14,15,17"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:隘丁里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "隘丁里",
+      "referenceMapCode": "10002030007"
+    },
+    {
+      "key": "7a1a19f1195156eca586d709",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "頂寮里",
+      "stat": {
+        "registered_voters": 19,
+        "ballots_cast": 10,
+        "valid_votes": 10,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10002:13:001": 5,
+        "council:10002:13:002": 5
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0141",
+          "members": [
+            "頂寮里"
+          ],
+          "votes": {
+            "council:10002:13:001": 5,
+            "council:10002:13:002": 5
+          },
+          "statistics": {
+            "valid_votes": 10,
+            "invalid_votes": 0,
+            "ballots_cast": 10,
+            "registered_voters": 19
+          },
+          "rows": [
+            66
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0141": [
+          {
+            "dept": "030",
+            "code": "002",
+            "name": "頂寮里",
+            "scope": "頂寮里",
+            "archivedProfileNeighbor": "頂寮里"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:頂寮里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "顶寮里",
+      "referenceMapCode": "10002030002"
+    },
+    {
+      "key": "2839133bfeef2955f5b87169",
+      "contest": "council:10002:13",
+      "town": "蘇澳鎮",
+      "name": "龍德里",
+      "stat": {
+        "registered_voters": 49,
+        "ballots_cast": 25,
+        "valid_votes": 23,
+        "invalid_votes": 2
+      },
+      "votes": {
+        "council:10002:13:001": 8,
+        "council:10002:13:002": 15
+      },
+      "stations": [
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0137",
+          "members": [
+            "龍德里"
+          ],
+          "votes": {
+            "council:10002:13:001": 6,
+            "council:10002:13:002": 13
+          },
+          "statistics": {
+            "valid_votes": 19,
+            "invalid_votes": 1,
+            "ballots_cast": 20,
+            "registered_voters": 34
+          },
+          "rows": [
+            62
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0138",
+          "members": [
+            "龍德里"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 2
+          },
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 5
+          },
+          "rows": [
+            63
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0139",
+          "members": [
+            "龍德里"
+          ],
+          "votes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 1,
+            "ballots_cast": 1,
+            "registered_voters": 7
+          },
+          "rows": [
+            64
+          ]
+        },
+        {
+          "contest": "council:10002:13",
+          "town": "蘇澳鎮",
+          "station": "0140",
+          "members": [
+            "龍德里"
+          ],
+          "votes": {
+            "council:10002:13:001": 1,
+            "council:10002:13:002": 0
+          },
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 3
+          },
+          "rows": [
+            65
+          ]
+        }
+      ],
+      "scopeProfiles": {
+        "0137": [
+          {
+            "dept": "030",
+            "code": "001",
+            "name": "龍德里",
+            "scope": "龍德里",
+            "archivedProfileNeighbor": "8-10,12-16,27"
+          }
+        ],
+        "0138": [
+          {
+            "dept": "030",
+            "code": "001",
+            "name": "龍德里",
+            "scope": "龍德里",
+            "archivedProfileNeighbor": "6-7,17-20"
+          }
+        ],
+        "0139": [
+          {
+            "dept": "030",
+            "code": "001",
+            "name": "龍德里",
+            "scope": "龍德里",
+            "archivedProfileNeighbor": "1-5"
+          }
+        ],
+        "0140": [
+          {
+            "dept": "030",
+            "code": "001",
+            "name": "龍德里",
+            "scope": "龍德里",
+            "archivedProfileNeighbor": "11,21-26"
+          }
+        ]
+      },
+      "parent": {
+        "statistics": {
+          "registered_voters": 287,
+          "invalid_votes": 9,
+          "valid_votes": 139,
+          "ballots_cast": 148
+        },
+        "votes": {
+          "council:10002:13:002": 59,
+          "council:10002:13:001": 80
+        }
+      },
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:龍德里",
+      "townCode": "10002030",
+      "displayTown": "苏澳镇",
+      "displayName": "龙德里",
+      "referenceMapCode": "10002030001"
+    }
+  ],
+  "summary": {
+    "newUnits": 75,
+    "oldSingles": 124,
+    "oldCombined": 10,
+    "candidateCells": 150,
+    "statisticsFields": 300,
+    "registered": 5608,
+    "cast": 4274,
+    "valid": 4151,
+    "invalid": 123
+  }
+}

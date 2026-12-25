@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 154,
+  "fixedHead": "5d81fc27578523c56977e1e16e55fdbfea5575ee",
+  "branch": "research/chiayi-city-quota-nomination-5d81fc2",
+  "baseline": "db1149f1a67c640d9b4ec509e6a4f5cf3ca3ed78",
+  "status": "already formally incorporated original evidence and conflict treatment; narrow closure candidate",
+  "originalScope": "2014 Chiayi City original council quota and full candidate/town checks; 1989 Chang Rongcang historical nomination corroboration, explicitly not official registration. Remaining original registration, boundaries, and primary scope verification excluded from completion.",
+  "originalArchiveFiles": [
+    {
+      "path": "reports/research-handoffs/chiayi-city-1989-2014-original-evidence.md",
+      "blob": "1014088c65f83a13be84c69df4490ddaf8a78ded",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/2014-returns.tsv",
+      "blob": "e579a43b32b7ec0fb9e5cb9e41c390da04013fcf",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+      "blob": "6a476a64eae15160be5b83452c6bc543281232e4",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/verify.py",
+      "blob": "4c1bf5550ec4982d301f4d628757079a1be8b82d",
+      "exact": true
+    }
+  ],
+  "originalSourceRechecks": [
+    {
+      "source": "2014 official municipal election report",
+      "bytes": 35082253,
+      "sha256": "15747b2e263a13108d09d432565e2c8b6cfeab8a23d21d354a8bf31e18bab4d3",
+      "actualHTTP200": true,
+      "priorSameDayVisualPages": [
+        54,
+        185,
+        186,
+        190,
+        191,
+        192,
+        200,
+        202
+      ],
+      "method": "This review retrieved full source bytes independently and exact digest; previous formally archived same-day replay visually verified all named pages. Re-render this review failed due timeout, not counted new visual verification."
+    },
+    {
+      "source": "2022 official council candidate bulletin",
+      "bytes": 7393042,
+      "sha256": "6a367b4e6fb63d2b260b46831a6a5decfc6c1589732e16f3c8cb572ab84eba87",
+      "actualHTTP200": true,
+      "actualVisualPage": 1,
+      "actualTextLayer": "嘉市第三屆民進黨市長提名人",
+      "claim": "historical party nomination only; 2022 list does not establish 1989 official registration."
+    },
+    {
+      "source": "1994 NCCU published study on 1989 election",
+      "bytes": 1715324,
+      "sha256": "26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f",
+      "actualFullBytesRetrieved": true,
+      "priorSameDayVisualPage": 12,
+      "printedPage": 122,
+      "claim": "original scan read in prior fixed-head replay; no fresh text layer available."
+    }
+  ],
+  "currentFormalComparison": {
+    "candidateRows": 40,
+    "fieldMismatches": 0,
+    "mayorTownCandidateVotes": 12,
+    "statisticsCells": 20,
+    "controls": {
+      "east": {
+        "voteCells": [
+          274,
+          308,
+          30890,
+          31894,
+          168,
+          1324
+        ],
+        "same": true,
+        "statistics": [
+          95317,
+          65835,
+          64858,
+          977
+        ],
+        "statsSame": true
+      },
+      "west": {
+        "voteCells": [
+          359,
+          478,
+          35218,
+          42804,
+          162,
+          1423
+        ],
+        "same": true,
+        "statistics": [
+          112782,
+          81823,
+          80444,
+          1379
+        ],
+        "statsSame": true
+      },
+      "2014-mayor:嘉义市:regional:嘉义市": {
+        "stats": [
+          208099,
+          147658,
+          145302,
+          2356
+        ],
+        "same": true
+      },
+      "2014-council:嘉义市:regional:第1选举区": {
+        "stats": [
+          95157,
+          65767,
+          64403,
+          1364
+        ],
+        "same": true
+      },
+      "2014-council:嘉义市:regional:第2选举区": {
+        "stats": [
+          112568,
+          81719,
+          80165,
+          1554
+        ],
+        "same": true
+      }
+    },
+    "quotas": [
+      {
+        "id": "2014-council:嘉义市:regional:第1选举区",
+        "seats": 11,
+        "reserved": 2,
+        "source": "https://web.cec.gov.tw/api/file/8a1b2ec1-a867-4b3a-abf5-08d73375f63b.pdf#page=14",
+        "method": "official"
+      },
+      {
+        "id": "2014-council:嘉义市:regional:第2选举区",
+        "seats": 13,
+        "reserved": 3,
+        "source": "https://web.cec.gov.tw/api/file/8a1b2ec1-a867-4b3a-abf5-08d73375f63b.pdf#page=14",
+        "method": "official"
+      }
+    ]
+  },
+  "currentRuntime1989": {
+    "actualCandidate": {
+      "name": "張榮藏",
+      "number": 1,
+      "votes": 11016,
+      "gender": "男",
+      "elected": false,
+      "party": null,
+      "secondaryValue": "無黨籍",
+      "historicalNomination": "民主進步黨",
+      "formalRegistration": null
+    },
+    "scopeStatus": "conflict",
+    "verification": "conflict",
+    "sourceState": "conflict",
+    "metric": {
+      "group": "identity",
+      "label": "推荐政党",
+      "complete": 6,
+      "total": 7
+    },
+    "actualRuntimeLoadedPaths": [
+      "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+      "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+      "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+      "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+      "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+      "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json",
+      "sources/history-expansion/mayor-1989-incumbents-review.json",
+      "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+      "sources/history-expansion/mayor-1989-four-local-winner-evidence.json",
+      "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json",
+      "sources/history-expansion/mayor-1989-provincial-winners-p411.json",
+      "sources/history-expansion/mayor-kaohsiung-1989-official.json",
+      "sources/history-expansion/penghu-mayor-1989-and-1993-review.json",
+      "sources/history-expansion/keelung-1989-1990-profiles-review.json",
+      "sources/history-expansion/mayor-pingtung-1989-official.json",
+      "sources/history-expansion/mayor-taipei-1989-official.json",
+      "sources/history-expansion/mayor-yilan-1989-official.json",
+      "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+      "sources/history-expansion/mayor-1989-final-three-winner-evidence.json",
+      "sources/history-expansion/mayor-1989-secondary-staging.json",
+      "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json",
+      "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json",
+      "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
+      "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+      "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json",
+      "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+      "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json",
+      "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json",
+      "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json",
+      "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json"
+    ]
+  },
+  "retainedTaskIds": [
+    "7a21cd9278ddd962b5add6aa",
+    "7ed118927b0eeb424239420a",
+    "8ee915a7bea3f195ead5ce3e",
+    "a4fd529c815399596b057d87",
+    "3823250b3c520e132afb69f2",
+    "ababa6eaf71bc2078af2ac27",
+    "d5b1686779f47be3578d8961",
+    "47ea6b68969a4b6373937e40",
+    "4ff2718fdcb592f76e35accd",
+    "f54bd2d56d981ad45548d5f2"
+  ],
+  "allTenRetainedInCurrentFormalTaskLibrary": true,
+  "retainedUnknowns": [
+    "1989 formal election-day recommendation, registration, independent roster, source and geographic/boundary verification remain unverified. Candidate is displayed with party=null and historical/secondary evidence kept distinct; no party conclusion.",
+    "2014 candidate votes, gender, elected, nomination, seats, turnout unchanged. Prior actual elected women 3/5 not used to infer statutory 2/3.",
+    "Former partial acceptance and scope replay with false closure authorization remain unchanged, including original legal data limitations. Narrow scope now verified because the published runtime contains previously recommended conflict treatment, and both 2014 per-district authority source fields are formally present."
+  ],
+  "previousReceipts": {
+    "quotaProvenance": "reports/research-handoffs/20261217-chiayi-2014-quota-provenance-154.json",
+    "archiveReview": "reports/research-handoffs/20261225-pr154-chiayi1989-2014-scope-replay/review.json",
+    "previousClosureApproved": false,
+    "previousClosureAuthorized": false
+  },
+  "onlineVerification": [
+    {
+      "path": "assets/history-local-2014.json",
+      "status": 200,
+      "bytes": 2067400,
+      "sha256": "182eea479944b461814e00dc7979536afd425ca678169e8a341a6b52bcc4b6e5",
+      "gitBlob": "e6f1d273d46e6866decce523174726a0a6669430",
+      "expected": "e6f1d273d46e6866decce523174726a0a6669430",
+      "match": true
+    },
+    {
+      "path": "assets/history-local-council-supplement.json",
+      "status": 200,
+      "bytes": 82753,
+      "sha256": "804c5cd34778b769689616426a11a1833c17f2c61d675fb4df1b602a5970d7ca",
+      "gitBlob": "2439fe951552750a1f8863257eb906e431c8e630",
+      "expected": "2439fe951552750a1f8863257eb906e431c8e630",
+      "match": true
+    },
+    {
+      "path": "history-coverage.js",
+      "status": 200,
+      "bytes": 831143,
+      "sha256": "58aa0203566397cbbcb24f9323deab64f05359558323e6a7da85df31e5c0090f",
+      "gitBlob": "bdd639ff0d2fc878bceb53495569a02eff066ffb",
+      "expected": "bdd639ff0d2fc878bceb53495569a02eff066ffb",
+      "match": true
+    },
+    {
+      "path": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+      "status": 200,
+      "bytes": 3161,
+      "sha256": "71986f0cad8609bca30b4c35e6e02e583a7f362def283de2be864b608069c167",
+      "gitBlob": "6a476a64eae15160be5b83452c6bc543281232e4",
+      "expected": "6a476a64eae15160be5b83452c6bc543281232e4",
+      "match": true
+    },
+    {
+      "path": "history-local.js",
+      "status": 200,
+      "bytes": 126612,
+      "sha256": "9d92080705b5eebbf8976bde8b92a8bf248ef4c0387b39d7ed7399faaf9feb0c",
+      "gitBlob": "30388adf306ce21e59073756d111b5e4368cb457",
+      "expected": "30388adf306ce21e59073756d111b5e4368cb457",
+      "match": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0,
+  "previousVerifiedMain": "5f34b4fad051b20d6d7811d281c2618b70657be7",
+  "replayAfter1370": {
+    "status": "actual protected release and direct independent Pages verification complete",
+    "sourceCandidate": "ffeb110c8d0e9ef261ce66c1c1fcd4c3b301e875",
+    "releaseHead": "e5f23da79377b3e1ee15c6f640e14ff64d9b87c1",
+    "mergeSha": "db1149f1a67c640d9b4ec509e6a4f5cf3ca3ed78",
+    "tree": "a1ef1c181bb78cf090c5ade5516ba0e210ab5ec8",
+    "actualChangedRuntime": {
+      "path": "history-local.js",
+      "previousBlob": "f33eb4ea8118c7ff4e6e78f61a95f5b08668becf",
+      "newBlob": "30388adf306ce21e59073756d111b5e4368cb457",
+      "actualDiff": "1178 lines unchanged except line 22 legacyCouncilUrl cache token -keelung1994-gender-v1."
+    },
+    "actualRuntime": {
+      "oldNew2014DeepEqual": true,
+      "candidateRows": 40,
+      "candidateMismatch": 0,
+      "mayorTownVoteMatches": 12,
+      "statisticsMatches": 20,
+      "quotas": [
+        {
+          "id": "2014-council:嘉义市:regional:第1选举区",
+          "seats": 11,
+          "reserved": 2,
+          "source": "https://web.cec.gov.tw/api/file/8a1b2ec1-a867-4b3a-abf5-08d73375f63b.pdf#page=14",
+          "method": "official"
+        },
+        {
+          "id": "2014-council:嘉义市:regional:第2选举区",
+          "seats": 13,
+          "reserved": 3,
+          "source": "https://web.cec.gov.tw/api/file/8a1b2ec1-a867-4b3a-abf5-08d73375f63b.pdf#page=14",
+          "method": "official"
+        }
+      ],
+      "actual1989": {
+        "candidate": {
+          "name": "張榮藏",
+          "votes": 11016,
+          "number": 1,
+          "party": null,
+          "gender": "男",
+          "incumbent": false,
+          "elected": false,
+          "secondaryVoteAgreement": true,
+          "publishedStudyFields": {
+            "gender": {
+              "pdfPage": 12,
+              "printedPage": 122,
+              "source": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json"
+            },
+            "elected": {
+              "pdfPage": 12,
+              "printedPage": 122,
+              "source": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json"
+            }
+          },
+          "nominationEvidence": {
+            "secondaryValue": "無黨籍",
+            "historicalNomination": "民主進步黨",
+            "formalRegistration": null,
+            "source": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+            "reason": "同期研究与候选自述支持当年党内提名；当届正式推荐登记原件未取得，不能将二手无党籍或党内提名当作正式推荐。"
+          },
+          "incumbentEvidence": {
+            "source": "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json",
+            "officeHolder": "張博雅",
+            "decision": "同一法定职位实际在任证据覆盖投票日；当届候选号次、姓名及票数逐键核对。现职空白或上届当选不作判定依据。"
+          }
+        },
+        "scopeStatus": "conflict",
+        "verification": "conflict",
+        "sourceState": "conflict",
+        "metric": {
+          "group": "identity",
+          "label": "推荐政党",
+          "complete": 6,
+          "total": 7
+        }
+      },
+      "actualRuntimeInputs": [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+        "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json",
+        "sources/history-expansion/mayor-1989-secondary-staging.json",
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+        "sources/history-expansion/mayor-1989-provincial-winners-p411.json",
+        "sources/history-expansion/mayor-1989-four-local-winner-evidence.json",
+        "sources/history-expansion/mayor-1989-final-three-winner-evidence.json",
+        "sources/history-expansion/mayor-yilan-1989-official.json",
+        "sources/history-expansion/mayor-taipei-1989-official.json",
+        "sources/history-expansion/mayor-1989-incumbents-review.json",
+        "sources/history-expansion/penghu-mayor-1989-and-1993-review.json",
+        "sources/history-expansion/mayor-pingtung-1989-official.json",
+        "sources/history-expansion/mayor-kaohsiung-1989-official.json",
+        "sources/history-expansion/keelung-1989-1990-profiles-review.json",
+        "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json",
+        "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json",
+        "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json",
+        "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+        "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json",
+        "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+        "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json",
+        "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json",
+        "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json",
+        "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json"
+      ],
+      "requires": [
+        "./history-query-cache.js",
+        "./assets/opencc.js"
+      ],
+      "errors": []
+    },
+    "allTenOriginalUnresolvedTasksRetained": true,
+    "compatibilityReport": "reports/research-handoffs/20261225-pr154-1370-loader-compatibility.json"
+  }
+}

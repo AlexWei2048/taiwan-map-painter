@@ -1184,7 +1184,7 @@ test('Yilan 2026 Indigenous partial original returns use only screened dated ref
   const p=await page(t,route('council',2026,'宜兰县',ballot),i?{width:412,height:915}:{width:1440,height:950});
   await p.locator('#villageResultsSection tbody tr').first().waitFor();
   assert.equal(await p.locator('#villageBallot').inputValue(),ballot);
-  const singles=i?124:152,groups=i?10:4;
+  const singles=i?199:218,groups=i?10:4;
   await p.waitForFunction(([n,g])=>HistoryVillages.getData()?.matches.size===n&&HistoryVillages.getData()?.combined.size===g&&document.querySelectorAll('#villageMap path[data-unit]').length===n+g,[singles,groups]);
   assert.equal(await p.locator('#villageMap path[data-combined-members="2"]').count(),groups);
   const paths=await p.locator('#villageMap path[data-unit]').evaluateAll(xs=>xs.map(x=>x.dataset.unit));
@@ -1192,7 +1192,11 @@ test('Yilan 2026 Indigenous partial original returns use only screened dated ref
   await assertEastCoastFreshColors(p,'10002',ballot);
   const ext=JSON.parse(await readFile('reports/research-handoffs/20261223-yilan-807-extension/proof.json','utf8')).candidate.filter(x=>x.ballot===ballot);
   assert.equal(ext.length,i?15:29);for(const x of ext)assert.ok(paths.includes(x.id),x.id);
-  assert.match(await p.locator('#villageYilan807Scope').textContent(),/平地152个单村及4个合报、山地124个单村及10个合报.*并非县或选区总票/);
+  const data=JSON.parse(await readFile(`assets/village-elections/2026-council-${ballot}/10002.json`,'utf8'));
+  const fresh=data.units.filter(x=>x.sourceId===`20261225-yilan-${ballot}-807-exact`);
+  assert.equal(fresh.length,i?75:66); for(const x of fresh) assert.ok(paths.includes(x.id),x.id);
+  assert.equal(await p.evaluate(()=>HistoryVillages.getData().units.reduce((n,u)=>n+u.statistics.valid_votes,0)),i?8224:1182);
+  assert.match(await p.locator('#villageYilan807Scope').textContent(),/平地218个单村及4个合报、山地199个单村及10个合报.*并非县或选区总票/);
   assert.match(await p.locator('#villageMap').getAttribute('aria-label'),/参考地图/);
  }));
 });
