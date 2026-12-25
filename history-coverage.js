@@ -1474,9 +1474,27 @@ function council1989Coverage(k,t,proof){
   }
   if(verifiedTaipeiInitialVotes.length!==(variantMatches?51:49))bad();
  }
+ const taipeiIncumbency=t.incumbencyReview;
+ let verifiedTaipeiIncumbents=[];
+ if(taipeiIncumbency){
+  const r=taipeiIncumbency,s=r.sources||[],d=s[1]?.facts?.records,keySet=new Set(),qualified=[[1,11,"郭石吉","男",32,371,"副議長"],[2,15,"陳健治","男",31,370,"議長"],[4,4,"周陳阿春","女",32,371,"議員"],[4,11,"林宏熙","男",32,371,"議員"],[4,16,"蔣乃辛","男",32,371,"議員"],[4,19,"張忠民","男",32,371,"議員"]];
+  if(r.schemaVersion!==1||r.pollingDate!==t.date||r.term!==5||r.termStart!=='1985-12-25'||r.termEndOrHandover!=='1989-12-25'||r.rows?.length!==29||!eq(s.map(x=>x.url),["https://www-ws.gov.taipei/001/Upload/430/relfile/41653/7561488/6647d020-c624-4408-819a-b7319d9de1d8.pdf","https://www-ws.gov.taipei/001/Upload/public/Attachment/17414345133.pdf","https://catalog.digitalarchives.tw/item/00/47/f8/da.html","https://catalog.digitalarchives.tw/item/00/47/f8/f9.html"])||s[0].sha256!=="427502a1f3625ebcc889e02063707cbab1f18375a1775195b107b8f344bb4321"||s[1].sha256!=="43adfe5454357d86733a2ed7204aeb94add6a8992abba13b50643ebfd9f93d7c"||s[0].pdfPage!==29||s[0].printedPage!==15||s[0].facts?.chairChange!=='1989-06-01'||!eq(s[1].pdfPagesReviewed,[31,32])||!eq(s[1].printedPages,[370,371])||s[1].table!=='8-2-13'||s[2].archiveId!=='00009398'||s[3].archiveId!=='00009429'||s[2].date!=='1989-10-20'||s[3].date!=='1989-12-22'||!eq(s[2].printedPages,[2596,2606])||!eq(s[3].printedPages,[135,140])||!eq(d,[["陳健治",2,"男","議長",31],["郭石吉",1,"男","副議長",32],["周陳阿春",4,"女","議員",32],["林宏熙",4,"男","議員",32],["張忠民",4,"男","議員",32],["蔣乃辛",4,"男","議員",32]]))bad();
+  if(s[2].relatedCouncillors?.length!==45||s[3].relatedCouncillors?.length!==37||new Set(sc.map(p=>p.name_as_reported)).size!==100||sc.filter(p=>s[2].relatedCouncillors.includes(p.name_as_reported)&&s[3].relatedCouncillors.includes(p.name_as_reported)).length!==29)bad();
+  for(const x of r.rows){
+   const p=sc.find(p=>p.district_no===x.district&&p.candidate_no_reported===x.number&&p.name_as_reported===x.name),key=x.district+'|'+x.number;
+   if(!p||p.votes_as_reported!==x.votesAsReported||p.incumbent_at_election!==null||!s[2].relatedCouncillors.includes(x.name)||!s[3].relatedCouncillors.includes(x.name)||keySet.has(key))bad();
+   keySet.add(key);
+   const q=qualified.find(z=>z[0]===x.district&&z[1]===x.number&&z[2]===x.name);
+   if(x.accepted!==!!q)bad();
+   if(!q)continue;
+   if(!eq([x.district,x.number,x.name,x.gender,x.districtGazetteerPdfPage,x.districtGazetteerPrintedPage,x.role],q)||x.incumbent!==true||(p.winner_sex_from_city_history!=null&&p.winner_sex_from_city_history!==x.gender))bad();
+   verifiedTaipeiIncumbents.push({...x,source:s[1].url});
+  }
+  if(verifiedTaipeiIncumbents.length!==6||verifiedTaipeiIncumbents.filter(x=>sc.find(z=>z.district_no===x.district&&z.candidate_no_reported===x.number).winner_sex_from_city_history==null).length!==1)bad();
+ }
  const row=(county,metrics,notes,paths,details)=>({county,status:'conflict',dataStatus:'partial',verificationStatus:'conflict',sourceState:'conflict',rosterVerified:false,contests:0,candidates:0,towns:0,townRows:0,metrics,coverageNotes:notes,verificationReports:paths,city1989Evidence:details});
  const a=row('原高雄市',[m('coverage','原高雄市历史票表选区',6,6),m('core','原高雄市历史原印候选票表',94,94),m('identity','原高雄市原印性别',94,94),m('identity','原高雄市当选姓名独立核验',43,43),...(incumbency?[m('identity','原高雄市投票日现任身份',verifiedKaohsiungIncumbents.length,94)]:[]),m('statistics','原高雄市市级四项独立统计',2,4)],['原高雄市6区94名原印候选人，43名当选姓名与市议会名册相符（女性6名）。两处票数异文仍待裁定；两处姓名采用市选委会选举史所载原表，二手异文保留。原印党籍不是正式推荐。法定席额、妇保数、分区统计和边界待核。'],[kaohsiungCity1989Path,city1989RosterPath],{kind:'kaohsiung',record:k,proof,verifiedKaohsiungIncumbents});
- const b=row('台北市',[m('coverage','台北市原志选区及法定名额',5,5),m('identity','台北市原志当选姓名及性别',51,51),m('coverage','台北市原志妇女保障名额',5,5),m('core','台北市逐人票表原件核验（已存二手100行）',0,100),...(notice?[m('core','台北市初次当选公告票数原印核验',verifiedTaipeiInitialVotes.length,51)]:[]),m('statistics','北投区四项独立投票统计',4,4)],['台北市5区51名当选、6个妇女保障名额、16个当时行政区有市志证据。公布投票总量1,215,198与二手实际投票1,215,160相差38，不推定归因。二手100人整表号次票数党派不进入正式票表；初次当选公告匹配票数单独核验；北投仅为该区。'],[taipeiCity1989Path],{kind:'taipei',record:t,verifiedTaipeiInitialVotes});
+ const b=row('台北市',[m('coverage','台北市原志选区及法定名额',5,5),m('identity','台北市原志当选姓名及性别',51,51),...(taipeiIncumbency?[m('identity','台北市投票日现任身份',verifiedTaipeiIncumbents.length,100),m('identity','台北市候选人性别（实际任职补证）',52,100)]:[]),m('coverage','台北市原志妇女保障名额',5,5),m('core','台北市逐人票表原件核验（已存二手100行）',0,100),...(notice?[m('core','台北市初次当选公告票数原印核验',verifiedTaipeiInitialVotes.length,51)]:[]),m('statistics','北投区四项独立投票统计',4,4)],['台北市5区51名当选、6个妇女保障名额、16个当时行政区有市志证据。公布投票总量1,215,198与二手实际投票1,215,160相差38，不推定归因。二手100人整表号次票数党派不进入正式票表；初次当选公告匹配票数单独核验；北投仅为该区。'],[taipeiCity1989Path],{kind:'taipei',record:t,verifiedTaipeiInitialVotes,verifiedTaipeiIncumbents});
  a.resolvedNameVariants=cf.filter(x=>x.field==='candidate_name').map(x=>({...x,adopted:x.official_hosted_historical_transcription,decision:'采用市选委会选举史转录原表'}));
  a.earlyAuditGaps=cf.filter(x=>x.field!=='candidate_name').map(x=>({field:x.field,id:'1989-kaohsiung-city-council:'+x.district_no+':'+x.candidate_no,district:'第'+x.district_no+'选区',name:kc.find(c=>c.district_no===x.district_no&&c.candidate_no===x.candidate_no).name_as_printed,status:'conflict',source:kaohsiungCity1989Path,note:'第'+x.district_no+'区'+x.candidate_no+'号，原印 '+x.official_hosted_historical_transcription+'／二手 '+x.secondary_reproduced_original_claim+'；原件待核，未裁定。'}));
  return {office:'council',year:1989,all:row('全部地区',[m('coverage','当批两市档案',2,2),...b.metrics,...a.metrics],['当批仅台北市和原高雄市；与1990年1月20日省辖县市议员分开。资料收录不等于完整核验，不以现代边界替代。',...b.coverageNotes,...a.coverageNotes],[...b.verificationReports,...a.verificationReports],null),counties:[b,a]};
