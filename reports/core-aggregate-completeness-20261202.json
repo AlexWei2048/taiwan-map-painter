@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "ccceabdcba60d3913fbc8ba947cbbc21f5ac1c0e",
+  "revision": "8df8c4d9f12d8cbf6b19bd7d17ab0d073b4961d9",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -404,6 +404,12 @@
         }
       ],
       "otherGaps": [
+        {
+          "group": "identity",
+          "label": "原高雄市投票日现任身份",
+          "complete": 31,
+          "total": 94
+        },
         {
           "group": "statistics",
           "label": "原高雄市市级四项独立统计",
