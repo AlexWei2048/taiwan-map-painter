@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "status": "research_only",
+  "review_date": "2026-12-05",
+  "hsinchu_legislative": {
+    "county": "新竹縣",
+    "electorate": "regional",
+    "office": "legislative",
+    "source": {
+      "title": "新竹縣志・政事志，選舉篇",
+      "url": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8",
+      "sha256": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3"
+    },
+    "table_by_year": {
+      "1992": "3-1-16",
+      "1995": "3-1-18",
+      "1998": "3-1-23",
+      "2001": "3-1-28"
+    },
+    "upstream_1992": "中選會《第二屆立法委員選舉實錄》，p308（縣志所引，非直接讀取）",
+    "upstream_1995_2001": "縣志引中選會資料庫各屆選舉結果，2019-06-23 存取",
+    "limits": "1992 表未載現任；該年政黨欄為黨籍。不改既有票數、政黨、姓名或當選狀態。"
+  },
+  "taoyuan_local": [
+    {
+      "county": "桃園縣",
+      "town": "龍潭鄉",
+      "office": "township",
+      "date": "1990-01-20",
+      "nature": "regular",
+      "winner_name": "游日正",
+      "ballot_number": null,
+      "candidate_votes": null,
+      "formal_nomination": null,
+      "regional_scope_as_printed": "龍潭鄉",
+      "winner_evidence": {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA5Lq654mp5b%2BXLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY3OC81NGRhZGQ2MS0xMjI1LTQ3MjctOWQzOS0xMWFiOGQ4Njk1ZGEucGRm",
+        "sha256": "2286c94f212139dd8e96b7dc2d72f883b7c38c8fc1156d71176d0d53be2c7c32",
+        "pdf_page": 150,
+        "printed_page": 150,
+        "locator": "新修桃園縣志人物志，游日正，第11屆鄉長當選敘述"
+      },
+      "term_evidence": {
+        "url": "https://ws.tycg.gov.tw/Download.ashx?n=MjEu5qGD5ZyS5paH5427LeesrDIx5pyfLeaXj%2Be%2BpOiIh%2BWkmuWFg%2BaWh%2BWMll9jb21wcmVzc2VkLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjQvMTYxNDgxNC80NzU4MWY3Ni0zNDBhLTQxZTAtYjU1Yi1iY2E5NzQzY2I2MjAucGRm",
+        "sha256": "5a78b59f51883b586d048bd3d4bcc523f39c46e20cf352605114dc1fad1b890b",
+        "pdf_page": 115,
+        "printed_page": 114,
+        "locator": "桃園文獻第21期，第十、十一屆任期敘述",
+        "term_start": "1990-03-01",
+        "term_end_as_printed": "1992-12-18",
+        "previous_officeholder_at_poll": "徐春國"
+      },
+      "notes": "人物志附帶寫33歲及將其立委選舉寫為1993；不採這些年份提示。依第11屆、1990-03-01就職和該屆投票日定位，卸任日與敘述因果不作裁決。"
+    },
+    {
+      "county": "桃園縣",
+      "town": "大溪鎮",
+      "office": "township",
+      "date": "1990-01-20",
+      "nature": "regular",
+      "winner_name": "林熺達",
+      "ballot_number": null,
+      "candidate_votes": null,
+      "formal_nomination": null,
+      "winner_evidence": {
+        "url": "https://alumnusntue.ntue.edu.tw/p/405-1020-21351%2Cc1881.php?Lang=zh-tw",
+        "locator": "校友資料評述第四點，明載民國79年當選第11屆大溪鎮長"
+      },
+      "notes": "沿用在1994檔已有的跨屆旁證，這裏只交接1990當選，不重算1994。"
+    },
+    {
+      "county": "桃園縣",
+      "town": "楊梅鎮",
+      "office": "mayor",
+      "date": "1993-11-27",
+      "nature": "regular",
+      "level": "town",
+      "publication": {
+        "url": "https://www.yangmei.tycg.gov.tw/News_Content.aspx?n=6861&s=874967",
+        "attachment": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvODIvUmVsRmlsZS8xMjY4OS84NzQ5NjcvMTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d&n=MTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d",
+        "attachment_sha256": "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa",
+        "locator": "103年楊梅區統計年報，選舉統計表，表3-5 市長選舉概況，印第26–27頁，第十二屆。實為原桃園縣長選舉的楊梅鎮統計，不是楊梅首長選舉。"
+      },
+      "issued_not_cast": 6,
+      "corroborated_core": [
+        64298,
+        45706,
+        44648,
+        1058
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "county": "桃園縣",
+      "town": "龍潭鄉",
+      "office": "township",
+      "year": 1993,
+      "nature": "by-election",
+      "date": null,
+      "status": "research_lead_only",
+      "candidate_as_reported": "林忠正",
+      "links": [
+        "https://fliphtml5.com/iwrzp/juvf/275/",
+        "https://tm.ncl.edu.tw/article?u=006_104_000103",
+        "https://cloud.hakka.gov.tw/Details?p=75297&pid=280415"
+      ],
+      "notes": "既有1994檔已有補選到任線索；宗親刊物索引提供補選年份旁證，未能直接取得其頁圖或當屆正式公告。客委會碑文只錨定1994年3月，不能確認1994-01-29實際在任。不可把1993-04-01到任日當作投票日。"
+    }
+  ]
+}

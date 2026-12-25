@@ -1,0 +1,1477 @@
+{
+  "schemaVersion": 1,
+  "scope": "Final four 2014 metro same-code name aliases: Taipei, Kaohsiung, and former Taoyuan",
+  "sourceHeld": "reports/research-handoffs/20261222-2014-six-metro-mayor/metro-geometry-proof.json",
+  "sourcePrinted": {
+    "url": "https://web.cec.gov.tw/api/file/33b69055-07a1-44dd-9bf3-776d5f737202.pdf",
+    "title": "103年村里長選舉候選人登記彙總表 中央選舉委員會",
+    "bytes": 6069957,
+    "sha256": "c782f9e70e8f7b3bfad2917e04062daebc90170e6cc61890d3013bcfce0ad076"
+  },
+  "sourceRoster": {
+    "index": "https://www.ris.gov.tw/documents/html/5/1/558.html",
+    "files": [
+      [
+        "10307",
+        "https://www.ris.gov.tw/documents/data/5/1/ad00f65b-7557-46d6-8c79-4824ed557ce8.txt",
+        251274,
+        "89cb911178e2c5c09f6c75711e4ab553bee03c50b2450aab200092324ffd1ab4"
+      ],
+      [
+        "10303",
+        "https://www.ris.gov.tw/documents/data/5/1/12b41737-e4f1-48bd-b5fa-b409c5cbb4e3.txt",
+        243388,
+        "7ae5a87cb2d768d487246aa99bb3830239c80e6b6fb3e218c90747d521927e3b"
+      ],
+      [
+        "10603",
+        "https://www.ris.gov.tw/documents/data/5/1/760f7f45-3170-4d9d-b48e-8fe4ecfa3d12.txt",
+        243453,
+        "bac3a273071a759ac7ddf987ad8d99ab5e0e3bcb46681603a21972d196594b39"
+      ]
+    ],
+    "taoyuanPrePost": [
+      [
+        "10303",
+        "10003110020",
+        "10003110",
+        "槺榔村"
+      ],
+      [
+        "10307",
+        "10003110020",
+        "10003110",
+        "槺榔村"
+      ],
+      [
+        "10603",
+        "68000110020",
+        "68000110",
+        "槺榔里"
+      ]
+    ],
+    "upgrade": {
+      "url": "https://www.ris.gov.tw/documents/data/8/4/2f2b84df-09b4-4209-97bf-fef41e335fd1.pdf",
+      "bytes": 943750,
+      "sha256": "f89b9b1d1fbfe6e2429a1f7154f5b0abc46f9552fd722834e42f6495a9a39e87",
+      "effectiveDate": "2014-12-25",
+      "printed": "「村」改為里。",
+      "originalExistingProof": "reports/research-handoffs/20261222-2014-six-metro-mayor/taoyuan-upgrade-alias-proof.json"
+    }
+  },
+  "counties": {
+    "63000": {
+      "sourceGeometry": {
+        "url": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309/villages/63000.json",
+        "sha256": "d2cfbad240c113862054540588dba86eb8b85ba4a2d4e9c87206c0c1be131a4a",
+        "bytes": 125303,
+        "oldReference": "assets/village-history/2014-07-01/63000-metro-reference.json",
+        "oldReferenceSHA": "b46b1463ae12c1524f5f751385e253012f32453559070ec54ec325e7b178a1df",
+        "oldReferenceBytes": 272921,
+        "oldReferenceShapes": 453,
+        "oldProjectedPointSetsExactlyMatched": 453,
+        "newAsset": "assets/village-history/2014-07-01/63000-name-code-reference.json",
+        "newAssetSHA": "3f137b4b1f06155480e13310a92ee4d402762fd0374bc6e5e3679dde8396608f",
+        "attribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+        "projection": {
+          "center": [
+            120.97,
+            23.6,
+            275,
+            300
+          ],
+          "precision": 6
+        },
+        "exactElectionDayBoundary": false
+      },
+      "aliases": {
+        "63000070015": {
+          "sourceCode": "630000700015",
+          "townCode": "63000070",
+          "sourceLabel": "糖里",
+          "rawGeometryLabel": "糖廍里",
+          "risRawLabel": "糖廍里",
+          "printedLabel": "糖廍里",
+          "printedPage": 11,
+          "name": "糖廍里",
+          "geometry": {
+            "rawValid": true,
+            "rawArea": 0.000013659835368493239,
+            "render6Valid": true,
+            "render8Valid": true,
+            "relativeAreaDiff": 8.5806081375434e-7,
+            "rawOverlaps": [],
+            "renderOverlaps": [],
+            "rawInvalidNeighbors": [],
+            "renderInvalidNeighbors": [],
+            "renderNeighborPathMismatches": [],
+            "rawPairs": 8,
+            "renderPairs": 8
+          }
+        }
+      },
+      "cases": {
+        "mayor-regional": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-six-metro-mayor-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/63000-metro-reference.json",
+          "baseSha": "b46b1463ae12c1524f5f751385e253012f32453559070ec54ec325e7b178a1df",
+          "count": 456,
+          "oldSingles": 453,
+          "rows": [
+            {
+              "unit": {
+                "id": "63:000:00:070:0015",
+                "county": "台北市",
+                "countyOfficial": "臺北市",
+                "countyCode": "63000",
+                "town": "万华区",
+                "townOfficial": "萬華區",
+                "townCode": "63000070",
+                "name": "糖廍里",
+                "nameOfficial": "糖里",
+                "sourceCode": "630000700015",
+                "originalReportingCode": "0015",
+                "districtCode": "00",
+                "contestId": "2014-mayor:台北市:regional:台北市",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 4810,
+                  "ballots_cast": 3406,
+                  "valid_votes": 3370,
+                  "invalid_votes": 36
+                },
+                "votes": [
+                  [
+                    "2014-mayor:台北市:regional:台北市:1",
+                    3
+                  ],
+                  [
+                    "2014-mayor:台北市:regional:台北市:2",
+                    30
+                  ],
+                  [
+                    "2014-mayor:台北市:regional:台北市:3",
+                    10
+                  ],
+                  [
+                    "2014-mayor:台北市:regional:台北市:4",
+                    5
+                  ],
+                  [
+                    "2014-mayor:台北市:regional:台北市:5",
+                    20
+                  ],
+                  [
+                    "2014-mayor:台北市:regional:台北市:6",
+                    1157
+                  ],
+                  [
+                    "2014-mayor:台北市:regional:台北市:7",
+                    2145
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "糖里",
+                  "displayLabel": "糖廍里"
+                }
+              },
+              "geoId": "63000070015"
+            }
+          ]
+        },
+        "council-regional": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-metro-council-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/63000-metro-reference.json",
+          "baseSha": "b46b1463ae12c1524f5f751385e253012f32453559070ec54ec325e7b178a1df",
+          "count": 456,
+          "oldSingles": 453,
+          "rows": [
+            {
+              "unit": {
+                "id": "63:000:05:070:0015",
+                "county": "台北市",
+                "countyOfficial": "臺北市",
+                "countyCode": "63000",
+                "town": "万华区",
+                "townOfficial": "萬華區",
+                "townCode": "63000070",
+                "name": "糖廍里",
+                "nameOfficial": "糖里",
+                "sourceCode": "630000700015",
+                "originalReportingCode": "0015",
+                "districtCode": "05",
+                "contestId": "2014-council:台北市:regional:第5选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 4782,
+                  "ballots_cast": 3389,
+                  "valid_votes": 3312,
+                  "invalid_votes": 77
+                },
+                "votes": [
+                  [
+                    "2014-council:台北市:regional:第5选举区:1",
+                    126
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:2",
+                    1
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:3",
+                    4
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:4",
+                    222
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:5",
+                    63
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:6",
+                    374
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:7",
+                    462
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:8",
+                    433
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:9",
+                    332
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:10",
+                    167
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:11",
+                    496
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:12",
+                    146
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:13",
+                    400
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:14",
+                    23
+                  ],
+                  [
+                    "2014-council:台北市:regional:第5选举区:15",
+                    63
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "糖里",
+                  "displayLabel": "糖廍里",
+                  "retainedFrom": "2014-mayor-regional",
+                  "scope": "same original code and printed name; display only"
+                }
+              },
+              "geoId": "63000070015"
+            }
+          ]
+        },
+        "council-plains": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-metro-council-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/63000-metro-reference.json",
+          "baseSha": "b46b1463ae12c1524f5f751385e253012f32453559070ec54ec325e7b178a1df",
+          "count": 456,
+          "oldSingles": 453,
+          "rows": [
+            {
+              "unit": {
+                "id": "63:000:07:070:0015",
+                "county": "台北市",
+                "countyOfficial": "臺北市",
+                "countyCode": "63000",
+                "town": "万华区",
+                "townOfficial": "萬華區",
+                "townCode": "63000070",
+                "name": "糖廍里",
+                "nameOfficial": "糖里",
+                "sourceCode": "630000700015",
+                "originalReportingCode": "0015",
+                "districtCode": "07",
+                "contestId": "2014-council:台北市:plains:第7选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 15,
+                  "ballots_cast": 10,
+                  "valid_votes": 10,
+                  "invalid_votes": 0
+                },
+                "votes": [
+                  [
+                    "2014-council:台北市:plains:第7选举区:1",
+                    4
+                  ],
+                  [
+                    "2014-council:台北市:plains:第7选举区:2",
+                    6
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "糖里",
+                  "displayLabel": "糖廍里",
+                  "retainedFrom": "2014-mayor-regional",
+                  "scope": "same original code and printed name; display only"
+                }
+              },
+              "geoId": "63000070015"
+            }
+          ]
+        },
+        "council-mountain": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-metro-council-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/63000-metro-reference.json",
+          "baseSha": "b46b1463ae12c1524f5f751385e253012f32453559070ec54ec325e7b178a1df",
+          "count": 456,
+          "oldSingles": 453,
+          "rows": [
+            {
+              "unit": {
+                "id": "63:000:08:070:0015",
+                "county": "台北市",
+                "countyOfficial": "臺北市",
+                "countyCode": "63000",
+                "town": "万华区",
+                "townOfficial": "萬華區",
+                "townCode": "63000070",
+                "name": "糖廍里",
+                "nameOfficial": "糖里",
+                "sourceCode": "630000700015",
+                "originalReportingCode": "0015",
+                "districtCode": "08",
+                "contestId": "2014-council:台北市:mountain:第8选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 4,
+                  "ballots_cast": 1,
+                  "valid_votes": 1,
+                  "invalid_votes": 0
+                },
+                "votes": [
+                  [
+                    "2014-council:台北市:mountain:第8选举区:1",
+                    1
+                  ],
+                  [
+                    "2014-council:台北市:mountain:第8选举区:2",
+                    0
+                  ],
+                  [
+                    "2014-council:台北市:mountain:第8选举区:3",
+                    0
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "糖里",
+                  "displayLabel": "糖廍里",
+                  "retainedFrom": "2014-mayor-regional",
+                  "scope": "same original code and printed name; display only"
+                }
+              },
+              "geoId": "63000070015"
+            }
+          ]
+        }
+      },
+      "heldUnchanged": [
+        [
+          "63000100029",
+          "legacy_low_overlap_identity_unresolved"
+        ],
+        [
+          "63000100039",
+          "legacy_low_overlap_identity_unresolved"
+        ]
+      ]
+    },
+    "64000": {
+      "sourceGeometry": {
+        "url": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309/villages/64000.json",
+        "sha256": "bb971ec9e19cac1e71997dde6d2c66a9baea91a15a903f83f42430e552a43dad",
+        "bytes": 314842,
+        "oldReference": "assets/village-history/2014-07-01/64000-metro-reference.json",
+        "oldReferenceSHA": "5727d9ddac9450c54c32ab66b8478df0f47369cc41ae99003a32aed22af2b9d4",
+        "oldReferenceBytes": 849779,
+        "oldReferenceShapes": 889,
+        "oldProjectedPointSetsExactlyMatched": 889,
+        "newAsset": "assets/village-history/2014-07-01/64000-name-code-reference.json",
+        "newAssetSHA": "3a6668eb9adc66ef3d5fbbd68ae36216a04ce599ae35ca5770f67788080392eb",
+        "attribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+        "projection": {
+          "center": [
+            120.97,
+            23.6,
+            275,
+            300
+          ],
+          "precision": 6
+        },
+        "exactElectionDayBoundary": false
+      },
+      "aliases": {
+        "64000030027": {
+          "sourceCode": "640000300027",
+          "townCode": "64000030",
+          "sourceLabel": "北里",
+          "rawGeometryLabel": "廍北里",
+          "risRawLabel": "廍北里",
+          "printedLabel": "廍北里",
+          "printedPage": 127,
+          "name": "廍北里",
+          "geometry": {
+            "rawValid": true,
+            "rawArea": 0.0000021897662913825074,
+            "render6Valid": true,
+            "render8Valid": true,
+            "relativeAreaDiff": 1.7398667359348532e-7,
+            "rawOverlaps": [],
+            "renderOverlaps": [],
+            "rawInvalidNeighbors": [],
+            "renderInvalidNeighbors": [],
+            "renderNeighborPathMismatches": [],
+            "rawPairs": 5,
+            "renderPairs": 5
+          }
+        },
+        "64000030028": {
+          "sourceCode": "640000300028",
+          "townCode": "64000030",
+          "sourceLabel": "南里",
+          "rawGeometryLabel": "廍南里",
+          "risRawLabel": "廍南里",
+          "printedLabel": "廍南里",
+          "printedPage": 127,
+          "name": "廍南里",
+          "geometry": {
+            "rawValid": true,
+            "rawArea": 0.000005551615124028158,
+            "render6Valid": true,
+            "render8Valid": true,
+            "relativeAreaDiff": 8.067877582381981e-7,
+            "rawOverlaps": [],
+            "renderOverlaps": [],
+            "rawInvalidNeighbors": [],
+            "renderInvalidNeighbors": [],
+            "renderNeighborPathMismatches": [],
+            "rawPairs": 6,
+            "renderPairs": 6
+          }
+        }
+      },
+      "cases": {
+        "mayor-regional": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-six-metro-mayor-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/64000-metro-reference.json",
+          "baseSha": "5727d9ddac9450c54c32ab66b8478df0f47369cc41ae99003a32aed22af2b9d4",
+          "count": 891,
+          "oldSingles": 889,
+          "rows": [
+            {
+              "unit": {
+                "id": "64:000:00:030:0027",
+                "county": "高雄市",
+                "countyOfficial": "高雄市",
+                "countyCode": "64000",
+                "town": "左营区",
+                "townOfficial": "左營區",
+                "townCode": "64000030",
+                "name": "廍北里",
+                "nameOfficial": "北里",
+                "sourceCode": "640000300027",
+                "originalReportingCode": "0027",
+                "districtCode": "00",
+                "contestId": "2014-mayor:高雄市:regional:高雄市",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 450,
+                  "ballots_cast": 358,
+                  "valid_votes": 349,
+                  "invalid_votes": 9
+                },
+                "votes": [
+                  [
+                    "2014-mayor:高雄市:regional:高雄市:1",
+                    4
+                  ],
+                  [
+                    "2014-mayor:高雄市:regional:高雄市:2",
+                    298
+                  ],
+                  [
+                    "2014-mayor:高雄市:regional:高雄市:3",
+                    47
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "北里",
+                  "displayLabel": "廍北里"
+                }
+              },
+              "geoId": "64000030027"
+            },
+            {
+              "unit": {
+                "id": "64:000:00:030:0028",
+                "county": "高雄市",
+                "countyOfficial": "高雄市",
+                "countyCode": "64000",
+                "town": "左营区",
+                "townOfficial": "左營區",
+                "townCode": "64000030",
+                "name": "廍南里",
+                "nameOfficial": "南里",
+                "sourceCode": "640000300028",
+                "originalReportingCode": "0028",
+                "districtCode": "00",
+                "contestId": "2014-mayor:高雄市:regional:高雄市",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 646,
+                  "ballots_cast": 432,
+                  "valid_votes": 431,
+                  "invalid_votes": 1
+                },
+                "votes": [
+                  [
+                    "2014-mayor:高雄市:regional:高雄市:1",
+                    4
+                  ],
+                  [
+                    "2014-mayor:高雄市:regional:高雄市:2",
+                    327
+                  ],
+                  [
+                    "2014-mayor:高雄市:regional:高雄市:3",
+                    100
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "南里",
+                  "displayLabel": "廍南里"
+                }
+              },
+              "geoId": "64000030028"
+            }
+          ]
+        },
+        "council-regional": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-metro-council-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/64000-metro-reference.json",
+          "baseSha": "5727d9ddac9450c54c32ab66b8478df0f47369cc41ae99003a32aed22af2b9d4",
+          "count": 891,
+          "oldSingles": 889,
+          "rows": [
+            {
+              "unit": {
+                "id": "64:000:04:030:0027",
+                "county": "高雄市",
+                "countyOfficial": "高雄市",
+                "countyCode": "64000",
+                "town": "左营区",
+                "townOfficial": "左營區",
+                "townCode": "64000030",
+                "name": "廍北里",
+                "nameOfficial": "北里",
+                "sourceCode": "640000300027",
+                "originalReportingCode": "0027",
+                "districtCode": "04",
+                "contestId": "2014-council:高雄市:regional:第4选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 450,
+                  "ballots_cast": 358,
+                  "valid_votes": 351,
+                  "invalid_votes": 7
+                },
+                "votes": [
+                  [
+                    "2014-council:高雄市:regional:第4选举区:1",
+                    30
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:2",
+                    72
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:3",
+                    18
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:4",
+                    2
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:5",
+                    5
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:6",
+                    22
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:7",
+                    67
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:8",
+                    32
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:9",
+                    72
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:10",
+                    20
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:11",
+                    3
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:12",
+                    8
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "北里",
+                  "displayLabel": "廍北里",
+                  "retainedFrom": "2014-mayor-regional",
+                  "scope": "same original code and printed name; display only"
+                }
+              },
+              "geoId": "64000030027"
+            },
+            {
+              "unit": {
+                "id": "64:000:04:030:0028",
+                "county": "高雄市",
+                "countyOfficial": "高雄市",
+                "countyCode": "64000",
+                "town": "左营区",
+                "townOfficial": "左營區",
+                "townCode": "64000030",
+                "name": "廍南里",
+                "nameOfficial": "南里",
+                "sourceCode": "640000300028",
+                "originalReportingCode": "0028",
+                "districtCode": "04",
+                "contestId": "2014-council:高雄市:regional:第4选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 640,
+                  "ballots_cast": 430,
+                  "valid_votes": 429,
+                  "invalid_votes": 1
+                },
+                "votes": [
+                  [
+                    "2014-council:高雄市:regional:第4选举区:1",
+                    33
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:2",
+                    78
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:3",
+                    16
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:4",
+                    0
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:5",
+                    18
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:6",
+                    19
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:7",
+                    35
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:8",
+                    28
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:9",
+                    102
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:10",
+                    88
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:11",
+                    1
+                  ],
+                  [
+                    "2014-council:高雄市:regional:第4选举区:12",
+                    11
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "南里",
+                  "displayLabel": "廍南里",
+                  "retainedFrom": "2014-mayor-regional",
+                  "scope": "same original code and printed name; display only"
+                }
+              },
+              "geoId": "64000030028"
+            }
+          ]
+        },
+        "council-plains": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-metro-council-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/64000-metro-reference.json",
+          "baseSha": "5727d9ddac9450c54c32ab66b8478df0f47369cc41ae99003a32aed22af2b9d4",
+          "count": 891,
+          "oldSingles": 889,
+          "rows": [
+            {
+              "unit": {
+                "id": "64:000:12:030:0027",
+                "county": "高雄市",
+                "countyOfficial": "高雄市",
+                "countyCode": "64000",
+                "town": "左营区",
+                "townOfficial": "左營區",
+                "townCode": "64000030",
+                "name": "廍北里",
+                "nameOfficial": "北里",
+                "sourceCode": "640000300027",
+                "originalReportingCode": "0027",
+                "districtCode": "12",
+                "contestId": "2014-council:高雄市:plains:第12选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 0,
+                  "ballots_cast": 0,
+                  "valid_votes": 0,
+                  "invalid_votes": 0
+                },
+                "votes": [
+                  [
+                    "2014-council:高雄市:plains:第12选举区:1",
+                    0
+                  ],
+                  [
+                    "2014-council:高雄市:plains:第12选举区:2",
+                    0
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "北里",
+                  "displayLabel": "廍北里",
+                  "retainedFrom": "2014-mayor-regional",
+                  "scope": "same original code and printed name; display only"
+                }
+              },
+              "geoId": "64000030027"
+            },
+            {
+              "unit": {
+                "id": "64:000:12:030:0028",
+                "county": "高雄市",
+                "countyOfficial": "高雄市",
+                "countyCode": "64000",
+                "town": "左营区",
+                "townOfficial": "左營區",
+                "townCode": "64000030",
+                "name": "廍南里",
+                "nameOfficial": "南里",
+                "sourceCode": "640000300028",
+                "originalReportingCode": "0028",
+                "districtCode": "12",
+                "contestId": "2014-council:高雄市:plains:第12选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 3,
+                  "ballots_cast": 2,
+                  "valid_votes": 2,
+                  "invalid_votes": 0
+                },
+                "votes": [
+                  [
+                    "2014-council:高雄市:plains:第12选举区:1",
+                    2
+                  ],
+                  [
+                    "2014-council:高雄市:plains:第12选举区:2",
+                    0
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "南里",
+                  "displayLabel": "廍南里",
+                  "retainedFrom": "2014-mayor-regional",
+                  "scope": "same original code and printed name; display only"
+                }
+              },
+              "geoId": "64000030028"
+            }
+          ]
+        },
+        "council-mountain": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-metro-council-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/64000-metro-reference.json",
+          "baseSha": "5727d9ddac9450c54c32ab66b8478df0f47369cc41ae99003a32aed22af2b9d4",
+          "count": 891,
+          "oldSingles": 889,
+          "rows": [
+            {
+              "unit": {
+                "id": "64:000:13:030:0027",
+                "county": "高雄市",
+                "countyOfficial": "高雄市",
+                "countyCode": "64000",
+                "town": "左营区",
+                "townOfficial": "左營區",
+                "townCode": "64000030",
+                "name": "廍北里",
+                "nameOfficial": "北里",
+                "sourceCode": "640000300027",
+                "originalReportingCode": "0027",
+                "districtCode": "13",
+                "contestId": "2014-council:高雄市:mountain:第13选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 0,
+                  "ballots_cast": 0,
+                  "valid_votes": 0,
+                  "invalid_votes": 0
+                },
+                "votes": [
+                  [
+                    "2014-council:高雄市:mountain:第13选举区:1",
+                    0
+                  ],
+                  [
+                    "2014-council:高雄市:mountain:第13选举区:2",
+                    0
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "北里",
+                  "displayLabel": "廍北里",
+                  "retainedFrom": "2014-mayor-regional",
+                  "scope": "same original code and printed name; display only"
+                }
+              },
+              "geoId": "64000030027"
+            },
+            {
+              "unit": {
+                "id": "64:000:13:030:0028",
+                "county": "高雄市",
+                "countyOfficial": "高雄市",
+                "countyCode": "64000",
+                "town": "左营区",
+                "townOfficial": "左營區",
+                "townCode": "64000030",
+                "name": "廍南里",
+                "nameOfficial": "南里",
+                "sourceCode": "640000300028",
+                "originalReportingCode": "0028",
+                "districtCode": "13",
+                "contestId": "2014-council:高雄市:mountain:第13选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 0,
+                  "ballots_cast": 0,
+                  "valid_votes": 0,
+                  "invalid_votes": 0
+                },
+                "votes": [
+                  [
+                    "2014-council:高雄市:mountain:第13选举区:1",
+                    0
+                  ],
+                  [
+                    "2014-council:高雄市:mountain:第13选举区:2",
+                    0
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified",
+                "nameDisplayEvidence": {
+                  "kind": "same_source_private_use_display_only",
+                  "sourceLabel": "南里",
+                  "displayLabel": "廍南里",
+                  "retainedFrom": "2014-mayor-regional",
+                  "scope": "same original code and printed name; display only"
+                }
+              },
+              "geoId": "64000030028"
+            }
+          ]
+        }
+      },
+      "heldUnchanged": []
+    },
+    "68000": {
+      "sourceGeometry": {
+        "url": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309/villages/68000.json",
+        "sha256": "a2bb86e6048ef696ba6095e6ea1fe5dfbfd17913e4717a6ff688907835ca13ac",
+        "bytes": 187422,
+        "oldReference": "assets/village-history/2014-07-01/68000-metro-reference.json",
+        "oldReferenceSHA": "8cd216246560476e100ba30b80cc2d9447064639a381478b5072439f7c553736",
+        "oldReferenceBytes": 477983,
+        "oldReferenceShapes": 493,
+        "oldProjectedPointSetsExactlyMatched": 493,
+        "newAsset": "assets/village-history/2014-07-01/68000-name-code-reference.json",
+        "newAssetSHA": "fbc7527ec42824b7337bd9d51bbeb7821d536b01da60663f81fd420158f4f63c",
+        "attribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+        "projection": {
+          "center": [
+            120.97,
+            23.6,
+            275,
+            300
+          ],
+          "precision": 6
+        },
+        "exactElectionDayBoundary": false
+      },
+      "aliases": {
+        "68000110020": {
+          "sourceCode": "680001100020",
+          "townCode": "68000110",
+          "sourceLabel": "槊榔里",
+          "rawGeometryLabel": "槺榔村",
+          "risRawLabel": "槺榔里",
+          "printedLabel": "槺榔里",
+          "printedPage": 73,
+          "name": "槺榔里",
+          "geometry": {
+            "rawValid": true,
+            "rawArea": 0.0003752762164254949,
+            "render6Valid": true,
+            "render8Valid": true,
+            "relativeAreaDiff": 1.817714632310494e-8,
+            "rawOverlaps": [],
+            "renderOverlaps": [],
+            "rawInvalidNeighbors": [],
+            "renderInvalidNeighbors": [],
+            "renderNeighborPathMismatches": [],
+            "rawPairs": 7,
+            "renderPairs": 7
+          }
+        }
+      },
+      "cases": {
+        "mayor-regional": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-six-metro-mayor-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/68000-metro-reference.json",
+          "baseSha": "8cd216246560476e100ba30b80cc2d9447064639a381478b5072439f7c553736",
+          "count": 495,
+          "oldSingles": 493,
+          "rows": [
+            {
+              "unit": {
+                "id": "68:000:00:110:0020",
+                "county": "桃园市",
+                "countyOfficial": "桃園市",
+                "countyCode": "68000",
+                "town": "新屋区",
+                "townOfficial": "新屋區",
+                "townCode": "68000110",
+                "name": "槊榔里",
+                "nameOfficial": "槊榔里",
+                "sourceCode": "680001100020",
+                "originalReportingCode": "0020",
+                "districtCode": "00",
+                "contestId": "2014-mayor:桃园市:regional:桃园市",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 1024,
+                  "ballots_cast": 676,
+                  "valid_votes": 671,
+                  "invalid_votes": 5
+                },
+                "votes": [
+                  [
+                    "2014-mayor:桃园市:regional:桃园市:1",
+                    390
+                  ],
+                  [
+                    "2014-mayor:桃园市:regional:桃园市:2",
+                    271
+                  ],
+                  [
+                    "2014-mayor:桃园市:regional:桃园市:3",
+                    10
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified"
+              },
+              "geoId": "68000110020"
+            }
+          ]
+        },
+        "council-regional": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-metro-council-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/68000-metro-reference.json",
+          "baseSha": "8cd216246560476e100ba30b80cc2d9447064639a381478b5072439f7c553736",
+          "count": 495,
+          "oldSingles": 493,
+          "rows": [
+            {
+              "unit": {
+                "id": "68:000:11:110:0020",
+                "county": "桃园市",
+                "countyOfficial": "桃園市",
+                "countyCode": "68000",
+                "town": "新屋区",
+                "townOfficial": "新屋區",
+                "townCode": "68000110",
+                "name": "槊榔里",
+                "nameOfficial": "槊榔里",
+                "sourceCode": "680001100020",
+                "originalReportingCode": "0020",
+                "districtCode": "11",
+                "contestId": "2014-council:桃园市:regional:第11选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 1012,
+                  "ballots_cast": 671,
+                  "valid_votes": 663,
+                  "invalid_votes": 8
+                },
+                "votes": [
+                  [
+                    "2014-council:桃园市:regional:第11选举区:1",
+                    301
+                  ],
+                  [
+                    "2014-council:桃园市:regional:第11选举区:2",
+                    362
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified"
+              },
+              "geoId": "68000110020"
+            }
+          ]
+        },
+        "council-plains": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-metro-council-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/68000-metro-reference.json",
+          "baseSha": "8cd216246560476e100ba30b80cc2d9447064639a381478b5072439f7c553736",
+          "count": 495,
+          "oldSingles": 493,
+          "rows": [
+            {
+              "unit": {
+                "id": "68:000:13:110:0020",
+                "county": "桃园市",
+                "countyOfficial": "桃園市",
+                "countyCode": "68000",
+                "town": "新屋区",
+                "townOfficial": "新屋區",
+                "townCode": "68000110",
+                "name": "槊榔里",
+                "nameOfficial": "槊榔里",
+                "sourceCode": "680001100020",
+                "originalReportingCode": "0020",
+                "districtCode": "13",
+                "contestId": "2014-council:桃园市:plains:第13选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 6,
+                  "ballots_cast": 1,
+                  "valid_votes": 1,
+                  "invalid_votes": 0
+                },
+                "votes": [
+                  [
+                    "2014-council:桃园市:plains:第13选举区:1",
+                    0
+                  ],
+                  [
+                    "2014-council:桃园市:plains:第13选举区:2",
+                    0
+                  ],
+                  [
+                    "2014-council:桃园市:plains:第13选举区:3",
+                    0
+                  ],
+                  [
+                    "2014-council:桃园市:plains:第13选举区:4",
+                    0
+                  ],
+                  [
+                    "2014-council:桃园市:plains:第13选举区:5",
+                    0
+                  ],
+                  [
+                    "2014-council:桃园市:plains:第13选举区:6",
+                    1
+                  ],
+                  [
+                    "2014-council:桃园市:plains:第13选举区:7",
+                    0
+                  ],
+                  [
+                    "2014-council:桃园市:plains:第13选举区:8",
+                    0
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified"
+              },
+              "geoId": "68000110020"
+            }
+          ]
+        },
+        "council-mountain": {
+          "date": "2014-11-29",
+          "version": "atlas-10309-metro-council-corroborated",
+          "baseFile": "assets/village-history/2014-07-01/68000-metro-reference.json",
+          "baseSha": "8cd216246560476e100ba30b80cc2d9447064639a381478b5072439f7c553736",
+          "count": 495,
+          "oldSingles": 493,
+          "rows": [
+            {
+              "unit": {
+                "id": "68:000:14:110:0020",
+                "county": "桃园市",
+                "countyOfficial": "桃園市",
+                "countyCode": "68000",
+                "town": "新屋区",
+                "townOfficial": "新屋區",
+                "townCode": "68000110",
+                "name": "槊榔里",
+                "nameOfficial": "槊榔里",
+                "sourceCode": "680001100020",
+                "originalReportingCode": "0020",
+                "districtCode": "14",
+                "contestId": "2014-council:桃园市:mountain:第14选举区",
+                "unitType": "village",
+                "memberSourceCodes": [],
+                "statistics": {
+                  "registered_voters": 4,
+                  "ballots_cast": 3,
+                  "valid_votes": 3,
+                  "invalid_votes": 0
+                },
+                "votes": [
+                  [
+                    "2014-council:桃园市:mountain:第14选举区:1",
+                    0
+                  ],
+                  [
+                    "2014-council:桃园市:mountain:第14选举区:2",
+                    1
+                  ],
+                  [
+                    "2014-council:桃园市:mountain:第14选举区:3",
+                    2
+                  ],
+                  [
+                    "2014-council:桃园市:mountain:第14选举区:4",
+                    0
+                  ]
+                ],
+                "sourceGrain": "official_aggregate_village_record",
+                "verification": "source_and_parent_reconciled",
+                "boundaryStatus": "missing",
+                "comparability": "unverified"
+              },
+              "geoId": "68000110020"
+            }
+          ]
+        }
+      },
+      "heldUnchanged": [
+        [
+          "68000090027",
+          "legacy_low_overlap_identity_unresolved"
+        ]
+      ]
+    }
+  },
+  "runtimeReplay": [
+    [
+      "63000",
+      "mayor-regional",
+      0,
+      2,
+      453,
+      454,
+      true,
+      true,
+      1,
+      453,
+      0,
+      0
+    ],
+    [
+      "63000",
+      "council-regional",
+      0,
+      2,
+      453,
+      454,
+      true,
+      true,
+      1,
+      453,
+      0,
+      0
+    ],
+    [
+      "63000",
+      "council-plains",
+      0,
+      2,
+      453,
+      454,
+      true,
+      true,
+      1,
+      453,
+      0,
+      0
+    ],
+    [
+      "63000",
+      "council-mountain",
+      0,
+      2,
+      453,
+      454,
+      true,
+      true,
+      1,
+      453,
+      0,
+      0
+    ],
+    [
+      "64000",
+      "mayor-regional",
+      0,
+      2,
+      889,
+      891,
+      true,
+      true,
+      1,
+      889,
+      0,
+      0
+    ],
+    [
+      "64000",
+      "council-regional",
+      0,
+      2,
+      889,
+      891,
+      true,
+      true,
+      1,
+      889,
+      0,
+      0
+    ],
+    [
+      "64000",
+      "council-plains",
+      0,
+      2,
+      889,
+      891,
+      true,
+      true,
+      1,
+      889,
+      0,
+      0
+    ],
+    [
+      "64000",
+      "council-mountain",
+      0,
+      2,
+      889,
+      891,
+      true,
+      true,
+      1,
+      889,
+      0,
+      0
+    ],
+    [
+      "68000",
+      "mayor-regional",
+      0,
+      2,
+      493,
+      494,
+      true,
+      true,
+      1,
+      493,
+      0,
+      0
+    ],
+    [
+      "68000",
+      "council-regional",
+      0,
+      2,
+      493,
+      494,
+      true,
+      true,
+      1,
+      493,
+      0,
+      0
+    ],
+    [
+      "68000",
+      "council-plains",
+      0,
+      2,
+      493,
+      494,
+      true,
+      true,
+      1,
+      493,
+      0,
+      0
+    ],
+    [
+      "68000",
+      "council-mountain",
+      0,
+      2,
+      493,
+      494,
+      true,
+      true,
+      1,
+      493,
+      0,
+      0
+    ]
+  ],
+  "limits": [
+    "Raw original election glyphs and values remain unchanged. Taoyuan uses archive source code 68000 as existing election data; former RIS 10003 with 2014-12-25 official suffix transition, not legal election-day city/里 boundary.",
+    "Three disputed low-overlap historical shapes stay held. Historical reference date 2014-07-01, not election-day legal boundary.",
+    "Official village chief printed list used only as contemporaneous village name evidence; no village chief election category added."
+  ]
+}

@@ -16,5 +16,5 @@ test('2010 metro council three ballots retain actual election scope and old repo
   if(y){const tampered={...s,historicalReferenceScope:{...s.historicalReferenceScope,unitCodes:{...s.historicalReferenceScope.unitCodes,[x.id]:m.get(y.id).id,[y.id]:m.get(x.id).id}}};a.equal(V.shardReferenceMatches(tampered,f).has(x.id),false);a.ok(R.reconcile(tampered).issues.length>0);}
   units+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.length*4;maps+=m.size;checks+=q.checks;
  }
- a.deepEqual([units,votes,stats,maps,checks,zero],[11274,78970,45096,11211,3644,1984]);
+ a.deepEqual([units,votes,stats,maps,checks,zero],[11274,78970,45096,11265,3644,1984]);
 });

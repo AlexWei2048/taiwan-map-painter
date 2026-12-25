@@ -1,0 +1,847 @@
+{
+  "schemaVersion": 1,
+  "kind": "research-scope-archive-and-formal-replay",
+  "number": 162,
+  "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+  "namespace": "research/early-taoyuan-hsinchu-evidence-97031e2",
+  "baseline": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+  "release": {
+    "number": 1376,
+    "main": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+    "pagesRun": 51784719021,
+    "verifyLiveRun": 51784720676,
+    "status": "success"
+  },
+  "closureApproved": false,
+  "archive": [
+    {
+      "path": "reports/research-handoffs/1990-taoyuan-and-1992-2001-hsinchu-evidence.md",
+      "blob": "b2038b573c1fbdb688561225076c0fc1041ee317",
+      "wasPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/evidence.json",
+      "blob": "c167acbee8854d9d85e060015ca8bf77a183a7f1",
+      "wasPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/hsinchu-regional.csv",
+      "blob": "d1f68238761440b92b57ada935b9a110631b0392",
+      "wasPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/raw/yangmei.ods",
+      "blob": "87dad2a144dcfea7ec30ef66cb0669c38a405407",
+      "wasPresent": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/remaining.json",
+      "blob": "86122fece27c81d48c8b6eda7011fdfaec2bdd83",
+      "wasPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/replay-yangmei-intake.py",
+      "blob": "a60459de0e72aa36c5785774006c065009662ab0",
+      "wasPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/research-package.json",
+      "blob": "4b9ff604bf210616a9f26d3c7e1d5e1dff7a494e",
+      "wasPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/source-current.json",
+      "blob": "23c0fdc6c98626f61ed5fd04c94ef6a864a585d8",
+      "wasPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/yangmei-intake.json",
+      "blob": "d0f5e441712a268d53ccdccf82f80b4cf410bd29",
+      "wasPresent": false
+    }
+  ],
+  "originalSourceFetches": [
+    {
+      "url": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8",
+      "status": 200,
+      "bytes": 24366758,
+      "sha": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3",
+      "expected": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3",
+      "exact": true
+    },
+    {
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA5Lq654mp5b%2BXLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY3OC81NGRhZGQ2MS0xMjI1LTQ3MjctOWQzOS0xMWFiOGQ4Njk1ZGEucGRm",
+      "status": 200,
+      "bytes": 5075047,
+      "sha": "2286c94f212139dd8e96b7dc2d72f883b7c38c8fc1156d71176d0d53be2c7c32",
+      "expected": "2286c94f212139dd8e96b7dc2d72f883b7c38c8fc1156d71176d0d53be2c7c32",
+      "exact": true
+    },
+    {
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=MjEu5qGD5ZyS5paH5427LeesrDIx5pyfLeaXj%2Be%2BpOiIh%2BWkmuWFg%2BaWh%2BWMll9jb21wcmVzc2VkLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjQvMTYxNDgxNC80NzU4MWY3Ni0zNDBhLTQxZTAtYjU1Yi1iY2E5NzQzY2I2MjAucGRm",
+      "status": 200,
+      "bytes": 11614780,
+      "sha": "5a78b59f51883b586d048bd3d4bcc523f39c46e20cf352605114dc1fad1b890b",
+      "expected": "5a78b59f51883b586d048bd3d4bcc523f39c46e20cf352605114dc1fad1b890b",
+      "exact": true
+    },
+    {
+      "url": "https://alumnusntue.ntue.edu.tw/p/405-1020-21351%2Cc1881.php?Lang=zh-tw",
+      "status": 200,
+      "bytes": 26615,
+      "sha": "4109e9b32250745f45fbfecbba3b5bbf8aa3eddf274432742cdc62deccf136e5",
+      "expected": null,
+      "exact": false,
+      "name": true
+    },
+    {
+      "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvODIvUmVsRmlsZS8xMjY4OS84NzQ5NjcvMTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d&n=MTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d",
+      "status": 200,
+      "bytes": 28517,
+      "sha": "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa",
+      "expected": "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa",
+      "exact": true,
+      "ods": 297919
+    }
+  ],
+  "museumAdditionalSource": {
+    "status": "HTTP503",
+    "originalRetainedSHA": "bf2f59557d66829e65ec2e0f2632c99e2ada2f5ce760daccd13a0961109dbee4",
+    "previouslyConfirmedByOriginalFixedPRComment": true,
+    "newSourceReplay": false
+  },
+  "actualOriginalTableChecks": [
+    [
+      "1992",
+      "1",
+      true,
+      true,
+      true
+    ],
+    [
+      "1992",
+      "2",
+      true,
+      true,
+      true
+    ],
+    [
+      "1992",
+      "3",
+      true,
+      true,
+      true
+    ],
+    [
+      "1992",
+      "4",
+      true,
+      true,
+      true
+    ],
+    [
+      "1992",
+      "5",
+      true,
+      true,
+      true
+    ],
+    [
+      "1992",
+      "6",
+      true,
+      true,
+      true
+    ],
+    [
+      "1992",
+      "7",
+      true,
+      true,
+      true
+    ],
+    [
+      "1995",
+      "1",
+      true,
+      true,
+      true
+    ],
+    [
+      "1995",
+      "2",
+      true,
+      true,
+      true
+    ],
+    [
+      "1995",
+      "3",
+      true,
+      true,
+      true
+    ],
+    [
+      "1995",
+      "4",
+      true,
+      true,
+      true
+    ],
+    [
+      "1998",
+      "1",
+      true,
+      true,
+      true
+    ],
+    [
+      "1998",
+      "2",
+      true,
+      true,
+      true
+    ],
+    [
+      "1998",
+      "3",
+      true,
+      true,
+      true
+    ],
+    [
+      "1998",
+      "4",
+      true,
+      true,
+      true
+    ],
+    [
+      "1998",
+      "5",
+      true,
+      true,
+      true
+    ],
+    [
+      "1998",
+      "6",
+      true,
+      true,
+      true
+    ],
+    [
+      "1998",
+      "7",
+      true,
+      true,
+      true
+    ],
+    [
+      "2001",
+      "1",
+      true,
+      true,
+      true
+    ],
+    [
+      "2001",
+      "2",
+      true,
+      true,
+      true
+    ],
+    [
+      "2001",
+      "3",
+      true,
+      true,
+      true
+    ],
+    [
+      "2001",
+      "4",
+      true,
+      true,
+      true
+    ],
+    [
+      "2001",
+      "5",
+      true,
+      true,
+      true
+    ],
+    [
+      "2001",
+      "6",
+      true,
+      true,
+      true
+    ]
+  ],
+  "actualPublicHTTP": [
+    [
+      "assets/history-legislative-1992.json",
+      200,
+      403192,
+      "83cbc90eff04e94c4f2e2938c045db3dfcc2175e",
+      "d4663c13980734f393745272e9c74063b53e6e018eab7d78d5819491e9eac804",
+      true
+    ],
+    [
+      "assets/history-legislative-1995.json",
+      200,
+      3889485,
+      "7e6803b0a0f16fe267a67a245500f96ae1b4820e",
+      "552cbabb730675020401654bd4893ad4805b8a95d70255d09bd572545b8d2b09",
+      true
+    ],
+    [
+      "assets/history-legislative-1998.json",
+      200,
+      4049664,
+      "0271246eda49bf9448249ecfd5877be89326eaa6",
+      "f9cb8acf3835241f4d8e1e41daad04526becd4e5992ba19d9517630e4cb2f7ff",
+      true
+    ],
+    [
+      "assets/history-legislative-2001.json",
+      200,
+      4797375,
+      "cba535785d1ab2b5e6b5ab66a6377714adb70721",
+      "ff352ece0369b8ff4a3fc8341b74b97d478369767346cfcb3d84fb6c9228ebf4",
+      true
+    ],
+    [
+      "assets/history-legislative-1992-local.json",
+      200,
+      113149,
+      "8213099b14b8381f8547a75319a14a5ad727775d",
+      "c0938eb292277df3f7800f8e85c3ca61bc8f7f4128def305673c35da8e8983a1",
+      true
+    ],
+    [
+      "assets/history-legislative-2001-local.json",
+      200,
+      1657,
+      "4c1bb771b87d582fc37430813ca74047022ae52d",
+      "b1a2cfecfd94fd68776da2338d641bb63ab8e6991ebfd1dfe988f5a8c6902225",
+      true
+    ],
+    [
+      "assets/history-legislative-candidates.js",
+      200,
+      402323,
+      "f6815c1834737a36dd535781680af6d9c54bf596",
+      "ad699ac1e9e82108082ca491ba1b1a40ce940d8db4b9118e0dc5dff18831330e",
+      true
+    ],
+    [
+      "history-legislative.js",
+      200,
+      78086,
+      "2e2eb711326d6ec838484e567c5ef3246d58c87e",
+      "b565150c78a3810c4e6663b5fbbdb27f01436d2b0d976bdd6a3fa2a82458c6fb",
+      true
+    ],
+    [
+      "history-query-cache.js",
+      200,
+      2260,
+      "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "1b0a6991f4dc06d59136a1f323cd314dc9ff748fce92d4c6d207fa9e9ab4dbd3",
+      true
+    ],
+    [
+      "assets/history-local-1993.json",
+      200,
+      419442,
+      "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+      "cfb1ab258f987e0abc42e659bc50a754e1a1e5435fe28fc1f5a6ca8b387ea215",
+      true
+    ],
+    [
+      "history-local.js",
+      200,
+      126612,
+      "30388adf306ce21e59073756d111b5e4368cb457",
+      "9d92080705b5eebbf8976bde8b92a8bf248ef4c0387b39d7ed7399faaf9feb0c",
+      true
+    ],
+    [
+      "history-loader.js",
+      200,
+      32801,
+      "808b1cc28267e74c1e799838e2ea60c24a981961",
+      "f18dd7b88576114a50549e55ccb32accb31f4bc83726fa3abc77c94c4b3a8767",
+      true
+    ],
+    [
+      "reports/research-handoffs/20261218-161-162-taoyuan-ballot-controls.json",
+      200,
+      3285,
+      "53e4b89030dc5e9b081ff942f2c66a20d4b5f8f6",
+      "1b8e000c29be1fa558141d8afd56d196148638522ed9bf14b545581ebd47ed81",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/raw/yangmei.ods",
+      200,
+      28517,
+      "87dad2a144dcfea7ec30ef66cb0669c38a405407",
+      "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa",
+      true
+    ]
+  ],
+  "actualV8CandidateRows": [
+    [
+      1992,
+      "张宗明",
+      1,
+      "男",
+      false,
+      677,
+      false
+    ],
+    [
+      1992,
+      "徐益权",
+      2,
+      "男",
+      true,
+      42835,
+      false
+    ],
+    [
+      1992,
+      "林光华",
+      3,
+      "男",
+      false,
+      70731,
+      true
+    ],
+    [
+      1992,
+      "罗美文",
+      4,
+      "男",
+      false,
+      9661,
+      false
+    ],
+    [
+      1992,
+      "彭贤璋",
+      5,
+      "男",
+      false,
+      1720,
+      false
+    ],
+    [
+      1992,
+      "陈钦鸿",
+      6,
+      "男",
+      false,
+      2226,
+      false
+    ],
+    [
+      1992,
+      "吴东升",
+      7,
+      "男",
+      false,
+      57231,
+      true
+    ],
+    [
+      1995,
+      "郑永金",
+      1,
+      "男",
+      false,
+      63254,
+      true
+    ],
+    [
+      1995,
+      "林光华",
+      2,
+      "男",
+      true,
+      60249,
+      true
+    ],
+    [
+      1995,
+      "徐益权",
+      3,
+      "男",
+      false,
+      24859,
+      false
+    ],
+    [
+      1995,
+      "彭凤贞",
+      4,
+      "女",
+      false,
+      21351,
+      false
+    ],
+    [
+      1998,
+      "郑永金",
+      1,
+      "男",
+      true,
+      46176,
+      true
+    ],
+    [
+      1998,
+      "田昭容",
+      2,
+      "女",
+      false,
+      13121,
+      false
+    ],
+    [
+      1998,
+      "叶国全",
+      3,
+      "男",
+      false,
+      882,
+      false
+    ],
+    [
+      1998,
+      "张学舜",
+      4,
+      "男",
+      false,
+      47172,
+      true
+    ],
+    [
+      1998,
+      "邱镜淳",
+      5,
+      "男",
+      false,
+      49688,
+      true
+    ],
+    [
+      1998,
+      "罗世洞",
+      6,
+      "男",
+      false,
+      9282,
+      false
+    ],
+    [
+      1998,
+      "徐能安",
+      7,
+      "男",
+      false,
+      430,
+      false
+    ],
+    [
+      2001,
+      "邱镜淳",
+      1,
+      "男",
+      true,
+      64673,
+      true
+    ],
+    [
+      2001,
+      "张学舜",
+      2,
+      "男",
+      true,
+      52175,
+      true
+    ],
+    [
+      2001,
+      "田昭容",
+      3,
+      "女",
+      false,
+      20376,
+      false
+    ],
+    [
+      2001,
+      "黄焕吉",
+      4,
+      "男",
+      false,
+      23307,
+      false
+    ],
+    [
+      2001,
+      "陈进兴",
+      5,
+      "男",
+      false,
+      40842,
+      true
+    ],
+    [
+      2001,
+      "潘怀宗",
+      6,
+      "男",
+      false,
+      2734,
+      false
+    ]
+  ],
+  "actualYangmeiOriginalODS": {
+    "sha": "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa",
+    "date": [
+      82,
+      11,
+      27
+    ],
+    "core": [
+      64298,
+      45706,
+      44648,
+      1058
+    ],
+    "issued": 6,
+    "term": "第十二屆12th Plenary Session"
+  },
+  "priorFormalAdoption": {
+    "path": "reports/research-handoffs/20261218-161-162-taoyuan-ballot-controls.json",
+    "blob": "53e4b89030dc5e9b081ff942f2c66a20d4b5f8f6",
+    "scope": "1993 county-chief election's Yangmei town internal issued_not_cast only"
+  },
+  "formalResults": {
+    "hsinchuGender": 24,
+    "hsinchuIncumbency": 17,
+    "candidateVotesAndWinnersMatch": 24,
+    "yangmeiInternalOptional": 1,
+    "newFormalFields": 0,
+    "newMapLinks": 0,
+    "unresolved1990TaoyuanFormalWinnerMarkers": false
+  },
+  "scopeLimits": [
+    "1992 printed table has no incumbent field; runtime incumbency sources are independent, not certified by this study.",
+    "HSINCHU regional candidate results matched; do not resolve county-level independent source, geography, boundary or other ballot type tasks.",
+    "1990 Longtan and Daxi retrospective positive winner corroboration only; official election-day announcement, ballot number, votes, recommendation remain unknown and no formal winner marker created.",
+    "Longtan 1993 by-election date, result and 1994 polling-day incumbent unresolved; inauguration date not election date.",
+    "Yangmei 1993 county-chief town 6 issued_not_cast internal only, four core fields unchanged; cannot use 1997 by-election or show additional visitor field."
+  ],
+  "retainedTasks": [
+    {
+      "id": "26845a15ecb3780280119e3d",
+      "year": 1994,
+      "office": "township",
+      "field": "geography_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "33a764fb950cfb20a7c52332",
+      "year": 1994,
+      "office": "township",
+      "field": "source_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "54e5105f0d8d705b0b968e78",
+      "year": 1994,
+      "office": "township",
+      "field": "boundary_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "bb6e2ba4d7484c2dd721e462",
+      "year": 1994,
+      "office": "township",
+      "field": "independent_roster",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "19f154f1a62889b7335e3185",
+      "year": 1990,
+      "office": "township",
+      "field": "source_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "59abfe28a954dcdb3dbfec83",
+      "year": 1990,
+      "office": "township",
+      "field": "geography_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "774158b28eeb60aab23f44a4",
+      "year": 1990,
+      "office": "township",
+      "field": "boundary_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "9620c22175d32ff57ee04981",
+      "year": 1990,
+      "office": "township",
+      "field": "independent_roster",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "2b65d747efff9a799d1e80ef",
+      "year": 1992,
+      "office": "legislative",
+      "field": "geography_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "851521a3c4e4be2591a07df4",
+      "year": 1992,
+      "office": "legislative",
+      "field": "source_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "8fb83eb49aafea6d8ef3843c",
+      "year": 1992,
+      "office": "legislative",
+      "field": "boundary_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "662f544c57798bf345bcbca1",
+      "year": 1994,
+      "office": "mayor",
+      "field": "boundary_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "c0edd94b9fca0844a25a346a",
+      "year": 1994,
+      "office": "mayor",
+      "field": "geography_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "f01a13d7a761a99a7c2f0119",
+      "year": 1994,
+      "office": "mayor",
+      "field": "source_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "63c7ab5b14e10cfed38af2f6",
+      "year": 1995,
+      "office": "legislative",
+      "field": "boundary_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "7e191e1466bbf2f7a34a6cc3",
+      "year": 1995,
+      "office": "legislative",
+      "field": "source_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "db6d526b225aa69bfd1fc6d8",
+      "year": 1995,
+      "office": "legislative",
+      "field": "geography_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "a3e6bfd8a5d89dd883838424",
+      "year": 1998,
+      "office": "legislative",
+      "field": "source_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "aea2de2925201faaa397a048",
+      "year": 1998,
+      "office": "legislative",
+      "field": "geography_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "b995eea57854b8b7a88e95bc",
+      "year": 1998,
+      "office": "legislative",
+      "field": "boundary_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "4eb3737bf0b9871a2654ee79",
+      "year": 2001,
+      "office": "legislative",
+      "field": "source_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "57fef3bae48408043bcfd182",
+      "year": 2001,
+      "office": "legislative",
+      "field": "geography_verification",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "82c6ae456feb5b606405a451",
+      "year": 2001,
+      "office": "legislative",
+      "field": "boundary_verification",
+      "status": "unverified",
+      "verification": "pending"
+    }
+  ],
+  "taskDelta": 0,
+  "daxiLiveDetails": {
+    "status": 200,
+    "bytes": 26615,
+    "sha": "4109e9b32250745f45fbfecbba3b5bbf8aa3eddf274432742cdc62deccf136e5",
+    "snippets": [],
+    "scopeText": "期，提供各工廠會員最佳服務，協助桃園縣躍進為第二工業大縣，奠定桃園縣今日繁榮基礎。 四、民國七十九年當選並就任大溪鎮第十一屆鎮長，連任第十二屆迄今，先後完成政績有埔頂都市首期重劃工作及其區城外排水工程，大溪都市計畫擴大檢討，大漢溪河域土地利用及遊憩資源調查報告，倡導環保工作，推行垃圾分類及回收減量，找回大溪的歷史文化資產，使古老大溪「走過繁榮",
+    "verifiedExplicitTerm": true
+  }
+}

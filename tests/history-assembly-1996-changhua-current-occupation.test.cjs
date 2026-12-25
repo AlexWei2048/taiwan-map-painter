@@ -1,0 +1,32 @@
+'use strict';
+const test=require('node:test'), assert=require('node:assert/strict'), A=require('../history-assembly-1996.js');
+const read=p=>require('../'+p); const load=async()=>{A.clearPending();return A.load(async p=>({ok:true,json:async()=>read(p)}));};
+const id='national-assembly:1996:regional:03|007|01:7';
+test('1996 Changhua printed current occupation changes one incumbent field only',async()=>{
+ const b=await load(), source=JSON.stringify(b.regional), base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,4)}), current=A.workspaceSnapshot(b);
+ assert.equal(A.incumbentAdjudications(b.regional,b.incumbentEvidence).size,42);
+ const before=base.candidacies.find(x=>x.candidacy_id===id), after=current.candidacies.find(x=>x.candidacy_id===id);
+ assert.deepEqual([after.candidate_name_official,after.votes,after.elected_official,after.gender,after.party_name_official],['邱志成',20576,false,'男','中國國民黨']);
+ assert.equal(before.incumbent_at_election,null); assert.equal(after.incumbent_at_election,true);assert.equal(after.incumbent_source_variant,false);
+ assert.equal(current.rows.filter(x=>x.candidacy_id===id).length,base.rows.filter(x=>x.candidacy_id===id).length);
+ assert.ok(current.rows.filter(x=>x.candidacy_id===id).every(x=>x.incumbent===true));
+ const restore=(row,field)=>{if(row.candidacy_id!==id)return row;const o={...row,[field]:null,incumbent_verification:'source-conflict'};for(const k of ['incumbent_source','incumbent_evidence','incumbent_evidence_path','incumbent_additional_source'])delete o[k];return o;};
+ assert.deepEqual(current.candidacies.map(x=>restore(x,'incumbent_at_election')),base.candidacies);assert.deepEqual(current.rows.map(x=>restore(x,'incumbent')),base.rows);
+ for(const k of ['contests','elections','townProfiles','listGroups','regionalNational','geography'])assert.deepEqual(current[k],base[k]);
+ assert.equal(JSON.stringify(b.regional),source);
+});
+test('1996 Changhua rejects stale vote, identity, occupation or source hash',async()=>{
+ const b=await load(); for(const [field,value] of [['votes',20575],['name','邱志誠'],['originalOccupation','曾任國大代表'],['proposedIncumbent',false]]){const bad=structuredClone(b.incumbentEvidence);bad[4].records[0][field]=value;assert.throws(()=>A.incumbentAdjudications(b.regional,bad),/彰化職業欄現任逐人裁定不符/);}
+ const bad=structuredClone(b.incumbentEvidence);bad[4].document.sha256='0'.repeat(64);assert.throws(()=>A.incumbentAdjudications(b.regional,bad),/彰化職業欄現任逐人裁定不符/);
+});
+test('1996 Changhua public coverage counts newly confirmed individual',async()=>{
+ const C=require('../history-coverage.js'),norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
+ const result=await C.loadExpansionCoverage('national-assembly',1996,norm,async p=>({ok:true,json:async()=>read(p)}));
+ const county=result.counties.find(x=>x.county==='彰化县'||x.county==='彰化縣'), m=county.metrics.find(x=>x.key==='incumbent_at_election');
+ assert.deepEqual([m.complete,m.total],[3,25]);
+});
+
+test('1996 adapter is independently versioned in both entry pages and preloader',async()=>{
+ const fs=require('node:fs'),loader=require('../history-loader.js'),entries=['index.html','map-v60.html'].map(p=>fs.readFileSync(p,'utf8').match(/history-loader[.]js[?]v=([^"']+)/)?.[1]);assert.equal(entries[0],entries[1]);assert.ok(entries[0].endsWith('-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1'));
+ const actual=[],pre=[],doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{actual.push(n.src);n.onload()}}};loader.domScriptPreloader(doc)(['history-assembly-1996.js']);await loader.domScriptLoader(doc)('history-assembly-1996.js');assert.deepEqual(actual,['history-assembly-1996.js?v=20261225-assembly96-changhua-occupation-v1']);assert.deepEqual(pre,actual);
+});

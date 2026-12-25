@@ -25181,6 +25181,205 @@
         "taskDelta": 0,
         "runtimeRecheck": "Actual published runtime legislative1989Coverage full scoped output deeply equal; Taoyuan 48 partial research town cells, 274766 derived, county stats null, original roster0/8, formal recommendation0/8, independently verified elected5/8. Not formal data or independent primary-source completeness."
       }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1376,
+        "releaseHead": "ff4b8b026dce42788fa4764d6a78cf28c15d5732",
+        "mergeSha": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+        "pagesRun": 51784719021,
+        "verifyLiveRun": 51784720676,
+        "status": "success",
+        "regressionRun": 51782769598,
+        "visualRun": 51782769578
+      },
+      "number": 124,
+      "head": "50c749f45cac7c2220f990803d94218c3729fbb9",
+      "reviewId": "20261225-pr124-1989-statutory-seats-taipei-fujian-narrow",
+      "taskKeys": [
+        "1989-legislative:statutory#13-seat-groups",
+        "1989-legislative:臺北市#16-historical-scope-names-12-original-winners",
+        "1989-legislative:福建省#one-joint-district-positive-incumbency",
+        "1989-legislative:quota#academic-research-transcription-only"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "88b950ca6fdaa99033a582f6eed3468399484f1c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/district-seats-and-reservations.csv",
+          "blob": "a8373e5e1fef076530bf30a120dab037729da567"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-overseas-appointments/statutory-seats.csv",
+          "blob": "3dbd88baef4681ac1ae6ca7c763cce510b8c49bb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-taipei-legislative-boundaries/evidence.json",
+          "blob": "ab5e663ec16fcfdf4432c2e8e1c1caee0705bc56"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-womens-reserved-seats/evidence.json",
+          "blob": "0cbd9ea430923bcabc32568fab7f6f825e4ce4c0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/raw/official-gazette.pdf",
+          "blob": "902ddb4c15a8b89eda5b75a9ea13c665571bce28"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+          "blob": "b3353885627ca562ee1dadb18fc2cb735971bdb2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-overseas-appointments/evidence.json",
+          "blob": "93a9d71b3f1c3119e1071c575e983a2f0caa3260"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "595723ada9b41a8dff524ec98ca744aaa78cec3c"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-candidate-archive.js",
+          "blob": "3c38b80aa7a65a3db1d5fbe977e9b96b57bfd40f"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-legislative-1989-initial-winners.test.cjs",
+          "blob": "b2a3d1ddea951f69e6df967c7f15d332ca172d17"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-legislative-statutory-seats-and-taipei-scope.md",
+          "blob": "10f8b7c73c93ef95e18fc6219090962af842d3f3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-statutory-seats-and-taipei-scope/check.py",
+          "blob": "f27256ccfb7ba7c65aacef3fe696f05e396d2ccc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-statutory-seats-and-taipei-scope/evidence.json",
+          "blob": "852c835a34633e52039fab8bdfb620d0af1b973b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr124-statute-taipei-fujian-narrow-scope-proof.json",
+          "blob": "323cf7449a04894733d47379a0346df9561e6536"
+        }
+      ],
+      "exclusions": [
+        "Not certifying current exact election-day geometry, three-source independent results, all candidates' registration, or election-day incumbency other than one positively sourced Huang Wuren.",
+        "Taipei 1,064,880 vs 1,046,880 reported ballots discrepancy and 1,752,952 other scope remain; no district allocation.",
+        "Academic Table 6 nine seats are historical transcription only (5 province +1 each north/south Taipei and north/south Kaohsiung). Original 1989-09-20 notice gives province5 Taipei1 Kaohsiung1 only, blank division quotas not zero. Original scope explicitly declined district quota adjudication; no later order certified.",
+        "Fujian one regional constituency counted once across Kinmen/Lienchiang; no county-only votes inferred; original direct returns and split geography remain.",
+        "Overseas 29 selection seat legal count only; formal appointment list, names, vote fields and any absent records not certified."
+      ],
+      "review": {
+        "proof": "reports/research-handoffs/20261225-pr124-statute-taipei-fujian-narrow-scope-proof.json",
+        "completeOriginalArchiveFiles": 3,
+        "actualLive": "6/6 HTTP200 current exact and root independently3/3",
+        "formalScope": "13 statutory groups, 16 historical area names, 12 initial official winners, one Fujian incumbent already formal",
+        "retainedTaskKeys": [
+          "4461010dfd177ee51b3b40d4",
+          "526d7003e568aac28a6ee0f8",
+          "7378a731c0ac21efd61626ff",
+          "7cad37e4c90bc681b7de54e1",
+          "d7b54ec5eb5cbc259aa2ef97",
+          "f55903b17df8e55c424c8d89",
+          "0a726589e6809817046f1cb4",
+          "0d6418284fc375aedb3f5a86",
+          "12095af996a4284d6369e8ec",
+          "13d684f80d867daef1048d08",
+          "33abed90396a585a1fadb593",
+          "46e27e49f73d5c383eae9800",
+          "525cb67ebea7b834b11b51f1",
+          "5c6625d9d6999416224bcc24",
+          "631b5eab73bc14502c9a57f5",
+          "6bf14157ff456006ceb08ef2",
+          "6f8ac86b7a328a79889944af",
+          "7ece053d5bf8ca488e701da6",
+          "862ce54029744ed7a848be29",
+          "8a7d2a5c8371b529883e2b2a",
+          "9790e9a4f880f314d87d3f71",
+          "97e32d705885a67455c8f431",
+          "9e778833992f68fcc5ee8541",
+          "ada4efa84655357c96755c95",
+          "b281f5a4aff03f4cfdf26fd8",
+          "c07481fb5f5783136797355b",
+          "c7372b4de5ac2e79bc978c41",
+          "ca19115aa99b89acb2820edd",
+          "cae2ec55e73db689211fc3b6",
+          "d6115d6528d1276a79986c94",
+          "df7154e21dd4a535bfcc5d0a",
+          "e228b513d37e952074b78651",
+          "f027bc1e0279004af0f004bc",
+          "f3dbda22e42e712b43a3cf48",
+          "fca598ed5b3ab14e5ae31bd5",
+          "15fbb3439a4cb22de7424b0c",
+          "22267e144f3834b52a2fc7f5",
+          "2cc5b9c3b26e072932893b27",
+          "9a8bd1c6496ce30739362625",
+          "a8e6f644d1343eceebd7fc5e",
+          "fa778aeb681f383d320f7db2"
+        ],
+        "netNew": 0,
+        "taskDelta": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"

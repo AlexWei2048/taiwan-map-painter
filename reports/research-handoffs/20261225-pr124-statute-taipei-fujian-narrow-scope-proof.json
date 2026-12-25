@@ -1,0 +1,845 @@
+{
+  "schemaVersion": 1,
+  "kind": "narrow-original-research-delivery-replay",
+  "number": 124,
+  "head": "50c749f45cac7c2220f990803d94218c3729fbb9",
+  "branch": "research/1989-legislative-statutory-seats-50c749f",
+  "baseline": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+  "release": {
+    "releasePR": 1376,
+    "releaseHead": "ff4b8b026dce42788fa4764d6a78cf28c15d5732",
+    "mergeSha": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+    "pagesRun": 51784719021,
+    "verifyLiveRun": 51784720676,
+    "status": "success",
+    "regressionRun": 51782769598,
+    "visualRun": 51782769578
+  },
+  "archive": [
+    {
+      "path": "reports/research-handoffs/1989-legislative-statutory-seats-and-taipei-scope.md",
+      "blob": "10f8b7c73c93ef95e18fc6219090962af842d3f3"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-statutory-seats-and-taipei-scope/check.py",
+      "blob": "f27256ccfb7ba7c65aacef3fe696f05e396d2ccc"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-statutory-seats-and-taipei-scope/evidence.json",
+      "blob": "852c835a34633e52039fab8bdfb620d0af1b973b"
+    }
+  ],
+  "actualSourceFetch": [
+    {
+      "key": "gazette",
+      "http": 200,
+      "bytes": 34076,
+      "sha": "086477dff307666133709d031720051651477b3d96e1611ce15b6a9a190dbfcc",
+      "expect": null,
+      "snippets": [
+        "地區選出之： 一、臺灣省。 二、臺北市。 三、高雄市。 四、福建省之金門縣及連江縣。 第 四 條 增額立法委員及監察委員須由僑居國外國民選出者，事實上不能辦理選舉時，得由總統遴選之。 前項遴選辦法另定之。 第 五 條 增額國民大會代表每六年改選，立法委員每三年改選，監察委員每六年改選。 前項期間，均自其開始行使職權之日起，計至屆滿之日止，其改選應於期間屆滿前完成之",
+        "人，其名額之分配另定之。 第 七 條 立法委員之增加名額定為一百五十人。 前項增加名額應於民國七十九年二月一日前依左列規定，選出一百三十人： 一、自由地區各省、各直轄市選出者，七十九人，其名額之分配如附表四。 二、自由地區山胞選出者，四人，內平地山胞及山地山胞各二人。 三、自由地區職業團體選出者，一十八人，其名額之分配如附表五。 四、僑居國外之國民選出者，二十九人。",
+        " 前項增額立法委員改選時，應選足一百五十人，其名額之分配另定之。 第 八 條 監察委員之增加名額定為五十四人。 前項增加名額應於民國八十二年二月一日前，依左列規定選出之： 一、臺灣省選出者，二十四人。 二、臺北市及高雄市選出者，各十人。 三、僑居國外之國民選出者，十人。 第 九 條 第六條至第八條及附表規定名額之分配，依本辦法第五條辦理改",
+        "省婦女會 六 台北市婦女會 一 高雄市婦女會 一 合計 八 附表四 增額立法委員省及直轄市名額分配表 省及直轄市別 選出名額 附註 台灣省 五八 福建省 一 台北市 一二 高雄市 八 合計 七九 附表五 增額立法委員職業團體選出名額分配表 團體別 選出名額 附註 農民團體 五 漁民團體 二 勞工團體 五 工業團體 二 商業團體 二 教育團體 二 合計 一八 總統府"
+      ]
+    },
+    {
+      "key": "taipei",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "key": "kinmen",
+      "http": 200,
+      "bytes": 6032454,
+      "sha": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "expect": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "page": "312\n卷二\n大\n事\n志\n定」，試辦食米開放自由進口三個月。\n二日，七十八年額立法委員選舉投開票作業順利完成，在參選的四位候\n選人中，黃武仁先生以一萬零七百三十六票，當選連任為福建省金馬地\n區的區域立法委員。\n十六日，新任參謀總長陳燊齡抵金巡視防務。\n十九日，中古機車管制進口禁令解除，但七種越野型機車未在開放之\n列。\n二十五日，烈嶼鄉公所辦公大樓舉行落成啟用典禮。\n二十八日，佛光山開山宗長星雲法師扺金，在李光前將軍廟主持超薦法\n會，及舉行三場佛學講座。\n三十日，金門縣第一屆縣政諮詢代表及第五屆（烏坵鄉第三屆）地方公\n職人員選舉登記截止，共有一百八十五人登記參選。其中，各類候選\n人，縣政諮詢代表六十八人，鄉鎮長九人，鄉鎮民代表五十二人，村里\n長五十六人。\n【七十九年】\n元月三日，縣籍女子舉重國手陳瑞蓮，在亞洲女子舉重賽奪得第五級銅牌。\n八日，全國路跑賽，本縣代表隊贏得團體女丙組、女丁組第二名，男己\n組第三名，男戊組、男丁組第四名；個人成績有八人跑進前十名。\n十九日，國防部長郝柏村蒞金巡視，強調國軍是為保衛中華民國、保衛\n憲法而戰，不會保護「台獨」。\n二十日，金門縣第一屆縣政諮詢代表暨第五屆（烏坵鄉第三屆）鄉鎮\n民代表、第五屆鄉鎮長、村里長等四項地方公職人員選舉，今舉行投\n票，計選出二十一位諮詢代表、四十二位鄉鎮民代表、五位鄉鎮長、及\n三十七位村里長。其中，首度民選產生的縣諮詢代表是：王振權、盧志\n權、董培志、黃積軍、黃惠英、陳金堦堦、蔡水游、李錫吉、陳再權、陳\n恩賜、楊淑媛、薛成吉、許慧新、楊忠益、賴育千、王水彰、黃榮國、\n陳覺世、陳錦秀、林登惠、林金量。\n二月一日，金門縣第一屆縣政諮詢代表宣誓就職，並投票選出會長盧志權、\n副會長李錫吉。\n五日，斥資新臺幣三千多萬元興建的金門縣農會新建大樓，落成啟用。\n十五日，縣長唐雄飛率金門縣東南亞訪問團共十六名團員，啟程前往新\n加坡、印尼、馬來西亞、汶萊等地，作為期十二天的宣慰僑胞與訪問。\n"
+    },
+    {
+      "key": "kinmen_previous_term",
+      "http": 200,
+      "bytes": 9305595,
+      "sha": "aa603202c1fd1ad5db200621479600e4a4890bd8f9f99e5390ff2e40bc10616c",
+      "expect": "aa603202c1fd1ad5db200621479600e4a4890bd8f9f99e5390ff2e40bc10616c",
+      "page": "134\n上卷\n政\n事\n志\n法委員任期於七十三年一月屆滿，依法於七十二年十二月三日投票改選，仍為吳\n金贊連任，於七十五年轉任福建省政府主席，因屆任在即，未行補選。以上四次\n選舉，均為同額競選，選情單純。七十五年辦理增額國大代表、立法委員選舉，\n於同年十二月六日投票，由於國大代表有謝炳南、黃積軍二人競選，較為激烈，\n但全程仍保持和諧守法，選舉結果，國大代表為謝炳南當選連任，立法委員由黃\n武仁〈金沙鎮英坑人〉當選。\n增額中央民意代表選舉，本縣除區域選舉外，並依法辦理職業團體國大代表\n及職業團體立法委員選舉，選務作業圓滿。\n"
+    }
+  ],
+  "failedAdditionalNewFetch": [
+    {
+      "key": "cityHistory",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "key": "judicial",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "key": "paper",
+      "error": "<urlopen error timed out>"
+    }
+  ],
+  "paperDirectFetch": {
+    "error": "<urlopen error timed out>"
+  },
+  "retainedEarlierVerifiedOriginal": {
+    "originalSeatNotice": {
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-30689-9fd6fc4d12e24f9aa73ea032f476cac9.html",
+      "noticeId": "七十八中選一字第二五九九〇號",
+      "noticeDate": "1989-09-20",
+      "reprint": "司法院公報第31卷第11期（1989年11月），印刷页28–35",
+      "sha256": "10935986a0259444f00fd20014cfd2413fa9db82146ab2e6bfcd8ee23ccb9a8a",
+      "transcriptionMethod": "直接逐格读扫描页 2–5；保留未印备注空值。 第 8 页核选期及侨选条。",
+      "pdfBytes": 296118,
+      "pdfPages": 8,
+      "pdfBlob": "902ddb4c15a8b89eda5b75a9ea13c665571bce28",
+      "archive": "sources/history-expansion/research/1989-september-original-seat-announcement/raw/official-gazette.pdf"
+    },
+    "sourceReview": "PR175 independent actual scan and prior root live proof; original physical p2–3 has Taiwan 58, Taipei 12, Kaohsiung 8, Fujian1, Taipei 16 former districts and all directly elected groups. Original legislative area-specific quota cells blank; aggregate 5/1/1 only, original 9/20 initial not later revision.",
+    "originalWinners": {
+      "catalogId": "D8904191",
+      "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/merge_pdf.hpg&type=g&dtd_id=12&sysid=D8904191",
+      "sha256": "d618377f1a497096fdb08fa851c059ed8d3e2e05dd7350dad927c4a75e89377f",
+      "pdfPages": 6,
+      "printedPageStart": 5,
+      "reviewedPages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pageRenderDpi": 160,
+      "pageRenderSha256": [
+        "f5175df0e4f4017fd89e6818bbff67ab91445c3b23001ae74aca299a8d0b6656",
+        "26fce0b8002cf9e63f92d63803a1571e5850613fbe02e26486f1400455aadb96",
+        "4f6f369bb652ae29b4c63d4d44fceadeed984a6a4734e448c98986c3805bc375",
+        "6bddee1f24266e9679a33d46f952660a754521d46093db4fddf5ee32c893fab9"
+      ],
+      "dynamicPdfMetadata": true,
+      "originalImageReviewed": true
+    },
+    "noticeNumber": "七十八中選一字第二七八二九號",
+    "quotaTranscriptionPrevious": {
+      "type": "contemporary-academic-table-transcribing-cec-not-original-scan",
+      "title": "張世賢，競選經費公費補助之研究，政治學報第17期",
+      "url": "https://cpsr.brubecker.com/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZFE9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--b2f8e1f81b898cf0d60d8b0373a3992f8bcc292c/vol.17%20p.87-p.128%20%E5%BC%B5%E4%B8%96%E8%B3%A2-%E7%AB%B6%E9%81%B8%E7%B6%93%E8%B2%BB%E5%85%AC%E8%B2%BB%E8%A3%9C%E5%8A%A9%E4%B9%8B%E7%A0%94%E7%A9%B6.pdf#page=30",
+      "publisherIndex": "https://cpsr.brubecker.com/?volume=17",
+      "sha256": "8b16eca386fa013f2d3e06fa6d4a6801953ddeb2bef4725fb3a603c2b260a0dc",
+      "printedPage": 116,
+      "pdfPage": 30,
+      "table": 6,
+      "quotedAnnouncement": {
+        "issuer": "中央選舉委員會",
+        "date": "1989-09-20",
+        "number": "78中選一字第25990號",
+        "originalRetrieved": false
+      }
+    }
+  },
+  "facts": {
+    "groups": [
+      [
+        "臺灣省",
+        58,
+        58
+      ],
+      [
+        "臺北市",
+        12,
+        12
+      ],
+      [
+        "高雄市",
+        8,
+        8
+      ],
+      [
+        "福建省",
+        1,
+        1
+      ]
+    ],
+    "other": [
+      [
+        "平地山胞選舉區",
+        2,
+        2
+      ],
+      [
+        "山地山胞選舉區",
+        2,
+        2
+      ],
+      [
+        "農民團體",
+        5,
+        5
+      ],
+      [
+        "漁民團體",
+        2,
+        2
+      ],
+      [
+        "勞工團體",
+        5,
+        5
+      ],
+      [
+        "工業團體",
+        2,
+        2
+      ],
+      [
+        "商業團體",
+        2,
+        2
+      ],
+      [
+        "教育團體",
+        2,
+        2
+      ]
+    ],
+    "overseas": 29,
+    "winners": [
+      {
+        "district": "臺北市第一選舉區",
+        "exact": true,
+        "scope": [
+          "士林區",
+          "北投區",
+          "大同區",
+          "松山區",
+          "內湖區",
+          "南港區"
+        ]
+      },
+      {
+        "district": "臺北市第二選舉區",
+        "exact": true,
+        "scope": [
+          "中山區",
+          "建成區",
+          "延平區",
+          "大安區",
+          "城中區",
+          "龍山區",
+          "古亭區",
+          "雙園區",
+          "景美區",
+          "木柵區"
+        ]
+      }
+    ],
+    "kinmen": {
+      "number": 2,
+      "name": "黃武仁",
+      "party_as_listed": "中國國民黨",
+      "votes": 10736,
+      "elected_as_listed": true,
+      "gender": null,
+      "incumbent": true,
+      "nomination": null
+    },
+    "quotaTranscription": [
+      [
+        "台灣省",
+        5,
+        "province-total-only",
+        null
+      ],
+      [
+        "台北市（北）",
+        1,
+        "electoral-district",
+        null
+      ],
+      [
+        "台北市（南）",
+        1,
+        "electoral-district",
+        null
+      ],
+      [
+        "高雄市（北）",
+        1,
+        "electoral-district",
+        null
+      ],
+      [
+        "高雄市（南）",
+        1,
+        "electoral-district",
+        null
+      ]
+    ]
+  },
+  "actualRuntime": [
+    {
+      "county": "台北市",
+      "contests": 2,
+      "candidates": 37,
+      "notes": [
+        "二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认；初次当选公告已核名单单列，未列者不推定。",
+        "职业团体不绘制地域地图；1989年金门、马祖为共同选区（原称福建省选举区），应选1席；候选人票数和席次只统计一次，不视为两场县级选举。两地各自的分地区得票仍待原表核查。"
+      ],
+      "verifiedWinners": [
+        {
+          "district": "臺北市第一選舉區",
+          "name": "趙少康",
+          "votes": 139641,
+          "number": 1,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        },
+        {
+          "district": "臺北市第一選舉區",
+          "name": "陳水扁",
+          "votes": 78057,
+          "number": 7,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        },
+        {
+          "district": "臺北市第一選舉區",
+          "name": "謝長廷",
+          "votes": 107218,
+          "number": 9,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        },
+        {
+          "district": "臺北市第一選舉區",
+          "name": "周荃",
+          "votes": 45959,
+          "number": 12,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        },
+        {
+          "district": "臺北市第一選舉區",
+          "name": "丁守中",
+          "votes": 31140,
+          "number": 17,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        },
+        {
+          "district": "臺北市第一選舉區",
+          "name": "趙振鵬",
+          "votes": 44167,
+          "number": 20,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        },
+        {
+          "district": "臺北市第二選舉區",
+          "name": "郁慕明",
+          "votes": 93111,
+          "number": 1,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        },
+        {
+          "district": "臺北市第二選舉區",
+          "name": "張志民",
+          "votes": 61059,
+          "number": 6,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        },
+        {
+          "district": "臺北市第二選舉區",
+          "name": "葉菊蘭",
+          "votes": 59492,
+          "number": 8,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        },
+        {
+          "district": "臺北市第二選舉區",
+          "name": "林正杰",
+          "votes": 55774,
+          "number": 11,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        },
+        {
+          "district": "臺北市第二選舉區",
+          "name": "洪冬桂",
+          "votes": 63879,
+          "number": 16,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        },
+        {
+          "district": "臺北市第二選舉區",
+          "name": "林鈺祥",
+          "votes": 62471,
+          "number": 17,
+          "incumbent": null,
+          "notice": "七十八中選一字第二七八二九號"
+        }
+      ]
+    },
+    {
+      "county": "金门县、连江县",
+      "contests": 1,
+      "candidates": 4,
+      "notes": [
+        "二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认；初次当选公告已核名单单列，未列者不推定。",
+        "职业团体不绘制地域地图；1989年金门、马祖为共同选区（原称福建省选举区），应选1席；候选人票数和席次只统计一次，不视为两场县级选举。两地各自的分地区得票仍待原表核查。"
+      ],
+      "verifiedWinners": [
+        {
+          "district": "福建省選舉區",
+          "name": "黃武仁",
+          "votes": 10736,
+          "number": 2,
+          "incumbent": true,
+          "notice": "七十八中選一字第二七八二九號"
+        }
+      ]
+    }
+  ],
+  "liveHTTP": [
+    [
+      "sources/history-expansion/legislative-1989-secondary-staging.json",
+      200,
+      152667,
+      "88b950ca6fdaa99033a582f6eed3468399484f1c",
+      "92ca419dfbabeaa31ca5bf00929aede74a14577fcdf24e0344ba87194953f5db",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1989-september-original-seat-announcement/district-seats-and-reservations.csv",
+      200,
+      10934,
+      "a8373e5e1fef076530bf30a120dab037729da567",
+      "c1a78fc6abe9f28361d8a838cb7819af62be04f087638c8df3d3603aea735340",
+      true
+    ],
+    [
+      "history-coverage.js",
+      200,
+      836352,
+      "595723ada9b41a8dff524ec98ca744aaa78cec3c",
+      "5cb3eba6cf289c679db9b4338365378721b74c53bf0bb618ccfc4eb9e37f1e50",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1989-legislative-overseas-appointments/statutory-seats.csv",
+      200,
+      220,
+      "3dbd88baef4681ac1ae6ca7c763cce510b8c49bb",
+      "47ae05e483b85dd59709c4502bc4fbc8d03e6213a0658035fddfcc1bf38f1d21",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1989-taipei-legislative-boundaries/evidence.json",
+      200,
+      4296,
+      "ab5e663ec16fcfdf4432c2e8e1c1caee0705bc56",
+      "b6fe4c19bcef4ce7f9db90ab2b28e9f426afe9505b2ba9da5e3c0e1908f91fe8",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1989-womens-reserved-seats/evidence.json",
+      200,
+      3327,
+      "0cbd9ea430923bcabc32568fab7f6f825e4ce4c0",
+      "8f0da37522467f359dd0f375261bdb2aeab07e1f86fe9a0b98e698e4e547786b",
+      true
+    ]
+  ],
+  "excluded": [
+    "Not certifying current exact election-day geometry, three-source independent results, all candidates' registration, or election-day incumbency other than one positively sourced Huang Wuren.",
+    "Taipei 1,064,880 vs 1,046,880 reported ballots discrepancy and 1,752,952 other scope remain; no district allocation.",
+    "Academic Table 6 nine seats are historical transcription only (5 province +1 each north/south Taipei and north/south Kaohsiung). Original 1989-09-20 notice gives province5 Taipei1 Kaohsiung1 only, blank division quotas not zero. Original scope explicitly declined district quota adjudication; no later order certified.",
+    "Fujian one regional constituency counted once across Kinmen/Lienchiang; no county-only votes inferred; original direct returns and split geography remain.",
+    "Overseas 29 selection seat legal count only; formal appointment list, names, vote fields and any absent records not certified."
+  ],
+  "retainedTasks": [
+    {
+      "id": "4461010dfd177ee51b3b40d4",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "town_returns",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "526d7003e568aac28a6ee0f8",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "turnout",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "7378a731c0ac21efd61626ff",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "town_returns",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "7cad37e4c90bc681b7de54e1",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "town_returns",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "d7b54ec5eb5cbc259aa2ef97",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "turnout",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "f55903b17df8e55c424c8d89",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "turnout",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "0a726589e6809817046f1cb4",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "elected",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "0d6418284fc375aedb3f5a86",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "independent_roster",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "12095af996a4284d6369e8ec",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "elected",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "13d684f80d867daef1048d08",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "independent_roster",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "33abed90396a585a1fadb593",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "elected",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "46e27e49f73d5c383eae9800",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "boundary_verification",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "525cb67ebea7b834b11b51f1",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "county_returns",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "5c6625d9d6999416224bcc24",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "party",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "631b5eab73bc14502c9a57f5",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "boundary_verification",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "6bf14157ff456006ceb08ef2",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "boundary_verification",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "6f8ac86b7a328a79889944af",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "county_returns",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "7ece053d5bf8ca488e701da6",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "independent_roster",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "862ce54029744ed7a848be29",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "source_verification",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "8a7d2a5c8371b529883e2b2a",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "geography_verification",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "9790e9a4f880f314d87d3f71",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "independent_roster",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "97e32d705885a67455c8f431",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "county_returns",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "9e778833992f68fcc5ee8541",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "elected",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "ada4efa84655357c96755c95",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "independent_roster",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "b281f5a4aff03f4cfdf26fd8",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "party",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "c07481fb5f5783136797355b",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "independent_roster",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "c7372b4de5ac2e79bc978c41",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "geography_verification",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "ca19115aa99b89acb2820edd",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "independent_roster",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "cae2ec55e73db689211fc3b6",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "elected",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "d6115d6528d1276a79986c94",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "source_verification",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "df7154e21dd4a535bfcc5d0a",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "source_verification",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "e228b513d37e952074b78651",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "independent_roster",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "f027bc1e0279004af0f004bc",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "independent_roster",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "f3dbda22e42e712b43a3cf48",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "geography_verification",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "fca598ed5b3ab14e5ae31bd5",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "party",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "15fbb3439a4cb22de7424b0c",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "gender",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "22267e144f3834b52a2fc7f5",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "incumbent_at_election",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "2cc5b9c3b26e072932893b27",
+      "year": 1989,
+      "office": "legislative",
+      "county": "台北市",
+      "field": "gender",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "9a8bd1c6496ce30739362625",
+      "year": 1989,
+      "office": "legislative",
+      "county": "金门县、连江县",
+      "field": "incumbent_at_election",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "a8e6f644d1343eceebd7fc5e",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "incumbent_at_election",
+      "status": "unverified",
+      "pending": "pending"
+    },
+    {
+      "id": "fa778aeb681f383d320f7db2",
+      "year": 1989,
+      "office": "legislative",
+      "county": "原高雄市",
+      "field": "gender",
+      "status": "unverified",
+      "pending": "pending"
+    }
+  ],
+  "netDataDelta": 0,
+  "netTaskDelta": 0,
+  "closureApproved": true,
+  "rootIndependentOriginalReplay": {
+    "actualHTTP200": true,
+    "bytes": 296118,
+    "sha256": "10935986a0259444f00fd20014cfd2413fa9db82146ab2e6bfcd8ee23ccb9a8a",
+    "pages": 8,
+    "blob": "902ddb4c15a8b89eda5b75a9ea13c665571bce28",
+    "directOfficialURL": "HTTP503",
+    "actualRenderRead": "physical p2 / printed29: Taipei north 6 named old districts 6 seats, south 10 named old districts 6 seats; Kaohsiung 4+4; Taiwan58 reserved5, Taipei12 reserved1, Kaohsiung8 reserved1; district quota fields blank, not 0 nor 1."
+  }
+}
