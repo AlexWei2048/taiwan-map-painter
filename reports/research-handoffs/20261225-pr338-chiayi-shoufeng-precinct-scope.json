@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-25",
+  "number": 338,
+  "head": "cfd32ff9b6c7af3dedf82f1a6f0d8969106229bc",
+  "branch": "research/2006-chiayi-shoufeng-precincts-2e57659",
+  "verifiedAtMain": "739d0ccc9c64bd5c237ac6277d2087c33aabb996",
+  "candidateBase": "1edc874a383966ca6988b67711cabd16af6e0f81",
+  "scope": "Original polling-station evidence delivery: 189 Chiayi complete original rows; Shoufeng 20 non-conflicting rows plus one retained original/arithmetic conflict. This is not a village map or legal boundary closure.",
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/20261207-2006-chiayi-shoufeng-precincts.md",
+      "blob": "2732ea46af9aacad1215e1a79f8042ff282abceb",
+      "retainedAt": "reports/research-handoffs/20261207-2006-chiayi-shoufeng-precincts.md",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-original.pdf",
+      "blob": "7889349e6b1a1864ba4441cd4185facd82d2821e",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-original.pdf",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-precinct-attach-proposal.json",
+      "blob": "a692994602e53e16b41fec7d81ec4094195ce789",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-precinct-attach-proposal.json",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-precinct-loader-receipt.md",
+      "blob": "59e7e62774861161911b90fcaa130d2eb7bb7826",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-precinct-loader-receipt.md",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-precincts.csv",
+      "blob": "d9f14f076aa7dc34b8e5a948b8906c0e58bd3398",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-precincts.csv",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-village-rollup.csv",
+      "blob": "623365c365c8af48e7070d0fda3d6e13c2302408",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-village-rollup.csv",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/evidence.json",
+      "blob": "d69d6e3864a8124ec0aecbf0927cf6796d57b2c9",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/evidence.json",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/extract.py",
+      "blob": "26e65b1f5bab41c95615b227a56d542e9536b7c8",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/extract.py",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/precinct-intake-remaining.md",
+      "blob": "1e8b7bf32d3ab41cf361dbcfefd26ea48175dbbf",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/precinct-intake-remaining.md",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/precinct-intake.json",
+      "blob": "def06f32576690590fc6d045d83bda4901ab76d4",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/precinct-intake.json",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/precinct-reconciliation.json",
+      "blob": "319bd977f312cb831674e1db61e4a8bc2b4227c5",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/precinct-reconciliation.json",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/preview-chiayi-precinct-return.py",
+      "blob": "eb0ad03222a873a6ca99abf7e82befcfdd580798",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/preview-chiayi-precinct-return.py",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/replay-precinct-intake.py",
+      "blob": "947be38d5693e8baddf2b0bbcffbd740d560dd9a",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/replay-precinct-intake.py",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/replay-shoufeng-page138.py",
+      "blob": "3104f3e09c383599cc19622fbf278b59df8009f3",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/replay-shoufeng-page138.py",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/research-package.json",
+      "blob": "37db475d265ce2530d3195cc74b6ee55f87c2ebb",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/pr338-fixed-head-research-package.json",
+      "archive": "exact latest research manifest retained separately; preserve older main package and its audit history"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-original-page138.pdf",
+      "blob": "be1c4cd4ebb3293fa24c002469826082db7f2d46",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-original-page138.pdf",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-page138-candidate.json",
+      "blob": "68f31f948a504daebfbde500203875cc52c40950",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-page138-candidate.json",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-precincts.csv",
+      "blob": "fb6167348d2dde83ac49ad90140dbf93e54cef0a",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-precincts.csv",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-review-only.json",
+      "blob": "3925ab828cdbcd7b6f717d74f233aa3172ad579c",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-review-only.json",
+      "archive": "unchanged exact main"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-transcription.csv",
+      "blob": "31dd76d29a0b22f69e4a8e382410d6eae148147d",
+      "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-transcription.csv",
+      "archive": "unchanged exact main"
+    }
+  ],
+  "originalBinaryReplay": [
+    {
+      "file": "chiayi-original.pdf",
+      "bytes": 329905,
+      "sha256": "0935d451420d602a149af059cee75772b74113b184657fe1547ab3b961ccfad6",
+      "header": "%PDF-",
+      "method": "GitHub fixed candidate-tree file base64 decoded, independently recomputed SHA-256; exact prior original source fingerprints; no fresh source download claim"
+    },
+    {
+      "file": "shoufeng-original-page138.pdf",
+      "bytes": 122904,
+      "sha256": "4fd3530863b964bb3b470e92bd907a9af594795c605afcb1723e337fd9f3873a",
+      "header": "%PDF-",
+      "method": "GitHub fixed candidate-tree file base64 decoded, independently recomputed SHA-256; exact prior original source fingerprints; no fresh source download claim"
+    }
+  ],
+  "latestManifestDiff": {
+    "olderMainBlob": "46823e75ec4f513873ac01386eb3050975050450",
+    "originalHeadBlob": "37db475d265ce2530d3195cc74b6ee55f87c2ebb",
+    "retainedAt": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/pr338-fixed-head-research-package.json",
+    "note": "The only differing original blob extends scope to restored Shoufeng p.138; historical prior manifest remains untouched."
+  },
+  "formalComparison": {
+    "cyCount": 189,
+    "cyMismatch": [],
+    "sfCount": 20,
+    "sfMatch": true,
+    "sfConflictEqual": true,
+    "sfConflict": [
+      {
+        "station": 21,
+        "locationSource": "芳寮舊分校",
+        "votes1": 23,
+        "votes2": 30,
+        "valid": 53,
+        "invalid": 1,
+        "ballotsPrinted": 56,
+        "issuedNotCast": 0,
+        "issued": 54,
+        "unused": 64,
+        "electorate": 118,
+        "turnoutPctPrinted": "45.76",
+        "castArithmeticControlOnly": 54
+      }
+    ],
+    "cyVillages": 108,
+    "cyVillageStationCount": 189,
+    "cyVillageUniqueStations": 189,
+    "cyVillageMismatch": [],
+    "glyph": {
+      "ward": "西區",
+      "original": "磚",
+      "form": "磚",
+      "display": "磚磘里",
+      "code": "10020020018",
+      "records": [
+        126,
+        127,
+        128
+      ],
+      "historicalEncoding": "8eafd0e7",
+      "authority": "https://build.fhir.org/ig/fhir-nidrs/nidrs/CodeSystem-cdc-village-code.html"
+    },
+    "glyphResolved": {
+      "name": "磚磘里",
+      "ids": [
+        126,
+        127,
+        128
+      ],
+      "stationSum": true
+    },
+    "production": [
+      {
+        "id": "by:township:2006-11-04:花莲县:壽豐鄉",
+        "precinctReturnEvidence": {
+          "file": "assets/historical-by-election-returns/2006-shoufeng-township.json",
+          "researchPR": 338,
+          "researchHead": "cfd32ff9b6c7af3dedf82f1a6f0d8969106229bc",
+          "source": "https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+          "sourceSha256": "4fd3530863b964bb3b470e92bd907a9af594795c605afcb1723e337fd9f3873a",
+          "printedPage": 138,
+          "precinctCount": 21,
+          "verifiedPrecinctCount": 20,
+          "isolatedPrecincts": [
+            21
+          ],
+          "totals": {
+            "candidateVotes": [
+              3414,
+              4131
+            ],
+            "electorate": 15323,
+            "ballots": 7642,
+            "valid": 7545,
+            "invalid": 97
+          }
+        },
+        "turnout": {
+          "electorate": 15323,
+          "ballots": 7642,
+          "valid": 7545,
+          "invalid": 97
+        },
+        "candidates": [
+          {
+            "number": 1,
+            "name": "葉鯤璟",
+            "gender": "男",
+            "party": "政党资料缺失",
+            "votes": 3414,
+            "elected": false,
+            "incumbent": false
+          },
+          {
+            "number": 2,
+            "name": "邱美淑",
+            "gender": "女",
+            "party": "中國國民黨",
+            "votes": 4131,
+            "elected": true,
+            "incumbent": false
+          }
+        ]
+      },
+      {
+        "id": "by:legislative:2006-03-11:嘉义市:all",
+        "precinctReturnEvidence": {
+          "source": "https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf",
+          "sourceSha256": "0935d451420d602a149af059cee75772b74113b184657fe1547ab3b961ccfad6",
+          "precinctCount": 189,
+          "totals": {
+            "electorate": 195641,
+            "ballots": 83109,
+            "valid": 82720,
+            "invalid": 389,
+            "candidateVotes": [
+              39841,
+              42879
+            ]
+          },
+          "evidenceLevel": "official-text-total-checked-research-transcription-reconciled",
+          "evidenceReport": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/precinct-intake.json",
+          "researchPR": 338,
+          "review": "同届五页开票表重放189所；按东、西区及全市对账。原列里名仅保留原字，不建立村里映射；寿丰另案不含。"
+        },
+        "turnout": {
+          "electorate": 195641,
+          "ballots": 83109,
+          "valid": 82720,
+          "invalid": 389
+        },
+        "candidates": [
+          {
+            "number": 1,
+            "name": "陳麗貞",
+            "gender": "女",
+            "party": "民主進步黨",
+            "votes": 39841,
+            "elected": false,
+            "incumbent": false
+          },
+          {
+            "number": 2,
+            "name": "江義雄",
+            "gender": "男",
+            "party": "中國國民黨",
+            "votes": 42879,
+            "elected": true,
+            "incumbent": false
+          }
+        ]
+      }
+    ],
+    "runtime": [],
+    "coverage": [
+      {
+        "id": "by:township:2006-11-04:花莲县:壽豐鄉",
+        "office": "township",
+        "year": 2006,
+        "date": "2006-11-04",
+        "county": "花莲县",
+        "district": "壽豐鄉",
+        "source": "https://web.cec.gov.tw/api/file/7dd8456e-b621-4179-93f1-d81fc3360717.pdf#page=3",
+        "catalogSourceType": "supplemental-official-return",
+        "resultSource": "https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+        "turnoutSource": "https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+        "townSource": null,
+        "sourceReview": "na",
+        "status": "core",
+        "tickets": "verified",
+        "turnout": "verified",
+        "town": "na",
+        "towns": 0,
+        "number": {
+          "checked": 2,
+          "expected": 2
+        },
+        "gender": {
+          "checked": 2,
+          "expected": 2
+        },
+        "incumbent": {
+          "checked": 2,
+          "expected": 2
+        },
+        "party": {
+          "checked": 1,
+          "expected": 2
+        }
+      },
+      {
+        "id": "by:legislative:2006-03-11:嘉义市:all",
+        "office": "legislative",
+        "year": 2006,
+        "date": "2006-03-11",
+        "county": "嘉义市",
+        "district": "嘉义市",
+        "source": "https://web.cec.gov.tw/central/article/27904",
+        "catalogSourceType": "supplemental-official-return",
+        "resultSource": "https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf",
+        "turnoutSource": "https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf",
+        "townSource": "https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf",
+        "sourceReview": "na",
+        "status": "core",
+        "tickets": "verified",
+        "turnout": "verified",
+        "town": "verified",
+        "towns": 2,
+        "number": {
+          "checked": 2,
+          "expected": 2
+        },
+        "gender": {
+          "checked": 2,
+          "expected": 2
+        },
+        "incumbent": {
+          "checked": 2,
+          "expected": 2
+        },
+        "party": {
+          "checked": 2,
+          "expected": 2
+        }
+      }
+    ],
+    "retainedTickets": [
+      {
+        "taskId": "by:township:2006-11-04:花莲县:壽豐鄉#party",
+        "field": "party"
+      }
+    ],
+    "retainedVillage": [
+      {
+        "id": "village:by:township:2006-11-04:花莲县:壽豐鄉",
+        "office": "township",
+        "year": 2006,
+        "date": "2006-11-04",
+        "county": "花莲县",
+        "district": "壽豐鄉",
+        "ballot": "regional",
+        "state": "missing",
+        "expectedVillages": null,
+        "fields": [
+          "actual_scope",
+          "election_date_roster",
+          "original_returns",
+          "statistics",
+          "boundary",
+          "mapping"
+        ]
+      },
+      {
+        "id": "village:by:legislative:2006-03-11:嘉义市:all",
+        "office": "legislative",
+        "year": 2006,
+        "date": "2006-03-11",
+        "county": "嘉义市",
+        "district": "嘉义市",
+        "ballot": "regional",
+        "state": "partial",
+        "expectedVillages": null,
+        "verifiedVillageReturns": {
+          "file": "assets/historical-by-election-returns/2006-chiayi-city-village-results.json",
+          "units": 108,
+          "voteCells": 216,
+          "statisticsFields": 432,
+          "fields": [
+            "original_returns",
+            "statistics"
+          ],
+          "grain": "official_workbook_historical_village_rollup",
+          "mapRenderable": false
+        },
+        "verifiedElectionRoster": {
+          "file": "reports/research-handoffs/20261220-2006-chiayi-108-village-workbook-candidate.json",
+          "scope": "two_dated_official_codebooks",
+          "administrativeUnits": 108,
+          "fields": [
+            "election_date_roster"
+          ],
+          "mapRenderable": false
+        },
+        "fields": [
+          "actual_scope",
+          "boundary",
+          "mapping"
+        ]
+      }
+    ]
+  },
+  "previousFormalAcceptance": {
+    "chiayi": "reports/research-handoffs/20261215-main-pr338-chiayi-precinct-candidate.json",
+    "shoufeng": "reports/research-handoffs/20261218-shoufeng-338-acceptance.json",
+    "notes": "Original Chiayi rows were accepted separately and original Shoufeng 20 rows published separately. Previous shoufeng receipt notClosed preserved because 21 station conflict not corrected; new narrowly complete scope retains exact original conflict and real open tasks without claiming correction."
+  },
+  "onlineVerification": {
+    "status": "verified",
+    "verifiedBy": "Main release executor independently fetched current Pages",
+    "date": "2026-12-25 13:51 Asia/Shanghai",
+    "paths": [
+      {
+        "path": "assets/historical-by-election-returns/2006-chiayi-city-legislative.json",
+        "blob": "50f68c70c8c188153a688dda571f6f1ba1c4454d",
+        "httpStatus": 200,
+        "exactCurrentMain": true
+      },
+      {
+        "path": "assets/historical-by-election-returns/2006-shoufeng-township.json",
+        "blob": "6d5e05112a837955f118809d2fc80cd37d26b48b",
+        "httpStatus": 200,
+        "exactCurrentMain": true
+      },
+      {
+        "path": "assets/historical-by-election-returns/2006-chiayi-city-village-results.json",
+        "blob": "85cea2d8eacd8d63ea7f18ecb0818f148c9cd9b3",
+        "httpStatus": 200,
+        "exactCurrentMain": true
+      },
+      {
+        "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-page138-candidate.json",
+        "blob": "68f31f948a504daebfbde500203875cc52c40950",
+        "httpStatus": 200,
+        "exactCurrentMain": true
+      }
+    ]
+  },
+  "retainedTaskKeys": [
+    "by:township:2006-11-04:花莲县:壽豐鄉#party",
+    "village:by:township:2006-11-04:花莲县:壽豐鄉",
+    "village:by:legislative:2006-03-11:嘉义市:all"
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

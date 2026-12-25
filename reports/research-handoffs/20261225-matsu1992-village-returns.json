@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "kind": "candidate-village-group-returns",
+  "fixedParent": "1edc874a383966ca6988b67711cabd16af6e0f81",
+  "publication": "not yet merged or deployed",
+  "scope": {
+    "year": 1992,
+    "electionDate": "1992-12-19",
+    "office": "legislative",
+    "ballot": "regional",
+    "county": "连江县",
+    "countyCode": "09007"
+  },
+  "sourceReplay": {
+    "documents": [
+      {
+        "id": "matsunews-1992-12-20-page39",
+        "url": "https://client.matsu.idv.tw/literature/matsunews/1992_12.pdf#page=39",
+        "sha256": "6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb",
+        "date": "1992-12-20",
+        "page": 39,
+        "scope": "county election commission published original 13 groups and common ballot mixed township totals"
+      },
+      {
+        "id": "matsunews-1992-12-22-page43",
+        "url": "https://client.matsu.idv.tw/literature/matsunews/1992_12.pdf#page=43",
+        "sha256": "6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb",
+        "date": "1992-12-22",
+        "page": 43,
+        "scope": "correction to Tangqi/Houwo: #1 138 #2 171"
+      },
+      {
+        "id": "matsunews-1992-12-14-page27",
+        "url": "https://client.matsu.idv.tw/literature/matsunews/1992_12.pdf#page=27",
+        "sha256": "6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb",
+        "date": "1992-12-14",
+        "page": 27,
+        "scope": "county election commission announced 13 polling scopes"
+      },
+      {
+        "id": "matsunews-1992-12-19-page37",
+        "url": "https://client.matsu.idv.tw/literature/matsunews/1992_12.pdf#page=37",
+        "sha256": "6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb",
+        "date": "1992-12-19",
+        "page": 37,
+        "scope": "county election commission confirmed 13 polling station scopes; no different-village split"
+      }
+    ],
+    "independentVisualReview": "Two reviewers separately viewed PDF pages 39 and 43 at high resolution; page 43 卅 (30) independently distinguished from 廿 (20), corrected 138+171=309; no signed commission precinct-return original asserted.",
+    "officialPreElectionGazette": {
+      "url": "https://bulletin.cec.gov.tw/01選舉公報/02立法委員/081年第2屆/01區域/29連江縣/連江縣立委選舉.pdf",
+      "status": "index lists PDF; direct HTTP404 in this run; not consumed"
+    },
+    "originalRows": [
+      {
+        "row": 1,
+        "town": "南竿乡",
+        "nameRaw": "介壽村",
+        "raw": {
+          "1": 352,
+          "2": 298
+        },
+        "corrected": {
+          "1": 352,
+          "2": 298
+        },
+        "unitType": "village",
+        "explicitMembers": [
+          "介壽村"
+        ]
+      },
+      {
+        "row": 2,
+        "town": "南竿乡",
+        "nameRaw": "復興村",
+        "raw": {
+          "1": 30,
+          "2": 262
+        },
+        "corrected": {
+          "1": 30,
+          "2": 262
+        },
+        "unitType": "village",
+        "explicitMembers": [
+          "復興村"
+        ]
+      },
+      {
+        "row": 3,
+        "town": "南竿乡",
+        "nameRaw": "經澤村",
+        "raw": {
+          "1": 92,
+          "2": 110
+        },
+        "corrected": {
+          "1": 92,
+          "2": 110
+        },
+        "unitType": "village",
+        "explicitMembers": [
+          "經澤村"
+        ]
+      },
+      {
+        "row": 4,
+        "town": "南竿乡",
+        "nameRaw": "清水村",
+        "raw": {
+          "1": 44,
+          "2": 49
+        },
+        "corrected": {
+          "1": 44,
+          "2": 49
+        },
+        "unitType": "village",
+        "explicitMembers": [
+          "清水村"
+        ]
+      },
+      {
+        "row": 5,
+        "town": "南竿乡",
+        "nameRaw": "仁愛、津沙村",
+        "raw": {
+          "1": 70,
+          "2": 136
+        },
+        "corrected": {
+          "1": 70,
+          "2": 136
+        },
+        "unitType": "combined",
+        "explicitMembers": [
+          "仁愛村",
+          "津沙村"
+        ]
+      },
+      {
+        "row": 6,
+        "town": "南竿乡",
+        "nameRaw": "馬祖、珠螺及四維村",
+        "raw": {
+          "1": 104,
+          "2": 146
+        },
+        "corrected": {
+          "1": 104,
+          "2": 146
+        },
+        "unitType": "combined",
+        "explicitMembers": [
+          "馬祖村",
+          "珠螺村",
+          "四維村"
+        ]
+      },
+      {
+        "row": 7,
+        "town": "北竿乡",
+        "nameRaw": "塘岐、后沃村",
+        "raw": {
+          "1": 171,
+          "2": 138
+        },
+        "corrected": {
+          "1": 138,
+          "2": 171
+        },
+        "unitType": "combined",
+        "explicitMembers": [
+          "塘岐村",
+          "后沃村"
+        ]
+      },
+      {
+        "row": 8,
+        "town": "北竿乡",
+        "nameRaw": "橋仔村",
+        "raw": {
+          "1": 12,
+          "2": 37
+        },
+        "corrected": {
+          "1": 12,
+          "2": 37
+        },
+        "unitType": "village",
+        "explicitMembers": [
+          "橋仔村"
+        ]
+      },
+      {
+        "row": 9,
+        "town": "北竿乡",
+        "nameRaw": "芹壁村",
+        "raw": {
+          "1": 30,
+          "2": 31
+        },
+        "corrected": {
+          "1": 30,
+          "2": 31
+        },
+        "unitType": "village",
+        "explicitMembers": [
+          "芹壁村"
+        ]
+      },
+      {
+        "row": 10,
+        "town": "北竿乡",
+        "nameRaw": "坂里、白沙村",
+        "raw": {
+          "1": 69,
+          "2": 39
+        },
+        "corrected": {
+          "1": 69,
+          "2": 39
+        },
+        "unitType": "combined",
+        "explicitMembers": [
+          "坂里村",
+          "白沙村"
+        ]
+      },
+      {
+        "row": 11,
+        "town": "莒光乡",
+        "nameRaw": "西莒",
+        "raw": {
+          "1": 69,
+          "2": 73
+        },
+        "corrected": {
+          "1": 69,
+          "2": 73
+        },
+        "unitType": "unresolved",
+        "explicitMembers": null
+      },
+      {
+        "row": 12,
+        "town": "莒光乡",
+        "nameRaw": "東莒",
+        "raw": {
+          "1": 37,
+          "2": 76
+        },
+        "corrected": {
+          "1": 37,
+          "2": 76
+        },
+        "unitType": "unresolved",
+        "explicitMembers": null
+      },
+      {
+        "row": 13,
+        "town": "东引乡",
+        "nameRaw": "東引",
+        "raw": {
+          "1": 112,
+          "2": 220
+        },
+        "corrected": {
+          "1": 112,
+          "2": 220
+        },
+        "unitType": "unresolved",
+        "explicitMembers": null
+      }
+    ],
+    "parent": {
+      "file": "assets/history-legislative-1992-local.json",
+      "blobSha": "8213099b14b8381f8547a75319a14a5ad727775d",
+      "existingRegionalCountyOfficial": {
+        "registered": 3739,
+        "cast": 2851,
+        "valid": 2807,
+        "invalid": 44,
+        "candidateVotes": [
+          1159,
+          1648
+        ],
+        "url": "https://web.cec.gov.tw/api/file/e281396e-7e1c-401d-b841-282a2c780a68.pdf"
+      },
+      "towns": [
+        [
+          "南竿乡",
+          [
+            692,
+            1001
+          ],
+          [
+            null,
+            1719,
+            1693,
+            26
+          ]
+        ],
+        [
+          "北竿乡",
+          [
+            249,
+            278
+          ],
+          [
+            null,
+            534,
+            527,
+            7
+          ]
+        ],
+        [
+          "莒光乡",
+          [
+            106,
+            149
+          ],
+          [
+            null,
+            256,
+            255,
+            1
+          ]
+        ],
+        [
+          "东引乡",
+          [
+            112,
+            220
+          ],
+          [
+            null,
+            342,
+            332,
+            10
+          ]
+        ]
+      ]
+    },
+    "priorEvidenceReuse": "Existing upper-level reconstruction contains raw 13 group rows, but fixed manifest had no 09007 entry in 1992-legislative-regional; new formal village shard first integrates these as original-grain return units. No new upper-level votes, no new original documents claimed beyond independent review.",
+    "countyMixedBallots": {
+      "registeredAll": 3742,
+      "castAll": 2853,
+      "invalid": 44,
+      "unused": 889,
+      "mountain": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "regional": [
+        3739,
+        2851,
+        2807,
+        44
+      ],
+      "decision": "Original township elector counts include regional and mountain; missing third mountain voter's town cannot be assigned. No ballot-specific village electors, cast, invalid from rounded percentages."
+    }
+  },
+  "delta": {
+    "originalUnits": 13,
+    "explicitSingleVillage": 6,
+    "explicitCombinedGroups": 4,
+    "wholeAreaUnresolved": 3,
+    "formalVillageVoteCells": 26,
+    "derivedValidVotes": 13,
+    "ballotSpecificStatisticsMissing": 39,
+    "referenceMaps": 0
+  },
+  "constraints": [
+    "No estimated/split votes",
+    "No 1991/1993 village names inferred for 1992 whole-area rows",
+    "Do not equate original unit count with village count",
+    "No per-ballot denominator from mixed turnout",
+    "No publication or online verification yet"
+  ]
+}

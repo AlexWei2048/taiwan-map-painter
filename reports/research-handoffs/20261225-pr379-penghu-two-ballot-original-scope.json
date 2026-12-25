@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-25",
+  "number": 379,
+  "head": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
+  "branch": "research/2020-penghu-two-ballot-returns-20261207",
+  "verifiedAtMain": "739d0ccc9c64bd5c237ac6277d2087c33aabb996",
+  "candidateBase": "1edc874a383966ca6988b67711cabd16af6e0f81",
+  "scope": "Original two-ballot county election-night reference PDFs and 238 station rows, for existing county/town vote evidence; not legal station/village mapping nor all-source independent verification.",
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/20261207-2020-penghu-two-ballot-local-returns.md",
+      "blob": "7e4fbc99ad6e1cf292f22de17d3c70d97ac59f68",
+      "archive": "exact current published main/candidate"
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/INTAKE.md",
+      "blob": "d7a7675ca964cfac236631d3f2b83d0110d05e6d",
+      "archive": "exact current published main/candidate"
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/evidence.json",
+      "blob": "fb2a0ce77d9c4cc1091aa2a400bb8c0369da25cc",
+      "archive": "exact current published main/candidate"
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/intake-reconciliation.json",
+      "blob": "5296736cd227f82ed37305f4ff883d7e1856650c",
+      "archive": "exact current published main/candidate"
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/president.pdf",
+      "blob": "1cc3f7c886126019536620a61c6fd77c228b4a34",
+      "archive": "exact current published main/candidate"
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/regional.pdf",
+      "blob": "9459203043e0216eef8fdd81d6da5e471e6337aa",
+      "archive": "exact current published main/candidate"
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/reconcile-intake.py",
+      "blob": "b6167bd786617ffa4cb5396aa1ef73c15db99f50",
+      "archive": "exact current published main/candidate"
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/regional-station-candidate.json",
+      "blob": "72bbac3f75561255ede9816f926d00d2fc2679fd",
+      "archive": "exact current published main/candidate"
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/remaining.json",
+      "blob": "bc1d5cee8a0fe04a61a7995c5daa98ced23fbd6f",
+      "archive": "exact current published main/candidate"
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/research-package.json",
+      "blob": "bcfd07f45647d4531169701430ba66a50fcda28f",
+      "archive": "exact current published main/candidate"
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/verify.py",
+      "blob": "dde42e79e0674d08fcbae394c8381cc1dfd80281",
+      "archive": "exact current published main/candidate"
+    }
+  ],
+  "originalBinaryReplay": {
+    "president": {
+      "sha256": "77ca4fbad83b28b9cecdd2f5a276c51fa567dc1d1da67a93a83b19a560d673b6",
+      "bytes": 592408,
+      "method": "GitHub exact archived PDF base64 streamed to stdin; Python SHA256, pdftotext -layout, parsed all 7 pages, verified every original number, label, page, source table, and all county/town sum checks"
+    },
+    "regional": {
+      "sha256": "098d316172eb5d037ec86355cf94bb3ef76341fa283c61b3875043c935bcce2d",
+      "bytes": 578338,
+      "method": "GitHub exact archived PDF base64 streamed to stdin; Python SHA256, pdftotext -layout, parsed all 7 pages, verified every original number, label, page, source table, and all county/town sum checks"
+    }
+  },
+  "stationReplay": {
+    "president": {
+      "rows": 119,
+      "srcDiff": [],
+      "pubDiff": [],
+      "candidateCells": 357,
+      "statisticsFields": 476,
+      "countyEqual": true,
+      "townEqual": true,
+      "sha256": "77ca4fbad83b28b9cecdd2f5a276c51fa567dc1d1da67a93a83b19a560d673b6",
+      "bytes": 592408,
+      "control29": [
+        2,
+        "東文里",
+        [
+          41,
+          283,
+          358,
+          682,
+          6,
+          688,
+          0,
+          688,
+          358,
+          1046
+        ]
+      ],
+      "rawTownCounts": 6,
+      "publicDistinct": 119
+    },
+    "regional": {
+      "rows": 119,
+      "srcDiff": [],
+      "pubDiff": [],
+      "candidateCells": 357,
+      "statisticsFields": 476,
+      "countyEqual": true,
+      "townEqual": true,
+      "sha256": "098d316172eb5d037ec86355cf94bb3ef76341fa283c61b3875043c935bcce2d",
+      "bytes": 578338,
+      "control29": [
+        2,
+        "東文里",
+        [
+          7,
+          308,
+          357,
+          672,
+          13,
+          685,
+          1,
+          686,
+          353,
+          1039
+        ]
+      ],
+      "rawTownCounts": 6,
+      "publicDistinct": 119
+    }
+  },
+  "villageRollupReplay": {
+    "president": {
+      "units": 96,
+      "matched": 96,
+      "mismatches": [],
+      "unmatched": [],
+      "sourceUnmatched": {},
+      "boundaryStatus": {
+        "missing": 96
+      },
+      "geometryPolicy": null,
+      "mapRenderable": null,
+      "note": "Compared existing distinct official township+village names to actual 119 station totals; no map or vote change."
+    },
+    "regional": {
+      "units": 96,
+      "matched": 96,
+      "mismatches": [],
+      "unmatched": [],
+      "sourceUnmatched": {},
+      "boundaryStatus": {
+        "missing": 96
+      },
+      "geometryPolicy": "results_table_only_until_election_date_review",
+      "mapRenderable": false,
+      "note": "Compared existing distinct official township+village names to actual 119 station totals; no map or vote change."
+    }
+  },
+  "retainedIndependentSourceLimitations": {
+    "note": "County commission and central file are same official source family. No independent same-grain NCCU/TaiwanVotes station result or legal boundary claim.",
+    "previousFourKeys": [
+      "9698aaae5864c78c488ff8bd",
+      "c91b0976bcd7afd57efc1bb3",
+      "99eb4970517f914831ebb490",
+      "34136763f3d5c24863505df2"
+    ],
+    "currentlyPresent": [
+      {
+        "taskId": "34136763f3d5c24863505df2",
+        "field": "source_verification",
+        "office": "legislative",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "99eb4970517f914831ebb490",
+        "field": "geography_verification",
+        "office": "legislative",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "d8659ee14494ea85e4ba14ba",
+        "field": "boundary_verification",
+        "office": "legislative",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "1a90e55b5edc0bf9168a0056",
+        "field": "boundary_verification",
+        "office": "president",
+        "verificationState": "pending"
+      }
+    ],
+    "notCurrentlyPresent": [
+      "9698aaae5864c78c488ff8bd",
+      "c91b0976bcd7afd57efc1bb3"
+    ],
+    "noteCurrentPresident": "Two old President task IDs are not present anywhere in current task library. Existing coverage record has county candidate combination votes crosschecked with NCCU, note explicitly preserves township independent/identity/boundary limitations. Do not infer broader source/geography complete or alter/reintroduce tasks."
+  },
+  "queueSnapshot": [
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "0ad1165d584231bb700a0430ec2459b0a2080eb1",
+      "unchangedByThisCandidate": true
+    },
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58",
+      "unchangedByThisCandidate": true
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "blob": "9d56f4a4fb054b673c38841a44e8705712b9b247",
+      "unchangedByThisCandidate": true
+    },
+    {
+      "path": "reports/village-by-election-queue.json",
+      "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "unchangedByThisCandidate": true
+    }
+  ],
+  "retainedBoundary": "192 existing village units remain boundaryStatus=missing, no mapping or geometry is created/changed.",
+  "noticeReview": {
+    "path": "sources/history-expansion/research/2020-penghu-local-election-night/official-notice-neighborhood-review.json",
+    "summary": {
+      "noticeRows": 119,
+      "matchedReturnLabels": 119,
+      "unresolvedReturnLabels": 0,
+      "priorRangeCorrections": 6,
+      "expandedNeighborNumbers": 1402,
+      "expandedUniqueNoticeVillageNeighborKeys": 1402
+    },
+    "remaining": [
+      "0049的里名与1–15邻来自同届公告，票表两票种里名一致；保留此前低清图误读以便追溯。",
+      "只记2019-11-12盖印公告的原列内容，未确认后续改行公告或生产村里代码，不改变现行映射、历史边界或票数。"
+    ],
+    "note": "119 original notice rows 119 label matches, 6 previous range corrections and 1402 neighbor keys; no later amendment or legal village code / boundary conclusion. Neighbor ranges not needed for original vote evidence and not newly certified here."
+  },
+  "previousReceipt": "20261221-379-penghu-pinned-original-public-replay",
+  "previousReceiptScope": "Prior #379 proof explicitly withheld whole task closure while archival and independent source/geometry issues pending. Current receipt only completes original PDF/238 station evidence delivery; archived full packet and public original values now independently verified. Retain all truly outstanding source geography tasks.",
+  "onlineVerification": {
+    "status": "verified",
+    "verifiedBy": "Main release executor independently fetched actual Pages",
+    "date": "2026-12-25 13:55 Asia/Shanghai",
+    "paths": [
+      {
+        "path": "assets/village-precincts/2020-president-regional.json",
+        "blob": "4464bc0b056477d98c91a91fcc64f50cc2fe034c",
+        "httpStatus": 200,
+        "exactMain": true
+      },
+      {
+        "path": "assets/historical-election-returns/2020-penghu-legislative-regional.json",
+        "blob": "bb30e124fb8938e43434f3d59a97d8c56bcfbd99",
+        "httpStatus": 200,
+        "exactMain": true
+      },
+      {
+        "path": "assets/village-elections/2020-legislative-regional/10016.json",
+        "blob": "ce8b01550230719427ddd42564ee0aef6af38dc9",
+        "httpStatus": 200,
+        "exactMain": true
+      },
+      {
+        "path": "assets/village-elections/2020-president-regional/10016.json",
+        "blob": "35b70bde9007aa4b0828803be806f7dcb23b8671",
+        "httpStatus": 200,
+        "exactMain": true
+      }
+    ]
+  },
+  "netNew": 0,
+  "taskDelta": 0
+}

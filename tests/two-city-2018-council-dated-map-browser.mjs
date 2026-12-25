@@ -2,7 +2,7 @@ import {test,before,after} from 'node:test';
 import assert from 'node:assert/strict';import {chromium} from 'playwright';
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8879/';
 let b;before(async()=>b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}));after(()=>b?.close());
-for(const [city,code,ballot,total,match,ticks] of [['台北市','63000','regional',456,454,9457],['台北市','63000','plains',456,454,456],['台北市','63000','mountain',456,454,912],['新北市','65000','plains',1032,1027,5160],['新北市','65000','mountain',1032,1027,3096]])test(city+' 2018 议员村里表及历史参考 '+ballot,{timeout:60000},async t=>{
+for(const [city,code,ballot,total,match,ticks] of [['台北市','63000','regional',456,454,9457],['台北市','63000','plains',456,454,456],['台北市','63000','mountain',456,454,912],['新北市','65000','plains',1032,1030,5160],['新北市','65000','mountain',1032,1030,3096]])test(city+' 2018 议员村里表及历史参考 '+ballot,{timeout:60000},async t=>{
  const p=await b.newPage({viewport:{width:1200,height:840}});t.after(()=>p.close());
  const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/council/2018/'+encodeURIComponent(city)+'?level=village&villageBallot='+ballot);

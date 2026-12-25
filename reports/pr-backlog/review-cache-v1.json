@@ -5609,23 +5609,18 @@
       "number": 379,
       "head": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
       "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewId": "20261221-379-penghu-pinned-original-public-replay",
-      "reviewedAtMain": "c68c02d4c97705b4c587a99677cd89ac9bd4ac9c",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr379-penghu-two-original-ballot-scope",
+      "reviewedAtMain": "739d0ccc9c64bd5c237ac6277d2087c33aabb996",
       "scope": "data",
       "disposition": "verified",
-      "closureApproved": false,
-      "freezeApproved": false,
+      "closureApproved": true,
+      "freezeApproved": true,
       "taskKeys": [
-        "9698aaae5864c78c488ff8bd",
-        "c91b0976bcd7afd57efc1bb3",
-        "99eb4970517f914831ebb490",
-        "34136763f3d5c24863505df2"
+        "2020-01-11:澎湖县:president#county-original-station-evidence",
+        "2020-01-11:澎湖县:legislative-regional#county-original-station-evidence"
       ],
-      "remaining": [
-        "四个源验证及地理任务仍待核；地方选委会与官方中央表为同一官方来源体系，不能记作政大、TaiwanVotes互证。",
-        "未核定本批投开票所选举当届的全部辖邻和村里法定边界；不另发布逐所数据，不改任何村里票、地图或别的票种。"
-      ],
+      "remaining": [],
       "dependencies": [
         {
           "kind": "rule",
@@ -5655,7 +5650,7 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
         },
         {
           "kind": "rule",
@@ -5663,14 +5658,24 @@
           "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
         },
         {
-          "kind": "production",
-          "path": "assets/village-precincts/2020-president-regional.json",
-          "blob": "4464bc0b056477d98c91a91fcc64f50cc2fe034c"
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-2020-penghu-two-ballot-local-returns.md",
+          "blob": "7e4fbc99ad6e1cf292f22de17d3c70d97ac59f68"
         },
         {
-          "kind": "production",
-          "path": "assets/historical-election-returns/2020-penghu-legislative-regional.json",
-          "blob": "bb30e124fb8938e43434f3d59a97d8c56bcfbd99"
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/INTAKE.md",
+          "blob": "d7a7675ca964cfac236631d3f2b83d0110d05e6d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/evidence.json",
+          "blob": "fb2a0ce77d9c4cc1091aa2a400bb8c0369da25cc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/intake-reconciliation.json",
+          "blob": "5296736cd227f82ed37305f4ff883d7e1856650c"
         },
         {
           "kind": "evidence",
@@ -5684,8 +5689,18 @@
         },
         {
           "kind": "evidence",
-          "path": "sources/history-expansion/research/2020-penghu-local-election-night/verify-published.py",
-          "blob": "89adc9123e895f3b8611443db1270aaba2769e34"
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/reconcile-intake.py",
+          "blob": "b6167bd786617ffa4cb5396aa1ef73c15db99f50"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/regional-station-candidate.json",
+          "blob": "72bbac3f75561255ede9816f926d00d2fc2679fd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/remaining.json",
+          "blob": "bc1d5cee8a0fe04a61a7995c5daa98ced23fbd6f"
         },
         {
           "kind": "evidence",
@@ -5693,19 +5708,147 @@
           "blob": "bcfd07f45647d4531169701430ba66a50fcda28f"
         },
         {
-          "kind": "runtime",
-          "path": "history-legislative.js",
-          "blob": "c10d042f480f738be74a78211390c04540a4ab55"
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/verify.py",
+          "blob": "dde42e79e0674d08fcbae394c8381cc1dfd80281"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr379-penghu-two-ballot-original-scope.json",
+          "blob": "2450687ece2a46663447f04775579dd3bb902956"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-penghu-2020-pr379-published-replay.json",
+          "blob": "7a52baa428294a31b34703d0d3f7a1c46e71c665"
         },
         {
           "kind": "audit",
           "path": "reports/pr-backlog/20261221-379-formal-scope-replay.json",
           "blob": "4e4955627a894d15bd7f0f536cea1066c8cc8490"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/official-notice-neighborhood-review.json",
+          "blob": "c2d34ec3e4690f0f4171f40e3b1f7886c610f05e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/verify-published.py",
+          "blob": "89adc9123e895f3b8611443db1270aaba2769e34"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2020-president-regional.json",
+          "blob": "4464bc0b056477d98c91a91fcc64f50cc2fe034c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/historical-election-returns/2020-penghu-legislative-regional.json",
+          "blob": "bb30e124fb8938e43434f3d59a97d8c56bcfbd99"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2020-legislative-regional/10016.json",
+          "blob": "ce8b01550230719427ddd42564ee0aef6af38dc9"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2020-president-regional/10016.json",
+          "blob": "35b70bde9007aa4b0828803be806f7dcb23b8671"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-presidential.js",
+          "blob": "55f151868d7f749ff07a83aedcc8897b3f54fd6c"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "975e9342df4c1c8e77626027e61b87ad5e0ec4c6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr379-village-core-2018-change-scope-equivalence.json",
+          "blob": "5de611f96ea2e4273c91ffb6bf3163f6a466361c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-geography.json",
+          "blob": "a942a7c81c7ba553f72f34f3ddf428709efa586c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2019-11-21/10016.json",
+          "blob": "aecf20d9402dfc6fcfcd705d55df5fcbc5cf5166"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr379-final-1992-and-geometry-runtime-equivalence.json",
+          "blob": "c3d5d5645c46417f8c7c39cafe1e8b1d41aba479"
         }
       ],
+      "release": {
+        "releasePR": 1366,
+        "releaseHead": "474c5f0bc362961b6ee56dc12c958bd5077a12e1",
+        "mergeSha": "739d0ccc9c64bd5c237ac6277d2087c33aabb996",
+        "regressionRun": 51730817291,
+        "visualRun": 51730817271,
+        "pagesRun": 51733142001,
+        "verifyLiveRun": 51733143415
+      },
       "exclusions": [
-        "不以同一官方源称三源独立。不重录714票格、952统计，不改变原统计层级、当届边界、地图或阶段进度。"
-      ]
+        "Do not close four original task scopes by this receipt. Preserve all active independent source/geography/boundary and village tasks; two original President task IDs absent in current queue already before this candidate, no reactivation or deletion.",
+        "Original county election commission PDFs share official family; no claim three-source station-grain verification. 29th regional station issued-but-not-cast=1 remains separate from actual cast=685.",
+        "192 existing official village rollup units match original groups but retain boundaryStatus missing and no map changes. No new station target, no added votes/statistics."
+      ],
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261225-pr379-penghu-two-ballot-original-scope.json",
+        "originalArchiveScopeOnly": true,
+        "exactOriginalArchiveFiles": 11,
+        "verifiedExistingStationRows": 238,
+        "verifiedExistingCandidateCells": 714,
+        "verifiedExistingStatistics": 952,
+        "verifiedExistingVillageGroups": 192,
+        "verifiedPublic": "4/4 Pages HTTP200 exact fixed main independently fetched by main executor",
+        "previousPartialReceipt": "20261221-379-penghu-pinned-original-public-replay",
+        "retainedTaskKeys": [
+          "34136763f3d5c24863505df2",
+          "99eb4970517f914831ebb490",
+          "d8659ee14494ea85e4ba14ba",
+          "1a90e55b5edc0bf9168a0056"
+        ],
+        "retainedPriorTaskAssociations": [
+          "9698aaae5864c78c488ff8bd",
+          "c91b0976bcd7afd57efc1bb3",
+          "99eb4970517f914831ebb490",
+          "34136763f3d5c24863505df2"
+        ],
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceBinaryReplay": "Both archived PDF bytes decoded and pdftotext replayed independent full 7 pages each, original SHA exact. 238 original station rows and county/six-town totals match current production.",
+        "runtimeRecheck": "Independently matched exact current public row format and 192 existing village rollups without changing map/geometry.",
+        "compatibilityProof": "reports/research-handoffs/20261225-pr379-village-core-2018-change-scope-equivalence.json",
+        "runtimeCompatibility": {
+          "oldBlob": "05ef0444a36a847dc49d6da3bcfbccd4e2f64425",
+          "newBlob": "d2a913fe9f5d0cd0e3199309be240b1568c539d1",
+          "scope": "2020 Penghu two ballots",
+          "result": "all 192 row and 192 historical references, 7680 metric executions exact old/new output; no tasks or maps changed"
+        },
+        "finalCompatibilityProof": "reports/research-handoffs/20261225-pr379-final-1992-and-geometry-runtime-equivalence.json",
+        "finalRuntimeCompatibility": {
+          "oldBlob": "d2a913fe9f5d0cd0e3199309be240b1568c539d1",
+          "newBlob": "975e9342df4c1c8e77626027e61b87ad5e0ec4c6",
+          "oldRegistry": "a54f8f2316e479dacfab092aab5783260392011f",
+          "newRegistry": "a942a7c81c7ba553f72f34f3ddf428709efa586c",
+          "result": "192 rows, 192 mapped historic references, 7680 mapMetric evaluations deep exact; validation zero, no output changes."
+        }
+      }
     },
     {
       "number": 383,
@@ -22641,6 +22784,253 @@
         ],
         "runtimeRecheck": "B.validate 0, 3-person partial roster complete=false, ticket/turnout still pending",
         "onlineVerification": "5/5 exact fixed main HTTP200 independently verified by main release executor 13:34 Beijing"
+      }
+    },
+    {
+      "number": 338,
+      "head": "cfd32ff9b6c7af3dedf82f1a6f0d8969106229bc",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr338-two-original-precinct-scope-delivery",
+      "reviewedAtMain": "739d0ccc9c64bd5c237ac6277d2087c33aabb996",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "by:legislative:2006-03-11:嘉义市:all#original-precinct-evidence-189",
+        "by:township:2006-11-04:花莲县:壽豐鄉#original-precinct-review-20-plus-1-isolated"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-2006-chiayi-shoufeng-precincts.md",
+          "blob": "2732ea46af9aacad1215e1a79f8042ff282abceb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-original.pdf",
+          "blob": "7889349e6b1a1864ba4441cd4185facd82d2821e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-precinct-attach-proposal.json",
+          "blob": "a692994602e53e16b41fec7d81ec4094195ce789"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-precinct-loader-receipt.md",
+          "blob": "59e7e62774861161911b90fcaa130d2eb7bb7826"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-precincts.csv",
+          "blob": "d9f14f076aa7dc34b8e5a948b8906c0e58bd3398"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-village-rollup.csv",
+          "blob": "623365c365c8af48e7070d0fda3d6e13c2302408"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/evidence.json",
+          "blob": "d69d6e3864a8124ec0aecbf0927cf6796d57b2c9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/extract.py",
+          "blob": "26e65b1f5bab41c95615b227a56d542e9536b7c8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/precinct-intake-remaining.md",
+          "blob": "1e8b7bf32d3ab41cf361dbcfefd26ea48175dbbf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/precinct-intake.json",
+          "blob": "def06f32576690590fc6d045d83bda4901ab76d4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/precinct-reconciliation.json",
+          "blob": "319bd977f312cb831674e1db61e4a8bc2b4227c5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/preview-chiayi-precinct-return.py",
+          "blob": "eb0ad03222a873a6ca99abf7e82befcfdd580798"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/replay-precinct-intake.py",
+          "blob": "947be38d5693e8baddf2b0bbcffbd740d560dd9a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/replay-shoufeng-page138.py",
+          "blob": "3104f3e09c383599cc19622fbf278b59df8009f3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/pr338-fixed-head-research-package.json",
+          "blob": "37db475d265ce2530d3195cc74b6ee55f87c2ebb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-original-page138.pdf",
+          "blob": "be1c4cd4ebb3293fa24c002469826082db7f2d46"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-page138-candidate.json",
+          "blob": "68f31f948a504daebfbde500203875cc52c40950"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-precincts.csv",
+          "blob": "fb6167348d2dde83ac49ad90140dbf93e54cef0a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-review-only.json",
+          "blob": "3925ab828cdbcd7b6f717d74f233aa3172ad579c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-transcription.csv",
+          "blob": "31dd76d29a0b22f69e4a8e382410d6eae148147d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr338-chiayi-shoufeng-precinct-scope.json",
+          "blob": "09f7560bb9d0299d3fd36ae2aa9cb79746d7f71b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261215-main-pr338-chiayi-precinct-candidate.json",
+          "blob": "d7f77b476f70ceec67d461bf57f73fb46d50c46f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-shoufeng-338-acceptance.json",
+          "blob": "92a6578ed3a32842e356ecc594b2eb6a1f503509"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261215-main-pr634-pr338-release-review.json",
+          "blob": "2981af788af72274f0fdc6ffe025211de5102f18"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261220-2006-chiayi-108-village-workbook-candidate.json",
+          "blob": "4706e3d367a7a56c6556d97a07c63713d1864655"
+        },
+        {
+          "kind": "production",
+          "path": "assets/historical-by-election-returns/2006-chiayi-city-legislative.json",
+          "blob": "50f68c70c8c188153a688dda571f6f1ba1c4454d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/historical-by-election-returns/2006-shoufeng-township.json",
+          "blob": "6d5e05112a837955f118809d2fc80cd37d26b48b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/historical-by-election-returns/2006-chiayi-city-village-results.json",
+          "blob": "85cea2d8eacd8d63ea7f18ecb0818f148c9cd9b3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "36f3b51efef0a6547f5a69438defbc2411664896"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "87294972b7582c748eae11c547f16ad0db77f4e2"
+        }
+      ],
+      "release": {
+        "releasePR": 1366,
+        "releaseHead": "474c5f0bc362961b6ee56dc12c958bd5077a12e1",
+        "mergeSha": "739d0ccc9c64bd5c237ac6277d2087c33aabb996",
+        "regressionRun": 51730817291,
+        "visualRun": 51730817271,
+        "pagesRun": 51733142001,
+        "verifyLiveRun": 51733143415
+      },
+      "exclusions": [
+        "Shoufeng station 21 printed cast 56 / arithmetic control 54 remains unresolved; no corrected cast, no distribution into village, no formal recommendation.",
+        "Both polling station assets are download only and not a standalone completion target; original comparison scope is complete, no new station-level target or field counted.",
+        "Chiayi 108 official workbook village rows/189 source station references existed before this receipt, not new. Real actual_scope/boundary/mapping remain pending.",
+        "No claim NCCU/TaiwanVotes independent station-grain data; original raw evidence only. 3 real tasks retained."
+      ],
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261225-pr338-chiayi-shoufeng-precinct-scope.json",
+        "originalArchiveScopeOnly": true,
+        "exactOriginalArchiveFiles": 20,
+        "verifiedExistingPrecinctRows": 209,
+        "isolatedStationRows": 1,
+        "verifiedExistingVillageRollups": 108,
+        "verifiedPublic": "4/4 HTTP200 current fixed main exact Git hashes independently fetched by main executor",
+        "retainedTaskKeys": [
+          "by:township:2006-11-04:花莲县:壽豐鄉#party",
+          "village:by:township:2006-11-04:花莲县:壽豐鄉",
+          "village:by:legislative:2006-03-11:嘉义市:all"
+        ],
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceBinaryReplay": "Two archived original PDFs independently decoded and SHA256 recomputed exact original fingerprints",
+        "runtimeRecheck": "B.validate zero; 189 Chiayi rows exact all fields and all 108 village aggregation; 20 Shoufeng rows and 1 isolated conflict deep exact."
       }
     }
   ],
