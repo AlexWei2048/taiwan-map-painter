@@ -830,10 +830,11 @@ test('Tainan plains formal village table keeps combined results separate from da
 test('Kaohsiung 2026 mountain reference maps paint only checked single villages',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'高雄市','mountain'));
  await p.locator('#villageKhMountain803Scope').waitFor({state:'attached'});
- assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/626.*188.*40组合报整组.*不拆票/);
+ assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/787.*27.*40组合报整组.*不拆票/);
  const counts=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,[...new Set(d.units.map(x=>x.districtCode))].sort(),d.features.size]});
- assert.deepEqual(counts,['mountain',626,['13','14','15'],626]);
+ assert.deepEqual(counts,['mountain',787,['13','14','15'],787]);
  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),r=d.units.filter(u=>u.sourceId==='829-direct-20261224');return [r.length,r.filter(u=>d.matches.has(u.id)).length,r.filter(u=>u.statistics.registered_voters===0).length]}),[106,106,61]);
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),r=d.units.filter(u=>u.sourceId==='20261225-kaohsiung-mountain-161-exact');return [r.length,r.filter(u=>d.matches.has(u.id)).length,r.reduce((n,u)=>n+u.statistics.valid_votes,0),d.combined.size]}),[161,161,2016,40]);
  const picked=await p.evaluate(()=>{const d=HistoryVillages.getData();return d.units.find(u=>u.townOfficial==='桃源區'&&u.unitType==='village'&&d.features.has(u.id));});
  assert.ok(picked);
  await p.selectOption('#villageTownFilter',picked.townCode);
@@ -852,14 +853,15 @@ test('Kaohsiung 2026 mountain reference maps paint only checked single villages'
  assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/不是选区总票表/);
 });
 
-test('Kaohsiung plains reference maps draw 635 checked single villages without pooling the 0635 ballots',{timeout:90000},async t=>{
+test('Kaohsiung plains reference maps draw 747 checked single villages without pooling the 0635 ballots',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'高雄市','plains'));
  await p.locator('#villageKhPlains803Scope').waitFor({state:'attached'});
- assert.match(await p.locator('#villageKhPlains803Scope').textContent(),/669.*145.*34组合报整组.*不拆票/);
+ assert.match(await p.locator('#villageKhPlains803Scope').textContent(),/781.*33.*34组合报整组.*不拆票/);
  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),r=d.units.filter(u=>u.sourceId==='829-direct-20261224');return [r.length,r.filter(u=>d.matches.has(u.id)).length,r.filter(u=>u.statistics.registered_voters===0).length]}),[151,151,78]);
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),r=d.units.filter(u=>u.sourceId==='20261225-kaohsiung-plains-112-exact');return [r.length,r.filter(u=>d.matches.has(u.id)).length,r.reduce((n,u)=>n+u.statistics.valid_votes,0),d.combined.size,r.filter(u=>u.townOfficial==='新興區'&&['南港里','興昌里'].includes(u.nameOfficial)).length]}),[112,112,906,34,2]);
  const id='2026-11-28:council:64000:12:左營區:廍後里';
  const proof=await p.evaluate(i=>{const d=HistoryVillages.getData(),x=d.units.find(u=>u.id===i);return [d.d.ballot,d.units.length,d.features.size,x.votes,x.statistics]},id);
- assert.deepEqual(proof,['plains',669,669,[['council:64000:12:001',0],['council:64000:12:002',0],['council:64000:12:003',3]],{registered_voters:4,ballots_cast:3,valid_votes:3,invalid_votes:0}]);
+ assert.deepEqual(proof,['plains',781,781,[['council:64000:12:001',0],['council:64000:12:002',0],['council:64000:12:003',3]],{registered_voters:4,ballots_cast:3,valid_votes:3,invalid_votes:0}]);
  await p.selectOption('#villageTownFilter','source:2026-mayor:64000:左營區');
  const shape=p.locator('#villageMap path[data-unit="'+id+'"]');await shape.waitFor();
  await shape.focus();await p.keyboard.press('Enter');

@@ -1,0 +1,695 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 298,
+  "fixedHead": "7c0e7bf065a53f45bb71491a6eb77af69fc981de",
+  "baseline": "5e2b7cf354417d4815cc10b0529ff0781ad0e1a3",
+  "release": {
+    "releasePR": 1375,
+    "releaseHead": "ffa99e1690a10c990a1db7e99a8e923a83768862",
+    "mergeSha": "5e2b7cf354417d4815cc10b0529ff0781ad0e1a3",
+    "regressionRun": 51778587682,
+    "visualRun": 51778587756,
+    "pagesRun": 51781413301,
+    "verifyLiveRun": 51781414659
+  },
+  "originalArchiveProof": {
+    "path": "reports/research-handoffs/20261225-pr298-original-thesis-scope-archive-proof.json",
+    "blob": "fb2a1d4ff60d299f1bee3b7d9622c19b80d80ede"
+  },
+  "originalSourceReplay": {
+    "url": "https://www.hakka.gov.tw/File/Attach/42328/File_79012.pdf",
+    "author": "陳婕如",
+    "sourceTitle": "中壢事件對桃園客家族群政治發展之研究",
+    "http": 200,
+    "bytes": 3709957,
+    "sha256": "11e39ec392ddca20a9ebbdb1d8352fcc3173a08b815969949441bd7bbe788369",
+    "pdfPages": [
+      116,
+      147,
+      155
+    ],
+    "printedPages": [
+      98,
+      129,
+      137
+    ],
+    "sourceStatus": "secondary scholarly reproduction; cited 1989 election report original not retrieved",
+    "actualIndependentReplay": "Actual PDF text layer extracted twice using PyMuPDF; isolated 1989 pages from nearby 1986 tables. 48/48 absolute votes,8/8 row subtotals,96/96 printed ratio cells,8/8 printed affiliations and5 winner stars exact. Same PDF formats and #182 overlap not independent three-source agreement."
+  },
+  "originalScope": "Original six-town 8-candidate secondary thesis transcription 48 absolute vote cells, 8 subtotals, 96 conflicted printed ratio cells (12 towns), 8 roster affiliations and 5 winner stars. Original official election report cited by thesis not yet retrieved; no formal original-source verification or vote-rate promotion. #182 separately contains 1994 provincial-council evidence and other cross-year scope; keep open.",
+  "sourceLimit": "Only documented published scholarly transcription, already absorbed in an explicitly labelled public research staging and partial coverage section. Not formal certified election report, not legal village or turnout evidence. Original PR #298 asks six-town 48 absolute cells for review, with roster/ratio evidence and official source explicitly pending; original #182 latest comment independently recommends narrow #298 after archive and keeps its own distinct 1994 research open.",
+  "actualPublic": [
+    {
+      "path": "history-coverage.js",
+      "http": 200,
+      "bytes": 836352,
+      "sha256": "5cb3eba6cf289c679db9b4338365378721b74c53bf0bb618ccfc4eb9e37f1e50",
+      "blob": "595723ada9b41a8dff524ec98ca744aaa78cec3c",
+      "exact": true
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "http": 200,
+      "bytes": 5252281,
+      "sha256": "65e0051a95dd3d95162659ed8f7c804f116f73307ed10c84e30ab1e6142c4e12",
+      "blob": "cb2e8f6ef5ad12d5eb4bb038296da34a122d7505",
+      "exact": true,
+      "tasks": [
+        {
+          "taskId": "26845a15ecb3780280119e3d",
+          "year": 1994,
+          "office": "township",
+          "county": "桃园市／桃园县",
+          "field": "geography_verification",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "33a764fb950cfb20a7c52332",
+          "year": 1994,
+          "office": "township",
+          "county": "桃园市／桃园县",
+          "field": "source_verification",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "54e5105f0d8d705b0b968e78",
+          "year": 1994,
+          "office": "township",
+          "county": "桃园市／桃园县",
+          "field": "boundary_verification",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "bb6e2ba4d7484c2dd721e462",
+          "year": 1994,
+          "office": "township",
+          "county": "桃园市／桃园县",
+          "field": "independent_roster",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "2ba2433b10b5a8c52482705b",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "turnout",
+          "recordId": "新增地方非区域票四项统计（非全域票）",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "新增地方非区域票四项统计（非全域票）：0 / 待核"
+          ]
+        },
+        {
+          "taskId": "df2d003be06bc4fa1ad0ede6",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "town_returns",
+          "recordId": "新增分乡镇候选票格（部分档案）",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "新增分乡镇候选票格（部分档案）：48 / 待核"
+          ]
+        },
+        {
+          "taskId": "17d4ab40f7a7b4e62a36c0f8",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "boundary_verification",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "27e3d41c9d6216520300b004",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "elected",
+          "recordId": "原计票清册候选与当选标记核对",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "原计票清册候选与当选标记核对：0 / 8"
+          ]
+        },
+        {
+          "taskId": "3e4ee2919c8a64f8c1aed8b0",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "independent_roster",
+          "recordId": "已收录选区票表（应有目录待核）",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "已收录选区票表（应有目录待核）：1 / 待核"
+          ]
+        },
+        {
+          "taskId": "521f829f104ad898dfbfb384",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "elected",
+          "recordId": "正式当选标记独立核实",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "正式当选标记独立核实：5 / 8"
+          ]
+        },
+        {
+          "taskId": "7ef747676d4654b918945a62",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "independent_roster",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "8808bbf57496dff1d6b615b6",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "party",
+          "recordId": "正式推荐政党",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "正式推荐政党：0 / 8"
+          ]
+        },
+        {
+          "taskId": "897cc9026d28d31fd8229f74",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "source_verification",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "909bedc158ad8709b6e9f479",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "independent_roster",
+          "recordId": "已收录候选人（应有名录待核）",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "已收录候选人（应有名录待核）：8 / 待核"
+          ]
+        },
+        {
+          "taskId": "a1765291bb638ff1d185f9f9",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "geography_verification",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "aa4e8e7e55e2c6018b0c71ad",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "county_returns",
+          "recordId": "已收录县市级少数民族候选票格（部分档案）",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "已收录县市级少数民族候选票格（部分档案）：0 / 待核"
+          ]
+        },
+        {
+          "taskId": "19f154f1a62889b7335e3185",
+          "year": 1990,
+          "office": "township",
+          "county": "桃园市／桃园县",
+          "field": "source_verification",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "59abfe28a954dcdb3dbfec83",
+          "year": 1990,
+          "office": "township",
+          "county": "桃园市／桃园县",
+          "field": "geography_verification",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "774158b28eeb60aab23f44a4",
+          "year": 1990,
+          "office": "township",
+          "county": "桃园市／桃园县",
+          "field": "boundary_verification",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "9620c22175d32ff57ee04981",
+          "year": 1990,
+          "office": "township",
+          "county": "桃园市／桃园县",
+          "field": "independent_roster",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "45e168020a562ae1b940335f",
+          "year": 1994,
+          "office": "provincial-council",
+          "county": "桃园市／桃园县",
+          "field": "source_verification",
+          "recordId": "",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "依当届原件独立核实；已收录、暂存和已核实分别记录。",
+            "独立证据尚未通过；不等于原始票表缺失"
+          ]
+        },
+        {
+          "taskId": "dcad672a1ef8d09d9ac6b35e",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "incumbent_at_election",
+          "recordId": "当届现任身份",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "当届现任身份：0 / 8"
+          ]
+        },
+        {
+          "taskId": "ee9f08df36bba376e520813e",
+          "year": 1989,
+          "office": "legislative",
+          "county": "桃园市／桃园县",
+          "field": "gender",
+          "recordId": "候选人性别",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "候选人性别：5 / 8"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+      "http": 200,
+      "bytes": 152667,
+      "sha256": "92ca419dfbabeaa31ca5bf00929aede74a14577fcdf24e0344ba87194953f5db",
+      "blob": "88b950ca6fdaa99033a582f6eed3468399484f1c",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+      "http": 200,
+      "bytes": 36178,
+      "sha256": "db5be3c7cfb722d6efcb34fd11d393493a997508bd82920fb75ffd518f3a90bd",
+      "blob": "ed1a97655f69cc1827b890f63f10837a7cede509",
+      "exact": true
+    }
+  ],
+  "actualRuntime": {
+    "old1990FullEqual": true,
+    "old1990CityEqual": true,
+    "old298EntireScopedEqual": true,
+    "candidate1990FullEqual": true,
+    "candidate298DeepEqual": true,
+    "reads": 27,
+    "coverageBlob": "595723ada9b41a8dff524ec98ca744aaa78cec3c",
+    "stagingBlob": "88b950ca6fdaa99033a582f6eed3468399484f1c",
+    "county": "桃园市／桃园县",
+    "townRows": 48,
+    "metrics": [
+      {
+        "group": "coverage",
+        "label": "已收录选区票表（应有目录待核）",
+        "complete": 1,
+        "total": null
+      },
+      {
+        "group": "coverage",
+        "label": "已收录候选人（应有名录待核）",
+        "complete": 8,
+        "total": null
+      },
+      {
+        "group": "core",
+        "label": "选区内部候选人票数对账",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "statistics",
+        "label": "选区四项投票统计内部对账",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "identity",
+        "label": "候选人号次",
+        "complete": 8,
+        "total": 8
+      },
+      {
+        "group": "identity",
+        "label": "正式推荐政党",
+        "complete": 0,
+        "total": 8
+      },
+      {
+        "group": "identity",
+        "label": "候选人性别",
+        "complete": 5,
+        "total": 8
+      },
+      {
+        "group": "identity",
+        "label": "当届现任身份",
+        "complete": 0,
+        "total": 8
+      },
+      {
+        "group": "identity",
+        "label": "正式当选标记独立核实",
+        "complete": 5,
+        "total": 8
+      },
+      {
+        "group": "geography",
+        "label": "新增分乡镇候选票格（部分档案）",
+        "complete": 48,
+        "total": null
+      },
+      {
+        "group": "geography",
+        "label": "已收录县市级少数民族候选票格（部分档案）",
+        "complete": 0,
+        "total": null,
+        "auditField": "county_returns"
+      },
+      {
+        "group": "statistics",
+        "label": "新增地方非区域票四项统计（非全域票）",
+        "complete": 0,
+        "total": null
+      },
+      {
+        "group": "identity",
+        "label": "原计票清册候选与当选标记核对",
+        "complete": 0,
+        "total": 8
+      }
+    ],
+    "notes": [
+      "二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认；初次当选公告已核名单单列，未列者不推定。",
+      "职业团体不绘制地域地图；1989年金门、马祖为共同选区（原称福建省选举区），应选1席；候选人票数和席次只统计一次，不视为两场县级选举。两地各自的分地区得票仍待原表核查。"
+    ],
+    "overall": {
+      "townRows": 74,
+      "towns": 15,
+      "candidates": 302,
+      "rosterVerified": false
+    },
+    "formalRecheck": {
+      "voteExact": 48,
+      "pctWrong": 48,
+      "pctCorrect": 0,
+      "subtotals": 8,
+      "roster": 8,
+      "countyTotal": 513837,
+      "townSum": 274766,
+      "townCount": 6,
+      "countyStats": null,
+      "sourceLevel": "published thesis table; text rechecked; original election report not obtained; percentages excluded"
+    },
+    "scope": "Existing published partial-research staging 48 exact cells, not a formal primary-source validation."
+  },
+  "retainedTaskEvidence": [
+    {
+      "taskId": "2ba2433b10b5a8c52482705b",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "turnout",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ]
+    },
+    {
+      "taskId": "df2d003be06bc4fa1ad0ede6",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "town_returns",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：48 / 待核"
+      ]
+    },
+    {
+      "taskId": "17d4ab40f7a7b4e62a36c0f8",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "boundary_verification",
+      "recordId": "",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ]
+    },
+    {
+      "taskId": "27e3d41c9d6216520300b004",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "elected",
+      "recordId": "原计票清册候选与当选标记核对",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 8"
+      ]
+    },
+    {
+      "taskId": "3e4ee2919c8a64f8c1aed8b0",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "independent_roster",
+      "recordId": "已收录选区票表（应有目录待核）",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "已收录选区票表（应有目录待核）：1 / 待核"
+      ]
+    },
+    {
+      "taskId": "521f829f104ad898dfbfb384",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "elected",
+      "recordId": "正式当选标记独立核实",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "正式当选标记独立核实：5 / 8"
+      ]
+    },
+    {
+      "taskId": "7ef747676d4654b918945a62",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "independent_roster",
+      "recordId": "",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ]
+    },
+    {
+      "taskId": "8808bbf57496dff1d6b615b6",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "party",
+      "recordId": "正式推荐政党",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "正式推荐政党：0 / 8"
+      ]
+    },
+    {
+      "taskId": "897cc9026d28d31fd8229f74",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "source_verification",
+      "recordId": "",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ]
+    },
+    {
+      "taskId": "909bedc158ad8709b6e9f479",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "independent_roster",
+      "recordId": "已收录候选人（应有名录待核）",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "已收录候选人（应有名录待核）：8 / 待核"
+      ]
+    },
+    {
+      "taskId": "a1765291bb638ff1d185f9f9",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "geography_verification",
+      "recordId": "",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ]
+    },
+    {
+      "taskId": "aa4e8e7e55e2c6018b0c71ad",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "county_returns",
+      "recordId": "已收录县市级少数民族候选票格（部分档案）",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "已收录县市级少数民族候选票格（部分档案）：0 / 待核"
+      ]
+    },
+    {
+      "taskId": "dcad672a1ef8d09d9ac6b35e",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "incumbent_at_election",
+      "recordId": "当届现任身份",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "当届现任身份：0 / 8"
+      ]
+    },
+    {
+      "taskId": "ee9f08df36bba376e520813e",
+      "year": 1989,
+      "office": "legislative",
+      "county": "桃园市／桃园县",
+      "field": "gender",
+      "recordId": "候选人性别",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "notes": [
+        "候选人性别：5 / 8"
+      ]
+    }
+  ],
+  "retained182IndependentTask": {
+    "taskId": "45e168020a562ae1b940335f",
+    "year": 1994,
+    "office": "provincial-council",
+    "county": "桃园市／桃园县",
+    "field": "source_verification",
+    "recordId": "",
+    "auditStatus": "unverified",
+    "verificationState": "pending",
+    "notes": [
+      "依当届原件独立核实；已收录、暂存和已核实分别记录。",
+      "独立证据尚未通过；不等于原始票表缺失"
+    ]
+  },
+  "heldOriginalPercentages": 96,
+  "sourceUnresolved": "1989 桃园县选务总报告 official original still not retrieved; no partial county or full geography/turnout certification. Original 96 printed ratios all not import-ready; 48 calculable ratios only equal missing-Huang denominator. Keep roster affiliation separate from formal nomination.",
+  "netNew": 0,
+  "taskDelta": 0
+}
