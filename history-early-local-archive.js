@@ -19,8 +19,9 @@ function records(result,n=norm){
   if(year===1989&&e.city1989Evidence){
    const {kind,record:a}=e.city1989Evidence;
    if(kind==='taipei')for(const p of a.candidates_secondary_except_matched_fields){
+    const incumbentProof=e.city1989Evidence.verifiedTaipeiIncumbents?.find(x=>x.district===p.district_no&&x.number===p.candidate_no_reported&&x.name===p.name_as_reported);
     const verified=e.city1989Evidence.verifiedTaipeiInitialVotes?.find(x=>x.district===p.district_no&&x.number===p.candidate_no_reported&&x.name===p.name_as_reported&&x.votes===p.votes_as_reported);
-    add(c,'第'+p.district_no+'选区',{number:p.candidate_no_reported,name:p.name_as_reported,listed:p.party_as_reported,votes:p.votes_as_reported,elected:p.winner_name_matched_to_city_history===true?true:null,reportedElected:p.elected_flag_reported,gender:p.winner_sex_from_city_history,initialVotesProof:verified,note:verified?'市志当选名单与初次当选公告得票逐人原件核验；号次、党派待原件核验':'市志当选名单与二手候选人表对照；号次、票数和党派待原件核验'});
+    add(c,'第'+p.district_no+'选区',{number:p.candidate_no_reported,name:p.name_as_reported,listed:p.party_as_reported,votes:p.votes_as_reported,elected:p.winner_name_matched_to_city_history===true?true:null,reportedElected:p.elected_flag_reported,gender:p.winner_sex_from_city_history??incumbentProof?.gender,incumbent:incumbentProof?true:null,incumbentSource:incumbentProof?.source,initialVotesProof:verified,note:(verified?'市志当选名单与初次当选公告得票逐人原件核验；号次、党派待原件核验':'市志当选名单与二手候选人表对照；号次、票数和党派待原件核验')+(incumbentProof?'；原志当届实际任职及两侧同届会议目录逐人核实': '')});
    }else if(kind==='kaohsiung')for(const p of a.candidates){
     const proof=e.city1989Evidence.verifiedKaohsiungIncumbents?.find(x=>x.district===p.district_no&&x.number===p.candidate_no&&x.name===p.name_as_printed);
     add(c,'第'+p.district_no+'选区',{number:p.candidate_no,name:p.name_as_printed,listed:p.party_affiliation_as_printed,votes:p.votes_as_printed,elected:p.elected_in_results_table,gender:p.sex_as_printed,incumbent:proof?true:null,incumbentSource:proof?.source,note:'历史原印票表；当选名单独立核验'+(proof?'；当届议会任职名册与交接日期核实正现任':'')+(p.comparison_conflict_fields?.length?'；保留姓名或票数异文':'')});

@@ -900,7 +900,7 @@ test('Taipei 2026 Indigenous village maps keep both ballots and do not color com
 
 test('Taoyuan 2026 Indigenous village tables keep the original Ta-yuan joint result and both ballots isolated',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'桃园市','plains'));
- for(const [ballot,total,combined,shapes] of [['plains',527,0,527],['mountain',379,1,378]]){
+ for(const [ballot,total,combined,shapes] of [['plains',527,0,527],['mountain',516,1,515]]){
   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
   const scope=p.locator('#villageTaoyuan790Scope');await scope.waitFor({state:'attached'});
@@ -908,6 +908,7 @@ test('Taoyuan 2026 Indigenous village tables keep the original Ta-yuan joint res
   await p.locator('#villageResultsSection tbody tr').first().waitFor();
   const actual=await p.evaluate(()=>{const x=HistoryVillages.getData(),u=x.units.find(q=>q.unitType==='combined');return [x.units.length,x.matches.size,x.units.filter(y=>y.unitType==='combined').length,u?.statistics.valid_votes??null,u?.stationIds??null]});
   assert.deepEqual(actual,[total,shapes,combined,combined?10:null,combined?['0673']:null]);
+  if(ballot==='mountain'){const x=await p.evaluate(()=>{const d=HistoryVillages.getData(),u=d.units.filter(x=>x.sourceId==='20261225-taoyuan-mountain-137-exact');return [u.length,u.filter(x=>d.matches.has(x.id)).length,u.reduce((n,x)=>n+x.statistics.valid_votes,0),d.combined.size]});assert.deepEqual(x,[137,137,2875,1]);}
   if(ballot==='plains'){const x=await p.evaluate(()=>{const d=HistoryVillages.getData(),u=d.units.filter(x=>x.sourceId==='20261225-taoyuan-bade-plains-exact');return [u.length,u.filter(x=>d.matches.has(x.id)).length,u.reduce((n,x)=>n+x.statistics.valid_votes,0),d.units.some(x=>x.townOfficial==='八德區'&&x.nameOfficial==='大信里')]});assert.deepEqual(x,[47,47,1631,false]);const y=await p.evaluate(()=>{const d=HistoryVillages.getData(),u=d.units.filter(x=>x.sourceId==='20261225-taoyuan-pingzhen-plains-exact');return [u.length,u.filter(x=>d.matches.has(x.id)).length,u.reduce((n,x)=>n+x.statistics.valid_votes,0),d.units.some(x=>x.townOfficial==='平鎮區'&&x.nameOfficial==='東社里')]});assert.deepEqual(y,[43,43,1346,false]);}
  }
 });
