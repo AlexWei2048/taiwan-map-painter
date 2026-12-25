@@ -18,7 +18,7 @@ test('incumbent is verified only for the exact joint-district candidate, without
  const rows=await loadWith('normal'),base=await loadWith('missing'),candidate=joint(rows).find(r=>r.number===2),old=joint(base).find(r=>r.number===2);
  assert.equal(candidate.name,'黃武仁');assert.equal(candidate.votes,10736);assert.equal(old.incumbent,null);assert.equal(candidate.incumbent,true);
  assert.equal(candidate.elected,null);assert.equal(candidate.reportedElected,true);assert.equal(candidate.bulletinRecommendation,old.bulletinRecommendation);
- assert.equal(rows.filter(r=>r.incumbent===true).length,1);
+ assert.equal(joint(rows).filter(r=>r.incumbent===true).length,1);
  for(let i=0;i<rows.length;i++){const {incumbent,incumbentSource,sourceStatus,...rest}=rows[i];const {incumbent:bi,incumbentSource:bis,sourceStatus:bss,...before}=base[i];assert.deepEqual(rest,before);if(rows[i]!==candidate)assert.deepEqual(rows[i],base[i]);}
  const rejected=await loadWith('tampered');assert.deepEqual(rejected,base);
 });

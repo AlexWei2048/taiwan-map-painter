@@ -14,7 +14,7 @@ for(const [code,unitCount,voteCount,checks,mapCount] of [['10013',451,3486,423,4
  const sh=require('../'+g.files[0]);
  const mapped=C.shardReferenceMatches(s,sh);
  A.equal(mapped.size,mapCount);
- A.equal(C.shardCombinedReferences(s,sh).size,0);
+ const groups=C.shardCombinedReferences(s,sh);if(code==='10013'){const p=require('../reports/research-handoffs/20261225-legislative2020-pingtung-hsinchu-groups/proof.json');A.equal(groups.size,10);for(const row of p.cases['regional-10013']){A.ok(groups.get(row.id)?.wholeGroupOnly);A.deepEqual(s.units.find(u=>u.id===row.id).votes,row.votes);}}else A.equal(groups.size,0);
  for(const [k] of proof[code].holds) A.ok(!mapped.has(k));
  for(const [id,pair] of Object.entries(proof[code].scopedEvidenceAliases)){
   const row=s.units.find(u=>mapped.get(u.id)?.id===id);

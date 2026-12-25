@@ -25,6 +25,8 @@ test('conflicting later turnout is rejected without mutating either archive',()=
 test('a rejected cross-year copied table is retained as research rather than published turnout',()=>{
  const r=proof.withheld_records.find(x=>x.town==='達仁鄉');assert(r);
  assert.equal(proof.records.some(x=>x.town==='達仁鄉'),false);
- assert.equal(archive.partial_counties.some(c=>c.county==='臺東縣'&&c.profiles?.some(p=>p.town==='達仁鄉')),false);
+ const newEvidence=require('../sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json');
+ const official=newEvidence.originalRows.find(x=>x.town==='達仁鄉'),accepted=archive.partial_counties.filter(c=>c.county==='臺東縣').flatMap(c=>c.profiles||[]).filter(p=>p.town==='達仁鄉');
+ assert.equal(accepted.length,1);assert.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>accepted[0][k]),[2871,2291,2232,59]);assert.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>accepted[0][k]),['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>official[k]));
  assert.deepEqual(r.original_1994_cells.slice(6,9),r.original_1998_cells.slice(6,9));
 });

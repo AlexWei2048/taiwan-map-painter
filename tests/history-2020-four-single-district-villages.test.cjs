@@ -10,7 +10,7 @@ for(const [code,n,unitCount,candidateVotes,checks,matched,combined] of [['10014'
  A.deepEqual([s.units.length,s.units.reduce((n,r)=>n+r.votes.length,0),s.units.filter(u=>u.unitType==='combined').length],[unitCount,candidateVotes,combined]);
  A.deepEqual([g.status,g.date,g.exactElectionDayBoundary],['historical_reference','2019-11-21',false]);
  const shape=require('../'+g.files[0]),m=C.shardReferenceMatches(s,shape);
- A.equal(m.size,matched);A.equal(C.shardCombinedReferences(s,shape).size,0);
+ A.equal(m.size,matched);const groups=C.shardCombinedReferences(s,shape);if(code==='10018'){const p=require('../reports/research-handoffs/20261225-legislative2020-pingtung-hsinchu-groups/proof.json');A.equal(groups.size,2);for(const row of p.cases['regional-10018']){A.ok(groups.get(row.id)?.wholeGroupOnly);A.deepEqual(s.units.find(u=>u.id===row.id).votes,row.votes);}for(const held of p.held.filter(x=>x.ballot==='regional'&&x.co===code))A.ok(!groups.has(held.id));}else A.equal(groups.size,0);
  for(const u of s.units){
   if(u.unitType==='combined'||u.townCode==='10014090'||u.townCode==='10014140'||u.sourceCode==='100141500003'||u.sourceCode==='100180100036') A.ok(!m.has(u.id));
  }
