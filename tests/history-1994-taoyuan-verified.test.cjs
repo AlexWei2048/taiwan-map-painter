@@ -33,7 +33,8 @@ test('1994 township source and live snapshot preserve two independently sourced 
  ]);
  assert.ok(sourcePart.winners.every(x=>x.source_url.startsWith('https://')&&x.party_recommendation===null&&x.ballot_number===null));
  const withVotes=sourcePart.winners.filter(x=>x.votes!==null);
- assert.deepEqual(withVotes.map(x=>[x.town,x.name,x.votes]),[['中壢市','方力脩',49096]]);
+ assert.deepEqual(withVotes.map(x=>[x.town,x.name,x.votes]),[['中壢市','方力脩',49096],['大園鄉','劉春生',52168]]);
+ const derived=withVotes[1],row=require('../sources/history-expansion/research/1994-taoyuan-township-yearbook/evidence.json').originalRows.find(x=>x.town==='大園鄉');assert.equal(row.candidate_count,1);assert.equal(derived.votes_method,'derivedSingleCandidate');assert.equal(derived.votes,row.valid_votes);assert.ok(derived.votes_source_sha256&&derived.votes_source_locator);
  assert.equal(withVotes[0].votes_evidence_tier,'secondary_citation_to_official_election_record');
  assert.match(withVotes[0].votes_source_url,/^https:/);assert.ok(withVotes[0].votes_source_locator);
  assert.ok(sourcePart.winners.every(x=>x.gender==='男'&&x.gender_source_url&&x.gender_source_locator));

@@ -21,7 +21,9 @@ test('1994 Taoyuan 13 towns each have a unique sourced winner without invented c
  const newOnes=addition.winners.slice(2);
  assert.equal(newOnes.length,7);
  assert.ok(newOnes.every(x=>typeof x.name==='string'&&x.source_url.startsWith('https://')&&x.evidence_type&&x.confidence));
- assert.ok(newOnes.every(x=>x.ballot_number===null&&x.votes===null&&x.party_recommendation===null));
+ assert.ok(newOnes.every(x=>x.ballot_number===null&&x.party_recommendation===null));
+ assert.deepEqual(newOnes.filter(x=>x.votes!==null).map(x=>[x.town,x.name,x.votes,x.votes_method]),[['大園鄉','劉春生',52168,'derivedSingleCandidate']]);
+ const verified=require('../sources/history-expansion/research/1994-taoyuan-township-yearbook/evidence.json').originalRows.find(x=>x.town==='大園鄉');assert.equal(verified.candidate_count,1);assert.equal(verified.valid_votes,52168);
  assert.equal(newOnes.find(x=>x.town==='龍潭鄉').incumbent_at_election,null);
  assert.equal(newOnes.find(x=>x.town==='新屋鄉').name,'陳江順');
  assert.equal(newOnes.find(x=>x.town==='大溪鎮').name,'林熺達');
