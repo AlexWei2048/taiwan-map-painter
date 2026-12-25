@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "fixedHead": "a3a64539c1eec1ba1aa416e6d345b3f33e50e179",
+  "checkedAt": "2026-12-25",
+  "office": "mayor",
+  "year": 1989,
+  "method": "Execute actual history-coverage.js loadEarlyLocalCoverage twice with assets/opencc.js Converter and immutable repository JSON blobs read from fixed head; second run injects candidate proof and code only.",
+  "newIncumbency": 34,
+  "existingIncumbencyRuntimeSync": 1,
+  "metric": {
+    "before": 5,
+    "after": 39,
+    "total": 69
+  },
+  "runtime": {
+    "before": 4,
+    "after": 39,
+    "positive": 5,
+    "negative": 34
+  },
+  "allOtherCandidateFieldsByteForByteEqual": true,
+  "allVotesAndRosterCountAndWinnerFlagsUnchanged": true,
+  "groups": [
+    {
+      "county": "臺北縣",
+      "rows": 6,
+      "before": 0,
+      "after": 6
+    },
+    {
+      "county": "桃園縣",
+      "rows": 3,
+      "before": 0,
+      "after": 3
+    },
+    {
+      "county": "新竹縣",
+      "rows": 2,
+      "before": 0,
+      "after": 2
+    },
+    {
+      "county": "苗栗縣",
+      "rows": 3,
+      "before": 0,
+      "after": 3
+    },
+    {
+      "county": "臺中縣",
+      "rows": 2,
+      "before": 0,
+      "after": 2
+    },
+    {
+      "county": "彰化縣",
+      "rows": 3,
+      "before": 0,
+      "after": 3
+    },
+    {
+      "county": "南投縣",
+      "rows": 2,
+      "before": 0,
+      "after": 2
+    },
+    {
+      "county": "雲林縣",
+      "rows": 3,
+      "before": 0,
+      "after": 3
+    },
+    {
+      "county": "高雄縣",
+      "rows": 2,
+      "before": 1,
+      "after": 3
+    },
+    {
+      "county": "花蓮縣",
+      "rows": 1,
+      "before": 1,
+      "after": 2
+    },
+    {
+      "county": "澎湖縣",
+      "rows": 1,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "county": "臺中市",
+      "rows": 2,
+      "before": 0,
+      "after": 2
+    },
+    {
+      "county": "臺南市",
+      "rows": 4,
+      "before": 0,
+      "after": 4
+    }
+  ],
+  "holds": [
+    {
+      "county": "桃園縣",
+      "name": "曾宗振",
+      "votes": 8333,
+      "reason": "printed-name variant excluded; no exact candidate match"
+    },
+    {
+      "county": "南投縣",
+      "name": "陳啟吉",
+      "votes": 131444,
+      "reason": "printed-name variant excluded; no exact candidate match"
+    },
+    {
+      "county": "雲林縣",
+      "name": "呂耀旒",
+      "votes": 11442,
+      "reason": "printed-name variant excluded; no exact candidate match"
+    }
+  ],
+  "limitations": [
+    "No vote totals, legal boundaries, map association, or election result changes.",
+    "Independent original PDF refetch HTTP200; 1715324 bytes SHA256 26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f matches adopted fingerprint, five original table pages rendered and inspected.",
+    "3 name variants held; all unselected areas/fields remain pending.",
+    "Full project generation audit, CI, merge, Pages and live verification still pending unique release."
+  ]
+}
