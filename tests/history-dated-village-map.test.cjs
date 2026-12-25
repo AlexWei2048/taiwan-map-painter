@@ -47,7 +47,20 @@ test('Historical reference layers are restricted to the relevant dates and ballo
    }else if(s.countyCode==='10013'&&s.year===2009&&s.electionDate==='2009-12-05'){
     const evidence=read('reports/research-handoffs/20261224-pingtung2009-whole-groups/proof.json'),rows=evidence.cases[s.office+'-'+s.ballot];
     const expected=[["10013010006","10013010003","10013010004"],["10013010001","10013010007"],["10013010002","10013010005"],["10013010008","10013010009"],["10013010010","10013010011"],["10013010017","10013010015","10013010016"],["10013010013","10013010014"],["10013010018","10013010019"],["10013010057","10013010058"],["10013010036","10013010038"],["10013010061","10013010062"]];
-    assert.equal(plan.exactElectionDayBoundary,false);assert.equal(plan.date,'2011-01-01');assert.equal(rows.length,11);assert.equal(union.length,11);assert.equal(b.size,11);assert.equal(m.size,436);assert.equal(new Set(union.flatMap(g=>g.memberIds)).size,24);
+    assert.equal(plan.exactElectionDayBoundary,false);assert.equal(plan.date,'2011-01-01');assert.equal(rows.length,11);assert.equal(union.length,11);assert.equal(b.size,11);assert.equal(new Set(union.flatMap(g=>g.memberIds)).size,24);
+    const newSingles=new Map([['10:013:00:170:0311','10013170001'],['10:013:00:040:0114','10013040004']]);
+    if(s.office==='mayor'&&s.ballot==='regional'){
+      const supplemental='assets/village-history/2011-01-01/10013-2009-xinyuan-supplement.json';
+      assert.equal(plan.files.at(-1),supplemental);
+      const previous=V.shardReferenceMatches(s,plan.files.filter(x=>x!==supplemental).flatMap(read));
+      assert.equal(previous.size,436);
+      assert.equal(m.size,438);
+      for(const [key,oldGeometry] of previous)assert.deepEqual(m.get(key),oldGeometry);
+      assert.deepEqual(new Map([...m].filter(([key])=>!previous.has(key)).map(([key,geometry])=>[key,geometry.id])),newSingles);
+    }else{
+      assert.equal(m.size,436);
+      for(const key of newSingles.keys())assert.ok(!m.has(key));
+    }
     for(const [i,row] of rows.entries()){const group=b.get(row.id);assert.ok(group?.wholeGroupOnly===true);assert.deepEqual(group.memberIds,expected[i]);assert.ok(f.every(g=>!group.memberIds.includes(g.id)));assert.ok(!m.has(row.id));const original=s.units.find(u=>u.id===row.id);assert.equal(original.nameOfficial,row.nameOfficial);assert.deepEqual(original.votes,row.votes);assert.deepEqual(original.statistics,row.statistics);if(original.statistics.valid_votes===0)assert.equal(V.result(original,s.candidates).leaders.length,0);}
    }else if(s.countyCode==='10018'&&s.year===2009&&s.electionDate==='2009-12-05'){
     const evidence=read('reports/research-handoffs/20261225-hsinchu-city2009-whole-group/proof.json'),rows=evidence.cases[s.office+'-'+s.ballot];assert.equal(rows.length,1);assert.equal(union.length,1);assert.equal(b.size,1);assert.equal(m.size,117);assert.equal(plan.exactElectionDayBoundary,false);assert.equal(plan.date,'2011-01-01');

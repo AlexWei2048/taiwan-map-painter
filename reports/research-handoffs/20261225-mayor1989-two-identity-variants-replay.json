@@ -1,0 +1,125 @@
+{
+  "parent": "296bced5997e5cd45706c12cf554029bcba4ae1c",
+  "method": "Independent reread of printed source PDF9/10; runtime loadEarlyLocalCoverage using exact baseline dependencies from fixed tree and proposed evidence; all 21 county records/69 candidates compared field-by-field; proof and candidate identity guards.",
+  "before": [
+    {
+      "group": "identity",
+      "label": "号次",
+      "complete": 68,
+      "total": 69
+    },
+    {
+      "group": "identity",
+      "label": "推荐政党",
+      "complete": 53,
+      "total": 69
+    },
+    {
+      "group": "identity",
+      "label": "正式当选人",
+      "complete": 21,
+      "total": 21
+    },
+    {
+      "group": "identity",
+      "label": "性别",
+      "complete": 65,
+      "total": 69
+    },
+    {
+      "group": "identity",
+      "label": "现任身份",
+      "complete": 65,
+      "total": 69
+    }
+  ],
+  "after": [
+    {
+      "group": "identity",
+      "label": "号次",
+      "complete": 69,
+      "total": 69
+    },
+    {
+      "group": "identity",
+      "label": "推荐政党",
+      "complete": 53,
+      "total": 69
+    },
+    {
+      "group": "identity",
+      "label": "正式当选人",
+      "complete": 21,
+      "total": 21
+    },
+    {
+      "group": "identity",
+      "label": "性别",
+      "complete": 67,
+      "total": 69
+    },
+    {
+      "group": "identity",
+      "label": "现任身份",
+      "complete": 67,
+      "total": 69
+    }
+  ],
+  "changes": [
+    [
+      "南投縣",
+      "陳啟吉",
+      "gender",
+      null,
+      "男"
+    ],
+    [
+      "南投縣",
+      "陳啟吉",
+      "incumbent",
+      null,
+      false
+    ],
+    [
+      "南投縣",
+      "陳啟吉",
+      "elected",
+      null,
+      false
+    ],
+    [
+      "臺南縣",
+      "李宗藩",
+      "number",
+      null,
+      2
+    ],
+    [
+      "臺南縣",
+      "李宗藩",
+      "gender",
+      null,
+      "男"
+    ],
+    [
+      "臺南縣",
+      "李宗藩",
+      "incumbent",
+      null,
+      false
+    ],
+    [
+      "臺南縣",
+      "李宗藩",
+      "elected",
+      null,
+      false
+    ]
+  ],
+  "remaining": [
+    "桃園縣 曾宗振",
+    "雲林縣 呂耀旒"
+  ],
+  "status": "verified candidate only, not released",
+  "proof": "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json"
+}

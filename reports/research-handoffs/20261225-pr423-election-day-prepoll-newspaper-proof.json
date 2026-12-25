@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 423,
+  "head": "2270dbbb7886f5de59e91e360c05da9b410d799e",
+  "reviewedAgainst": "7adb4da0a5b2fe08f97950f38d0abdd0713591df",
+  "disposition": "research_source_supplement_not_formal_adoption",
+  "freshOriginalReplay": [
+    {
+      "page": "1993-02-28 p2",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_02.jpg",
+      "httpStatus": 200,
+      "bytes": 9169847,
+      "sha256": "7ac5c27d8e4fab46e50fc4efd409bd50793e8ee77a695a452cb2f72e41d78606",
+      "exactPrior": true
+    },
+    {
+      "page": "1993-02-28 p3",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_03.jpg",
+      "httpStatus": 200,
+      "bytes": 8307099,
+      "sha256": "99b62eb981528f70071c109fb776258a1b68ad4ecf4fb058dbfbf22904d6799d",
+      "exactPrior": true
+    },
+    {
+      "page": "county gazette p88",
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+      "httpStatus": 200,
+      "bytes": 256060,
+      "sha256": "e451430e61d1f62df2119f9d287fc3dc408b800604696e83f1c6c85f0dbc9014",
+      "exactPrior": true
+    }
+  ],
+  "newOriginalEvidence": [
+    {
+      "page": "1993-02-27 建國日報 p2",
+      "article": "縣長補選 今日投票",
+      "locator": "左上框，末段，原图3000×4135约x750–1200/y496–1628",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930227_02.jpg",
+      "httpStatus": 200,
+      "bytes": 9523926,
+      "sha256": "e64040ac8b4f87e53b524164caef7d69a1a802dbe2d1c2a962e89e174a2d55e3",
+      "visuallyRead": true,
+      "printedCountyElectorate": 63902,
+      "printedMagongElectorate": 34805,
+      "scope": "Election-day pre-result newspaper, same publisher as next-day report; not an independent third source or formal announcement."
+    },
+    {
+      "page": "1993-02-25 建國日報 p2",
+      "article": "選票印製完成",
+      "locator": "中上框，原图3000×4135约x1470–2190/y1199–1902",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930225_02.jpg",
+      "httpStatus": 200,
+      "bytes": 9232162,
+      "sha256": "f42c286f9a4c64c9ff3c256bce803f8bc79a0d50b2f8ecd086811878c3d6997a",
+      "visuallyRead": true,
+      "printedBallotPapers": 64030,
+      "scope": "Printed ballot stock, not electorate, not turnout, no inference of any town difference or reserves."
+    }
+  ],
+  "priorCountyAsPrinted": 63902,
+  "priorSixTownSum": 64172,
+  "difference": 270,
+  "actualPublic": {
+    "path": "assets/history-by-elections.json",
+    "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+    "sha256": "a66833aefb0242e9a56f3e4fd3d5a82bdd3ad9a8887d0fb77dbd44617e016819",
+    "httpStatus": 200,
+    "bytes": 1113408
+  },
+  "retainedTasks": [
+    "by:mayor:1993-02-27:澎湖县:all#primary-source",
+    "by:mayor:1993-02-27:澎湖县:all#town",
+    "by:mayor:1993-02-27:澎湖县:all#turnout"
+  ],
+  "netNewFormal": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "reason": "Two time slices same newspaper plus official county gazette reinforce county-level printed value only. Formal election return and official electorate announcement still not found; no town allocation or formal denominator change."
+}

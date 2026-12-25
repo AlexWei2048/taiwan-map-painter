@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 413,
+  "researchHead": "62207de16fa47d48a0737beb7c9f4cac4a1e85be",
+  "researchBranch": "research/20261208-jianshi1998-recount-statistics",
+  "reviewedAgainst": "7adb4da0a5b2fe08f97950f38d0abdd0713591df",
+  "preparedAgainst": "296bced5997e5cd45706c12cf554029bcba4ae1c",
+  "scope": "Closure only of original already formally absorbed research delivery: original 12 station control rows, court aggregate judicial statistics and original-proclamation document identifier as cited in judgment, not formal revised electoral proclamation, recount station result or boundary",
+  "originalArchive": [
+    {
+      "path": "reports/research-handoffs/20261208-jianshi1998-recount-statistics.md",
+      "blob": "ff3d80af63ffcdaee0ce5a2b2930a2f30876b0f4",
+      "exactInProductionTree": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-jianshi-recount-statistics/evidence.json",
+      "blob": "95482bb066a81a61e3baaa11618df41207a5478e",
+      "exactInProductionTree": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-jianshi-recount-statistics/original-counting-stations.csv",
+      "blob": "ea1163b72db22ad0a7f9ce4a1ecc5eba62016329",
+      "exactInProductionTree": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-jianshi-recount-statistics/verify.py",
+      "blob": "e58ca8ae5153da75afc1386fe25451e5029ea41d",
+      "exactInProductionTree": true
+    }
+  ],
+  "acceptedByRelease": {
+    "pr": 511,
+    "head": "5e7848635d9eeecdf877a6f39439590304046ce4",
+    "merge": "2a54f3d7c977ac947da41a8ec7eaf0dc472ec855",
+    "formalPath": "sources/history-1998-jianshi-township-recount-20261204.json",
+    "formalBlob": "0e92dd09f22ad09321bdf92a26db354d565eae66",
+    "originalRowsEqual": true,
+    "judicialTotalsEqual": true,
+    "originalProclamationDocumentNumber": "八七新縣選一字第二六九號",
+    "actualFormalInitial": {
+      "votes": [
+        1424,
+        935,
+        1422
+      ],
+      "registeredVoters": 5301,
+      "ballotsCast": 3879,
+      "validVotes": 3781,
+      "invalidVotes": 98
+    },
+    "courtRecount": {
+      "votes": [
+        1422,
+        931,
+        1423
+      ],
+      "registeredVoters": 5301,
+      "ballotsCast": 3879,
+      "validVotes": 3776,
+      "invalidVotes": 103,
+      "reproclamationDate": null,
+      "registeredVotersInherited": true
+    }
+  },
+  "actualOnline": [
+    {
+      "path": "sources/history-1998-jianshi-township-recount-20261204.json",
+      "httpStatus": 200,
+      "bytes": 5545,
+      "blob": "0e92dd09f22ad09321bdf92a26db354d565eae66",
+      "sha256": "ebff9638dd2de5198d55419c32d0c74d89c9ac1f259392845ba872dfdf1d99ca"
+    },
+    {
+      "path": "history-jianshi-recount.js",
+      "httpStatus": 200,
+      "bytes": 3061,
+      "blob": "1a2dd02bf59f324a6405a5e26ac84c49f6841362",
+      "sha256": "645271a3010820076aa695b2774ca2d1dc49ba8b7b23ec448744f1b1fe7bccca"
+    }
+  ],
+  "runtime": {
+    "path": "history-jianshi-recount.js",
+    "blob": "1a2dd02bf59f324a6405a5e26ac84c49f6841362",
+    "inputPath": "assets/history-local-1998.json",
+    "inputBlob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+    "actualVerifiedOutput": {
+      "source": "https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf#page=6",
+      "resolution": "https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf#page=13",
+      "rows": [
+        {
+          "number": 1,
+          "name": "曾效忠",
+          "initial": 1424,
+          "judicial": 1422
+        },
+        {
+          "number": 2,
+          "name": "谢应隆",
+          "initial": 935,
+          "judicial": 931
+        },
+        {
+          "number": 3,
+          "name": "江瑞乾",
+          "initial": 1422,
+          "judicial": 1423
+        }
+      ],
+      "stats": {
+        "ballots": 3879,
+        "valid": 3776,
+        "invalid": 103
+      }
+    },
+    "notes": "Current production and candidate verified runtime identical for selected record. Initial result remains primary; supplementary final court totals do not create revised formal winner or geography."
+  },
+  "freshSourceReplay": {
+    "courtMirror": {
+      "url": "https://lawplayer.com/valuable-judgment/646b3ba1c3e2a9cc78b2dd10",
+      "bodyOpened": true,
+      "directHtmlHttpStatus": 403,
+      "previousIndependentReviewSha256": "44b9e4745d9c6c9556a3961f12dc9a6afd60e4f92557dd48bf0efce82d10143b",
+      "originalResearchSha256": "aa8793f5a44615250c7a74e8ab442480894373bda3489cb6bace99d3568a8ddd",
+      "scope": "Current public transcription checked in browser/search indexed body; not certified court original and not a new raw HTML hash",
+      "lineLocators": [
+        251,
+        268,
+        273,
+        303,
+        311,
+        313
+      ],
+      "oldStation283Evidence": "reports/research-handoffs/20261218-413-jianshi-station-283-text-conflict.json",
+      "currentTextObservation": "In currently displayed transcription both trial and appeal narratives explicitly identify respondent/ballot 1 for station 283; current body differs from previous recorded conflict, which is preserved. No ruling that old transcript is erroneous without certified scan."
+    },
+    "cecOriginal": {
+      "url": "https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf",
+      "httpStatus": 200,
+      "bytes": 446385,
+      "sha256": "822d24ed41778ffea3144e7ce89f2edc7cccc17d5e8da516d3506f8c2ba5206d",
+      "exactOriginalHash": true,
+      "interpretation": "PDF print pp151/152/159 identifies initial background discrepancy and final court values and directs re-proclamation, not actual proclamation."
+    },
+    "currentTextOnlyRecomputedStationRows": {
+      "rows": [
+        {
+          "n": 274,
+          "initial": [
+            229,
+            45,
+            216,
+            14
+          ],
+          "trial": [
+            229,
+            45,
+            217,
+            13
+          ],
+          "final": [
+            229,
+            45,
+            217,
+            13
+          ],
+          "stationConservation": true
+        },
+        {
+          "n": 275,
+          "initial": [
+            56,
+            60,
+            43,
+            3
+          ],
+          "trial": [
+            56,
+            60,
+            43,
+            3
+          ],
+          "final": [
+            56,
+            60,
+            43,
+            3
+          ],
+          "stationConservation": true
+        },
+        {
+          "n": 276,
+          "initial": [
+            196,
+            48,
+            31,
+            2
+          ],
+          "trial": [
+            196,
+            48,
+            30,
+            3
+          ],
+          "final": [
+            196,
+            48,
+            30,
+            3
+          ],
+          "stationConservation": true
+        },
+        {
+          "n": 277,
+          "initial": [
+            284,
+            317,
+            129,
+            14
+          ],
+          "trial": [
+            281,
+            315,
+            129,
+            19
+          ],
+          "final": [
+            284,
+            315,
+            129,
+            16
+          ],
+          "stationConservation": true
+        },
+        {
+          "n": 278,
+          "initial": [
+            121,
+            31,
+            116,
+            10
+          ],
+          "trial": [
+            121,
+            31,
+            115,
+            11
+          ],
+          "final": [
+            121,
+            31,
+            116,
+            10
+          ],
+          "stationConservation": true
+        },
+        {
+          "n": 279,
+          "initial": [
+            131,
+            112,
+            129,
+            10
+          ],
+          "trial": [
+            130,
+            111,
+            129,
+            12
+          ],
+          "final": [
+            131,
+            111,
+            129,
+            11
+          ],
+          "stationConservation": true
+        },
+        {
+          "n": 280,
+          "initial": [
+            103,
+            76,
+            145,
+            8
+          ],
+          "trial": [
+            103,
+            76,
+            146,
+            7
+          ],
+          "final": [
+            103,
+            76,
+            146,
+            7
+          ],
+          "stationConservation": true
+        },
+        {
+          "n": 281,
+          "initial": [
+            106,
+            36,
+            125,
+            6
+          ],
+          "trial": [
+            105,
+            36,
+            123,
+            9
+          ],
+          "final": [
+            105,
+            36,
+            125,
+            7
+          ],
+          "stationConservation": true
+        },
+        {
+          "n": 282,
+          "initial": [
+            78,
+            64,
+            58,
+            3
+          ],
+          "trial": [
+            78,
+            64,
+            57,
+            4
+          ],
+          "final": [
+            78,
+            64,
+            58,
+            3
+          ],
+          "stationConservation": true
+        },
+        {
+          "n": 283,
+          "initial": [
+            76,
+            19,
+            109,
+            4
+          ],
+          "trial": [
+            75,
+            19,
+            109,
+            5
+          ],
+          "final": [
+            76,
+            19,
+            109,
+            4
+          ],
+          "stationConservation": true
+        },
+        {
+          "n": 284,
+          "initial": [
+            29,
+            66,
+            234,
+            20
+          ],
+          "trial": [
+            27,
+            66,
+            231,
+            25
+          ],
+          "final": [
+            28,
+            66,
+            234,
+            21
+          ],
+          "stationConservation": true
+        },
+        {
+          "n": 285,
+          "initial": [
+            15,
+            61,
+            87,
+            4
+          ],
+          "trial": [
+            15,
+            60,
+            86,
+            6
+          ],
+          "final": [
+            15,
+            60,
+            87,
+            5
+          ],
+          "stationConservation": true
+        }
+      ],
+      "sums": {
+        "initial": [
+          1424,
+          935,
+          1422,
+          98
+        ],
+        "trial": [
+          1416,
+          931,
+          1415,
+          117
+        ],
+        "final": [
+          1422,
+          931,
+          1423,
+          103
+        ]
+      }
+    },
+    "stationRowsUse": "Research replay only. No revised station result is promoted to production; retain earlier 283 text discrepancy, need certified scan or original court record and formal election commission revised proclamation; no new precinct map target."
+  },
+  "retainedTaskKeys": [
+    "ff2909ec57bfd147ec8d2b1e"
+  ],
+  "retainedQueue": {
+    "path": "reports/backfill-task-library.json",
+    "blob": "2447c62b1e65259654ce7a44e98151debb476582",
+    "taskId": "ff2909ec57bfd147ec8d2b1e",
+    "state": "conflict",
+    "researchState": "unresolved"
+  },
+  "exclusions": [
+    "Original 1998-01-31 proclamation cited by identifier but original sheet remains unavailable; final revised proclamation/date/document and official revised result sheet unverified.",
+    "Court original certified scan and prior station 283 wording conflict unresolved; fresh mirror wording reconciles arithmetically but does not settle editorial provenance or authorize revised station values.",
+    "No election-day station scope, official village votes/geometry, turnout or map publication increments. No new election created.",
+    "CEC background initial vote discrepancies remain noted; do not overwrite existing initial official record."
+  ],
+  "netNewData": 0,
+  "netNewMaps": 0,
+  "taskDelta": 0,
+  "closureApprovedForOriginalDeliveredScopeOnly": true
+}

@@ -3415,6 +3415,161 @@
       ]
     },
     {
+      "number": 293,
+      "head": "67b6cca5659843d28d1ed4b0e5e68bf63d337526",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr293-hsinchu1989-original-scope-after-winner-notice",
+      "reviewedAtMain": "7adb4da0a5b2fe08f97950f38d0abdd0713591df",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:1989-12-02:hsinchu-city:legislative-local-statistics-candidate-gender-and-statutory-seats"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-legislative-hsinchu-city-and-seats.md",
+          "blob": "ee5e1e8d9167d3ac72cc3f5a6d07c0816cb7fdd7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-hsinchu-city-and-seats/evidence.json",
+          "blob": "6cba794e4f409485d9b79fc1d6fc6c698817ac56"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-hsinchu-city-and-seats/verify.py",
+          "blob": "8efc9a10f49ff2da6bb649f82b5b75017062d71b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr293-hsinchu1989-scope-replay/review.json",
+          "blob": "cb8e084e39931e08ccbfee0d3de9b1ad7afe9c49"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr293-hsinchu1989-scope-replay/verify.py",
+          "blob": "b79777a33b217f68f74e8cfd873042a939f4114a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr293-hsinchu1989-scope-replay/current-release-closure.json",
+          "blob": "bc0dbc66af456c09223fc9f34b66258fd744618b"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "88b950ca6fdaa99033a582f6eed3468399484f1c"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "6c3dc9c99048b4a46274ca6e7a60602b56c9df01"
+        }
+      ],
+      "release": {
+        "releasePR": 1364,
+        "releaseHead": "c202c3c4c87ed76c52f86ed4e8e07e647886cc58",
+        "mergeSha": "7adb4da0a5b2fe08f97950f38d0abdd0713591df",
+        "regressionRun": 51721140891,
+        "visualRun": 51721140775,
+        "pagesRun": 51723147485,
+        "verifyLiveRun": 51723148975
+      },
+      "exclusions": [
+        "No original 1990 Hsinchu election-return book p395 or complete signed candidate registration obtained.",
+        "City chronicle print 蔡仁堅52893 vs current52898, 趙福龍1493 vs current1439, source sum117539 vs valid117490 remains disputed; no inferred correction or overwrite.",
+        "No complete independent roster, nomination, election-day incumbency/geometry, township returns, voting profiles, or all local area boundaries confirmed.",
+        "Occupation and minority local statistics are local reporting not nationwide result/seat allocation; overseas 29 legally separate; no new local election/map created."
+      ],
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261225-pr293-hsinchu1989-scope-replay/current-release-closure.json",
+        "originalArchiveScopeOnly": true,
+        "exactOriginalArchiveFiles": 3,
+        "verifiedOriginalFingerprints": 3,
+        "verifiedLocalStatistics": 32,
+        "verifiedExistingRegionalStatistics": 4,
+        "verifiedCandidateGender": 6,
+        "verifiedOriginalDirectSeatControls": 101,
+        "verifiedPublic": "2/2 actual independent HTTP bytes match fixed main",
+        "retainedTaskKeys": [
+          "d1f30fa9c36ed515d5bbf71c",
+          "27af7a38bbb4db576fbf152c",
+          "f488a483e7c0b917baa6050a",
+          "136f4fa78d6e869fa24b867d",
+          "165c80eff05194ad491cf538",
+          "1a2823f47cd3adb41598379b",
+          "2f591360b6b11bc283960542",
+          "39c21ce6a589895fe9ab9c73",
+          "47b128db3970de08d3825882",
+          "4e142477d725c3857151142d",
+          "75217cd9b22a69b97f60e360",
+          "cbd396bd097bf9b1bb5972d3",
+          "f937ec7cc095bddcdafaa042",
+          "ca90fadff3c6bdad3178365d"
+        ],
+        "netNew": 0,
+        "taskDelta": 0,
+        "originalSourceRecheck": "All 3 original source byte hashes match previous independent visual replay; public coverage rechecked 2/2 byte exact. #1364 first official winner notice #5 許武勝 55,174, male, original print p7 now confirms one initial winner; remaining disputed losing candidate votes and roster unaffected.",
+        "runtimeRecheck": "Whole 1989 legislative output old actual runtime f2a89896 and candidate b429d3ee deep equal using same formal input. 6/6 gender, local stats32, formal nomination2/6, incumbency0/6, one initial winner verified; direct 101 seats and separate overseas29.",
+        "additionalCompatibilityReplay": {
+          "base": "296bced5997e5cd45706c12cf554029bcba4ae1c",
+          "candidate": "d80f7db8d6f958987744d182164e96ae00884e1b",
+          "actualNodeFullCoverageDeepEqual": true,
+          "legislative1989ContestCount": 34,
+          "assemblyByElectionCount": 6,
+          "township1990AndArchiveDeepEqual": true,
+          "kinmenPartialVotes": [
+            6306,
+            3266,
+            2909,
+            2240,
+            1246
+          ],
+          "changedScope": "1989 county mayor only; no dependency input drift in reviewed scope"
+        }
+      }
+    },
+    {
       "number": 294,
       "head": "89b6620d60a8d330f163f0b5c936a8441fcace34",
       "reviewActor": "main-chat",
@@ -7017,6 +7172,141 @@
       ]
     },
     {
+      "number": 413,
+      "head": "62207de16fa47d48a0737beb7c9f4cac4a1e85be",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr413-initial-count-and-judicial-aggregate-original-deliverable",
+      "reviewedAtMain": "7adb4da0a5b2fe08f97950f38d0abdd0713591df",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:1998-01-24:jianshi:initial-station-control-and-judicial-aggregate-version"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-jianshi1998-recount-statistics.md",
+          "blob": "ff3d80af63ffcdaee0ce5a2b2930a2f30876b0f4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-jianshi-recount-statistics/evidence.json",
+          "blob": "95482bb066a81a61e3baaa11618df41207a5478e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-jianshi-recount-statistics/original-counting-stations.csv",
+          "blob": "ea1163b72db22ad0a7f9ce4a1ecc5eba62016329"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-jianshi-recount-statistics/verify.py",
+          "blob": "e58ca8ae5153da75afc1386fe25451e5029ea41d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr413-original-judicial-recount-deliverable.json",
+          "blob": "c4c4f176ac2991702c8ae43d3e845269f07c9ef7"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261209-main-jianshi-recount-acceptance.md",
+          "blob": "0407799f1f5e5bc69027f6247c5e754eb630a54e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-413-jianshi-station-283-text-conflict.json",
+          "blob": "143e5fe22004f6e94620cbc3bc97329014b07443"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-1998-jianshi-township-recount-20261204.json",
+          "blob": "0e92dd09f22ad09321bdf92a26db354d565eae66"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "1a2dd02bf59f324a6405a5e26ac84c49f6841362"
+        }
+      ],
+      "release": {
+        "releasePR": 1364,
+        "releaseHead": "c202c3c4c87ed76c52f86ed4e8e07e647886cc58",
+        "mergeSha": "7adb4da0a5b2fe08f97950f38d0abdd0713591df",
+        "regressionRun": 51721140891,
+        "visualRun": 51721140775,
+        "pagesRun": 51723147485,
+        "verifyLiveRun": 51723148975
+      },
+      "exclusions": [
+        "Original 1998-01-31 proclamation cited by identifier but original sheet remains unavailable; final revised proclamation/date/document and official revised result sheet unverified.",
+        "Court original certified scan and prior station 283 wording conflict unresolved; fresh mirror wording reconciles arithmetically but does not settle editorial provenance or authorize revised station values.",
+        "No election-day station scope, official village votes/geometry, turnout or map publication increments. No new election created.",
+        "CEC background initial vote discrepancies remain noted; do not overwrite existing initial official record."
+      ],
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261225-pr413-original-judicial-recount-deliverable.json",
+        "originalArchiveScopeOnly": true,
+        "exactOriginalArchiveFiles": 4,
+        "verifiedOriginalStationRows": 12,
+        "verifiedOriginalStationFields": 48,
+        "verifiedJudicialAggregateStatistics": 4,
+        "verifiedPublic": "2/2 actual independent HTTP bytes match fixed main",
+        "duplicateOfAcceptedRelease": 511,
+        "retainedTaskKeys": [
+          "ff2909ec57bfd147ec8d2b1e"
+        ],
+        "netNew": 0,
+        "taskDelta": 0,
+        "originalSourceRecheck": "CEC exact original PDF hash, contemporaneous court source public text re-opened; direct HTML unavailable (403); current station 283 wording both trial and appeal ballot 1, unlike earlier recorded conflict. Certified scan still required.",
+        "runtimeRecheck": "Actual fixed history-jianshi-recount.js verified on fixed input produces same 3 candidate rows and court stats; original votes and formal record unchanged."
+      }
+    },
+    {
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex授权的正式发布执行者）",
       "reviewedAtMain": "5164e05a065fc948311783bc41e28f7ffe4af283",
@@ -7474,7 +7764,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b429d3ee2b661c4c6b342bb43cccdf989936b5f7"
+          "blob": "6c3dc9c99048b4a46274ca6e7a60602b56c9df01"
         },
         {
           "kind": "runtime",
@@ -7577,6 +7867,22 @@
             34566
           ],
           "remainingUnchanged": true
+        },
+        "additionalCompatibilityReplay": {
+          "base": "296bced5997e5cd45706c12cf554029bcba4ae1c",
+          "candidate": "d80f7db8d6f958987744d182164e96ae00884e1b",
+          "actualNodeFullCoverageDeepEqual": true,
+          "legislative1989ContestCount": 34,
+          "assemblyByElectionCount": 6,
+          "township1990AndArchiveDeepEqual": true,
+          "kinmenPartialVotes": [
+            6306,
+            3266,
+            2909,
+            2240,
+            1246
+          ],
+          "changedScope": "1989 county mayor only; no dependency input drift in reviewed scope"
         }
       },
       "exclusions": [
@@ -8091,7 +8397,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b429d3ee2b661c4c6b342bb43cccdf989936b5f7"
+          "blob": "6c3dc9c99048b4a46274ca6e7a60602b56c9df01"
         },
         {
           "kind": "audit",
@@ -8231,7 +8537,23 @@
           ],
           "remainingUnchanged": true
         },
-        "dispatcherScopeBlocker": "原同仓分支 dot/research-1993-taichung-na-d3-official-winners 不属于当前受控 research/* 范围；仅保留已核回执，不直接关PR或改保护。"
+        "dispatcherScopeBlocker": "原同仓分支 dot/research-1993-taichung-na-d3-official-winners 不属于当前受控 research/* 范围；仅保留已核回执，不直接关PR或改保护。",
+        "additionalCompatibilityReplay": {
+          "base": "296bced5997e5cd45706c12cf554029bcba4ae1c",
+          "candidate": "d80f7db8d6f958987744d182164e96ae00884e1b",
+          "actualNodeFullCoverageDeepEqual": true,
+          "legislative1989ContestCount": 34,
+          "assemblyByElectionCount": 6,
+          "township1990AndArchiveDeepEqual": true,
+          "kinmenPartialVotes": [
+            6306,
+            3266,
+            2909,
+            2240,
+            1246
+          ],
+          "changedScope": "1989 county mayor only; no dependency input drift in reviewed scope"
+        }
       }
     },
     {
