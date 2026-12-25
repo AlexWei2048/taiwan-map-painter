@@ -1401,13 +1401,31 @@ test('2016 newly verified indigenous direct returns show scoped historic referen
  }
 });
 
-test('2016 Indigenous offshore returns render only explicit whole groups and seven single Penghu villages',{timeout:90000},async t=>{
- for(const [county,ballot,n,combined] of [['金门县','plains',6,6],['澎湖县','mountain',13,6]]){
+test('2016 Indigenous offshore returns render only explicit whole groups and seven single Penghu villages',{timeout:120000},async t=>{
+ const proof=JSON.parse(await readFile('reports/research-handoffs/20261225-penghu2016-indigenous-whole-groups/proof.json','utf8'));
+ for(const [county,ballot,n,combined] of [['金门县','plains',6,6],['澎湖县','plains',15,8],['澎湖县','mountain',15,8]]){
   const p=await page(t,route('legislative',2016,county,ballot),{width:390,height:844});
   const paths=p.locator('#villageMap path[data-unit]');await paths.first().waitFor();
   assert.equal(await paths.count(),n);assert.equal(await p.locator('#villageMap path[data-combined-members]').count(),combined);
   assert.match(await p.locator('#villageBoundaryVersion').textContent(),/2015-10/);
   assert.match(await p.locator('#villageMap path[data-combined-members]').first().getAttribute('aria-label'),/不拆票/);
+  if(county==='澎湖县'){
+   assert.equal(await p.evaluate(()=>HistoryVillages.getData().matches.size),7);
+   for(const row of proof.cases[ballot+'-10016']){
+    const group=p.locator('#villageMap path[data-unit="'+row.id+'"][data-combined-members]');assert.equal(await group.count(),1);assert.match(await group.getAttribute('aria-label'),/不拆票/);
+   }
+  }
+  await p.close();
+ }
+ const ta=JSON.parse(await readFile('reports/research-handoffs/20261225-indigenous2016-chiayi-hsinchu-tainan-groups/proof.json','utf8'));
+ for(const ballot of ['plains','mountain']){
+  const p=await page(t,route('legislative',2016,'台南市',ballot),{width:390,height:844});
+  await p.waitForFunction(()=>HistoryVillages.getData()?.combined?.size===5);
+  assert.equal(await p.evaluate(()=>HistoryVillages.getData().matches.size),ta.views['67000'].oldSingles);
+  assert.match(await p.locator('#villageBoundaryVersion').textContent(),/2015-10/);
+  for(const row of ta.cases[ballot+'-67000']){
+   const path=p.locator('#villageMap path[data-unit="'+row.id+'"][data-combined-members]');assert.equal(await path.count(),1);assert.match(await path.getAttribute('aria-label'),/不拆票/);
+  }
   await p.close();
  }
 });

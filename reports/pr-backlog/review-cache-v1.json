@@ -20727,7 +20727,7 @@
           "blob": "502a936858a66d9123eb6e59b8c97294a682a32c"
         },
         {
-          "kind": "evidence",
+          "kind": "audit",
           "path": "reports/research-handoffs/20261225-pr147-kinmen-taipei-2005-scope-replay/verify.py",
           "blob": "18f565cae6e8853e7a2deb3ee4dec490edeb1217"
         },
@@ -20882,7 +20882,7 @@
           "blob": "2cfe8b5dc28cad0308768ef88462d7b4f37205c6"
         },
         {
-          "kind": "evidence",
+          "kind": "audit",
           "path": "reports/research-handoffs/20261225-pr339-kaohsiung1994-scope-replay/verify.py",
           "blob": "49503ba6b76b74f25e926926f4dfe792e8f36812"
         },
@@ -20919,6 +20919,317 @@
       "exclusions": [
         "不宣称真实当届法定边界、逐所票或省长独立正式当选公告已取得；原高雄县非全省亦不是合并后高雄市。保留山地县总21/40、分乡22/39两版，不按县值分配差异，不改全省票或加席。已领未投保留内部来源、非访客统计。",
         "保留实际任务 21951ee9438152a28a3dcb14 / 4f53e7a85a7e9684aa96ea71 / 041f1b2eca8f3154db6ac122 / 0ebd80c452710a136bab222c / 90274cc28a9bb78553b344de；关闭仅限已完整吸收的原始研究档，不表示剩余数据任务结案。"
+      ]
+    },
+    {
+      "number": 192,
+      "head": "bec311fb0cacabcd3a1c9a567956c67b186f8fa4",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261225-pr192-original-research-scope-closure",
+      "reviewedAtMain": "ef7cb15e9184e95f10dece5e65852f057bd2c98f",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:1996-03-23:president-national-assembly:penghu-two-ballots-original-print-crosscheck-only"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1996-penghu-two-ballots-period.md",
+          "blob": "7041d122d9c300e3080fefed77898b02ee52231c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-penghu-two-ballots-period/check.py",
+          "blob": "f8bb9571057d91e3aa008fc26eeab68cc0953e4f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-penghu-two-ballots-period/comparison.csv",
+          "blob": "596f6fccb906dfe20ae59b9b992fa7e65594e819"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-penghu-two-ballots-period/printed-summaries.csv",
+          "blob": "b148d9d6e10298e1058599ea20c7cc174277778c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-penghu-two-ballots-period/sources.json",
+          "blob": "928c50288b5d7c6b843c930dcc248ffb68d30c46"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-president-1996.json",
+          "blob": "882d40af307e8bc80fbeb0ae0c4e425332d7c7a9"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+          "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7d2aa395ffd51f27737306e2aaaebc86fa302890"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr192-penghu1996-later-print/review.json",
+          "blob": "0fb0f6819c114ad0115ec10ef493d2944820cfd4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr192-penghu1996-later-print/verify.cjs",
+          "blob": "a0b9d6a220eb942bcb90e763a767408a51d3fd43"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261225-pr192-pr389-scope-receipts.json",
+          "blob": "51c6d8f76cbba053dad6f0d194888043fbab783e"
+        }
+      ],
+      "release": {
+        "releasePR": 1359,
+        "releaseHead": "f1e8515864619cb63d5a8bd761b51c95937d80af",
+        "mergeSha": "ef7cb15e9184e95f10dece5e65852f057bd2c98f",
+        "regressionRun": 51643286938,
+        "visualRun": 51643286973,
+        "pagesRun": 51646176834,
+        "verifyLiveRun": 51646178741
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261225-pr192-pr389-scope-receipts.json",
+        "priorScopeProof": "reports/research-handoffs/20261225-pr192-penghu1996-later-print/review.json",
+        "netNew": 0,
+        "originalArchiveScopeOnly": true,
+        "retainedTaskKeys": [
+          "134101bc6aee80e0b00baf09",
+          "4ec02cf38cb362df83bdbc3f",
+          "84f690a925d0aaba6abe8e28",
+          "c4c1eb228fc9dd86ad5597af",
+          "6cd48edf1423c729c34753ef"
+        ],
+        "verifiedPublic": "5/5 common distinct dependencies exact",
+        "verifiedReleasePublic": "75/75 exact"
+      },
+      "exclusions": [
+        "Historical legal boundaries, independent source verification and geographic checks remain pending.",
+        "1991 regional research #193/#194/#195/#196 unchanged; no adjudication or new candidate.",
+        "108 precinct data are intermediate potential sources only; not transcribed or classified, no village result inferred.",
+        "No official signed first winner notice or three-source confirmation is claimed. All existing data unchanged; no counted formal increment or closed tasks."
+      ]
+    },
+    {
+      "number": 389,
+      "head": "d2e480b2eb5d5662a0889c3e6e1a8928e1c368bf",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261225-pr389-original-research-scope-closure",
+      "reviewedAtMain": "ef7cb15e9184e95f10dece5e65852f057bd2c98f",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:2005-05-14:national-assembly:original-quota-and-county-town-returns-source-crosscheck-only"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-national-assembly-2005-quota-returns.json",
+          "blob": "4a7fb7deddbdb9faae3af3d0b37b27bbb7ba9278"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7d2aa395ffd51f27737306e2aaaebc86fa302890"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr389-assembly2005-scope-replay/review.json",
+          "blob": "2439b1210e85377ccc4d8910d6ec52f3cbb9f005"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr389-assembly2005-scope-replay/verify.py",
+          "blob": "195da8757a31b3b641daea51891f1f51c1a817b9"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261225-pr192-pr389-scope-receipts.json",
+          "blob": "51c6d8f76cbba053dad6f0d194888043fbab783e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-national-assembly-quota-returns/pr389-original-evidence.json",
+          "blob": "4a7fb7deddbdb9faae3af3d0b37b27bbb7ba9278"
+        }
+      ],
+      "release": {
+        "releasePR": 1359,
+        "releaseHead": "f1e8515864619cb63d5a8bd761b51c95937d80af",
+        "mergeSha": "ef7cb15e9184e95f10dece5e65852f057bd2c98f",
+        "regressionRun": 51643286938,
+        "visualRun": 51643286973,
+        "pagesRun": 51646176834,
+        "verifyLiveRun": 51646178741
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261225-pr192-pr389-scope-receipts.json",
+        "priorScopeProof": "reports/research-handoffs/20261225-pr389-assembly2005-scope-replay/review.json",
+        "netNew": 0,
+        "originalArchiveScopeOnly": true,
+        "retainedTaskKeys": [
+          "05adafc921d7c0ce0bf57fbd",
+          "0bb5da38b18435e0049d422a",
+          "195148f407270d2705b6f0c8",
+          "1a2bc41a22075b07e2f7bf82",
+          "1f005726f69b0979597dc7a3",
+          "216facf284a03c129a80dc19",
+          "221a4d93690935c702759620",
+          "237b71115fdc1f5aea1dfe47",
+          "2435e286c9e8dbd1c0f85f71",
+          "25b4f9c2661fd82dc2ec9ce9",
+          "27b2294a2baf7de6db32c70b",
+          "2b8cf366d6ce3e06555826f7",
+          "3892c29e3132d38f7a23dd58",
+          "41c7e476b0fb3b06199e2e71",
+          "42bf43f3d9d28890031eeb29",
+          "462e94dd541d345b2a5114c2",
+          "47f3c03a8b2249e696dd141e",
+          "4a176df478cd9491bae2862a",
+          "4db446982f7207aa13c3c0a9",
+          "51b29ecac8bcde752bae25be",
+          "5a7e8bbf3aa897e2e63d08ce",
+          "5b1d453ae24d4b92dd4e3a5d",
+          "6646deb1a0d4385144fb303a",
+          "6e433473e6c56382e28f5ec2",
+          "7166bf51954cf3c7bb6a46ef",
+          "71edbb0c253b01bbd2afc573",
+          "7903ed9508d764c6efa185e6",
+          "859f368cc1d3ab991fa970b1",
+          "8a1ed79c74b6bd8a292cff8e",
+          "8a6ab77c9c79c7c3ea1b2a4d",
+          "8bfb7478d945c3b8d73c2e4d",
+          "8ecdf78b22851b81f4a593b7",
+          "923583be3c4f3684bd689f3f",
+          "93698ad88f5c8ca14f4dcaeb",
+          "967c0cd01f24aa5c2c1b9149",
+          "a837b2c2e159252aed9f6593",
+          "a883119e71fe3ec7367e4558",
+          "ab5ffaa70b44a4d29e45f48d",
+          "ade6ee7d4378e886f9bda74b",
+          "aeabf52be9431d44ec1cbcbf",
+          "b13261ad94f6d16c7c5a428c",
+          "b13d507f0373c3e2ad7cd92e",
+          "b920dfaaae1ec7e7b6722d1e",
+          "b94aa60560cedd96599fc767",
+          "bb65ec1aefbe8bc3e16a18b4",
+          "befd3e0169a827f9d2d51f21",
+          "c12df66ac862a5bba8130806",
+          "c330537ce99f606dd8004ba6",
+          "c8c030711728521da76ced97",
+          "deef8553c3909ffd4c2f3dbb",
+          "e3d296f83f6b1038a36c14d1",
+          "e53ab62e9f7e78217fd0a1ea",
+          "e9504975ee4623a45e121348",
+          "e9a4a16ba8208ff7581fb91d",
+          "ffcf84e3607ed88b30f3e203"
+        ],
+        "verifiedPublic": "5/5 common distinct dependencies exact",
+        "verifiedReleasePublic": "75/75 exact"
+      },
+      "exclusions": [
+        "All 55 current 2005 National Assembly core queue records (including independent roster and geography) retained; no legal boundary claim or change to audit.",
+        "Original additional source leads for 2024 Taichung by-election and 2011 Jiji by-election are not formal outcomes; not certified as solved.",
+        "Source types and printed reference status preserved. 18 internal issued-not-cast entries sum to 3, not visitor-facing statistics. No further candidate or map claims.",
+        "Original archive and this proof require formal release and current live revalidation before narrow closure approval."
       ]
     }
   ],
