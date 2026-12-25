@@ -7251,6 +7251,140 @@
       ]
     },
     {
+      "number": 419,
+      "head": "b530436f06bae730a7860a38b962a46c3d238e69",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr419-kinhu-original-research-deliverable-closure",
+      "reviewedAtMain": "19d5b04c1a8de67f31c2a70a2b051c770432ce46",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:by:township:2003-06-28:金门县:金湖鎮#reported-results-and-original-research-archive"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-kinhu-2003-township-by-election.md",
+          "blob": "494c6cd2d4fe939010eae8df139972b4d99df379"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/kinhu-2003-township-by-election/evidence.json",
+          "blob": "b773543c6d5ff5086ce94b64e7a43b5ca0b6ee0e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/kinhu-2003-township-by-election/kinhu-2003-precincts-raw.csv",
+          "blob": "de35ec8d72f998ee54c1ddd2d99fc7904072fcd8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/kinhu-2003-township-by-election/verify.py",
+          "blob": "6eddfdd05f0938b50e414691b7535af72faf5198"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr419-kinhu-research-original-deliverable.json",
+          "blob": "bd660d66dedf33f7562ec38596607b65df247b56"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "36f3b51efef0a6547f5a69438defbc2411664896"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-by-election-kinhu-yilan-20261208.test.cjs",
+          "blob": "02866cc322c1336f4eaddd416e537e9dc1e3bc2a"
+        }
+      ],
+      "release": {
+        "releasePR": 1363,
+        "releaseHead": "f549d9a084e1437638c48ac3da3ec647c8fe5c82",
+        "mergeSha": "19d5b04c1a8de67f31c2a70a2b051c770432ce46",
+        "regressionRun": 51717317756,
+        "visualRun": 51717317717,
+        "pagesRun": 51719472498,
+        "verifyLiveRun": 51719474206
+      },
+      "exclusions": [
+        "Official signed result table and 2003-06-29 print page 3 not obtained.",
+        "Raw precinct CSV and +10 conflict remain withheld from production, no station allocation or derived invalid votes.",
+        "Electorate and ballots remain reported-only; valid and invalid ballots remain null.",
+        "All 3 recommendation fields are secondary/pending (not official signed recommendation); source verification pending.",
+        "Village roster, geometry, precinct mapping and full village returns/statistics remain missing."
+      ],
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261225-pr419-kinhu-research-original-deliverable.json",
+        "originalArchiveScopeOnly": true,
+        "exactOriginalArchiveFiles": 4,
+        "verifiedCandidateRows": 3,
+        "verifiedExistingCandidateFieldValues": 5,
+        "verifiedExistingPartialTurnout": 2,
+        "verifiedPublic": "2/2 exact current main",
+        "retainedTaskKeys": [
+          "by:township:2003-06-28:金门县:金湖鎮#primary-source",
+          "by:township:2003-06-28:金门县:金湖鎮#turnout",
+          "by:township:2003-06-28:金门县:金湖鎮#party",
+          "village:by:township:2003-06-28:金门县:金湖鎮"
+        ],
+        "netNew": 0,
+        "taskDelta": 0,
+        "originalSourceRecheck": "Three contemporaneous reports opened independently; official tenure full-text index rechecked; direct tenure open unavailable. Prior PR419 independent direct text review reused. No new source binary fidelity claim.",
+        "runtimeRecheck": "Independent execution of fixed production B.validate and B.completeness gives 0 errors, tickets verified, sourceReview/turnout pending, party 0/3, number/gender/incumbent 3/3; 3 current catalog candidate rows exactly match gazette source. Raw 10 precinct rows sum 1667/1246/1403 versus reported 1657/1246/1403, no inference.",
+        "verificationRuntimeDependencyNote": "固定 tests/* 专项可执行验证脚本是验证运行依赖，归入 runtime；reports/* 真实审计回执保留，所有测试 blob 仍逐项固定、不减门槛。"
+      }
+    },
+    {
       "number": 453,
       "head": "14658061ab5694e1b95c9da3e19309fcb461e821",
       "reviewActor": "main-chat",
@@ -7340,12 +7474,12 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "f2a89896fab4ccbdbc29fe362a3dd4218c11f85f"
+          "blob": "b429d3ee2b661c4c6b342bb43cccdf989936b5f7"
         },
         {
           "kind": "runtime",
           "path": "history-early-local-archive.js",
-          "blob": "517b65305975deff3ac4b9572f096ea2dc9a1b63"
+          "blob": "7a07cbd24ba984f25c967a2fa035c1f976c1c42e"
         },
         {
           "kind": "runtime",
@@ -7353,12 +7487,12 @@
           "blob": "36f3b51efef0a6547f5a69438defbc2411664896"
         },
         {
-          "kind": "audit",
+          "kind": "runtime",
           "path": "tests/history-kinmen1990-partial.test.cjs",
           "blob": "01cf6729444433b94f00a795c800a002b08cc8aa"
         },
         {
-          "kind": "audit",
+          "kind": "runtime",
           "path": "tests/history-by-election-jincheng1992.test.cjs",
           "blob": "e0eb797d74a23475eaff193627f97dccdc1d85d8"
         },
@@ -7423,6 +7557,26 @@
           "previousBlob": "e29bc5886c52e3ecdf6f0f4e1a605fc07507cf17",
           "independentDeepEqual": true,
           "scope": "loadEarlyLocalCoverage('township',1990) 28 fixed JSON inputs and archive.records; five winners, prior statistics and all gaps deep equal"
+        },
+        "verificationRuntimeDependencyNote": "固定 tests/* 专项可执行验证脚本是验证运行依赖，归入 runtime；reports/* 真实审计回执保留，所有测试 blob 仍逐项固定、不减门槛。",
+        "latestCompatibilityReplay": {
+          "base": "7adb4da0a5b2fe08f97950f38d0abdd0713591df",
+          "candidate": "bd077775f0f24bc30d91c59eb263ba2d2b5c3e40",
+          "inputCount": 28,
+          "allInputsBlobIdentical": true,
+          "deepEqualCoverageAndArchive": true,
+          "kinmenPartialVotes": [
+            6306,
+            3266,
+            2909,
+            2240,
+            1246
+          ],
+          "taichungInitialWinnerVotes": [
+            36278,
+            34566
+          ],
+          "remainingUnchanged": true
         }
       },
       "exclusions": [
@@ -7937,7 +8091,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "f2a89896fab4ccbdbc29fe362a3dd4218c11f85f"
+          "blob": "b429d3ee2b661c4c6b342bb43cccdf989936b5f7"
         },
         {
           "kind": "audit",
@@ -8056,7 +8210,28 @@
           "previousBlob": "e29bc5886c52e3ecdf6f0f4e1a605fc07507cf17",
           "independentDeepEqual": true,
           "scope": "assemblyByElectionCoverage exact selected row; previous 2 winners, roster and all unknown fields unchanged"
-        }
+        },
+        "verificationRuntimeDependencyNote": "固定 tests/* 专项可执行验证脚本是验证运行依赖，归入 runtime；reports/* 真实审计回执保留，所有测试 blob 仍逐项固定、不减门槛。",
+        "latestCompatibilityReplay": {
+          "base": "7adb4da0a5b2fe08f97950f38d0abdd0713591df",
+          "candidate": "bd077775f0f24bc30d91c59eb263ba2d2b5c3e40",
+          "inputCount": 28,
+          "allInputsBlobIdentical": true,
+          "deepEqualCoverageAndArchive": true,
+          "kinmenPartialVotes": [
+            6306,
+            3266,
+            2909,
+            2240,
+            1246
+          ],
+          "taichungInitialWinnerVotes": [
+            36278,
+            34566
+          ],
+          "remainingUnchanged": true
+        },
+        "dispatcherScopeBlocker": "原同仓分支 dot/research-1993-taichung-na-d3-official-winners 不属于当前受控 research/* 范围；仅保留已核回执，不直接关PR或改保护。"
       }
     },
     {

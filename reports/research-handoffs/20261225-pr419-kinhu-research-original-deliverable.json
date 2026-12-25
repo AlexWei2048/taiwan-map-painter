@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 419,
+  "researchHead": "b530436f06bae730a7860a38b962a46c3d238e69",
+  "reviewedAgainst": "19d5b04c1a8de67f31c2a70a2b051c770432ce46",
+  "preparedAgainst": "c202c3c4c87ed76c52f86ed4e8e07e647886cc58",
+  "scope": "narrow closure of fully preserved original research delivery, not verification of missing originals or whole official record",
+  "originalArchive": [
+    {
+      "path": "reports/research-handoffs/20261208-kinhu-2003-township-by-election.md",
+      "blob": "494c6cd2d4fe939010eae8df139972b4d99df379",
+      "alreadyInMain": false
+    },
+    {
+      "path": "sources/history-expansion/research/kinhu-2003-township-by-election/evidence.json",
+      "blob": "b773543c6d5ff5086ce94b64e7a43b5ca0b6ee0e",
+      "alreadyInMain": true
+    },
+    {
+      "path": "sources/history-expansion/research/kinhu-2003-township-by-election/kinhu-2003-precincts-raw.csv",
+      "blob": "de35ec8d72f998ee54c1ddd2d99fc7904072fcd8",
+      "alreadyInMain": false
+    },
+    {
+      "path": "sources/history-expansion/research/kinhu-2003-township-by-election/verify.py",
+      "blob": "6eddfdd05f0938b50e414691b7535af72faf5198",
+      "alreadyInMain": false
+    }
+  ],
+  "production": {
+    "path": "assets/history-by-elections.json",
+    "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+    "sourcePath": "sources/history-by-election-gazette-returns.json",
+    "sourceBlob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d",
+    "contests": 1,
+    "candidates": [
+      {
+        "name": "李成義",
+        "number": 1,
+        "votes": 1657,
+        "gender": "男",
+        "party": "中國國民黨",
+        "elected": true,
+        "incumbent": false,
+        "party_source_status": "secondary-by-election-nomination-crosschecked-primary-pending"
+      },
+      {
+        "name": "陳志強",
+        "number": 2,
+        "votes": 1246,
+        "gender": "男",
+        "party": "中國國民黨",
+        "elected": false,
+        "incumbent": false,
+        "party_source_status": "secondary-by-election-nomination-crosschecked-primary-pending"
+      },
+      {
+        "name": "陳永財",
+        "number": 3,
+        "votes": 1403,
+        "gender": "男",
+        "party": "中國國民黨",
+        "elected": false,
+        "incumbent": false,
+        "party_source_status": "secondary-by-election-nomination-crosschecked-primary-pending"
+      }
+    ],
+    "partialTurnout": {
+      "status": "reported-electorate-ballots-only",
+      "electorate": 9342,
+      "ballots": 4372,
+      "valid": null,
+      "invalid": null,
+      "reportedTurnoutPercent": 46.8,
+      "sources": [
+        "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt"
+      ],
+      "notes": "同期报道的选民及实投；有效和无效票原表待核；逐所票有差异，不用差额推填。"
+    },
+    "fullTurnout": null,
+    "geometry": null,
+    "sourceStatus": "secondary-primary-pending",
+    "originalResearchEvidenceEmbedded": true,
+    "sourceManifestCandidateRowsMatch": true
+  },
+  "actualOnline": [
+    {
+      "path": "assets/history-by-elections.json",
+      "status": 200,
+      "bytes": 1113408,
+      "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+      "sha256": "a66833aefb0242e9a56f3e4fd3d5a82bdd3ad9a8887d0fb77dbd44617e016819"
+    },
+    {
+      "path": "sources/history-by-election-gazette-returns.json",
+      "status": 200,
+      "bytes": 882708,
+      "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d",
+      "sha256": "6c8e3480f55b17283a526145c675c49cfeaae115a46966e5562eace61ba7aa2d"
+    }
+  ],
+  "replay": {
+    "coreBlob": "36f3b51efef0a6547f5a69438defbc2411664896",
+    "validationErrors": [],
+    "coverage": {
+      "id": "by:township:2003-06-28:金门县:金湖鎮",
+      "office": "township",
+      "year": 2003,
+      "date": "2003-06-28",
+      "county": "金门县",
+      "district": "金湖鎮",
+      "source": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
+      "turnoutSource": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
+      "townSource": null,
+      "sourceReview": "pending",
+      "status": "partial",
+      "tickets": "verified",
+      "turnout": "pending",
+      "town": "na",
+      "partialTurnout": true,
+      "towns": 0,
+      "number": {
+        "checked": 3,
+        "expected": 3
+      },
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 0,
+        "expected": 3
+      }
+    },
+    "tasks": [
+      {
+        "id": "by:township:2003-06-28:金门县:金湖鎮",
+        "office": "township",
+        "date": "2003-06-28",
+        "county": "金门县",
+        "district": "金湖鎮",
+        "field": "primary-source",
+        "priority": 2,
+        "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt"
+      },
+      {
+        "id": "by:township:2003-06-28:金门县:金湖鎮",
+        "office": "township",
+        "date": "2003-06-28",
+        "county": "金门县",
+        "district": "金湖鎮",
+        "field": "turnout",
+        "priority": 2,
+        "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt"
+      },
+      {
+        "id": "by:township:2003-06-28:金门县:金湖鎮",
+        "office": "township",
+        "date": "2003-06-28",
+        "county": "金门县",
+        "district": "金湖鎮",
+        "field": "party",
+        "priority": 4,
+        "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt"
+      }
+    ],
+    "rawCsvRows": 10,
+    "rawSums": [
+      1667,
+      1246,
+      1403
+    ],
+    "reportedTotals": [
+      1657,
+      1246,
+      1403
+    ],
+    "difference": 10,
+    "candidateVoteSum": 4306,
+    "ballotsLessCandidateSum": 66,
+    "interpretation": "10-vote difference stays unlocated; 66 is arithmetic only, not an invalid-ballot count. CSV remains research-only."
+  },
+  "sourceRecheck": [
+    {
+      "id": "news-results",
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
+      "method": "independent public webpage body open 2026-12-25",
+      "result": "candidate totals and ten station rows match transcription; county election commission totals reported; print page 3 not available, no original file hash claim"
+    },
+    {
+      "id": "cna-chen-zhqiang-registration",
+      "url": "https://www.matsu-news.gov.tw/news/article/165515",
+      "method": "independent public webpage body open",
+      "result": "candidate recommendation at registration matches; no signed recommendation form"
+    },
+    {
+      "id": "kmdn-chen-yongcai-registration",
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/113484/?cprint=pt",
+      "method": "independent public webpage body open",
+      "result": "both 陳永財 and 李成義 named KMT recommendations at registration; no original signed form"
+    },
+    {
+      "id": "kinhu-acting-office",
+      "url": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B",
+      "method": "official indexed page full text independently checked; direct open unavailable; prior independent PR419 review direct text",
+      "result": "陳雲軒 acting 2003-03-01 through 2003-07-11; 2003-06-28 election and all candidate non-incumbency supported; no new binary hash claim"
+    }
+  ],
+  "retainedTaskKeys": [
+    "by:township:2003-06-28:金门县:金湖鎮#primary-source",
+    "by:township:2003-06-28:金门县:金湖鎮#turnout",
+    "by:township:2003-06-28:金门县:金湖鎮#party",
+    "village:by:township:2003-06-28:金门县:金湖鎮"
+  ],
+  "retainedVillageFields": [
+    "actual_scope",
+    "election_date_roster",
+    "original_returns",
+    "statistics",
+    "boundary",
+    "mapping"
+  ],
+  "queueSnapshots": [
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58"
+    },
+    {
+      "path": "reports/village-by-election-queue.json",
+      "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+    }
+  ],
+  "taskDelta": 0,
+  "netNewData": 0,
+  "netNewMaps": 0,
+  "exclusions": [
+    "Official signed result table and 2003-06-29 print page 3 not obtained.",
+    "Raw precinct CSV and +10 conflict remain withheld from production, no station allocation or derived invalid votes.",
+    "Electorate and ballots remain reported-only; valid and invalid ballots remain null.",
+    "All 3 recommendation fields are secondary/pending (not official signed recommendation); source verification pending.",
+    "Village roster, geometry, precinct mapping and full village returns/statistics remain missing."
+  ],
+  "closureApprovedForOriginalDeliveryOnly": true
+}

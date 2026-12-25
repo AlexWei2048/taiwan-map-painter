@@ -19,9 +19,18 @@ test('Taichung 2005 keeps the verified set and refuses ambiguous or conflicting 
  assert(!loc(s,f,{...p,version:'invalid'}).size);
  b.set('group',{memberIds:[shape.id]});assert(!loc().has(u.id));
 });
-test('Kaohsiung 2016 aggregate rows stay whole and drop out on missing members',()=>{
- const {s,f,loc}=fixture('2016-legislative-mountain','64000');
- const [id,x]=[...loc()].find(([,x])=>x.memberIds?.length>1);
- assert.equal(x.memberIds.length,s.units.find(u=>u.id===id).nameOfficial.split('、').length);
- assert(!loc(s,f.filter(a=>a.id!==x.memberIds[0])).has(id));
+test('Kaohsiung 2016 upgraded whole groups replace fallback without duplicate coloring; missing fallback member fails closed',()=>{
+ const {s,p,f,m,b,loc}=fixture('2016-legislative-mountain','64000');
+ const old=require('../reports/research-handoffs/20261225-indigenous2016-kaohsiung-changhua-groups/proof.json').views['64000'],supplement=require('../reports/research-handoffs/20261225-kaohsiung2016-union-resolution/proof.json');
+ assert.equal(m.size,332);assert.equal(b.size,55);assert.equal(loc().size,0);
+ assert.equal(supplement.removedIds.length,91);
+ for(const shape of supplement.shapes){const u=s.units.find(u=>u.id===shape.reportingId),group=b.get(u.id);assert.ok(group.wholeGroupOnly);assert.deepEqual(group.memberIds,shape.memberIds);assert.equal(group.memberIds.length,u.nameOfficial.split('、').length);assert.ok(!loc().has(u.id));}
+ // Replay the original pre-upgrade 52-group fixture from the byte-pinned base geometry and proof.
+ const oldFeatures=require('../'+old.oldFile).filter(x=>!old.removedIds.includes(x.id)).concat(old.shapes);
+ const priorGroups=new Map([...b].filter(([id])=>!supplement.groups.some(x=>x.id===id)));
+ assert.equal(priorGroups.size,52);
+ const fallback=(geo=oldFeatures)=>C.displayLocations(s,p,geo,m,priorGroups,g);
+ const oldLocations=fallback();assert.equal(oldLocations.size,3);
+ for(const shape of supplement.shapes){const x=oldLocations.get(shape.reportingId);assert.ok(x?.locationOnly);assert.deepEqual(x.memberIds,shape.memberIds);assert.ok(!fallback(oldFeatures.filter(a=>a.id!==x.memberIds[0])).has(shape.reportingId));}
+ assert.ok(!b.has('64:000:01:260:A003'));assert.ok(!loc().has('64:000:01:260:A003'));
 });

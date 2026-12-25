@@ -5,10 +5,21 @@ test('1989 provincial archived seats distinguish county and cross-county ballots
  const rows=await A.loadProvincial(fetcher),m=A.model(rows,'provincial-council');
  assert.equal(rows.length,157);assert.equal(m.counties.length,21);assert.equal(m.special.length,3);
  assert.equal(m.counties.reduce((n,g)=>n+g.seats,0),73);assert.equal(m.special.reduce((n,g)=>n+g.seats,0),4);
- assert.equal(m.counties.reduce((n,g)=>n+g.confirmed,0),7);assert.equal(m.counties.reduce((n,g)=>n+g.confirmedParty,0),2);
- assert.equal(rows.filter(r=>r.gender!==null).length,44);assert.equal(rows.filter(r=>r.registrationRecommendationVerified).length,16);assert.equal(rows.filter(r=>r.votesVerified).length,28);
+ // Replay the pre-notice baseline, then prove every new confirmation comes from the exact notice row.
+ const rawPath='sources/history-expansion/provincial-council-1989-secondary-staging.json',raw=JSON.parse(await fs.readFile(path.join(__dirname,'..',rawPath),'utf8')),notice=raw.localResearch.initialWinnerNotice;
+ const priorRaw=structuredClone(raw);delete priorRaw.localResearch.initialWinnerNotice;
+ const before=await A.loadProvincial(async p=>p===rawPath?{ok:true,json:async()=>priorRaw}:fetcher(p)),beforeMap=A.model(before,'provincial-council');
+ assert.equal(beforeMap.counties.reduce((n,g)=>n+g.confirmed,0),7);assert.equal(beforeMap.counties.reduce((n,g)=>n+g.confirmedParty,0),2);assert.equal(before.filter(r=>r.gender!==null).length,44);
+ assert.equal(m.counties.reduce((n,g)=>n+g.confirmed,0),73);assert.equal(m.counties.reduce((n,g)=>n+g.confirmedParty,0),11);
+ assert.deepEqual(m.special.map(g=>[g.seats,g.confirmed,g.confirmedParty]),[[1,1,1],[1,1,0],[2,1,0]]);
+ assert.equal(rows.filter(r=>r.gender!==null).length,99);assert.equal(rows.filter(r=>r.registrationRecommendationVerified).length,16);assert.equal(rows.filter(r=>r.votesVerified).length,28);
+ const invariant=r=>[r.county,r.district,r.ballot,r.number,r.name,r.votes,r.party,r.listedParty,r.recommendationAsPrinted,r.registrationRecommendationVerified,r.votesVerified,r.reportedElected,r.statistics];
+ assert.deepEqual(rows.map(invariant),before.map(invariant));assert.equal(rows.filter(r=>r.elected===false).length,6);assert.equal(rows.filter(r=>r.elected===null).length,75);
+ const reviewed=rows.filter(r=>r.initialElectedEvidence);assert.equal(reviewed.length,76);
+ for(const r of reviewed){const original=notice.rows.find(x=>x.accepted&&x.number===r.number&&x.name===r.name&&x.ballot===r.ballot&&x.votes===r.votes);assert.ok(original);assert.equal(r.gender,original.gender);assert.equal(r.elected,true)}
+ assert.deepEqual(rows.filter(r=>r.ballot!=='regional'&&r.elected===true).map(r=>[r.name,r.votes]),[['楊仁福',21513],['陳建年',15307],['林春德',19821]]);
+ const held=rows.find(r=>r.ballot==='mountain'&&r.number===5);assert.equal(held.name,'曾華德');assert.equal(held.votes,20575);assert.equal(held.elected,null);assert.equal(held.initialElectedEvidence,undefined);assert.equal(notice.rows.find(x=>!x.accepted).votes,20567);
  const t=rows.find(r=>r.county==='台北县'&&r.number===13);assert.equal(t.gender,'男');assert.equal(t.recommendationAsPrinted,null);assert.equal(t.listedParty,true);assert.equal(t.elected,null);
- assert(rows.filter(r=>r.ballot!=='regional').every(r=>r.elected===null));
  assert(!m.counties.some(g=>['台北市','高雄市','金门县','连江县'].includes(g.name)));
 });
 test('1991 assembly county map never assigns minority seats or unverified old list positions to counties',async()=>{

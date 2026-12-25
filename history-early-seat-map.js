@@ -63,6 +63,31 @@ function geographicLookup(m){
 // Reuse the already archived, individually matched evidence. The original
 // legal district rows remain the only source of totals; local minority votes
 // are never added to them, and registration evidence is not a final result.
+// CEC initial-winner gazette: keep the original vote variant isolated, accept exact rows only.
+function provincialInitialWinners(raw,rows){
+ const p=raw?.localResearch?.initialWinnerNotice;if(!p)return rows;
+ const fail=()=>{throw Error('1989省议员首次当选公告核验不符')};
+ if(raw.office!=='provincial-council'||raw.date!=='1989-12-02'||p.schemaVersion!==1||p.office!==raw.office||p.pollingDate!==raw.date||p.noticeDate!=='1989-12-09'||p.noticeNumber!=='七十八中選一字第二七八二九號'||p.source?.catalogId!=='D8904193'||p.source.sha256!=='5090aa30b65c07e939bb9a3fe1d2defa39f3587de33185f74997c43df24ed6b6'||p.source.originalImageReviewed!==true||p.rows?.length!==77||p.sourceDistrictSequence?.length!==24)fail();
+ const sequence=p.sourceDistrictSequence.flatMap(([district,count])=>Array(count).fill(district)),keys=new Map(),seen=new Set(),counts=new Map();
+ if(sequence.length!==77||new Set(p.sourceDistrictSequence.map(x=>x[0])).size!==24)fail();
+ for(const [i,x] of p.rows.entries()){
+  const c=raw.contests.find(c=>c.district===x.district&&c.electorate===x.ballot&&(c.county||'')===x.county),v=c?.candidates.find(v=>v.name===x.name&&v.number===x.number),k=JSON.stringify([norm(x.district),x.number]);
+  const page=i<18?1:i<42?2:i<66?3:4;
+  if(!v||v.votes!==x.stagingVotes||x.initialElected!==true||v.elected!==true||!['男','女'].includes(x.gender)||x.district!==sequence[i]||x.pdfPage!==page||x.printedPage!==page+5||seen.has(k))fail();
+  seen.add(k);counts.set(c.district,(counts.get(c.district)||0)+1);
+  if(!x.accepted){if(x.name!=='曾華德'||x.ballot!=='mountain'||x.votes!==20567||x.stagingVotes!==20575||x.number!==5)fail();continue}
+  if(x.votes!==v.votes)fail();keys.set(k,x);
+ }
+ if(keys.size!==76||raw.contests.some(c=>counts.get(c.district)!==c.sourceSeats))fail();
+ let matched=0;
+ const output=rows.map(r=>{const x=keys.get(JSON.stringify([r.district,r.number]));if(!x)return r;
+  if(r.name!==norm(x.name)||r.county!==norm(x.county)||r.ballot!==x.ballot||r.votes!==x.votes||r.reportedElected!==true||r.elected===false||r.gender!=null&&r.gender!==x.gender)fail();
+  matched++;
+  return {...r,elected:true,gender:x.gender,initialElectedEvidence:p.source.url,initialElectedNotice:p.noticeNumber,sourceStatus:r.sourceStatus+'；初次当选公告及性别原印已核，其他字段原有口径保留'};
+ });
+ if(matched!==76)fail();
+ return output;
+}
 function provincialEvidence(raw,k,y,t,b,h){
  const a=y.records.find(x=>x.date==='1989-12-02'&&x.nature==='regular'&&x.ballotType==='regional');
  if(k.office!=='provincial-council'||k.date!=='1989-12-02'||!a||
@@ -92,7 +117,7 @@ function provincialEvidence(raw,k,y,t,b,h){
    r.chronicleRecommendationAsPrinted=x.results_recommendation_as_printed??null;
   }
  }
- return rows;
+ return provincialInitialWinners(raw,rows);
 }
 async function loadProvincial(fetcher=root.fetch){
  const read=async name=>{const r=await fetcher('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('省议员档案读取失败：'+name);return r.json()};
@@ -162,7 +187,7 @@ function matchArchiveTownShapes(features,m,normalize=norm){
  if(selected.length!==names.size||selected.some(f=>!names.has(key(f)))||new Set(selected.map(key)).size!==names.size)throw Error('当届行政区匹配待核');
  return selected;
 }
-const api={matchArchiveTownShapes,provincial,provincialEvidence,model,geographicLookup,groupDisplayName,loadProvincial,townKey,assemblySummary,specialByElectionModel};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
+const api={matchArchiveTownShapes,provincial,provincialInitialWinners,provincialEvidence,model,geographicLookup,groupDisplayName,loadProvincial,townKey,assemblySummary,specialByElectionModel};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryEarlySeatMap=api;
 const el=(tag,t,cls)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;if(cls)n.className=cls;return n};
 const svg=(tag,attrs={})=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));return n};

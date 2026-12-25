@@ -67,7 +67,8 @@ test('Historical reference layers are restricted to the relevant dates and ballo
     assert.equal(plan.exactElectionDayBoundary,false);assert.equal(plan.date,'2015-10-01');assert.equal(b.size,rows.length);assert.equal(m.size,view.oldSingles);assert.equal(plan.files[0],view.file);assert.equal(union.length,rows.length);
     for(const row of rows){const g=b.get(row.id),u=s.units.find(x=>x.id===row.id),p=view.groups.find(x=>x.id===row.id);assert.ok(g?.wholeGroupOnly);assert.deepEqual(g.memberIds,p.memberIds);assert.ok(f.every(x=>!g.memberIds.includes(x.id)));assert.ok(!m.has(row.id));assert.equal(u.nameOfficial,row.nameOfficial);assert.deepEqual(u.votes,row.votes);assert.deepEqual(u.statistics,row.statistics);if(!u.statistics.valid_votes)assert.equal(V.result(u,s.candidates).leaders.length,0);}
    }else if(s.year===2016&&['64000','10007'].includes(s.countyCode)&&s.office==='legislative'){
-    const evidence=read('reports/research-handoffs/20261225-indigenous2016-kaohsiung-changhua-groups/proof.json'),view=evidence.views[s.countyCode],rows=evidence.cases[s.ballot+'-'+s.countyCode];
+    const evidence=read('reports/research-handoffs/20261225-indigenous2016-kaohsiung-changhua-groups/proof.json'),view={...evidence.views[s.countyCode]},rows=[...evidence.cases[s.ballot+'-'+s.countyCode]];
+    if(s.countyCode==='64000'){const supplement=read('reports/research-handoffs/20261225-kaohsiung2016-union-resolution/proof.json');assert.equal(rows.length,52);assert.equal(view.oldSingles,332);assert.equal(supplement.cases[s.ballot+'-'+s.countyCode].length,3);assert.equal(supplement.removedIds.length,91);view.groups=[...view.groups,...supplement.groups];rows.push(...supplement.cases[s.ballot+'-'+s.countyCode]);assert.ok(!b.has('64:000:01:260:A003'));}
     assert.equal(plan.exactElectionDayBoundary,false);assert.equal(plan.date,'2015-10-01');assert.equal(b.size,rows.length);assert.equal(m.size,view.oldSingles);assert.equal(plan.files[0],view.file);assert.equal(union.length,rows.length);
     for(const row of rows){const g=b.get(row.id),u=s.units.find(x=>x.id===row.id),p=view.groups.find(x=>x.id===row.id);assert.ok(g?.wholeGroupOnly);assert.deepEqual(g.memberIds,p.memberIds);assert.ok(f.every(x=>!g.memberIds.includes(x.id)));assert.ok(!m.has(row.id));assert.equal(u.nameOfficial,row.nameOfficial);assert.deepEqual(u.votes,row.votes);assert.deepEqual(u.statistics,row.statistics);if(!u.statistics.valid_votes)assert.equal(V.result(u,s.candidates).leaders.length,0);}
    }else if(s.countyCode==='10013'&&s.year===2012){
@@ -94,7 +95,7 @@ test('Historical reference layers are restricted to the relevant dates and ballo
  assert.equal(wholeUnionCases,77);assert.deepEqual(wholeUnionCaseCounts,{'09007':26,'10015':6,'10013':23,'10018':10,'64000':2,'10007':2,'10010':2,'67000':4,'10016':2});
  // 2005 roster proof adds 531 mayor + 531 regional council + 554 assembly + 525 township strict links; 2004 adds 29 Wanli/Zhongpu and 672 bracketed references; whole-group logic unchanged.
  // 2009 Zhunan 21 × 5 and Penghu 32 × 3: 105 + 96 new individually verified reference links, zero combined-group change.
- assert.deepEqual([gains,groups],[326944+531+531+554+525+29+672+178+111+605+145+105+96+160+145+640+145,277+15+55+59+60+2+120+16+4+20+48+24+3+8+14]);
+ assert.deepEqual([gains,groups],[326944+531+531+554+525+29+672+178+111+605+145+105+96+160+145+640+145,277+15+55+59+60+2+120+16+4+20+48+24+3+8+14+6]);
 });
 test('Offshore maps bind only date-specific legal ballots, never split returns, and check every member',()=>{
  const reconcile=require('../scripts/village-reconciliation.cjs').reconcile;
