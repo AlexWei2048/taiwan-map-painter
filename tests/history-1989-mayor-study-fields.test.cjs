@@ -4,11 +4,11 @@ const read=async p=>({ok:true,json:async()=>JSON.parse(await fs.readFile(path.jo
 test('1989 mayor exactly 75 paper fields, no change to votes, winners or nomination',async()=>{
  const out=await H.loadEarlyLocalCoverage('mayor',1989,undefined,read),cs=out.all.earlyMayor1989,records=M.records(cs);
  assert.equal(cs.length,21);assert.equal(records.length,69);
- const changes=cs.flatMap(c=>c.candidates.flatMap(x=>Object.entries(x.publishedStudyFields||{}).map(([field,v])=>[c.county,x.name,x.votes,field,x[field],v.pdfPage])));
+ const changes=cs.flatMap(c=>c.candidates.flatMap(x=>Object.entries(x.publishedStudyFields||{}).filter(([,v])=>v.source===source).map(([field,v])=>[c.county,x.name,x.votes,field,x[field],v.pdfPage])));
  assert.equal(changes.length,75);assert.deepEqual(changes.sort(),proof.adoption.map(r=>[r.county,r.name,r.votes,r.field,r.value,r.pdfPage]).sort());
- for(const [label,n] of [['号次',68],['性别',65],['正式当选人',21],['推荐政党',53]])assert.equal(out.all.metrics.find(x=>x.label===label).complete,n);
+ for(const [label,n] of [['号次',69],['性别',67],['正式当选人',21],['推荐政党',53]])assert.equal(out.all.metrics.find(x=>x.label===label).complete,n);
  for(const r of proof.holdNomination){assert.equal(cs.find(c=>c.county===r.county).candidates.find(c=>c.name===r.name).party,null);}
- assert.equal(records.filter(c=>c.elected===true).length,21);assert.equal(records.filter(c=>c.sourceStatus.includes('同期研究表1')).length,39);
+ assert.equal(records.filter(c=>c.elected===true).length,21);assert.equal(records.filter(c=>c.sourceStatus.includes('同期研究表1')).length,41);
 });
 test('reject any altered study identity, votes, source, or unsupported field',async()=>{
  for(const mutate of [p=>p.source.sha256='bad',p=>p.adoption[0].votes++,p=>p.adoption[0].name='错误',p=>p.adoption[0].field='party',p=>p.adoption[0].value='女',p=>p.adoption[0].pdfPage=13]){

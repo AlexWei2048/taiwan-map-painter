@@ -4,7 +4,7 @@ test('New historical map and official announcement data are loaded without stale
  for(const f of ['index.html','map-v60.html'])assert.ok(read(f).includes('history-loader.js?v=20261224-miaoli2009-toufen-v1'),f);
  const loader=read('history-loader.js'),map=read('history-villages.js');
  for(const name of ['history-village-core.js','history-villages.js','history-by-election-core.js','history-by-election-ui.js']){
-  const last=[...loader.matchAll(new RegExp("'"+name.replaceAll('.','\\.')+"':'([^']+)'",'g'))].at(-1);assert.equal(last?.[1],name==='history-by-election-core.js'?'20261224-chiayi2006-scope-hold-v1':name.includes('by-election')?by:v,name);
+  const last=[...loader.matchAll(new RegExp("'"+name.replaceAll('.','\\.')+"':'([^']+)'",'g'))].at(-1);assert.equal(last?.[1],name==='history-by-election-core.js'?'20261224-chiayi2006-scope-hold-v1':name.includes('by-election')?by:name==='history-village-core.js'?v+'-pingtung2009-single-v1':v,name);
  }
  for(const c of ['10001', '10004', '10005', '10008', '10010', '10011', '10012', '10013', '10014', '10015', '10019'])assert.ok(map.includes('assets/village-elections/2004-president-regional/'+c+'.json'));
  for(const office of ['mayor','council'])assert.ok(map.includes('assets/village-elections/2006-'+office+'-regional/64000.json'));
