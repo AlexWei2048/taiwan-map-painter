@@ -8,7 +8,8 @@ test('2018 New Taipei regional corrected official data and historical references
  a.deepEqual([ev.earlyPrinted.villageVotes,ev.formalNotice.districtVotes,ev.courtRecountCertified],[8,16532,false]);
  const district=s.units.filter(u=>u.districtCode==='04');a.equal(district.reduce((n,u)=>n+u.votes.find(([id])=>id.endsWith(':18'))[1],0),16532);
  const p=V.shardGeometrySelection(registry,s),g=V.shardReferenceMatches(s,p.files.flatMap(j));
- a.equal(p.date,'2018-11-30');a.equal(p.exactElectionDayBoundary,false);a.equal(g.size,1027);a.ok(g.has(u.id));
+ a.equal(p.date,'2018-11-30');a.equal(p.exactElectionDayBoundary,false);a.equal(g.size,1030);a.ok(g.has(u.id));
+ for(const id of ['65000080016','65000110013','65000280001']){const matches=[...g.values()].filter(f=>f.id===id);a.equal(matches.length,1,`repaired same-date reference ${id}`);}
  const bad=structuredClone(s);bad.units.find(u=>u.id===ev.scope.unitId).votes.find(([id])=>id.endsWith(':18'))[1]=8;
  a.ok(R.reconcile(bad).issues.length>0);
 });
