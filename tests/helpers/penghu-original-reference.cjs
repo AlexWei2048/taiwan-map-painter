@@ -14,6 +14,8 @@ function originalReferenceMatches(core,shard,features){
   assert.ok(shard.units.some(u=>u.id===s.unitId&&(u.nameOfficial==='時裡里'||u.nameOfficial==='嵵裡里')),s.unitId+' exact Shili unit');
   supplements.push({[s.unitId]:s.mapId});
  }
+ const early=shard.countyCode==='10015'&&require('../../reports/research-handoffs/20261225-hualien-early-shared-retrace/proof.json').cases[[shard.year,shard.office,shard.ballot].join('-')];
+ if(early&&features.some(f=>early.rows.some(r=>r.geoId===f.id)))supplements.push(Object.fromEntries(early.rows.map(r=>[r.unit.id,r.geoId])));
  if(!supplements.length)return matches;
  const prior=shard.historicalReferenceScope?.unitCodes||{},seen=new Set();
  for(const supplement of supplements)for(const [id,code] of Object.entries(supplement)){

@@ -1,0 +1,853 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-25",
+  "baseCommit": "5f34b4fad051b20d6d7811d281c2618b70657be7",
+  "baseDataBlobs": {
+    "plains": "e89b37075dae4f9965b5ebd0d916ea91de7ee72c",
+    "mountain": "ef72defe4b90fb2d86d415d1710d1598085d59de"
+  },
+  "scope": "2026-11-28 Hsinchu county council plains D12 and mountain D13; five original whole groups and one direct village; no member allocation",
+  "sources": {
+    "archive": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "archiveSHA256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "retainedOriginalPath": "sources/pr-archive/printed-batch2/822/cec-hsinchu-county-table-3-2.xls.gz",
+    "retainedGzipSHA256": "0060d691b7c225630619903622a1be489e229cf65b7a9cc2f8198d1de0c712e1",
+    "retainedGzipBytes": 106823,
+    "workbookSHA256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+    "workbookBytes": 404480,
+    "notice": "https://web.cec.gov.tw/api/file/c5a7f6ba-2d08-4b58-9ea4-7fe941286b3f.pdf",
+    "noticeSHA256": "82fb7f280c961b829e25e199c0c65ce95db3faced2928a3113b4f4ebe63fcfdf",
+    "noticeBytes": 790782,
+    "noticeActualHTTP": 200,
+    "noticePages": [
+      23,
+      24,
+      25,
+      39
+    ],
+    "knownAmendment": "https://web.cec.gov.tw/api/file/907f1421-0d02-4d66-95e4-21ca17903c4b.pdf",
+    "amendmentUnaffectedStations": [
+      "0243",
+      "0263",
+      "0436",
+      "0261"
+    ],
+    "stationEvidence": "2026-council-[plains/mountain]-10004.json",
+    "core": "assets/history-2026.json"
+  },
+  "rows": [
+    {
+      "ballot": "plains",
+      "cid": "council:10004:12",
+      "station": "0243",
+      "unitId": "2026-11-28:council:10004:12:新埔鎮:照門里、鹿鳴里",
+      "reportingKey": "ad0cd3196ebac67b212fcbe5",
+      "town": "新埔鎮",
+      "townCode": "10004030",
+      "labels": [
+        "照門里",
+        "鹿鳴里"
+      ],
+      "sourceGrain": "original_combined_village_reporting_unit",
+      "bookRows": [
+        254,
+        255
+      ],
+      "rawLabelLines": [
+        "照門里、",
+        "鹿鳴里"
+      ],
+      "stats": {
+        "valid_votes": 0,
+        "invalid_votes": 0,
+        "ballots_cast": 0,
+        "registered_voters": 5
+      },
+      "votes": {
+        "council:10004:12:002": 0,
+        "council:10004:12:001": 0
+      },
+      "notice": {
+        "page": 23,
+        "town": "新埔鎮",
+        "generalVillage": "照門里",
+        "generalNeighbor": "7-17",
+        "indigenousVillage": "照門里\n鹿鳴里",
+        "indigenousNeighbor": "全里",
+        "ballot": "平地/山地",
+        "notes": ""
+      },
+      "zeroOutside": [
+        {
+          "station": "0242",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 253,
+            "continuationRows": []
+          },
+          "labels": [
+            "照門里"
+          ],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "notice": {
+            "page": 23,
+            "town": "新埔鎮",
+            "generalVillage": "照門里",
+            "generalNeighbor": "1-6",
+            "indigenousVillage": "",
+            "indigenousNeighbor": "",
+            "ballot": "",
+            "notes": "山地原住民至第0243\n號投開票所"
+          },
+          "alreadyFormal": false
+        },
+        {
+          "station": "0245",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 257,
+            "continuationRows": []
+          },
+          "labels": [
+            "鹿鳴里"
+          ],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "notice": {
+            "page": 23,
+            "town": "新埔鎮",
+            "generalVillage": "鹿鳴里",
+            "generalNeighbor": "全里",
+            "indigenousVillage": "鹿鳴里",
+            "indigenousNeighbor": "全里",
+            "ballot": "",
+            "notes": "平地/山地原住民議員\n票移至第0243號投開\n票所"
+          },
+          "alreadyFormal": false
+        }
+      ],
+      "townRaw": {
+        "valid_votes": 40,
+        "invalid_votes": 1,
+        "ballots_cast": 41,
+        "registered_voters": 89,
+        "council:10004:12:002": 6,
+        "council:10004:12:001": 34
+      },
+      "townParentVotes": {
+        "council:10004:12:001": 34,
+        "council:10004:12:002": 6
+      },
+      "scopeReason": "Original complete combined reporting scope; exact members in contemporary notice; all other member station values zero and no member allocation."
+    },
+    {
+      "ballot": "plains",
+      "cid": "council:10004:12",
+      "station": "0263",
+      "unitId": "2026-11-28:council:10004:12:關西鎮:東興里、西安里、南山里",
+      "reportingKey": "d3a06fbde923c76d0c8001ed",
+      "town": "關西鎮",
+      "townCode": "10004040",
+      "labels": [
+        "東興里",
+        "西安里",
+        "南山里"
+      ],
+      "sourceGrain": "original_combined_village_reporting_unit",
+      "bookRows": [
+        276,
+        277,
+        278
+      ],
+      "rawLabelLines": [
+        "東興里、",
+        "西安里、",
+        "南山里"
+      ],
+      "stats": {
+        "valid_votes": 4,
+        "invalid_votes": 0,
+        "ballots_cast": 4,
+        "registered_voters": 9
+      },
+      "votes": {
+        "council:10004:12:002": 1,
+        "council:10004:12:001": 3
+      },
+      "notice": {
+        "page": 24,
+        "town": "關西鎮",
+        "generalVillage": "西安里",
+        "generalNeighbor": "1-6,10-\n12",
+        "indigenousVillage": "西安里\n東興里\n南山里",
+        "indigenousNeighbor": "全里",
+        "ballot": "平地/山地",
+        "notes": ""
+      },
+      "zeroOutside": [
+        {
+          "station": "0262",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 275,
+            "continuationRows": []
+          },
+          "labels": [
+            "東興里"
+          ],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "notice": {
+            "page": 24,
+            "town": "關西鎮",
+            "generalVillage": "東興里",
+            "generalNeighbor": "全里",
+            "indigenousVillage": "東興里",
+            "indigenousNeighbor": "全里",
+            "ballot": "",
+            "notes": "平地原住民議員票移\n至第0263號投開票所"
+          },
+          "alreadyFormal": false
+        },
+        {
+          "station": "0264",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 279,
+            "continuationRows": []
+          },
+          "labels": [
+            "西安里"
+          ],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "notice": {
+            "page": 25,
+            "town": "關西鎮",
+            "generalVillage": "西安里",
+            "generalNeighbor": "7-9",
+            "indigenousVillage": "",
+            "indigenousNeighbor": "",
+            "ballot": "",
+            "notes": "平地/山地原住民至第\n0263號投開票所"
+          },
+          "alreadyFormal": false
+        },
+        {
+          "station": "0266",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 281,
+            "continuationRows": []
+          },
+          "labels": [
+            "南山里"
+          ],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "notice": {
+            "page": 25,
+            "town": "關西鎮",
+            "generalVillage": "南山里",
+            "generalNeighbor": "全里",
+            "indigenousVillage": "南山里",
+            "indigenousNeighbor": "全里",
+            "ballot": "山地",
+            "notes": "平地原住民議員票移\n至第0263號投開票所"
+          },
+          "alreadyFormal": false
+        }
+      ],
+      "townRaw": {
+        "valid_votes": 144,
+        "invalid_votes": 2,
+        "ballots_cast": 146,
+        "registered_voters": 236,
+        "council:10004:12:002": 38,
+        "council:10004:12:001": 106
+      },
+      "townParentVotes": {
+        "council:10004:12:001": 106,
+        "council:10004:12:002": 38
+      },
+      "scopeReason": "Original complete combined reporting scope; exact members in contemporary notice; all other member station values zero and no member allocation."
+    },
+    {
+      "ballot": "plains",
+      "cid": "council:10004:12",
+      "station": "0436",
+      "unitId": "2026-11-28:council:10004:12:橫山鄉:新興村、大肚村",
+      "reportingKey": "08a6d499dce0961f413caf22",
+      "town": "橫山鄉",
+      "townCode": "10004080",
+      "labels": [
+        "新興村",
+        "大肚村"
+      ],
+      "sourceGrain": "original_combined_village_reporting_unit",
+      "bookRows": [
+        457,
+        458
+      ],
+      "rawLabelLines": [
+        "新興村、",
+        "大肚村"
+      ],
+      "stats": {
+        "valid_votes": 4,
+        "invalid_votes": 0,
+        "ballots_cast": 4,
+        "registered_voters": 8
+      },
+      "votes": {
+        "council:10004:12:002": 0,
+        "council:10004:12:001": 4
+      },
+      "notice": {
+        "page": 39,
+        "town": "橫山鄉",
+        "generalVillage": "大肚村",
+        "generalNeighbor": "11-12",
+        "indigenousVillage": "大肚村\n新興村",
+        "indigenousNeighbor": "全村\n8-14",
+        "ballot": "平地/山地",
+        "notes": ""
+      },
+      "zeroOutside": [
+        {
+          "station": "0433",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 454,
+            "continuationRows": []
+          },
+          "labels": [
+            "新興村"
+          ],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "notice": {
+            "page": 39,
+            "town": "橫山鄉",
+            "generalVillage": "新興村",
+            "generalNeighbor": "1-7",
+            "indigenousVillage": "新興村",
+            "indigenousNeighbor": "1-7",
+            "ballot": "山地",
+            "notes": ""
+          },
+          "alreadyFormal": false
+        },
+        {
+          "station": "0434",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 455,
+            "continuationRows": []
+          },
+          "labels": [
+            "新興村"
+          ],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "notice": {
+            "page": 39,
+            "town": "橫山鄉",
+            "generalVillage": "新興村",
+            "generalNeighbor": "8-14",
+            "indigenousVillage": "新興村",
+            "indigenousNeighbor": "8-14",
+            "ballot": "山地",
+            "notes": "平地原住民議員票移\n至第0436號投開票所"
+          },
+          "alreadyFormal": false
+        },
+        {
+          "station": "0435",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 456,
+            "continuationRows": []
+          },
+          "labels": [
+            "大肚村"
+          ],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "notice": {
+            "page": 39,
+            "town": "橫山鄉",
+            "generalVillage": "大肚村",
+            "generalNeighbor": "1-10",
+            "indigenousVillage": "大肚村",
+            "indigenousNeighbor": "1-10",
+            "ballot": "山地",
+            "notes": "平地原住民至第0436\n號投開票所"
+          },
+          "alreadyFormal": false
+        }
+      ],
+      "townRaw": {
+        "valid_votes": 20,
+        "invalid_votes": 3,
+        "ballots_cast": 23,
+        "registered_voters": 37,
+        "council:10004:12:002": 3,
+        "council:10004:12:001": 17
+      },
+      "townParentVotes": {
+        "council:10004:12:001": 17,
+        "council:10004:12:002": 3
+      },
+      "scopeReason": "Original complete combined reporting scope; exact members in contemporary notice; all other member station values zero and no member allocation."
+    },
+    {
+      "ballot": "plains",
+      "cid": "council:10004:12",
+      "station": "0261",
+      "unitId": "2026-11-28:council:10004:12:新埔鎮:北平里",
+      "reportingKey": "2ed3185cbda9027c14d21299",
+      "town": "新埔鎮",
+      "townCode": "10004030",
+      "labels": [
+        "北平里"
+      ],
+      "sourceGrain": "original_single_village_reporting_unit",
+      "bookRows": [
+        273
+      ],
+      "rawLabelLines": [
+        "北平里"
+      ],
+      "stats": {
+        "valid_votes": 1,
+        "invalid_votes": 0,
+        "ballots_cast": 1,
+        "registered_voters": 2
+      },
+      "votes": {
+        "council:10004:12:002": 0,
+        "council:10004:12:001": 1
+      },
+      "notice": {
+        "page": 24,
+        "town": "新埔鎮",
+        "generalVillage": "北平里",
+        "generalNeighbor": "全里",
+        "indigenousVillage": "北平里\n南平里",
+        "indigenousNeighbor": "全里",
+        "ballot": "平地/山地",
+        "notes": ""
+      },
+      "zeroOutside": [
+        {
+          "station": "0260",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 272,
+            "continuationRows": []
+          },
+          "labels": [
+            "南平里"
+          ],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "notice": {
+            "page": 24,
+            "town": "新埔鎮",
+            "generalVillage": "南平里",
+            "generalNeighbor": "全里",
+            "indigenousVillage": "南平里",
+            "indigenousNeighbor": "全里",
+            "ballot": "",
+            "notes": "山地原住民議員票移\n至第0261號投開票所"
+          },
+          "alreadyFormal": true
+        }
+      ],
+      "townRaw": {
+        "valid_votes": 40,
+        "invalid_votes": 1,
+        "ballots_cast": 41,
+        "registered_voters": 89,
+        "council:10004:12:002": 6,
+        "council:10004:12:001": 34
+      },
+      "townParentVotes": {
+        "council:10004:12:001": 34,
+        "council:10004:12:002": 6
+      },
+      "scopeReason": "D12 source prints only 北平里, D13 combined South/North, contemporaneous notice 0260 explicitly moves only mountain ballots. Existing South plains zero retained unchanged."
+    },
+    {
+      "ballot": "mountain",
+      "cid": "council:10004:13",
+      "station": "0243",
+      "unitId": "2026-11-28:council:10004:13:新埔鎮:照門里、鹿鳴里",
+      "reportingKey": "93a7c2f6345eaeeb252d24ea",
+      "town": "新埔鎮",
+      "townCode": "10004030",
+      "labels": [
+        "照門里",
+        "鹿鳴里"
+      ],
+      "sourceGrain": "original_combined_village_reporting_unit",
+      "bookRows": [
+        168,
+        169
+      ],
+      "rawLabelLines": [
+        "照門里、",
+        "鹿鳴里"
+      ],
+      "stats": {
+        "registered_voters": 4,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10004:13:001": 1,
+        "council:10004:13:004": 0,
+        "council:10004:13:003": 0,
+        "council:10004:13:002": 0,
+        "council:10004:13:005": 0
+      },
+      "notice": {
+        "page": 23,
+        "town": "新埔鎮",
+        "generalVillage": "照門里",
+        "generalNeighbor": "7-17",
+        "indigenousVillage": "照門里\n鹿鳴里",
+        "indigenousNeighbor": "全里",
+        "ballot": "平地/山地",
+        "notes": ""
+      },
+      "zeroOutside": [
+        {
+          "station": "0242",
+          "sourceLocator": {
+            "sheet": "第13選舉區",
+            "row": 167,
+            "continuationRows": []
+          },
+          "labels": [
+            "照門里"
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": {
+            "council:10004:13:001": 0,
+            "council:10004:13:004": 0,
+            "council:10004:13:003": 0,
+            "council:10004:13:002": 0,
+            "council:10004:13:005": 0
+          },
+          "notice": {
+            "page": 23,
+            "town": "新埔鎮",
+            "generalVillage": "照門里",
+            "generalNeighbor": "1-6",
+            "indigenousVillage": "",
+            "indigenousNeighbor": "",
+            "ballot": "",
+            "notes": "山地原住民至第0243\n號投開票所"
+          },
+          "alreadyFormal": false
+        },
+        {
+          "station": "0245",
+          "sourceLocator": {
+            "sheet": "第13選舉區",
+            "row": 171,
+            "continuationRows": []
+          },
+          "labels": [
+            "鹿鳴里"
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": {
+            "council:10004:13:001": 0,
+            "council:10004:13:004": 0,
+            "council:10004:13:003": 0,
+            "council:10004:13:002": 0,
+            "council:10004:13:005": 0
+          },
+          "notice": {
+            "page": 23,
+            "town": "新埔鎮",
+            "generalVillage": "鹿鳴里",
+            "generalNeighbor": "全里",
+            "indigenousVillage": "鹿鳴里",
+            "indigenousNeighbor": "全里",
+            "ballot": "",
+            "notes": "平地/山地原住民議員\n票移至第0243號投開\n票所"
+          },
+          "alreadyFormal": false
+        }
+      ],
+      "townRaw": {
+        "registered_voters": 131,
+        "ballots_cast": 65,
+        "valid_votes": 61,
+        "invalid_votes": 4,
+        "council:10004:13:001": 26,
+        "council:10004:13:004": 5,
+        "council:10004:13:003": 8,
+        "council:10004:13:002": 10,
+        "council:10004:13:005": 12
+      },
+      "townParentVotes": {
+        "council:10004:13:001": 26,
+        "council:10004:13:002": 10,
+        "council:10004:13:003": 8,
+        "council:10004:13:004": 5,
+        "council:10004:13:005": 12
+      },
+      "scopeReason": "Original complete combined reporting scope; exact members in contemporary notice; all other member station values zero and no member allocation."
+    },
+    {
+      "ballot": "mountain",
+      "cid": "council:10004:13",
+      "station": "0261",
+      "unitId": "2026-11-28:council:10004:13:新埔鎮:南平里、北平里",
+      "reportingKey": "805e246ea8051fbd5644edc7",
+      "town": "新埔鎮",
+      "townCode": "10004030",
+      "labels": [
+        "南平里",
+        "北平里"
+      ],
+      "sourceGrain": "original_combined_village_reporting_unit",
+      "bookRows": [
+        187,
+        188
+      ],
+      "rawLabelLines": [
+        "南平里、",
+        "北平里"
+      ],
+      "stats": {
+        "registered_voters": 3,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10004:13:001": 1,
+        "council:10004:13:004": 1,
+        "council:10004:13:003": 0,
+        "council:10004:13:002": 0,
+        "council:10004:13:005": 0
+      },
+      "notice": {
+        "page": 24,
+        "town": "新埔鎮",
+        "generalVillage": "北平里",
+        "generalNeighbor": "全里",
+        "indigenousVillage": "北平里\n南平里",
+        "indigenousNeighbor": "全里",
+        "ballot": "平地/山地",
+        "notes": ""
+      },
+      "zeroOutside": [
+        {
+          "station": "0260",
+          "sourceLocator": {
+            "sheet": "第13選舉區",
+            "row": 186,
+            "continuationRows": []
+          },
+          "labels": [
+            "南平里"
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": {
+            "council:10004:13:001": 0,
+            "council:10004:13:004": 0,
+            "council:10004:13:003": 0,
+            "council:10004:13:002": 0,
+            "council:10004:13:005": 0
+          },
+          "notice": {
+            "page": 24,
+            "town": "新埔鎮",
+            "generalVillage": "南平里",
+            "generalNeighbor": "全里",
+            "indigenousVillage": "南平里",
+            "indigenousNeighbor": "全里",
+            "ballot": "",
+            "notes": "山地原住民議員票移\n至第0261號投開票所"
+          },
+          "alreadyFormal": false
+        }
+      ],
+      "townRaw": {
+        "registered_voters": 131,
+        "ballots_cast": 65,
+        "valid_votes": 61,
+        "invalid_votes": 4,
+        "council:10004:13:001": 26,
+        "council:10004:13:004": 5,
+        "council:10004:13:003": 8,
+        "council:10004:13:002": 10,
+        "council:10004:13:005": 12
+      },
+      "townParentVotes": {
+        "council:10004:13:001": 26,
+        "council:10004:13:002": 10,
+        "council:10004:13:003": 8,
+        "council:10004:13:004": 5,
+        "council:10004:13:005": 12
+      },
+      "scopeReason": "Original complete combined reporting scope; exact members in contemporary notice; all other member station values zero and no member allocation."
+    }
+  ],
+  "parentChecks": {
+    "council:10004:12": {
+      "countyRaw": {
+        "valid_votes": 1284,
+        "invalid_votes": 33,
+        "ballots_cast": 1317,
+        "registered_voters": 2512,
+        "council:10004:12:002": 286,
+        "council:10004:12:001": 998
+      },
+      "countyFormal": {
+        "registered_voters": 2512,
+        "ballots_cast": 1317,
+        "valid_votes": 1284,
+        "invalid_votes": 33,
+        "council:10004:12:001": 998,
+        "council:10004:12:002": 286
+      }
+    },
+    "council:10004:13": {
+      "countyRaw": {
+        "registered_voters": 8213,
+        "ballots_cast": 5741,
+        "valid_votes": 5619,
+        "invalid_votes": 122,
+        "council:10004:13:001": 1848,
+        "council:10004:13:004": 762,
+        "council:10004:13:003": 367,
+        "council:10004:13:002": 1010,
+        "council:10004:13:005": 1632
+      },
+      "countyFormal": {
+        "registered_voters": 8213,
+        "ballots_cast": 5741,
+        "valid_votes": 5619,
+        "invalid_votes": 122,
+        "council:10004:13:001": 1848,
+        "council:10004:13:002": 1010,
+        "council:10004:13:003": 367,
+        "council:10004:13:004": 762,
+        "council:10004:13:005": 1632
+      }
+    }
+  },
+  "hold": [
+    "竹北東興里0039原表選民2但公告山地專所",
+    "竹北聯興里0127及尖石秀巒村0485原表平地正票與公告票種衝突",
+    "寶山大崎村0454公告平原非標準票種未裁決",
+    "新埔文山0250原表0且修正已正式，避免重复",
+    "山地其餘未明票種范围及既有合报外站不重复收录"
+  ],
+  "summary": {
+    "newUnits": 6,
+    "combined": 5,
+    "villages": 1,
+    "candidateCells": 18,
+    "statisticCells": 24,
+    "positiveVotes": 12,
+    "electorate": 31
+  }
+}

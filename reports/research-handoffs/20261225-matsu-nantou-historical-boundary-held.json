@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "status": "held_no_map_admission",
+  "scope": "1991/1992 Lienchiang three historical reporting groups and 2020 Nantou 25 held single-village geometry identities",
+  "lienchiang": {
+    "groups": [
+      "清水村",
+      "仁愛村、津沙村",
+      "馬祖村、珠螺村、四維村"
+    ],
+    "referenceSource": {
+      "url": "https://www-ws.gov.taipei/001/Upload/312/relfile/14100/1916586/8f9412cd-93f1-4100-b4de-a002d33b8f9a.pdf#page=5",
+      "sha256": "75902a40e18918dcc619c5f3bd153a5824991107e08b17624afc076a98f83efc",
+      "bytes": 10661960,
+      "pdfPage": 5,
+      "printedPage": 4,
+      "context": "2009年城乡交流成果报告，9村、76邻、2009年3月统计；底部彩色示意图",
+      "vectorDrawings": 0,
+      "embeddedImages": 1,
+      "limits": [
+        "整页扫描影像，底部彩图无图幅坐标、CRS、控制点或比例尺；像素边界模糊，不用于精确地理化。",
+        "只提供相对位置，不是1991/1992当届行政界。"
+      ]
+    },
+    "officialReconciliation": {
+      "url": "https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjMzMDEzNC5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9OTFNDL3VwbG9hZGZpbGUvMjMzMDEzNC5wZGY%3D",
+      "title": "105年度行政區域（含行政編組）界線檢測及更新工作（第2作業區）工作總報告",
+      "pages": [
+        14,
+        68,
+        70,
+        71
+      ],
+      "cases": 229,
+      "villageSegments": 24,
+      "disputedAddressCases": 11,
+      "centralRetained": 3,
+      "localRedelineation": 8,
+      "formalShpSubmitted": "2016-11-11",
+      "limits": "正文未公布八个地方新界线的具体村代码，不能确认某村1992至2017边界未变；2004–07纸图及DXF虽有记录但无可公开合规原始向量文件。"
+    },
+    "catalogue": {
+      "url": "https://catalog.digitalarchives.tw/item/00/82/a2/c1.html",
+      "identifier": "AdminMap_09007_2",
+      "scale": "1:20000",
+      "format": "static image",
+      "date": "unknown",
+      "originalCustodian": "內政部地政司",
+      "license": "contact archivist, not automatically redistributable",
+      "original": "https://map.rchss.sinica.edu.tw/maphyperlinkmoi.php?s=DO000034403",
+      "access": "unavailable"
+    }
+  },
+  "nantou": {
+    "sourceProof": "reports/research-handoffs/20261222-2020-miaoli-nantou-regional/map-proof.json",
+    "scope": "All 25 prior held because of 10811 official boundary notice; one additional combined original reporting unit remains a separate hold.",
+    "sameDayNameCodeMatches": 25,
+    "pinnedRaw": {
+      "url": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/108/villages/10008.json",
+      "sha256": "e71320b13bb5203f32a7f739fed392a33b9d7ff35ee0ad6183f54905a51ac270",
+      "bytes": 165110
+    },
+    "render": {
+      "path": "assets/village-history/2019-11-21/10008.json",
+      "sha256": "15f0ba60145b019d0320f34f59893887b78d68606b21b79c91eddab396a74660",
+      "bytes": 354002
+    },
+    "topology": {
+      "validOriginalAndRender": 24,
+      "invalid": [
+        "10008030016"
+      ],
+      "neighborInvalid": [
+        [
+          "10008030013",
+          "10008030016"
+        ]
+      ],
+      "positiveAreaOverlapsAgainstOtherValidShapes": 0,
+      "ids": [
+        "10008020009",
+        "10008020020",
+        "10008030004",
+        "10008030013",
+        "10008030014",
+        "10008030016",
+        "10008130009",
+        "10008130012",
+        "10008130016",
+        "10008010027",
+        "10008010028",
+        "10008010030",
+        "10008010032",
+        "10008040005",
+        "10008040010",
+        "10008040012",
+        "10008040013",
+        "10008040014",
+        "10008040027",
+        "10008070003",
+        "10008070004",
+        "10008110003",
+        "10008110005",
+        "10008120001",
+        "10008120004"
+      ]
+    },
+    "announcement": {
+      "url": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=184626",
+      "release": "2019-12-03",
+      "effectiveDate": "not independently verified",
+      "sourceOfficialFile": "https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gsno=7DD6BC&gdid=527",
+      "sourceAccess": "direct request timeout / no downloadable original verified"
+    },
+    "decision": "same-day vote identity and topology do not establish temporal geometry validity; retain all 25 holds, including actual invalid 加老里 and adjacent 新庄里. No count increase.",
+    "additional": "2020-01-11 Taibao 5 village holds: official 2020-07-30 updated data notice and 109/7/1 attachment 109_0012–14, no local effective date located; no admission."
+  }
+}
