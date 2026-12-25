@@ -795,6 +795,10 @@ function reconcile(s){
   for(const t of new Set(s.units.map(u=>u.town))){const x=ds.townProfiles.find(z=>z.office==='mayor'&&z.county===s.county&&z.town===t),v=ds.rows.find(z=>z.type==='mayor'&&z.county===s.county&&z.town===t&&z.level==='town');const z=compare(s.units.filter(u=>u.town===t),ids,x,{'1':v?.votes});checks+=z.checks;if(z.issues.length)return {checks,issues:z.issues};}
   return {checks,issues:[]};
  }
+ if(s?.coverageScope==='matsu1998_nccu_official_station_scope'){
+  try{return require('./lienchiang-1998-township-audit.cjs').audit(k=>read(k,p=>JSON.parse(fs.readFileSync(p))),s,read('assets/history-local-1998.json',p=>JSON.parse(fs.readFileSync(p))));}
+  catch(e){return {checks:0,issues:[{scope:s.county,field:'matsu1998_township_scope',state:'conflict',reason:e.message}]};}
+ }
  if(s?.coverageScope==='matsu1992_contemporary_village_group_returns')return reconcileMatsu1992(s);
  if(s?.coverageScope==='matsu1991_contemporary_village_group_returns')return reconcileMatsu1991(s);
  const localContest=s.year===2026&&['council','township'].includes(s.office)||s.year===2022&&['township','council'].includes(s.office);
@@ -1076,7 +1080,18 @@ function reconcile(s){
   const report='reports/research-handoffs/20261222-1998-county-council/',proof=read(report+'scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.ballot]?.[s.countyCode];
   if(!proof||s.coverageScope!=='council1998_nccu_checked_towns'||JSON.stringify(s.coverage)!==JSON.stringify(proof.coverage)||s.units.length!==Object.keys(proof.units).length)return {checks,issues:[...issues,{scope:s.county,field:'council1998_scope',state:'conflict'}]};
   const m=s.historicalReferenceScope?.unitCodes||{},ds=read('assets/history-local-1998.json',p=>JSON.parse(fs.readFileSync(p))),local=read('assets/history-council-town-1998.json',p=>JSON.parse(fs.readFileSync(p))).contests,parents=read(report+'town-parents.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))));
-  for(const u of s.units){const p=proof.units[u.id];if(!p||p[0]!==u.nameOfficial||p[1]!==u.townCode||p[2]!==u.town||p[3]!==u.townOfficial||p[4]!==u.contestId||p[5]!==u.districtCode||p[6]!==(m[u.id]??null)||!['registered_voters','ballots_cast','valid_votes','invalid_votes'].every((k,i)=>u.statistics[k]===p[7][i])||JSON.stringify(u.votes)!==JSON.stringify(p[8])||u.invalidVotesBasis!==p[9]||JSON.stringify(u.derivedVoteZeros)!==JSON.stringify(p[10])||(u.taiwanVotesOriginalVillageNameVariant??null)!==p[11]||JSON.stringify(u.originalTownKey)!==JSON.stringify(p[12])||(u.statisticsCoverage??null)!==p[13]||JSON.stringify(u.missingStatisticsFields??null)!==JSON.stringify(p[14])||(u.originalMissingStatisticsAsPrinted??null)!==p[15]||u.sourceCode!==null||(m[u.id]&&m[u.id]!==u.historicalHouseholdVillageCode))issues.push({scope:u.id,field:'council1998_scope',state:'conflict'});}
+  let corrected1998Matsu=false;
+  if(s.countyCode==='09007'&&s.ballot==='regional'){
+   const V=require('../history-village-core.js'),p='reports/research-handoffs/20261225-lienchiang1998-council-original-scope.json';
+   const hash=read(p+'#sha256',()=>require('node:crypto').createHash('sha256').update(fs.readFileSync(path.resolve(__dirname,'..',p))).digest('hex'));
+   const registry=read('assets/village-geography.json',p=>JSON.parse(fs.readFileSync(p))),plan=V.shardGeometrySelection(registry,s);
+   if(hash==='aa5e6f947368eeb5efeea2aa047d1286ff6e23d80795855d88f8ccf4f4be0fd3'&&hash===s.historicalReferenceScope?.scopeEvidenceSHA256&&plan.status==='historical_reference'&&plan.date==='2011-01-01'&&plan.exactElectionDayBoundary===false&&plan.wholeGroupOnlyReference===true){
+    const f=read(plan.files[0],p=>JSON.parse(fs.readFileSync(p))),a=V.shardReferenceMatches(s,f),b=V.shardCombinedReferences(s,f);
+    corrected1998Matsu=a.size===1&&b.size===7&&new Set([...a.values(),...b.values()].flatMap(x=>x.memberIds||[x.id])).size===22;
+   }
+   if(!corrected1998Matsu)issues.push({scope:s.county,field:'council1998_station_scope_correction',state:'conflict'});
+  }
+  for(const u of s.units){const p=proof.units[u.id];if(!p||p[0]!==(corrected1998Matsu?u.originalScopeLabel:u.nameOfficial)||p[1]!==u.townCode||p[2]!==u.town||p[3]!==u.townOfficial||p[4]!==u.contestId||p[5]!==u.districtCode||p[6]!==(corrected1998Matsu?null:(m[u.id]??null))||!['registered_voters','ballots_cast','valid_votes','invalid_votes'].every((k,i)=>u.statistics[k]===p[7][i])||JSON.stringify(u.votes)!==JSON.stringify(p[8])||u.invalidVotesBasis!==p[9]||JSON.stringify(u.derivedVoteZeros)!==JSON.stringify(p[10])||(u.taiwanVotesOriginalVillageNameVariant??null)!==p[11]||JSON.stringify(u.originalTownKey)!==JSON.stringify(p[12])||(u.statisticsCoverage??null)!==p[13]||JSON.stringify(u.missingStatisticsFields??null)!==JSON.stringify(p[14])||(u.originalMissingStatisticsAsPrinted??null)!==p[15]||u.sourceCode!==null||(m[u.id]&&m[u.id]!==u.historicalHouseholdVillageCode))issues.push({scope:u.id,field:'council1998_scope',state:'conflict'});}
   const normalized=x=>String(x).replaceAll('臺','台').replaceAll('臺','台');
   for(const id of new Set(s.units.map(u=>u.contestId))){
    const c=ds.contests.find(x=>x.contest_id===id),q=local.find(x=>x.contest_id===id);

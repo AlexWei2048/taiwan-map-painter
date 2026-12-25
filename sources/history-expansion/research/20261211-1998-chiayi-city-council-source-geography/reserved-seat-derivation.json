@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "election": {
+    "date": "1998-01-24",
+    "term": 5,
+    "county": "嘉義市",
+    "office": "council",
+    "electorate": "regional"
+  },
+  "baseMain": "a13289563c48c5589f574ead389407f8a287c6dd",
+  "linkedTaskIds": [
+    "8753b366adeaf25cddf0ef29"
+  ],
+  "linkedTaskDisposition": "boundary remains pending; no separate quota task found for this county",
+  "evidenceStatus": "derived_from_1998_rule_and_documented_seats_pending_primary_contest_announcement",
+  "sources": [
+    {
+      "role": "primary_historical_law_threshold_only",
+      "url": "https://www.president.gov.tw/Page/294/36622",
+      "locator": "總統府公報第5902號，省縣自治法第17條"
+    },
+    {
+      "role": "published_original_research_1998_thresholds",
+      "url": "https://scups.ppo.scu.edu.tw/upload/f20220531154448sytdj1.pdf#page=10",
+      "locator": "印刷第108頁，表一；應選5–14席保障1席"
+    },
+    {
+      "role": "official_local_council_seat_totals",
+      "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1017&print=1",
+      "locator": "歷屆議員一覽表：第五屆市議員"
+    },
+    {
+      "role": "official_candidate_rows_reused",
+      "url": "https://data.gov.tw/dataset/13119",
+      "locator": "1998縣市議員/區域，嘉義市01,020；選區級候選人票格，來源雜湊見同目錄 sources.json"
+    }
+  ],
+  "quotaSourceReview": {
+    "primary": {
+      "nccu": {
+        "status": "unchecked"
+      },
+      "taiwanVotes": {
+        "status": "unchecked"
+      },
+      "cec": {
+        "status": "unchecked",
+        "notes": "选区级候选人当选标记已核；标记不是法定名额字段，未查到可作为本次直接名额观察的公告。"
+      }
+    },
+    "adjudicationStatus": "proposed_not_accepted"
+  },
+  "proposals": [
+    {
+      "contestId": "1998-council:嘉义市:regional:第1选举区",
+      "district": 1,
+      "area": "东区",
+      "field": "reserved_seats",
+      "oldValue": null,
+      "proposedValue": 1,
+      "seats": 11,
+      "candidateCount": 20,
+      "candidateVoteTotal": 50699,
+      "winnerCount": 11,
+      "selectedWoman": {
+        "candidateId": "1998-council:嘉义市:regional:第1选举区:18",
+        "name": "郭美玲",
+        "votes": 2029,
+        "voteRank": 13,
+        "cecMarkRaw": "*"
+      },
+      "displacedByQuota": {
+        "candidateId": "1998-council:嘉义市:regional:第1选举区:10",
+        "name": "黃乙常",
+        "votes": 2349,
+        "voteRank": 11,
+        "cecMarkRaw": " "
+      },
+      "validation": "all_candidate_votes_and_winners_match"
+    },
+    {
+      "contestId": "1998-council:嘉义市:regional:第2选举区",
+      "district": 2,
+      "area": "西区",
+      "field": "reserved_seats",
+      "oldValue": null,
+      "proposedValue": 1,
+      "seats": 12,
+      "candidateCount": 18,
+      "candidateVoteTotal": 54201,
+      "winnerCount": 12,
+      "selectedWoman": {
+        "candidateId": "1998-council:嘉义市:regional:第2选举区:8",
+        "name": "陳幸枝",
+        "votes": 2478,
+        "voteRank": 13,
+        "cecMarkRaw": "!"
+      },
+      "displacedByQuota": {
+        "candidateId": "1998-council:嘉义市:regional:第2选举区:18",
+        "name": "張錦捷",
+        "votes": 2524,
+        "voteRank": 12,
+        "cecMarkRaw": "0"
+      },
+      "validation": "all_candidate_votes_and_winners_match"
+    }
+  ],
+  "preserve": "No production data, raw elected flags or district boundaries changed; the 1997-11-24 original election notice and attachment remain missing."
+}

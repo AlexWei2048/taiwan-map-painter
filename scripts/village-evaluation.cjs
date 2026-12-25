@@ -171,7 +171,10 @@ function publish(read,save,report,tasks,recorded,summary){
   for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
  }
  for(const r of recorded.filter(r=>r.year===1998&&r.office==='township'&&r.ballot==='regional')){
-  const s=read(r.file);if(s.coverageScope!=='township1998_nccu_checked_towns')throw Error('1998乡镇市长原表范围错误');
+  const s=read(r.file);if(s.coverageScope!=='township1998_nccu_checked_towns'){
+   if(s.coverageScope!=='matsu1998_nccu_official_station_scope'||s.year!==1998||s.electionDate!=='1998-01-24'||s.office!=='township'||s.ballot!=='regional'||s.nature!=='regular'||s.countyCode!=='09007'||s.county!=='连江县')throw Error('1998乡镇市长原表范围错误');
+   const reviewed=reconcile(s);if(reviewed.checks!==93||reviewed.issues.length||s.coverage.status!=='partial'||JSON.stringify(s.coverage.remainingTowns)!==JSON.stringify(['北竿乡','莒光乡']))throw Error('1998马祖乡长原表范围错误');
+  }
   if(s.coverage.status==='partial'){
    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
    for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});

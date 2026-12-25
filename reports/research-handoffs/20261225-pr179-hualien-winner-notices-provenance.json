@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "sourcePr": 179,
+  "sourceHead": "15d6fa5b62c7c8659217a8963fa4777650e6f0a0",
+  "baseline": "efc2c57a602a0842ad14a2ed33410ea9d6737ec0",
+  "status": "partial_formal_provenance_candidate",
+  "closureApproved": false,
+  "netNewVotes": 0,
+  "netNewTurnout": 0,
+  "taskDelta": 0,
+  "verifiedCandidateVotes": 8,
+  "verifiedWinners": 2,
+  "originalArchiveFiles": 12,
+  "originalPdfRead": {
+    "dec": {
+      "bytes": 246918,
+      "sha256": "78f9f8db35162f47a8bb2f930d1804e87929b92b936b5cd91279e443615bdd53",
+      "pages": [
+        1,
+        3
+      ]
+    },
+    "march": {
+      "bytes": 110861,
+      "sha256": "6a54ddfebf6b1ed67b4c744ca608cb11d850f578e3cd78870513576a96851515",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    "method": "Actual fixed-PR Git binary bytes retrieved, SHA256 checked, scanned pages rendered and independently read visually; not a fresh official-host download."
+  },
+  "shardOldSHA256": "2eae687198b11d7e43f4f82609eb965951db611b2c273d8c013e096541241396",
+  "shardNewSHA256": "d4663c13980734f393745272e9c74063b53e6e018eab7d78d5819491e9eac804",
+  "verification": "Python deep structural equality after removing added provenance; 8 existing votes and 2 final winners match, runtime metadata male for both, syntax parsed builder.",
+  "remaining": [
+    "Corrected Hualien station and township returns; electorate/ballots cast/invalid votes; exact 12-report scope and unresolved 204 difference, not treated as invalid.",
+    "Kaohsiung original 11 district cast/invalid tables, reserved-seat source and unelected original tally/nomination/gender; remaining geography proof and task retained."
+  ],
+  "online": "not verified; candidate only"
+}

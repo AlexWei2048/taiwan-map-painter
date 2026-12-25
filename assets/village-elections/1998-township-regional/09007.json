@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "year": 1998,
+  "nature": "regular",
+  "electionDate": "1998-01-24",
+  "office": "township",
+  "ballot": "regional",
+  "countyCode": "09007",
+  "county": "连江县",
+  "mapRenderable": false,
+  "boundaryVersion": null,
+  "candidates": [
+    {
+      "id": "1998-township:连江县:regional:南竿乡:1",
+      "number": "1",
+      "name": "陈瑄健",
+      "nameOfficial": "陳瑄健",
+      "party": "新党",
+      "candidacyRef": "1998-township:连江县:regional:南竿乡:1",
+      "officialElected": false,
+      "contestId": "1998-township:连江县:regional:南竿乡",
+      "gender": "男",
+      "incumbent": false
+    },
+    {
+      "id": "1998-township:连江县:regional:南竿乡:2",
+      "number": "2",
+      "name": "陈秀华",
+      "nameOfficial": "陳秀華",
+      "party": "中国国民党",
+      "candidacyRef": "1998-township:连江县:regional:南竿乡:2",
+      "officialElected": true,
+      "contestId": "1998-township:连江县:regional:南竿乡",
+      "gender": "男",
+      "incumbent": false
+    },
+    {
+      "id": "1998-township:连江县:regional:东引乡:1",
+      "number": "1",
+      "name": "林日福",
+      "nameOfficial": "林日福",
+      "party": "中国国民党",
+      "candidacyRef": "1998-township:连江县:regional:东引乡:1",
+      "officialElected": true,
+      "contestId": "1998-township:连江县:regional:东引乡",
+      "gender": "男",
+      "incumbent": false
+    }
+  ],
+  "units": [
+    {
+      "id": "matsu:1998:township:0001",
+      "county": "连江县",
+      "countyOfficial": "連江縣",
+      "countyCode": "09007",
+      "town": "南竿乡",
+      "townOfficial": "南竿鄉",
+      "townCode": "09007010",
+      "name": "介寿村",
+      "nameOfficial": "介壽村",
+      "sourceCode": null,
+      "originalReportingCode": null,
+      "originalReportingKey": null,
+      "originalRepresentativeLabel": "連江縣南竿鄉介壽村",
+      "originalReportingName": "介壽村",
+      "contestId": "1998-township:连江县:regional:南竿乡",
+      "districtCode": "00",
+      "unitType": "village",
+      "memberSourceCodes": [],
+      "statistics": {
+        "registered_voters": 1215,
+        "ballots_cast": 855,
+        "valid_votes": 826,
+        "invalid_votes": 29
+      },
+      "votes": [
+        [
+          "1998-township:连江县:regional:南竿乡:1",
+          388
+        ],
+        [
+          "1998-township:连江县:regional:南竿乡:2",
+          438
+        ]
+      ],
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "nccu-votes",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified",
+      "invalidVotesBasis": "printed",
+      "stationIds": [
+        "0001"
+      ],
+      "sourceRows": [
+        15633,
+        15636
+      ],
+      "statisticsSource": "nccu-stats",
+      "statisticsSourceRow": 5783,
+      "sourceRowIndexBase": "0-based line index including header at line 0",
+      "stationEvidence": [
+        {
+          "id": "0001",
+          "sourceFile": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=17",
+          "sourcePage": 17,
+          "sourceDate": "1998-01-09",
+          "mappingSheetRow": 1,
+          "printedVillageScope": "介壽村",
+          "representativeLabel": "介壽村"
+        }
+      ],
+      "referenceMemberNames": [
+        "介壽村"
+      ],
+      "referenceMemberIds": [
+        "09007010001"
+      ],
+      "originalExplicitMemberNames": [
+        "介壽村"
+      ],
+      "historicalHouseholdVillageCode": "09007010001"
+    },
+    {
+      "id": "matsu:1998:township:0002",
+      "county": "连江县",
+      "countyOfficial": "連江縣",
+      "countyCode": "09007",
+      "town": "南竿乡",
+      "townOfficial": "南竿鄉",
+      "townCode": "09007010",
+      "name": "复兴村、经泽村",
+      "nameOfficial": "復興村、經澤村",
+      "sourceCode": null,
+      "originalReportingCode": null,
+      "originalReportingKey": null,
+      "originalRepresentativeLabel": "連江縣南竿鄉復興村",
+      "originalReportingName": "復興村",
+      "contestId": "1998-township:连江县:regional:南竿乡",
+      "districtCode": "00",
+      "unitType": "combined",
+      "memberSourceCodes": [],
+      "statistics": {
+        "registered_voters": 1053,
+        "ballots_cast": 836,
+        "valid_votes": 807,
+        "invalid_votes": 29
+      },
+      "votes": [
+        [
+          "1998-township:连江县:regional:南竿乡:1",
+          411
+        ],
+        [
+          "1998-township:连江县:regional:南竿乡:2",
+          396
+        ]
+      ],
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "nccu-votes",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified",
+      "invalidVotesBasis": "printed",
+      "stationIds": [
+        "0002"
+      ],
+      "sourceRows": [
+        15634,
+        15637
+      ],
+      "statisticsSource": "nccu-stats",
+      "statisticsSourceRow": 5784,
+      "sourceRowIndexBase": "0-based line index including header at line 0",
+      "stationEvidence": [
+        {
+          "id": "0002",
+          "sourceFile": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=17",
+          "sourcePage": 17,
+          "sourceDate": "1998-01-09",
+          "mappingSheetRow": 2,
+          "printedVillageScope": "復興村、經澤村",
+          "representativeLabel": "復興村"
+        }
+      ],
+      "referenceMemberNames": [
+        "復興村",
+        "經澤村"
+      ],
+      "referenceMemberIds": [
+        "09007010002",
+        "09007010003"
+      ],
+      "originalExplicitMemberNames": [
+        "復興村",
+        "經澤村"
+      ],
+      "historicalHouseholdMemberCodes": [
+        "09007010002",
+        "09007010003"
+      ]
+    },
+    {
+      "id": "matsu:1998:township:0003",
+      "county": "连江县",
+      "countyOfficial": "連江縣",
+      "countyCode": "09007",
+      "town": "南竿乡",
+      "townOfficial": "南竿鄉",
+      "townCode": "09007010",
+      "name": "清水村、仁爱村、津沙村、马祖村、珠螺村、四维村",
+      "nameOfficial": "清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村",
+      "sourceCode": null,
+      "originalReportingCode": null,
+      "originalReportingKey": null,
+      "originalRepresentativeLabel": "連江縣南竿鄉清水村",
+      "originalReportingName": "清水村",
+      "contestId": "1998-township:连江县:regional:南竿乡",
+      "districtCode": "00",
+      "unitType": "combined",
+      "memberSourceCodes": [],
+      "statistics": {
+        "registered_voters": 946,
+        "ballots_cast": 715,
+        "valid_votes": 685,
+        "invalid_votes": 30
+      },
+      "votes": [
+        [
+          "1998-township:连江县:regional:南竿乡:1",
+          306
+        ],
+        [
+          "1998-township:连江县:regional:南竿乡:2",
+          379
+        ]
+      ],
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "nccu-votes",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified",
+      "invalidVotesBasis": "printed",
+      "stationIds": [
+        "0003"
+      ],
+      "sourceRows": [
+        15635,
+        15638
+      ],
+      "statisticsSource": "nccu-stats",
+      "statisticsSourceRow": 5785,
+      "sourceRowIndexBase": "0-based line index including header at line 0",
+      "stationEvidence": [
+        {
+          "id": "0003",
+          "sourceFile": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=17",
+          "sourcePage": 17,
+          "sourceDate": "1998-01-09",
+          "mappingSheetRow": 3,
+          "printedVillageScope": "清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村",
+          "representativeLabel": "清水村"
+        }
+      ],
+      "referenceMemberNames": [
+        "清水村",
+        "仁愛村",
+        "津沙村",
+        "馬祖村",
+        "珠螺村",
+        "四維村"
+      ],
+      "referenceMemberIds": [
+        "09007010004",
+        "09007010005",
+        "09007010006",
+        "09007010007",
+        "09007010008",
+        "09007010009"
+      ],
+      "originalExplicitMemberNames": [
+        "清水村",
+        "仁愛村",
+        "津沙村",
+        "馬祖村",
+        "珠螺村",
+        "四維村"
+      ],
+      "historicalHouseholdMemberCodes": [
+        "09007010004",
+        "09007010005",
+        "09007010006",
+        "09007010007",
+        "09007010008",
+        "09007010009"
+      ]
+    },
+    {
+      "id": "matsu:1998:township:0008",
+      "county": "连江县",
+      "countyOfficial": "連江縣",
+      "countyCode": "09007",
+      "town": "东引乡",
+      "townOfficial": "東引鄉",
+      "townCode": "09007040",
+      "name": "中柳村、乐华村",
+      "nameOfficial": "中柳村、樂華村",
+      "sourceCode": null,
+      "originalReportingCode": null,
+      "originalReportingKey": null,
+      "originalRepresentativeLabel": "連江縣東引鄉中柳村",
+      "originalReportingName": "中柳村",
+      "contestId": "1998-township:连江县:regional:东引乡",
+      "districtCode": "00",
+      "unitType": "combined",
+      "memberSourceCodes": [],
+      "statistics": {
+        "registered_voters": 497,
+        "ballots_cast": 378,
+        "valid_votes": 328,
+        "invalid_votes": 50
+      },
+      "votes": [
+        [
+          "1998-township:连江县:regional:东引乡:1",
+          328
+        ]
+      ],
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "nccu-votes",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified",
+      "invalidVotesBasis": "printed",
+      "stationIds": [
+        "0008"
+      ],
+      "sourceRows": [
+        15647
+      ],
+      "statisticsSource": "nccu-stats",
+      "statisticsSourceRow": 5790,
+      "sourceRowIndexBase": "0-based line index including header at line 0",
+      "stationEvidence": [
+        {
+          "id": "0008",
+          "sourceFile": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=17",
+          "sourcePage": 17,
+          "sourceDate": "1998-01-09",
+          "mappingSheetRow": 8,
+          "printedVillageScope": "中柳村、樂華村",
+          "representativeLabel": "中柳村"
+        }
+      ],
+      "referenceMemberNames": [
+        "中柳村",
+        "樂華村"
+      ],
+      "referenceMemberIds": [
+        "09007040001",
+        "09007040002"
+      ],
+      "originalExplicitMemberNames": [
+        "中柳村",
+        "樂華村"
+      ],
+      "historicalHouseholdMemberCodes": [
+        "09007040001",
+        "09007040002"
+      ]
+    }
+  ],
+  "coverageScope": "matsu1998_nccu_official_station_scope",
+  "coverage": {
+    "status": "partial",
+    "includedOriginalUnits": 4,
+    "excludedOriginalUnits": 4,
+    "remainingTowns": [
+      "北竿乡",
+      "莒光乡"
+    ],
+    "individualVillages": 1,
+    "combinedGroups": 3,
+    "coveredVillages": 11,
+    "exactElectionDayBoundary": false
+  },
+  "provenance": [
+    {
+      "id": "1998-elbase",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1998%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/elbase.csv",
+      "sha256": "8dabea0acac219a60189a9ec5f80d0ff3405813b0984d7f403e41d101f08b180",
+      "access": "record",
+      "delivery": "fixed_original_archive_or_nccu_public_mirror"
+    },
+    {
+      "id": "1998-elctks",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1998%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/elctks.csv",
+      "sha256": "5681e58a904b1aaa308496d1cffcc26ac54c32b2e61b3465ae0919c959b058ab",
+      "access": "record",
+      "delivery": "fixed_original_archive_or_nccu_public_mirror"
+    },
+    {
+      "id": "1998-elcand",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1998%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/elcand.csv",
+      "sha256": "890ef67998d1f1255c6290325c5f93fdff59992596eebc3281348a40a2949713",
+      "access": "record",
+      "delivery": "fixed_original_archive_or_nccu_public_mirror"
+    },
+    {
+      "id": "1998-elprof",
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1998%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/elprof.csv",
+      "sha256": "696bb781240172c1917050e559a34b25c7083b15804b403a6639555584ee06be",
+      "access": "record",
+      "delivery": "fixed_original_archive_or_nccu_public_mirror"
+    },
+    {
+      "id": "nccu-stats",
+      "url": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E9%84%89%E9%8E%AE/%E7%AC%AC13%E5%B1%86%E9%84%89%E9%8E%AE%28%E7%B8%A3%E8%BD%84%E5%B8%82%29%E9%95%B7%E9%81%B8%E8%88%89.csv",
+      "sha256": "08940226b6cf81be66c23d2963e40de2ec6141c18e9e7cc4fb822763c140502d",
+      "access": "record",
+      "delivery": "fixed_original_archive_or_nccu_public_mirror"
+    },
+    {
+      "id": "nccu-votes",
+      "url": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/%E7%AC%AC13%E5%B1%86%E9%84%89%E9%8E%AE%28%E7%B8%A3%E8%BD%84%E5%B8%82%29%E9%95%B7%E9%81%B8%E8%88%89.csv",
+      "sha256": "fef6cdfbfe3f235d3be237ee4b6c066f0faa936d05d7ec0bdd70979501ddbd07",
+      "access": "record",
+      "delivery": "fixed_original_archive_or_nccu_public_mirror"
+    },
+    {
+      "id": "matsunews-1998-01-09-page17",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=17",
+      "sha256": "3034277ecf2545fe141dcb232ab935b0c2b2b5ef1393d6ec2ba9099c120b9e56",
+      "date": "1998-01-09",
+      "page": 17,
+      "scope": "official county election commission announcement of all eight polling stations and explicit assigned villages, same date/ballot for council and township chief"
+    },
+    {
+      "id": "matsunews-1998-01-25-page48",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+      "sha256": "3034277ecf2545fe141dcb232ab935b0c2b2b5ef1393d6ec2ba9099c120b9e56",
+      "date": "1998-01-25",
+      "page": 48,
+      "scope": "official county election commission published separate township and council candidate totals and four township statistics; township only used for this dataset"
+    },
+    {
+      "id": "1998-03018-profiles-D",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/1ede7a634ea2fcf6732faa49a71c5af8/D/03_018_00_000_0000.json",
+      "sha256": "a5f926ec9dc9b79c9133c6e406fe581261d827a0ed8e7480d950a884d14be7e4",
+      "access": "record",
+      "delivery": "official_direct_town_parent"
+    },
+    {
+      "id": "1998-03018-tickets-D",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/1ede7a634ea2fcf6732faa49a71c5af8/D/03_018_00_000_0000.json",
+      "sha256": "fa2d02c3cc02ba8c86878c3f0254523a1f17b7250e4f8a0a7541497c562aed02",
+      "access": "record",
+      "delivery": "official_direct_town_parent"
+    }
+  ],
+  "verification": {
+    "cec": {
+      "status": "record",
+      "formalTownParentsCrosschecked": true,
+      "directVillageTables": "not_available",
+      "directTownParentsCrosschecked": true
+    },
+    "nccu": {
+      "status": "record",
+      "villageReturns": "published source mirror; representative label proved by contemporaneous scope announcement"
+    },
+    "taiwanvotes": {
+      "status": "not_listed"
+    },
+    "decision": "南竿三组及东引唯一投开票所由1998-01-09县选委会的当届明确配置村公告证明原始范围，以政大1998乡长村票及四统计原列和CEC县/乡正式父数据逐候选及4统计闭合，另以1月25日县选委会当届乡长开票汇总核验。北竿/莒光第一代表村行实为全乡、第二行无统计且候选票0，非各村或分所票，不推分配、不入村级。未声称当届界；不补村级代码或几何。东引唯一站含中柳与乐华，保留整组且单列，不将乡级相同值计新增上级。"
+  },
+  "historicalReferenceScope": {
+    "version": "atlas-segis-201101-1998-township-corroborated",
+    "date": "2011-01-01",
+    "unitCodes": {
+      "matsu:1998:township:0001": "09007010001"
+    },
+    "combinedCodes": {
+      "matsu:1998:township:0002": [
+        "09007010002",
+        "09007010003"
+      ],
+      "matsu:1998:township:0003": [
+        "09007010004",
+        "09007010005",
+        "09007010006",
+        "09007010007",
+        "09007010008",
+        "09007010009"
+      ],
+      "matsu:1998:township:0008": [
+        "09007040001",
+        "09007040002"
+      ]
+    },
+    "scopeEvidence": "reports/research-handoffs/20261225-lienchiang1998-council-original-scope.json",
+    "scopeEvidenceSHA256": "aa5e6f947368eeb5efeea2aa047d1286ff6e23d80795855d88f8ccf4f4be0fd3"
+  }
+}

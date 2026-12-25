@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 639,
+  "fixedHead": "933be4867fb3a3e4f1f16ad37284126a19243287",
+  "branch": "research/20261211-1998-chiayi-city-council-source-geography",
+  "baseline": "efc2c57a602a0842ad14a2ed33410ea9d6737ec0",
+  "verifiedMain": "457c88d25228ec150ff547890f6de12d3a76cc74",
+  "status": "original evidence delivery incorporated; scoped closure candidate; no changes to production data or task library",
+  "originalScope": "Three-source candidate and scope verification of 1998-01-24 Chiayi City council eastern/western districts; boundary and statutory reserved seats explicitly excluded from completion in original PR.",
+  "formalAcceptance": {
+    "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/formal-acceptance.json",
+    "blob": "2e70dc9e3da19b7ecd1422dfa8ada30a0a2d81df",
+    "embeddedEvidenceExact": true,
+    "embeddedSourceIndexExact": true,
+    "embeddedReplayReceiptExact": true,
+    "previousAcceptedMatches": {
+      "candidateKeys": 38,
+      "districtToTown": 2,
+      "statisticsCells": 20
+    },
+    "sourceReview": "Accepted historical replay preserved: official ZIP and five members, NCCU and TaiwanVotes source digests, and original gender actual counts; original source replay performed previously, not newly downloaded for this review."
+  },
+  "currentRuntime": [
+    {
+      "mode": "valid",
+      "flags": [
+        true,
+        true,
+        null
+      ],
+      "reports": [
+        "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/formal-acceptance.json",
+        "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/formal-acceptance.json"
+      ]
+    },
+    {
+      "mode": "noProof",
+      "flags": [
+        null,
+        null,
+        null
+      ],
+      "reports": [
+        null,
+        null
+      ]
+    },
+    {
+      "mode": "badVote",
+      "flags": [
+        null,
+        null,
+        null
+      ],
+      "reports": [
+        null,
+        null
+      ]
+    },
+    {
+      "mode": "noTown",
+      "flags": [
+        null,
+        null,
+        null
+      ],
+      "reports": [
+        null,
+        null
+      ]
+    }
+  ],
+  "verifiedCandidateRows": 38,
+  "candidateFieldsExact": [
+    "officialName",
+    "ballot",
+    "officialParty",
+    "gender",
+    "incumbent",
+    "elected",
+    "votes"
+  ],
+  "counts": {
+    "candidateWomen": 6,
+    "candidateMen": 32,
+    "electedWomen": 2,
+    "electedMen": 21,
+    "countyValidVotes": 104900,
+    "eastValidVotes": 50699,
+    "westValidVotes": 54201
+  },
+  "newVotes": 0,
+  "taskDelta": 0,
+  "retainedTasks": [
+    "8753b366adeaf25cddf0ef29"
+  ],
+  "alreadyResolvedTasks": [
+    "97074f99e7e813236938c56f",
+    "1e38d8dd194480c9aba2fbce"
+  ],
+  "retainedUnknowns": [
+    "Statutory reserved_seats still null in both contests and supplemental table; proposed 1/1 remains derived proposal only, not original announcement, no formal write.",
+    "1997-11-24 electoral announcement and per-village legal boundaries missing; not geographically certified.",
+    "Original CEC town elected-mark anomaly and unrelated population/candidate/elected-count anomalies remain isolated. Candidate map scope and counts unchanged."
+  ],
+  "onlineVerification": [
+    {
+      "path": "assets/history-local-1998.json",
+      "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "bytes": 2316629,
+      "verified": "HTTP200 exact by main release executor on main 457c88d2"
+    },
+    {
+      "path": "assets/history-council-town-1998.json",
+      "blob": "a3b21d276e2574204735859073d311f038b341d1",
+      "bytes": 991874,
+      "verified": "HTTP200 exact by main release executor on main 457c88d2"
+    },
+    {
+      "path": "sources/history-council-town-profiles-1998.json",
+      "blob": "55974305b1df7085364e3f521c2147f1f2402f80",
+      "bytes": 270488,
+      "verified": "HTTP200 exact by main release executor on main 457c88d2"
+    },
+    {
+      "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/formal-acceptance.json",
+      "blob": "2e70dc9e3da19b7ecd1422dfa8ada30a0a2d81df",
+      "bytes": 27253,
+      "verified": "HTTP200 exact by main release executor on main 457c88d2"
+    }
+  ],
+  "archiveFiles": [
+    {
+      "path": "reports/research-handoffs/20261211-1998-chiayi-city-council-source-geography.md",
+      "blob": "8771eaa56ed5d6687297e1ec5dd812633a5e71ec"
+    },
+    {
+      "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/chiayi-archive-replay-receipt.json",
+      "blob": "e0a6cbd9eae54b320cdaaf3a8e1b5bb52381f7b5"
+    },
+    {
+      "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/evidence.json",
+      "blob": "8d7b6b9002a7dc8fcf560ae14dedc9a8855ecfe6"
+    },
+    {
+      "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/recheck-archive-and-city-totals.py",
+      "blob": "bad348b8eceed5fc856628f678e563254aff9d28"
+    },
+    {
+      "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/reserved-seat-derivation.json",
+      "blob": "df7acf8f49a8326384fc955d245d9791a99173bb"
+    },
+    {
+      "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/sources.json",
+      "blob": "34dee5047487330c17a4208a7f48e61454f9275e"
+    },
+    {
+      "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/verify.py",
+      "blob": "09ac3e3a92cf8fe606af368be463458b9e067824"
+    }
+  ],
+  "closureScope": "Only archived research evidence and already accepted scope; no statutory boundary/quota claim."
+}

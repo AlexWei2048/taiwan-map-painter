@@ -332,6 +332,19 @@ def build(*, verify_existing: bool = False, reuse_1992: bool = False) -> None:
                 manifest_files.append({"year": year, "electorate": "party", "file": item["file"], "url": url, "rows": len(parsed), "sha256": hashlib.sha256(response.content).hexdigest()})
             source_rows["party"] = combined
         snapshot = make_snapshot(year, source_rows)
+        if year == 1992:
+            # Preserve original CEC staged winner notices separately from vote totals.
+            notice_path = "sources/history-expansion/research/1992-legislative-kaohsiung-city-hualien/hualien-notices.json"
+            notice = json.loads((ROOT / notice_path).read_text(encoding="utf-8"))
+            for evidence in notice["evidence"]:
+                raw = str(Path(notice_path).parent / evidence["rawPath"])
+                if hashlib.sha256((ROOT / raw).read_bytes()).hexdigest() != evidence["sha256"]:
+                    raise ValueError("1992 Hualien original notice failed checksum")
+                evidence["rawPath"] = raw
+            notice.update(researchArtifact=notice_path, sourcePr=179,
+                          sourceHead="15d6fa5b62c7c8659217a8963fa4777650e6f0a0",
+                          scope="winner announcement chronology and reported discrepancy evidence only; no vote or turnout changes")
+            snapshot["provenance"]["winner_notices_by_contest"] = {notice["contestId"]: notice}
         blob = (json.dumps(snapshot, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
         targets[year].write_bytes(blob)
         shard_hashes[str(year)] = hashlib.sha256(blob).hexdigest()
