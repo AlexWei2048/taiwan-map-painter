@@ -1,0 +1,2729 @@
+{
+  "schemaVersion": 1,
+  "scope": "2014云林5村3票种及屏东5村5票种，40条已存独立原票2014历史参考地图关联，原票、原字形、不适用选举和未证地区均不改。",
+  "sourceHeld": "reports/research-handoffs/20261222-2014-fifteen-county-mayor/county-geometry-proof.json",
+  "priorHoldReason": "code_or_name_not_exact",
+  "sourceRoster": {
+    "index": "https://www.ris.gov.tw/documents/html/5/1/558.html",
+    "files": [
+      [
+        "10307",
+        "https://www.ris.gov.tw/documents/data/5/1/ad00f65b-7557-46d6-8c79-4824ed557ce8.txt",
+        251274,
+        "89cb911178e2c5c09f6c75711e4ab553bee03c50b2450aab200092324ffd1ab4"
+      ],
+      [
+        "10303",
+        "https://www.ris.gov.tw/documents/data/5/1/12b41737-e4f1-48bd-b5fa-b409c5cbb4e3.txt",
+        243388,
+        "7ae5a87cb2d768d487246aa99bb3830239c80e6b6fb3e218c90747d521927e3b"
+      ],
+      [
+        "10603",
+        "https://www.ris.gov.tw/documents/data/5/1/760f7f45-3170-4d9d-b48e-8fe4ecfa3d12.txt",
+        243453,
+        "bac3a273071a759ac7ddf987ad8d99ab5e0e3bcb46681603a21972d196594b39"
+      ]
+    ],
+    "allThreeRowsExactlyEqual": true
+  },
+  "sourceGeometryAttribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+  "projection": {
+    "center": [
+      120.97,
+      23.6,
+      275,
+      300
+    ],
+    "precision": 6
+  },
+  "counties": {
+    "10009": {
+      "sourceGeometry": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309/villages/10009.json",
+      "rawSHA": "aa3111585cacf5ba93a54667c6c49b669b478a82a7f3c337d2c48b71a214897b",
+      "rawBytes": 155348,
+      "oldReference": "assets/village-history/2014-07-01/10009-county-reference.json",
+      "oldSHA": "154f0de284103de4d699731f6c2eaf05d761137ff7404967c58f168bd3e09166",
+      "oldBytes": 410354,
+      "oldReferenceShapes": 383,
+      "oldProjectedPointSetsExactlyMatched": 383,
+      "newAsset": "assets/village-history/2014-07-01/10009-name-code-reference.json",
+      "newAssetSHA": "7d326d31a30e2bee420ed0e6800209046f8559634f2a731f883f3fcd99377456",
+      "sourcePrinted": "https://web.cec.gov.tw/api/file/ddd267eb-4833-426f-8a7d-75734e449ab6.pdf",
+      "sourcePrintedSha": "b04916af0aeb6c1f11b7647b94958c7a3d7ee660e69eaaeea9063699857f291d",
+      "sourcePrintedBytes": 522854,
+      "sourcePrintedTitle": "103年村里長選舉候選人登記概況彙總表 (雲林縣，僅作地名證據)",
+      "exactElectionDayBoundary": false,
+      "geometryEvidence": {
+        "10009010018": {
+          "rawValid": true,
+          "rawArea": 0.00021998895725025558,
+          "area6": 6.13696034961598,
+          "area8": 6.1369600422378205,
+          "relativeAreaDiff": 5.0086387601407796e-8,
+          "rawNeighborCount": 9,
+          "rawOverlaps": [],
+          "rawInvalidNeighbors": [],
+          "renderNeighborCount": 9,
+          "renderOverlaps": [],
+          "renderInvalidNeighbors": [],
+          "renderNeighborPathMismatches": []
+        },
+        "10009130003": {
+          "rawValid": true,
+          "rawArea": 0.0002638200557194042,
+          "area6": 7.355580393791426,
+          "area8": 7.355580734407564,
+          "relativeAreaDiff": 4.630717141995736e-8,
+          "rawNeighborCount": 6,
+          "rawOverlaps": [],
+          "rawInvalidNeighbors": [],
+          "renderNeighborCount": 6,
+          "renderOverlaps": [],
+          "renderInvalidNeighbors": [],
+          "renderNeighborPathMismatches": []
+        },
+        "10009160001": {
+          "rawValid": true,
+          "rawArea": 0.000040640620529891174,
+          "area6": 1.133574262247976,
+          "area8": 1.1335741980468659,
+          "relativeAreaDiff": 5.663600169843636e-8,
+          "rawNeighborCount": 7,
+          "rawOverlaps": [],
+          "rawInvalidNeighbors": [],
+          "renderNeighborCount": 7,
+          "renderOverlaps": [],
+          "renderInvalidNeighbors": [],
+          "renderNeighborPathMismatches": []
+        },
+        "10009170018": {
+          "rawValid": true,
+          "rawArea": 0.00027357124098095845,
+          "area6": 7.634229399736998,
+          "area8": 7.634228865743538,
+          "relativeAreaDiff": 6.99472688885056e-8,
+          "rawNeighborCount": 7,
+          "rawOverlaps": [],
+          "rawInvalidNeighbors": [],
+          "renderNeighborCount": 7,
+          "renderOverlaps": [],
+          "renderInvalidNeighbors": [],
+          "renderNeighborPathMismatches": []
+        },
+        "10009200021": {
+          "rawValid": true,
+          "rawArea": 0.00022402404051935675,
+          "area6": 6.257304144003969,
+          "area8": 6.257303374785607,
+          "relativeAreaDiff": 1.2293128778050522e-7,
+          "rawNeighborCount": 5,
+          "rawOverlaps": [],
+          "rawInvalidNeighbors": [],
+          "renderNeighborCount": 5,
+          "renderOverlaps": [],
+          "renderInvalidNeighbors": [],
+          "renderNeighborPathMismatches": []
+        }
+      }
+    },
+    "10013": {
+      "sourceGeometry": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309/villages/10013.json",
+      "rawSHA": "62266be4bb4f8af9a77a8779ec671d4683605ae9613fdd1a938b741f19fe2b63",
+      "rawBytes": 209733,
+      "oldReference": "assets/village-history/2014-07-01/10013-county-reference.json",
+      "oldSHA": "bb637b8c31638b80a736c1379e9a6e75e835b3a98eab48f41eb228ec5fef589b",
+      "oldBytes": 610093,
+      "oldReferenceShapes": 458,
+      "oldProjectedPointSetsExactlyMatched": 458,
+      "newAsset": "assets/village-history/2014-07-01/10013-name-code-reference.json",
+      "newAssetSHA": "078766f11a289eeb32166b1f5f2a79514c53265574c227f4a5cf3ea8c85adf56",
+      "sourcePrinted": "https://web.cec.gov.tw/api/file/61bf6367-bfd3-4006-b22a-dc99effd85fc.pdf",
+      "sourcePrintedSha": "d8ad6d7b940a9d6ae77c061cf689b229ac3fce71403bce94f3ff3a4fbaa3afe7",
+      "sourcePrintedBytes": 589449,
+      "sourcePrintedTitle": "103年村里長選舉候選人登記概況彙總表 (屏東縣，僅作地名證據)",
+      "exactElectionDayBoundary": false,
+      "geometryEvidence": {
+        "10013030017": {
+          "rawValid": true,
+          "rawArea": 0.00023660056578234166,
+          "area6": 6.662818240950003,
+          "area8": 6.662818330594085,
+          "relativeAreaDiff": 1.3454378902665263e-8,
+          "rawNeighborCount": 8,
+          "rawOverlaps": [],
+          "rawInvalidNeighbors": [],
+          "renderNeighborCount": 8,
+          "renderOverlaps": [],
+          "renderInvalidNeighbors": [],
+          "renderNeighborPathMismatches": []
+        },
+        "10013050012": {
+          "rawValid": true,
+          "rawArea": 0.00018156344272151966,
+          "area6": 5.107548397556038,
+          "area8": 5.107548979223043,
+          "relativeAreaDiff": 1.1388378392577454e-7,
+          "rawNeighborCount": 4,
+          "rawOverlaps": [],
+          "rawInvalidNeighbors": [],
+          "renderNeighborCount": 4,
+          "renderOverlaps": [],
+          "renderInvalidNeighbors": [],
+          "renderNeighborPathMismatches": []
+        },
+        "10013050013": {
+          "rawValid": true,
+          "rawArea": 0.00011651797219944948,
+          "area6": 3.2778720438309996,
+          "area8": 3.277871724291357,
+          "relativeAreaDiff": 9.748387661962645e-8,
+          "rawNeighborCount": 6,
+          "rawOverlaps": [],
+          "rawInvalidNeighbors": [],
+          "renderNeighborCount": 6,
+          "renderOverlaps": [],
+          "renderInvalidNeighbors": [],
+          "renderNeighborPathMismatches": []
+        },
+        "10013090012": {
+          "rawValid": true,
+          "rawArea": 0.0005774335667070735,
+          "area6": 16.21778910565205,
+          "area8": 16.217789302751214,
+          "relativeAreaDiff": 1.2153269582788624e-8,
+          "rawNeighborCount": 6,
+          "rawOverlaps": [],
+          "rawInvalidNeighbors": [],
+          "renderNeighborCount": 6,
+          "renderOverlaps": [],
+          "renderInvalidNeighbors": [],
+          "renderNeighborPathMismatches": []
+        },
+        "10013170001": {
+          "rawValid": true,
+          "rawArea": 0.00022680340225939927,
+          "area6": 6.382770737480952,
+          "area8": 6.382771464289515,
+          "relativeAreaDiff": 1.1387037239579359e-7,
+          "rawNeighborCount": 8,
+          "rawOverlaps": [],
+          "rawInvalidNeighbors": [],
+          "renderNeighborCount": 8,
+          "renderOverlaps": [],
+          "renderInvalidNeighbors": [],
+          "renderNeighborPathMismatches": []
+        }
+      }
+    }
+  },
+  "aliases": {
+    "10009010018": {
+      "sourceLabel": "崙峰里",
+      "rawGeometryLabel": "崙峯里",
+      "risRawLabel": "崙峯里",
+      "printedLabel": "崙峰里",
+      "printedScope": "雲林縣斗六市崙峰里",
+      "printedPage": 2,
+      "sourceCode": "100090100018",
+      "townCode": "10009010",
+      "name": "仑峰里"
+    },
+    "10009130003": {
+      "sourceLabel": "瓦村",
+      "rawGeometryLabel": "瓦村",
+      "risRawLabel": "瓦󿾨村",
+      "printedLabel": "瓦磘村",
+      "printedScope": "雲林縣麥寮鄉瓦磘村",
+      "printedPage": 18,
+      "sourceCode": "100091300003",
+      "townCode": "10009130",
+      "name": "瓦磘村"
+    },
+    "10009160001": {
+      "sourceLabel": "臺西村",
+      "rawGeometryLabel": "台西村",
+      "risRawLabel": "台西村",
+      "printedLabel": "臺西村",
+      "printedScope": "雲林縣臺西鄉臺西村",
+      "printedPage": 20,
+      "sourceCode": "100091600001",
+      "townCode": "10009160",
+      "name": "台西村"
+    },
+    "10009170018": {
+      "sourceLabel": "瓦村",
+      "rawGeometryLabel": "瓦村",
+      "risRawLabel": "瓦󿾨村",
+      "printedLabel": "瓦磘村",
+      "printedScope": "雲林縣元長鄉瓦磘村",
+      "printedPage": 22,
+      "sourceCode": "100091700018",
+      "townCode": "10009170",
+      "name": "瓦磘村"
+    },
+    "10009200021": {
+      "sourceLabel": "埔村",
+      "rawGeometryLabel": "𣐤埔村",
+      "risRawLabel": "𣐤埔村",
+      "printedLabel": "欍埔村",
+      "printedScope": "雲林縣水林鄉欍埔村",
+      "printedPage": 26,
+      "sourceCode": "100092000021",
+      "townCode": "10009200",
+      "name": "𣐤埔村"
+    },
+    "10013030017": {
+      "sourceLabel": "下里",
+      "rawGeometryLabel": "下廍里",
+      "risRawLabel": "下廍里",
+      "printedLabel": "下廍里",
+      "printedScope": "屏東縣東港鎮下廍里",
+      "printedPage": 10,
+      "sourceCode": "100130300017",
+      "townCode": "10013030",
+      "name": "下廍里"
+    },
+    "10013050012": {
+      "sourceLabel": "徦北村",
+      "rawGeometryLabel": "厦北村",
+      "risRawLabel": "厦北村",
+      "printedLabel": "厦北村",
+      "printedScope": "屏東縣萬丹鄉厦北村",
+      "printedPage": 14,
+      "sourceCode": "100130500012",
+      "townCode": "10013050",
+      "name": "徦北村"
+    },
+    "10013050013": {
+      "sourceLabel": "徦南村",
+      "rawGeometryLabel": "厦南村",
+      "risRawLabel": "厦南村",
+      "printedLabel": "厦南村",
+      "printedScope": "屏東縣萬丹鄉厦南村",
+      "printedPage": 14,
+      "sourceCode": "100130500013",
+      "townCode": "10013050",
+      "name": "徦南村"
+    },
+    "10013090012": {
+      "sourceLabel": "三村",
+      "rawGeometryLabel": "三廍村",
+      "risRawLabel": "三廍村",
+      "printedLabel": "三廍村",
+      "printedScope": "屏東縣里港鄉三廍村",
+      "printedPage": 19,
+      "sourceCode": "100130900012",
+      "townCode": "10013090",
+      "name": "三廍村"
+    },
+    "10013170001": {
+      "sourceLabel": "瓦村",
+      "rawGeometryLabel": "瓦村",
+      "risRawLabel": "瓦󿾨村",
+      "printedLabel": "瓦磘村",
+      "printedScope": "屏東縣新園鄉瓦磘村",
+      "printedPage": 29,
+      "sourceCode": "100131700001",
+      "townCode": "10013170",
+      "name": "瓦磘村"
+    }
+  },
+  "cases": {
+    "10009-mayor-regional": {
+      "countyCode": "10009",
+      "county": "云林县",
+      "date": "2014-11-29",
+      "version": "atlas-10309-fifteen-county-mayor-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/10009-county-reference.json",
+      "baseSha": "154f0de284103de4d699731f6c2eaf05d761137ff7404967c58f168bd3e09166",
+      "count": 388,
+      "oldSingles": 383,
+      "oldGeometryCount": 383,
+      "rows": [
+        {
+          "unit": {
+            "id": "10:009:00:010:0018",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "斗六市",
+            "townOfficial": "斗六市",
+            "townCode": "10009010",
+            "name": "仑峰里",
+            "nameOfficial": "崙峰里",
+            "sourceCode": "100090100018",
+            "originalReportingCode": "0018",
+            "districtCode": "00",
+            "contestId": "2014-mayor:云林县:regional:云林县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 2232,
+              "ballots_cast": 1650,
+              "valid_votes": 1620,
+              "invalid_votes": 30
+            },
+            "votes": [
+              [
+                "2014-mayor:云林县:regional:云林县:1",
+                838
+              ],
+              [
+                "2014-mayor:云林县:regional:云林县:2",
+                782
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10009010018"
+        },
+        {
+          "unit": {
+            "id": "10:009:00:130:0003",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "麦寮乡",
+            "townOfficial": "麥寮鄉",
+            "townCode": "10009130",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦村",
+            "sourceCode": "100091300003",
+            "originalReportingCode": "0003",
+            "districtCode": "00",
+            "contestId": "2014-mayor:云林县:regional:云林县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1671,
+              "ballots_cast": 1253,
+              "valid_votes": 1216,
+              "invalid_votes": 37
+            },
+            "votes": [
+              [
+                "2014-mayor:云林县:regional:云林县:1",
+                507
+              ],
+              [
+                "2014-mayor:云林县:regional:云林县:2",
+                709
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦村",
+              "displayLabel": "瓦磘村"
+            }
+          },
+          "geoId": "10009130003"
+        },
+        {
+          "unit": {
+            "id": "10:009:00:160:0001",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "台西乡",
+            "townOfficial": "臺西鄉",
+            "townCode": "10009160",
+            "name": "台西村",
+            "nameOfficial": "臺西村",
+            "sourceCode": "100091600001",
+            "originalReportingCode": "0001",
+            "districtCode": "00",
+            "contestId": "2014-mayor:云林县:regional:云林县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1214,
+              "ballots_cast": 928,
+              "valid_votes": 915,
+              "invalid_votes": 13
+            },
+            "votes": [
+              [
+                "2014-mayor:云林县:regional:云林县:1",
+                540
+              ],
+              [
+                "2014-mayor:云林县:regional:云林县:2",
+                375
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10009160001"
+        },
+        {
+          "unit": {
+            "id": "10:009:00:170:0018",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "元长乡",
+            "townOfficial": "元長鄉",
+            "townCode": "10009170",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦村",
+            "sourceCode": "100091700018",
+            "originalReportingCode": "0018",
+            "districtCode": "00",
+            "contestId": "2014-mayor:云林县:regional:云林县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1530,
+              "ballots_cast": 1145,
+              "valid_votes": 1114,
+              "invalid_votes": 31
+            },
+            "votes": [
+              [
+                "2014-mayor:云林县:regional:云林县:1",
+                459
+              ],
+              [
+                "2014-mayor:云林县:regional:云林县:2",
+                655
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦村",
+              "displayLabel": "瓦磘村"
+            }
+          },
+          "geoId": "10009170018"
+        },
+        {
+          "unit": {
+            "id": "10:009:00:200:0021",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "水林乡",
+            "townOfficial": "水林鄉",
+            "townCode": "10009200",
+            "name": "𣐤埔村",
+            "nameOfficial": "埔村",
+            "sourceCode": "100092000021",
+            "originalReportingCode": "0021",
+            "districtCode": "00",
+            "contestId": "2014-mayor:云林县:regional:云林县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 741,
+              "ballots_cast": 581,
+              "valid_votes": 562,
+              "invalid_votes": 19
+            },
+            "votes": [
+              [
+                "2014-mayor:云林县:regional:云林县:1",
+                156
+              ],
+              [
+                "2014-mayor:云林县:regional:云林县:2",
+                406
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "埔村",
+              "displayLabel": "欍埔村"
+            }
+          },
+          "geoId": "10009200021"
+        }
+      ]
+    },
+    "10009-council-regional": {
+      "countyCode": "10009",
+      "county": "云林县",
+      "date": "2014-11-29",
+      "version": "atlas-10309-county-council-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/10009-county-reference.json",
+      "baseSha": "154f0de284103de4d699731f6c2eaf05d761137ff7404967c58f168bd3e09166",
+      "count": 388,
+      "oldSingles": 383,
+      "oldGeometryCount": 383,
+      "rows": [
+        {
+          "unit": {
+            "id": "10:009:01:010:0018",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "斗六市",
+            "townOfficial": "斗六市",
+            "townCode": "10009010",
+            "name": "仑峰里",
+            "nameOfficial": "崙峰里",
+            "sourceCode": "100090100018",
+            "originalReportingCode": "0018",
+            "districtCode": "01",
+            "contestId": "2014-council:云林县:regional:第1选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 2225,
+              "ballots_cast": 1648,
+              "valid_votes": 1594,
+              "invalid_votes": 54
+            },
+            "votes": [
+              [
+                "2014-council:云林县:regional:第1选举区:1",
+                76
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:2",
+                169
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:3",
+                231
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:4",
+                37
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:5",
+                33
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:6",
+                209
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:7",
+                116
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:8",
+                42
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:9",
+                225
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:10",
+                33
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:11",
+                119
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:12",
+                11
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:13",
+                166
+              ],
+              [
+                "2014-council:云林县:regional:第1选举区:14",
+                127
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10009010018"
+        },
+        {
+          "unit": {
+            "id": "10:009:03:170:0018",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "元长乡",
+            "townOfficial": "元長鄉",
+            "townCode": "10009170",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦村",
+            "sourceCode": "100091700018",
+            "originalReportingCode": "0018",
+            "districtCode": "03",
+            "contestId": "2014-council:云林县:regional:第3选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1528,
+              "ballots_cast": 1145,
+              "valid_votes": 1125,
+              "invalid_votes": 20
+            },
+            "votes": [
+              [
+                "2014-council:云林县:regional:第3选举区:1",
+                126
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:2",
+                20
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:3",
+                9
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:4",
+                85
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:5",
+                12
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:6",
+                15
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:7",
+                4
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:8",
+                28
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:9",
+                705
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:10",
+                23
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:11",
+                5
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:12",
+                3
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:13",
+                7
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:14",
+                19
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:15",
+                38
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:16",
+                19
+              ],
+              [
+                "2014-council:云林县:regional:第3选举区:17",
+                7
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦村",
+              "displayLabel": "瓦磘村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10009170018"
+        },
+        {
+          "unit": {
+            "id": "10:009:05:130:0003",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "麦寮乡",
+            "townOfficial": "麥寮鄉",
+            "townCode": "10009130",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦村",
+            "sourceCode": "100091300003",
+            "originalReportingCode": "0003",
+            "districtCode": "05",
+            "contestId": "2014-council:云林县:regional:第5选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1668,
+              "ballots_cast": 1250,
+              "valid_votes": 1218,
+              "invalid_votes": 32
+            },
+            "votes": [
+              [
+                "2014-council:云林县:regional:第5选举区:1",
+                219
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:2",
+                151
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:3",
+                87
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:4",
+                2
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:5",
+                113
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:6",
+                158
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:7",
+                15
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:8",
+                23
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:9",
+                103
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:10",
+                98
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:11",
+                249
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦村",
+              "displayLabel": "瓦磘村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10009130003"
+        },
+        {
+          "unit": {
+            "id": "10:009:05:160:0001",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "台西乡",
+            "townOfficial": "臺西鄉",
+            "townCode": "10009160",
+            "name": "台西村",
+            "nameOfficial": "臺西村",
+            "sourceCode": "100091600001",
+            "originalReportingCode": "0001",
+            "districtCode": "05",
+            "contestId": "2014-council:云林县:regional:第5选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1211,
+              "ballots_cast": 925,
+              "valid_votes": 908,
+              "invalid_votes": 17
+            },
+            "votes": [
+              [
+                "2014-council:云林县:regional:第5选举区:1",
+                13
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:2",
+                251
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:3",
+                203
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:4",
+                0
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:5",
+                33
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:6",
+                41
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:7",
+                200
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:8",
+                96
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:9",
+                11
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:10",
+                36
+              ],
+              [
+                "2014-council:云林县:regional:第5选举区:11",
+                24
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10009160001"
+        },
+        {
+          "unit": {
+            "id": "10:009:06:200:0021",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "水林乡",
+            "townOfficial": "水林鄉",
+            "townCode": "10009200",
+            "name": "𣐤埔村",
+            "nameOfficial": "埔村",
+            "sourceCode": "100092000021",
+            "originalReportingCode": "0021",
+            "districtCode": "06",
+            "contestId": "2014-council:云林县:regional:第6选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 741,
+              "ballots_cast": 581,
+              "valid_votes": 553,
+              "invalid_votes": 28
+            },
+            "votes": [
+              [
+                "2014-council:云林县:regional:第6选举区:1",
+                88
+              ],
+              [
+                "2014-council:云林县:regional:第6选举区:2",
+                44
+              ],
+              [
+                "2014-council:云林县:regional:第6选举区:3",
+                36
+              ],
+              [
+                "2014-council:云林县:regional:第6选举区:4",
+                121
+              ],
+              [
+                "2014-council:云林县:regional:第6选举区:5",
+                87
+              ],
+              [
+                "2014-council:云林县:regional:第6选举区:6",
+                61
+              ],
+              [
+                "2014-council:云林县:regional:第6选举区:7",
+                84
+              ],
+              [
+                "2014-council:云林县:regional:第6选举区:8",
+                32
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "埔村",
+              "displayLabel": "欍埔村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10009200021"
+        }
+      ]
+    },
+    "10009-township-regional": {
+      "countyCode": "10009",
+      "county": "云林县",
+      "date": "2014-11-29",
+      "version": "atlas-10309-township-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/10009-county-reference.json",
+      "baseSha": "154f0de284103de4d699731f6c2eaf05d761137ff7404967c58f168bd3e09166",
+      "count": 388,
+      "oldSingles": 383,
+      "oldGeometryCount": 383,
+      "rows": [
+        {
+          "unit": {
+            "id": "10:009:00:010:0018",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "斗六市",
+            "townOfficial": "斗六市",
+            "townCode": "10009010",
+            "name": "仑峰里",
+            "nameOfficial": "崙峰里",
+            "sourceCode": "100090100018",
+            "originalReportingCode": "0018",
+            "districtCode": "00",
+            "contestId": "2014-township:云林县:regional:斗六市",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 2224,
+              "ballots_cast": 1647,
+              "valid_votes": 1604,
+              "invalid_votes": 43
+            },
+            "votes": [
+              [
+                "2014-township:云林县:regional:斗六市:1",
+                616
+              ],
+              [
+                "2014-township:云林县:regional:斗六市:2",
+                988
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10009010018"
+        },
+        {
+          "unit": {
+            "id": "10:009:00:130:0003",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "麦寮乡",
+            "townOfficial": "麥寮鄉",
+            "townCode": "10009130",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦村",
+            "sourceCode": "100091300003",
+            "originalReportingCode": "0003",
+            "districtCode": "00",
+            "contestId": "2014-township:云林县:regional:麦寮乡",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1665,
+              "ballots_cast": 1247,
+              "valid_votes": 1224,
+              "invalid_votes": 23
+            },
+            "votes": [
+              [
+                "2014-township:云林县:regional:麦寮乡:1",
+                915
+              ],
+              [
+                "2014-township:云林县:regional:麦寮乡:2",
+                273
+              ],
+              [
+                "2014-township:云林县:regional:麦寮乡:3",
+                10
+              ],
+              [
+                "2014-township:云林县:regional:麦寮乡:4",
+                26
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦村",
+              "displayLabel": "瓦磘村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same official code and original label; display only"
+            }
+          },
+          "geoId": "10009130003"
+        },
+        {
+          "unit": {
+            "id": "10:009:00:160:0001",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "台西乡",
+            "townOfficial": "臺西鄉",
+            "townCode": "10009160",
+            "name": "台西村",
+            "nameOfficial": "臺西村",
+            "sourceCode": "100091600001",
+            "originalReportingCode": "0001",
+            "districtCode": "00",
+            "contestId": "2014-township:云林县:regional:台西乡",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1211,
+              "ballots_cast": 925,
+              "valid_votes": 913,
+              "invalid_votes": 12
+            },
+            "votes": [
+              [
+                "2014-township:云林县:regional:台西乡:1",
+                167
+              ],
+              [
+                "2014-township:云林县:regional:台西乡:2",
+                218
+              ],
+              [
+                "2014-township:云林县:regional:台西乡:3",
+                528
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10009160001"
+        },
+        {
+          "unit": {
+            "id": "10:009:00:170:0018",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "元长乡",
+            "townOfficial": "元長鄉",
+            "townCode": "10009170",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦村",
+            "sourceCode": "100091700018",
+            "originalReportingCode": "0018",
+            "districtCode": "00",
+            "contestId": "2014-township:云林县:regional:元长乡",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1527,
+              "ballots_cast": 1144,
+              "valid_votes": 1117,
+              "invalid_votes": 27
+            },
+            "votes": [
+              [
+                "2014-township:云林县:regional:元长乡:1",
+                614
+              ],
+              [
+                "2014-township:云林县:regional:元长乡:2",
+                503
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦村",
+              "displayLabel": "瓦磘村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same official code and original label; display only"
+            }
+          },
+          "geoId": "10009170018"
+        },
+        {
+          "unit": {
+            "id": "10:009:00:200:0021",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "水林乡",
+            "townOfficial": "水林鄉",
+            "townCode": "10009200",
+            "name": "𣐤埔村",
+            "nameOfficial": "埔村",
+            "sourceCode": "100092000021",
+            "originalReportingCode": "0021",
+            "districtCode": "00",
+            "contestId": "2014-township:云林县:regional:水林乡",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 740,
+              "ballots_cast": 580,
+              "valid_votes": 564,
+              "invalid_votes": 16
+            },
+            "votes": [
+              [
+                "2014-township:云林县:regional:水林乡:1",
+                226
+              ],
+              [
+                "2014-township:云林县:regional:水林乡:2",
+                338
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "埔村",
+              "displayLabel": "欍埔村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same official code and original label; display only"
+            }
+          },
+          "geoId": "10009200021"
+        }
+      ]
+    },
+    "10013-mayor-regional": {
+      "countyCode": "10013",
+      "county": "屏东县",
+      "date": "2014-11-29",
+      "version": "atlas-10309-fifteen-county-mayor-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/10013-county-reference.json",
+      "baseSha": "bb637b8c31638b80a736c1379e9a6e75e835b3a98eab48f41eb228ec5fef589b",
+      "count": 464,
+      "oldSingles": 458,
+      "oldGeometryCount": 458,
+      "rows": [
+        {
+          "unit": {
+            "id": "10:013:00:030:0017",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "东港镇",
+            "townOfficial": "東港鎮",
+            "townCode": "10013030",
+            "name": "下廍里",
+            "nameOfficial": "下里",
+            "sourceCode": "100130300017",
+            "originalReportingCode": "0017",
+            "districtCode": "00",
+            "contestId": "2014-mayor:屏东县:regional:屏东县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1899,
+              "ballots_cast": 1507,
+              "valid_votes": 1474,
+              "invalid_votes": 33
+            },
+            "votes": [
+              [
+                "2014-mayor:屏东县:regional:屏东县:1",
+                347
+              ],
+              [
+                "2014-mayor:屏东县:regional:屏东县:2",
+                1127
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "下里",
+              "displayLabel": "下廍里"
+            }
+          },
+          "geoId": "10013030017"
+        },
+        {
+          "unit": {
+            "id": "10:013:00:050:0012",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "万丹乡",
+            "townOfficial": "萬丹鄉",
+            "townCode": "10013050",
+            "name": "徦北村",
+            "nameOfficial": "徦北村",
+            "sourceCode": "100130500012",
+            "originalReportingCode": "0012",
+            "districtCode": "00",
+            "contestId": "2014-mayor:屏东县:regional:屏东县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1496,
+              "ballots_cast": 1200,
+              "valid_votes": 1152,
+              "invalid_votes": 48
+            },
+            "votes": [
+              [
+                "2014-mayor:屏东县:regional:屏东县:1",
+                351
+              ],
+              [
+                "2014-mayor:屏东县:regional:屏东县:2",
+                801
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013050012"
+        },
+        {
+          "unit": {
+            "id": "10:013:00:050:0013",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "万丹乡",
+            "townOfficial": "萬丹鄉",
+            "townCode": "10013050",
+            "name": "徦南村",
+            "nameOfficial": "徦南村",
+            "sourceCode": "100130500013",
+            "originalReportingCode": "0013",
+            "districtCode": "00",
+            "contestId": "2014-mayor:屏东县:regional:屏东县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1378,
+              "ballots_cast": 1074,
+              "valid_votes": 1035,
+              "invalid_votes": 39
+            },
+            "votes": [
+              [
+                "2014-mayor:屏东县:regional:屏东县:1",
+                378
+              ],
+              [
+                "2014-mayor:屏东县:regional:屏东县:2",
+                657
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013050013"
+        },
+        {
+          "unit": {
+            "id": "10:013:00:090:0012",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "里港乡",
+            "townOfficial": "里港鄉",
+            "townCode": "10013090",
+            "name": "三廍村",
+            "nameOfficial": "三村",
+            "sourceCode": "100130900012",
+            "originalReportingCode": "0012",
+            "districtCode": "00",
+            "contestId": "2014-mayor:屏东县:regional:屏东县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1763,
+              "ballots_cast": 1340,
+              "valid_votes": 1290,
+              "invalid_votes": 50
+            },
+            "votes": [
+              [
+                "2014-mayor:屏东县:regional:屏东县:1",
+                498
+              ],
+              [
+                "2014-mayor:屏东县:regional:屏东县:2",
+                792
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "三村",
+              "displayLabel": "三廍村"
+            }
+          },
+          "geoId": "10013090012"
+        },
+        {
+          "unit": {
+            "id": "10:013:00:170:0001",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦村",
+            "sourceCode": "100131700001",
+            "originalReportingCode": "0001",
+            "districtCode": "00",
+            "contestId": "2014-mayor:屏东县:regional:屏东县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1623,
+              "ballots_cast": 1327,
+              "valid_votes": 1277,
+              "invalid_votes": 50
+            },
+            "votes": [
+              [
+                "2014-mayor:屏东县:regional:屏东县:1",
+                417
+              ],
+              [
+                "2014-mayor:屏东县:regional:屏东县:2",
+                860
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦村",
+              "displayLabel": "瓦磘村"
+            }
+          },
+          "geoId": "10013170001"
+        }
+      ]
+    },
+    "10013-council-regional": {
+      "countyCode": "10013",
+      "county": "屏东县",
+      "date": "2014-11-29",
+      "version": "atlas-10309-county-council-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/10013-county-reference.json",
+      "baseSha": "bb637b8c31638b80a736c1379e9a6e75e835b3a98eab48f41eb228ec5fef589b",
+      "count": 464,
+      "oldSingles": 458,
+      "oldGeometryCount": 458,
+      "rows": [
+        {
+          "unit": {
+            "id": "10:013:02:090:0012",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "里港乡",
+            "townOfficial": "里港鄉",
+            "townCode": "10013090",
+            "name": "三廍村",
+            "nameOfficial": "三村",
+            "sourceCode": "100130900012",
+            "originalReportingCode": "0012",
+            "districtCode": "02",
+            "contestId": "2014-council:屏东县:regional:第2选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1756,
+              "ballots_cast": 1339,
+              "valid_votes": 1300,
+              "invalid_votes": 39
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:regional:第2选举区:1",
+                27
+              ],
+              [
+                "2014-council:屏东县:regional:第2选举区:2",
+                140
+              ],
+              [
+                "2014-council:屏东县:regional:第2选举区:3",
+                26
+              ],
+              [
+                "2014-council:屏东县:regional:第2选举区:4",
+                10
+              ],
+              [
+                "2014-council:屏东县:regional:第2选举区:5",
+                39
+              ],
+              [
+                "2014-council:屏东县:regional:第2选举区:6",
+                727
+              ],
+              [
+                "2014-council:屏东县:regional:第2选举区:7",
+                37
+              ],
+              [
+                "2014-council:屏东县:regional:第2选举区:8",
+                242
+              ],
+              [
+                "2014-council:屏东县:regional:第2选举区:9",
+                10
+              ],
+              [
+                "2014-council:屏东县:regional:第2选举区:10",
+                17
+              ],
+              [
+                "2014-council:屏东县:regional:第2选举区:11",
+                6
+              ],
+              [
+                "2014-council:屏东县:regional:第2选举区:12",
+                19
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "三村",
+              "displayLabel": "三廍村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10013090012"
+        },
+        {
+          "unit": {
+            "id": "10:013:04:030:0017",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "东港镇",
+            "townOfficial": "東港鎮",
+            "townCode": "10013030",
+            "name": "下廍里",
+            "nameOfficial": "下里",
+            "sourceCode": "100130300017",
+            "originalReportingCode": "0017",
+            "districtCode": "04",
+            "contestId": "2014-council:屏东县:regional:第4选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1895,
+              "ballots_cast": 1505,
+              "valid_votes": 1465,
+              "invalid_votes": 40
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:regional:第4选举区:1",
+                125
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:2",
+                332
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:3",
+                31
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:4",
+                29
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:5",
+                7
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:6",
+                270
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:7",
+                93
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:8",
+                28
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:9",
+                233
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:10",
+                11
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:11",
+                52
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:12",
+                254
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "下里",
+              "displayLabel": "下廍里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10013030017"
+        },
+        {
+          "unit": {
+            "id": "10:013:04:050:0012",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "万丹乡",
+            "townOfficial": "萬丹鄉",
+            "townCode": "10013050",
+            "name": "徦北村",
+            "nameOfficial": "徦北村",
+            "sourceCode": "100130500012",
+            "originalReportingCode": "0012",
+            "districtCode": "04",
+            "contestId": "2014-council:屏东县:regional:第4选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1490,
+              "ballots_cast": 1195,
+              "valid_votes": 1175,
+              "invalid_votes": 20
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:regional:第4选举区:1",
+                209
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:2",
+                7
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:3",
+                300
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:4",
+                78
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:5",
+                4
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:6",
+                23
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:7",
+                107
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:8",
+                166
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:9",
+                44
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:10",
+                207
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:11",
+                23
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:12",
+                7
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013050012"
+        },
+        {
+          "unit": {
+            "id": "10:013:04:050:0013",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "万丹乡",
+            "townOfficial": "萬丹鄉",
+            "townCode": "10013050",
+            "name": "徦南村",
+            "nameOfficial": "徦南村",
+            "sourceCode": "100130500013",
+            "originalReportingCode": "0013",
+            "districtCode": "04",
+            "contestId": "2014-council:屏东县:regional:第4选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1376,
+              "ballots_cast": 1073,
+              "valid_votes": 1044,
+              "invalid_votes": 29
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:regional:第4选举区:1",
+                267
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:2",
+                7
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:3",
+                190
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:4",
+                25
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:5",
+                2
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:6",
+                15
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:7",
+                90
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:8",
+                208
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:9",
+                64
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:10",
+                159
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:11",
+                15
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:12",
+                2
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013050013"
+        },
+        {
+          "unit": {
+            "id": "10:013:04:170:0001",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦村",
+            "sourceCode": "100131700001",
+            "originalReportingCode": "0001",
+            "districtCode": "04",
+            "contestId": "2014-council:屏东县:regional:第4选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1619,
+              "ballots_cast": 1324,
+              "valid_votes": 1292,
+              "invalid_votes": 32
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:regional:第4选举区:1",
+                274
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:2",
+                4
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:3",
+                37
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:4",
+                546
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:5",
+                5
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:6",
+                42
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:7",
+                69
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:8",
+                50
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:9",
+                157
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:10",
+                86
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:11",
+                9
+              ],
+              [
+                "2014-council:屏东县:regional:第4选举区:12",
+                13
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦村",
+              "displayLabel": "瓦磘村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10013170001"
+        }
+      ]
+    },
+    "10013-council-plains": {
+      "countyCode": "10013",
+      "county": "屏东县",
+      "date": "2014-11-29",
+      "version": "atlas-10309-county-council-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/10013-county-reference.json",
+      "baseSha": "bb637b8c31638b80a736c1379e9a6e75e835b3a98eab48f41eb228ec5fef589b",
+      "count": 464,
+      "oldSingles": 458,
+      "oldGeometryCount": 458,
+      "rows": [
+        {
+          "unit": {
+            "id": "10:013:08:030:0017",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "东港镇",
+            "townOfficial": "東港鎮",
+            "townCode": "10013030",
+            "name": "下廍里",
+            "nameOfficial": "下里",
+            "sourceCode": "100130300017",
+            "originalReportingCode": "0017",
+            "districtCode": "08",
+            "contestId": "2014-council:屏东县:plains:第8选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1,
+              "ballots_cast": 1,
+              "valid_votes": 0,
+              "invalid_votes": 1
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:plains:第8选举区:1",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "下里",
+              "displayLabel": "下廍里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10013030017"
+        },
+        {
+          "unit": {
+            "id": "10:013:08:050:0012",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "万丹乡",
+            "townOfficial": "萬丹鄉",
+            "townCode": "10013050",
+            "name": "徦北村",
+            "nameOfficial": "徦北村",
+            "sourceCode": "100130500012",
+            "originalReportingCode": "0012",
+            "districtCode": "08",
+            "contestId": "2014-council:屏东县:plains:第8选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 0,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:plains:第8选举区:1",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013050012"
+        },
+        {
+          "unit": {
+            "id": "10:013:08:050:0013",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "万丹乡",
+            "townOfficial": "萬丹鄉",
+            "townCode": "10013050",
+            "name": "徦南村",
+            "nameOfficial": "徦南村",
+            "sourceCode": "100130500013",
+            "originalReportingCode": "0013",
+            "districtCode": "08",
+            "contestId": "2014-council:屏东县:plains:第8选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 0,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:plains:第8选举区:1",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013050013"
+        },
+        {
+          "unit": {
+            "id": "10:013:08:090:0012",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "里港乡",
+            "townOfficial": "里港鄉",
+            "townCode": "10013090",
+            "name": "三廍村",
+            "nameOfficial": "三村",
+            "sourceCode": "100130900012",
+            "originalReportingCode": "0012",
+            "districtCode": "08",
+            "contestId": "2014-council:屏东县:plains:第8选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:plains:第8选举区:1",
+                1
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "三村",
+              "displayLabel": "三廍村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10013090012"
+        },
+        {
+          "unit": {
+            "id": "10:013:08:170:0001",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦村",
+            "sourceCode": "100131700001",
+            "originalReportingCode": "0001",
+            "districtCode": "08",
+            "contestId": "2014-council:屏东县:plains:第8选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 2,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:plains:第8选举区:1",
+                1
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦村",
+              "displayLabel": "瓦磘村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10013170001"
+        }
+      ]
+    },
+    "10013-council-mountain": {
+      "countyCode": "10013",
+      "county": "屏东县",
+      "date": "2014-11-29",
+      "version": "atlas-10309-county-council-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/10013-county-reference.json",
+      "baseSha": "bb637b8c31638b80a736c1379e9a6e75e835b3a98eab48f41eb228ec5fef589b",
+      "count": 464,
+      "oldSingles": 458,
+      "oldGeometryCount": 458,
+      "rows": [
+        {
+          "unit": {
+            "id": "10:013:09:090:0012",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "里港乡",
+            "townOfficial": "里港鄉",
+            "townCode": "10013090",
+            "name": "三廍村",
+            "nameOfficial": "三村",
+            "sourceCode": "100130900012",
+            "originalReportingCode": "0012",
+            "districtCode": "09",
+            "contestId": "2014-council:屏东县:mountain:第9选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:mountain:第9选举区:1",
+                0
+              ],
+              [
+                "2014-council:屏东县:mountain:第9选举区:2",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "三村",
+              "displayLabel": "三廍村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10013090012"
+        },
+        {
+          "unit": {
+            "id": "10:013:11:050:0012",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "万丹乡",
+            "townOfficial": "萬丹鄉",
+            "townCode": "10013050",
+            "name": "徦北村",
+            "nameOfficial": "徦北村",
+            "sourceCode": "100130500012",
+            "originalReportingCode": "0012",
+            "districtCode": "11",
+            "contestId": "2014-council:屏东县:mountain:第11选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 5,
+              "ballots_cast": 2,
+              "valid_votes": 2,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:mountain:第11选举区:1",
+                1
+              ],
+              [
+                "2014-council:屏东县:mountain:第11选举区:2",
+                1
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013050012"
+        },
+        {
+          "unit": {
+            "id": "10:013:11:050:0013",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "万丹乡",
+            "townOfficial": "萬丹鄉",
+            "townCode": "10013050",
+            "name": "徦南村",
+            "nameOfficial": "徦南村",
+            "sourceCode": "100130500013",
+            "originalReportingCode": "0013",
+            "districtCode": "11",
+            "contestId": "2014-council:屏东县:mountain:第11选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 2,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:mountain:第11选举区:1",
+                1
+              ],
+              [
+                "2014-council:屏东县:mountain:第11选举区:2",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013050013"
+        },
+        {
+          "unit": {
+            "id": "10:013:12:170:0001",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦村",
+            "sourceCode": "100131700001",
+            "originalReportingCode": "0001",
+            "districtCode": "12",
+            "contestId": "2014-council:屏东县:mountain:第12选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:mountain:第12选举区:1",
+                0
+              ],
+              [
+                "2014-council:屏东县:mountain:第12选举区:2",
+                1
+              ],
+              [
+                "2014-council:屏东县:mountain:第12选举区:3",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦村",
+              "displayLabel": "瓦磘村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10013170001"
+        },
+        {
+          "unit": {
+            "id": "10:013:13:030:0017",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "东港镇",
+            "townOfficial": "東港鎮",
+            "townCode": "10013030",
+            "name": "下廍里",
+            "nameOfficial": "下里",
+            "sourceCode": "100130300017",
+            "originalReportingCode": "0017",
+            "districtCode": "13",
+            "contestId": "2014-council:屏东县:mountain:第13选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:屏东县:mountain:第13选举区:1",
+                1
+              ],
+              [
+                "2014-council:屏东县:mountain:第13选举区:2",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "下里",
+              "displayLabel": "下廍里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "10013030017"
+        }
+      ]
+    },
+    "10013-township-regional": {
+      "countyCode": "10013",
+      "county": "屏东县",
+      "date": "2014-11-29",
+      "version": "atlas-10309-township-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/10013-county-reference.json",
+      "baseSha": "bb637b8c31638b80a736c1379e9a6e75e835b3a98eab48f41eb228ec5fef589b",
+      "count": 464,
+      "oldSingles": 458,
+      "oldGeometryCount": 458,
+      "rows": [
+        {
+          "unit": {
+            "id": "10:013:00:030:0017",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "东港镇",
+            "townOfficial": "東港鎮",
+            "townCode": "10013030",
+            "name": "下廍里",
+            "nameOfficial": "下里",
+            "sourceCode": "100130300017",
+            "originalReportingCode": "0017",
+            "districtCode": "00",
+            "contestId": "2014-township:屏东县:regional:东港镇",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1897,
+              "ballots_cast": 1507,
+              "valid_votes": 1465,
+              "invalid_votes": 42
+            },
+            "votes": [
+              [
+                "2014-township:屏东县:regional:东港镇:1",
+                971
+              ],
+              [
+                "2014-township:屏东县:regional:东港镇:2",
+                494
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "下里",
+              "displayLabel": "下廍里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same official code and original label; display only"
+            }
+          },
+          "geoId": "10013030017"
+        },
+        {
+          "unit": {
+            "id": "10:013:00:050:0012",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "万丹乡",
+            "townOfficial": "萬丹鄉",
+            "townCode": "10013050",
+            "name": "徦北村",
+            "nameOfficial": "徦北村",
+            "sourceCode": "100130500012",
+            "originalReportingCode": "0012",
+            "districtCode": "00",
+            "contestId": "2014-township:屏东县:regional:万丹乡",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1495,
+              "ballots_cast": 1198,
+              "valid_votes": 1137,
+              "invalid_votes": 61
+            },
+            "votes": [
+              [
+                "2014-township:屏东县:regional:万丹乡:1",
+                575
+              ],
+              [
+                "2014-township:屏东县:regional:万丹乡:2",
+                352
+              ],
+              [
+                "2014-township:屏东县:regional:万丹乡:3",
+                210
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013050012"
+        },
+        {
+          "unit": {
+            "id": "10:013:00:050:0013",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "万丹乡",
+            "townOfficial": "萬丹鄉",
+            "townCode": "10013050",
+            "name": "徦南村",
+            "nameOfficial": "徦南村",
+            "sourceCode": "100130500013",
+            "originalReportingCode": "0013",
+            "districtCode": "00",
+            "contestId": "2014-township:屏东县:regional:万丹乡",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1378,
+              "ballots_cast": 1074,
+              "valid_votes": 1031,
+              "invalid_votes": 43
+            },
+            "votes": [
+              [
+                "2014-township:屏东县:regional:万丹乡:1",
+                429
+              ],
+              [
+                "2014-township:屏东县:regional:万丹乡:2",
+                328
+              ],
+              [
+                "2014-township:屏东县:regional:万丹乡:3",
+                274
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013050013"
+        },
+        {
+          "unit": {
+            "id": "10:013:00:090:0012",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "里港乡",
+            "townOfficial": "里港鄉",
+            "townCode": "10013090",
+            "name": "三廍村",
+            "nameOfficial": "三村",
+            "sourceCode": "100130900012",
+            "originalReportingCode": "0012",
+            "districtCode": "00",
+            "contestId": "2014-township:屏东县:regional:里港乡",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1753,
+              "ballots_cast": 1336,
+              "valid_votes": 1309,
+              "invalid_votes": 27
+            },
+            "votes": [
+              [
+                "2014-township:屏东县:regional:里港乡:1",
+                43
+              ],
+              [
+                "2014-township:屏东县:regional:里港乡:2",
+                809
+              ],
+              [
+                "2014-township:屏东县:regional:里港乡:3",
+                440
+              ],
+              [
+                "2014-township:屏东县:regional:里港乡:4",
+                17
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "三村",
+              "displayLabel": "三廍村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same official code and original label; display only"
+            }
+          },
+          "geoId": "10013090012"
+        },
+        {
+          "unit": {
+            "id": "10:013:00:170:0001",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦村",
+            "sourceCode": "100131700001",
+            "originalReportingCode": "0001",
+            "districtCode": "00",
+            "contestId": "2014-township:屏东县:regional:新园乡",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1620,
+              "ballots_cast": 1325,
+              "valid_votes": 1261,
+              "invalid_votes": 64
+            },
+            "votes": [
+              [
+                "2014-township:屏东县:regional:新园乡:1",
+                378
+              ],
+              [
+                "2014-township:屏东县:regional:新园乡:2",
+                693
+              ],
+              [
+                "2014-township:屏东县:regional:新园乡:3",
+                190
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦村",
+              "displayLabel": "瓦磘村",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same official code and original label; display only"
+            }
+          },
+          "geoId": "10013170001"
+        }
+      ]
+    }
+  },
+  "runtimeReplay": [
+    [
+      "10009-mayor-regional",
+      0,
+      2,
+      383,
+      388,
+      true,
+      true,
+      1,
+      383,
+      0,
+      0
+    ],
+    [
+      "10009-council-regional",
+      0,
+      2,
+      383,
+      388,
+      true,
+      true,
+      1,
+      383,
+      0,
+      0
+    ],
+    [
+      "10009-township-regional",
+      0,
+      2,
+      383,
+      388,
+      true,
+      true,
+      1,
+      383,
+      0,
+      0
+    ],
+    [
+      "10013-mayor-regional",
+      0,
+      2,
+      458,
+      463,
+      true,
+      true,
+      1,
+      458,
+      0,
+      0
+    ],
+    [
+      "10013-council-regional",
+      0,
+      2,
+      458,
+      463,
+      true,
+      true,
+      1,
+      458,
+      0,
+      0
+    ],
+    [
+      "10013-council-plains",
+      0,
+      2,
+      458,
+      463,
+      true,
+      true,
+      1,
+      458,
+      0,
+      0
+    ],
+    [
+      "10013-council-mountain",
+      0,
+      2,
+      458,
+      463,
+      true,
+      true,
+      1,
+      458,
+      0,
+      0
+    ],
+    [
+      "10013-township-regional",
+      0,
+      2,
+      458,
+      463,
+      true,
+      true,
+      1,
+      458,
+      0,
+      0
+    ]
+  ],
+  "heldUnchanged": [
+    "10013280006 玛家乡三和村，legacy low overlap identity unresolved，不接入"
+  ],
+  "limits": [
+    "原2014票表电子字形与RIS/正式选委会印名分别保存，未修订票字段或原始显示字段；同县乡同官方完整码绑定，不推同名村。",
+    "云林水林欍埔原打印、RIS 𣐤埔、原电子PUA分别留原；屏东徦北/徦南原电子与实际厦北/厦南原登记名、RIS、原地图同码明确，附原打印名证据，不改原票。",
+    "两县旧投影841个形状逐形点集与原图相同，新增10形无重叠、无无效邻居；非当届法律界。",
+    "屏东平地候选原真零保留，不加缺失，也不加村里长选举。"
+  ]
+}

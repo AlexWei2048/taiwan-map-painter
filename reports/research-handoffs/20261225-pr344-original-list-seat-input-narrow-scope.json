@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 344,
+  "fixedHead": "8dd01a9fa6f1aeda0f17e3ae53d484a223a96cd2",
+  "branch": "research/1991-assembly-list-quota-original-input",
+  "baseline": "c118686dd162bab50d3836e8d10565832551bbeb",
+  "originalScope": "Four positive-allocation party-by-ballot original seat inputs; independent quota distribution announcement explicitly not located; no new individual votes or results. Original variant re-read requested review, later original head comment fixed preservation of official 1991 raw glyph; formal adjudications remain unchanged.",
+  "release": {
+    "releasePR": 1373,
+    "releaseHead": "4ca446ee1b4da7a0547deecba95421fe52ebac0d",
+    "mergeSha": "c118686dd162bab50d3836e8d10565832551bbeb",
+    "regressionRun": 51771413143,
+    "visualRun": 51771413141,
+    "pagesRun": 51773257966,
+    "verifyLiveRun": 51773259735
+  },
+  "actualOriginals": [
+    {
+      "source": "CEC first election announcement external judicial URL",
+      "http": 503,
+      "priorReliableSHA256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+      "note": "This round original external URL returned 503; fetched same full previously independently confirmed original PDF from authorized formal archive actual Pages, not claiming external URL fresh success."
+    },
+    {
+      "source": "CEC same first-elect election announcement exact preserved official PDF",
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-central/raw/cec-38157.pdf",
+      "http": 200,
+      "bytes": 627267,
+      "blob": "66f8973867d35cf4e66c3755423d7c2de596b55b",
+      "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+      "pdfPages": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "printedPages": [
+        55,
+        56,
+        57,
+        58
+      ],
+      "note": "PDF has12 pages; pp9–12 each one scanned image,no text; previous independent actual visual counting fixed source exactly, not new OCR or fresh visual claim."
+    },
+    {
+      "source": "1991 presidential law issue 5403",
+      "http": 200,
+      "bytes": 32451,
+      "sha256": "15ff30c5348cc670f611c981714da30dd972322ce5473a4a408871bc09306bda",
+      "locator": "Article1.1(3/4) and article1.2, minimum by party/ballot elected seats"
+    },
+    {
+      "source": "CEC contemporaneous nomination bulletin",
+      "http": 200,
+      "bytes": 22712930,
+      "sha256": "08df962164da9c6acf363c69900745c42380324c83039330dadd2a84b26c8fb5",
+      "note": "Same exact full original as prior two-name independent visual adjudication. No new image-based glyph adjudication."
+    }
+  ],
+  "originalArchiveFiles": [
+    {
+      "path": "reports/research-handoffs/20261207-assembly1991-original-list-quota-input.md",
+      "blob": "5ad575f9c1ec96aec6c2669a3865f8daa8818295",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-list-quota-original-input/quota-input.json",
+      "blob": "d75941621250ab7539800388bda1ba9708499a3d",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-list-quota-original-input/reconcile.py",
+      "blob": "40b04bfe96822bbf7269b4260ec027e44fa79ac8",
+      "priorMainAbsent": true
+    }
+  ],
+  "actualPublicProof": [
+    {
+      "path": "config/election-data-requirements.json",
+      "status": 200,
+      "bytes": 21903,
+      "sha256": "4af6692a521f469de239231cdea28098e6244106d4afaf9aa109f77a602f1cc6",
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+      "status": 200,
+      "bytes": 24029,
+      "sha256": "7111d66382e68c4b7b33572db9d896044370677a8f52b444a4013015699c1768",
+      "blob": "6ab93dd92f910000d9481ea68ffa4664bbd270d1",
+      "exact": true
+    },
+    {
+      "path": "reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json",
+      "status": 200,
+      "bytes": 14473,
+      "sha256": "38c7f110ebdb8350acbfac3cb68408a309a630c38757bc832fc439f6494eb450",
+      "blob": "494dd3f0a1dc2cbdc15d3d36f4833bfc5734f710",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json",
+      "status": 200,
+      "bytes": 12910,
+      "sha256": "db88240cec896b1f8c418c77bb55365cf3f9da996dbc8948321e10342992140e",
+      "blob": "d7c4bf88c55eac0503fc4cbbe21f633b7348a4e6",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-taipei-1991-official.json",
+      "status": 200,
+      "bytes": 65490,
+      "sha256": "84fc9d8942002b836e91489d89304bc443c002b42219d435ed20fbf1d2a0d4db",
+      "blob": "5aa047f75e035523aa0a100491b729dbafd63ed0",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+      "status": 200,
+      "bytes": 25078,
+      "sha256": "ce9d63961443636bf0ddec0dc821023a24e5b7e2e668663765cf82a09aa3070b",
+      "blob": "b3ce7bad242f58226f8659192e7842e0fc5f2093",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-1996-regional-scope-crosswalk.json",
+      "status": 200,
+      "bytes": 112204,
+      "sha256": "a219f3aaee49c0cef519d70d3079b94aa47874c93bc98c0653d7443c1042241d",
+      "blob": "e8d78daabbcb700b85f8e2daf4835d0218dfb97b",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+      "status": 200,
+      "bytes": 152454,
+      "sha256": "25606b6059340a797d9c61a88b98d8332b287c2a6c3c809c9744e3a4924675cb",
+      "blob": "7b75602b7f4156341551a9d232ae6813dc9c1602",
+      "exact": true
+    },
+    {
+      "path": "reports/history-expansion-national-assembly-1991-roster-inventory.json",
+      "status": 200,
+      "bytes": 32749,
+      "sha256": "b1f91a91f485458a859d437bfdf481439da7c0dc58460949c31988729c34a981",
+      "blob": "97146f419f5bdb14da3c5f088b8189696529463f",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json",
+      "status": 200,
+      "bytes": 37744,
+      "sha256": "42505c93bd5b2a14b376bd1b3c9636bea72482400989736815f9ca80398fb9c4",
+      "blob": "0e80a94eff5b94299de54f4138f867ff351adfb4",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json",
+      "status": 200,
+      "bytes": 33440,
+      "sha256": "50cba3f9e59a6f2dcee3d7f1b726cb03cfea4dd5e09563ded6f3affa4ef02fc5",
+      "blob": "586cf49095a9539633e162c6a498a216eb6d8255",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+      "status": 200,
+      "bytes": 19624,
+      "sha256": "2c4672b05cb0bdcd1d189c5f8d2f94c0394e71cd985c72e76460d4bc3c4ad2bd",
+      "blob": "cb564cef3340636bf1285341d5d2e15c27ae3f9e",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+      "status": 200,
+      "bytes": 50011,
+      "sha256": "0e2ba5d058d3d12bc1168a872d1c434e439b705a1f54b0dada59d7eef9cf0dea",
+      "blob": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+      "status": 200,
+      "bytes": 18585,
+      "sha256": "53b80810123aa041490c53d048deb11297cec5fd80626fb7d3967a7a07cb033b",
+      "blob": "df677268327b85c3a5c6fd98324ca1ff03a9b3df",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+      "status": 200,
+      "bytes": 31597,
+      "sha256": "8b415603be65254a4ea6c27cac58a33badfdd69d80e49055e691f62daeb5bd94",
+      "blob": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+      "status": 200,
+      "bytes": 37152,
+      "sha256": "8a90a2d473a8aea4575d44db9eb5b7059e9e766715629d108c3b24475e18b877",
+      "blob": "3a018d458907deb6a5f5829e2e122ba011e43dac",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json",
+      "status": 200,
+      "bytes": 42322,
+      "sha256": "5b952cf5b28024d69d2e6c4486431e24a9d3495cdddca24ddb615906673bb879",
+      "blob": "766509a8f05f07b75c7313e869ef5753357e4422",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "status": 200,
+      "bytes": 38048,
+      "sha256": "66061d0f40b50e7823b019a938a8f056b2a3a7a30ccf109cebf320f706081285",
+      "blob": "451c040ebfdccc690337842871951ff9e421f10e",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+      "status": 200,
+      "bytes": 39764,
+      "sha256": "fd0d1a102f8f006eb446121ac6f210b4eafc3b60b51cee7c8739440adf04d7e2",
+      "blob": "defc95288e4efdd03c51e60e7d9c666d83c0ff01",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+      "status": 200,
+      "bytes": 29806,
+      "sha256": "5fd19555f650d64a09ec26c459f938b0136fdf38a2b7ecbd5da9f6470a369182",
+      "blob": "be468c5b7bd3f4054245b43d7669c353e6f6eb43",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json",
+      "status": 200,
+      "bytes": 38662,
+      "sha256": "e1fe175051085041ae53a1174d2b3f809bdbb85fab42b4eabae16deebcc7c473",
+      "blob": "db1b77079b91eed686ea785078290cbca0187053",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+      "status": 200,
+      "bytes": 34453,
+      "sha256": "0779952db9c17157be6bea95bcb27ebcb5e949190ffbf0e81763ef3e8d995765",
+      "blob": "bcf296b3144af580870610347420464edc458024",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+      "status": 200,
+      "bytes": 9498,
+      "sha256": "b07f6f5d788be1e4d0e7f027dd35ee9005d833f427373b0a8e42b6ed79dba6ac",
+      "blob": "4f466edad17e2bd30a4d8156bcb7429e1684b68b",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json",
+      "status": 200,
+      "bytes": 11086,
+      "sha256": "cd7e951f1214a82cb8a490ec6c56b443ebc1b419963d0ab9380ddd0362f0cab6",
+      "blob": "35bfb00dc26c69f4cc3782b7df72ef41e31db46b",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-east-island-minority-winners/evidence.json",
+      "status": 200,
+      "bytes": 10125,
+      "sha256": "801eb090deabb6851be47d2c156ddfc8664366badd1c81a94e55214dafc4b086",
+      "blob": "8b7b5ea171da5a704819870f9d911528336161db",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-city-winner-review.json",
+      "status": 200,
+      "bytes": 14871,
+      "sha256": "72eee965a8b873c943c3fd80b81bf3a6b88f164b16277337ab2522b947d02462",
+      "blob": "29f6a5364ffadbb8f608efecc29d7d170a27e4f4",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-taipei-kaohsiung-city-official-winners/evidence.json",
+      "status": 200,
+      "bytes": 15409,
+      "sha256": "91fef50f251d4224f8799d0dc751cdc8953f5cafeaf409d50025064e70bd85c3",
+      "blob": "685f7db29d069053615b8ca4d3f55ed40e4fe022",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-central-winner-review.json",
+      "status": 200,
+      "bytes": 23920,
+      "sha256": "87064886d59779cbd0c46bfa34e36f45cf4f2af25bf14f768cc1d8b868d5e338",
+      "blob": "b55180473e1f4f59f2ee80bb0c05893e20255733",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-central-gazette-winners/evidence.json",
+      "status": 200,
+      "bytes": 18981,
+      "sha256": "7b99926dc5db6b9cc994529f1d725c1bf57c582ad87198a6b5ea65a1601a9a13",
+      "blob": "d92da09a962af202f783d67a7f7703e03440a097",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1991-south-winner-review.json",
+      "status": 200,
+      "bytes": 11358,
+      "sha256": "bfb23812d876e97a58e49a2ad0e69338e6fda81d97125894db716e414f92c470",
+      "blob": "4e7f98d0e8e30bf0f6546b1f74298b416df2b8ab",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-south-taichung-gazette-winners/evidence.json",
+      "status": 200,
+      "bytes": 8673,
+      "sha256": "817ef1ee12897bcc53498de8b21c2b0cbf2134e4f2345492694339622e09d7d7",
+      "blob": "cf9f203f7e09e5f41e4625d90f78905a64401853",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261223-lienchiang1991-original-winners.json",
+      "status": 200,
+      "bytes": 2249,
+      "sha256": "0de7db834f789c6bda0dcef05dba25506d0e808aef2a75e3b4f0e3246008225a",
+      "blob": "78962a1f158c0b5087501c51a0900cb2971eada8",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json",
+      "status": 200,
+      "bytes": 3588,
+      "sha256": "3e9c66ce549a62e5642abfc4109099af08c3edbf24c79d631cfed6af2afa6f3d",
+      "blob": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+      "status": 200,
+      "bytes": 9531,
+      "sha256": "b87a595c2186b9810aa2b030b0f0a3b1ce77c64ac269f73ebb4ead764d3ff08f",
+      "blob": "c1e6593358cdcbbd1444bcc4eff5e012fb1be226",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261223-penghu1991-partial-town-candidates.json",
+      "status": 200,
+      "bytes": 8775,
+      "sha256": "c8e90cd23bd559f2f5ea8e54313696c4cef2be6f2b337a0fd36325541535503c",
+      "blob": "1170a05c2235914de3d967a3c8b17d4511053b89",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/regional-turnout.json",
+      "status": 200,
+      "bytes": 2975,
+      "sha256": "50f0a74e2d879cb21e82af6b3cbec10c29969a773181438d7488822cabc55802",
+      "blob": "62ed1472e6e49a7a2a96896d62b2cf9695453121",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json",
+      "status": 200,
+      "bytes": 13228,
+      "sha256": "d68e768b2ea48ee53262e7402a1f0daea3a1af048929cb48126210565700e864",
+      "blob": "c941c5f124e5c5a68efa65f0280fbc4f98d38cc7",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-taipei-city-d2-bulletin/evidence.json",
+      "status": 200,
+      "bytes": 3079,
+      "sha256": "02e55096d4e3104e9ac7a000213c4802b62b72f7b330ca464932705ffa22e2db",
+      "blob": "32973a8fef9e686b9511acef1eb31c98671eb4d7",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json",
+      "status": 200,
+      "bytes": 53499,
+      "sha256": "85aa20fa960477bae1512d36b1408a5c37a2d1345ae493b023777cb0a087a2c1",
+      "blob": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json",
+      "status": 200,
+      "bytes": 66644,
+      "sha256": "43bf46e11be47a2c1c48d083b65a9d158832bcecc811ef166cd4559bff5f3c26",
+      "blob": "eb4976847a5e0636a792f60053cd5c9be8b56d08",
+      "exact": true
+    },
+    {
+      "path": "history-coverage.js",
+      "status": 200,
+      "bytes": 833203,
+      "sha256": "446faf63d96437b74de2d726639e6ea98742d26f52ba827e7a6d45d8c9d5f05b",
+      "blob": "c438382b6b8bd8c8ff34e6fbfde52d7bf3702af7",
+      "exact": true
+    },
+    {
+      "path": "assets/opencc.js",
+      "status": 200,
+      "bytes": 69931,
+      "sha256": "dd83e327be1845bf30cae59b5c4a365f2ea883fcf4934080caf340e356243707",
+      "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-notice/initial-elected.csv",
+      "status": 200,
+      "bytes": 6085,
+      "sha256": "4559d515f47d1f55aa4fcf752ee91f9d9423267674ced27fc274ef473f3dcd48",
+      "blob": "48d73089ba5d9c960727b4a5cdb55bf5d3a601ba",
+      "exact": true,
+      "replay": [
+        {
+          "ballot": "overseas",
+          "party": "中國國民黨",
+          "seats": 15,
+          "pages": {
+            "9": 15
+          },
+          "women": 2,
+          "minimum": 1
+        },
+        {
+          "ballot": "overseas",
+          "party": "民主進步黨",
+          "seats": 5,
+          "pages": {
+            "9": 5
+          },
+          "women": 1,
+          "minimum": 1
+        },
+        {
+          "ballot": "national",
+          "party": "中國國民黨",
+          "seats": 60,
+          "pages": {
+            "9": 3,
+            "10": 30,
+            "11": 27
+          },
+          "women": 6,
+          "minimum": 6
+        },
+        {
+          "ballot": "national",
+          "party": "民主進步黨",
+          "seats": 20,
+          "pages": {
+            "11": 5,
+            "12": 15
+          },
+          "women": 2,
+          "minimum": 2
+        }
+      ]
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-overseas-official-winners/evidence.json",
+      "status": 200,
+      "bytes": 6784,
+      "sha256": "d9f0099b6f32c100203ac160e710b16fb1d22a864604e88cef6b84a40be312fe",
+      "blob": "86dafbfe17eb6324df0420565ffb9d8000cc3111",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-national-official-winners/evidence.json",
+      "status": 200,
+      "bytes": 29540,
+      "sha256": "a8ab8f96b13dca7cf530f7f33d703173139823f0d2e8f7dd257e5b4e045decb9",
+      "blob": "7fd25755eb32c89897781c75dcb663f84d3eb54f",
+      "exact": true
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "status": 200,
+      "bytes": 5252281,
+      "sha256": "f9471d91b7c20bfaf3aa3547980b3320c5b77566e2da6ee30ce014a2e4e6d690",
+      "blob": "1ae364a4d99837b0bc3b2e203e0cb3d592cdbd2b",
+      "exact": true,
+      "tasks": [
+        {
+          "taskId": "07ca4e699c845b5fc0f0cf96",
+          "year": 1991,
+          "office": "national-assembly",
+          "field": "reserved_seats_list_original",
+          "recordId": "reserved_seats_list_original",
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "notes": [
+            "旧制名单妇保独立配额公告（非法定计算缺失）：0 / 4；专项统计及来源核查，不等同缺失候选人数。"
+          ]
+        }
+      ]
+    }
+  ],
+  "actualRuntime": {
+    "reads": 67,
+    "uniqueJSONInputs": 40,
+    "modules": [
+      "history-coverage.js",
+      "assets/opencc.js"
+    ],
+    "coverageCounties": 25,
+    "summary": {
+      "regionalGroups": 25,
+      "verifiedSeatInputGroups": 25,
+      "regionalReservedKnown": 19,
+      "regionalProvisionalTotal": 19,
+      "listsProvisional": false,
+      "listNational": 8,
+      "listOverseas": 2
+    },
+    "lists": [
+      {
+        "ballot": "national",
+        "party": "中国国民党",
+        "seats": 60,
+        "reserved_seats": 6,
+        "provisional_reserved_seats": null,
+        "source": "https://www.president.gov.tw/Page/294/40726",
+        "source_status": "law-derived-from-original-elected-seat-input",
+        "original_seat_input": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+        "original_seat_input_sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+        "independent_quota_notice": false
+      },
+      {
+        "ballot": "national",
+        "party": "民主进步党",
+        "seats": 20,
+        "reserved_seats": 2,
+        "provisional_reserved_seats": null,
+        "source": "https://www.president.gov.tw/Page/294/40726",
+        "source_status": "law-derived-from-original-elected-seat-input",
+        "original_seat_input": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+        "original_seat_input_sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+        "independent_quota_notice": false
+      },
+      {
+        "ballot": "overseas",
+        "party": "中国国民党",
+        "seats": 15,
+        "reserved_seats": 1,
+        "provisional_reserved_seats": null,
+        "source": "https://www.president.gov.tw/Page/294/40726",
+        "source_status": "law-derived-from-original-elected-seat-input",
+        "original_seat_input": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+        "original_seat_input_sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+        "independent_quota_notice": false
+      },
+      {
+        "ballot": "overseas",
+        "party": "民主进步党",
+        "seats": 5,
+        "reserved_seats": 1,
+        "provisional_reserved_seats": null,
+        "source": "https://www.president.gov.tw/Page/294/40726",
+        "source_status": "law-derived-from-original-elected-seat-input",
+        "original_seat_input": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+        "original_seat_input_sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+        "independent_quota_notice": false
+      }
+    ],
+    "metrics": [
+      {
+        "key": "reserved_seats_list",
+        "label": "旧制名单妇保配额原始席次输入核验",
+        "complete": 4,
+        "total": 4,
+        "group": "statistics",
+        "auditField": "reserved_seats_list",
+        "auditState": "unverified"
+      },
+      {
+        "key": "reserved_seats_list_original",
+        "auditField": "reserved_seats_list_original",
+        "auditState": "unverified",
+        "group": "statistics",
+        "label": "旧制名单妇保独立配额公告（非法定计算缺失）",
+        "complete": 0,
+        "total": 4
+      }
+    ],
+    "method": "Actual full 1991 JavaScript coverage code independently evaluated with fixed current main inputs; same inputs and module bytes independently actually fetched on Pages and exact. The original archived CSV was directly counted by party and ballot and pages, preserving actual women counts separate from legal minimums."
+  },
+  "originalTask": "a508c0b256f4175d4cc7fd06",
+  "originalTaskCurrentActiveRecordAbsent": true,
+  "retainedIndependentTask": "07ca4e699c845b5fc0f0cf96",
+  "retainedIndependentTaskState": "pending/unverified 0/4 separate allocation announcement",
+  "nameEvidence": {
+    "originalNominationRereadHeld": "劉裕猷 in earlier draft and presidential text not adopted over original printed 劉裕獻",
+    "currentFormalNames": [
+      "胡僑榮",
+      "劉裕獻",
+      "黃鏡峰"
+    ],
+    "otherSourceVariants": [
+      "胡僑業",
+      "劉裕敬",
+      "劉裕猷",
+      "黃鏡峯"
+    ],
+    "priorControlledProof": "reports/pr-backlog/20261215-lifecycle-167-name-adjudication-candidate.json",
+    "note": "Later #344 comment explicitly retains original #167 adjudication. No new name, vote, elected, seats or nomination changes. Individual vote is not applicable to this list context."
+  },
+  "netNewData": 0,
+  "taskDelta": 0
+}

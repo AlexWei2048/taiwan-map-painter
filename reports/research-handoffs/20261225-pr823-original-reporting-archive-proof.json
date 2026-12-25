@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 823,
+  "researchHead": "a6e737f07f9381309cbbdb1a3f3fea51477c7562",
+  "branch": "research/2026-chiayi-county-mountain-official-report-unit-statistics",
+  "baselineMain": "41c33cdd20a3d4be2adb42c2f9ed66750b7e2ecd",
+  "compatibleUnpublishedCandidate": "533bbdae07767c560dadff0139548d52c3e0363c",
+  "closureApproved": false,
+  "freezeApproved": false,
+  "originalSourceScope": "Only 148 original printed reporting units/592 candidate statistics fields proposed by #823; no new candidate vote, legal mapping, boundary, or overlap allocation. Fixed POST982 explicitly says do not close whole PR. Archive all 19 original files, no production changes.",
+  "sourceReplay": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "actualHTTP200": true,
+    "bytes": 10201964,
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "actualMemberBytes": 309760,
+    "memberSha256": "525171f4c6636334051b5067abd8770bae77013e3e5e77b83a74dcb1dfdd7a8a",
+    "sheet": "第7選舉區",
+    "candidate": "武清山",
+    "method": "Actual ZIP in memory extracted exact original Excel; xlrd逐物理行、原印标签和续行，不改票，540逐所全等。The fixed raw workbook archive and input files remain same originals."
+  },
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/2026-chiayi-county-mountain-official-report-unit-statistics.md",
+      "blob": "233f0fabcf00cd0e60448232acd087c0025f6509",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/CHIAYI-REPORTING-INTAKE.md",
+      "blob": "b0ea4c8a35ec179dd8242b4428119a34b092cc69",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/POST982-SCOPE.md",
+      "blob": "610f6f5811f763ae139dcaab051e9cdf5c67127b",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/candidate-chiayi-county-mountain-reporting.json.gz",
+      "blob": "e13132d5f059e40b4b2251a234b38daa5ba5ee0e",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/cec-chiayi-county-table-3-2.xls.gz",
+      "blob": "fa7ab39f867dfd26cb7d046bbc58a4df2a0aba6f",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/chiayi-intake-reconciliation.json",
+      "blob": "78bc89aad80a27db9ade957c5312c8203b1cad38",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/chiayi.py",
+      "blob": "1db50b5422e4adad7745f5f752b6818df5063ead",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/fetch-inputs.sh",
+      "blob": "0ce933026e981f572444795f6dbdbcb879f14cec",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/held-original-and-prior-labels.json.gz",
+      "blob": "4e9abba26196c81c24aa6d13c807404ff6622ad0",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/held-positive-scope-review.json",
+      "blob": "4a6ef55e7e045b37cfa7ef8e6a7f1b216674b56b",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/metrics-and-source.json",
+      "blob": "43d22ddd56bcb5d7766e754fe32bf78b58447ff6",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/new-reporting-unit-statistics.json.gz",
+      "blob": "23c4a404859ee9bf38c57346e9b5d99f7ee1be4a",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/post982-chiayi-scope-audit.json.gz",
+      "blob": "2b9f9aefbffaddfb8245095bee5f758f3158fd34",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/prepare-chiayi-intake.py",
+      "blob": "96a20d26d770f36b772e0435354084d1943aa29b",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/recheck-held-chiayi.py",
+      "blob": "3f6af456c0a96117c3e39d4177f954593bcd6f37",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/reference-inputs.tsv",
+      "blob": "df413272b05797ab9407473c9bf23311ab17deb5",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/replay-after-982.py",
+      "blob": "a330892f4e716add1650683ac8e2d6e19ee3a662",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/research-package.json",
+      "blob": "ebd5742067fb19361105cd52d4a685415fa41134",
+      "priorMainAbsent": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-mountain-official-report-unit-statistics/verify-county.py",
+      "blob": "3b439e9285913d4a6b6300adf7797b152e12be93",
+      "priorMainAbsent": true
+    }
+  ],
+  "publishedFiles": [
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10010-mountain.json",
+      "bytes": 233035,
+      "blob": "a88f4f880603463824b1421e75802a4c4fcda602",
+      "sha256": "c406db75adef8f7b33efc9b9cc929c7f8ea7bd5e69811aaec179bb69e4b55bc9",
+      "http": 200,
+      "exact": true
+    },
+    {
+      "path": "assets/village-precincts/2026-council-mountain-10010.json",
+      "bytes": 249760,
+      "blob": "47021593aa9b37b1794ad3e0df9d887c5b69d9a5",
+      "sha256": "6a4b6e72e7dae80e5ea1932c7984efef3ad55cd19f6e30c684004a350e874a6c",
+      "http": 200,
+      "exact": true
+    },
+    {
+      "path": "assets/village-precincts/2026-council-indigenous-11-district-intake.json",
+      "bytes": 4155,
+      "blob": "8496b0cbb50e92008e25fd4531a5e899de5bad07",
+      "sha256": "efce206f563080321183f757f41839cfb5e1709b5a25ccc978e9787020cdc253",
+      "http": 200,
+      "exact": true
+    }
+  ],
+  "actualReplay": {
+    "pass": true,
+    "stationRows": 540,
+    "rawVoteCells": 540,
+    "rawStatisticsFields": 2160,
+    "formalReportingUnits": 148,
+    "formalReportingFieldCount": 592,
+    "reportingSourceStations": 182,
+    "stats": {
+      "registered_voters": 92,
+      "ballots_cast": 46,
+      "valid_votes": 39,
+      "invalid_votes": 7
+    },
+    "trueZero": 130,
+    "composite": 10,
+    "all148ExactExceptFormalResearchPRAndHeadMetadata": true,
+    "all540SourceSheetAndRowsExact": true,
+    "allUnitIdsNull": true
+  },
+  "retainedOriginalIsolation": {
+    "total": 80,
+    "nonzero_retained": 3,
+    "prior_label_without_exact_xls_group": 2,
+    "prior_scope_label_overlap": 48,
+    "published_original_label_overlap": 21,
+    "wide_same_station": 6,
+    "newCandidates": [],
+    "note": "Fixed original post982 evidence remains exact. Do not infer cross-village statements or legal mappings from labels; retain 80 original records unchanged."
+  },
+  "currentActualQueue": {
+    "path": "reports/village-backfill-queue.json",
+    "http": 200,
+    "bytes": 43313556,
+    "blob": "3bcfd260af7680b5906fda08c38a375f9be2c4b0",
+    "oldCountyKey": "village:2026-council-mountain:10010",
+    "oldCountyKeyPresent": false,
+    "granularTasks": [
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:朴子市",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      },
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:民雄鄉",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      },
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:新港鄉",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      },
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:梅山鄉",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      },
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:番路鄉",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      },
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:大埔鄉",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      },
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:中埔鄉",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      },
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:布袋鎮",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      },
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:東石鄉",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      },
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:溪口鄉",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      },
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:義竹鄉",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      },
+      {
+        "taskId": "village:2026-council-mountain:10010:source:2026-mayor:10010:阿里山鄉",
+        "state": "pending",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ]
+      }
+    ],
+    "note": "Current queue uses finer task keys, not old county-wide key; do not treat historical key retirement as data completion."
+  },
+  "currentActualIssues": {
+    "path": "reports/village-completeness-issues/2026-council-mountain.json",
+    "http": 200,
+    "bytes": 2046742,
+    "blob": "e8198b01c59f655a5678aa56cbf8090653c922b9",
+    "countyAffectedUnits": 42,
+    "fieldCounts": {
+      "official_village_code": 42
+    }
+  },
+  "releaseHistory": {
+    "reportingReleasePR": 918,
+    "reportingVerifyLiveRun": 49232450549,
+    "stationReleasePR": 982,
+    "stationVerifyLiveRun": 49592801941
+  },
+  "newData": 0,
+  "newMaps": 0,
+  "taskDelta": 0
+}

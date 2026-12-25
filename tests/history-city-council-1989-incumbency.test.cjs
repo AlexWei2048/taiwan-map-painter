@@ -21,7 +21,7 @@ test('1989 incumbent evidence is fetched independently and both entrypoints use 
  const files=['history-coverage.js','history-early-local-archive.js'],seen=[],pre=[],doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{seen.push(n.src);n.onload()}}};
  L.domScriptPreloader(doc)(files);for(const f of files)await L.domScriptLoader(doc)(f);
  assert.deepEqual(seen,pre);assert(seen.every(s=>s.endsWith('-kaohsiung1989-incumbency-v1')));
- const entry=read('index.html').match(/history-loader[.]js[?]v=([^"']+)/)?.[1];assert(entry?.endsWith('-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1'));
+ const entry=read('index.html').match(/history-loader[.]js[?]v=([^"']+)/)?.[1];assert(entry?.endsWith('-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1'));
  assert.equal(read('map-v60.html').match(/history-loader[.]js[?]v=([^"']+)/)?.[1],entry);
  assert.match(read('history-coverage.js'),/\[kaohsiungCity1989Path,taipeiCity1989Path,city1989RosterPath\]\.map\(async path=>\{const r=await fetch\(path,\{cache:'no-cache'\}\)/);
 });
