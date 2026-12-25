@@ -1,0 +1,1194 @@
+{
+  "sourceDataset": "https://data.gov.tw/dataset/130549",
+  "atlasCommit": "a97be58c2256a15334bcc0c9357bba76489f880e",
+  "date": "2019-11-21",
+  "exactElectionDayBoundary": false,
+  "held": [
+    "68000090023",
+    "10009170013",
+    "10009040017",
+    "10009110011",
+    "10010030003"
+  ],
+  "geometry": {
+    "10009": {
+      "id": "10009180018",
+      "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/108/villages/10009.json",
+      "sourceSHA256": "9ad7505ec615c569bededdd1417bc2eac15e31fd276c7920e91f261f6564d0d5",
+      "renderFile": "assets/village-history/2019-11-21/10009.json",
+      "renderSHA256": "2f3f1e609e3ed41ffa917e341b8b7a8b66f43f6b7b929882545e22326f083fb4",
+      "shape": {
+        "id": "10009180018",
+        "county": "云林县",
+        "name": "林东村",
+        "town": "四湖乡",
+        "townId": "10009180",
+        "scope": "四湖乡林东村",
+        "d": "M148.4,289.4L148.23,289.34L148.47,288.64L148.48,288.49L148.41,287.82L148.44,287.38L148.38,287.01L148.45,286.68L148.68,286.06L148.77,285.9L148.88,285.77L149.15,286.11L149.52,286.4L149.99,286.9L149.95,286.97L149.5,288.41L149.14,288.3L149.06,288.77L148.89,288.81L148.79,289.19L148.67,289.39L148.4,289.4Z",
+        "box": [
+          148.23,
+          285.77,
+          149.99,
+          289.4
+        ],
+        "center": [
+          149.02,
+          287.5
+        ],
+        "labelAnchor": [
+          149.09,
+          287.6
+        ],
+        "nameOfficial": "林東村"
+      },
+      "verification": {
+        "spurCoordinates": [
+          [
+            [
+              120.18096155197598,
+              23.679521505259093
+            ],
+            [
+              120.18096155197598,
+              23.679547335426967
+            ],
+            [
+              120.18096155197598,
+              23.679521505259093
+            ]
+          ]
+        ],
+        "rawSymmetricDifference": 0.0,
+        "renderSymmetricDifference": 0.0,
+        "neighborOverlap": [
+          [
+            "10009180009",
+            null,
+            0.0
+          ],
+          [
+            "10009180009",
+            5,
+            0.0
+          ],
+          [
+            "10009180009",
+            2,
+            0.0
+          ],
+          [
+            "10009180017",
+            null,
+            0.0
+          ],
+          [
+            "10009180017",
+            5,
+            0.0
+          ],
+          [
+            "10009180017",
+            2,
+            0.0
+          ],
+          [
+            "10009160005",
+            null,
+            0.0
+          ],
+          [
+            "10009160005",
+            5,
+            0.0
+          ],
+          [
+            "10009160005",
+            2,
+            0.0
+          ],
+          [
+            "10009180019",
+            null,
+            0.0
+          ],
+          [
+            "10009180019",
+            5,
+            0.0
+          ],
+          [
+            "10009180019",
+            2,
+            0.0
+          ]
+        ],
+        "originalArea": 0.0001229654293271737,
+        "cleanedArea": 0.0001229654293271737
+      }
+    },
+    "64000": {
+      "id": "64000330003",
+      "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/108/villages/64000.json",
+      "sourceSHA256": "cc7e99ad01b3d1377d34c8e8ee89dafaabb4f3def2cb5ac1451125d737dd0ffd",
+      "renderFile": "assets/village-history/2019-11-21/64000.json",
+      "renderSHA256": "de9768caac3e68c64e76c8145d87a9c78368fa14b043140e359cd90271f040f0",
+      "shape": {
+        "id": "64000330003",
+        "county": "高雄市",
+        "name": "和安里",
+        "town": "甲仙区",
+        "townId": "64000330",
+        "scope": "甲仙区和安里",
+        "d": "M211.27,388.96L211.43,388.87L211.55,388.68L211.48,388.47L211.43,388.12L211.46,388.06L211.72,387.9L211.81,387.69L211.94,387.27L212.12,387.07L212.23,386.85L212.44,386.49L212.57,386.38L212.57,386.29L212.8,386.13L212.86,386.01L212.9,385.78L213.26,385.35L213.38,385.45L213.72,385.68L213.95,385.8L214.48,386.35L214.76,386.52L214.86,386.66L215.17,386.93L215.42,387.04L216.55,387.11L216.57,387.66L216.54,388.23L216.47,388.41L215.99,389.0L215.62,389.3L215.35,389.65L215.2,389.71L214.91,389.62L214.5,389.64L214.22,389.75L213.92,389.97L213.86,389.98L213.44,390.06L213.3,390.12L212.98,390.16L212.9,389.99L212.84,389.73L212.08,389.5L211.52,389.31L211.15,389.15L211.27,388.96Z",
+        "box": [
+          211.15,
+          385.35,
+          216.57,
+          390.16
+        ],
+        "center": [
+          213.87,
+          388.02
+        ],
+        "labelAnchor": [
+          214.16,
+          387.8
+        ],
+        "nameOfficial": "和安里"
+      },
+      "verification": {
+        "spurCoordinates": [
+          [
+            [
+              120.58540604376613,
+              23.110495567137235
+            ],
+            [
+              120.58540604376613,
+              23.110515632082944
+            ],
+            [
+              120.58540604376613,
+              23.110495567137235
+            ]
+          ]
+        ],
+        "rawSymmetricDifference": 0.0,
+        "renderSymmetricDifference": 0.0,
+        "neighborOverlap": [
+          [
+            "64000330001",
+            null,
+            0.0
+          ],
+          [
+            "64000330001",
+            5,
+            0.0
+          ],
+          [
+            "64000330001",
+            2,
+            0.0
+          ],
+          [
+            "64000330002",
+            null,
+            0.0
+          ],
+          [
+            "64000330002",
+            5,
+            0.0
+          ],
+          [
+            "64000330002",
+            2,
+            0.0
+          ],
+          [
+            "64000330004",
+            null,
+            0.0
+          ],
+          [
+            "64000330004",
+            5,
+            0.0
+          ],
+          [
+            "64000330004",
+            2,
+            0.0
+          ],
+          [
+            "64000330006",
+            null,
+            0.0
+          ],
+          [
+            "64000330006",
+            5,
+            0.0
+          ],
+          [
+            "64000330006",
+            2,
+            0.0
+          ]
+        ],
+        "originalArea": 0.0005448237281079002,
+        "cleanedArea": 0.0005448237281079002
+      }
+    },
+    "67000": {
+      "id": "67000350014",
+      "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/108/villages/67000.json",
+      "sourceSHA256": "3aa5a81e4fcf5db81e8ffa47c82174bd6f78f020561e581192216cdadde07264",
+      "renderFile": "assets/village-history/2019-11-21/67000.json",
+      "renderSHA256": "ebce95a5d41036caea404cae0024087ba79844d0f54374b46aca08f561730a82",
+      "shape": {
+        "id": "67000350014",
+        "county": "台南市",
+        "name": "公亲里",
+        "town": "安南区",
+        "townId": "67000350",
+        "scope": "安南区公亲里",
+        "d": "M151.34,391.63L150.06,391.55L150.19,391.17L150.35,390.8L150.63,390.35L151.28,390.64L151.76,390.79L151.79,390.72L152.53,390.71L152.55,390.74L151.82,391.39L151.59,391.59L151.54,391.63L151.34,391.63Z",
+        "box": [
+          150.06,
+          390.35,
+          152.55,
+          391.63
+        ],
+        "center": [
+          151.13,
+          391.08
+        ],
+        "labelAnchor": [
+          151.27,
+          390.98
+        ],
+        "nameOfficial": "公親里"
+      },
+      "verification": {
+        "spurCoordinates": [
+          [
+            [
+              120.20117625940344,
+              23.073101934632557
+            ],
+            [
+              120.20100004300699,
+              23.072965219286036
+            ],
+            [
+              120.20117625940344,
+              23.073101934632557
+            ]
+          ]
+        ],
+        "rawSymmetricDifference": 0.0,
+        "renderSymmetricDifference": 0.0,
+        "neighborOverlap": [
+          [
+            "67000210012",
+            null,
+            0.0
+          ],
+          [
+            "67000210012",
+            5,
+            0.0
+          ],
+          [
+            "67000210012",
+            2,
+            0.0
+          ],
+          [
+            "67000210013",
+            null,
+            0.0
+          ],
+          [
+            "67000210013",
+            5,
+            0.0
+          ],
+          [
+            "67000210013",
+            2,
+            0.0
+          ],
+          [
+            "67000350022",
+            null,
+            0.0
+          ],
+          [
+            "67000350022",
+            5,
+            0.0
+          ],
+          [
+            "67000350022",
+            2,
+            0.0
+          ],
+          [
+            "67000350013",
+            null,
+            0.0
+          ],
+          [
+            "67000350013",
+            5,
+            0.0
+          ],
+          [
+            "67000350013",
+            2,
+            0.0
+          ]
+        ],
+        "originalArea": 6.53078976995524e-05,
+        "cleanedArea": 6.53078976995524e-05
+      }
+    }
+  },
+  "rows": [
+    {
+      "ballot": "regional",
+      "countyCode": "10009",
+      "code": "10009180018",
+      "path": "assets/village-elections/2020-legislative-regional/10009.json",
+      "sourceBlob": "db657d7848c71c414efefe7a43e81d4a66eeccf9",
+      "baseMatches": 386,
+      "unit": {
+        "id": "01:10009180:0018",
+        "sourceCode": "100091800018",
+        "townCode": "10009180",
+        "countyCode": "10009",
+        "townOfficial": "四湖鄉",
+        "nameOfficial": "林東村",
+        "unitType": "village",
+        "votes": [
+          [
+            "legislative:2020:regional:云林县:云林县第01选区:1:张嘉郡",
+            240
+          ],
+          [
+            "legislative:2020:regional:云林县:云林县第01选区:2:苏治芬",
+            263
+          ],
+          [
+            "legislative:2020:regional:云林县:云林县第01选区:3:林富源",
+            6
+          ],
+          [
+            "legislative:2020:regional:云林县:云林县第01选区:4:李昭仪",
+            5
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 963,
+          "ballots_cast": 527,
+          "valid_votes": 514,
+          "invalid_votes": 13
+        }
+      }
+    },
+    {
+      "ballot": "party",
+      "countyCode": "10009",
+      "code": "10009180018",
+      "path": "assets/village-elections/2020-legislative-party/10009.json",
+      "sourceBlob": "0db2a74b0d0526668af33b13d6b1265a9f4abca8",
+      "baseMatches": 386,
+      "unit": {
+        "id": "10:009:01:180:0018",
+        "sourceCode": "100091800018",
+        "townCode": "10009180",
+        "countyCode": "10009",
+        "townOfficial": "四湖鄉",
+        "nameOfficial": "林東村",
+        "unitType": "village",
+        "votes": [
+          [
+            "00:000:01:1",
+            2
+          ],
+          [
+            "00:000:01:2",
+            2
+          ],
+          [
+            "00:000:01:3",
+            22
+          ],
+          [
+            "00:000:01:4",
+            5
+          ],
+          [
+            "00:000:01:5",
+            10
+          ],
+          [
+            "00:000:01:6",
+            25
+          ],
+          [
+            "00:000:01:7",
+            1
+          ],
+          [
+            "00:000:01:8",
+            2
+          ],
+          [
+            "00:000:01:9",
+            179
+          ],
+          [
+            "00:000:01:10",
+            3
+          ],
+          [
+            "00:000:01:11",
+            1
+          ],
+          [
+            "00:000:01:12",
+            6
+          ],
+          [
+            "00:000:01:13",
+            1
+          ],
+          [
+            "00:000:01:14",
+            208
+          ],
+          [
+            "00:000:01:15",
+            35
+          ],
+          [
+            "00:000:01:16",
+            0
+          ],
+          [
+            "00:000:01:17",
+            0
+          ],
+          [
+            "00:000:01:18",
+            2
+          ],
+          [
+            "00:000:01:19",
+            1
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 968,
+          "ballots_cast": 529,
+          "valid_votes": 505,
+          "invalid_votes": 24
+        }
+      }
+    },
+    {
+      "ballot": "plains",
+      "countyCode": "10009",
+      "code": "10009180018",
+      "path": "assets/village-elections/2020-legislative-plains/10009.json",
+      "sourceBlob": "2d99fc0c8983217701e70e4e2029cbc7ade13a6a",
+      "baseMatches": 386,
+      "unit": {
+        "id": "10:009:01:180:0018",
+        "sourceCode": "100091800018",
+        "townCode": "10009180",
+        "countyCode": "10009",
+        "townOfficial": "四湖鄉",
+        "nameOfficial": "林東村",
+        "unitType": "village",
+        "votes": [
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:1:郑天财Sra．Kacaw",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:2:巫化．巴阿立佑司",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:3:黄仁",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:4:高潞．以用．巴魕剌Kawlo．Iyun．Pacidal",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:5:曾美华",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:6:杨进福",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:7:达佶祐．卡造Takiyo．Kacaw",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:8:张宝美Ungo．Panay",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:9:陈莹",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:10:廖国栋Sufin．Siluko",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      }
+    },
+    {
+      "ballot": "mountain",
+      "countyCode": "10009",
+      "code": "10009180018",
+      "path": "assets/village-elections/2020-legislative-mountain/10009.json",
+      "sourceBlob": "bb716c14df13de8c24a4633ae37dbe9355ed408f",
+      "baseMatches": 386,
+      "unit": {
+        "id": "10:009:01:180:0018",
+        "sourceCode": "100091800018",
+        "townCode": "10009180",
+        "countyCode": "10009",
+        "townOfficial": "四湖鄉",
+        "nameOfficial": "林東村",
+        "unitType": "village",
+        "votes": [
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:1:伍丽华Saidhai．Tahovecahe",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:2:林晓婷",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:3:高畹芯",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:4:高金素梅",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:5:张曜群Lawpaw Buya",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:6:撒卡伊",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:7:伊斯坦大．贝雅夫．正福Istanda．Paingav",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:8:章正辉Lemaljiz．Kusaza",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:9:钱宥均",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:10:孔文吉",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:11:林信义",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      }
+    },
+    {
+      "ballot": "regional",
+      "countyCode": "64000",
+      "code": "64000330003",
+      "path": "assets/village-elections/2020-legislative-regional/64000.json",
+      "sourceBlob": "8054f6831e7c9adac39e2634edf3e25d71a79833",
+      "baseMatches": 890,
+      "unit": {
+        "id": "01:64000330:0003",
+        "sourceCode": "640003300003",
+        "townCode": "64000330",
+        "countyCode": "64000",
+        "townOfficial": "甲仙區",
+        "nameOfficial": "和安里",
+        "unitType": "village",
+        "votes": [
+          [
+            "legislative:2020:regional:高雄市:高雄市第01选区:1:晏扬清",
+            7
+          ],
+          [
+            "legislative:2020:regional:高雄市:高雄市第01选区:2:王龄娇",
+            246
+          ],
+          [
+            "legislative:2020:regional:高雄市:高雄市第01选区:3:邱议莹",
+            164
+          ],
+          [
+            "legislative:2020:regional:高雄市:高雄市第01选区:4:黄绣晶",
+            9
+          ],
+          [
+            "legislative:2020:regional:高雄市:高雄市第01选区:5:罗鼎城",
+            18
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 639,
+          "ballots_cast": 449,
+          "valid_votes": 444,
+          "invalid_votes": 5
+        }
+      }
+    },
+    {
+      "ballot": "party",
+      "countyCode": "64000",
+      "code": "64000330003",
+      "path": "assets/village-elections/2020-legislative-party/64000.json",
+      "sourceBlob": "49b2c18439f47ce36b9a40ef7ba8fe5871230482",
+      "baseMatches": 890,
+      "unit": {
+        "id": "64:000:01:330:0003",
+        "sourceCode": "640003300003",
+        "townCode": "64000330",
+        "countyCode": "64000",
+        "townOfficial": "甲仙區",
+        "nameOfficial": "和安里",
+        "unitType": "village",
+        "votes": [
+          [
+            "00:000:01:1",
+            1
+          ],
+          [
+            "00:000:01:2",
+            8
+          ],
+          [
+            "00:000:01:3",
+            26
+          ],
+          [
+            "00:000:01:4",
+            0
+          ],
+          [
+            "00:000:01:5",
+            22
+          ],
+          [
+            "00:000:01:6",
+            10
+          ],
+          [
+            "00:000:01:7",
+            1
+          ],
+          [
+            "00:000:01:8",
+            0
+          ],
+          [
+            "00:000:01:9",
+            206
+          ],
+          [
+            "00:000:01:10",
+            3
+          ],
+          [
+            "00:000:01:11",
+            0
+          ],
+          [
+            "00:000:01:12",
+            4
+          ],
+          [
+            "00:000:01:13",
+            1
+          ],
+          [
+            "00:000:01:14",
+            125
+          ],
+          [
+            "00:000:01:15",
+            28
+          ],
+          [
+            "00:000:01:16",
+            0
+          ],
+          [
+            "00:000:01:17",
+            1
+          ],
+          [
+            "00:000:01:18",
+            0
+          ],
+          [
+            "00:000:01:19",
+            2
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 646,
+          "ballots_cast": 455,
+          "valid_votes": 438,
+          "invalid_votes": 17
+        }
+      }
+    },
+    {
+      "ballot": "plains",
+      "countyCode": "64000",
+      "code": "64000330003",
+      "path": "assets/village-elections/2020-legislative-plains/64000.json",
+      "sourceBlob": "56f5d557f8d0c40015a33320912a2543fcb8c9ae",
+      "baseMatches": 890,
+      "unit": {
+        "id": "64:000:01:330:0003",
+        "sourceCode": "640003300003",
+        "townCode": "64000330",
+        "countyCode": "64000",
+        "townOfficial": "甲仙區",
+        "nameOfficial": "和安里",
+        "unitType": "village",
+        "votes": [
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:1:郑天财Sra．Kacaw",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:2:巫化．巴阿立佑司",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:3:黄仁",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:4:高潞．以用．巴魕剌Kawlo．Iyun．Pacidal",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:5:曾美华",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:6:杨进福",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:7:达佶祐．卡造Takiyo．Kacaw",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:8:张宝美Ungo．Panay",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:9:陈莹",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:10:廖国栋Sufin．Siluko",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      }
+    },
+    {
+      "ballot": "mountain",
+      "countyCode": "64000",
+      "code": "64000330003",
+      "path": "assets/village-elections/2020-legislative-mountain/64000.json",
+      "sourceBlob": "7177e6e983fe82672c602296dd4090183adf093b",
+      "baseMatches": 890,
+      "unit": {
+        "id": "64:000:01:330:0003",
+        "sourceCode": "640003300003",
+        "townCode": "64000330",
+        "countyCode": "64000",
+        "townOfficial": "甲仙區",
+        "nameOfficial": "和安里",
+        "unitType": "village",
+        "votes": [
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:1:伍丽华Saidhai．Tahovecahe",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:2:林晓婷",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:3:高畹芯",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:4:高金素梅",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:5:张曜群Lawpaw Buya",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:6:撒卡伊",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:7:伊斯坦大．贝雅夫．正福Istanda．Paingav",
+            3
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:8:章正辉Lemaljiz．Kusaza",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:9:钱宥均",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:10:孔文吉",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:11:林信义",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 5,
+          "ballots_cast": 3,
+          "valid_votes": 3,
+          "invalid_votes": 0
+        }
+      }
+    },
+    {
+      "ballot": "regional",
+      "countyCode": "67000",
+      "code": "67000350014",
+      "path": "assets/village-elections/2020-legislative-regional/67000.json",
+      "sourceBlob": "8814d0d284a1301baffb886b98f679d76a8a0332",
+      "baseMatches": 646,
+      "unit": {
+        "id": "03:67000350:0014",
+        "sourceCode": "670003500014",
+        "townCode": "67000350",
+        "countyCode": "67000",
+        "townOfficial": "安南區",
+        "nameOfficial": "公親里",
+        "unitType": "village",
+        "votes": [
+          [
+            "legislative:2020:regional:台南市:台南市第03选区:1:陈西安",
+            14
+          ],
+          [
+            "legislative:2020:regional:台南市:台南市第03选区:2:童小芸",
+            168
+          ],
+          [
+            "legislative:2020:regional:台南市:台南市第03选区:3:陈亭妃",
+            669
+          ],
+          [
+            "legislative:2020:regional:台南市:台南市第03选区:4:邓秀宝",
+            8
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1136,
+          "ballots_cast": 876,
+          "valid_votes": 859,
+          "invalid_votes": 17
+        }
+      }
+    },
+    {
+      "ballot": "party",
+      "countyCode": "67000",
+      "code": "67000350014",
+      "path": "assets/village-elections/2020-legislative-party/67000.json",
+      "sourceBlob": "a8d4b4094a9a8ace6b1b4ccdf6c8db9e67131ab2",
+      "baseMatches": 646,
+      "unit": {
+        "id": "67:000:01:350:0014",
+        "sourceCode": "670003500014",
+        "townCode": "67000350",
+        "countyCode": "67000",
+        "townOfficial": "安南區",
+        "nameOfficial": "公親里",
+        "unitType": "village",
+        "votes": [
+          [
+            "00:000:01:1",
+            1
+          ],
+          [
+            "00:000:01:2",
+            1
+          ],
+          [
+            "00:000:01:3",
+            21
+          ],
+          [
+            "00:000:01:4",
+            5
+          ],
+          [
+            "00:000:01:5",
+            44
+          ],
+          [
+            "00:000:01:6",
+            53
+          ],
+          [
+            "00:000:01:7",
+            2
+          ],
+          [
+            "00:000:01:8",
+            0
+          ],
+          [
+            "00:000:01:9",
+            173
+          ],
+          [
+            "00:000:01:10",
+            22
+          ],
+          [
+            "00:000:01:11",
+            1
+          ],
+          [
+            "00:000:01:12",
+            16
+          ],
+          [
+            "00:000:01:13",
+            2
+          ],
+          [
+            "00:000:01:14",
+            425
+          ],
+          [
+            "00:000:01:15",
+            71
+          ],
+          [
+            "00:000:01:16",
+            0
+          ],
+          [
+            "00:000:01:17",
+            3
+          ],
+          [
+            "00:000:01:18",
+            2
+          ],
+          [
+            "00:000:01:19",
+            9
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 1139,
+          "ballots_cast": 877,
+          "valid_votes": 851,
+          "invalid_votes": 26
+        }
+      }
+    },
+    {
+      "ballot": "plains",
+      "countyCode": "67000",
+      "code": "67000350014",
+      "path": "assets/village-elections/2020-legislative-plains/67000.json",
+      "sourceBlob": "700aab6b33389fb99e83d9f77699ccee831e0138",
+      "baseMatches": 646,
+      "unit": {
+        "id": "67:000:01:350:0014",
+        "sourceCode": "670003500014",
+        "townCode": "67000350",
+        "countyCode": "67000",
+        "townOfficial": "安南區",
+        "nameOfficial": "公親里",
+        "unitType": "village",
+        "votes": [
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:1:郑天财Sra．Kacaw",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:2:巫化．巴阿立佑司",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:3:黄仁",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:4:高潞．以用．巴魕剌Kawlo．Iyun．Pacidal",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:5:曾美华",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:6:杨进福",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:7:达佶祐．卡造Takiyo．Kacaw",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:8:张宝美Ungo．Panay",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:9:陈莹",
+            0
+          ],
+          [
+            "legislative:2020:plains:全部地区（含金门、马祖）:2020年平地原住民立委选举:10:廖国栋Sufin．Siluko",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      }
+    },
+    {
+      "ballot": "mountain",
+      "countyCode": "67000",
+      "code": "67000350014",
+      "path": "assets/village-elections/2020-legislative-mountain/67000.json",
+      "sourceBlob": "4d9736e2a5cbe8711b6b14648f484525fbe1666f",
+      "baseMatches": 646,
+      "unit": {
+        "id": "67:000:01:350:0014",
+        "sourceCode": "670003500014",
+        "townCode": "67000350",
+        "countyCode": "67000",
+        "townOfficial": "安南區",
+        "nameOfficial": "公親里",
+        "unitType": "village",
+        "votes": [
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:1:伍丽华Saidhai．Tahovecahe",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:2:林晓婷",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:3:高畹芯",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:4:高金素梅",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:5:张曜群Lawpaw Buya",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:6:撒卡伊",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:7:伊斯坦大．贝雅夫．正福Istanda．Paingav",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:8:章正辉Lemaljiz．Kusaza",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:9:钱宥均",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:10:孔文吉",
+            0
+          ],
+          [
+            "legislative:2020:mountain:全部地区（含金门、马祖）:2020年山地原住民立委选举:11:林信义",
+            0
+          ]
+        ],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        }
+      }
+    }
+  ]
+}

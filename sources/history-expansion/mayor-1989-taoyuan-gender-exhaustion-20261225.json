@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "fixedHead": "bdc005f1d819b16f809c962aecc06f09ee248e25",
+  "office": "mayor",
+  "nature": "regular",
+  "date": "1989-12-02",
+  "county": "桃園縣",
+  "source": {
+    "title": "桃園縣統計年報行政組織 表3-8 縣長選舉概況",
+    "url": "https://ws.tycg.gov.tw/Download.ashx?n=NTM5Ml8wMzkyLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTUyL1JlbEZpbGUvMTg1NjUvMTI0MDMwMi81MzkyXzAzOTIucGRm",
+    "sha256": "dce2e1fa9bf4a0c869acb95dfca1f4f1541ceb8513be09548445599d41d14c55",
+    "bytes": 177999,
+    "pdfPages": [
+      17,
+      18
+    ],
+    "printedPages": [
+      122,
+      123
+    ],
+    "totalPdfPages": 25,
+    "publisher": "桃園縣政府",
+    "dataProvider": "本縣選委會",
+    "transcription": "第十一届78/12/2, 788588, 4, 4, —；续页595885,574198,21687,41,劉邦友,國民黨,75.56"
+  },
+  "priorSource": {
+    "path": "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+    "sha256": "1de801b109f6a0518742470e9c75e6a474bad7ea9f289af42f8ab458709fd6d3",
+    "pdfPages": [
+      17,
+      18
+    ],
+    "printedPages": [
+      96,
+      97
+    ]
+  },
+  "officialRow": {
+    "totalCandidates": 4,
+    "male": 4,
+    "femaleAsPrinted": "—",
+    "femaleExhausted": 0,
+    "registered": 788588,
+    "ballotsCast": 595885,
+    "validVotes": 574198,
+    "invalidVotes": 21687,
+    "elected": "劉邦友"
+  },
+  "roster": [
+    [
+      "楊良茂",
+      1,
+      21836,
+      "男"
+    ],
+    [
+      "曾宗振",
+      2,
+      8333,
+      null
+    ],
+    [
+      "張貴木",
+      3,
+      237026,
+      "男"
+    ],
+    [
+      "劉邦友",
+      4,
+      307003,
+      "男"
+    ]
+  ],
+  "adoption": {
+    "name": "曾宗振",
+    "number": 2,
+    "votes": 8333,
+    "field": "gender",
+    "before": null,
+    "after": "男",
+    "reason": "原始官方同届同地候选总数4，男4且女性原印横杠；固定4位候选人票数和=官方有效票574198。其余3位性别均男，无冲突，全集男性可严格补唯一空白，非姓名推断或登记公报逐人核验。"
+  },
+  "holds": [
+    {
+      "county": "桃園縣",
+      "name": "曾宗振",
+      "printedOtherName": "曾榮振",
+      "fields": [
+        "name",
+        "incumbent",
+        "elected"
+      ],
+      "reason": "二手表身份还未被独立同届原始名册对应；不同出生年回忆，不能合并。"
+    },
+    {
+      "county": "雲林縣",
+      "name": "呂耀旒",
+      "printedOtherName": "呂耀毓",
+      "fields": [
+        "name",
+        "gender",
+        "incumbent",
+        "elected"
+      ],
+      "reason": "2005竞选助选人自述78年辅选呂耀毓及2002官方同名候选只佐证此人存在、参选说法，尚无1989原表证明现库异文和票数对应，留空。"
+    }
+  ]
+}

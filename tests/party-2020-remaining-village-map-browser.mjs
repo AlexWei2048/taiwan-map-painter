@@ -14,10 +14,10 @@ for(const [name,code,total,map] of [
  ["新竹市","10018",120,114],
  ["嘉义市","10020",86,84],
  ["台北市","63000",456,454],
- ["高雄市","64000",891,890],
+ ["高雄市","64000",891,891],
  ["新北市","65000",1032,1027],
  ["台中市","66000",625,619],
- ["台南市","67000",649,646],
+ ["台南市","67000",649,647],
  ["桃园市","68000",504,501]
 ])test(name+' party lists are separate and use the verified dated map',{timeout:30000},async t=>{
  const p=await b.newPage({acceptDownloads:true,viewport:{width:1024,height:820}});t.after(()=>p.close());

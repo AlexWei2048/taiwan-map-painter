@@ -92,6 +92,12 @@
   const proof={"value":false,"source_url":"https://www.mtcc.gov.tw/ch/content/7231?mcid=108570","secondary_source":"https://www.mtcc.gov.tw/ch/content/7229","additional_source":"https://client.matsu.idv.tw/gov/council/meeting/ZD_0102.pdf#page=5","source_report":"sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/evidence.json","method":"complete_term_roster_identity_disambiguation","confidence":"official_roster_crosscheck","source_locator":"临时县议会12人简历陈书平条；第一届县议会陈书建简历。不同生年及履历，首届当选名册明确陈书建。","limitation":"沿用完整过渡期临时议员名录口径，非投票日逐日任免名册；本轮复阅两份县议会网页，未重新取得议事录PDF。","election_date":"1994-01-29","original_name":"陳書建","ballot_number":6,"votes":295};
   return {...archive,districts:archive.districts.map(x=>x===d?{...x,incumbent_sources:{...x.incumbent_sources,6:x.incumbent_sources?.[6]??proof}}:x)};
  }
+ function applyLienchiang1994CouncilGenderEvidence(archive){
+  const genderDistricts=archive.districts.filter(x=>x.county==='連江縣'&&x.number===4&&x.electorate==='regional');
+  const g=genderDistricts[0],genderProof={"value":"女","source_url":"https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=9","source_sha256":"ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5","source_locator":"1994-01-05《馬祖日報》第二版，PDF第9页，中央「東引西線無戰事　未聞煙硝味」报道，直接明确陳鳳儀为当地首位女性候选人，并与陳杭輝竞争县议员。","secondary_source":"https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97267","source_report":"sources/history-expansion/research/1994-lienchiang-council-d4-gender/evidence.json","method":"contemporaneous_explicit_gender_official_results_identity_crosscheck","confidence":"contemporaneous_news_and_official_results","election_date":"1994-01-29","original_name":"陳鳳儀","ballot_number":1,"votes":104};
+  if(genderDistricts.length!==1||g.scope!=='東引鄉'||JSON.stringify(g.scope_names)!=='["東引鄉"]'||g.seats!==1||g.registered_voters!==423||g.valid_votes!==296||g.ballots_cast!==null||g.invalid_votes!==null||JSON.stringify(g.candidates)!=='[[1,"陳鳳儀",104,"中國國民黨","",false],[2,"陳杭輝",192,"中國國民黨","男",true]]'||g.gender_sources?.[1])throw Error('1994连江县东引议员性别证据对账失败');
+  return {...archive,districts:archive.districts.map(x=>x===g?{...x,candidates:x.candidates.map(v=>v[0]===1?v.map((cell,i)=>i===4?'女':cell):v),gender_sources:{...x.gender_sources,1:genderProof}}:x)};
+ }
  function applyHualien1994CouncilEvidence(archive){
   const ds=archive.districts.filter(d=>d.county==='花蓮縣'&&d.number===5&&d.electorate==='plains');
   const d=ds[0],c=d?.candidates.find(c=>c[0]===2);
@@ -122,7 +128,7 @@
    if(existing.length>1||existing.some(p=>['registered_voters','ballots_cast','valid_votes','invalid_votes','candidate_count','male_candidates','female_candidates','elected_count','male_elected','female_elected'].some(k=>p[k]!==changhua[k])))throw Error('1994彰化县议员县级统计来源冲突');
    archive.verified_county_profiles=existing.length?profiles:[...profiles,changhua];
    const refs=await Promise.allSettled([load(1998,fetcher),load(2002,fetcher)]);
-   return enrichLegacyGender(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(archive))),refs.map(r=>r.status==='fulfilled'?r.value:null));
+   return enrichLegacyGender(applyLienchiang1994CouncilGenderEvidence(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(archive)))),refs.map(r=>r.status==='fulfilled'?r.value:null));
   })().catch(error=>{legacyCouncilRequest=null;throw error});
   return legacyCouncilRequest;
  }
@@ -1165,7 +1171,7 @@
   if(Number(year)!==1993||county!=='连江县')return null;
   return {path:'assets/historical-election-returns/1993-lienchiang-mayor.json',count:7,label:'下载连江县逐所票表（JSON）'};
  }
- const api={regularPrecinctDownload,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
+ const api={regularPrecinctDownload,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);

@@ -8,6 +8,7 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
  const o=await H.loadEarlyLocalCoverage('mayor',1989,norm,read),cs=o.all.earlyMayor1989,records=M.records(cs,norm);
  assert.equal(cs.length,21);assert.equal(records.length,69);
  const restored=JSON.parse(JSON.stringify(cs)),changes=[];
+ const taoyuan=restored.find(x=>x.county==='桃園縣').candidates.find(x=>x.name==='曾宗振');assert.equal(taoyuan.gender,'男');assert.match(taoyuan.genderEvidence.source,/taoyuan-gender-exhaustion/);taoyuan.gender=null;delete taoyuan.genderEvidence;
  for(const r of [{county:'南投縣',name:'陳啟吉',fields:{gender:'男',incumbent:false,elected:false},pdfPage:9,holder:'吳敦義'},{county:'臺南縣',name:'李宗藩',fields:{number:2,gender:'男',incumbent:false,elected:false},pdfPage:10,holder:'李雅樵'}]){
   const d=restored.find(x=>x.county===r.county),c=d.candidates.find(x=>x.name===r.name),before=baseline.find(x=>x.county===r.county).candidates.find(x=>x.name===r.name);
   for(const [f,v] of Object.entries(r.fields)){assert.equal(c[f],v);assert.equal(before[f],null);changes.push([r.county,r.name,f]);c[f]=null;
@@ -15,7 +16,7 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
   assert.equal(c.incumbentEvidence.source,source);assert.equal(c.incumbentEvidence.officeHolder,r.holder);delete c.incumbentEvidence;delete c.publishedStudyFields;
  }
  assert.equal(changes.length,7);assert.deepEqual(restored,baseline);
- for(const [label,n] of [['号次',69],['性别',67],['现任身份',67],['正式当选人',21],['推荐政党',53]])assert.equal(o.all.metrics.find(m=>m.label===label).complete,n);
+ for(const [label,n] of [['号次',69],['性别',68],['现任身份',67],['正式当选人',21],['推荐政党',53]])assert.equal(o.all.metrics.find(m=>m.label===label).complete,n);
  assert.equal(records.filter(c=>c.elected===true).length,21);assert.equal(records.filter(c=>c.incumbent===false).length,62);
  assert.deepEqual(cs.flatMap(c=>c.candidates.filter(x=>x.incumbent===null).map(x=>[c.county,x.name])),[['桃園縣','曾宗振'],['雲林縣','呂耀旒']]);
 });
