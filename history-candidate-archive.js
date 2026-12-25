@@ -103,6 +103,43 @@ function annotateLegislative1989PR294Incumbent(rows,proof,raw){
  if(matches.length!==1||matches[0].name!==c.name||matches[0].votes!==c.votes||matches[0].incumbent!==null||matches[0].elected!==null||matches[0].reportedElected!==true)fail();
  return rows.map(r=>r===matches[0]?{...r,incumbent:true,incumbentSource:chronicle.url+'#page=103',sourceStatus:r.sourceStatus+'；选前县志及同期报纸明载现任'}:r);
 }
+// Same-election city chronicle transcribes the plains ballot's candidate register.
+function annotateLegislative1989PR96Incumbent(rows,proof,raw){
+ const fail=()=>{throw Error('1989平地原住民现任证据不符')};
+ const x=proof?.incumbent,t=proof?.sourceControls?.find(p=>p.printed_page===818),p=proof?.independentCorroboration;
+ if(proof?.schemaVersion!==1||proof.researchPR!==96||proof.fixedHead!=='b00c657a0a14fc864ba6fda7c4c4e3c3af76c618'||proof.date!=='1989-12-02'||proof.office!=='legislative'||
+ raw?.office!==proof.office||raw.year!==1989||raw.date!==proof.date||
+ x?.electorate!=='plains'||x.district!=='平地山胞選舉區'||x.county!==null||x.number!==2||x.name!=='蔡中涵'||x.votes!==10947||x.previous!==null||x.value!==true||x.electedAsListed!==true||x.page!==818||x.exactPrintedProfession!=='立法委員'||
+ t?.sha256!=='9950d9d1f5ac38dcb561b4cdad1b0e6fe3c41851524593f273b7713bb0bd45fe'||t.url!=='https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/0f610b50-3cab-487b-8429-7bbb33fbd7ab/84fc6e5b-38b6-476d-a778-7dbd829e356b.jpg'||
+ p?.url!=='https://www.ly.gov.tw/EngPages/List.aspx?nodeid=1268'||p.sha256!=='288159a5bc9410209cb68d98e30d5df8713d21c8d5538a334e73544a74a9d5c7'||p.exactText!=='立法委員（連任五屆）')fail();
+ const scopes=raw.contests.filter(c=>c.electorate===x.electorate&&c.district===x.district&&c.county===null);
+ const c=scopes[0]?.candidates?.find(c=>c.number===x.number);
+ if(scopes.length!==1||scopes[0].candidates.length!==5||c?.name!==x.name||c.votes!==x.votes||c.incumbent!==true||c.nomination!==null||c.elected_as_listed!==true)fail();
+ const matches=rows.filter(r=>r.office===proof.office&&r.year===1989&&r.date===proof.date&&r.ballot===x.electorate&&r.district===x.district&&r.county===''&&r.number===x.number);
+ if(matches.length!==1||matches[0].name!==x.name||matches[0].votes!==x.votes||matches[0].incumbent!==null||matches[0].elected!==null||matches[0].reportedElected!==true)fail();
+ return rows.map(r=>r===matches[0]?{...r,incumbent:true,incumbentSource:t.url,sourceStatus:r.sourceStatus+'；当届公报名册市志转录明载现任，立法院履历佐证'}:r);
+}
+// Two explicit positive recommendations: the city chronicle names each sole
+// party nominee and an independent same-election study corroborates candidacies.
+// The city source transcribes the bulletin; it is not a signed registration image.
+function annotateLegislative1989PR96Recommendations(rows,proof,raw){
+ const fail=()=>{throw Error('1989新竹市两明确推荐证据不符')};
+ const n=proof?.nominationEvidence,t=proof?.sourceControls?.find(p=>p.printed_page===817),a=n?.independentAcademic;
+ if(proof?.schemaVersion!==1||proof.researchPR!==96||proof.fixedHead!=='b00c657a0a14fc864ba6fda7c4c4e3c3af76c618'||proof.date!=='1989-12-02'||proof.office!=='legislative'||raw?.office!==proof.office||raw.year!==1989||raw.date!==proof.date||
+ n?.printedColumn!=='黨籍'||n.page!==817||n.printedNarrative!=='中國國民黨與民進黨各推薦一人參與選舉，其餘四位均屬無黨籍者'||
+ t?.sha256!=='2b719d41e461e176afa755bd1263f74610e83add141ca24b2e65a9b6e8b839d2'||t.url!=='https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/fddc350e-8401-40db-9820-afdfb053776b/c9d3ee88-5f82-4a7b-aaa6-01600b9095ff.jpg'||
+ a?.url!=='https://ntupoli.s3.amazonaws.com/wp-content/uploads/2014/07/finalP01322008.pdf#page=35'||a.sha256!=='92d4070818644b538783b9a48f6c49df4fee0757a694dcfd10ef32cf959733b6'||a.pdfPage!==35||
+ JSON.stringify(n.rows?.map(c=>[c.number,c.name,c.party,c.previous,c.formalNomination]))!==JSON.stringify([[2,'蔡仁堅','民主進步黨',null,'民主進步黨'],[5,'許武勝','中國國民黨',null,'中國國民黨']]))fail();
+ const district='臺灣省第十八選舉區',county='新竹市',scopes=raw.contests.filter(c=>c.electorate==='regional'&&c.district===district&&c.county===county);
+ if(scopes.length!==1||scopes[0].candidates.length!==6||!scopes[0].candidates.filter(c=>![2,5].includes(c.number)).every(c=>c.nomination===null))fail();
+ const reviews=new Map();
+ for(const [i,entry] of n.rows.entries()){
+  const c=scopes[0].candidates.find(c=>c.number===entry.number),m=rows.filter(r=>r.office===proof.office&&r.year===1989&&r.date===proof.date&&r.ballot==='regional'&&r.district===district&&r.county===county&&r.number===entry.number);
+  if(!c||c.name!==entry.name||c.votes!==[52898,55174][i]||c.elected_as_listed!==[false,true][i]||c.nomination!==entry.formalNomination||m.length!==1||m[0].name!==c.name||m[0].votes!==c.votes||m[0].elected!==null||m[0].reportedElected!==c.elected_as_listed||m[0].bulletinRecommendation!=null)fail();
+  reviews.set(m[0],entry);
+ }
+ return rows.map(r=>reviews.has(r)?{...r,bulletinRecommendation:reviews.get(r).formalNomination,nominationSource:t.url,nominationCorroboration:a.url,sourceStatus:r.sourceStatus+'；市志明载两党各推荐一人，独立同届研究互证（非签章公报）'}:r);
+}
 function assemblyLists(s){
  if(s.year===2005){
   const stats=g=>({national:true,partyVotes:valid(g.votes)?g.votes:null,partyShare:valid(g.votes)&&valid(s.national?.valid_votes)&&s.national.valid_votes>0?g.votes/s.national.valid_votes*100:null,partySeats:valid(g.seats)?g.seats:null,partyNominations:s.nominationRosterStatus==='final-gazette-transcribed-and-certified-winners-reconciled'&&Array.isArray(g.nominees)?g.nominees.length:null,partyVoteBasis:'party'});
@@ -277,7 +314,7 @@ async function undatedRecords(office,year){
  if(office==='national-assembly'&&year===1991)return load1991();
  if(office==='provincial-council'&&year===1989)return root.HistoryEarlySeatMap.loadProvincial();
  if(office==='mayor'&&year===1989){const c=await root.HistoryCoverage.loadEarlyLocalCoverage(office,year,typeof simplify==='function'?simplify:String);return root.HistoryEarlyMayorMap.records(c.all.earlyMayor1989,typeof simplify==='function'?simplify:String)}
- const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const raw=await res.json();const rows=stagedRecords(raw,office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');let contextual=annotateLegislative1989(rows,await p.json());try{const e=await root.fetch('assets/legislative-1989-bulletin-metadata-176.json',{cache:'no-cache'});if(e.ok)contextual=annotateLegislative1989Bulletins(contextual,await e.json(),raw)}catch{/* preserve the existing archive view */}try{const e=await root.fetch('reports/research-handoffs/20261224-pr294-scope-replay/review.json',{cache:'no-cache'});if(e.ok)contextual=annotateLegislative1989PR294Incumbent(contextual,await e.json(),raw)}catch{/* do not promote unpinned incumbent evidence */}return contextual}return rows}
+ const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const raw=await res.json();const rows=stagedRecords(raw,office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');let contextual=annotateLegislative1989(rows,await p.json());try{const e=await root.fetch('assets/legislative-1989-bulletin-metadata-176.json',{cache:'no-cache'});if(e.ok)contextual=annotateLegislative1989Bulletins(contextual,await e.json(),raw)}catch{/* preserve the existing archive view */}try{const e=await root.fetch('reports/research-handoffs/20261224-pr294-scope-replay/review.json',{cache:'no-cache'});if(e.ok)contextual=annotateLegislative1989PR294Incumbent(contextual,await e.json(),raw)}catch{/* do not promote unpinned incumbent evidence */}try{const e=await root.fetch('sources/history-expansion/research/1989-legislative-hsinchu-city/20261225-incumbent-replay.json',{cache:'no-cache'});if(e.ok){const proof=await e.json();contextual=annotateLegislative1989PR96Incumbent(contextual,proof,raw);contextual=annotateLegislative1989PR96Recommendations(contextual,proof,raw)}}catch{/* preserve unknown field on missing or invalid proof */}return contextual}return rows}
  const s=await snapshot(office,year),core=root.HistoryObservationCore;
  let rows=core.candidateRecords(s,office);
  if(office==='president')return withPollingDates(nationalCandidateRecords(withPollingDates(rows,office,year,s),root.HistoryDiscovery.presidentSearchRecords(s)),office,year,s);
@@ -291,6 +328,6 @@ async function undatedRecords(office,year){
  return withPollingDates(rows,office,year,s);
 }
 async function records(office,year){return withPollingDates(await undatedRecords(office,year),office,year)}
-const api={years,withPollingDates,validPollingDate,candidateDateLabel,nationalCandidateRecords,stagedRecords,annotateLegislative1989,annotateLegislative1989Bulletins,annotateLegislative1989PR294Incumbent,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
+const api={years,withPollingDates,validPollingDate,candidateDateLabel,nationalCandidateRecords,stagedRecords,annotateLegislative1989,annotateLegislative1989Bulletins,annotateLegislative1989PR294Incumbent,annotateLegislative1989PR96Incumbent,annotateLegislative1989PR96Recommendations,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCandidateArchive=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
