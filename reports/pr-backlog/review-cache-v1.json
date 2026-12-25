@@ -24672,6 +24672,515 @@
         "netNew": 0,
         "taskDelta": 0
       }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "5e2b7cf354417d4815cc10b0529ff0781ad0e1a3",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1375,
+        "releaseHead": "ffa99e1690a10c990a1db7e99a8e923a83768862",
+        "mergeSha": "5e2b7cf354417d4815cc10b0529ff0781ad0e1a3",
+        "regressionRun": 51778587682,
+        "visualRun": 51778587756,
+        "pagesRun": 51781413301,
+        "verifyLiveRun": 51781414659
+      },
+      "number": 161,
+      "head": "967f83def1c2bf32c722e7015643564c1622031b",
+      "reviewId": "20261225-pr161-guishan-luzhu-5-core-and-1994-internal-narrow",
+      "taskKeys": [
+        "1990-township:桃園縣:龜山鄉#four-yearbook-core-statistics",
+        "1990-township:桃園縣:蘆竹鄉#registered-voters-only",
+        "1994-township:桃園縣:龜山鄉#internal-ballot-accounting-only"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+          "blob": "0c005678d4dfa1be3b0403855b2e239ba24c9e34"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+          "blob": "b5c9ab5d46ba6cda801961d428d9751b44f035bb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+          "blob": "b1421febb786eda8135147eebfa6479a5ae93f09"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+          "blob": "eb94b7692c88b7ba9499c217e0764db6978f8728"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+          "blob": "ac4308897df1560d70650604a29fcfefa10aeac6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+          "blob": "efa1893414f769a6213baaba93a601eef0cfef93"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/township-taipei-1990-official.json",
+          "blob": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+          "blob": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/penghu-1990-review.json",
+          "blob": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+          "blob": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+          "blob": "f48b94ed3b71c9c9e20a0b08f4e305e192c70125"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/taitung-1990-local-winners-review.json",
+          "blob": "e0222f0b3aafbf5628d19082ef995bea720db684"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/township-yilan-1990-official.json",
+          "blob": "f794d1173417f6f9deac6a176e9995be3e9a7b3f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json",
+          "blob": "013e5a16b2f8f112bca47b85f5532a418228f367"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+          "blob": "73f297c97e14a1e8b9dee4dba8a2fb518b378149"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+          "blob": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+          "blob": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+          "blob": "24d1f51c08754b2b5ac695c6cbee26a17ff8b311"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+          "blob": "2d26ae0d0ed13999b65565e697588fc79eb370e1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+          "blob": "2862f913195b4f42350ae283700e25b0fc81d249"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+          "blob": "16b800516be9bd1fbb429dde3cbb0a2039bd694c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+          "blob": "a542605d24bd1197e7799709bcb0deb4d83742ac"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "blob": "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+          "blob": "f526b8f6029d58a867e49bc88f0d178e3c529fe8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+          "blob": "f13a96977b9ee25a603451049e121806ada6aa61"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json",
+          "blob": "1a15e07fcfa3ec42bac7a9feb9df240ac809a1de"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json",
+          "blob": "a8255163c9a30d985b542ca50c4a79c6bbb38482"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "595723ada9b41a8dff524ec98ca744aaa78cec3c"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-1994-township.json",
+          "blob": "9f530a2c6587c795b92d719395bd1442d862d8e1"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994.json",
+          "blob": "bd4088e4552171ab8b60851fe72b0dbb66c47ca5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-161-162-taoyuan-ballot-controls.json",
+          "blob": "53e4b89030dc5e9b081ff942f2c66a20d4b5f8f6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-161-guishan-1990-core-candidate.json",
+          "blob": "e2e7f2266190e3f734c7a3b61ca095c21b395f06"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-161-luzhu-electorate-candidate.json",
+          "blob": "a29ddf4b1f086e09a2c96208904999e4b9977bbb"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-taoyuan-1993-1994-issued-not-cast.test.cjs",
+          "blob": "a58835e8e8e1856decdf89445ced8b5aafba8405"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/replay_guishan_1990_candidate.py",
+          "blob": "ff3507e6d4c23c6e312fe00abd00608037618178"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/replay_luzhu_1990_electorate.py",
+          "blob": "d2c54c8e5b31b0db4124ab3422276058951817b8"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1990-1994-taoyuan-township-local-yearbooks.md",
+          "blob": "a2ff364c099eca3818bad778cd6ef1b61037e908"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/YEARBOOK-INTAKE.md",
+          "blob": "ad0f6fb6502a9c929caeb46ed3e160477e5ab1ae"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/evidence.json",
+          "blob": "737cb4f02c3abb42ce27991c454350aa4ca5a90f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/raw/guishan.pdf",
+          "blob": "b684309b633bf447f5519a5ce86bd1188a3bc47e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/raw/luzhu.pdf",
+          "blob": "1bcb2a39e0274815c15c014de0c8ddc153e364ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/raw/luzhu_crosscheck.pdf",
+          "blob": "6bf618a3e576e7be3da1c5ba8618defae7041ea4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/raw/pingzhen.pdf",
+          "blob": "70f410e618b92eb99e5c1278c7344ae3ba68c911"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/replay-yearbook-intake.py",
+          "blob": "5500dba1e927117f2ca5bb591eab45ba8cb87a05"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/research-package.json",
+          "blob": "0a4c9865eebde46537cd073783c6563b4a36d39a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/taoyuan-intake-source.json",
+          "blob": "ab1b0ca7ed20997c001e50986b0220b08205f467"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/verified-source-rows.csv",
+          "blob": "db50aef068e91a5422f283e059926603abc1b6a7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/yearbook-intake-candidate.json",
+          "blob": "66e615281306d492f887afd8c7a3d014102f018e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/yearbook-reconciliation.json",
+          "blob": "7acfe3d5eefdee7115179a64f6c85ec714afed79"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/yearbook-remaining.json",
+          "blob": "319cdc55923e150e39025de4c9e0ca1349f745a5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr161-original-yearbook-narrow-scope-archive-proof.json",
+          "blob": "fd94926fdc4a9582343dbd0d851a5eb7a2a497d9"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr161-live-yearbook-narrow-scope-proof.json",
+          "blob": "a8966b4abb59c433cdf48c2a8a2b16482a1cab22"
+        }
+      ],
+      "exclusions": [
+        "1990 Luzhu printed cast27680/valid26983/invalid696 difference1, internal issued count does not establish correction. All three values stay held.",
+        "1990 Pingzhen term evidence is not official election result. Do not infer candidate names, votes, nomination, incumbent status or geography.",
+        "1994 issued-not-cast 1 internal only; not visitor-facing statistic. All eight real 1990/1994 Taoyuan pending tasks retained, including original 19f154... and33a764.... No new data, maps, task changes."
+      ],
+      "review": {
+        "originalScopeProof": "reports/research-handoffs/20261225-pr161-original-yearbook-narrow-scope-archive-proof.json",
+        "liveRuntimeProof": "reports/research-handoffs/20261225-pr161-live-yearbook-narrow-scope-proof.json",
+        "alreadyAcceptedCoreFields": 5,
+        "alreadyAcceptedInternalOptionalFields": 1,
+        "exactOriginalArchiveFiles": 14,
+        "retainedTaskKeys": [
+          "26845a15ecb3780280119e3d",
+          "33a764fb950cfb20a7c52332",
+          "54e5105f0d8d705b0b968e78",
+          "bb6e2ba4d7484c2dd721e462",
+          "19f154f1a62889b7335e3185",
+          "59abfe28a954dcdb3dbfec83",
+          "774158b28eeb60aab23f44a4",
+          "9620c22175d32ff57ee04981"
+        ],
+        "verifiedPublic": "35/35 actual HTTP200 exact after #1375 successful Pages and verify; prior 4 original complete PDF SHA independently same; actual V8 full 1990 deep equal and 1994 internal mirrors exact",
+        "netNew": 0,
+        "taskDelta": 0,
+        "runtimeRecheck": "27 JSON inputs and 2 modules, actual full 1990 coverage deep equal current/previous protected; Guishan 4/4, Luzhu1/4, no public issued-not-cast text, internal 1994 two mirrors true."
+      }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "5e2b7cf354417d4815cc10b0529ff0781ad0e1a3",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1375,
+        "releaseHead": "ffa99e1690a10c990a1db7e99a8e923a83768862",
+        "mergeSha": "5e2b7cf354417d4815cc10b0529ff0781ad0e1a3",
+        "regressionRun": 51778587682,
+        "visualRun": 51778587756,
+        "pagesRun": 51781413301,
+        "verifyLiveRun": 51781414659
+      },
+      "number": 298,
+      "head": "7c0e7bf065a53f45bb71491a6eb77af69fc981de",
+      "reviewId": "20261225-pr298-six-town-secondary-transcription-only-narrow",
+      "taskKeys": [
+        "1989-legislative:桃園縣:regional#48-secondary-thesis-research-transcription-only"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "595723ada9b41a8dff524ec98ca744aaa78cec3c"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "88b950ca6fdaa99033a582f6eed3468399484f1c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+          "blob": "ed1a97655f69cc1827b890f63f10837a7cede509"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-legislative-1989-local-returns.test.cjs",
+          "blob": "3161f336be9052944bf0bd790a3ecf32661c623a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-taoyuan-legislative-town-returns.md",
+          "blob": "a8c94ef9955f75420c14dfb359fe0dd42427a0c4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-taoyuan-legislative-town-returns/evidence.json",
+          "blob": "07c0b48706b912f3efb2dc435e1e269cc2cbd7bf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-taoyuan-legislative-town-returns/printed-percentages-conflicted.csv",
+          "blob": "5cac1a342400d19d5dd78d79348cd76d99c56a75"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-taoyuan-legislative-town-returns/printed-roster.csv",
+          "blob": "b391e2a17636eaeffdf824c314c7b95bb55cbbcf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-taoyuan-legislative-town-returns/printed-votes.csv",
+          "blob": "bd7c9d2b28d7e36d1932f535103d89ee94053c22"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-taoyuan-legislative-town-returns/verify.py",
+          "blob": "3663675f1fa8fab8242668fbea02676bb7ba55de"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr298-original-thesis-scope-archive-proof.json",
+          "blob": "fb2a1d4ff60d299f1bee3b7d9622c19b80d80ede"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr298-live-thesis-research-scope-proof.json",
+          "blob": "147b4c920ca7a32c9923e5aa8b8b78dc57a5c243"
+        }
+      ],
+      "exclusions": [
+        "Only already published research staging and original transcript evidence, not official primary source. The original 1989 county election report remains unretrieved; no certification of formal county, township, turnout or legal maps.",
+        "48 cells existing; all 96 conflicted printed percentages unimportable; affiliation and winner stars not formal nomination or independent elected proof. Other towns/roster/geography and four stats retained as gaps.",
+        "Current 14 real 1989 Taoyuan pending tasks all remain, including df2d003b... old county partial task migration. #182 separate 1994 source task45e168... remains pending and #182 remains open. No new formal data, no tasks deleted."
+      ],
+      "review": {
+        "originalScopeProof": "reports/research-handoffs/20261225-pr298-original-thesis-scope-archive-proof.json",
+        "liveRuntimeProof": "reports/research-handoffs/20261225-pr298-live-thesis-research-scope-proof.json",
+        "alreadyPublishedSecondaryResearchCells": 48,
+        "exactOriginalArchiveFiles": 6,
+        "retainedTaskKeys": [
+          "2ba2433b10b5a8c52482705b",
+          "df2d003be06bc4fa1ad0ede6",
+          "17d4ab40f7a7b4e62a36c0f8",
+          "27e3d41c9d6216520300b004",
+          "3e4ee2919c8a64f8c1aed8b0",
+          "521f829f104ad898dfbfb384",
+          "7ef747676d4654b918945a62",
+          "8808bbf57496dff1d6b615b6",
+          "897cc9026d28d31fd8229f74",
+          "909bedc158ad8709b6e9f479",
+          "a1765291bb638ff1d185f9f9",
+          "aa4e8e7e55e2c6018b0c71ad",
+          "dcad672a1ef8d09d9ac6b35e",
+          "ee9f08df36bba376e520813e",
+          "45e168020a562ae1b940335f"
+        ],
+        "verifiedPublic": "4/4 actual HTTP200 exact after #1375 successful Pages and verify; prior original thesis independently HTTP200 same SHA twice, actual PDF text 48 vote cells, 8 subtotals, 96 printed ratios, 8 affiliations,5 stars exact",
+        "netNew": 0,
+        "taskDelta": 0,
+        "runtimeRecheck": "Actual published runtime legislative1989Coverage full scoped output deeply equal; Taoyuan 48 partial research town cells, 274766 derived, county stats null, original roster0/8, formal recommendation0/8, independently verified elected5/8. Not formal data or independent primary-source completeness."
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"

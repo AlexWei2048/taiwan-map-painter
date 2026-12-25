@@ -1,0 +1,1294 @@
+{
+  "schemaVersion": 1,
+  "scope": "2014 New Taipei four official same-code aliases × four original ballot types",
+  "sourceHeld": "reports/research-handoffs/20261222-2014-six-metro-mayor/metro-geometry-proof.json",
+  "sourceHeldReason": "code_or_name_not_exact",
+  "sourceGeometry": {
+    "url": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309/villages/65000.json",
+    "sha256": "6a4f87f4dcdc0fb73cd3a17d31d940e8e2a3c86a075a9b40035d14ed8f2486be",
+    "bytes": 356914,
+    "oldReference": "assets/village-history/2014-07-01/65000-metro-reference.json",
+    "oldReferenceSHA": "1941a37e8f5c58b15e5cf87740bd381fab52b17af23e7087366e518a5b6e7ead",
+    "oldReferenceBytes": 869675,
+    "oldReferenceShapes": 1023,
+    "oldProjectedPointSetsExactlyMatched": 1023,
+    "newAsset": "assets/village-history/2014-07-01/65000-name-code-reference.json",
+    "newAssetSHA": "5bd1c482fabf5e910dc8f85507ace482b8c23a3f54b2f238002037d14acb5ccb",
+    "attribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+    "projection": {
+      "center": [
+        120.97,
+        23.6,
+        275,
+        300
+      ],
+      "precision": 6
+    },
+    "exactElectionDayBoundary": false
+  },
+  "sourceRoster": {
+    "index": "https://www.ris.gov.tw/documents/html/5/1/558.html",
+    "files": [
+      [
+        "10307",
+        "https://www.ris.gov.tw/documents/data/5/1/ad00f65b-7557-46d6-8c79-4824ed557ce8.txt",
+        251274,
+        "89cb911178e2c5c09f6c75711e4ab553bee03c50b2450aab200092324ffd1ab4"
+      ],
+      [
+        "10303",
+        "https://www.ris.gov.tw/documents/data/5/1/12b41737-e4f1-48bd-b5fa-b409c5cbb4e3.txt",
+        243388,
+        "7ae5a87cb2d768d487246aa99bb3830239c80e6b6fb3e218c90747d521927e3b"
+      ],
+      [
+        "10603",
+        "https://www.ris.gov.tw/documents/data/5/1/760f7f45-3170-4d9d-b48e-8fe4ecfa3d12.txt",
+        243453,
+        "bac3a273071a759ac7ddf987ad8d99ab5e0e3bcb46681603a21972d196594b39"
+      ]
+    ],
+    "allThreeRowsExactlyEqual": true
+  },
+  "sourcePrinted": {
+    "url": "https://web.cec.gov.tw/api/file/62838da4-8493-4de4-933a-c79790ee5074.pdf",
+    "title": "103年里長選舉候選人登記概況彙總表 新北市選舉委員會，103年09月",
+    "bytes": 574336,
+    "sha256": "e1a2cd913d9533de4db02742ddab8eb28dff91872c38ba686882c21b94b0c165"
+  },
+  "aliases": {
+    "65000030017": {
+      "sourceCode": "650000300017",
+      "townCode": "65000030",
+      "sourceLabel": "瓦里",
+      "rawGeometryLabel": "瓦?里",
+      "risRawLabel": "瓦󿾨里",
+      "printedLabel": "瓦磘里",
+      "printedPage": 6,
+      "name": "瓦磘里",
+      "geometry": {
+        "rawValid": true,
+        "rawArea": 0.000010510446870621367,
+        "render6Valid": true,
+        "render8Valid": true,
+        "relativeAreaDiff": 5.979459458740191e-7,
+        "rawOverlaps": [],
+        "renderOverlaps": [],
+        "rawInvalidNeighbors": [],
+        "renderInvalidNeighbors": [],
+        "renderNeighborPathMismatches": [],
+        "rawPairs": 8,
+        "renderPairs": 8
+      }
+    },
+    "65000030054": {
+      "sourceCode": "650000300054",
+      "townCode": "65000030",
+      "sourceLabel": "灰里",
+      "rawGeometryLabel": "灰?里",
+      "risRawLabel": "灰󿾨里",
+      "printedLabel": "灰磘里",
+      "printedPage": 6,
+      "name": "灰磘里",
+      "geometry": {
+        "rawValid": true,
+        "rawArea": 0.00015846792331408082,
+        "render6Valid": true,
+        "render8Valid": true,
+        "relativeAreaDiff": 1.034655890906404e-7,
+        "rawOverlaps": [],
+        "renderOverlaps": [],
+        "rawInvalidNeighbors": [],
+        "renderInvalidNeighbors": [],
+        "renderNeighborPathMismatches": [],
+        "rawPairs": 12,
+        "renderPairs": 12
+      }
+    },
+    "65000040045": {
+      "sourceCode": "650000400045",
+      "townCode": "65000040",
+      "sourceLabel": "新里",
+      "rawGeometryLabel": "新廍里",
+      "risRawLabel": "新廍里",
+      "printedLabel": "新廍里",
+      "printedPage": 8,
+      "name": "新廍里",
+      "geometry": {
+        "rawValid": true,
+        "rawArea": 0.0000044637420037859874,
+        "render6Valid": true,
+        "render8Valid": true,
+        "relativeAreaDiff": 9.538368712925994e-7,
+        "rawOverlaps": [],
+        "renderOverlaps": [],
+        "rawInvalidNeighbors": [],
+        "renderInvalidNeighbors": [],
+        "renderNeighborPathMismatches": [],
+        "rawPairs": 7,
+        "renderPairs": 7
+      }
+    },
+    "65000070007": {
+      "sourceCode": "650000700007",
+      "townCode": "65000070",
+      "sourceLabel": "寮里",
+      "rawGeometryLabel": "?寮里",
+      "risRawLabel": "󿾵寮里",
+      "printedLabel": "獇寮里",
+      "printedPage": 11,
+      "name": "獇寮里",
+      "geometry": {
+        "rawValid": true,
+        "rawArea": 0.00005548247399323712,
+        "render6Valid": true,
+        "render8Valid": true,
+        "relativeAreaDiff": 2.641402113595919e-7,
+        "rawOverlaps": [],
+        "renderOverlaps": [],
+        "rawInvalidNeighbors": [],
+        "renderInvalidNeighbors": [],
+        "renderNeighborPathMismatches": [],
+        "rawPairs": 6,
+        "renderPairs": 6
+      }
+    }
+  },
+  "cases": {
+    "mayor-regional": {
+      "date": "2014-11-29",
+      "version": "atlas-10309-six-metro-mayor-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/65000-metro-reference.json",
+      "baseSha": "1941a37e8f5c58b15e5cf87740bd381fab52b17af23e7087366e518a5b6e7ead",
+      "count": 1032,
+      "oldSingles": 1023,
+      "rows": [
+        {
+          "unit": {
+            "id": "65:000:00:030:0017",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "中和区",
+            "townOfficial": "中和區",
+            "townCode": "65000030",
+            "name": "瓦磘里",
+            "nameOfficial": "瓦里",
+            "sourceCode": "650000300017",
+            "originalReportingCode": "0017",
+            "districtCode": "00",
+            "contestId": "2014-mayor:新北市:regional:新北市",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 4676,
+              "ballots_cast": 2775,
+              "valid_votes": 2732,
+              "invalid_votes": 43
+            },
+            "votes": [
+              [
+                "2014-mayor:新北市:regional:新北市:1",
+                1218
+              ],
+              [
+                "2014-mayor:新北市:regional:新北市:2",
+                40
+              ],
+              [
+                "2014-mayor:新北市:regional:新北市:3",
+                1474
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦里",
+              "displayLabel": "瓦磘里"
+            }
+          },
+          "geoId": "65000030017"
+        },
+        {
+          "unit": {
+            "id": "65:000:00:030:0054",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "中和区",
+            "townOfficial": "中和區",
+            "townCode": "65000030",
+            "name": "灰磘里",
+            "nameOfficial": "灰里",
+            "sourceCode": "650000300054",
+            "originalReportingCode": "0054",
+            "districtCode": "00",
+            "contestId": "2014-mayor:新北市:regional:新北市",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 651,
+              "ballots_cast": 432,
+              "valid_votes": 425,
+              "invalid_votes": 7
+            },
+            "votes": [
+              [
+                "2014-mayor:新北市:regional:新北市:1",
+                236
+              ],
+              [
+                "2014-mayor:新北市:regional:新北市:2",
+                6
+              ],
+              [
+                "2014-mayor:新北市:regional:新北市:3",
+                183
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "灰里",
+              "displayLabel": "灰磘里"
+            }
+          },
+          "geoId": "65000030054"
+        },
+        {
+          "unit": {
+            "id": "65:000:00:040:0045",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "永和区",
+            "townOfficial": "永和區",
+            "townCode": "65000040",
+            "name": "新廍里",
+            "nameOfficial": "新里",
+            "sourceCode": "650000400045",
+            "originalReportingCode": "0045",
+            "districtCode": "00",
+            "contestId": "2014-mayor:新北市:regional:新北市",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 2023,
+              "ballots_cast": 1228,
+              "valid_votes": 1216,
+              "invalid_votes": 12
+            },
+            "votes": [
+              [
+                "2014-mayor:新北市:regional:新北市:1",
+                437
+              ],
+              [
+                "2014-mayor:新北市:regional:新北市:2",
+                13
+              ],
+              [
+                "2014-mayor:新北市:regional:新北市:3",
+                766
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "新里",
+              "displayLabel": "新廍里"
+            }
+          },
+          "geoId": "65000040045"
+        },
+        {
+          "unit": {
+            "id": "65:000:00:070:0007",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "树林区",
+            "townOfficial": "樹林區",
+            "townCode": "65000070",
+            "name": "獇寮里",
+            "nameOfficial": "寮里",
+            "sourceCode": "650000700007",
+            "originalReportingCode": "0007",
+            "districtCode": "00",
+            "contestId": "2014-mayor:新北市:regional:新北市",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 4098,
+              "ballots_cast": 2249,
+              "valid_votes": 2217,
+              "invalid_votes": 32
+            },
+            "votes": [
+              [
+                "2014-mayor:新北市:regional:新北市:1",
+                1244
+              ],
+              [
+                "2014-mayor:新北市:regional:新北市:2",
+                23
+              ],
+              [
+                "2014-mayor:新北市:regional:新北市:3",
+                950
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "寮里",
+              "displayLabel": "獇寮里"
+            }
+          },
+          "geoId": "65000070007"
+        }
+      ]
+    },
+    "council-regional": {
+      "date": "2014-11-29",
+      "version": "atlas-10309-metro-council-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/65000-metro-reference.json",
+      "baseSha": "1941a37e8f5c58b15e5cf87740bd381fab52b17af23e7087366e518a5b6e7ead",
+      "count": 1032,
+      "oldSingles": 1023,
+      "rows": [
+        {
+          "unit": {
+            "id": "65:000:05:030:0017",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "中和区",
+            "townOfficial": "中和區",
+            "townCode": "65000030",
+            "name": "瓦磘里",
+            "nameOfficial": "瓦里",
+            "sourceCode": "650000300017",
+            "originalReportingCode": "0017",
+            "districtCode": "05",
+            "contestId": "2014-council:新北市:regional:第5选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 4630,
+              "ballots_cast": 2757,
+              "valid_votes": 2686,
+              "invalid_votes": 71
+            },
+            "votes": [
+              [
+                "2014-council:新北市:regional:第5选举区:1",
+                383
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:2",
+                728
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:3",
+                102
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:4",
+                151
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:5",
+                320
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:6",
+                285
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:7",
+                227
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:8",
+                205
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:9",
+                285
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦里",
+              "displayLabel": "瓦磘里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000030017"
+        },
+        {
+          "unit": {
+            "id": "65:000:05:030:0054",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "中和区",
+            "townOfficial": "中和區",
+            "townCode": "65000030",
+            "name": "灰磘里",
+            "nameOfficial": "灰里",
+            "sourceCode": "650000300054",
+            "originalReportingCode": "0054",
+            "districtCode": "05",
+            "contestId": "2014-council:新北市:regional:第5选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 637,
+              "ballots_cast": 424,
+              "valid_votes": 413,
+              "invalid_votes": 11
+            },
+            "votes": [
+              [
+                "2014-council:新北市:regional:第5选举区:1",
+                28
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:2",
+                63
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:3",
+                10
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:4",
+                14
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:5",
+                44
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:6",
+                34
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:7",
+                114
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:8",
+                49
+              ],
+              [
+                "2014-council:新北市:regional:第5选举区:9",
+                57
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "灰里",
+              "displayLabel": "灰磘里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000030054"
+        },
+        {
+          "unit": {
+            "id": "65:000:06:040:0045",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "永和区",
+            "townOfficial": "永和區",
+            "townCode": "65000040",
+            "name": "新廍里",
+            "nameOfficial": "新里",
+            "sourceCode": "650000400045",
+            "originalReportingCode": "0045",
+            "districtCode": "06",
+            "contestId": "2014-council:新北市:regional:第6选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 2010,
+              "ballots_cast": 1223,
+              "valid_votes": 1194,
+              "invalid_votes": 29
+            },
+            "votes": [
+              [
+                "2014-council:新北市:regional:第6选举区:1",
+                171
+              ],
+              [
+                "2014-council:新北市:regional:第6选举区:2",
+                225
+              ],
+              [
+                "2014-council:新北市:regional:第6选举区:3",
+                242
+              ],
+              [
+                "2014-council:新北市:regional:第6选举区:4",
+                41
+              ],
+              [
+                "2014-council:新北市:regional:第6选举区:5",
+                182
+              ],
+              [
+                "2014-council:新北市:regional:第6选举区:6",
+                296
+              ],
+              [
+                "2014-council:新北市:regional:第6选举区:7",
+                37
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "新里",
+              "displayLabel": "新廍里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000040045"
+        },
+        {
+          "unit": {
+            "id": "65:000:07:070:0007",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "树林区",
+            "townOfficial": "樹林區",
+            "townCode": "65000070",
+            "name": "獇寮里",
+            "nameOfficial": "寮里",
+            "sourceCode": "650000700007",
+            "originalReportingCode": "0007",
+            "districtCode": "07",
+            "contestId": "2014-council:新北市:regional:第7选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 3976,
+              "ballots_cast": 2187,
+              "valid_votes": 2133,
+              "invalid_votes": 54
+            },
+            "votes": [
+              [
+                "2014-council:新北市:regional:第7选举区:1",
+                6
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:2",
+                16
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:3",
+                9
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:4",
+                88
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:5",
+                22
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:6",
+                20
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:7",
+                26
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:8",
+                559
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:9",
+                144
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:10",
+                13
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:11",
+                19
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:12",
+                261
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:13",
+                140
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:14",
+                29
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:15",
+                14
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:16",
+                16
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:17",
+                417
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:18",
+                40
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:19",
+                13
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:20",
+                272
+              ],
+              [
+                "2014-council:新北市:regional:第7选举区:21",
+                9
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "寮里",
+              "displayLabel": "獇寮里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000070007"
+        }
+      ]
+    },
+    "council-plains": {
+      "date": "2014-11-29",
+      "version": "atlas-10309-metro-council-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/65000-metro-reference.json",
+      "baseSha": "1941a37e8f5c58b15e5cf87740bd381fab52b17af23e7087366e518a5b6e7ead",
+      "count": 1032,
+      "oldSingles": 1023,
+      "rows": [
+        {
+          "unit": {
+            "id": "65:000:11:030:0017",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "中和区",
+            "townOfficial": "中和區",
+            "townCode": "65000030",
+            "name": "瓦磘里",
+            "nameOfficial": "瓦里",
+            "sourceCode": "650000300017",
+            "originalReportingCode": "0017",
+            "districtCode": "11",
+            "contestId": "2014-council:新北市:plains:第11选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 21,
+              "ballots_cast": 6,
+              "valid_votes": 6,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:新北市:plains:第11选举区:1",
+                2
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:2",
+                4
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:3",
+                0
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:4",
+                0
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:5",
+                0
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:6",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦里",
+              "displayLabel": "瓦磘里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000030017"
+        },
+        {
+          "unit": {
+            "id": "65:000:11:030:0054",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "中和区",
+            "townOfficial": "中和區",
+            "townCode": "65000030",
+            "name": "灰磘里",
+            "nameOfficial": "灰里",
+            "sourceCode": "650000300054",
+            "originalReportingCode": "0054",
+            "districtCode": "11",
+            "contestId": "2014-council:新北市:plains:第11选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 9,
+              "ballots_cast": 5,
+              "valid_votes": 4,
+              "invalid_votes": 1
+            },
+            "votes": [
+              [
+                "2014-council:新北市:plains:第11选举区:1",
+                0
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:2",
+                0
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:3",
+                1
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:4",
+                1
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:5",
+                2
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:6",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "灰里",
+              "displayLabel": "灰磘里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000030054"
+        },
+        {
+          "unit": {
+            "id": "65:000:11:040:0045",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "永和区",
+            "townOfficial": "永和區",
+            "townCode": "65000040",
+            "name": "新廍里",
+            "nameOfficial": "新里",
+            "sourceCode": "650000400045",
+            "originalReportingCode": "0045",
+            "districtCode": "11",
+            "contestId": "2014-council:新北市:plains:第11选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 2,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:新北市:plains:第11选举区:1",
+                0
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:2",
+                1
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:3",
+                0
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:4",
+                0
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:5",
+                0
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:6",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "新里",
+              "displayLabel": "新廍里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000040045"
+        },
+        {
+          "unit": {
+            "id": "65:000:11:070:0007",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "树林区",
+            "townOfficial": "樹林區",
+            "townCode": "65000070",
+            "name": "獇寮里",
+            "nameOfficial": "寮里",
+            "sourceCode": "650000700007",
+            "originalReportingCode": "0007",
+            "districtCode": "11",
+            "contestId": "2014-council:新北市:plains:第11选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 90,
+              "ballots_cast": 48,
+              "valid_votes": 47,
+              "invalid_votes": 1
+            },
+            "votes": [
+              [
+                "2014-council:新北市:plains:第11选举区:1",
+                9
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:2",
+                4
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:3",
+                17
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:4",
+                1
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:5",
+                9
+              ],
+              [
+                "2014-council:新北市:plains:第11选举区:6",
+                7
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "寮里",
+              "displayLabel": "獇寮里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000070007"
+        }
+      ]
+    },
+    "council-mountain": {
+      "date": "2014-11-29",
+      "version": "atlas-10309-metro-council-corroborated",
+      "baseFile": "assets/village-history/2014-07-01/65000-metro-reference.json",
+      "baseSha": "1941a37e8f5c58b15e5cf87740bd381fab52b17af23e7087366e518a5b6e7ead",
+      "count": 1032,
+      "oldSingles": 1023,
+      "rows": [
+        {
+          "unit": {
+            "id": "65:000:12:030:0017",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "中和区",
+            "townOfficial": "中和區",
+            "townCode": "65000030",
+            "name": "瓦磘里",
+            "nameOfficial": "瓦里",
+            "sourceCode": "650000300017",
+            "originalReportingCode": "0017",
+            "districtCode": "12",
+            "contestId": "2014-council:新北市:mountain:第12选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 7,
+              "ballots_cast": 6,
+              "valid_votes": 6,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:新北市:mountain:第12选举区:1",
+                0
+              ],
+              [
+                "2014-council:新北市:mountain:第12选举区:2",
+                5
+              ],
+              [
+                "2014-council:新北市:mountain:第12选举区:3",
+                1
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "瓦里",
+              "displayLabel": "瓦磘里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000030017"
+        },
+        {
+          "unit": {
+            "id": "65:000:12:030:0054",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "中和区",
+            "townOfficial": "中和區",
+            "townCode": "65000030",
+            "name": "灰磘里",
+            "nameOfficial": "灰里",
+            "sourceCode": "650000300054",
+            "originalReportingCode": "0054",
+            "districtCode": "12",
+            "contestId": "2014-council:新北市:mountain:第12选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 4,
+              "ballots_cast": 3,
+              "valid_votes": 3,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:新北市:mountain:第12选举区:1",
+                2
+              ],
+              [
+                "2014-council:新北市:mountain:第12选举区:2",
+                1
+              ],
+              [
+                "2014-council:新北市:mountain:第12选举区:3",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "灰里",
+              "displayLabel": "灰磘里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000030054"
+        },
+        {
+          "unit": {
+            "id": "65:000:12:040:0045",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "永和区",
+            "townOfficial": "永和區",
+            "townCode": "65000040",
+            "name": "新廍里",
+            "nameOfficial": "新里",
+            "sourceCode": "650000400045",
+            "originalReportingCode": "0045",
+            "districtCode": "12",
+            "contestId": "2014-council:新北市:mountain:第12选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 3,
+              "ballots_cast": 2,
+              "valid_votes": 2,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "2014-council:新北市:mountain:第12选举区:1",
+                0
+              ],
+              [
+                "2014-council:新北市:mountain:第12选举区:2",
+                2
+              ],
+              [
+                "2014-council:新北市:mountain:第12选举区:3",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "新里",
+              "displayLabel": "新廍里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000040045"
+        },
+        {
+          "unit": {
+            "id": "65:000:12:070:0007",
+            "county": "新北市",
+            "countyOfficial": "新北市",
+            "countyCode": "65000",
+            "town": "树林区",
+            "townOfficial": "樹林區",
+            "townCode": "65000070",
+            "name": "獇寮里",
+            "nameOfficial": "寮里",
+            "sourceCode": "650000700007",
+            "originalReportingCode": "0007",
+            "districtCode": "12",
+            "contestId": "2014-council:新北市:mountain:第12选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 17,
+              "ballots_cast": 7,
+              "valid_votes": 4,
+              "invalid_votes": 3
+            },
+            "votes": [
+              [
+                "2014-council:新北市:mountain:第12选举区:1",
+                0
+              ],
+              [
+                "2014-council:新北市:mountain:第12选举区:2",
+                3
+              ],
+              [
+                "2014-council:新北市:mountain:第12选举区:3",
+                1
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "nameDisplayEvidence": {
+              "kind": "same_source_private_use_display_only",
+              "sourceLabel": "寮里",
+              "displayLabel": "獇寮里",
+              "retainedFrom": "2014-mayor-regional",
+              "scope": "same original code and printed name; display only"
+            }
+          },
+          "geoId": "65000070007"
+        }
+      ]
+    }
+  },
+  "runtimeReplay": [
+    [
+      "mayor-regional",
+      0,
+      2,
+      1023,
+      1027,
+      true,
+      true,
+      1,
+      1023,
+      0,
+      0
+    ],
+    [
+      "council-regional",
+      0,
+      2,
+      1023,
+      1027,
+      true,
+      true,
+      1,
+      1023,
+      0,
+      0
+    ],
+    [
+      "council-plains",
+      0,
+      2,
+      1023,
+      1027,
+      true,
+      true,
+      1,
+      1023,
+      0,
+      0
+    ],
+    [
+      "council-mountain",
+      0,
+      2,
+      1023,
+      1027,
+      true,
+      true,
+      1,
+      1023,
+      0,
+      0
+    ]
+  ],
+  "heldUnchanged": [
+    [
+      "65000200004",
+      "same code geometry and RIS Unicode glyph, but candidate printed roster does not show full rare glyph; 103 statistical yearbook p28 actual print uses 石嘈里; do not silently normalize."
+    ],
+    [
+      "65000090027",
+      "legacy_low_overlap_identity_unresolved"
+    ],
+    [
+      "65000090028",
+      "legacy_low_overlap_identity_unresolved"
+    ],
+    [
+      "65000110012",
+      "legacy_low_overlap_identity_unresolved"
+    ],
+    [
+      "65000110050",
+      "legacy_low_overlap_identity_unresolved"
+    ]
+  ],
+  "limits": [
+    "Five held ranges stay uncolored (four disputed boundaries and one rare glyph).",
+    "2014-07-01 historical reference, not November election-day legal boundary. Official village chief list used only as administrative name evidence; no village-chief returns added.",
+    "Three raw TopoJSON '?' labels repaired by exact same official code, three RIS rosters, complete contemporaneous print; no solely name-based matching."
+  ],
+  "heldStoneSource": {
+    "url": "https://www.pinglin.ntpc.gov.tw/uploaddowndoc?file=govdata%2F202101041448042.pdf&filedisplay=c03-%E5%9D%AA%E6%9E%97%E5%8D%80103%E5%B9%B4%E5%BA%A6%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&flag=doc",
+    "bytes": 1149378,
+    "sha256": "10d5677ac87fad5fc14d17d60958027d2aeed2f06022f396c68cb6ed5252fbbc",
+    "page": 28,
+    "printed": "石嘈里",
+    "actualCropVerified": true,
+    "geometry": {
+      "rawValid": true,
+      "rawArea": 0.00491613885942836,
+      "render6Valid": true,
+      "render8Valid": true,
+      "relativeAreaDiff": 8.47979495773889e-9,
+      "rawOverlaps": [],
+      "renderOverlaps": [],
+      "rawInvalidNeighbors": [],
+      "renderInvalidNeighbors": [],
+      "renderNeighborPathMismatches": [],
+      "rawPairs": 6,
+      "renderPairs": 6
+    }
+  }
+}

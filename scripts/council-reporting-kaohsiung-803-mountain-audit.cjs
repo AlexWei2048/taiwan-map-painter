@@ -127,6 +127,7 @@ function auditPrior(read,s,parent,full=s){
  auditScopedReference(read,s,full);
  return {checks,issues:[],newGroups:520,archiveOnlyGroups:294,allParentRowsReconciled:true};
 }
-function audit(read,s,parent){return s.acceptance?.directExtensionUnits?require('./council-reporting-kaohsiung-829-direct-audit.cjs').auditDirect(read,s,parent,auditPrior):auditPrior(read,s,parent)}
+function auditOld(read,s,parent){return s.acceptance?.directExtensionUnits?require('./council-reporting-kaohsiung-829-direct-audit.cjs').auditDirect(read,s,parent,auditPrior):auditPrior(read,s,parent)}
+function audit(read,s,parent){const n=require('./council-reporting-kaohsiung-mountain-161-exact.cjs').check(read,s,parent),old=auditOld(read,n.base,parent);return {...old,checks:old.checks+n.checks,newGroups:787,archiveOnlyGroups:27,mountain161ExtensionGroups:161};}
 module.exports={audit,dataFile,oldFile,witnessFile};
 

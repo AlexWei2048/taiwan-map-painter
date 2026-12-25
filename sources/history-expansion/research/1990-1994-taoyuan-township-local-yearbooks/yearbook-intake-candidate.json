@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "baseSha": "13f39997a08347862763dcb63ab90c823c4b6eb9",
+  "scope": "1990/1994 原桃園縣定期鄉鎮市長",
+  "coreCandidates": 5,
+  "optionalCandidates": 1,
+  "scopedArchiveProposal": [
+    {
+      "date": "1990-01-20",
+      "town": "龜山鄉",
+      "taskId": "19f154f1a62889b7335e3185",
+      "expected": "town profile not yet wired; county total already present",
+      "core": {
+        "registered_voters": 53100,
+        "ballots_cast": 40258,
+        "valid_votes": 39058,
+        "invalid_votes": 1200
+      },
+      "sourceId": "guishan-p16",
+      "retainedAsEvidenceOnly": {
+        "reportedWinner": "曾忠義",
+        "candidateCount": 3,
+        "printedTurnoutPct": "75.82",
+        "issuedNotCastRaw": "_"
+      }
+    },
+    {
+      "date": "1990-01-20",
+      "town": "蘆竹鄉",
+      "taskId": "19f154f1a62889b7335e3185",
+      "expected": "town profile not yet wired; county total already present",
+      "core": {
+        "registered_voters": 32083
+      },
+      "sourceId": "luzhu-p5",
+      "heldAsPrinted": {
+        "ballots_cast": 27680,
+        "valid_votes": 26983,
+        "invalid_votes": 696,
+        "issued_not_cast": 1,
+        "turnoutPct": "86.27",
+        "reason": "printed ballot components are short by one; neither edition is independent; none of these held values may land in runtime totals"
+      }
+    }
+  ],
+  "optionalProposal": {
+    "date": "1994-01-29",
+    "town": "龜山鄉",
+    "taskId": "33a764fb950cfb20a7c52332",
+    "field": "issued_not_cast",
+    "expected": "absent in both mirrors",
+    "value": 1,
+    "sourceId": "guishan-p16",
+    "targets": [
+      {
+        "file": "sources/history-1994-township.json",
+        "pointer": "/partial_counties/35/profiles/0/issued_not_cast"
+      },
+      {
+        "file": "assets/history-local-1994.json",
+        "pointer": "/partialTownshipReturns/35/profiles/0/issued_not_cast"
+      }
+    ]
+  },
+  "noProductionWrites": true,
+  "province": false
+}
