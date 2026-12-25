@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "office": "mayor",
+  "year": 1989,
+  "date": "1989-12-02",
+  "nature": "regular",
+  "fixedHead": "791adc4e856af51e723f43b6fc23800cae0b4e6b",
+  "source": {
+    "title": "何金銘，候選人勝選因素分析模型初探：第十一屆縣市長選舉的個案研究",
+    "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/1994%20%E4%BD%95%E9%87%91%E9%8A%98%E3%80%88%E5%80%99%E9%81%B8%E4%BA%BA%E5%8B%9D%E9%81%B8%E5%9B%A0%E7%B4%A0%E5%88%86%E6%9E%90%E6%A8%A1%E5%9E%8B%E5%88%9D%E6%8E%A2%EF%BC%9A%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%B8%A3%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E7%9A%84%E5%80%8B%E6%A1%88%E7%A0%94%E7%A9%B6%E3%80%89.pdf",
+    "sha256": "26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f",
+    "priorTranscriptionHead": "25e6dde6494195642583d67293cb6000a7562a4e",
+    "priorTranscriptionPath": "sources/history-expansion/research/1989-mayor-nccu-candidate-table/table-1.tsv",
+    "replay": "基线证明已记录直接原始PDF下载1715324 bytes及固定SHA256；本轮另由原发布网站PDF截图独立复读页8/10/11/12（印118/120/121/122），对照基线实际加载器号次、姓名与得票，不依据空白现职判定。"
+  },
+  "groups": [
+    {
+      "county": "宜蘭縣",
+      "rosterCount": 3,
+      "rosterVoteSum": 218505,
+      "tenure": {
+        "holder": "陳定南",
+        "verifiedDate": "1989-12-02",
+        "coverage": "县史正式报告覆盖1982—1989，罗东镇志载1981、1985两届当选及1989-12-02新一届选举；独立任期资料及正式报告交叉。",
+        "sources": [
+          [
+            "https://www.rchss.sinica.edu.tw/files_news/15-01-2003/1514.pdf#page=31",
+            "《台灣地區分立政府與一致政府之研究》附錄表一，印175页/PDF31页：1986—1989年同职县市首长名单，独立回顾性资料；已逐行复读页面图像。"
+          ],
+          [
+            "https://yihistory.e-land.gov.tw/News_Content.aspx?n=7696&s=156377",
+            "宜蘭縣史館陳定南縣長施政報告系列，1982至1989。"
+          ],
+          [
+            "https://www.lotong.gov.tw/TW/%E7%BE%85%E6%9D%B1%E9%8E%AE%E5%BF%97/04_%E7%AC%AC%E5%9B%9B%E7%AF%87%E6%94%BF%E4%BA%8B%E7%AF%87.pdf#page=42",
+            "羅東鎮志印190页，1981、1985及1989选举；两任为陳定南，后届游錫堃。"
+          ],
+          [
+            "https://www.ly.gov.tw/Pages/List.aspx?nodeid=782",
+            "立法院人物介绍：两任县长。"
+          ]
+        ]
+      },
+      "existingTrue": [],
+      "rows": [
+        {
+          "name": "游耀長",
+          "number": 1,
+          "votes": 3629,
+          "value": false,
+          "pdfPage": 8,
+          "printedPage": 118,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "李讚成",
+          "number": 2,
+          "votes": 95839,
+          "value": false,
+          "pdfPage": 8,
+          "printedPage": 118,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "游錫堃",
+          "number": 3,
+          "votes": 119037,
+          "value": false,
+          "pdfPage": 8,
+          "printedPage": 118,
+          "printedCurrentOffice": "省議員"
+        }
+      ]
+    },
+    {
+      "county": "嘉義縣",
+      "rosterCount": 3,
+      "rosterVoteSum": 261022,
+      "tenure": {
+        "holder": "何嘉榮",
+        "verifiedDate": "1989-12-02",
+        "coverage": "同期研究表明确何嘉榮当选举时的现职为嘉義縣長，现有加载器已证这一真值；独立回顾和官方立委资料同职确认。",
+        "sources": [
+          [
+            "https://www.rchss.sinica.edu.tw/files_news/15-01-2003/1514.pdf#page=31",
+            "《台灣地區分立政府與一致政府之研究》附錄表一，印175页/PDF31页：1986—1989年同职县市首长名单，独立回顾性资料；已逐行复读页面图像。"
+          ],
+          [
+            "https://www.ly.gov.tw/Pages/List.aspx?nodeid=900",
+            "立法院人物介绍：第十届嘉義縣長。"
+          ],
+          [
+            "https://nccuwiki.lib.nccu.edu.tw/index.php/%E4%BD%95%E5%98%89%E6%A6%AE",
+            "政大选举资料：任县长后1989竞选连任落选。"
+          ]
+        ]
+      },
+      "existingTrue": [
+        {
+          "name": "何嘉榮",
+          "number": 1,
+          "votes": 95721
+        }
+      ],
+      "rows": [
+        {
+          "name": "侯海熊",
+          "number": 2,
+          "votes": 57421,
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "陳適庸",
+          "number": 3,
+          "votes": 107880,
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "printedCurrentOffice": "立法委員"
+        }
+      ]
+    },
+    {
+      "county": "臺南縣",
+      "rosterCount": 3,
+      "rosterVoteSum": 494957,
+      "tenure": {
+        "holder": "李雅樵",
+        "verifiedDate": "1989-12-02",
+        "coverage": "同期研究表明确李雅樵现职台南县长；现有加载器已证该真值；独立回顾及官方地方人物介绍相合。",
+        "sources": [
+          [
+            "https://www.rchss.sinica.edu.tw/files_news/15-01-2003/1514.pdf#page=31",
+            "《台灣地區分立政府與一致政府之研究》附錄表一，印175页/PDF31页：1986—1989年同职县市首长名单，独立回顾性资料；已逐行复读页面图像。"
+          ],
+          [
+            "https://web.tainan.gov.tw/xiaying/cp.aspx?n=8092",
+            "台南市下营区公所人物资料：李雅樵历任台南县长。"
+          ]
+        ]
+      },
+      "existingTrue": [
+        {
+          "name": "李雅樵",
+          "number": 3,
+          "votes": 243766
+        }
+      ],
+      "rows": [
+        {
+          "name": "蔡四結",
+          "number": 1,
+          "votes": 16954,
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "printedCurrentOffice": null
+        }
+      ]
+    },
+    {
+      "county": "屏東縣",
+      "rosterCount": 2,
+      "rosterVoteSum": 420961,
+      "tenure": {
+        "holder": "施孟雄",
+        "verifiedDate": "1989-12-02",
+        "coverage": "县文化档案历任县长表为第10届施孟雄，第11届蘇貞昌；政府林业史访谈载1985年后任县长，延续至1989投票日之后。独立回顾同职确认；不同资料卸任月份不一致，不裁定具体卸任日。",
+        "sources": [
+          [
+            "https://www.rchss.sinica.edu.tw/files_news/15-01-2003/1514.pdf#page=31",
+            "《台灣地區分立政府與一致政府之研究》附錄表一，印175页/PDF31页：1986—1989年同职县市首长名单，独立回顾性资料；已逐行复读页面图像。"
+          ],
+          [
+            "https://digitalarchive.cultural.pthg.gov.tw/muse_download/4d981d21ff18abb0bb417b09b89f946e?download=1#page=79",
+            "屏东县文化档案表3-3历届县长，十届施孟雄、十一届蘇貞昌。"
+          ],
+          [
+            "https://pingtung.forest.gov.tw/file/85701#page=102",
+            "林业政府口述历史注52，1985年后任屏东县长至1990年前后；不以口述资料裁定卸任日。"
+          ]
+        ]
+      },
+      "existingTrue": [],
+      "rows": [
+        {
+          "name": "蘇貞昌",
+          "number": 1,
+          "votes": 228481,
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "printedCurrentOffice": "省議員"
+        },
+        {
+          "name": "曾永權",
+          "number": 2,
+          "votes": 192480,
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "printedCurrentOffice": "國大代表"
+        }
+      ]
+    },
+    {
+      "county": "臺東縣",
+      "rosterCount": 5,
+      "rosterVoteSum": 89863,
+      "tenure": {
+        "holder": "鄭烈",
+        "verifiedDate": "1989-12-02",
+        "coverage": "同期研究表明确鄭烈选举时为台东县长，现有加载器已证真值；政府教育广播人物史载1985年上任及1989年连任。",
+        "sources": [
+          [
+            "https://www.rchss.sinica.edu.tw/files_news/15-01-2003/1514.pdf#page=31",
+            "《台灣地區分立政府與一致政府之研究》附錄表一，印175页/PDF31页：1986—1989年同职县市首长名单，独立回顾性资料；已逐行复读页面图像。"
+          ],
+          [
+            "https://www.ner.gov.tw/Program/Episode/26062221212805416/",
+            "国立教育广播电台人物史：1985年当选上任、1989年连任。"
+          ],
+          [
+            "https://www.ner.gov.tw/Program/Episode/26061522001249545/",
+            "国立教育广播电台前任人物史：前任至1985-12-20卸任。"
+          ]
+        ]
+      },
+      "existingTrue": [
+        {
+          "name": "鄭烈",
+          "number": 3,
+          "votes": 55193
+        }
+      ],
+      "rows": [
+        {
+          "name": "宋彥雄",
+          "number": 1,
+          "votes": 22426,
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "printedCurrentOffice": "國大代表"
+        },
+        {
+          "name": "屠耀生",
+          "number": 2,
+          "votes": 2956,
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "楊傳廣",
+          "number": 4,
+          "votes": 8130,
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "許添枝",
+          "number": 5,
+          "votes": 1158,
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "printedCurrentOffice": null
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "rosterCount": 3,
+      "rosterVoteSum": 156944,
+      "tenure": {
+        "holder": "張春熙",
+        "verifiedDate": "1989-12-02",
+        "coverage": "官方市志载张春熙直接交接第11届市长林水木；国立台北教育大学校友资料载1981当选、1985连任、8年任期；1988市议会记录确认时任。",
+        "sources": [
+          [
+            "https://www.rchss.sinica.edu.tw/files_news/15-01-2003/1514.pdf#page=31",
+            "《台灣地區分立政府與一致政府之研究》附錄表一，印175页/PDF31页：1986—1989年同职县市首长名单，独立回顾性资料；已逐行复读页面图像。"
+          ],
+          [
+            "https://tm.ncl.edu.tw/article?u=017_085_0000835802",
+            "国家图书馆收录基隆市官方市志：卸任市长張春熙与第十一届市长林水木交接。"
+          ],
+          [
+            "https://alumnusntue.ntue.edu.tw/p/405-1020-10987%2Cc1881.php?Lang=zh-tw",
+            "国立台北教育大学校友资料：1981、1985两次选举及8年任期。"
+          ],
+          [
+            "https://tcmb.culture.tw/zh-tw/detail?id=2187756&indexCode=Culture_Object",
+            "1988年市议会记录：張春熙为市长。"
+          ]
+        ]
+      },
+      "existingTrue": [],
+      "rows": [
+        {
+          "name": "王拓",
+          "number": 1,
+          "votes": 66152,
+          "value": false,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "金國凱",
+          "number": 2,
+          "votes": 2454,
+          "value": false,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "林水木",
+          "number": 3,
+          "votes": 88338,
+          "value": false,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "printedCurrentOffice": "省議員"
+        }
+      ]
+    },
+    {
+      "county": "新竹市",
+      "rosterCount": 4,
+      "rosterVoteSum": 135070,
+      "tenure": {
+        "holder": "任富勇",
+        "verifiedDate": "1989-12-02",
+        "coverage": "续修新竹市志载1989年10月市长任富勇卸任选委会主委（并非市长）；中选会同届选举时序及新任就职记录、独立回顾相互印证。",
+        "sources": [
+          [
+            "https://www.rchss.sinica.edu.tw/files_news/15-01-2003/1514.pdf#page=31",
+            "《台灣地區分立政府與一致政府之研究》附錄表一，印175页/PDF31页：1986—1989年同职县市首长名单，独立回顾性资料；已逐行复读页面图像。"
+          ],
+          [
+            "https://tcmb.culture.tw/zh-tw/detail?id=167261&indexCode=Culture_Object",
+            "续修新竹市志印816—837页：1989年10月市长任富勇卸任选举委员会主任委员，而非市长。"
+          ],
+          [
+            "https://web.cec.gov.tw/old_upload/18/1018/attach/93/20100709090854.pdf#page=1",
+            "中选会选举一览表：1985-11-16 任富勇、1989-12-02 童勝男。"
+          ],
+          [
+            "https://tm.ncl.edu.tw/article?u=017_012_0000289559",
+            "国家图书馆新竹市政府文献、新任市长就职记录。"
+          ]
+        ]
+      },
+      "existingTrue": [],
+      "rows": [
+        {
+          "name": "施性融",
+          "number": 1,
+          "votes": 42897,
+          "value": false,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "施姬美",
+          "number": 2,
+          "votes": 12744,
+          "value": false,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "printedCurrentOffice": "省議員"
+        },
+        {
+          "name": "林聖崇",
+          "number": 3,
+          "votes": 2973,
+          "value": false,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "童勝男",
+          "number": 4,
+          "votes": 76456,
+          "value": false,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "printedCurrentOffice": null
+        }
+      ]
+    },
+    {
+      "county": "嘉義市",
+      "rosterCount": 7,
+      "rosterVoteSum": 112328,
+      "tenure": {
+        "holder": "張博雅",
+        "verifiedDate": "1989-12-02",
+        "coverage": "监察院官方经历列第一、第二、第五届嘉义市长；国立台湾历史博物馆记1983补选、第二届市长及1989转战立委；1989年8月政府档案明确在任；独立回顾同职确认。",
+        "sources": [
+          [
+            "https://www.rchss.sinica.edu.tw/files_news/15-01-2003/1514.pdf#page=31",
+            "《台灣地區分立政府與一致政府之研究》附錄表一，印175页/PDF31页：1986—1989年同职县市首长名单，独立回顾性资料；已逐行复读页面图像。"
+          ],
+          [
+            "https://www.cy.gov.tw/IntraGen_detailS1.aspx?file_id=275&n=493",
+            "监察院人物资料：嘉义市第一、第二、第五届市长。"
+          ],
+          [
+            "https://women.nmth.gov.tw/?p=20135",
+            "国立台湾历史博物馆：1983补选后续任第二届市长，1989转战立委。"
+          ],
+          [
+            "https://tcmb.culture.tw/zh-tw/detail?id=302021&indexCode=Culture_Object",
+            "1989年8月市政档案明确张博雅为市长。"
+          ]
+        ]
+      },
+      "existingTrue": [],
+      "rows": [
+        {
+          "name": "張榮藏",
+          "number": 1,
+          "votes": 11016,
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "李宣鋒",
+          "number": 2,
+          "votes": 634,
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "張文英",
+          "number": 3,
+          "votes": 57627,
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "printedCurrentOffice": "國大代表"
+        },
+        {
+          "name": "呂秀惠",
+          "number": 4,
+          "votes": 41571,
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "printedCurrentOffice": "省議員"
+        },
+        {
+          "name": "龍宜群",
+          "number": 5,
+          "votes": 156,
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "周哲宇",
+          "number": 6,
+          "votes": 369,
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "printedCurrentOffice": null
+        },
+        {
+          "name": "黃福卿",
+          "number": 7,
+          "votes": 955,
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "printedCurrentOffice": null
+        }
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "county": "桃園縣",
+      "name": "曾宗振",
+      "votes": 8333,
+      "reason": "printed-name variant excluded; no exact candidate match",
+      "number": 2
+    },
+    {
+      "county": "南投縣",
+      "name": "陳啟吉",
+      "votes": 131444,
+      "reason": "printed-name variant excluded; no exact candidate match",
+      "number": 1
+    },
+    {
+      "county": "雲林縣",
+      "name": "呂耀旒",
+      "votes": 11442,
+      "reason": "printed-name variant excluded; no exact candidate match",
+      "number": 1
+    },
+    {
+      "county": "臺南縣",
+      "name": "李宗藩",
+      "votes": 234237,
+      "number": null,
+      "reason": "原表印122以前的台南县表 p120列2号，加载器无号次且姓名异文既有裁定未完成；本轮不填号次、不以单一二手表覆盖身份。"
+    }
+  ],
+  "method": "仅在实际任期与当届名录交叉证实同一法定职位在任者另有其人时记false；不依据上届胜选、空白现职或当届落选推定。现有何嘉榮、李雅樵、鄭烈三条真实值保持。",
+  "counts": {
+    "before": 39,
+    "added": 26,
+    "after": 65,
+    "total": 69,
+    "held": 4
+  }
+}

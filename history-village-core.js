@@ -3008,7 +3008,32 @@ function combinedDisplayUnits(s,features){
  }
  return units.filter(u=>!omitted.has(u));
 }
+// 2022 Matsu county council: original reporting scopes from the county CEC's
+// 2022-11-29 published station return, using the same 2022-11-18 reference
+// geometry already selected for that shard and independently used by mayor/township.
+// Never split group totals, and never substitute election-day legal boundaries.
+const matsu2022CouncilPins=Object.freeze({"09:007:01:010:0001":["09007010","南竿鄉","介壽村","village","0001","2022-council:78326b5bde58293a9c02","090070100001",[["cand-976f90c1926188cfa6d6",144],["cand-7024b5d119abba7233d8",124],["cand-bc358904498dd60dfdf5",33],["cand-eeb015ddd1d0cf449196",258],["cand-71580fbc5e44653a2d7e",410],["cand-531333035b33baee8fb6",98],["cand-b2e2260cec9921586b91",187],["cand-711bd3369f646fc031c8",118]],[1913,1389,1372,17],["09007010001"]],"09:007:01:010:0A01":["09007010","南竿鄉","復興村、福沃村","combined","0A01","2022-council:78326b5bde58293a9c02",null,[["cand-976f90c1926188cfa6d6",265],["cand-7024b5d119abba7233d8",242],["cand-bc358904498dd60dfdf5",32],["cand-eeb015ddd1d0cf449196",114],["cand-71580fbc5e44653a2d7e",162],["cand-531333035b33baee8fb6",78],["cand-b2e2260cec9921586b91",232],["cand-711bd3369f646fc031c8",46]],[1698,1191,1171,20],["09007010002","09007010003"]],"09:007:01:010:0A02":["09007010","南竿鄉","清水村、珠螺村","combined","0A02","2022-council:78326b5bde58293a9c02",null,[["cand-976f90c1926188cfa6d6",72],["cand-7024b5d119abba7233d8",131],["cand-bc358904498dd60dfdf5",35],["cand-eeb015ddd1d0cf449196",87],["cand-71580fbc5e44653a2d7e",196],["cand-531333035b33baee8fb6",142],["cand-b2e2260cec9921586b91",203],["cand-711bd3369f646fc031c8",36]],[1265,918,902,16],["09007010004","09007010008"]],"09:007:01:010:0A03":["09007010","南竿鄉","仁愛村、津沙村、馬祖村、四維村","combined","0A03","2022-council:78326b5bde58293a9c02",null,[["cand-976f90c1926188cfa6d6",112],["cand-7024b5d119abba7233d8",147],["cand-bc358904498dd60dfdf5",51],["cand-eeb015ddd1d0cf449196",145],["cand-71580fbc5e44653a2d7e",157],["cand-531333035b33baee8fb6",217],["cand-b2e2260cec9921586b91",194],["cand-711bd3369f646fc031c8",38]],[1589,1078,1061,17],["09007010005","09007010006","09007010007","09007010009"]],"09:007:02:020:0A01":["09007020","北竿鄉","塘岐村、后沃村","combined","0A01","2022-council:827191b5e59f9083c5a3",null,[["cand-7211b5c9b869f6f91501",420],["cand-c2acb7b995d24c00a097",243],["cand-6434358cde904aa7f7ec",371]],[1367,1054,1034,20],["09007020001","09007020002"]],"09:007:02:020:0A02":["09007020","北竿鄉","橋仔村、芹壁村、坂里村、白沙村","combined","0A02","2022-council:827191b5e59f9083c5a3",null,[["cand-7211b5c9b869f6f91501",401],["cand-c2acb7b995d24c00a097",276],["cand-6434358cde904aa7f7ec",338]],[1375,1033,1015,18],["09007020003","09007020004","09007020005","09007020006"]],"09:007:03:030:0A01":["09007030","莒光鄉","青帆村、田沃村、西坵村","combined","0A01","2022-council:fc595465e0cfb0457ba2",null,[["cand-f861bffa011fb05d0133",172],["cand-461fbdeb1fe6af6a45eb",270]],[635,449,442,7],["09007030001","09007030002","09007030003"]],"09:007:03:030:0A02":["09007030","莒光鄉","福正村、大坪村","combined","0A02","2022-council:fc595465e0cfb0457ba2",null,[["cand-f861bffa011fb05d0133",129],["cand-461fbdeb1fe6af6a45eb",370]],[685,519,499,20],["09007030004","09007030005"]],"09:007:04:040:0A01":["09007040","東引鄉","中柳村、樂華村","combined","0A01","2022-council:0eb585dbb2f58c309010",null,[["cand-40d30152d8563d4ff21a",446],["cand-4509be8ef933b0bc6b85",517]],[1277,982,963,19],["09007040001","09007040002"]]});
+function matsu2022CouncilCombined(s,features){
+ const out=new Map(),p=matsu2022CouncilPins,a=s?.historicalReferenceScope;
+ if(s?.year!==2022||s.nature!=='regular'||s.electionDate!=='2022-11-26'||s.office!=='council'||s.ballot!=='regional'||s.countyCode!=='09007'||s.county!=='连江县'||s.mapRenderable!==false||
+  a?.version!=='atlas-111-local-2022'||a.date!=='2022-11-18'||JSON.stringify(a.unitCodes)!=='{"09:007:01:010:0001":"09007010001"}'||s.units?.length!==9||new Set(s.units.map(u=>u.id)).size!==9||!Array.isArray(features)||features.length!==22)return out;
+ const byId=new Map(features.map(f=>[f.id,f])),used=new Set(),items=[];
+ if(byId.size!==22)return out;
+ for(const u of s.units){
+  const r=p[u.id];if(!r||u.county!==s.county||u.countyCode!==s.countyCode||u.townCode!==r[0]||u.townOfficial!==r[1]||u.nameOfficial!==r[2]||u.unitType!==r[3]||u.originalReportingCode!==r[4]||u.contestId!==r[5]||u.sourceCode!==r[6]||u.verification!=='source_and_parent_reconciled'||u.sourceGrain!=='official_aggregate_village_record'||JSON.stringify(u.votes)!==JSON.stringify(r[7])||
+   JSON.stringify([u.statistics?.registered_voters,u.statistics?.ballots_cast,u.statistics?.valid_votes,u.statistics?.invalid_votes])!==JSON.stringify(r[8]))return out;
+  const ids=r[9],names=u.nameOfficial.split('、'),members=ids.map(id=>byId.get(id));
+  if(ids.length!==names.length||members.some((f,i)=>!f||used.has(ids[i])||f.county!==s.county||f.townId!==u.townCode||f.town!==u.town||f.nameOfficial!==names[i]||typeof f.d!=='string'||!f.d.startsWith('M')||!f.d.endsWith('Z')||f.box?.length!==4||!f.box.every(Number.isFinite)||f.center?.length!==2||!f.center.every(Number.isFinite)||f.labelAnchor?.length!==2||!f.labelAnchor.every(Number.isFinite)))return out;
+  for(const id of ids)used.add(id);
+  if(u.unitType==='combined'){
+   const box=[0,1,2,3].map(i=>(i<2?Math.min:Math.max)(...members.map(f=>f.box[i])));
+   items.push([u.id,{id:u.id,county:u.county,town:u.town,name:u.name,box,center:members[0].center,labelAnchor:members[0].labelAnchor,memberIds:ids,d:members.map(f=>f.d).join(' ')}]);
+  }
+ }
+ return used.size===22&&items.length===8?new Map(items):out;
+}
 function shardCombinedReferencesBase(s,features){
+ if(s?.year===2022&&s.office==='council'&&s.ballot==='regional'&&s.countyCode==='09007')return matsu2022CouncilCombined(s,features);
  if(chiayi2016Districts(s))return chiayi2016Groups(s,features);
  if(s?.coverageScope==='taipei2001_indigenous_official_scope')return taipei2001IndMatches(s,features,true);
  if(s?.coverageScope==='cec2016_direct_indigenous_village_returns'&&indigenous2016Offshore[s.ballot+'-'+s.countyCode])return directIndigenousOffshoreCombined(s,features);

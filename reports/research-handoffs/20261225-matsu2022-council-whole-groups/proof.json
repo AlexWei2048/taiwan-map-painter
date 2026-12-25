@@ -1,0 +1,320 @@
+{
+  "base": "791adc4e856af51e723f43b6fc23800cae0b4e6b",
+  "scope": "2022-council-regional:09007",
+  "electionDate": "2022-11-26",
+  "originalOfficialTable": {
+    "url": "https://www.matsu-news.gov.tw/news/article/205485",
+    "publisher": "連江縣選舉委員會",
+    "publicationDate": "2022-11-29",
+    "stationVotesByBallotNumber": [
+      [
+        78,
+        69,
+        20,
+        97,
+        221,
+        53,
+        112,
+        65
+      ],
+      [
+        66,
+        55,
+        13,
+        161,
+        189,
+        45,
+        75,
+        53
+      ],
+      [
+        265,
+        242,
+        32,
+        114,
+        162,
+        78,
+        232,
+        46
+      ],
+      [
+        72,
+        131,
+        35,
+        87,
+        196,
+        142,
+        203,
+        36
+      ],
+      [
+        112,
+        147,
+        51,
+        145,
+        157,
+        217,
+        194,
+        38
+      ],
+      [
+        420,
+        243,
+        371
+      ],
+      [
+        401,
+        276,
+        338
+      ],
+      [
+        172,
+        270
+      ],
+      [
+        129,
+        370
+      ],
+      [
+        446,
+        517
+      ]
+    ],
+    "stationGroups": [
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        9
+      ],
+      [
+        10
+      ]
+    ],
+    "sameElectionPreliminaryReport": "https://www.beigan.gov.tw/Chhtml/Detail/2219?mcid=80460",
+    "note": "2022-11-27 early news report differs in five Nangan winner totals; later 2022-11-29 election commission station table exactly matches all 44 currently published cells."
+  },
+  "originalSource": [
+    {
+      "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+      "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+      "access": "record",
+      "delivery": "official_structured_village_as_published",
+      "members": [
+        {
+          "path": "votedata/votedata/voteData/2022-111年地方公職人員選舉/T1/city/elbase.csv",
+          "sha256": "59c702f5384e839a5665c15eaf029efd660ade19924d09f9d4d57b7d917c1eef"
+        },
+        {
+          "path": "votedata/votedata/voteData/2022-111年地方公職人員選舉/T1/city/elcand.csv",
+          "sha256": "424fe34e9450796a3a2235ea75f0ff245104a6fa2f586a6bdd269c0e14ba6104"
+        },
+        {
+          "path": "votedata/votedata/voteData/2022-111年地方公職人員選舉/T1/city/elprof.csv",
+          "sha256": "47b8eb6371c9c31ecc5a5160482a2a68d57336264e75d9da0b708a96cad04fb4"
+        },
+        {
+          "path": "votedata/votedata/voteData/2022-111年地方公職人員選舉/T1/city/elctks.csv",
+          "sha256": "50029fa565af70f40cacd0f7b26ef6e08520c97f50749670d83a84f7f6d4c9a1"
+        }
+      ]
+    }
+  ],
+  "priorSourceReplay": "reports/research-handoffs/20261222-2022-council-aliases-next/source-scope-replayed.json",
+  "geometry": {
+    "file": "assets/village-history/2022-11-18/09007.json",
+    "sha256": "55c2c830ede9751a998d5d3d6d48e3bd83f4ea2000e720b6e85cb9fd09f61519",
+    "source": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/111/villages/09007.json",
+    "sourceSha256": "c27610b788528d73925ba6f1e1b0674bbd6ed65eaf09e3f5b7ff40cd3d5852ce",
+    "version": "atlas-111-local-2022",
+    "sourceFeatureIds": [
+      "09007030001",
+      "09007030002",
+      "09007030003",
+      "09007030004",
+      "09007030005",
+      "09007010001",
+      "09007010002",
+      "09007010003",
+      "09007010004",
+      "09007010005",
+      "09007010006",
+      "09007010007",
+      "09007010008",
+      "09007010009",
+      "09007020001",
+      "09007020002",
+      "09007020003",
+      "09007020004",
+      "09007020005",
+      "09007020006",
+      "09007040001",
+      "09007040002"
+    ],
+    "exactElectionDayBoundary": false
+  },
+  "scopeRows": {
+    "09:007:01:010:0001": {
+      "town": "09007010",
+      "nameOfficial": "介壽村",
+      "members": [
+        "09007010001"
+      ],
+      "statistics": [
+        1913,
+        1389,
+        1372,
+        17
+      ]
+    },
+    "09:007:01:010:0A01": {
+      "town": "09007010",
+      "nameOfficial": "復興村、福沃村",
+      "members": [
+        "09007010002",
+        "09007010003"
+      ],
+      "statistics": [
+        1698,
+        1191,
+        1171,
+        20
+      ]
+    },
+    "09:007:01:010:0A02": {
+      "town": "09007010",
+      "nameOfficial": "清水村、珠螺村",
+      "members": [
+        "09007010004",
+        "09007010008"
+      ],
+      "statistics": [
+        1265,
+        918,
+        902,
+        16
+      ]
+    },
+    "09:007:01:010:0A03": {
+      "town": "09007010",
+      "nameOfficial": "仁愛村、津沙村、馬祖村、四維村",
+      "members": [
+        "09007010005",
+        "09007010006",
+        "09007010007",
+        "09007010009"
+      ],
+      "statistics": [
+        1589,
+        1078,
+        1061,
+        17
+      ]
+    },
+    "09:007:02:020:0A01": {
+      "town": "09007020",
+      "nameOfficial": "塘岐村、后沃村",
+      "members": [
+        "09007020001",
+        "09007020002"
+      ],
+      "statistics": [
+        1367,
+        1054,
+        1034,
+        20
+      ]
+    },
+    "09:007:02:020:0A02": {
+      "town": "09007020",
+      "nameOfficial": "橋仔村、芹壁村、坂里村、白沙村",
+      "members": [
+        "09007020003",
+        "09007020004",
+        "09007020005",
+        "09007020006"
+      ],
+      "statistics": [
+        1375,
+        1033,
+        1015,
+        18
+      ]
+    },
+    "09:007:03:030:0A01": {
+      "town": "09007030",
+      "nameOfficial": "青帆村、田沃村、西坵村",
+      "members": [
+        "09007030001",
+        "09007030002",
+        "09007030003"
+      ],
+      "statistics": [
+        635,
+        449,
+        442,
+        7
+      ]
+    },
+    "09:007:03:030:0A02": {
+      "town": "09007030",
+      "nameOfficial": "福正村、大坪村",
+      "members": [
+        "09007030004",
+        "09007030005"
+      ],
+      "statistics": [
+        685,
+        519,
+        499,
+        20
+      ]
+    },
+    "09:007:04:040:0A01": {
+      "town": "09007040",
+      "nameOfficial": "中柳村、樂華村",
+      "members": [
+        "09007040001",
+        "09007040002"
+      ],
+      "statistics": [
+        1277,
+        982,
+        963,
+        19
+      ]
+    }
+  },
+  "checks": {
+    "originalVoteCells": 44,
+    "statisticsCellsPreserved": 36,
+    "independentlyRecomputedTownCandidateTotals": 15,
+    "priorOfficialParentChecks": 46,
+    "singleBefore": 1,
+    "singleAfter": 1,
+    "combinedBefore": 0,
+    "combinedAfter": 8,
+    "combinedMembers": 21,
+    "newVoteFields": 0,
+    "newGeometries": 0
+  }
+}

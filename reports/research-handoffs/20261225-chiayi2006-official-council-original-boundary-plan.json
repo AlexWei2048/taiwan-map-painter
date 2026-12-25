@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "scope": "2006-03-11 嘉义市民代补选旧里地图研究；建国里 10020010012、大业里 10020020033，尚未着色，不计增量。",
+  "date": "2026-12-25",
+  "source": {
+    "issuer": "嘉义市政府，嘉义市议会第六届93年第五次定期会",
+    "record": "021z-06-05-050601-0088",
+    "url": "https://cycc.digital.th.gov.tw/query.php?act=display&view=14773bbff996e92da16124833efc5878",
+    "pages": "原件印232–254；阅览器对应254–276",
+    "dates": "2004-05-13 ~ 2004-06-11",
+    "viewedOriginal": true,
+    "observations": [
+      {
+        "printedPage": 233,
+        "viewerPage": 255,
+        "content": "审查修正通过，修正实施年份及西区新里数；原有110里，计划裁减，附件明确包含东、西区行政区域调整略图及里邻调整计划一览表。不是2006选举日图资，也不是2010最终调整数量。"
+      },
+      {
+        "printedPage": 239,
+        "viewerPage": 261,
+        "content": "附图一：嘉义市东西区行政区域调整略图；为市政府原案，画出密集旧里及区界调整范围。已在原档阅览器放大检查；纸面图线与小字号局部模糊，不足以直接得到准确坐标。"
+      },
+      {
+        "printedPage": 241,
+        "viewerPage": 263,
+        "content": "东区表第7组，旧建国里139户列入中央里合并范围；这是2004规划当时的户数证据，非2006选举统计，也非法律界坐标。"
+      },
+      {
+        "printedPage": 247,
+        "viewerPage": 269,
+        "content": "附图二：嘉义市东区行政区域调整略图，属于调整规划图，不可视为投票日法律边界。"
+      },
+      {
+        "printedPage": 248,
+        "viewerPage": 270,
+        "content": "西区表第4组，旧大业里361户与中庸里及东区府路部分合并为文化里；这是2004规划时原里户数，并非选举统计。"
+      }
+    ]
+  },
+  "laterOfficial": {
+    "url": "https://icmp-ws.chiayi.gov.tw/Download.ashx?icon=.pdf&n=56ys5YWr5bGG56ys5LiA5qyh5aSn5pyD5biC6ZW35pa95pS%2F57i95aCx5ZGKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzk5L3JlbGZpbGUvOTM2OC8xNTA0MzYvM2VhYTc2ZDItOTVlNi00NmMxLTg3NzUtZGFiYWFkN2U2NzQzLnBkZg%3D%3D#page=54",
+    "fact": "2010正式实施前108里 (东53、西55) 调整为84里 (东39、西45)，2004案获批准、2009-06-01公告、2010-02-01实施。不能以2004草案新区界回填2006。"
+  },
+  "unsimplifiedCheck": {
+    "url": "https://raw.githubusercontent.com/g0v/twgeojson/85212c5cff73b706730e624024120b134c15f861/json/twVillage1982.geo.json",
+    "http": 200,
+    "bytes": 35659872,
+    "sha256": "31442d4731e631548e575df87562a460127b0b7f626acf492fa229d1a465f349",
+    "gitBlob": "b29a83a36b1ab1437a373b29a1a3778dcceee1a8",
+    "totalFeatures": 7632,
+    "chiayiFeatures": 108,
+    "absent": [
+      "建國里",
+      "大業里"
+    ],
+    "obsoletePresent": [
+      "希康里",
+      "志航里"
+    ],
+    "decision": "未简化GeoJSON仍缺两个目标名及代码；不能归咎于TopoJSON简化、不能把另一历史村里重命名。"
+  },
+  "archivedWebsite": {
+    "knownOriginal": "http://www.chiayi.gov.tw/zong/index.htm",
+    "availabilityApi": "https://archive.org/wayback/available?url=www.chiayi.gov.tw/zong/index.htm&timestamp=20100131",
+    "snapshot": "https://web.archive.org/web/20110518122145/http://www.chiayi.gov.tw/zong/index.htm",
+    "availabilityHttp": 200,
+    "actualFetch": "503 (raw and normal archive viewer; content not recovered)",
+    "decision": "仅证明快照索引存在，不声称已取得地图。"
+  },
+  "priorArchivedMap": {
+    "url": "https://catalog.digitalarchives.tw/item/00/6e/d7/b6.html",
+    "year": 1982,
+    "description": "原件1:10000蓝晒图，明确含里界、里名；尚未完成2004图与1982历史地图的精确配准。"
+  },
+  "result": {
+    "newGeometry": 0,
+    "newReferences": 0,
+    "newVoteCells": 0,
+    "status": "hold",
+    "next": "以2004原案图为独立边界证据，寻找同版原矢量或更清楚的原图及街道控制点，核查2004–2006旧里界是否不变；必要时从可辨认证据数字化并明确历史参考，禁止随意切割/套用2010新区界。"
+  }
+}
