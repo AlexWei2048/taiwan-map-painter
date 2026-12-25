@@ -871,14 +871,14 @@ test('Kaohsiung plains reference maps draw 635 checked single villages without p
  assert.match(await p.locator('#villageResultsSection').textContent(),/廍后里|廍後里/);
 });
 
-test('Tainan mountain draws 422 reviewed village references and leaves Madou station 0423 archive-only',{timeout:90000},async t=>{
+test('Tainan mountain draws 427 reviewed village references and leaves Madou station 0423 archive-only',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'台南市','mountain'));
  const note=p.locator('#villageTainanMountain798Scope');await note.waitFor({state:'attached'});
  const scope=await note.textContent();
- assert.match(scope,/465.*123.*0423.*不将 3 张有效票分给中兴里或兴农里/);
- assert.match(scope,/422.*参考着色.*非投票日法定边界.*43 组合报整组着色、不拆票/);
+ assert.match(scope,/473.*115.*12 张原印有效票.*0423.*不将 3 张有效票分给中兴里或兴农里/);
+ assert.match(scope,/427.*参考着色.*非投票日法定边界.*46 组合报整组着色、不拆票/);
  const info=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,d.features.size,d.units.some(u=>u.stationIds.includes('0423'))]});
- assert.deepEqual(info,['mountain',465,465,false]);await p.locator('#villageResultsSection tbody tr').first().waitFor();
+ assert.deepEqual(info,['mountain',473,473,false]);await p.locator('#villageResultsSection tbody tr').first().waitFor();
  const one=await p.evaluate(()=>{const d=HistoryVillages.getData();return d.units.find(x=>x.unitType==='village'&&d.features.has(x.id));});
  await p.selectOption('#villageTownFilter',one.townCode);const shape=p.locator('#villageMap path[data-unit="'+one.id+'"]');await shape.waitFor();
  await shape.focus();await p.keyboard.press('Enter');assert.match(await p.locator('#villageWorkspace').innerText(),/2026-11-26.*非投票日法定边界/);

@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 88,
+  "researchHead": "0d4fb7b244cfdb4d47dc26648b27af8c1e4443f0",
+  "baselineMain": "db1149f1a67c640d9b4ec509e6a4f5cf3ca3ed78",
+  "futureUnpublishedCandidate": "14dda4d2f100db21e5b541c9ae966572a5b256b7",
+  "closureApproved": false,
+  "freezeApproved": false,
+  "stage": "actual original scope archived, wait for post-1372 actual public coverage replay before closure receipt",
+  "originalScope": "Full two CEC bulletin and NCCU roster evidence for 29 persons; new affirmative incumbency proposals only 3; not formal whole-city resolution. #1026 adopted three fields, earlier #284 adopted 劉憲同. Prior release retains closureApproved:false; this proof does not replace it.",
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/1996-assembly-kaohsiung-city-incumbency.md",
+      "blob": "4c3559492134867556d6a15abf129cd2a3840028",
+      "alreadyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/EFFECTIVE-INCUMBENCY-REVIEW.md",
+      "blob": "1b7ad30365bc5066807855dfafb44a7f8587d6b9",
+      "alreadyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/candidate-evidence.csv",
+      "blob": "f6a6a88902f1a5a42e9104486f51157e0f772718",
+      "alreadyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/candidate-evidence.json",
+      "blob": "7b5d6e4507f4447c5776fad8f18ee2a61d3f98de",
+      "alreadyPresent": true
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/effective-incumbency-candidate.json",
+      "blob": "72a3a1fc01107daffaed20a77b324321e374d7ab",
+      "alreadyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/extract.py",
+      "blob": "9e2dac27d2c45ea2c9f1354d83e47d931d891a26",
+      "alreadyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/replay-incumbency-receipt.cjs",
+      "blob": "cff0be4cd089c888d0c82879d19517b971506e32",
+      "alreadyPresent": false
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "key": "CEC north",
+      "http": 200,
+      "bytes": 8661076,
+      "sha256": "678276e49bacebe6984d9f0380ad78f87786b038a299e3bd1827d89b81b21f39"
+    },
+    {
+      "key": "CEC south",
+      "http": 200,
+      "bytes": 8091336,
+      "sha256": "06a9aeb733412f5265f82cf0499413cfbd7e97d86e65ef86e7b2eda16769f27e"
+    },
+    {
+      "key": "NCCU candidate",
+      "http": 503,
+      "priorFixedSHA256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1",
+      "note": "Previous independent same-fingerprint fetch documented on PR; no new fetch claimed."
+    }
+  ],
+  "runtime": {
+    "actualOnlineInputs": 10,
+    "actualRuntimeNodeExit": 0,
+    "candidates": 29,
+    "known": 4,
+    "newOriginalScope": [
+      [
+        "02|000|01:11",
+        "顏明聖",
+        25147,
+        true,
+        true
+      ],
+      [
+        "02|000|01:14",
+        "周信男",
+        22149,
+        false,
+        true
+      ],
+      [
+        "02|000|02:2",
+        "劉貞祥",
+        49208,
+        true,
+        true
+      ]
+    ],
+    "alreadyAdopted": [
+      "02|000|01:4",
+      "劉憲同",
+      49700,
+      true,
+      true
+    ],
+    "held": [
+      [
+        "02|000|01:2",
+        "謝仲瑜",
+        28529,
+        true,
+        null
+      ],
+      [
+        "02|000|02:1",
+        "于樹潔",
+        38522,
+        true,
+        null
+      ],
+      [
+        "02|000|02:3",
+        "黃哲三",
+        48716,
+        true,
+        null
+      ],
+      [
+        "02|000|02:7",
+        "蔡信德",
+        26342,
+        true,
+        null
+      ],
+      [
+        "02|000|02:8",
+        "吳靜瑜",
+        33114,
+        true,
+        null
+      ],
+      [
+        "02|000|02:13",
+        "陳村雄",
+        34900,
+        true,
+        null
+      ],
+      [
+        "02|000|02:14",
+        "劉孟昌",
+        21071,
+        true,
+        null
+      ]
+    ],
+    "note": "Runtime actual public Node vm loaded all 9 JSON input documents and public loader. 25 unknown, seven individually held; no false inferred. No field or map changes in archive."
+  },
+  "retainedTasks": [
+    {
+      "taskId": "95071c69f6749ae75fde728a",
+      "auditStatus": "unverified",
+      "verificationState": "pending",
+      "coverage": "4/29",
+      "actualPublicQueueVerified": true
+    },
+    {
+      "taskId": "14130cecac8d9396690fe631",
+      "state": "not_in_current_audit_needs_acceptance",
+      "researchState": "unresolved",
+      "actualPublicLedgerVerified": true
+    }
+  ],
+  "pins": [
+    {
+      "path": "history-assembly-1996.js",
+      "blob": "9bd3ce1f0156a2a4b0e15ac273dc548cdecf4ccb",
+      "futureBlob": "9bd3ce1f0156a2a4b0e15ac273dc548cdecf4ccb"
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "bdd639ff0d2fc878bceb53495569a02eff066ffb",
+      "futureBlob": "c438382b6b8bd8c8ff34e6fbfde52d7bf3702af7"
+    },
+    {
+      "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+      "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97",
+      "futureBlob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+    },
+    {
+      "path": "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+      "blob": "8614a6bc4e97943aea501330161512c6db4a2f90",
+      "futureBlob": "8614a6bc4e97943aea501330161512c6db4a2f90"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-list-election-evidence.json",
+      "blob": "870e3854a5a476f15fbb78f3da05c218831e5309",
+      "futureBlob": "870e3854a5a476f15fbb78f3da05c218831e5309"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+      "blob": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82",
+      "futureBlob": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+      "blob": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+      "futureBlob": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+      "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+      "futureBlob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+      "blob": "6ab93dd92f910000d9481ea68ffa4664bbd270d1",
+      "futureBlob": "6ab93dd92f910000d9481ea68ffa4664bbd270d1"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+      "blob": "e46a160e803661d1d39f954083906623351bb852",
+      "futureBlob": "e46a160e803661d1d39f954083906623351bb852"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/candidate-evidence.json",
+      "blob": "7b5d6e4507f4447c5776fad8f18ee2a61d3f98de",
+      "futureBlob": "7b5d6e4507f4447c5776fad8f18ee2a61d3f98de"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+      "blob": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+      "futureBlob": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+    },
+    {
+      "path": "tests/history-assembly-1996-kaohsiung-city-incumbency.test.cjs",
+      "blob": "31e3ecca04f770d86eb7a2051dcb98924d10198c",
+      "futureBlob": "31e3ecca04f770d86eb7a2051dcb98924d10198c"
+    }
+  ],
+  "note": "history-coverage differs in future unpublished candidate; exact post-public semantic replay required before receipt, no automatic pin substitution."
+}

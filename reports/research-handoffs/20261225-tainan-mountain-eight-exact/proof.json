@@ -1,0 +1,745 @@
+{
+  "schemaVersion": 1,
+  "base": "db1149f1a67c640d9b4ec509e6a4f5cf3ca3ed78",
+  "scope": "2026-11-28 Tainan mountain D13 exact original reporting groups, no election day legal boundary",
+  "ballot": "mountain",
+  "county": "67000",
+  "archive": {
+    "path": "assets/village-precincts/2026-council-reporting-67000-mountain-positive-originals.json",
+    "sha256": "2edae87a398cc65e0d193d96c3169b0d718840fa77a95a6de7e7e166ad80da5c"
+  },
+  "workbook": {
+    "path": "sources/history-expansion/research/2026-tainan-council-precinct-votes/cec-67000-council.xls.gz",
+    "gzipSHA256": "fde014531678883aab05110c3ed2f2c6037b0f0a064ba209abd94e9331ca2af2",
+    "sha256": "e08697edf977cb6fadb77389332c78cff54d39b0d5a4b3dda2fa3cd29d559047",
+    "sheet": "第13選舉區",
+    "ballotNumberMapping": {
+      "1": "council:67000:13:002",
+      "2": "council:67000:13:001"
+    }
+  },
+  "cecScope": {
+    "path": "reports/research-handoffs/20261224-tainan-taoyuan-828-830-direct/67000-scope-mountain.json",
+    "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/67000/0267000.json",
+    "sha256": "d4ff40e49f53937e60b2db71a2f8399433bd09d2d28c9d3e2d0b554afa6fc2e2"
+  },
+  "roster": {
+    "url": "https://info.cec.gov.tw/vote2026/static/json/dist/67000_deptLi.json",
+    "sha256": "b6db5a1a82705ce4912cd9567dc39b7ce532693ab18a78252e7ce52f99fea92e"
+  },
+  "notice": {
+    "date": "2026-11-13",
+    "url": "https://web.cec.gov.tw/api/file/3f19f378-e874-4c74-910c-202584ad6c42.pdf",
+    "sha256": "36bb296e252bad5e30865b23a4cde3771a9bbde2074627ce5d965d996117a538"
+  },
+  "priorNotice": {
+    "url": "https://sigang.tainan.gov.tw/News_Content.aspx?n=28354&s=8846870&sms=22125",
+    "sha256": "0f0e16c0b7bc35e6354cab0ed9e1631683467ca88061e65aafadcb02afde9147",
+    "generalStationChanges": [
+      "0225",
+      "0387",
+      "0612"
+    ],
+    "noTargetOverlap": true
+  },
+  "geometry": {
+    "path": "assets/village-history/2026-11-26-council-canonical/67000.json",
+    "sha256": "5de852791d52f284c180643b54a4bfafb166d1dbeec1a61659a2a57a30b76ce4",
+    "sourceSHA256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+    "date": "2026-11-26",
+    "count": 650,
+    "targetCount": 11,
+    "allValid": true,
+    "projectedSymDiff": 0,
+    "positiveOverlapCheckedAgainst650": 0,
+    "electionDayLegalBoundary": false,
+    "rawProjectedAreaCheck": {
+      "crs": "EPSG:3826",
+      "targetBBoxPairs": 91,
+      "maxIntersectionM2": 0,
+      "positiveOverlapPairs": 0
+    }
+  },
+  "parent": {
+    "contest": "council:67000:13",
+    "stationCount": 1563,
+    "registered_voters": 4067,
+    "ballots_cast": 2262,
+    "valid_votes": 2192,
+    "invalid_votes": 70
+  },
+  "held": [
+    {
+      "station": "0423",
+      "reason": "official notice and current scope include 興農里, printed source 中興里 only"
+    },
+    {
+      "station": "0419",
+      "reason": "notice extra 南勢里, current scope and source 東角里 only"
+    },
+    {
+      "station": "0436",
+      "reason": "paired conflict 南勢里 also notice 0419"
+    },
+    {
+      "station": "0444",
+      "reason": "notice additional 麻口里, current separate 0447; hold until formal correction"
+    }
+  ],
+  "rows": [
+    {
+      "id": "2026-11-28:council:67000:13:麻豆區:井東里、安正里",
+      "townOfficial": "麻豆區",
+      "members": [
+        "井東里",
+        "安正里"
+      ],
+      "stationIds": [
+        "0452"
+      ],
+      "activeStation": "0452",
+      "noticePage": 46,
+      "officialGeneralStations": [
+        [
+          "井東里",
+          [
+            "0453",
+            "0454"
+          ]
+        ],
+        [
+          "安正里",
+          [
+            "0452"
+          ]
+        ]
+      ],
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "安正里、",
+            "井東里"
+          ],
+          "rows": [
+            507,
+            508
+          ],
+          "scopeEvidenceStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第13選舉區",
+          "station": "0452"
+        }
+      ],
+      "statistics": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 0
+      },
+      "votes": [
+        [
+          "council:67000:13:001",
+          0
+        ],
+        [
+          "council:67000:13:002",
+          0
+        ]
+      ],
+      "mapCodes": [
+        [
+          "67000070032",
+          "井东里",
+          "井東里"
+        ],
+        [
+          "67000070028",
+          "安正里",
+          "安正里"
+        ]
+      ],
+      "mapPathSHA256": [
+        "6b4e8a8924409b3d3c9b78698612bdf67f4e8768e43ed1107cb32ca544f45ee1",
+        "647f511e6bdc04fefc2f14a09a3c8027ae71e707f98a0f65e53bb3c52e7e68d7"
+      ],
+      "scopeVerified": true,
+      "geometryValid": true
+    },
+    {
+      "id": "2026-11-28:council:67000:13:麻豆區:北勢里、油車里",
+      "townOfficial": "麻豆區",
+      "members": [
+        "北勢里",
+        "油車里"
+      ],
+      "stationIds": [
+        "0428"
+      ],
+      "activeStation": "0428",
+      "noticePage": 44,
+      "officialGeneralStations": [
+        [
+          "北勢里",
+          [
+            "0430"
+          ]
+        ],
+        [
+          "油車里",
+          [
+            "0427",
+            "0428",
+            "0429"
+          ]
+        ]
+      ],
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "油車里、",
+            "北勢里"
+          ],
+          "rows": [
+            480,
+            481
+          ],
+          "scopeEvidenceStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第13選舉區",
+          "station": "0428"
+        }
+      ],
+      "statistics": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 3
+      },
+      "votes": [
+        [
+          "council:67000:13:001",
+          2
+        ],
+        [
+          "council:67000:13:002",
+          1
+        ]
+      ],
+      "mapCodes": [
+        [
+          "67000070010",
+          "北势里",
+          "北勢里"
+        ],
+        [
+          "67000070009",
+          "油车里",
+          "油車里"
+        ]
+      ],
+      "mapPathSHA256": [
+        "b26b796c1fecf51c3da06748a8c6ce03f33444b2850b0685759c7fefb75e22e1",
+        "8cba7fb917e68e176f4d0bb474eb654bc56e68cd28989d480dbfe43da8d47d4c"
+      ],
+      "scopeVerified": true,
+      "geometryValid": true
+    },
+    {
+      "id": "2026-11-28:council:67000:13:麻豆區:埤頭里",
+      "townOfficial": "麻豆區",
+      "members": [
+        "埤頭里"
+      ],
+      "stationIds": [
+        "0441",
+        "0442"
+      ],
+      "activeStation": "0442",
+      "noticePage": 45,
+      "officialGeneralStations": [
+        [
+          "埤頭里",
+          [
+            "0441",
+            "0442"
+          ]
+        ]
+      ],
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "埤頭里"
+          ],
+          "rows": [
+            496
+          ],
+          "scopeEvidenceStatus": "zero_electorate",
+          "sheet": "第13選舉區",
+          "station": "0441"
+        },
+        {
+          "originalLabelLines": [
+            "埤頭里"
+          ],
+          "rows": [
+            497
+          ],
+          "scopeEvidenceStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第13選舉區",
+          "station": "0442"
+        }
+      ],
+      "statistics": {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 2
+      },
+      "votes": [
+        [
+          "council:67000:13:001",
+          0
+        ],
+        [
+          "council:67000:13:002",
+          2
+        ]
+      ],
+      "mapCodes": [
+        [
+          "67000070017",
+          "埤头里",
+          "埤頭里"
+        ]
+      ],
+      "mapPathSHA256": [
+        "0a5e23c0093c384c27813955582a23c038bc4198744d7e99bfd57312cc97b7a6"
+      ],
+      "scopeVerified": true,
+      "geometryValid": true
+    },
+    {
+      "id": "2026-11-28:council:67000:13:麻豆區:大埕里、新興里",
+      "townOfficial": "麻豆區",
+      "members": [
+        "大埕里",
+        "新興里"
+      ],
+      "stationIds": [
+        "0433"
+      ],
+      "activeStation": "0433",
+      "noticePage": 44,
+      "officialGeneralStations": [
+        [
+          "大埕里",
+          [
+            "0431",
+            "0432",
+            "0433"
+          ]
+        ],
+        [
+          "新興里",
+          [
+            "0413",
+            "0414"
+          ]
+        ]
+      ],
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "大埕里、",
+            "新興里"
+          ],
+          "rows": [
+            487,
+            488
+          ],
+          "scopeEvidenceStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第13選舉區",
+          "station": "0433"
+        }
+      ],
+      "statistics": {
+        "ballots_cast": 7,
+        "invalid_votes": 0,
+        "registered_voters": 9,
+        "valid_votes": 7
+      },
+      "votes": [
+        [
+          "council:67000:13:001",
+          2
+        ],
+        [
+          "council:67000:13:002",
+          5
+        ]
+      ],
+      "mapCodes": [
+        [
+          "67000070011",
+          "大埕里",
+          "大埕里"
+        ],
+        [
+          "67000070030",
+          "新兴里",
+          "新興里"
+        ]
+      ],
+      "mapPathSHA256": [
+        "8b5c498342273f2b411c11ef25771dda2b07b39433308dd0ea48c3385eb9b568",
+        "bc2dfa809fa45ddcdaf16f2de6f3fa508c6bce1fdf1a6c2ee057c1ea687af72a"
+      ],
+      "scopeVerified": true,
+      "geometryValid": true
+    },
+    {
+      "id": "2026-11-28:council:67000:13:麻豆區:巷口里",
+      "townOfficial": "麻豆區",
+      "members": [
+        "巷口里"
+      ],
+      "stationIds": [
+        "0415",
+        "0416"
+      ],
+      "activeStation": "0415",
+      "noticePage": 42,
+      "officialGeneralStations": [
+        [
+          "巷口里",
+          [
+            "0415",
+            "0416"
+          ]
+        ]
+      ],
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "巷口里"
+          ],
+          "rows": [
+            468
+          ],
+          "scopeEvidenceStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第13選舉區",
+          "station": "0415"
+        },
+        {
+          "originalLabelLines": [
+            "巷口里"
+          ],
+          "rows": [
+            469
+          ],
+          "scopeEvidenceStatus": "zero_electorate",
+          "sheet": "第13選舉區",
+          "station": "0416"
+        }
+      ],
+      "statistics": {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 5
+      },
+      "votes": [
+        [
+          "council:67000:13:001",
+          2
+        ],
+        [
+          "council:67000:13:002",
+          3
+        ]
+      ],
+      "mapCodes": [
+        [
+          "67000070005",
+          "巷口里",
+          "巷口里"
+        ]
+      ],
+      "mapPathSHA256": [
+        "6b66e78f9621334837f01c4da96dd5c1c398bdce5f7b09d1d543f7a020b25da0"
+      ],
+      "scopeVerified": true,
+      "geometryValid": true
+    },
+    {
+      "id": "2026-11-28:council:67000:13:麻豆區:晋江里",
+      "townOfficial": "麻豆區",
+      "members": [
+        "晋江里"
+      ],
+      "stationIds": [
+        "0420",
+        "0421",
+        "0422"
+      ],
+      "activeStation": "0422",
+      "noticePage": 43,
+      "officialGeneralStations": [
+        [
+          "晋江里",
+          [
+            "0420",
+            "0421",
+            "0422"
+          ]
+        ]
+      ],
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "晋江里"
+          ],
+          "rows": [
+            473
+          ],
+          "scopeEvidenceStatus": "zero_electorate",
+          "sheet": "第13選舉區",
+          "station": "0420"
+        },
+        {
+          "originalLabelLines": [
+            "晋江里"
+          ],
+          "rows": [
+            474
+          ],
+          "scopeEvidenceStatus": "zero_electorate",
+          "sheet": "第13選舉區",
+          "station": "0421"
+        },
+        {
+          "originalLabelLines": [
+            "晋江里"
+          ],
+          "rows": [
+            475
+          ],
+          "scopeEvidenceStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第13選舉區",
+          "station": "0422"
+        }
+      ],
+      "statistics": {
+        "ballots_cast": 3,
+        "invalid_votes": 1,
+        "registered_voters": 4,
+        "valid_votes": 2
+      },
+      "votes": [
+        [
+          "council:67000:13:001",
+          1
+        ],
+        [
+          "council:67000:13:002",
+          1
+        ]
+      ],
+      "mapCodes": [
+        [
+          "67000070004",
+          "晋江里",
+          "晋江里"
+        ]
+      ],
+      "mapPathSHA256": [
+        "dc8284d1b98ff607e068e745738cfe6207ef50aa7956f6f88519e27eb8d0d6c3"
+      ],
+      "scopeVerified": true,
+      "geometryValid": true
+    },
+    {
+      "id": "2026-11-28:council:67000:13:麻豆區:清水里",
+      "townOfficial": "麻豆區",
+      "members": [
+        "清水里"
+      ],
+      "stationIds": [
+        "0434",
+        "0435"
+      ],
+      "activeStation": "0435",
+      "noticePage": 45,
+      "officialGeneralStations": [
+        [
+          "清水里",
+          [
+            "0434",
+            "0435"
+          ]
+        ]
+      ],
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "清水里"
+          ],
+          "rows": [
+            489
+          ],
+          "scopeEvidenceStatus": "zero_electorate",
+          "sheet": "第13選舉區",
+          "station": "0434"
+        },
+        {
+          "originalLabelLines": [
+            "清水里"
+          ],
+          "rows": [
+            490
+          ],
+          "scopeEvidenceStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第13選舉區",
+          "station": "0435"
+        }
+      ],
+      "statistics": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 3
+      },
+      "votes": [
+        [
+          "council:67000:13:001",
+          1
+        ],
+        [
+          "council:67000:13:002",
+          2
+        ]
+      ],
+      "mapCodes": [
+        [
+          "67000070033",
+          "清水里",
+          "清水里"
+        ]
+      ],
+      "mapPathSHA256": [
+        "5b08a6adaec37c42fc9b8b250fc30b42b8aa41c28f69045fb8d7c9cea427921d"
+      ],
+      "scopeVerified": true,
+      "geometryValid": true
+    },
+    {
+      "id": "2026-11-28:council:67000:13:官田區:南廍里",
+      "townOfficial": "官田區",
+      "members": [
+        "南廍里"
+      ],
+      "stationIds": [
+        "0469"
+      ],
+      "activeStation": "0469",
+      "noticePage": 48,
+      "officialGeneralStations": [
+        [
+          "南廍里",
+          [
+            "0469"
+          ]
+        ]
+      ],
+      "stationEvidence": [
+        {
+          "station": "0469",
+          "sheet": "第13選舉區",
+          "rows": [
+            528
+          ],
+          "originalLabelLines": [
+            "南里"
+          ]
+        }
+      ],
+      "statistics": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      "votes": [
+        [
+          "council:67000:13:001",
+          1
+        ],
+        [
+          "council:67000:13:002",
+          2
+        ]
+      ],
+      "mapCodes": [
+        [
+          "67000100008",
+          "南廍里",
+          "南廍里"
+        ]
+      ],
+      "mapPathSHA256": [
+        "5f34e1d36aa9b80b1ad51428e5bf62e7d1da16f15dd8323681a79fe1796aa9e4"
+      ],
+      "scopeVerified": true,
+      "geometryValid": true
+    }
+  ],
+  "summary": {
+    "newFormal": 8,
+    "newSingle": 5,
+    "newCombined": 3,
+    "oldSingle": 422,
+    "oldCombined": 43,
+    "retainedOld": 465,
+    "newTotal": 473,
+    "referenceLinks": 8,
+    "voteCells": 16,
+    "statistics": 32,
+    "stationRows": 13,
+    "stats": {
+      "registered_voters": 40,
+      "ballots_cast": 26,
+      "valid_votes": 25,
+      "invalid_votes": 1
+    },
+    "archiveRowsRetained": 125,
+    "noDoubleCount": true,
+    "remainingArchiveOnly": 115,
+    "remainingMadouWithheldValidVotes": 12,
+    "parentNumericIncrement": 0,
+    "currentArchiveOnlyGroups": 115,
+    "currentUnallocatedToLegalVillages": 12,
+    "currentUnallocatedScope": "Madou original printed positive returns not yet admitted to mapped formal scopes",
+    "remainingMadouGroups": [
+      [
+        "中興里",
+        3
+      ],
+      [
+        "南勢里",
+        3
+      ],
+      [
+        "東角里",
+        5
+      ],
+      [
+        "海埔里",
+        1
+      ]
+    ]
+  },
+  "nativeReplay": {
+    "node": "v24.24.0",
+    "tests": "11/11 target/shared tests passed, exit 0 on 468b1da1",
+    "auditChecks": 276,
+    "issues": []
+  }
+}
