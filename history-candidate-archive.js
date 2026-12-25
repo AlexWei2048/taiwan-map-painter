@@ -84,6 +84,21 @@ function annotateLegislative1989Bulletins(rows,proof,raw){
     bulletinSource:sources.get(x.source).url,sourceStatus:r.sourceStatus+'；性别与明印推荐已核公报，票数及当选口径不变'};
  });
 }
+// Apply the initial winner notice only after existing bulletin/tenure proof overlays.
+function annotateLegislative1989InitialWinners(rows,raw){
+ const coverage=typeof module!=='undefined'&&module.exports?require('./history-coverage.js'):root.HistoryCoverage;
+ if(!raw?.localResearch?.initialWinnerNotice)return rows;
+ const proof=coverage.legislative1989InitialWinners(raw),notice=raw.localResearch.initialWinnerNotice,matched=new Set();
+ const out=rows.map(r=>{
+  const x=proof.get(r.district+':'+r.number);
+  if(!x)return r;
+  if(r.office!=='legislative'||r.year!==1989||r.date!==notice.pollingDate||r.name!==x.name||r.votes!==x.votes||r.ballot!==x.ballot||r.county!==x.county||r.reportedElected!==true||r.elected!==null||r.gender!=null&&r.gender!==x.gender||matched.has(x))throw Error('1989民代首次当选候选核验不符');
+  matched.add(x);
+  return {...r,gender:x.gender,elected:true,initialElectedEvidence:notice.source.url,initialElectedNotice:notice.noticeNumber,sourceStatus:r.sourceStatus+'；首次当选公告及性别原印已核，其他字段原有口径保留'};
+ });
+ if(matched.size!==proof.size)throw Error('1989民代首次当选覆盖不完整');
+ return out;
+}
 // The 1989 joint Kinmen/Lienchiang candidate has a single positive identity finding.
 function annotateLegislative1989PR294Incumbent(rows,proof,raw){
  const fail=()=>{throw Error('1989金马共同选区现任证据不符')};
@@ -314,7 +329,7 @@ async function undatedRecords(office,year){
  if(office==='national-assembly'&&year===1991)return load1991();
  if(office==='provincial-council'&&year===1989)return root.HistoryEarlySeatMap.loadProvincial();
  if(office==='mayor'&&year===1989){const c=await root.HistoryCoverage.loadEarlyLocalCoverage(office,year,typeof simplify==='function'?simplify:String);return root.HistoryEarlyMayorMap.records(c.all.earlyMayor1989,typeof simplify==='function'?simplify:String)}
- const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const raw=await res.json();const rows=stagedRecords(raw,office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');let contextual=annotateLegislative1989(rows,await p.json());try{const e=await root.fetch('assets/legislative-1989-bulletin-metadata-176.json',{cache:'no-cache'});if(e.ok)contextual=annotateLegislative1989Bulletins(contextual,await e.json(),raw)}catch{/* preserve the existing archive view */}try{const e=await root.fetch('reports/research-handoffs/20261224-pr294-scope-replay/review.json',{cache:'no-cache'});if(e.ok)contextual=annotateLegislative1989PR294Incumbent(contextual,await e.json(),raw)}catch{/* do not promote unpinned incumbent evidence */}try{const e=await root.fetch('sources/history-expansion/research/1989-legislative-hsinchu-city/20261225-incumbent-replay.json',{cache:'no-cache'});if(e.ok){const proof=await e.json();contextual=annotateLegislative1989PR96Incumbent(contextual,proof,raw);contextual=annotateLegislative1989PR96Recommendations(contextual,proof,raw)}}catch{/* preserve unknown field on missing or invalid proof */}return contextual}return rows}
+ const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const raw=await res.json();const rows=stagedRecords(raw,office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');let contextual=annotateLegislative1989(rows,await p.json());try{const e=await root.fetch('assets/legislative-1989-bulletin-metadata-176.json',{cache:'no-cache'});if(e.ok)contextual=annotateLegislative1989Bulletins(contextual,await e.json(),raw)}catch{/* preserve the existing archive view */}try{const e=await root.fetch('reports/research-handoffs/20261224-pr294-scope-replay/review.json',{cache:'no-cache'});if(e.ok)contextual=annotateLegislative1989PR294Incumbent(contextual,await e.json(),raw)}catch{/* do not promote unpinned incumbent evidence */}try{const e=await root.fetch('sources/history-expansion/research/1989-legislative-hsinchu-city/20261225-incumbent-replay.json',{cache:'no-cache'});if(e.ok){const proof=await e.json();contextual=annotateLegislative1989PR96Incumbent(contextual,proof,raw);contextual=annotateLegislative1989PR96Recommendations(contextual,proof,raw)}}catch{/* preserve unknown field on missing or invalid proof */}try{return annotateLegislative1989InitialWinners(contextual,raw)}catch{/* do not change fields when the notice fails strict original matching */return contextual}}return rows}
  const s=await snapshot(office,year),core=root.HistoryObservationCore;
  let rows=core.candidateRecords(s,office);
  if(office==='president')return withPollingDates(nationalCandidateRecords(withPollingDates(rows,office,year,s),root.HistoryDiscovery.presidentSearchRecords(s)),office,year,s);
@@ -328,6 +343,6 @@ async function undatedRecords(office,year){
  return withPollingDates(rows,office,year,s);
 }
 async function records(office,year){return withPollingDates(await undatedRecords(office,year),office,year)}
-const api={years,withPollingDates,validPollingDate,candidateDateLabel,nationalCandidateRecords,stagedRecords,annotateLegislative1989,annotateLegislative1989Bulletins,annotateLegislative1989PR294Incumbent,annotateLegislative1989PR96Incumbent,annotateLegislative1989PR96Recommendations,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
+const api={years,withPollingDates,validPollingDate,candidateDateLabel,nationalCandidateRecords,stagedRecords,annotateLegislative1989,annotateLegislative1989Bulletins,annotateLegislative1989InitialWinners,annotateLegislative1989PR294Incumbent,annotateLegislative1989PR96Incumbent,annotateLegislative1989PR96Recommendations,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCandidateArchive=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
