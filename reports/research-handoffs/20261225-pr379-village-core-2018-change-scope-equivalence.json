@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "number": 379,
+  "reviewedDate": "2026-12-25",
+  "originalReview": "20261225-pr379-penghu-two-original-ballot-scope",
+  "originalEvidence": "reports/research-handoffs/20261225-pr379-penghu-two-ballot-original-scope.json",
+  "oldCandidate": "a9cad344a15b574a857830b6af75eba1929bcde5",
+  "newCandidate": "62ea367a5da17a7b5601ebbf3753446a522f7a31",
+  "oldRuntimeBlob": "05ef0444a36a847dc49d6da3bcfbccd4e2f64425",
+  "newRuntimeBlob": "d2a913fe9f5d0cd0e3199309be240b1568c539d1",
+  "exactFixedInputs": [
+    {
+      "path": "assets/village-geography.json",
+      "blob": "a54f8f2316e479dacfab092aab5783260392011f",
+      "oldEqualsNew": true
+    },
+    {
+      "path": "assets/village-dated-geometry-repairs.json",
+      "blob": "fb3d62bfda79310c3e0bc9b2e653b5c76152348e",
+      "oldEqualsNew": true
+    },
+    {
+      "path": "assets/village-history/2019-11-21/10016.json",
+      "blob": "aecf20d9402dfc6fcfcd705d55df5fcbc5cf5166",
+      "oldEqualsNew": true
+    },
+    {
+      "path": "assets/village-elections/2020-legislative-regional/10016.json",
+      "blob": "ce8b01550230719427ddd42564ee0aef6af38dc9",
+      "oldEqualsNew": true
+    },
+    {
+      "path": "assets/village-elections/2020-president-regional/10016.json",
+      "blob": "35b70bde9007aa4b0828803be806f7dcb23b8671",
+      "oldEqualsNew": true
+    }
+  ],
+  "reason": "Recent exact historical 2018 spur branch changed global village runtime file. Re-executed both fixed JavaScript module texts instead of repinning blindly.",
+  "scope": "2020-01-11 Penghu presidential and regional legislative original data and maps only.",
+  "comparisons": [
+    {
+      "path": "assets/village-elections/2020-legislative-regional/10016.json",
+      "diffs": [],
+      "comparedProperties": [
+        "data",
+        "validation",
+        "geometryPlan",
+        "geometryLabel",
+        "features",
+        "referenceMatches",
+        "combined",
+        "displayLocations",
+        "results",
+        "metrics",
+        "summary",
+        "overview",
+        "legend",
+        "divisionChanges"
+      ],
+      "rows": 96,
+      "geometryPlan": {
+        "version": "island-2020-outer",
+        "date": "2019-11-21",
+        "status": "historical_reference",
+        "files": [
+          "assets/village-history/2019-11-21/10016.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/108",
+        "sha256": "d1640a171da45721bbd898eab255156d695810f236c7b952ad0cc43a52212e2a",
+        "displayDate": "2019-11-21",
+        "attribution": "内政部地政司 2019-11-21，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版"
+      },
+      "geometryLabel": "历史参考边界 2019-11-21",
+      "geometryFeatures": 96,
+      "exactReferenceAssociations": 96,
+      "combinedAssociations": 0,
+      "displayOnly": 0,
+      "allFeaturePathAndBoundsEqual": true,
+      "sourceBoundaryStatus": {
+        "missing": 96
+      },
+      "summary": {
+        "registered_voters": 87287,
+        "ballots_cast": 51013,
+        "valid_votes": 49722,
+        "invalid_votes": 1291,
+        "total": 96,
+        "villages": 96,
+        "combined": 0,
+        "unresolved": 0,
+        "valid": 96,
+        "ties": 3,
+        "zero": 0,
+        "ineligible": 0,
+        "parties": [
+          {
+            "party": "民主进步党",
+            "votes": 26737,
+            "share": 53.77297775632517,
+            "leading": 69,
+            "leadingShare": 71.875
+          },
+          {
+            "party": "中国国民党",
+            "votes": 22332,
+            "share": 44.913720284783395,
+            "leading": 24,
+            "leadingShare": 25
+          },
+          {
+            "party": "喜乐岛联盟",
+            "votes": 653,
+            "share": 1.3133019588914365,
+            "leading": 0,
+            "leadingShare": 0
+          }
+        ]
+      },
+      "mapMetricEvaluations": 3840,
+      "validation": []
+    },
+    {
+      "path": "assets/village-elections/2020-president-regional/10016.json",
+      "diffs": [],
+      "comparedProperties": [
+        "data",
+        "validation",
+        "geometryPlan",
+        "geometryLabel",
+        "features",
+        "referenceMatches",
+        "combined",
+        "displayLocations",
+        "results",
+        "metrics",
+        "summary",
+        "overview",
+        "legend",
+        "divisionChanges"
+      ],
+      "rows": 96,
+      "geometryPlan": {
+        "version": "atlas-108-local-2020",
+        "date": "2019-11-21",
+        "status": "historical_reference",
+        "files": [
+          "assets/village-history/2019-11-21/10016.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/108",
+        "sha256": "b942a2eff022cf6cd26f4d3612b57e23f8f814ef389a34bf599b06ab2192670d",
+        "displayDate": "2019-11-21",
+        "attribution": "内政部地政司 2019-11-21，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版"
+      },
+      "geometryLabel": "历史参考边界 2019-11-21",
+      "geometryFeatures": 96,
+      "exactReferenceAssociations": 96,
+      "combinedAssociations": 0,
+      "displayOnly": 0,
+      "allFeaturePathAndBoundsEqual": true,
+      "sourceBoundaryStatus": {
+        "missing": 96
+      },
+      "summary": {
+        "registered_voters": 88432,
+        "ballots_cast": 51548,
+        "valid_votes": 50904,
+        "invalid_votes": 644,
+        "total": 96,
+        "villages": 96,
+        "combined": 0,
+        "unresolved": 0,
+        "valid": 96,
+        "ties": 0,
+        "zero": 0,
+        "ineligible": 0,
+        "parties": [
+          {
+            "party": "民主进步党",
+            "votes": 27410,
+            "share": 53.84645607417885,
+            "leading": 76,
+            "leadingShare": 79.16666666666666
+          },
+          {
+            "party": "中国国民党",
+            "votes": 20911,
+            "share": 41.079286500078574,
+            "leading": 20,
+            "leadingShare": 20.833333333333336
+          },
+          {
+            "party": "亲民党",
+            "votes": 2583,
+            "share": 5.074257425742575,
+            "leading": 0,
+            "leadingShare": 0
+          }
+        ]
+      },
+      "mapMetricEvaluations": 3840,
+      "validation": []
+    }
+  ],
+  "method": [
+    "Evaluate the two retrieved CommonJS module sources in separate module objects with new Function('module', text).",
+    "For each exact source shard use shardGeometrySelection and geometryLabel on actual registry. Fetch actual plan geometry file; use usableVillageFeatures, shardReferenceMatches, shardCombinedReferences and displayLocations.",
+    "For each 96-unit shard execute result default plus party basis, all three candidate choices and all three party choices; compare complete returned objects and party/votes/share/turnout/validRate mapMetric results.",
+    "Compare summary, overviewMetrics, legendVoteTotals, divisionChanges and all full input data, mapping and geometry values via JSON.stringify including path strings, bounds and centers."
+  ],
+  "unchangedPriorEvidence": [
+    {
+      "path": "AGENTS.md",
+      "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "exact": true
+    },
+    {
+      "path": "docs/election-data-standard.md",
+      "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "exact": true
+    },
+    {
+      "path": "config/election-data-requirements.json",
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "exact": true
+    },
+    {
+      "path": "docs/collaboration-v2.md",
+      "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "exact": true
+    },
+    {
+      "path": "docs/release-process.md",
+      "blob": "5c25a32088775c46af8451c880e0115337442b66",
+      "exact": true
+    },
+    {
+      "path": "docs/village-elections.md",
+      "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "exact": true
+    },
+    {
+      "path": "scripts/pr_review_cache.py",
+      "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261207-2020-penghu-two-ballot-local-returns.md",
+      "blob": "7e4fbc99ad6e1cf292f22de17d3c70d97ac59f68",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/INTAKE.md",
+      "blob": "d7a7675ca964cfac236631d3f2b83d0110d05e6d",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/evidence.json",
+      "blob": "fb2a0ce77d9c4cc1091aa2a400bb8c0369da25cc",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/intake-reconciliation.json",
+      "blob": "5296736cd227f82ed37305f4ff883d7e1856650c",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/president.pdf",
+      "blob": "1cc3f7c886126019536620a61c6fd77c228b4a34",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/regional.pdf",
+      "blob": "9459203043e0216eef8fdd81d6da5e471e6337aa",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/reconcile-intake.py",
+      "blob": "b6167bd786617ffa4cb5396aa1ef73c15db99f50",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/regional-station-candidate.json",
+      "blob": "72bbac3f75561255ede9816f926d00d2fc2679fd",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/remaining.json",
+      "blob": "bc1d5cee8a0fe04a61a7995c5daa98ced23fbd6f",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/research-package.json",
+      "blob": "bcfd07f45647d4531169701430ba66a50fcda28f",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/verify.py",
+      "blob": "dde42e79e0674d08fcbae394c8381cc1dfd80281",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261225-pr379-penghu-two-ballot-original-scope.json",
+      "blob": "2450687ece2a46663447f04775579dd3bb902956",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261218-penghu-2020-pr379-published-replay.json",
+      "blob": "7a52baa428294a31b34703d0d3f7a1c46e71c665",
+      "exact": true
+    },
+    {
+      "path": "reports/pr-backlog/20261221-379-formal-scope-replay.json",
+      "blob": "4e4955627a894d15bd7f0f536cea1066c8cc8490",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/official-notice-neighborhood-review.json",
+      "blob": "c2d34ec3e4690f0f4171f40e3b1f7886c610f05e",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/verify-published.py",
+      "blob": "89adc9123e895f3b8611443db1270aaba2769e34",
+      "exact": true
+    },
+    {
+      "path": "assets/village-precincts/2020-president-regional.json",
+      "blob": "4464bc0b056477d98c91a91fcc64f50cc2fe034c",
+      "exact": true
+    },
+    {
+      "path": "assets/historical-election-returns/2020-penghu-legislative-regional.json",
+      "blob": "bb30e124fb8938e43434f3d59a97d8c56bcfbd99",
+      "exact": true
+    },
+    {
+      "path": "assets/village-elections/2020-legislative-regional/10016.json",
+      "blob": "ce8b01550230719427ddd42564ee0aef6af38dc9",
+      "exact": true
+    },
+    {
+      "path": "assets/village-elections/2020-president-regional/10016.json",
+      "blob": "35b70bde9007aa4b0828803be806f7dcb23b8671",
+      "exact": true
+    },
+    {
+      "path": "history-legislative.js",
+      "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e",
+      "exact": true
+    },
+    {
+      "path": "history-presidential.js",
+      "blob": "55f151868d7f749ff07a83aedcc8897b3f54fd6c",
+      "exact": true
+    }
+  ],
+  "retainedScope": "2019-11-21 historical reference map, no claim exact legal election-day boundary; all data/geometry associations and earlier independently verified Pages evidence unchanged. No new election or map changes, no task delta.",
+  "validation": "Zero differences; no change in the 2020 Penghu data/evidence or map coverage from old to new runtime. #338 all 39 dependencies exact."
+}
