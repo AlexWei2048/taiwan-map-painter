@@ -10265,39 +10265,17 @@
       "number": 790,
       "head": "817587cd010fc0dd8bd6bdb1496db3de432896e8",
       "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（正式发布执行者）",
-      "reviewedAtMain": "d4f93301740c4e6c19abcc1b146c086972b834ef",
-      "reviewId": "20261221-keelung-scope-equivalence-790",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261225-pr790-original-research-scope-closure",
+      "reviewedAtMain": "2839ab28285ab258c042f669ee26d19aa2398745",
       "scope": "data",
       "disposition": "verified",
-      "closureApproved": false,
-      "freezeApproved": false,
+      "closureApproved": true,
+      "freezeApproved": true,
       "taskKeys": [
-        "village:2026-council-mountain:68000:source:2026-mayor:68000:中壢區",
-        "village:2026-council-mountain:68000:source:2026-mayor:68000:大園區",
-        "village:2026-council-mountain:68000:source:2026-mayor:68000:大溪區",
-        "village:2026-council-mountain:68000:source:2026-mayor:68000:復興區",
-        "village:2026-council-mountain:68000:source:2026-mayor:68000:桃園區",
-        "village:2026-council-mountain:68000:source:2026-mayor:68000:蘆竹區",
-        "village:2026-council-mountain:68000:source:2026-mayor:68000:觀音區",
-        "village:2026-council-mountain:68000:source:2026-mayor:68000:龍潭區",
-        "village:2026-council-mountain:68000:source:2026-mayor:68000:龜山區",
-        "village:2026-council-plains:68000:source:2026-mayor:68000:中壢區",
-        "village:2026-council-plains:68000:source:2026-mayor:68000:大園區",
-        "village:2026-council-plains:68000:source:2026-mayor:68000:大溪區",
-        "village:2026-council-plains:68000:source:2026-mayor:68000:復興區",
-        "village:2026-council-plains:68000:source:2026-mayor:68000:新屋區",
-        "village:2026-council-plains:68000:source:2026-mayor:68000:桃園區",
-        "village:2026-council-plains:68000:source:2026-mayor:68000:楊梅區",
-        "village:2026-council-plains:68000:source:2026-mayor:68000:蘆竹區",
-        "village:2026-council-plains:68000:source:2026-mayor:68000:觀音區",
-        "village:2026-council-plains:68000:source:2026-mayor:68000:龍潭區",
-        "village:2026-council-plains:68000:source:2026-mayor:68000:龜山區"
+        "village-scope:council:2026:桃园市:original-research-deliverable-only"
       ],
-      "remaining": [
-        "只覆盖788个正式村里统计单位与787个单里参考图；原印269组合未重入，大园0673原合报10票未拆，六个票种所别的120票法律辖里未裁定。",
-        "参考边界不是投票日法定界线，跨年可比性仍待核。"
-      ],
+      "remaining": [],
       "dependencies": [
         {
           "kind": "rule",
@@ -10327,7 +10305,7 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
         },
         {
           "kind": "rule",
@@ -10335,34 +10313,134 @@
           "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
         },
         {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-taoyuan-special-council-village-returns.md",
+          "blob": "8fe61d9fccf562bf2f9d8405c176e8d4b0b1eacb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/bulletin.py",
+          "blob": "167dcd04c609d2add918500862be60a9bb2c4ab8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/bundle-00.tar.gz",
+          "blob": "764b5a75ca9b871f668af931274aa3cc057a3ffa"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/bundle-01.tar.gz",
+          "blob": "b22b56f04f069982a8a8d86b65628e8622b1ec85"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/bundle-02.tar.gz",
+          "blob": "f9f768674035c9d967708b8ec3cfde76ccf655fc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/bundle-03.tar.gz",
+          "blob": "b685c254c12b19d12440fd15051b85418a9af783"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/html-files.txt",
+          "blob": "68e0b29e7c2d073ba4ad107a751369a72f1acd62"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/metrics.json",
+          "blob": "518a2a90f9223f25b57a077a6510091a5614e548"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/notice.py",
+          "blob": "68bae263ea1437e37a0f427a0287d0206785bfeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/official-page-index.json.gz",
+          "blob": "c6c63097e1523d0d7664cb3a675635c894805c6b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/original-village-units.json.gz",
+          "blob": "7f61140480e3a40890c7ba7a6c24117c767a97a2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/reconciliation.json.gz",
+          "blob": "b4764ef1052f4e164705c02acc7fdddfe694b4d8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/research-record.json",
+          "blob": "363f785ea4da03eb984f3be9dd2761685a0814bf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/scope-and-original-village-csv.tar.gz",
+          "blob": "2110ab7949f02f1ac0c1c9e3098253f03f8b1a7a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/sources.json",
+          "blob": "1cea6c2199486d491e43e2945d0580c71bc3afd4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/station-ballot-statistics.json.gz",
+          "blob": "2f058ce78506487e8d8a56aec4fcca7cfe38f40c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taoyuan-special-council-village-returns/verify.py",
+          "blob": "26c1e8b28525fcc653632a8a92a620d965727680"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr790-taoyuan-original-reporting/README.md",
+          "blob": "bcb71087cd8faf01d834eea93a40af6b9f801782"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr790-taoyuan-original-reporting/candidate.json.gz",
+          "blob": "6e3b005d8201a964acdaab1ea70e04cf4dd0e107"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr790-taoyuan-original-reporting/check.py",
+          "blob": "9a4b7df8ab9246419940aafbf7c1d83a29c1a0d2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr790-taoyuan-original-reporting/dedupe.py",
+          "blob": "098bc86741c3f0eadbe1130762fd7a9d045e538b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr790-taoyuan-original-reporting/review.json",
+          "blob": "489d4cd1d52e26b5012cc6c4d4f5ee475668c969"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-68000-plains.json",
+          "blob": "9447672ac7817d3b8fb311bddbf113e66a3d4e1b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-68000-mountain.json",
+          "blob": "8ed993cb48a94135c6db21bff7efa5971ebc7769"
+        },
+        {
           "kind": "production",
           "path": "assets/village-elections/2026-council-plains/68000.json",
-          "blob": "25fe335cacfb64fb9a1feb3dc562d4ffdda7d277"
+          "blob": "73c4b301b74da468c122f3440c3eb2c027092e7f"
         },
         {
           "kind": "production",
           "path": "assets/village-elections/2026-council-mountain/68000.json",
-          "blob": "0c26fddaaad2a84b569a4137d5feecf48cee8f1d"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-village-core.js",
-          "blob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-villages.js",
-          "blob": "738067c093b3a61887d2982e7d39f92982737f3b"
-        },
-        {
-          "kind": "runtime",
-          "path": "scripts/village-reconciliation.cjs",
-          "blob": "21c221b62ac418d44ea23c36518cbbb61991df0d"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
-          "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
+          "blob": "a2e5a7b0b788d83f88296434d48f82f91d13534e"
         },
         {
           "kind": "evidence",
@@ -10370,29 +10448,96 @@
           "blob": "80e4b22e224c2fb52c1329c25f0298f7042a2d5a"
         },
         {
+          "kind": "production",
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/68000.json",
+          "blob": "8d29dd910e50dde2baf79686331d860ec24254b2"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "a4b1da8b05f3866f421cd44d25bed6be6d2bd88c"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "48e5bee0e7160c60bc6de10f6c64f87b63c101d9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "39e765f395d5fa339c5d255f9c7aec74be8deaee"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-reconciliation.cjs",
+          "blob": "4a83a80a6b60ed9dae68346cf71d17aa97e59fd0"
+        },
+        {
           "kind": "evidence",
           "path": "sources/villages/taoyuan-2026-indigenous/nlsc-reference-proof.json",
           "blob": "d81a8d10e680d4dccb66f55a8bb18269191dc295"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
-          "blob": "4387acbe92bb35dcc5a80336c5d0dffeb458c4e0"
         }
       ],
       "release": {
-        "releasePR": 1194,
-        "releaseHead": "5ea447d66341d10517cb3494708f554d486b4476",
-        "mergeSha": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
-        "regressionRun": 50685480557,
-        "visualRun": 50685480565,
-        "pagesRun": 50686489234,
-        "verifyLiveRun": 50686490613
+        "releasePR": 1360,
+        "releaseHead": "c1e326f25b5ee96fc0f9aa10aaf5c956b3ef4b67",
+        "mergeSha": "2839ab28285ab258c042f669ee26d19aa2398745",
+        "regressionRun": 51653049021,
+        "visualRun": 51653049061,
+        "pagesRun": 51703294343,
+        "verifyLiveRun": 51703297042
       },
       "review": {
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
-        "netNew": 0
-      }
+        "scopeProof": "reports/research-handoffs/20261225-pr790-taoyuan-original-reporting/review.json",
+        "proofCommit": "189545d6393655578cf1fdf5a220306440ca00d6",
+        "originalArchiveScopeOnly": true,
+        "matchedOriginalVillageUnits": 788,
+        "matchedFourStatisticsFields": 3152,
+        "matchedCandidateCells": 5444,
+        "matchedPrintedControlGroups": 269,
+        "existingAdditionalFormalGroups": 28,
+        "retainedTaskKeys": [
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:中壢區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:大園區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:大溪區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:復興區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:桃園區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:蘆竹區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:觀音區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:龍潭區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:龜山區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:八德區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:平鎮區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:新屋區",
+          "village:2026-council-mountain:68000:source:2026-mayor:68000:楊梅區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:中壢區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:大園區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:大溪區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:復興區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:新屋區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:桃園區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:楊梅區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:蘆竹區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:觀音區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:龍潭區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:龜山區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:八德區",
+          "village:2026-council-plains:68000:source:2026-mayor:68000:平鎮區"
+        ],
+        "netNew": 0,
+        "verifiedPublic": "5/5 exact",
+        "verifiedReleasePublic": "50/50 exact",
+        "runtimeDependencyRecheck": "新联合候选只变更2016花莲区域和台南区域/政党合报静态路由及版本缓存；2026桃园实际数据、证据和渲染输入不变。固定更新后的两个运行时blob依赖，避免旧回执漂移；仍以独立发布后受控派发为准。"
+      },
+      "exclusions": [
+        "原列平地529、山地528合计1057个单位；788个四项统计闭合并正式上线，其余269个原印控制匹配、保持原列而不重入；28个后来正式单元不重复计入。原逐所统计保留在完整研究档案，仅为证据，不计最终数据目标。",
+        "大园0673山地10张有效票仅合报保留，不拆分；六个所×票种120有效票法律辖里未裁定，仅按原印组留存，不推逐里归票；2026选举日精确法定图界以及跨年度核验仍未完成。26个原任务键全部保留，关闭只针对原研究交付的可复放档案与已正式落实数据，无数据、图层或任务完成增量。"
+      ]
     },
     {
       "number": 798,
