@@ -2,13 +2,18 @@
 const {test}=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const C=require('../history-village-core.js'),{check}=require('../scripts/council-reporting-hcyl-whole-groups.cjs');
 const read=file=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',file)));
-for(const [co,b,singles,groups] of [['10004','plains',167,3],['10004','mountain',176,2],['10002','plains',152,4],['10002','mountain',124,10]])test('original whole groups '+co+' '+b,()=>{
+for(const [co,b,singles,groups] of [['10004','plains',168,6],['10004','mountain',176,4],['10002','plains',152,4],['10002','mountain',124,10]])test('original whole groups '+co+' '+b,()=>{
  const s=read('assets/village-elections/2026-council-'+b+'/'+co+'.json'),h=read('assets/history-2026.json');
  const g=read('assets/village-geography.json'),m=read('assets/village-history/2026-11-26-council-canonical/'+co+'.json');
- A.deepEqual(C.validate(s),[]);A.equal(check(read,s,h).groups.length,groups);A.equal(C.shardGeometrySelection(g,s).exactElectionDayBoundary,false);
+ A.deepEqual(C.validate(s),[]);const audited=check(read,s,h);A.equal(audited.groups.length,groups);
+ const newCount=co==='10004'?(b==='plains'?4:2):0,oldCount=co==='10004'?(b==='plains'?3:2):groups;
+ A.equal(audited.additional.length,newCount);A.equal(audited.groups.filter(u=>u.sourceId!=='20261225-hsinchu-six-original-scopes').length,oldCount);A.equal(C.shardGeometrySelection(g,s).exactElectionDayBoundary,false);
  const existing=C.shardReferenceMatches(s,m),combined=C.shardCombinedReferences(s,m);
  A.equal(existing.size,singles);A.equal(combined.size,groups);const claimed=new Set([...existing.values()].map(x=>x.id));
- for(const q of combined.values()){A.equal(q.wholeGroupOnly,true);A.equal(q.memberIds.length,2);for(const id of q.memberIds){A.ok(!claimed.has(id));claimed.add(id);}}
+ for(const [id,q] of combined){A.equal(q.wholeGroupOnly,true);const u=s.units.find(x=>x.id===id);A.ok(u);A.equal(q.memberIds.length,u.printedVillageLabels.length);A.equal(q.memberIds.length,co==='10004'&&b==='plains'&&u.stationIds.includes('0263')?3:2);for(const id of q.memberIds){A.ok(!claimed.has(id));claimed.add(id);}}
+ if(newCount){const p=read('reports/research-handoffs/20261225-hsinchu-six-original-scopes/proof.json').rows.filter(r=>r.ballot===b);A.deepEqual(audited.additional.map(u=>u.id).sort(),p.map(r=>r.unitId).sort());for(const r of p){const u=audited.additional.find(x=>x.id===r.unitId);A.deepEqual([u.statistics,Object.fromEntries(u.votes),u.sourceRows],[r.stats,r.votes,r.bookRows]);A.ok((r.labels.length===1?existing:combined).has(r.unitId));}
+  for(const field of ['sourceRows','printedVillageLabels','votes']){const bad=structuredClone(s),u=bad.units.find(x=>x.sourceId==='20261225-hsinchu-six-original-scopes');if(field==='votes')u.votes[0][1]++;else u[field].pop();A.throws(()=>check(read,bad,h));}
+ }
  const wrong=structuredClone(s);wrong.units.find(x=>x.unitType==='combined').votes[0][1]++;A.throws(()=>check(read,wrong,h));
  const dated=structuredClone(s);dated.wholeGroupReference2026.electionDayLegalBoundary=true;A.equal(C.shardCombinedReferences(dated,m).size,0);
 });

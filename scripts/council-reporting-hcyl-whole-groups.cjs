@@ -3,7 +3,7 @@ const A=require('node:assert/strict'),F=['registered_voters','ballots_cast','val
 const P='reports/research-handoffs/20261224-hsinchu-yilan-whole-groups/proof.json';
 const expected={'10004:plains':3,'10004:mountain':2,'10002:plains':4,'10002:mountain':10};
 const archiveFile=s=>'assets/village-precincts/2026-council-reporting-'+s.countyCode+'-'+s.ballot+(s.countyCode==='10004'?'-expanded.json':'-807-original-expanded.json');
-function check(read,s,parent){
+function checkOld(read,s,parent){
  const groups=s.units.filter(u=>u.unitType==='combined');if(!groups.length)return {base:s,groups};
  const k=s.countyCode+':'+s.ballot,p=read(P),rows=p.accepted[k];
  A.equal(p.electionDayLegalBoundary,false);A.equal(p.sourceSHA256,'892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d');
@@ -34,5 +34,10 @@ function check(read,s,parent){
   }
  }
  return {base,groups};
+}
+const fresh=require('./council-reporting-hsinchu-six-scopes.cjs');
+function check(read,s,parent){
+ const {base:prior,additional}=fresh.check(read,s,parent),old=checkOld(read,prior,parent);
+ return {base:old.base,groups:[...old.groups,...additional.filter(u=>u.unitType==='combined')],additional};
 }
 module.exports={check,archiveFile};

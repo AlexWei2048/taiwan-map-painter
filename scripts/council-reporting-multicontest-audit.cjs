@@ -17,6 +17,19 @@ const key=(cid,t,m)=>JSON.stringify([cid,t,sorted(m)]);
 const tally=(m,k,n)=>m.set(k,(m.get(k)||0)+n);
 const combine=(a,b)=>{for(const [k,v] of Object.entries(b))a[k]=(a[k]||0)+v;return a};
 function check(s,v){assert.deepEqual(sorted(Object.keys(s)),sorted(FIELDS));assert.ok([...Object.values(s),...Object.values(v)].every(n=>Number.isSafeInteger(n)&&n>=0));assert.equal(s.valid_votes+s.invalid_votes,s.ballots_cast);assert.ok(s.ballots_cast<=s.registered_voters);assert.equal(Object.values(v).reduce((a,b)=>a+b,0),s.valid_votes)}
+function assertHsinchuSixArchive(read,u,k,overlaps,held){
+ const p=read('reports/research-handoffs/20261225-hsinchu-six-original-scopes/proof.json'),b=k.split(':')[1];
+ assert.equal(k,'10004:'+b);assert.ok(!held);assert.equal(overlaps.length,1,'additional Hsinchu scope must have one exclusive formal witness');
+ const v=overlaps[0],hits=p.rows.filter(r=>r.ballot===b&&r.reportingKey===u.reportingKey);
+ assert.equal(hits.length,1,'additional Hsinchu exact reporting key required');const q=hits[0];
+ assert.equal(v.sourceId,'20261225-hsinchu-six-original-scopes');
+ assert.deepEqual([v.id,v.contestId,v.townOfficial,v.townCode,v.nameOfficial,v.sourceReportingKey,v.originalReportingKey,v.sourceCode,v.unitType,v.sourceGrain],[q.unitId,q.cid,q.town,q.townCode,q.labels.join('、'),q.reportingKey,q.reportingKey,null,q.labels.length===1?'village':'combined',q.sourceGrain]);
+ assert.deepEqual([u.contestId,u.townOfficial,sorted(u.originalMembers),u.workbookSha256],[q.cid,q.town,sorted(q.labels),p.sources.workbookSHA256]);
+ assert.deepEqual([v.stationIds,v.sourceRows,v.printedVillageLabels,v.statistics,Object.fromEntries(v.votes)],[[q.station],q.bookRows,q.labels,q.stats,q.votes]);
+ assert.equal(u.stationEvidence.length,1);
+ const e=u.stationEvidence[0];assert.deepEqual([e.station,e.rows??e.excelRows,e.originalLabelLines],[q.station,q.bookRows,q.rawLabelLines]);
+ assert.deepEqual([u.statisticsAfter,u.candidateVotesControlOnly],[q.stats,q.votes]);
+}
 function audit(read,old){
  const m=read(FILE),base=read('assets/village-elections/manifest.json'),history=read('assets/history-2026.json');
  assert.equal(m.date,'2026-11-28');assert.equal(m.office,'council');assert.equal(m.grain,GRAIN);assert.equal(m.sourceArchive.sha256,ZIP);
@@ -169,6 +182,10 @@ function audit(read,old){
    assert.deepEqual(sorted(v.stationIds),sorted(q.sourceRows.map(x=>x.station)));
    assert.deepEqual(v.statistics,u.statisticsAfter);assert.deepEqual(Object.fromEntries(v.votes),u.candidateVotesControlOnly);
    assert.deepEqual(v.statistics,q.statistics);assert.deepEqual(Object.fromEntries(v.votes),q.votes);
+  }else if(code==='10004'&&overlaps.some(v=>v.sourceId==='20261225-hsinchu-six-original-scopes')){
+   // Every overlapping #946 original row is one of six independently admitted
+   // exact keys: no zero-outside controls are present in this archive.
+   assertHsinchuSixArchive(read,u,k,overlaps,held);
   }else if(code==='10008'&&overlaps.some(v=>v.sourceId==='824-direct-zero-20261223')){
    const proof=read('reports/research-handoffs/20261223-nantou-824-direct-zero/proof.json').groups.filter(x=>x.ballot===b&&x.reportingKey===u.reportingKey);
    assert.ok(!held);assert.equal(proof.length,1);assert.equal(overlaps.length,1);const q=proof[0],v=overlaps[0];
@@ -197,5 +214,5 @@ function audit(read,old){
  assert.deepEqual(totals,m.totals);assert.equal(totals.rows,946);assert.equal(totals.statisticsFields,3784);assert.equal(totals.stationRows,1922);assert.equal(totals.zero,127);assert.equal(totals.combined,21);assert.equal(seenGroups.size,946);
  return {file:FILE,grain:GRAIN,groups:output,...totals,heldRows:0,controlStationRows:nrows,priorYilanResearchGroups:193,priorHsinchuResearchGroups:23,priorYilanDifferencesHeld:3,priorYilanWorkbookOnlyHeld:32};
 }
-module.exports={audit};
+module.exports={audit,assertHsinchuSixArchive};
 

@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 175,
+  "fixedHead": "24586e6d7b42ed56e1d40f99a2e0cfc0c7183fd8",
+  "branch": "research/1989-original-seat-notice-d482fac",
+  "baseline": "5f34b4fad051b20d6d7811d281c2618b70657be7",
+  "status": "already formally incorporated source-archive delivery only; closure candidate",
+  "originalScope": "The original PR explicitly delivers only the initial 1989-09-20 official seat announcement/transcription; no claim of subsequent correction, final applied quota, candidate return or legal geometry.",
+  "originalArchiveFiles": [
+    {
+      "path": "reports/research-handoffs/1989-september-original-seat-announcement.md",
+      "blob": "8c3e7a3e0f2756ecce857643a08bd8d1bab6da5f",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-september-original-seat-announcement/ORIGINAL-SOURCE-INTAKE.md",
+      "blob": "daa2b3061264cab2b6283068bef230b7ba77a0b4",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-september-original-seat-announcement/district-seats-and-reservations.csv",
+      "blob": "a8373e5e1fef076530bf30a120dab037729da567",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-september-original-seat-announcement/evidence.json",
+      "blob": "01845751aa26e50a3971e33cb3c64a70c73c6873",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-september-original-seat-announcement/original-quota-source-intake.json",
+      "blob": "a25aa38336ba71bff9859784b5ea1191bc5cf4de",
+      "exact": true
+    }
+  ],
+  "source": {
+    "url": "https://www.judicial.gov.tw/tw/communique/dl-30689-9fd6fc4d12e24f9aa73ea032f476cac9.html",
+    "noticeId": "七十八中選一字第二五九九〇號",
+    "noticeDate": "1989-09-20",
+    "reprint": "司法院公報第31卷第11期（1989年11月），印刷页28–35",
+    "sha256": "10935986a0259444f00fd20014cfd2413fa9db82146ab2e6bfcd8ee23ccb9a8a",
+    "transcriptionMethod": "直接逐格读扫描页 2–5；保留未印备注空值。 第 8 页核选期及侨选条。",
+    "pdfBytes": 296118,
+    "pdfPages": 8,
+    "pdfBlob": "902ddb4c15a8b89eda5b75a9ea13c665571bce28",
+    "archive": "sources/history-expansion/research/1989-september-original-seat-announcement/raw/official-gazette.pdf",
+    "actualBytes": 296118,
+    "actualSha256": "10935986a0259444f00fd20014cfd2413fa9db82146ab2e6bfcd8ee23ccb9a8a",
+    "actualGitBlob": "902ddb4c15a8b89eda5b75a9ea13c665571bce28",
+    "independentVisualPages": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "method": "Actual fixed-main binary fetched and rendered by current independent reviewer, groups and positive cells checked visually; parent separately fetched real Pages source and independently visually reviewed pages 3–5."
+  },
+  "originalTranscribedRowCounts": {
+    "legislative": {
+      "districts": 34,
+      "seats": 101,
+      "explicit_quota_cells": 0,
+      "explicit_women_seats": 0
+    },
+    "provincial-council": {
+      "districts": 24,
+      "seats": 77,
+      "explicit_quota_cells": 9,
+      "explicit_women_seats": 9
+    },
+    "council": {
+      "districts": 11,
+      "seats": 94,
+      "explicit_quota_cells": 10,
+      "explicit_women_seats": 11
+    }
+  },
+  "positiveRows": [
+    {
+      "office": "provincial-council",
+      "name": "台北縣",
+      "value": 1,
+      "page": 3,
+      "formalMatch": true
+    },
+    {
+      "office": "provincial-council",
+      "name": "桃園縣",
+      "value": 1,
+      "page": 3,
+      "formalMatch": true
+    },
+    {
+      "office": "provincial-council",
+      "name": "台中縣",
+      "value": 1,
+      "page": 3,
+      "formalMatch": true
+    },
+    {
+      "office": "provincial-council",
+      "name": "彰化縣",
+      "value": 1,
+      "page": 3,
+      "formalMatch": true
+    },
+    {
+      "office": "provincial-council",
+      "name": "雲林縣",
+      "value": 1,
+      "page": 3,
+      "formalMatch": true
+    },
+    {
+      "office": "provincial-council",
+      "name": "台南縣",
+      "value": 1,
+      "page": 3,
+      "formalMatch": true
+    },
+    {
+      "office": "provincial-council",
+      "name": "高雄縣",
+      "value": 1,
+      "page": 3,
+      "formalMatch": true
+    },
+    {
+      "office": "provincial-council",
+      "name": "屏東縣",
+      "value": 1,
+      "page": 4,
+      "formalMatch": true
+    },
+    {
+      "office": "provincial-council",
+      "name": "台中市",
+      "value": 1,
+      "page": 4,
+      "formalMatch": true
+    },
+    {
+      "office": "council",
+      "name": "台北市第1選舉區",
+      "value": 1,
+      "page": 4,
+      "formalMatch": true
+    },
+    {
+      "office": "council",
+      "name": "台北市第2選舉區",
+      "value": 2,
+      "page": 4,
+      "formalMatch": true
+    },
+    {
+      "office": "council",
+      "name": "台北市第3選舉區",
+      "value": 1,
+      "page": 4,
+      "formalMatch": true
+    },
+    {
+      "office": "council",
+      "name": "台北市第4選舉區",
+      "value": 1,
+      "page": 4,
+      "formalMatch": true
+    },
+    {
+      "office": "council",
+      "name": "台北市第5選舉區",
+      "value": 1,
+      "page": 4,
+      "formalMatch": true
+    },
+    {
+      "office": "council",
+      "name": "高雄市第1選舉區",
+      "value": 1,
+      "page": 5,
+      "formalMatch": true
+    },
+    {
+      "office": "council",
+      "name": "高雄市第2選舉區",
+      "value": 1,
+      "page": 5,
+      "formalMatch": true
+    },
+    {
+      "office": "council",
+      "name": "高雄市第3選舉區",
+      "value": 1,
+      "page": 5,
+      "formalMatch": true
+    },
+    {
+      "office": "council",
+      "name": "高雄市第5選舉區",
+      "value": 1,
+      "page": 5,
+      "formalMatch": true
+    },
+    {
+      "office": "council",
+      "name": "高雄市第6選舉區",
+      "value": 1,
+      "page": 5,
+      "formalMatch": true
+    }
+  ],
+  "groups": [
+    {
+      "group": "台灣省",
+      "seats": 58,
+      "source_women_reserved_seats": 5,
+      "pdf_page": 2
+    },
+    {
+      "group": "台北市",
+      "seats": 12,
+      "source_women_reserved_seats": 1,
+      "pdf_page": 2
+    },
+    {
+      "group": "高雄市",
+      "seats": 8,
+      "source_women_reserved_seats": 1,
+      "pdf_page": 2
+    }
+  ],
+  "blank": {
+    "sourcePage": 5,
+    "originalQuota": null,
+    "seats": 3,
+    "currentDerivedQuota": 0
+  },
+  "formalRuntime": {
+    "1989": {
+      "metric": [
+        9,
+        21
+      ],
+      "positive": 9,
+      "total": 9
+    },
+    "1994": {
+      "metric": [
+        0,
+        21
+      ],
+      "positive": 0,
+      "total": 9
+    },
+    "city": {
+      "metric": [
+        5,
+        6
+      ],
+      "quota": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          null
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "status": "conflict",
+      "taipei": 1215160
+    }
+  },
+  "actualRuntimeLoadedPaths": [
+    "config/election-data-requirements.json",
+    "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json",
+    "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+    "sources/history-expansion/early-election-aggregate-staging.json",
+    "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json",
+    "sources/history-expansion/provincial-council-kaohsiung-1989-official.json",
+    "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+    "sources/history-expansion/provincial-council-taipei-1989-official.json",
+    "sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json",
+    "sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json",
+    "sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json",
+    "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+    "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+    "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+    "assets/history-provincial-council-1994.json",
+    "reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json",
+    "assets/history-provincial-council-1994-adjudications.json",
+    "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json",
+    "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json",
+    "reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json",
+    "sources/history-expansion/kaohsiung-city-1989-independent-roster.json",
+    "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
+    "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+    "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json"
+  ],
+  "retainedTaskIds": [
+    "0de9847ee395deed46d17a0f",
+    "137bd921cd92d9c7215a7398",
+    "28e9d9deb2828c92c6d1d566",
+    "2ea696b263b88a9a97f723a8",
+    "34968862a7a15c0df4a63fa1",
+    "405db75e12e7033b0156b138",
+    "47122f6a40a98ca78b34eb7c",
+    "ab3006d59951f652800b2496",
+    "aee13d7f184d181c0e2d7fc2",
+    "c4a8be92e1eeaa36ab38f882",
+    "cc62204cc656de0eaca424f3",
+    "d2391a5ff19a8c7473e4bf92",
+    "fb54eab95389de3831b5f0b7"
+  ],
+  "retainedUnknowns": [
+    "1989 original-notice audit 13 records (12 regional provincial rows and national partial), 1994 original notice coverage 0/21; none removed.",
+    "Former Kaohsiung city council D4 quota note blank: 3 seats and existing derived quota 0, originalNotice null. Other historical boundary and scope disputes preserved.",
+    "Later amended notices and actual legal application / winner rosters not researched in this delivery. Legislative source group figures 5/1/1 remain group-only; not assigned to districts; original blank is never explicit zero."
+  ],
+  "previousArchiveClosureApproved": false,
+  "previousReplayGate": "The previous independent-replay.json with closureApproved=false is deliberately left byte-identical, including its runtime guard. This new review only verifies completed source archival scope after all five original PR artifacts and the independent source bytes appeared in formally deployed main; it does not reverse the old scope/election-law gate.",
+  "onlineVerification": [
+    {
+      "path": "sources/history-expansion/research/1989-september-original-seat-announcement/raw/official-gazette.pdf",
+      "blob": "902ddb4c15a8b89eda5b75a9ea13c665571bce28",
+      "bytes": 296118,
+      "status": "HTTP200 exact Git blob from independent root release executor"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+      "blob": "b3353885627ca562ee1dadb18fc2cb735971bdb2",
+      "bytes": 7005,
+      "status": "HTTP200 exact Git blob from independent root release executor"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+      "blob": "608729707d5082508361881690826094b25cfd4c",
+      "bytes": 18936,
+      "status": "HTTP200 exact Git blob from independent root release executor"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+      "blob": "1a6784a8e8525b2414cf61fd0feedc4a5e0cebc7",
+      "bytes": 74929,
+      "status": "HTTP200 exact Git blob from independent root release executor"
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

@@ -23325,6 +23325,284 @@
         "taskDelta": 0,
         "runtimeRecheck": "Actual fixed loader 4/4 positive/negative scope checks, only source/geography become true; boundary remains unverified."
       }
+    },
+    {
+      "number": 175,
+      "head": "24586e6d7b42ed56e1d40f99a2e0cfc0c7183fd8",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr175-initial-notice-source-archive-delivery",
+      "reviewedAtMain": "5f34b4fad051b20d6d7811d281c2618b70657be7",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "source:1989-09-20:CEC-25990#initial-announcement-archive",
+        "source:1989-09-20:CEC-25990#19-positive-quota-citations",
+        "source:1989-09-20:CEC-25990#three-group-level-quota-observations"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-september-original-seat-announcement.md",
+          "blob": "8c3e7a3e0f2756ecce857643a08bd8d1bab6da5f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/ORIGINAL-SOURCE-INTAKE.md",
+          "blob": "daa2b3061264cab2b6283068bef230b7ba77a0b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/district-seats-and-reservations.csv",
+          "blob": "a8373e5e1fef076530bf30a120dab037729da567"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/evidence.json",
+          "blob": "01845751aa26e50a3971e33cb3c64a70c73c6873"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/original-quota-source-intake.json",
+          "blob": "a25aa38336ba71bff9859784b5ea1191bc5cf4de"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr175-original-notice-narrow-scope.json",
+          "blob": "fdd161b20e864b3748a86b6db16d89194f1ee1fc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261220-1989-quota-original-source-status.json",
+          "blob": "bcc7ab7bdf9df2bc293289f3767129663a48c41a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/raw/official-gazette.pdf",
+          "blob": "902ddb4c15a8b89eda5b75a9ea13c665571bce28"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/verify_independent_replay.py",
+          "blob": "1b0ace562596b806577fcb1ff4c65ec43d79eec6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json",
+          "blob": "8a82e5651d870d657fc940a32de7b75e860c4cd0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "blob": "6a206949fd20a67976a4099d2e20ce3051734ef6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/early-election-aggregate-staging.json",
+          "blob": "9694f9464f6c84f50b0b0ae9d2c87d2bf4a99984"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json",
+          "blob": "2f925d8906f2ec29415ecf06571811561d37465c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-kaohsiung-1989-official.json",
+          "blob": "c8a2da92710ccf4f9c9d1d4923656a8aa6f69b35"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+          "blob": "a0ed8d607a9767039b3070c470cdcc8e2be0cb7e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-taipei-1989-official.json",
+          "blob": "982a3da7fc0ce38eec77575a20346f482e1bfbdb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json",
+          "blob": "869e37296aa0d5344b020dc7b3d6ead424e1dd7c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json",
+          "blob": "a15b905698f7956766415d243c9ed8b29359c5f5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json",
+          "blob": "98ee71a875d5d96ee8100db203af1adfb2b74c59"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+          "blob": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+          "blob": "608729707d5082508361881690826094b25cfd4c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+          "blob": "b3353885627ca562ee1dadb18fc2cb735971bdb2"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994.json",
+          "blob": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json",
+          "blob": "5754e2a8264e44cf510f7cb789ca853e856a6d33"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json",
+          "blob": "d4912fe6ec21601abd14e56ee67800a117eef6e7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json",
+          "blob": "090e8893f69ab0eeb26b6700356cb1f1a0f5684c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json",
+          "blob": "594250745800ca522adf286ca22e2d662b6136a0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/kaohsiung-city-1989-independent-roster.json",
+          "blob": "f5152772a3e160e598ab1214d5365304dfa0ed06"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
+          "blob": "c3fbbeb2d6266c5771897f1a93b30910b9b60ea3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+          "blob": "1a6784a8e8525b2414cf61fd0feedc4a5e0cebc7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json",
+          "blob": "004876a18f6b1f18d5cf86c3eb6ec4903c79c37e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "bdd639ff0d2fc878bceb53495569a02eff066ffb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-seat-map.js",
+          "blob": "fa1c1c84bf196682092e5c4bc928fa572d853fa6"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-provincial-council.js",
+          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-early-provincial-city-quota.test.cjs",
+          "blob": "31e3c4593cd54031f9855726cafbe1380546a839"
+        }
+      ],
+      "release": {
+        "releasePR": 1368,
+        "releaseHead": "b687ba508fc3dabc4d4af2f006608ab7f3605f11",
+        "mergeSha": "5f34b4fad051b20d6d7811d281c2618b70657be7",
+        "regressionRun": 51744208176,
+        "visualRun": 51744208196,
+        "pagesRun": 51746374525,
+        "verifyLiveRun": 51746376296
+      },
+      "exclusions": [
+        "1989 original-notice audit 13 records (12 regional provincial rows and national partial), 1994 original notice coverage 0/21; none removed.",
+        "Former Kaohsiung city council D4 quota note blank: 3 seats and existing derived quota 0, originalNotice null. Other historical boundary and scope disputes preserved.",
+        "Later amended notices and actual legal application / winner rosters not researched in this delivery. Legislative source group figures 5/1/1 remain group-only; not assigned to districts; original blank is never explicit zero."
+      ],
+      "review": {
+        "originalScopeProof": "reports/research-handoffs/20261225-pr175-original-notice-narrow-scope.json",
+        "exactOriginalArchiveFiles": 5,
+        "positiveQuotaRows": 19,
+        "retainedTaskKeys": [
+          "0de9847ee395deed46d17a0f",
+          "137bd921cd92d9c7215a7398",
+          "28e9d9deb2828c92c6d1d566",
+          "2ea696b263b88a9a97f723a8",
+          "34968862a7a15c0df4a63fa1",
+          "405db75e12e7033b0156b138",
+          "47122f6a40a98ca78b34eb7c",
+          "ab3006d59951f652800b2496",
+          "aee13d7f184d181c0e2d7fc2",
+          "c4a8be92e1eeaa36ab38f882",
+          "cc62204cc656de0eaca424f3",
+          "d2391a5ff19a8c7473e4bf92",
+          "fb54eab95389de3831b5f0b7"
+        ],
+        "verifiedPublic": "4/4 HTTP200 exact current main independently fetched by main release executor; both main and parent original PDF visual read",
+        "netNew": 0,
+        "taskDelta": 0,
+        "runtimeRecheck": "1989 provincial [9,21], 1994 [0,21], former Kaohsiung [5,6]; D4 [0,null] remains. Prior closureApproved=false replay unchanged as runtime guard."
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"

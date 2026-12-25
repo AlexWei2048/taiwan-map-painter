@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-25",
+  "baseCommit": "457c88d25228ec150ff547890f6de12d3a76cc74",
+  "baseDataBlob": "f63e190caa9bb729d200f5673b7d269f63c04646",
+  "taskId": "8204fee285aeb903ae2f2e6c",
+  "target": {
+    "year": 1994,
+    "electionDate": "1994-01-29",
+    "office": "council",
+    "county": "基隆市",
+    "district": 7,
+    "scope": "信義區",
+    "candidateId": "1994-council-counties:基隆市:regional:第7选举区:2",
+    "originalName": "陳茂松",
+    "ballotNumber": 2,
+    "votes": 851,
+    "party": "中國國民黨",
+    "elected": false,
+    "oldGender": "",
+    "newGender": "男",
+    "targetBirthDate": null
+  },
+  "sources": [
+    {
+      "id": "cec-2014",
+      "url": "https://eebulletin.cec.gov.tw/103/21%E5%9F%BA%E9%9A%86%E5%B8%82/%E6%9D%91%E9%87%8C%E9%95%B7/%E4%BF%A1%E7%BE%A9%E5%8D%80%2019.pdf",
+      "httpStatus": 200,
+      "byteLength": 1178979,
+      "sha256": "c27d03aa7031d9da077507d800d35e781bdfa38f4d7b2006a7b22827a00fdbfe",
+      "locator": "PDF 1",
+      "observed": {
+        "name": "陳茂松",
+        "gender": "男",
+        "birthROC": "37/12/15",
+        "birthPlace": "臺灣省基隆市",
+        "party": "中國國民黨",
+        "scope": "基隆市信義區孝深里",
+        "candidateNumber": 1,
+        "experience": [
+          "信義區孝深里里長（六屆）",
+          "國民黨孝深里區分部常委"
+        ]
+      }
+    },
+    {
+      "id": "cec-2010",
+      "url": "https://web.cec.gov.tw/api/file/571b5910-21bb-417a-9001-e115507002e5.pdf",
+      "httpStatus": 200,
+      "byteLength": 53099565,
+      "sha256": "fb07d7c1282de6c01e0b100e01762214620c7690dd37278361a7c32c37517e2e",
+      "locator": "PDF 197",
+      "observed": {
+        "name": "陳茂松",
+        "gender": "男",
+        "birthROC": "37/12/15",
+        "party": "中國國民黨",
+        "scope": "基隆市信義區孝深里",
+        "votes": 492
+      }
+    },
+    {
+      "id": "city-tally",
+      "url": "https://www.klcg.gov.tw/wSite/public/Attachment/022/f1638788734051.pdf",
+      "httpStatus": 200,
+      "byteLength": 930102,
+      "sha256": "cbdc1e5311d24bc911a0817c2d8ce52489f6e314b337e4219c7db38da6be6310",
+      "locator": "PDF 33–34 表3-9 第十三屆 83/01/29，來源中選會",
+      "observed": {
+        "candidateCount": 71,
+        "male": 64,
+        "female": 7,
+        "validVotes": 148355,
+        "elected": 28,
+        "electedMale": 25,
+        "electedFemale": 3
+      }
+    },
+    {
+      "id": "cross-district-name-disambiguation",
+      "url": "https://votetw.com/data/candidate/%E9%99%B3%E8%8C%82%E6%9D%BE",
+      "locator": "2010/2014基隆市信義區孝深里；另有臺中市神岡區庄前里及嘉義市議員同名。",
+      "observed": "同名異人存在，不能僅靠姓名；本裁定限同市、同一歷史行政區、同推薦政黨和官方地方履歷。"
+    }
+  ],
+  "sourceReview": {
+    "primary": {
+      "nccu": {
+        "state": "no_record",
+        "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+        "locator": "公開縣市議員索引1998起，未見1994基隆逐人資料，限該索引"
+      },
+      "taiwanvotes": {
+        "state": "unchecked",
+        "url": "https://www.taiwanvotes.tw/",
+        "locator": "本輪搜索未定位1994基隆逐人原表；未確認站內所有資料"
+      },
+      "cec": {
+        "state": "no_record",
+        "url": "https://db.cec.gov.tw/ElecTable/Election?type=CountyCouncilMember",
+        "locator": "公開縣市議員資料索引未見1994；後續2010、2014直接原件已讀，非1994原件"
+      }
+    },
+    "external": [
+      {
+        "id": "cec-2014",
+        "value": "男"
+      },
+      {
+        "id": "cec-2010",
+        "value": "男"
+      },
+      {
+        "id": "city-tally",
+        "note": "只校驗範圍，不分配未知性別"
+      }
+    ],
+    "adjudication": {
+      "value": "男",
+      "method": "cross_election_geographic_party_match",
+      "evidenceIds": [
+        "cec-2014",
+        "cec-2010",
+        "city-tally"
+      ],
+      "reason": "精確姓名、同基隆市信義區、同推薦政黨及地方公共履歷；兩官方後續原件同日期與地理，排除其他縣市同名。1994原候選生日未著錄，因此不聲稱原件直接核驗。",
+      "reviewedAt": "2026-12-25"
+    }
+  },
+  "checks": {
+    "existingCityCandidates": 71,
+    "uniqueCandidateKeys": 71,
+    "uniqueNames": 71,
+    "cityCandidateVotes": 148355,
+    "elected": 28,
+    "genderBefore": {
+      "male": 44,
+      "female": 5,
+      "missing": 22
+    },
+    "genderAfter": {
+      "male": 45,
+      "female": 5,
+      "missing": 21
+    },
+    "unchangedScopeVotes": 19268,
+    "changedFields": 1
+  },
+  "holds": [
+    "吳寶玉、賴翠霞同屆身份證據仍未充分；其餘未知性別不按統計差額推算",
+    "不新增里長選舉，不改票數、政黨、當選、現任欄位"
+  ]
+}

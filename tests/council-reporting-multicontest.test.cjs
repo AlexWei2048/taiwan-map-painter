@@ -14,7 +14,7 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
  const added=index.regular.filter(x=>x.year===2026&&x.office==='council'&&['10008','10004','10002','10014'].includes(x.countyCode)&&['plains','mountain'].includes(x.ballot));
  assert.equal(added.length,8);assert.ok(added.every(x=>x.reportingUnitsFile&&x.state==='partial'));
  assert.ok(added.filter(x=>x.countyCode==='10008').every(x=>x.file&&x.status.statistics==='partial'));
- for(const [ballot,units,cells,archiveOnly,linked,singles,whole] of [['plains',170,340,19,167,167,3],['mountain',178,772,12,160,176,2]]){
+ for(const [ballot,units,cells,archiveOnly,linked,singles,whole] of [['plains',174,348,15,171,168,6],['mountain',180,782,10,162,176,4]]){
   const h=added.find(x=>x.countyCode==='10004'&&x.ballot===ballot);
   assert.deepEqual([h.file,h.units,h.cells,h.status.statistics,h.reportingArchiveRowsIncludedInFormal,h.reportingArchiveOnlyRows,h.matched,h.combinedReferences,h.exactBoundaries],['assets/village-elections/2026-council-'+ballot+'/10004.json',units,cells,'partial_verified',linked,archiveOnly,singles,whole,0]);
  }
@@ -56,5 +56,20 @@ test('Reject a whole-group witness whose original reporting key, station, member
   for(const mutate of [x=>x.sourceReportingKey='unproved',x=>x.stationIds[0]='0000',x=>x.printedVillageLabels[0]='虚构村',x=>x.statistics.valid_votes++]){
    assert.throws(()=>audit(p=>{const o=read(p);if(p===target)mutate(o.units.find(u=>u.sourceId==='20261224-hcyl-original-combined'));return o},prior));
   }
+ }
+});
+
+test('Six new Hsinchu witnesses match only exact #946 archive keys and preserve old controls',()=>{
+ const exact=require('../scripts/council-reporting-multicontest-audit.cjs').assertHsinchuSixArchive;
+ const proof=read('reports/research-handoffs/20261225-hsinchu-six-original-scopes/proof.json');
+ for(const b of ['plains','mountain']){
+  const a=read('assets/village-precincts/2026-council-reporting-10004-'+b+'.json'),s=read('assets/village-elections/2026-council-'+b+'/10004.json');
+  const rows=proof.rows.filter(r=>r.ballot===b);let checks=0;
+  for(const q of rows){const u=a.units.find(x=>x.reportingKey===q.reportingKey),v=s.units.find(x=>x.id===q.unitId);assert.ok(u&&v);exact(read,u,'10004:'+b,[v],false);checks++;
+   for(const mutate of [x=>x.sourceReportingKey='wrong',x=>x.stationIds[0]='0000',x=>x.printedVillageLabels.pop(),x=>x.votes[0][1]++,x=>x.sourceRows.pop()]){const z=structuredClone(v);mutate(z);assert.throws(()=>exact(read,u,'10004:'+b,[z],false));}
+   const z=structuredClone(u);z.reportingKey='wrong';assert.throws(()=>exact(read,z,'10004:'+b,[v],false));
+   assert.throws(()=>exact(read,u,'10004:'+b,[v,v],false));assert.throws(()=>exact(read,u,'10004:'+b,[v],true));
+  }
+  assert.equal(checks,b==='plains'?4:2);
  }
 });

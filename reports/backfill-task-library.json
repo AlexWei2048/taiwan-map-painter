@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "cf2ef4233d5610abb2a78714fc3c6e4fb8952061",
+  "revision": "3925429cf4fe012126949203ea5b0b2c47faa1e1",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5472,
+  "taskCount": 5471,
   "byPriority": {
     "P0": 486,
     "P1": 313,
     "P2": 193,
     "P3": 3716,
-    "P4": 764
+    "P4": 763
   },
   "byYear": {
     "1989": 639,
     "1990": 250,
     "1991": 259,
     "1992": 115,
-    "1994": 1668,
+    "1994": 1667,
     "1995": 78,
     "1996": 170,
     "1998": 279,
@@ -42,7 +42,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1742,
+    "council": 1741,
     "legislative": 1128,
     "provincial-council": 298,
     "township": 829,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 51,
-    "missing": 1044,
+    "missing": 1043,
     "unverified": 4137,
     "partial": 240
   },
@@ -129254,28 +129254,6 @@
       "recordId": "1994-council-counties:屏东县:regional:第1选举区:4",
       "name": "黄昌源",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "8204fee285aeb903ae2f2e6c",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "基隆市",
-      "district": "第7选举区",
-      "recordId": "1994-council-counties:基隆市:regional:第7选举区:2",
-      "name": "陈茂松",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
