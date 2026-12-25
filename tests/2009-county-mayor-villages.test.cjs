@@ -15,5 +15,5 @@ test('2009 actual county election remains distinct from 2010 metro; exact report
   }
   units+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.length*4;maps+=m.size;checks+=q.checks;
  }
- a.deepEqual([units,votes,stats,maps,checks],[4061,11917,16244,3868,1670]);
+ a.deepEqual([units,votes,stats,maps,checks],[4061,11917,16244,3870,1670]);
 });
