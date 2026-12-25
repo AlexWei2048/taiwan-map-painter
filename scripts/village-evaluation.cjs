@@ -233,7 +233,23 @@ function publish(read,save,report,tasks,recorded,summary){
   }
  }
  for(const r of recorded.filter(r=>r.year===1992&&r.office==='legislative'&&r.ballot==='regional')){
-  const s=read(r.file);if(s.coverageScope!=='legislative1992_tv_nccu_checked_towns')throw Error('1992区域民代原表范围错误');
+  const s=read(r.file);
+  if(s.coverageScope==='matsu1992_contemporary_village_group_returns'){
+   const verified=reconcile(s),scope=read('reports/research-handoffs/20261225-matsu1992-village-returns.json').sourceReplay;
+   if(s.countyCode!=='09007'||s.county!=='连江县'||s.electionDate!=='1992-12-19'||s.nature!=='regular'||s.units.length!==13||r.partialStatisticsUnits!==13||r.missingStatisticsCells!==39||verified.checks!==54||verified.issues.some(i=>i.state!=='unknown')||JSON.stringify(scope.countyMixedBallots.mountain)!=='[3,2,2,0]')throw Error('1992马祖同期原组范围核验不符');
+   r.state='partial';r.status.votes='partial_verified';r.status.statistics='partial';r.status.parents='partial_verified';
+   // Whole-island or whole-township reporting scopes remain intact; keep village-scope followup on the two affected town rows.
+   for(const t of tasks.filter(x=>x.dataFile===r.file&&['莒光乡','东引乡'].includes(x.town)))if(!t.fields.includes('remaining_village_scope'))t.fields.push('remaining_village_scope');
+   // Mountain ballot exists; plains village applicability is not established. Never label an unproved ballot missing or split the regional totals.
+   for(const ballot of ['plains','mountain']){
+     const id=r.year+'-legislative-'+ballot+':'+r.countyCode;if(regular.some(x=>x.id===id)||recorded.some(x=>x.id===id))continue;
+     const state=ballot==='mountain'?'missing':'unknown';
+     regular.push({id,year:r.year,date:r.date,office:r.office,county:r.county,countyCode:r.countyCode,ballot,state,expectedVillages:null,status:ballot==='mountain'?{...all('unknown'),votes:'missing',statistics:'missing'}:all('unknown')});
+     tasks.push({id:'village:'+id,year:r.year,office:r.office,ballot,county:r.county,state:'pending',fields:ballot==='mountain'?['original_returns','village_statistics','election_date_roster','boundary','mapping']:['applicable_ballot_scope']});
+   }
+   continue;
+  }
+  if(s.coverageScope!=='legislative1992_tv_nccu_checked_towns')throw Error('1992区域民代原表范围错误');
   if(s.coverage.status==='partial'){
    r.state='partial';r.status.votes='partial_verified';
    for(const t of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+t.district+':'+t.town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town:t.town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
