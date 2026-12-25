@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-25",
+  "number": 436,
+  "head": "094853676727f158bd4fc65613ab5fd01452cc9c",
+  "branch": "research/2008-xizhou-third-candidate-evidence",
+  "verifiedAtMain": "bbbeeedb35168872ee7bddd27927ac91dc43c37d",
+  "candidateBase": "10fd375055134417ad7961ce6d683cd5c5bd527a",
+  "scope": "Only original research delivery third candidate retrospective name / cross-election gender lead and 1994 Waipu archive reference; no official final roster, return, nomination, or map claim.",
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/20261208-xizhou2008-candidate-roster-evidence.md",
+      "blob": "eb1d07c052f5cedb052b68e985d4b9139bf3f742",
+      "archive": "copy unchanged"
+    },
+    {
+      "path": "sources/history-expansion/research/2008-xizhou-by-election-third-candidate/evidence.json",
+      "blob": "81829a9624729893d7ac0acffe0ba64b1d124b78",
+      "archive": "copy unchanged"
+    },
+    {
+      "path": "sources/history-expansion/research/2008-xizhou-by-election-third-candidate/verify.py",
+      "blob": "b1c785d68b434a882971b08ae7f1cfda517d607a",
+      "archive": "copy unchanged"
+    }
+  ],
+  "priorAcceptedScope": {
+    "pr501": {
+      "head": "c77ce837878e816b815ec3b2dd8bc3613a54192e",
+      "state": "closed",
+      "acceptance": "reports/research-handoffs/20261208-main-xizhou2008-acceptance.md",
+      "blob": "226fcff224d5b80514e0b1706dd82feadfb7e22b"
+    },
+    "pr556": {
+      "head": "2683293ba24855ed60482bace06575ae60611d76",
+      "state": "closed",
+      "acceptance": "reports/research-handoffs/20261209-main-lienchiang-xizhou-evidence-acceptance.md",
+      "blob": "11ac2f74e93d67579fa551ed832a009a25d1a2ae"
+    }
+  },
+  "formalRow": {
+    "number": null,
+    "name": "江淑芬",
+    "gender": "女",
+    "party": null,
+    "votes": null,
+    "elected": null,
+    "incumbent": null,
+    "source": "https://reader.turnnewsapp.com/ct/20220325/b09aa9/q1rfmjaymjazmjvfqtlfna2/share",
+    "nameSource": "https://www.5ch.com.tw/news.php?act=view&id=267",
+    "genderSource": "https://www.chc.moj.gov.tw/296309/296339/296347/971632/990603/",
+    "participationSourceStatus": "retrospective-press-primary-pending",
+    "evidenceReport": "sources/history-expansion/research/20261208-xizhou-2008-by-election-third-candidate/evidence.json"
+  },
+  "gazetteRow": {
+    "number": null,
+    "name": "江淑芬",
+    "gender": "女",
+    "party": null,
+    "votes": null,
+    "elected": null,
+    "incumbent": null,
+    "source": "https://reader.turnnewsapp.com/ct/20220325/b09aa9/q1rfmjaymjazmjvfqtlfna2/share",
+    "nameSource": "https://www.5ch.com.tw/news.php?act=view&id=267",
+    "genderSource": "https://www.chc.moj.gov.tw/296309/296339/296347/971632/990603/",
+    "participationSourceStatus": "retrospective-press-primary-pending",
+    "evidenceReport": "sources/history-expansion/research/20261208-xizhou-2008-by-election-third-candidate/evidence.json"
+  },
+  "formalRoster": {
+    "rosterComplete": false,
+    "expectedCandidates": 3,
+    "notes": "彰化县选委会第254次会议总干事报告称2008-01-19投开票完竣，呂炉山得5,331票当选；讨论第1案审定通过。第252次确认林連堂等3人登记及审定、溪州乡设25个投开票所；会议正文只点出林連堂姓名。第3人正式名册未核、落选票、所有号次/当届推荐或投票概况；同日南安里不属本站乡镇市区长补选。 2026-12-08：研究 #501；2022-03-25《中国时报》回顾报道载江淑芬曾参加本次补选，2007-11-23同期报道仅证参选意向；2022年彰化检方公开候选名单确认同地同职候选人性别。第三人作为报载参选线索列示，不等同当届正式候选名单；3人名册仍未核齐。号次、正式推荐、当选标记及得票不推断。",
+    "rows": [
+      {
+        "number": null,
+        "name": "呂炉山",
+        "gender": "男",
+        "party": null,
+        "votes": 5331,
+        "elected": true,
+        "source": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html",
+        "winnerSource": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html",
+        "voteSource": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html",
+        "genderSource": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html",
+        "winnerSourceStatus": "county-commission-meeting"
+      },
+      {
+        "number": null,
+        "name": "林連堂",
+        "gender": "男",
+        "party": null,
+        "votes": null,
+        "elected": false,
+        "source": "https://web.cec.gov.tw/api/file/9c7e19e2-1cbb-4c2b-bfbd-1dd2a0dc7e91.html",
+        "genderSource": "https://web.cec.gov.tw/api/file/9c7e19e2-1cbb-4c2b-bfbd-1dd2a0dc7e91.html"
+      },
+      {
+        "number": null,
+        "name": "江淑芬",
+        "gender": "女",
+        "party": null,
+        "votes": null,
+        "elected": null,
+        "incumbent": null,
+        "source": "https://reader.turnnewsapp.com/ct/20220325/b09aa9/q1rfmjaymjazmjvfqtlfna2/share",
+        "nameSource": "https://www.5ch.com.tw/news.php?act=view&id=267",
+        "genderSource": "https://www.chc.moj.gov.tw/296309/296339/296347/971632/990603/",
+        "participationSourceStatus": "retrospective-press-primary-pending",
+        "evidenceReport": "sources/history-expansion/research/20261208-xizhou-2008-by-election-third-candidate/evidence.json"
+      }
+    ],
+    "verifiedWinnerVoteEvidence": {
+      "meeting": 254,
+      "source": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html",
+      "sourceSha256": "460c1ade42f377da990d35af48a7a99d91dffe2b798b8d972d0e983b088cb692",
+      "locator": "捌 一（一）及玖 第一案",
+      "qualificationMeeting": 252,
+      "qualificationSource": "https://web.cec.gov.tw/api/file/9c7e19e2-1cbb-4c2b-bfbd-1dd2a0dc7e91.html",
+      "qualificationSha256": "e57711767e8be2da47fc42b065ea4695ac5491a6d14d095a39b1cf476a19cb68",
+      "qualificationLocator": "捌 一（一）及玖 第一、七案",
+      "voteDayPreparationSource": "https://web.cec.gov.tw/api/file/12f69b95-a3ed-4860-bd76-610824773204.html",
+      "voteDayPreparationSha256": "20a20b354ba4f0d7fc3a041921969f0e6946fd51236bab69ca3b1fbec8fe2e6a",
+      "winnerVote": 5331,
+      "pollingStations": 25
+    }
+  },
+  "sourceCorrection": "Original #436 labels its 2022 URL as a township chief bulletin but path is for village chief. Do not follow or rely on that URL. The accepted #501 evidence instead cites actual 2018 township chief official bulletin and 2022 prosecutor public list; source precedence uses the accepted corrected evidence, and original research artifacts retained unaltered only for provenance.",
+  "sourceRecheck": {
+    "countyResult": "Public web index original 254th meeting text read directly: 97-01-19 ballots completed; 呂炉山 5331 votes, candidate list approved; no new candidates inferred. Direct raw device requests timed out, not byte verified.",
+    "countyRegistration": "Current direct device request timed out; archived independent #501 corrected evidence retains SHA256 and exact count of 3.",
+    "retrospective": "Archived #501 evidence and existing formal provenance; no fresh full-text claim.",
+    "gender": "Official prosecutor and 2018 official bulletin evidence already in accepted corrected dossier. No 2022 village chief election imported."
+  },
+  "runtime": {
+    "errors": [],
+    "completeness": {
+      "id": "by:township:2008-01-19:彰化县:溪州鄉",
+      "office": "township",
+      "year": 2008,
+      "date": "2008-01-19",
+      "county": "彰化县",
+      "district": "溪州鄉",
+      "source": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "partialRoster": {
+        "count": 3,
+        "expected": 3,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html"
+      },
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    }
+  },
+  "retainedTaskKeys": [
+    "by:township:2008-01-19:彰化县:溪州鄉#tickets",
+    "village:by:township:2008-01-19:彰化县:溪州鄉",
+    "bb16257672f458ba69568ea9"
+  ],
+  "waipuTask": {
+    "taskId": "bb16257672f458ba69568ea9",
+    "year": 1994,
+    "office": "township",
+    "electorate": "regional",
+    "level": "town",
+    "county": "臺中縣",
+    "district": "外埔鄉",
+    "recordId": "臺中縣|外埔鄉",
+    "name": "",
+    "field": "candidate_results",
+    "auditStatus": "partial",
+    "collectionState": "gap",
+    "verificationState": "pending",
+    "sources": [
+      "reports/1994-township-backfill-queue.json"
+    ],
+    "notes": [
+      "参照名录待当届公告核定；已有证据：winner_record、other_candidate_record、complete_candidate_roster、profile_record、complete_turnout_profile、candidate_count；待补完整票表，不能视为整个选区毫无资料。"
+    ],
+    "priority": "P1",
+    "research": null,
+    "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+  },
+  "waipuArchive": {
+    "path": "reports/1994-waipu-source-reconciliation-20261130.json",
+    "blob": "81f51e81fa2cdc8cea33de070d6ba83e338a74b5",
+    "originalReferencePages": [
+      122,
+      175,
+      190,
+      193,
+      200
+    ],
+    "candidateVoteSum": 15501,
+    "ballotsMinusInvalid": 15491,
+    "reportedValid": 15050,
+    "note": "Unresolved numeric conflict all official fields pending; no reallocation."
+  },
+  "onlineVerification": {
+    "status": "verified",
+    "verifiedBy": "Main release executor independent HTTP fetch",
+    "verifiedAt": "2026-12-25 13:34 Asia/Shanghai",
+    "note": "Five paths actual HTTP200 and Git blob byte hashes exact against main bbbeeedb. This subagent's separate direct HTTP attempts timed out; no false claim of own network verification.",
+    "paths": [
+      {
+        "path": "assets/history-by-elections.json",
+        "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+        "httpStatus": 200,
+        "exact": true
+      },
+      {
+        "path": "sources/history-by-election-gazette-returns.json",
+        "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d",
+        "httpStatus": 200,
+        "exact": true
+      },
+      {
+        "path": "history-by-election-core.js",
+        "blob": "36f3b51efef0a6547f5a69438defbc2411664896",
+        "httpStatus": 200,
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/20261208-xizhou-2008-by-election-third-candidate/evidence.json",
+        "blob": "1350069ffa253807ae4e91dbff9de9923030e931",
+        "httpStatus": 200,
+        "exact": true
+      },
+      {
+        "path": "reports/1994-waipu-source-reconciliation-20261130.json",
+        "blob": "81f51e81fa2cdc8cea33de070d6ba83e338a74b5",
+        "httpStatus": 200,
+        "exact": true
+      }
+    ]
+  },
+  "netNew": 0,
+  "taskDelta": 0
+}

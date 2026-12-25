@@ -8269,22 +8269,21 @@
       "number": 461,
       "head": "c83f38382b2d6a70880156688618b9b21b5c6b81",
       "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（正式发布执行者）",
-      "reviewedAtMain": "95c7c6627f861b3c7cbdd3566fb7ccb0ea475d1f",
-      "reviewId": "20261221-pr461-live-tenure-partial-0600",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr461-four-tenure-fields-provisional-lead-only",
+      "reviewedAtMain": "bbbeeedb35168872ee7bddd27927ac91dc43c37d",
       "scope": "data",
       "disposition": "verified",
-      "closureApproved": false,
-      "freezeApproved": false,
+      "closureApproved": true,
+      "freezeApproved": true,
       "taskKeys": [
-        "by:township:2008-01-26:云林县:斗六市#tickets",
-        "by:township:2007-12-01:台南县:柳營鄉#tickets",
-        "by:township:2000-03-18:彰化县:線西鄉#tickets"
+        "by:township:2000-03-18:彰化县:線西鄉#tenure:黃漢鉛",
+        "by:township:2008-01-26:云林县:斗六市#tenure:高孟定",
+        "by:township:2008-01-26:云林县:斗六市#tenure:周秀月",
+        "by:township:2008-01-26:云林县:斗六市#tenure:陳慶興",
+        "吳金松#provisional-succession-lead"
       ],
-      "remaining": [
-        "四项现任已正式采用，柳营仍只存补选接任线索；未获正式当选结果附件，不补票数、号次、推荐或完整统计。",
-        "线西与斗六两场正式票表和统计未由本回执补齐。不批准关闭或冻结。"
-      ],
+      "remaining": [],
       "dependencies": [
         {
           "kind": "rule",
@@ -8314,7 +8313,7 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
         },
         {
           "kind": "rule",
@@ -8322,14 +8321,9 @@
           "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
         },
         {
-          "kind": "production",
-          "path": "assets/history-by-elections.json",
-          "blob": "11950cade350eb6daa31c17dae04d8596111297e"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-by-election-core.js",
-          "blob": "56290de1128f82eacb1a0ff8c2085ab36760a6fd"
+          "kind": "audit",
+          "path": "reports/research-handoffs/local-by-election-tenure-2000-2008.md",
+          "blob": "f7ec3c364ad57b843360c115cac7dc5b0f4abba5"
         },
         {
           "kind": "evidence",
@@ -8337,15 +8331,89 @@
           "blob": "0440f4f9d4ff1c7d029f72c54adbf57397902948"
         },
         {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/local-by-election-tenure-2000-2008/verify.py",
+          "blob": "896286613d0431f7856bc1588847095d45897850"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr461-tenure-provisional-lead-deliverable.json",
+          "blob": "dcfc28ca4bca86507ce308386cc6c33bd1f67d24"
+        },
+        {
           "kind": "audit",
           "path": "reports/pr-backlog/20261221-pr461-tenure-live-partial-0600.json",
           "blob": "630885e9db134fc67372f54368cadd13e678c125"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-liuying-incumbency-lead/evidence.json",
+          "blob": "0948895666bec5c466360650674fd7c837b792fb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2008-douliu-by-election-identity-and-tenure/evidence.json",
+          "blob": "da89761efe8d494b9f4d348ee7d9e4ae19e2560b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/changhua-xianxi-by-election-evidence/evidence.json",
+          "blob": "9dac25468e38035dc77baa84e64496dcb38cba47"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "36f3b51efef0a6547f5a69438defbc2411664896"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "87294972b7582c748eae11c547f16ad0db77f4e2"
         }
       ],
+      "release": {
+        "releasePR": 1365,
+        "releaseHead": "23cf3404068021a86f90c80bfa861ee4fe8b4a1e",
+        "mergeSha": "bbbeeedb35168872ee7bddd27927ac91dc43c37d",
+        "regressionRun": 51725734725,
+        "visualRun": 51725734747,
+        "pagesRun": 51728021242,
+        "verifyLiveRun": 51728022784
+      },
+      "exclusions": [
+        "All three complete ticket scopes and village scopes remain pending; no votes, statistics, legal maps or recommendation fields added.",
+        "Reported succession is not official elected=true. Do not transfer ballot number/party/votes or incumbency from 2005.",
+        "Prior receipt explicitly withheld broader closure; new exact archive and scope-equivalence demonstrate original PR only delivered four tenure values and preliminary lead, not certified results."
+      ],
       "review": {
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-pr461-tenure-live-partial-0600.json",
-        "alreadyPublished": 4,
-        "netNew": 0
+        "scopeProof": "reports/research-handoffs/20261225-pr461-tenure-provisional-lead-deliverable.json",
+        "originalArchiveScopeOnly": true,
+        "exactOriginalArchiveFiles": 3,
+        "verifiedExistingTenureFields": 4,
+        "verifiedProvisionalLead": 1,
+        "retainedTaskKeys": [
+          "by:township:2008-01-26:云林县:斗六市#tickets",
+          "by:township:2007-12-01:台南县:柳營鄉#tickets",
+          "by:township:2000-03-18:彰化县:線西鄉#tickets",
+          "village:by:township:2008-01-26:云林县:斗六市",
+          "village:by:township:2007-12-01:台南县:柳營鄉",
+          "village:by:township:2000-03-18:彰化县:線西鄉"
+        ],
+        "verifiedPublic": "4/4 independent HTTP byte hashes match fixed main",
+        "netNew": 0,
+        "taskDelta": 0,
+        "previousPartialReceipt": "20261221-pr461-live-tenure-partial-0600",
+        "runtimeRecheck": "B.validate 0, all 3 ticket tasks pending and official elected status of Liuying null."
       }
     },
     {
@@ -11225,23 +11293,20 @@
       ]
     },
     {
-      "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewedAtMain": "f2ef1e0a7b354851435c0f42526fb9a54f3ca7c6",
-      "scope": "data",
-      "disposition": "verified",
-      "closureApproved": false,
-      "freezeApproved": false,
       "number": 622,
       "head": "8afb4cfce79811a074eb01417434edd66dfe96db",
-      "reviewId": "20261221-pr622-xianxi-signed-winner-partial-live",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr622-xianxi-original-stamped-notice-only",
+      "reviewedAtMain": "bbbeeedb35168872ee7bddd27927ac91dc43c37d",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
       "taskKeys": [
         "by:township:2007-04-15:彰化县:線西鄉#certified-winner-notice"
       ],
-      "remaining": [
-        "黄宝川票数及当届推荐、两人号次和四项投票统计原表未取得，目录和已证实当选行不能代替完整票表。",
-        "公告同页两个村里长事项不在本项目范围。"
-      ],
+      "remaining": [],
       "dependencies": [
         {
           "kind": "rule",
@@ -11271,12 +11336,47 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
         },
         {
           "kind": "rule",
           "path": "scripts/pr_review_cache.py",
           "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261211-2007-xianxi-certified-notice.md",
+          "blob": "76ca1d3d50659765794ade7a5869e2bf51fdde43"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/REPLAY.md",
+          "blob": "1992ba1e52a4373c7d7967be21b747bda3a4291b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/evidence.json",
+          "blob": "3fc2a04a1bdc49b9c28fcba83136702d99ff2bd1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/existing-data-replay.json",
+          "blob": "39c236b30b042d00c5d6594656d3058f12f84c7c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/replay-main-and-minutes.py",
+          "blob": "c1c07f8b37dd02ce3d9117e70bddf6f3a6e5e100"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/verify.py",
+          "blob": "fd585c35de169cb59928f91eabbd2be797c9205a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr622-xianxi-original-announcement-deliverable.json",
+          "blob": "5fa952ea608475936a6dd1faeb0acaa215686332"
         },
         {
           "kind": "evidence",
@@ -11285,23 +11385,8 @@
         },
         {
           "kind": "evidence",
-          "path": "sources/history-by-election-gazette-returns.json",
-          "blob": "e70d6217bb181e323182e61f2d9bda894119212c"
-        },
-        {
-          "kind": "production",
-          "path": "assets/history-by-elections.json",
-          "blob": "11950cade350eb6daa31c17dae04d8596111297e"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-by-election-core.js",
-          "blob": "56290de1128f82eacb1a0ff8c2085ab36760a6fd"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-by-election-ui.js",
-          "blob": "98dbf71ad82d363afad8cad395cd400c74a1b4d6"
+          "path": "sources/history-expansion/research/changhua-xianxi-by-election-evidence/evidence.json",
+          "blob": "9dac25468e38035dc77baa84e64496dcb38cba47"
         },
         {
           "kind": "audit",
@@ -11312,20 +11397,65 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261220-622-xianxi-stamped-notice-independent.json",
           "blob": "02e3380ea111d80ddd686eb777dc472a8ffe411d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-partial-by-election-fields-acceptance.md",
+          "blob": "184f525fe8ceb1458aca81396cbf0212502efef9"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "36f3b51efef0a6547f5a69438defbc2411664896"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "87294972b7582c748eae11c547f16ad0db77f4e2"
         }
       ],
       "release": {
-        "releasePR": 1172,
-        "releaseHead": "16f81775ed94e0bd05e17b8b0985f06f7e3a02b6",
-        "mergeSha": "1b0b6699f6ede09fadeacfb598dcf9003b87ed26",
-        "regressionRun": 50639243208,
-        "visualRun": 50639243213,
-        "pagesRun": 50640195561,
-        "verifyLiveRun": 50640197349
+        "releasePR": 1365,
+        "releaseHead": "23cf3404068021a86f90c80bfa861ee4fe8b4a1e",
+        "mergeSha": "bbbeeedb35168872ee7bddd27927ac91dc43c37d",
+        "regressionRun": 51725734725,
+        "visualRun": 51725734747,
+        "pagesRun": 51728021242,
+        "verifyLiveRun": 51728022784
       },
+      "exclusions": [
+        "The loser 黃寶川 votes and election-day recommendation, both ballot numbers, all four turnout counts remain absent.",
+        "The entire by-election ticket task and village-level missing task retained. Do not infer denominator or valid/invalid from 4520 or 57.46%.",
+        "Same-page village-chief cases are outside project scope; no new election or legal boundary inferred.",
+        "This acceptance only completes separately delivered winner announcement evidence; no full result coverage, no new signed original byte re-download, no rule bypass."
+      ],
       "review": {
-        "scopeProof": "reports/pr-backlog/20261221-pr622-xianxi-stamped-scope-0500.json",
-        "netNew": 0
+        "scopeProof": "reports/research-handoffs/20261225-pr622-xianxi-original-announcement-deliverable.json",
+        "originalArchiveScopeOnly": true,
+        "exactOriginalArchiveFiles": 6,
+        "verifiedWinnerRows": 1,
+        "verifiedExistingPartialRoster": 2,
+        "verifiedPublic": "4/4 independent HTTP byte hashes match fixed main",
+        "retainedTaskKeys": [
+          "by:township:2007-04-15:彰化县:線西鄉#tickets",
+          "village:by:township:2007-04-15:彰化县:線西鄉"
+        ],
+        "netNew": 0,
+        "taskDelta": 0,
+        "previousControlledOverlapPR": 429,
+        "previousPartialReceipt": "20261221-pr622-xianxi-signed-winner-partial-live",
+        "originalSourceRecheck": "Two official meeting HTML fresh exact original hashes; archived signed notice direct 503; prior independent signed original visual proof exact current public evidence hash retained; #429 accepted same original delivered scope and closed. No new binary claim.",
+        "runtimeRecheck": "B.validate 0, selected catalog-only result with complete 2-person partial roster and one verified winner; tickets remains pending and full turnout/geometry null."
       }
     },
     {
@@ -22359,6 +22489,159 @@
       "exclusions": [
         "无新增正式票数、统计或地图；不拆合报，不冻结或关闭PR，不改任务库状态。"
       ]
+    },
+    {
+      "number": 436,
+      "head": "094853676727f158bd4fc65613ab5fd01452cc9c",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr436-xizhou-reported-name-and-gender-only",
+      "reviewedAtMain": "bbbeeedb35168872ee7bddd27927ac91dc43c37d",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "sources/history-expansion/research/20261208-xizhou-2008-by-election-third-candidate/evidence.json#reported-candidate-name-gender",
+        "1994-waipu#original-returns-archive-locator"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-xizhou2008-candidate-roster-evidence.md",
+          "blob": "eb1d07c052f5cedb052b68e985d4b9139bf3f742"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2008-xizhou-by-election-third-candidate/evidence.json",
+          "blob": "81829a9624729893d7ac0acffe0ba64b1d124b78"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2008-xizhou-by-election-third-candidate/verify.py",
+          "blob": "b1c785d68b434a882971b08ae7f1cfda517d607a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr436-xizhou-provisional-candidate-deliverable.json",
+          "blob": "1894e87643b07f13c7a89be725360440cff8761e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-main-xizhou2008-acceptance.md",
+          "blob": "226fcff224d5b80514e0b1706dd82feadfb7e22b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261209-main-lienchiang-xizhou-evidence-acceptance.md",
+          "blob": "11ac2f74e93d67579fa551ed832a009a25d1a2ae"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/1994-waipu-source-reconciliation-20261130.json",
+          "blob": "81f51e81fa2cdc8cea33de070d6ba83e338a74b5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261208-xizhou-2008-by-election-third-candidate/evidence.json",
+          "blob": "1350069ffa253807ae4e91dbff9de9923030e931"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2008-xizhou-by-election-lin-nomination/evidence.json",
+          "blob": "a18259f7eeee7ff721bcf27cf815c63581dc1c43"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "36f3b51efef0a6547f5a69438defbc2411664896"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "87294972b7582c748eae11c547f16ad0db77f4e2"
+        }
+      ],
+      "release": {
+        "releasePR": 1365,
+        "releaseHead": "23cf3404068021a86f90c80bfa861ee4fe8b4a1e",
+        "mergeSha": "bbbeeedb35168872ee7bddd27927ac91dc43c37d",
+        "regressionRun": 51725734725,
+        "visualRun": 51725734747,
+        "pagesRun": 51728021242,
+        "verifyLiveRun": 51728022784
+      },
+      "exclusions": [
+        "Research proposal explicitly only reported candidate and gender; no official roster, recommendation, number, votes or elected status.",
+        "Wrong 2022 village chief link in original evidence preserved as historical artifact only; corrected accepted evidence is official 2018 township chief bulletin and 2022 prosecutor list.",
+        "1994 Waipu original archive locator already officially archived; actual vote/statistic conflicts unresolved; all three tasks kept."
+      ],
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261225-pr436-xizhou-provisional-candidate-deliverable.json",
+        "originalArchiveScopeOnly": true,
+        "exactOriginalArchiveFiles": 3,
+        "verifiedExistingProvisionalCandidateRows": 1,
+        "verifiedExistingArchiveLocator": 1,
+        "retainedTaskKeys": [
+          "by:township:2008-01-19:彰化县:溪州鄉#tickets",
+          "village:by:township:2008-01-19:彰化县:溪州鄉",
+          "bb16257672f458ba69568ea9"
+        ],
+        "netNew": 0,
+        "taskDelta": 0,
+        "previousAcceptedDuplicatePRs": [
+          501,
+          556
+        ],
+        "runtimeRecheck": "B.validate 0, 3-person partial roster complete=false, ticket/turnout still pending",
+        "onlineVerification": "5/5 exact fixed main HTTP200 independently verified by main release executor 13:34 Beijing"
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"

@@ -5,7 +5,7 @@ import {readFile} from 'node:fs/promises';
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8775/';let b;
 before(async()=>{b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH})});
 after(async()=>b.close());
-for(const [name,code,count,units,width,held] of [['彰化县','10007',589,589,1280,null],['云林县','10009',386,391,390,'02:10009010:0023'],['嘉义县','10010',351,357,1280,'01:10010010:0001']])
+for(const [name,code,count,units,width,held] of [['彰化县','10007',589,589,1280,null],['云林县','10009',387,391,390,'02:10009010:0023'],['嘉义县','10010',351,357,1280,'01:10010010:0001']])
 test(name+' 2020 historical reference renders scoped paths while preserving combined rows',{timeout:45000},async t=>{
  const p=await b.newPage({viewport:{width,height:900},acceptDownloads:true});t.after(()=>p.close());
  const errors=[];p.on('pageerror',e=>errors.push(e.message));

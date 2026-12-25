@@ -106,6 +106,10 @@ test('Historical county mayors and councils use five shared election cycles with
    assert.equal(lienchiang.find(c=>c.candidate_name==='陈书建').incumbent_at_election,false);
    assert.equal(lienchiang.find(c=>c.candidate_name==='陈书建').incumbent_source.method,'complete_term_roster_identity_disambiguation');
    assert.equal(lienchiang.find(c=>c.candidate_name==='刘美官').incumbent_at_election,true);
+   const chenFengyi=lienchiang.find(c=>c.candidate_name==='陈凤仪'&&c.votes===104);
+   assert.ok(chenFengyi);
+   assert.equal(chenFengyi.gender,'女');
+   assert.equal(chenFengyi.gender_source.source_report,'sources/history-expansion/research/1994-lienchiang-council-d4-gender/evidence.json');
    assert.ok(council.candidacies.some(c=>c.candidate_name==='黄宣乾'));
    const taipei=councilRows.filter(c=>c.county_name==='台北县');
    assert.equal(taipei.length,12);

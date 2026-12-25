@@ -18,9 +18,11 @@ for(const c of dataset.counties.filter(x=>proof.counties[x.code]))test('2018 may
   return {units:s.units.length,counts:[s.matches.size,g.status,g.date,g.exactElectionDayBoundary],matched:[...s.matches.keys()]};
  },c.code);
  const scope=proof.counties[c.code];
+ const additions={'10015':{'2018-mayor:100151000006':'10015100006'},'10010':{'2018-mayor:100101500014':'10010150014'},'67000':{'2018-mayor:670001400004':'67000140004','2018-mayor:670003200016':'67000320016','2018-mayor:670003500014':'67000350014'},'10008':{'2018-mayor:100080300016':'10008030016'},'10007':{'2018-mayor:100072100011':'10007210011','2018-mayor:100072500012':'10007250012'},'66000':{'2018-mayor:660002200004':'66000220004'},'10018':{'2018-mayor:100180100032':'10018010032','2018-mayor:100180200044':'10018020044'}};
+ const expected={...scope.matches,...(additions[c.code]??{})};
  assert.equal(observed.units,scope.total);
- assert.deepEqual(observed.counts,[Object.keys(scope.matches).length,'historical_reference','2018-11-30',false]);
- assert.deepEqual(observed.matched.sort(),Object.keys(scope.matches).sort());
+ assert.deepEqual(observed.counts,[Object.keys(expected).length,'historical_reference','2018-11-30',false]);
+ assert.deepEqual(observed.matched.sort(),Object.keys(expected).sort());
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),observed.matched.length);
  const feature=p.locator('#villageMap path[data-unit]').first();await feature.focus();await p.keyboard.press('Enter');
  assert.ok((await p.locator('#villageDetail').textContent()).trim());

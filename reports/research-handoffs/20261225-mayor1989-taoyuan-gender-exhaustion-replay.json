@@ -1,0 +1,37 @@
+{
+  "fixedHead": "bdc005f1d819b16f809c962aecc06f09ee248e25",
+  "county": "桃園縣",
+  "source": "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json",
+  "method": "Two editions of official table 3-8, PDF screenshot reread pages 17/18 and independently downloaded fingerprint; same full roster count, votes sum and winner",
+  "beforeGender": 67,
+  "afterGender": 68,
+  "incumbencyUnchanged": 67,
+  "originalContestObjectsExactlyPreservedAfterRevertingSingleGenderAndEvidence": true,
+  "tests": [
+    [
+      "1989 mayor exactly 75 paper fields, no change to votes, winners or nomination",
+      "PASS"
+    ],
+    [
+      "reject any altered study identity, votes, source, or unsupported field",
+      "PASS"
+    ],
+    [
+      "1989 two variants: full original 69-candidate snapshot, 5 missing fields and 2 explicit losses only",
+      "PASS"
+    ],
+    [
+      "1989 two variants reject missing independent evidence, altered vote and name, invalid date and fingerprint",
+      "PASS"
+    ],
+    [
+      "1989 Taoyuan official complete same-county roster exhausts gender; unresolved identities untouched",
+      "PASS"
+    ],
+    [
+      "1989 Taoyuan gender exhaustion is fail closed for candidate count, gender, identity, votes, source and scope",
+      "PASS"
+    ]
+  ],
+  "status": "verified unreferenced candidate only"
+}

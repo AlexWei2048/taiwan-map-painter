@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "fixedHead": "f45874445a28606cf21ec3ec04073c1f85df9e49",
+  "election": {
+    "year": 1994,
+    "date": "1994-01-29",
+    "office": "council",
+    "nature": "regular",
+    "county": "連江縣",
+    "district": 4,
+    "electorate": "regional",
+    "scope": "東引鄉"
+  },
+  "sources": {
+    "newspaper": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=9",
+      "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+      "bytes": 36977397,
+      "pdfPage": 9,
+      "printedPage": 2,
+      "publicationDate": "1994-01-05",
+      "title": "東引西線無戰事　未聞煙硝味",
+      "directStatement": "首位女性候選人陳鳳儀",
+      "verification": "公开档案PDF实际下载并由两名核验者独立目读第9页、原件无文本层。",
+      "pageImageSha256": "7ec90dd84877a3897d82bc9b0368bd6bdb20643ed786fa5645f9bd8d4fef6ab5",
+      "cropSha256": "0b77a895132a31733a266572c794b48bc55abb46d220db24450641c1c7543f1c"
+    },
+    "officialResults": {
+      "url": "https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97267",
+      "locator": "《東引鄉志》政事篇，第四章地方自治選舉，三、連江縣議會縣議員選舉，民國83年1月29日第一屆条",
+      "verification": "2026-12-25 通过公开网页搜索快照复阅正文第441行（页面标记2024/11/21更新，当日抓取），并非直接HTTP重下载；另一路HTTP 503，未刊登性别。 根代理独立复核两处乡公所搜索索引。",
+      "date": "1994-01-29",
+      "seats": 1,
+      "candidates": [
+        [
+          "陳杭輝",
+          192,
+          true
+        ],
+        [
+          "陳鳳儀",
+          104,
+          false
+        ]
+      ],
+      "alternateUrl": "https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=61622"
+    }
+  },
+  "archive": {
+    "path": "assets/history-local-1994-council.json",
+    "blob": "f63e190caa9bb729d200f5673b7d269f63c04646",
+    "registered": 423,
+    "valid": 296,
+    "ballotsCast": null,
+    "invalid": null,
+    "seats": 1,
+    "candidates": [
+      [
+        1,
+        "陳鳳儀",
+        104,
+        "中國國民黨",
+        "",
+        false
+      ],
+      [
+        2,
+        "陳杭輝",
+        192,
+        "中國國民黨",
+        "男",
+        true
+      ]
+    ]
+  },
+  "adoption": {
+    "field": "gender",
+    "before": "",
+    "after": "女",
+    "proof": {
+      "value": "女",
+      "source_url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=9",
+      "source_sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+      "source_locator": "1994-01-05《馬祖日報》第二版，PDF第9页，中央「東引西線無戰事　未聞煙硝味」报道，直接明确陳鳳儀为当地首位女性候选人，并与陳杭輝竞争县议员。",
+      "secondary_source": "https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97267",
+      "source_report": "sources/history-expansion/research/1994-lienchiang-council-d4-gender/evidence.json",
+      "method": "contemporaneous_explicit_gender_official_results_identity_crosscheck",
+      "confidence": "contemporaneous_news_and_official_results",
+      "election_date": "1994-01-29",
+      "original_name": "陳鳳儀",
+      "ballot_number": 1,
+      "votes": 104
+    }
+  },
+  "limitations": [
+    "同期报纸直接说明女性，而非选举公报性别栏；官方乡志仅用于同场身份和票数验证，不声称官方乡志载有性别。",
+    "不依据姓名、外貌、其他职位、当选或跨届推定性别；不修改其他原始数据、地图、现任、得票或推荐党籍。"
+  ]
+}

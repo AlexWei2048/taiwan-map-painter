@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 622,
+  "researchHead": "8afb4cfce79811a074eb01417434edd66dfe96db",
+  "researchBranch": "research/20261211-2007-xianxi-certified-notice",
+  "reviewedAgainst": "bbbeeedb35168872ee7bddd27927ac91dc43c37d",
+  "preparedAgainst": "bdc005f1d819b16f809c962aecc06f09ee248e25",
+  "scope": "Only original stamped first winner announcement and supporting meeting review, all original research files retained; no complete ballot or missing field acceptance",
+  "originalArchive": [
+    {
+      "path": "reports/research-handoffs/20261211-2007-xianxi-certified-notice.md",
+      "blob": "76ca1d3d50659765794ade7a5869e2bf51fdde43",
+      "alreadyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/REPLAY.md",
+      "blob": "1992ba1e52a4373c7d7967be21b747bda3a4291b",
+      "alreadyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/evidence.json",
+      "blob": "3fc2a04a1bdc49b9c28fcba83136702d99ff2bd1",
+      "alreadyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/existing-data-replay.json",
+      "blob": "39c236b30b042d00c5d6594656d3058f12f84c7c",
+      "alreadyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/replay-main-and-minutes.py",
+      "blob": "c1c07f8b37dd02ce3d9117e70bddf6f3a6e5e100",
+      "alreadyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/verify.py",
+      "blob": "fd585c35de169cb59928f91eabbd2be797c9205a",
+      "alreadyPresent": false
+    }
+  ],
+  "previousControlledScope": {
+    "relatedClosedPR": 429,
+    "head": "4c9488280530ca187c69abd80596b00419400b70",
+    "closureBaseline": "61dc1f3e4bb5caa523e8278b7bed767b969c5b37",
+    "priorProof": "reports/research-handoffs/20261208-partial-by-election-fields-acceptance.md",
+    "priorIndependentOriginal": "reports/research-handoffs/20261220-622-xianxi-stamped-notice-independent.json",
+    "priorPartialReceipt": "reports/pr-backlog/20261221-pr622-xianxi-stamped-scope-0500.json",
+    "originalSignedSourceSha256": "2f9589ffd945bdb0a282d02fa07a8a4e477b3accc754265cb59e5b2b17c6036d",
+    "originalSignedPage": 1,
+    "independentPriorVisualReread": true,
+    "priorRelease1172": true,
+    "currentSignedSourceHttpErrors": [
+      503,
+      503
+    ],
+    "noNewBinaryClaim": true
+  },
+  "production": {
+    "path": "assets/history-by-elections.json",
+    "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+    "sourcePath": "sources/history-by-election-gazette-returns.json",
+    "sourceBlob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d",
+    "candidatePartial": {
+      "rosterComplete": true,
+      "expectedCandidates": 2,
+      "notes": "彰化县选委会第243次会议总干事报告列全部2名候选人；第244次会议总干事报告记2007-04-15实际投票，蔡麗娟获4,520票当选、公布投票率57.46%，讨论第1案通过。这是线西乡第15届乡长补选，县选委会审定通过；2007-04-20盖章当选公告（彰选一字第0961250223号）另核蔡麗娟當選、正式推薦中國國民黨及4,520票。黃寶川得票与当届推荐、两人号次及四项投票统计仍待原件，不从投票率推算。 2026-12-08：采纳研究 #429 逐字段证据；仍缺正式完整票表和投票统计。",
+      "rows": [
+        {
+          "number": null,
+          "name": "蔡麗娟",
+          "gender": "女",
+          "party": "中國國民黨",
+          "votes": 4520,
+          "elected": true,
+          "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+          "winnerSource": "https://web.archive.org/web/20071022174920id_/http://ch.cec.gov.tw/files//20070418115736_0960418.pdf",
+          "voteSource": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+          "genderSource": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+          "winnerSourceStatus": "official-same-election",
+          "partySource": "https://web.archive.org/web/20071022174920id_/http://ch.cec.gov.tw/files//20070418115736_0960418.pdf",
+          "partySourceStatus": "official-same-election",
+          "partyEvidenceReport": "sources/history-expansion/research/changhua-xianxi-by-election-evidence/evidence.json"
+        },
+        {
+          "number": null,
+          "name": "黃寶川",
+          "gender": "男",
+          "party": null,
+          "votes": null,
+          "elected": false,
+          "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+          "genderSource": "https://web.cec.gov.tw/api/file/358bb5c3-8400-47f6-b972-1ccb6dc84978.pdf#page=1",
+          "genderSourceStatus": "cross-checked-other-records",
+          "genderEvidenceReport": "sources/history-expansion/research/changhua-xianxi-by-election-evidence/evidence.json"
+        }
+      ],
+      "verifiedWinnerVoteEvidence": {
+        "meeting": 244,
+        "source": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+        "sourceSha256": "d708ffc4496e1a0f2a7cafe38f7b06137967fd792a166d684fd75267745f510e",
+        "locator": "捌 一（一）（二）及玖 第1案",
+        "recordedTurnoutPercent": 57.46,
+        "qualificationMeeting": 243,
+        "qualificationSource": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+        "qualificationSha256": "793546086a73adf04004f5ba68e0a4ebebfa94231fc44db97b18c7ffb4c5120a",
+        "qualificationLocator": "捌 一（一）及玖 第一、二案",
+        "winnerVote": 4520,
+        "winnerNotice": {
+          "date": "2007-04-20",
+          "number": "彰選一字第0961250223號",
+          "page": 1,
+          "source": "https://web.archive.org/web/20071022174920id_/http://ch.cec.gov.tw/files//20070418115736_0960418.pdf",
+          "sha256": "2f9589ffd945bdb0a282d02fa07a8a4e477b3accc754265cb59e5b2b17c6036d"
+        }
+      }
+    },
+    "evidenceNoticeExact": true,
+    "sourceManifestPartialExact": true,
+    "status": "catalog-only",
+    "fullCandidates": null,
+    "turnout": null,
+    "geometry": null
+  },
+  "actualOnline": [
+    {
+      "path": "assets/history-by-elections.json",
+      "status": 200,
+      "bytes": 1113408,
+      "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+      "sha256": "a66833aefb0242e9a56f3e4fd3d5a82bdd3ad9a8887d0fb77dbd44617e016819"
+    },
+    {
+      "path": "sources/history-by-election-gazette-returns.json",
+      "status": 200,
+      "bytes": 882708,
+      "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d",
+      "sha256": "6c8e3480f55b17283a526145c675c49cfeaae115a46966e5562eace61ba7aa2d"
+    },
+    {
+      "path": "history-by-election-core.js",
+      "status": 200,
+      "bytes": 112003,
+      "blob": "36f3b51efef0a6547f5a69438defbc2411664896",
+      "sha256": "506e4ad90ed0084e95140b4c276e7673a45db4c081e0fe8247ec5c3261a7956e"
+    },
+    {
+      "path": "sources/history-expansion/xianxi-2007-signed-winner-source-proof.json",
+      "status": 200,
+      "bytes": 1010,
+      "blob": "68b2fd54c33edea42d41e294e9d4c485105c83ac",
+      "sha256": "10a9c337b8ce16401862b64e937498121339070cd349fc8cd0d95a9aa01092eb"
+    }
+  ],
+  "freshOfficialMeetingOriginals": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+      "httpStatus": 200,
+      "bytes": 31976,
+      "sha256": "793546086a73adf04004f5ba68e0a4ebebfa94231fc44db97b18c7ffb4c5120a",
+      "exactPrior": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+      "httpStatus": 200,
+      "bytes": 32313,
+      "sha256": "d708ffc4496e1a0f2a7cafe38f7b06137967fd792a166d684fd75267745f510e",
+      "exactPrior": true
+    }
+  ],
+  "runtime": {
+    "errors": [],
+    "coverage": {
+      "id": "by:township:2007-04-15:彰化县:線西鄉",
+      "office": "township",
+      "year": 2007,
+      "date": "2007-04-15",
+      "county": "彰化县",
+      "district": "線西鄉",
+      "source": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "partialRoster": {
+        "count": 2,
+        "expected": 2,
+        "complete": true,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
+      },
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    "tasks": [
+      {
+        "id": "by:township:2007-04-15:彰化县:線西鄉",
+        "office": "township",
+        "date": "2007-04-15",
+        "county": "彰化县",
+        "district": "線西鄉",
+        "field": "tickets",
+        "priority": 1,
+        "source": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html"
+      }
+    ],
+    "partialUI": true,
+    "fullCandidateRows": null,
+    "overview": {
+      "registeredVoters": null,
+      "ballotsCast": null,
+      "validVotes": null,
+      "invalidVotes": null,
+      "partial": {},
+      "accumulated": false,
+      "hidePeopleMetrics": false,
+      "peopleComparison": true,
+      "turnout": null,
+      "candidateCount": null,
+      "electedCount": null
+    },
+    "notes": "Public partial UI renders original partial rows, not full ticket or result map. Formula and denominator not inferred from 4520 or reported rounding57.46."
+  },
+  "retainedTaskKeys": [
+    "by:township:2007-04-15:彰化县:線西鄉#tickets",
+    "village:by:township:2007-04-15:彰化县:線西鄉"
+  ],
+  "retainedVillageFields": [
+    "actual_scope",
+    "election_date_roster",
+    "original_returns",
+    "statistics",
+    "boundary",
+    "mapping"
+  ],
+  "queueBlobs": [
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "c8d77b04e5716d4717661a4a557f59aece64bfb0"
+    },
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58"
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "blob": "584926083eda53c26328dfcb5e2d06ff0d64953c"
+    },
+    {
+      "path": "reports/village-by-election-queue.json",
+      "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+    }
+  ],
+  "exclusions": [
+    "The loser 黃寶川 votes and election-day recommendation, both ballot numbers, all four turnout counts remain absent.",
+    "The entire by-election ticket task and village-level missing task retained. Do not infer denominator or valid/invalid from 4520 or 57.46%.",
+    "Same-page village-chief cases are outside project scope; no new election or legal boundary inferred.",
+    "This acceptance only completes separately delivered winner announcement evidence; no full result coverage, no new signed original byte re-download, no rule bypass."
+  ],
+  "closureApprovedForOriginalDeliveredScopeOnly": true,
+  "netNewData": 0,
+  "netNewMaps": 0,
+  "taskDelta": 0
+}

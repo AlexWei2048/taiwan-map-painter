@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "baseline": "bff02cdab944f99c645dc321fc93edde79a2e353",
+  "taskId": "by:township:2008-01-19:彰化县:溪州鄉#tickets",
+  "id": "by:township:2008-01-19:彰化县:溪州鄉",
+  "officialRosterComplete": false,
+  "sources": {
+    "countyRegistration": {
+      "url": "https://web.cec.gov.tw/api/file/9c7e19e2-1cbb-4c2b-bfbd-1dd2a0dc7e91.html",
+      "file": "252.html",
+      "sha256": "e57711767e8be2da47fc42b065ea4695ac5491a6d14d095a39b1cf476a19cb68",
+      "locator": "第252次会议捌一（一）、玖第一案，林連堂等3人"
+    },
+    "countyResult": {
+      "url": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html",
+      "file": "254.html",
+      "sha256": "460c1ade42f377da990d35af48a7a99d91dffe2b798b8d972d0e983b088cb692",
+      "locator": "第254次会议捌一（一）、玖第一案，一席由呂炉山当选；已入库"
+    },
+    "retrospective": {
+      "url": "https://reader.turnnewsapp.com/ct/20220325/b09aa9/q1rfmjaymjazmjvfqtlfna2/share",
+      "file": "ct.html",
+      "sha256": "5247fdfd6c70434453ddd066e713537a30004f0eecf6bb162cd8ecd8df88e945",
+      "locator": "中国时报 2022-03-25 A9，正文及乡公所供图图说明确指江淑芬参加2008溪州乡长补选；同一篇，非两个独立来源"
+    },
+    "contemporary": {
+      "url": "https://www.5ch.com.tw/news.php?act=view&id=267",
+      "file": "local.html",
+      "sha256": "b64cd428b11aabc45dcfd9c9a8f9c07f0d34c9f405771fa481167ec4a85da117",
+      "locator": "选前报道末段；报道江淑芬有意参选但当时未证实，不能单独证明登记。县党部主委谈林連堂获征召，不能代替正式推荐登记。"
+    },
+    "bulletin2022": {
+      "url": "https://eebulletin.cec.gov.tw/111/10%E5%BD%B0%E5%8C%96%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%BA%AA%E5%B7%9E%E9%84%89/%E6%BA%AA%E5%B7%9E%E9%84%89%E4%B8%89%E6%A2%9D%E6%9D%91%E6%9D%91%E9%95%B7.pdf#page=1",
+      "file": "official2022.pdf",
+      "sha256": "e372cb71b5982e936a51f457f0501d988d5b8c9bfe9913ad960e5db00e2636f6",
+      "locator": "PDF第1页，2022溪州乡长第1号江淑芬明确列女；只可用于性别跨届核对"
+    }
+  },
+  "stagedCandidates": [
+    {
+      "name": "江淑芬",
+      "gender": "女",
+      "genderStatus": "official-cross-election-on-matched-identity",
+      "number": null,
+      "party": null,
+      "votes": null,
+      "elected": null,
+      "electedIfCandidacyConfirmed": false,
+      "eligibility": "press-supported-pending-2008-original-roster"
+    }
+  ],
+  "unresolved": [
+    "江淑芬当届正式登记／公报名录；2018联合报泛称当时数位女性首次投入选战，范围不明，不能视为2008登记证据或据此裁定",
+    "完整当届票表、落选票、投开票四项、号次、登记推荐",
+    "林連堂同期获县党部征召可记录为研究线索，正式推荐仍留空"
+  ],
+  "additionalLocator": {
+    "url": "https://catalog.digitalarchives.tw/item/00/31/20/de.html",
+    "bookSystemId": "0000722785",
+    "pending": "1994外埔乡长两人票格、汇总互不相符；已有任务 bb16257672f458ba69568ea9 维持阻塞。现确认纸本外埔相关原表页码122、175、190、193、200（《外埔鄉誌》PDF34，印刷391脚注），非新增票数。"
+  }
+}
