@@ -1,0 +1,26 @@
+{
+  "office": "mayor",
+  "level": "town",
+  "nature": "regular",
+  "electionDate": "1993-11-27",
+  "historicCounty": "桃園縣",
+  "historicTown": "楊梅鎮",
+  "taskKey": "regular:f01a13d7a761a99a7c2f0119",
+  "taskYear": 1994,
+  "taskScopeNote": "统一任务库的1994地方届次内含1993县长选举",
+  "evidenceId": "yangmei-yearbook-3-5-r8-l8",
+  "exactOriginalCell": "市長選舉概況!L8，印26–27页，表3-5",
+  "tupleControls": {
+    "registered_voters": 64298,
+    "ballots_cast": 45706,
+    "valid_votes": 44648,
+    "invalid_votes": 1058
+  },
+  "candidate": {
+    "file": "assets/history-local-1993.json",
+    "pointer": "/townProfiles/44/issued_not_cast",
+    "operation": "add_required_missing_key",
+    "value": 6
+  },
+  "formalCoreFieldsChanged": 0
+}

@@ -17,5 +17,5 @@ test('2010 five metro official reporting keys remain separate from reference geo
   if(y){const tampered={...s,historicalReferenceScope:{...s.historicalReferenceScope,unitCodes:{...s.historicalReferenceScope.unitCodes,[x.id]:m.get(y.id).id,[y.id]:m.get(x.id).id}}};a.equal(V.shardReferenceMatches(tampered,f).has(x.id),false);a.ok(R.reconcile(tampered).issues.length>0);}
   units+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.length*4;maps+=m.size;checks+=q.checks;
  }
- a.deepEqual([units,votes,stats,maps,checks],[3758,9777,15032,3737,978]);
+ a.deepEqual([units,votes,stats,maps,checks],[3758,9777,15032,3755,978]);
 });

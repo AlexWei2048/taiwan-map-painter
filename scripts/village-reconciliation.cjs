@@ -656,6 +656,18 @@ function checkedTaoyuan2009LongtanReference(s){
  return used.size===456;
  }catch(e){return false}
 }
+function metro2010AliasScopeProof(s,proof,read){
+ const p=read('reports/research-handoffs/20261225-2010-four-metro-glyph-reference/proof.json',f=>JSON.parse(fs.readFileSync(f))),spec=p.shards[s.countyCode+'-'+s.office+'-'+s.ballot];
+ if(!spec||!proof)return proof;
+ const mayor=s.office==='mayor',out={...proof},units=new Map(s.units.map(u=>[u.id,u]));
+ if(p.exactElectionDayBoundary!==false||p.referenceDate!=='2011-01-01'||p.electionDate!==s.electionDate||spec.after-spec.before!==spec.rows.length||Object.values(proof).filter(r=>r[mayor?6:8]!==null).length!==spec.before)return proof;
+ for(const r of spec.rows){
+  const old=out[r.id],u=units.get(r.id),geom=p.geometry[s.countyCode]?.find(x=>x.feature.id===r.geoId)?.feature,cross=p.RIS[s.countyCode]?.filter(x=>x[0]+x[1]===r.geoId)||[];
+  if(!old||!u||!geom||cross.length!==1||old[mayor?6:8]!==null||!mayor&&old[9]!==null||u.originalReportingKey!==r.reportingKey||u.nameOfficial!==r.nameOfficial||u.townCode!==r.townCode||u.townOfficial!==r.townOfficial||JSON.stringify(u.votes)!==JSON.stringify(r.votes)||JSON.stringify(u.statistics)!==JSON.stringify(r.statistics)||s.historicalReferenceScope?.unitCodes?.[u.id]!==r.geoId||!mayor&&u.referenceMayorReportingKey!==r.mayorKey||geom.nameOfficial!==r.nameOfficial||geom.townId!==r.townCode||geom.originalReportingKey!==r.mayorKey||cross[0][0]!==r.townCode)return proof;
+  out[r.id]=old.slice();out[r.id][mayor?6:8]=r.geoId;if(!mayor)out[r.id][9]=r.mayorKey;
+ }
+ return out;
+}
 function reconcile(s){
  if(s?.taoyuan2009LongtanReference&&!checkedTaoyuan2009LongtanReference(s))return {checks:0,issues:[{scope:s.county,field:'taoyuan2009_longtan_reference',state:'conflict'}]};
  if(s?.taoyuan2009RuralReference&&!checkedTaoyuan2009RuralReference(s))return {checks:0,issues:[{scope:s.county,field:'taoyuan2009_rural_reference',state:'conflict'}]};
@@ -1372,7 +1384,7 @@ function reconcile(s){
   return {checks,issues};
  }
  if(s.year===2010&&s.office==='council'&&['regional','plains','mountain'].includes(s.ballot)){
-  const proof=read('reports/research-handoffs/20261222-2010-metro-council/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.countyCode+'-'+s.ballot];
+  const proof=metro2010AliasScopeProof(s,read('reports/research-handoffs/20261222-2010-metro-council/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.countyCode+'-'+s.ballot],read);
   const data=read('assets/history-local-2010.json',p=>JSON.parse(fs.readFileSync(p))),towns=read('assets/history-council-town-2010.json',p=>JSON.parse(fs.readFileSync(p)));
   if(!proof||s.units.length!==Object.keys(proof).length||new Set(s.units.map(u=>u.id)).size!==s.units.length)return {checks,issues:[...issues,{scope:s.county,field:'metro2010_council_scope',state:'conflict'}]};
   const contests=data.contests.filter(c=>c.election_id==='2010-council'&&c.county_name===s.county&&c.electorate===s.ballot),batches=new Map(contests.map(c=>[c.contest_id,[]]));
@@ -1819,7 +1831,7 @@ function reconcile(s){
    for(const u of s.units){const r=proof[u.id];if(!r||u.nameOfficial!==r[0]||u.townCode!==r[1]||u.unitType!==r[2]||u.sourceCode!==r[3]||u.town!==r[4]||u.originalReportingKey!==r[5]||(s.historicalReferenceScope?.unitCodes?.[u.id]??null)!==r[6]||u.archiveReportingKey!==r[7]||u.votes.length!==s.candidates.length||new Set(u.votes.map(([id])=>id)).size!==s.candidates.length)issues.push({scope:u.id,field:'county2009_source_scope',state:'conflict'});}
   }
   if(metro2010){
-   const proof=read('reports/research-handoffs/20261222-2010-five-metro-mayor/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.countyCode];
+   const proof=metro2010AliasScopeProof(s,read('reports/research-handoffs/20261222-2010-five-metro-mayor/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.countyCode],read);
    if(!proof||s.units.length!==Object.keys(proof).length||new Set(s.units.map(u=>u.id)).size!==s.units.length)return {checks,issues:[...issues,{scope:s.county,field:'metro2010_source_scope',state:'conflict'}]};
    for(const u of s.units){const r=proof[u.id];if(!r||u.nameOfficial!==r[0]||u.townCode!==r[1]||u.unitType!==r[2]||u.sourceCode!==r[3]||u.town!==r[4]||u.originalReportingKey!==r[5]||(s.historicalReferenceScope?.unitCodes?.[u.id]??null)!==r[6]||u.votes.length!==s.candidates.length||new Set(u.votes.map(([id])=>id)).size!==s.candidates.length)issues.push({scope:u.id,field:'metro2010_source_scope',state:'conflict'});}
   }

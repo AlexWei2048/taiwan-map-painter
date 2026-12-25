@@ -8,7 +8,7 @@ const wanted=new Map([['02|000|01:11',['顏明聖',25147,true]],['02|000|01:14',
 const id=key=>'national-assembly:1996:regional:'+key;
 test('#88: the official current-term evidence changes only three effective fields',async()=>{
  const b=await load(), prior=JSON.stringify(b.regional);
- const base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,3)}), current=A.workspaceSnapshot(b);
+ const base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,3)}), current=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,4)});
  const fixed=new Set([...wanted.keys()].map(id));
  for(const [key,expected] of wanted){
   const before=base.candidacies.find(x=>x.candidacy_id===id(key)), after=current.candidacies.find(x=>x.candidacy_id===id(key));
@@ -34,7 +34,7 @@ test('#88: the official current-term evidence changes only three effective field
 });
 test('#88: stale vote or wrong candidate identity is rejected instead of applied',async()=>{
  const b=await load(); const proof=b.incumbentEvidence;
- assert.equal(proof.length,4);
+ assert.equal(proof.length,5);
  for(const [field,value] of [['votes',0],['name','同名异人']]){
   const bad=structuredClone(proof);bad[3].candidateChanges[0][field]=value;
   assert.throws(()=>A.incumbentAdjudications(b.regional,bad),/高雄市现任逐人裁定不符/);
