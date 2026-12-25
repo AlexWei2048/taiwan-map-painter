@@ -409,7 +409,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  }
  const hc811=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^hc811_(plains|mountain)_verified_partial_villages$/.test(s.coverageScope||''));
  if(hc811){
-  const scope=note('新竹县少数民族议员：平地167个单村及3个合报；山地176个单村及2个合报，不是全乡或全选区合计。着色采用2026-11-26参考图资，非投票日法定边界；合报整组着色、不拆票。');
+  const scope=note('新竹县少数民族议员：平地168个单村及6个合报；山地176个单村及4个合报，不是全乡或全选区合计。着色采用2026-11-26参考图资，非投票日法定边界；合报整组着色、不拆票。');
   scope.id='villageHsinchu811Scope';scopeNotes.append(scope);
  }
  const pt681=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^pt681_(plains|mountain)_disjoint_verified_villages$/.test(s.coverageScope||''));
