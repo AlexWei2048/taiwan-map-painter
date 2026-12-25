@@ -18,7 +18,7 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
   const h=added.find(x=>x.countyCode==='10004'&&x.ballot===ballot);
   assert.deepEqual([h.file,h.units,h.cells,h.status.statistics,h.reportingArchiveRowsIncludedInFormal,h.reportingArchiveOnlyRows,h.matched,h.combinedReferences,h.exactBoundaries],['assets/village-elections/2026-council-'+ballot+'/10004.json',units,cells,'partial_verified',linked,archiveOnly,singles,whole,0]);
  }
- for(const [b,units,cells,matches,whole,left,archiveLinked] of [['plains',156,156,152,4,75,127],['mountain',134,268,124,10,89,119]]){
+ for(const [b,units,cells,matches,whole,left,archiveLinked] of [['plains',222,222,218,4,9,193],['mountain',209,418,199,10,14,194]]){
   const y=added.find(x=>x.countyCode==='10002'&&x.ballot===b);
   assert.deepEqual([y.file,y.units,y.cells,y.matched,y.combinedReferences,y.exactBoundaries,y.status.statistics,y.reportingArchiveOnlyRows,y.reportingArchiveRowsIncludedInFormal,y.reportingArchiveStatisticsAlreadyPublished],['assets/village-elections/2026-council-'+b+'/10002.json',units,cells,matches,whole,0,'partial_verified',left,archiveLinked,4*archiveLinked]);
  }

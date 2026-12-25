@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 154,
+  "oldScopeProof": "2188769a125905b4272e5f5be514c220cce9fbf8",
+  "oldReviewMain": "5f34b4fad051b20d6d7811d281c2618b70657be7",
+  "newFixedCandidate": "ffeb110c8d0e9ef261ce66c1c1fcd4c3b301e875",
+  "status": "actual released main post-publication compatibility and 5/5 independent live verification",
+  "changedRuntime": {
+    "path": "history-local.js",
+    "oldBlob": "f33eb4ea8118c7ff4e6e78f61a95f5b08668becf",
+    "newBlob": "30388adf306ce21e59073756d111b5e4368cb457",
+    "oldLines": 1178,
+    "newLines": 1178,
+    "differingLine": 22,
+    "onlyChange": "legacyCouncilUrl appends -keelung1994-gender-v1 cache token; 2014 supplementUrl and all executable logic unchanged."
+  },
+  "dependencyDiff": [
+    {
+      "path": "reports/research-handoffs/20261225-pr154-original-quota-nomination-narrow-scope.json",
+      "old": "2188769a125905b4272e5f5be514c220cce9fbf8",
+      "current": null
+    },
+    {
+      "path": "history-local.js",
+      "old": "f33eb4ea8118c7ff4e6e78f61a95f5b08668becf",
+      "current": "30388adf306ce21e59073756d111b5e4368cb457"
+    }
+  ],
+  "scopeReplay": {
+    "oldNew2014DeepEqual": true,
+    "candidateRows": 40,
+    "candidateMismatch": 0,
+    "mayorTownVoteMatches": 12,
+    "statisticsMatches": 20,
+    "quotas": [
+      {
+        "id": "2014-council:嘉义市:regional:第1选举区",
+        "seats": 11,
+        "reserved": 2,
+        "source": "https://web.cec.gov.tw/api/file/8a1b2ec1-a867-4b3a-abf5-08d73375f63b.pdf#page=14",
+        "method": "official"
+      },
+      {
+        "id": "2014-council:嘉义市:regional:第2选举区",
+        "seats": 13,
+        "reserved": 3,
+        "source": "https://web.cec.gov.tw/api/file/8a1b2ec1-a867-4b3a-abf5-08d73375f63b.pdf#page=14",
+        "method": "official"
+      }
+    ],
+    "actual1989": {
+      "candidate": {
+        "name": "張榮藏",
+        "votes": 11016,
+        "number": 1,
+        "party": null,
+        "gender": "男",
+        "incumbent": false,
+        "elected": false,
+        "secondaryVoteAgreement": true,
+        "publishedStudyFields": {
+          "gender": {
+            "pdfPage": 12,
+            "printedPage": 122,
+            "source": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json"
+          },
+          "elected": {
+            "pdfPage": 12,
+            "printedPage": 122,
+            "source": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json"
+          }
+        },
+        "nominationEvidence": {
+          "secondaryValue": "無黨籍",
+          "historicalNomination": "民主進步黨",
+          "formalRegistration": null,
+          "source": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+          "reason": "同期研究与候选自述支持当年党内提名；当届正式推荐登记原件未取得，不能将二手无党籍或党内提名当作正式推荐。"
+        },
+        "incumbentEvidence": {
+          "source": "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json",
+          "officeHolder": "張博雅",
+          "decision": "同一法定职位实际在任证据覆盖投票日；当届候选号次、姓名及票数逐键核对。现职空白或上届当选不作判定依据。"
+        }
+      },
+      "scopeStatus": "conflict",
+      "verification": "conflict",
+      "sourceState": "conflict",
+      "metric": {
+        "group": "identity",
+        "label": "推荐政党",
+        "complete": 6,
+        "total": 7
+      }
+    },
+    "actualRuntimeInputs": [
+      "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+      "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+      "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+      "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+      "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+      "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+      "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json",
+      "sources/history-expansion/mayor-1989-secondary-staging.json",
+      "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+      "sources/history-expansion/mayor-1989-provincial-winners-p411.json",
+      "sources/history-expansion/mayor-1989-four-local-winner-evidence.json",
+      "sources/history-expansion/mayor-1989-final-three-winner-evidence.json",
+      "sources/history-expansion/mayor-yilan-1989-official.json",
+      "sources/history-expansion/mayor-taipei-1989-official.json",
+      "sources/history-expansion/mayor-1989-incumbents-review.json",
+      "sources/history-expansion/penghu-mayor-1989-and-1993-review.json",
+      "sources/history-expansion/mayor-pingtung-1989-official.json",
+      "sources/history-expansion/mayor-kaohsiung-1989-official.json",
+      "sources/history-expansion/keelung-1989-1990-profiles-review.json",
+      "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json",
+      "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json",
+      "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json",
+      "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
+      "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+      "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json",
+      "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+      "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json",
+      "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json",
+      "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json",
+      "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json"
+    ],
+    "requires": [
+      "./history-query-cache.js",
+      "./assets/opencc.js"
+    ],
+    "errors": []
+  },
+  "remaining": "No change to any candidate, quota, formal recommendation, task, boundary or result.",
+  "onlineVerification": [
+    {
+      "path": "assets/history-local-2014.json",
+      "status": 200,
+      "bytes": 2067400,
+      "sha256": "182eea479944b461814e00dc7979536afd425ca678169e8a341a6b52bcc4b6e5",
+      "gitBlob": "e6f1d273d46e6866decce523174726a0a6669430",
+      "expected": "e6f1d273d46e6866decce523174726a0a6669430",
+      "match": true
+    },
+    {
+      "path": "assets/history-local-council-supplement.json",
+      "status": 200,
+      "bytes": 82753,
+      "sha256": "804c5cd34778b769689616426a11a1833c17f2c61d675fb4df1b602a5970d7ca",
+      "gitBlob": "2439fe951552750a1f8863257eb906e431c8e630",
+      "expected": "2439fe951552750a1f8863257eb906e431c8e630",
+      "match": true
+    },
+    {
+      "path": "history-coverage.js",
+      "status": 200,
+      "bytes": 831143,
+      "sha256": "58aa0203566397cbbcb24f9323deab64f05359558323e6a7da85df31e5c0090f",
+      "gitBlob": "bdd639ff0d2fc878bceb53495569a02eff066ffb",
+      "expected": "bdd639ff0d2fc878bceb53495569a02eff066ffb",
+      "match": true
+    },
+    {
+      "path": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+      "status": 200,
+      "bytes": 3161,
+      "sha256": "71986f0cad8609bca30b4c35e6e02e583a7f362def283de2be864b608069c167",
+      "gitBlob": "6a476a64eae15160be5b83452c6bc543281232e4",
+      "expected": "6a476a64eae15160be5b83452c6bc543281232e4",
+      "match": true
+    },
+    {
+      "path": "history-local.js",
+      "status": 200,
+      "bytes": 126612,
+      "sha256": "9d92080705b5eebbf8976bde8b92a8bf248ef4c0387b39d7ed7399faaf9feb0c",
+      "gitBlob": "30388adf306ce21e59073756d111b5e4368cb457",
+      "expected": "30388adf306ce21e59073756d111b5e4368cb457",
+      "match": true
+    }
+  ],
+  "previousCandidateOnlyStatus": "candidate compatibility verified; awaiting actual protected release and live proof before any receipt repin or closure",
+  "releaseMain": "db1149f1a67c640d9b4ec509e6a4f5cf3ca3ed78",
+  "releaseTree": "a1ef1c181bb78cf090c5ade5516ba0e210ab5ec8",
+  "originalCandidateCompatibilityProof": {
+    "commit": "4bc46325fa87719ac6590f5c0d0c866c823f3e7d",
+    "blob": "dc32ecead235a01a226e6712984acde8ac3ae817"
+  },
+  "retainedTaskIds": [
+    [
+      "7a21cd9278ddd962b5add6aa",
+      true
+    ],
+    [
+      "7ed118927b0eeb424239420a",
+      true
+    ],
+    [
+      "8ee915a7bea3f195ead5ce3e",
+      true
+    ],
+    [
+      "a4fd529c815399596b057d87",
+      true
+    ],
+    [
+      "3823250b3c520e132afb69f2",
+      true
+    ],
+    [
+      "ababa6eaf71bc2078af2ac27",
+      true
+    ],
+    [
+      "d5b1686779f47be3578d8961",
+      true
+    ],
+    [
+      "47ea6b68969a4b6373937e40",
+      true
+    ],
+    [
+      "4ff2718fdcb592f76e35accd",
+      true
+    ],
+    [
+      "f54bd2d56d981ad45548d5f2",
+      true
+    ]
+  ]
+}

@@ -23603,6 +23603,476 @@
         "taskDelta": 0,
         "runtimeRecheck": "1989 provincial [9,21], 1994 [0,21], former Kaohsiung [5,6]; D4 [0,null] remains. Prior closureApproved=false replay unchanged as runtime guard."
       }
+    },
+    {
+      "number": 154,
+      "head": "5d81fc27578523c56977e1e16e55fdbfea5575ee",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr154-original-quota-nomination-post1370",
+      "reviewedAtMain": "db1149f1a67c640d9b4ec509e6a4f5cf3ca3ed78",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "2014-council:嘉义市:regional:第1选举区#statutory-quota-source",
+        "2014-council:嘉义市:regional:第2选举区#statutory-quota-source",
+        "1989-mayor:嘉义市:1:张荣藏#historical-nomination-conflict-evidence"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/chiayi-city-1989-2014-original-evidence.md",
+          "blob": "1014088c65f83a13be84c69df4490ddaf8a78ded"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/2014-returns.tsv",
+          "blob": "e579a43b32b7ec0fb9e5cb9e41c390da04013fcf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+          "blob": "6a476a64eae15160be5b83452c6bc543281232e4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/verify.py",
+          "blob": "4c1bf5550ec4982d301f4d628757079a1be8b82d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr154-original-quota-nomination-narrow-scope.json",
+          "blob": "80fceec4b22a730db4a66783677ba7fb6f0c79b5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-chiayi-2014-quota-provenance-154.json",
+          "blob": "f48413098af6a7908d4bc18b1356a31c56d2a7cd"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr154-chiayi1989-2014-scope-replay/review.json",
+          "blob": "04c0c10670be1a08a6943f7aa62f2bb162f0b0c0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+          "blob": "0c005678d4dfa1be3b0403855b2e239ba24c9e34"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+          "blob": "b5c9ab5d46ba6cda801961d428d9751b44f035bb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+          "blob": "eb94b7692c88b7ba9499c217e0764db6978f8728"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+          "blob": "b1421febb786eda8135147eebfa6479a5ae93f09"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+          "blob": "ac4308897df1560d70650604a29fcfefa10aeac6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json",
+          "blob": "8a82e5651d870d657fc940a32de7b75e860c4cd0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-1989-incumbents-review.json",
+          "blob": "677ba68a88e0d996a9afb1696db170868add7f04"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+          "blob": "f48b94ed3b71c9c9e20a0b08f4e305e192c70125"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-1989-four-local-winner-evidence.json",
+          "blob": "e69df260e3fa23540ae47f3026ea6e047bebc955"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json",
+          "blob": "96e7c38e38e980527d7daf342b04305ff61c71d0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-1989-provincial-winners-p411.json",
+          "blob": "c695f4201895aa2b340370a23ff0bf931ded0dcc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-kaohsiung-1989-official.json",
+          "blob": "925358a1330e7b67d0771ddbbf4dc6ab92f5d164"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/penghu-mayor-1989-and-1993-review.json",
+          "blob": "8141566d50f41095659cf15aeb09d451c0268739"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/keelung-1989-1990-profiles-review.json",
+          "blob": "65e001d7faf456c98f438eaa11301bfd9e2acd4d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-pingtung-1989-official.json",
+          "blob": "8d305f507dac5451966a109b9226c419252dea1d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-taipei-1989-official.json",
+          "blob": "d829bef5d61de26a5758bcab9a76593d33706838"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-yilan-1989-official.json",
+          "blob": "42e86031e157a544736cc95470d1e68892e3c383"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+          "blob": "efa1893414f769a6213baaba93a601eef0cfef93"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-1989-final-three-winner-evidence.json",
+          "blob": "7f21857a72752ecf6e80a432674d2aeaf2c7eec5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-1989-secondary-staging.json",
+          "blob": "03201094735275203fc75d92bd50715240f3b6bf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json",
+          "blob": "2412e27e096c198a08dac1a8aea205d022ce3734"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json",
+          "blob": "4544077064953350dd32e8636c46642f3a4b86f2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
+          "blob": "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+          "blob": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json",
+          "blob": "24d1808e5fe7d49544393012441ed3f023a14be1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json",
+          "blob": "a41cd6c5be4cbaa3978d7a4c691a74d6faa79c37"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json",
+          "blob": "5e7b663a92899d7fd2101dd06dd16f45e16f8ad3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json",
+          "blob": "5705ffb6750169eac0f4fa831b6a920dc116c77d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json",
+          "blob": "a64e7fa7e6750745dd2e2effad72f26dd780ce2d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "30388adf306ce21e59073756d111b5e4368cb457"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "bdd639ff0d2fc878bceb53495569a02eff066ffb"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/chiayi-2014-quota-provenance.test.cjs",
+          "blob": "207518f597a5fd0b24ab9f81789dc08165a1a521"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2014.json",
+          "blob": "e6f1d273d46e6866decce523174726a0a6669430"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr154-1370-loader-compatibility.json",
+          "blob": "0bef2aedb6a805e8d8b5438b7cdb5b8169888705"
+        }
+      ],
+      "release": {
+        "releasePR": 1370,
+        "releaseHead": "e5f23da79377b3e1ee15c6f640e14ff64d9b87c1",
+        "mergeSha": "db1149f1a67c640d9b4ec509e6a4f5cf3ca3ed78",
+        "regressionRun": 51759535308,
+        "visualRun": 51759535260,
+        "pagesRun": 51761700669,
+        "verifyLiveRun": 51761702245
+      },
+      "exclusions": [
+        "1989 formal election-day recommendation, registration, independent roster, source and geographic/boundary verification remain unverified. Candidate is displayed with party=null and historical/secondary evidence kept distinct; no party conclusion.",
+        "2014 candidate votes, gender, elected, nomination, seats, turnout unchanged. Prior actual elected women 3/5 not used to infer statutory 2/3.",
+        "Former partial acceptance and scope replay with false closure authorization remain unchanged, including original legal data limitations. Narrow scope now verified because the published runtime contains previously recommended conflict treatment, and both 2014 per-district authority source fields are formally present."
+      ],
+      "review": {
+        "originalScopeProof": "reports/research-handoffs/20261225-pr154-original-quota-nomination-narrow-scope.json",
+        "exactOriginalArchiveFiles": 4,
+        "verifiedCandidateRows": 40,
+        "verifiedTownVoteCells": 12,
+        "verifiedStatistics": 20,
+        "retainedTaskKeys": [
+          "7a21cd9278ddd962b5add6aa",
+          "7ed118927b0eeb424239420a",
+          "8ee915a7bea3f195ead5ce3e",
+          "a4fd529c815399596b057d87",
+          "3823250b3c520e132afb69f2",
+          "ababa6eaf71bc2078af2ac27",
+          "d5b1686779f47be3578d8961",
+          "47ea6b68969a4b6373937e40",
+          "4ff2718fdcb592f76e35accd",
+          "f54bd2d56d981ad45548d5f2"
+        ],
+        "verifiedPublic": "5/5 actual HTTP200 directly fetched on #1370 published main and exact Git blobs, including revised history-local.js; previous original PDF evidence remains fixed",
+        "netNew": 0,
+        "taskDelta": 0,
+        "runtimeRecheck": "Actual released 2014 output full deep equality old/new; 40 candidate rows 0 mismatch, 12/12 township vote cells, 20/20 statistics, 2/3 official quotas. Directly re-ran 1989 source conflict (30 actual input files, zero missing): 11016 votes, party/registration null, recommendation6/7. Only line22 of history-local.js changes 1994 cache token.",
+        "compatibilityProof": "reports/research-handoffs/20261225-pr154-1370-loader-compatibility.json",
+        "priorScopeProof": "2188769a125905b4272e5f5be514c220cce9fbf8"
+      }
+    },
+    {
+      "number": 174,
+      "head": "dbd0f3d5cc74d62c321cfd52c43c18aa0c8f3cc3",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr174-kinmen-rule-gender-original-scope",
+      "reviewedAtMain": "d827102153dc290421c1a07aa7421eaa18541ace",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "by:national-assembly:1999-03-27:金門縣:金門縣選舉區#gender-李沃士",
+        "by:national-assembly:1999-03-27:金門縣:金門縣選舉區#statutory-quota-derived"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1999-03-27-assembly-kinmen-tainan.md",
+          "blob": "d40196708974eceff632a534563286ee001a123c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1999-03-27-assembly-kinmen-tainan/EVIDENCE-INTAKE.md",
+          "blob": "22d3680ca48d4b87e15cfac9ccc902f3921da466"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1999-03-27-assembly-kinmen-tainan/evidence.json",
+          "blob": "840c0529745bea7f3f9c11faff3be8a7c091dc3e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1999-03-27-assembly-kinmen-tainan/kinmen-quotas-candidate.json",
+          "blob": "d949070716c1a907ebecd39fa3fe29bea7951fc1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1999-03-27-assembly-kinmen-tainan/verify-1999-replay.py",
+          "blob": "cd6486c4034726976e7151d120770239a2733d16"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr174-original-scope-replay.json",
+          "blob": "49027df2c9cd158a046a992c98e651bfeb2a6c3e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly-by-election-staging-audit-20261209.json",
+          "blob": "a9ded315e8b1497f18741471b81219dd83adee9d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json",
+          "blob": "2d56dcd49cecb05399fd081b4140c9598ee7003e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence-pr562-fixed-head.json",
+          "blob": "c0080c839b3060614139fe562234fe8d7b9588e0"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+          "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "bdd639ff0d2fc878bceb53495569a02eff066ffb"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-1999-kinmen-quota-evidence.test.cjs",
+          "blob": "73d212d1d4d9105e94d71751c641ee898158a89d"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/national-assembly-by-election-tainan-kinmen-1999.test.cjs",
+          "blob": "3c15a44a52405bebef58a31df44fd3f9db474c2a"
+        }
+      ],
+      "release": {
+        "releasePR": 1369,
+        "releaseHead": "446a8c24dcd2cbc2d464f464ae9794eb626018ec",
+        "mergeSha": "d827102153dc290421c1a07aa7421eaa18541ace",
+        "regressionRun": 51748925900,
+        "visualRun": 51748925956,
+        "pagesRun": 51752643063,
+        "verifyLiveRun": 51752645034
+      },
+      "exclusions": [
+        "14017 is candidate-vote arithmetic, not independently observed original valid-vote statistical source.",
+        "Candidate names, gender and quota evidence must not be generalized to official registration, other by-election districts, or current party affiliation.",
+        "County and township historical wording disagreement retained.",
+        "No close or completion of any village / township, registration, original turnout, incumbency, independent roster or other PR scope."
+      ],
+      "review": {
+        "originalScopeProof": "reports/research-handoffs/20261225-pr174-original-scope-replay.json",
+        "exactOriginalArchiveFiles": 5,
+        "alreadyAcceptedFields": 2,
+        "retainedTaskKeys": [
+          "village:national-assembly:1999-03-27:金門縣:金門縣選舉區"
+        ],
+        "verifiedPublic": "3/3 HTTP200 exact current main independently fetched by main release executor",
+        "netNew": 0,
+        "taskDelta": 0,
+        "runtimeRecheck": "Actual staged and runtime 1999 Kinmen statutory derived0, seats2/5 threshold, vacancy1, votes and both male unchanged, other 1999 Hsinchu unchanged; five malicious variants refused. Prior fixed-head formal source decision reused, direct URLs timed out."
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"

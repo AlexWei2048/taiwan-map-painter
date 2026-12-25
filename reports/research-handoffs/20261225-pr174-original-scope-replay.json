@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 174,
+  "fixedHead": "dbd0f3d5cc74d62c321cfd52c43c18aa0c8f3cc3",
+  "branch": "research/1999-kinmen-tainan-assembly-634cf03",
+  "baselineCandidate": "ffeb110c8d0e9ef261ce66c1c1fcd4c3b301e875",
+  "baselineMain": "d827102153dc290421c1a07aa7421eaa18541ace",
+  "status": "already accepted two original scope fields; narrow source archive closure candidate",
+  "originalScope": {
+    "candidateDeltas": [
+      {
+        "county": "金門縣",
+        "candidate_name": "李沃士",
+        "field": "gender",
+        "value": "男",
+        "baselineValue": null,
+        "status": "official-cross-election-identity",
+        "evidence": [
+          "cec2009CountyWinners",
+          "kinmenCountyChronicle",
+          "jinchengTownChronicle"
+        ],
+        "note": "县志和镇志核对补选身份；2009 年中选会同县当选人正式名册直接印有性别；不移植号次、现任或政党。"
+      }
+    ],
+    "contestDeltas": [
+      {
+        "county": "金門縣",
+        "district": "金門縣選舉區",
+        "women_reserved_seats": 0,
+        "status": "derived-from-contemporaneous-rule-and-official-county-seat-count",
+        "ruleGroupSeats": 2,
+        "minimumSeatsForFirstReservation": 5,
+        "byElectionSeats": 1,
+        "evidence": [
+          "constitutionalArticle1",
+          "cecVacancyDecision"
+        ],
+        "note": "金门是单一县级组，母届法定 2 席，未达第一席妇保门槛；不是用本次只补选 1 人或男性获胜倒推。台南、宜兰分区属于县市共享组，不套用 0。"
+      }
+    ],
+    "nonImport": [
+      {
+        "county": "金門縣",
+        "candidate_name": "王水彰",
+        "field": "party_name",
+        "sourceValue": "國民黨提名",
+        "status": "official-local-history-corroboration-not-the-ballot",
+        "evidence": [
+          "kinmenCountyChronicle"
+        ],
+        "note": "县志 372 页确认提名，不把县志标成当届选举委员会推荐清册。李沃士的「新黨」是 371 页登记叙述，未明确写作正式推荐。"
+      }
+    ],
+    "relatedScope": {
+      "149": {
+        "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/149",
+        "scope": "台南三个跨届性别证据及选区范围、投票率已在该 PR；本 PR 不重计。复核 2005 公报第 1 页原图，第 42 行蔣月琴所在名单实际为台灣團結聯盟，非该 PR 描述中的 PFP；不移植任何 2005 党名至 1999。"
+      },
+      "148_and_173": {
+        "urls": [
+          "https://github.com/AlexWei2048/taiwan-map-painter/pull/148",
+          "https://github.com/AlexWei2048/taiwan-map-painter/pull/173"
+        ],
+        "scope": "同一份宜兰清册与六乡镇数据，须去重，未在本 PR 重录。"
+      }
+    }
+  },
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/1999-03-27-assembly-kinmen-tainan.md",
+      "blob": "d40196708974eceff632a534563286ee001a123c"
+    },
+    {
+      "path": "sources/history-expansion/research/1999-03-27-assembly-kinmen-tainan/EVIDENCE-INTAKE.md",
+      "blob": "22d3680ca48d4b87e15cfac9ccc902f3921da466"
+    },
+    {
+      "path": "sources/history-expansion/research/1999-03-27-assembly-kinmen-tainan/evidence.json",
+      "blob": "840c0529745bea7f3f9c11faff3be8a7c091dc3e"
+    },
+    {
+      "path": "sources/history-expansion/research/1999-03-27-assembly-kinmen-tainan/kinmen-quotas-candidate.json",
+      "blob": "d949070716c1a907ebecd39fa3fe29bea7951fc1"
+    },
+    {
+      "path": "sources/history-expansion/research/1999-03-27-assembly-kinmen-tainan/verify-1999-replay.py",
+      "blob": "cd6486c4034726976e7151d120770239a2733d16"
+    }
+  ],
+  "formal": {
+    "stagingPath": "sources/history-expansion/national-assembly-by-elections-staging.json",
+    "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+    "record": {
+      "date": "1999-03-27",
+      "county": "金門縣",
+      "district": "金門縣選舉區",
+      "seats": 1,
+      "statistics": {
+        "registered_voters": null,
+        "ballots_cast": null,
+        "valid_votes": 14017,
+        "invalid_votes": null
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "王水彰",
+          "party": "中國國民黨",
+          "votes": 7855,
+          "elected": true,
+          "gender": "男",
+          "incumbent": null,
+          "genderEvidence": {
+            "researchPR": 562,
+            "method": "cross-election official archive unique exact name and same county; not 1999 registration",
+            "referenceFile": "assets/history-local-1998.json",
+            "referenceId": "1998-council:金门县:regional:第1选举区:14",
+            "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "report": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json"
+          }
+        },
+        {
+          "number": 2,
+          "name": "李沃士",
+          "party": "新黨",
+          "votes": 6162,
+          "elected": false,
+          "gender": "男",
+          "incumbent": null,
+          "genderEvidence": {
+            "researchPR": 562,
+            "method": "cross-election official archive unique exact name and same county; not 1999 registration",
+            "referenceFile": "assets/history-local-1998.json",
+            "referenceId": "1998-council:金门县:regional:第1选举区:17",
+            "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "report": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json"
+          }
+        }
+      ],
+      "sources": [
+        "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf",
+        "https://zh.wikipedia.org/wiki/1999年中華民國國民大會代表缺額補選",
+        "https://ws.kinmen.gov.tw/001/Upload/336/ebook/ebook_206499//pdf/full.pdf#page=60"
+      ],
+      "verification": "official-votes-and-winners; other-fields-secondary",
+      "towns": null,
+      "townVotes": null,
+      "registrationEvidence": {
+        "date": "1999-03-01",
+        "candidates_registered": [
+          "王水彰",
+          "李沃士"
+        ],
+        "does_not_establish": [
+          "ballot_numbers",
+          "party_recommendations",
+          "town_votes",
+          "turnout"
+        ],
+        "source": "https://ws.kinmen.gov.tw/001/Upload/336/ebook/ebook_206499//pdf/full.pdf#page=60",
+        "report": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json",
+        "method": "research original-image transcription; main independent access unavailable",
+        "verification": "research-only corroboration"
+      },
+      "women_reserved_seats": 0,
+      "womenReservedSeatsEvidence": {
+        "researchPR": 174,
+        "fixedHead": "dbd0f3d5cc74d62c321cfd52c43c18aa0c8f3cc3",
+        "office": "national-assembly",
+        "nature": "by-election",
+        "date": "1999-03-27",
+        "county": "金門縣",
+        "district": "金門縣選舉區",
+        "value": 0,
+        "ordinaryCountySeats": 2,
+        "vacancySeats": 1,
+        "minimumThreshold": 5,
+        "method": "derived_from_contemporaneous_constitution_and_official_seat_allocation",
+        "sourceRule": "https://www.president.gov.tw/Page/294/34079",
+        "ruleDate": "1997-07-21",
+        "ruleGazette": 6167,
+        "ruleArticle": "1(2)",
+        "officialSeatSource": "https://web.cec.gov.tw/api/file/3ee46810-8aed-4efd-b842-0a7a36b4cce2.pdf#page=5",
+        "officialSeatPdfPage": 5,
+        "officialSeatSha256": "33723b4f431bbde65aebfff8997887492c5c2b6f173e8167d62f4d344a25e0a7",
+        "officialResultSource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=3",
+        "officialResultPdfPage": 3,
+        "officialResultSha256": "5b709184258e9f05e2b380dc5c907eb2da04e9878525a110242ce03a45000f64",
+        "imageReview": "both official PDF pages independently viewed",
+        "decision": "1997条文规定按县市原应选名额5席起设妇保；1999年金门县第三届原应选2席，此次补选1席。未达门槛，制度名额0；非按实际女当选人数推定，不外推至宜兰、台南的分选区。"
+      }
+    },
+    "actualRuntime": {
+      "kinmen": {
+        "seats": 1,
+        "quota": 0,
+        "origSeats": 2,
+        "vacancy": 1,
+        "min": 5,
+        "stats": {
+          "registered_voters": null,
+          "ballots_cast": null,
+          "valid_votes": 14017,
+          "invalid_votes": null
+        },
+        "candidates": [
+          [
+            "王水彰",
+            7855,
+            true,
+            "男"
+          ],
+          [
+            "李沃士",
+            6162,
+            false,
+            "男"
+          ]
+        ]
+      },
+      "hsinchu": {
+        "quota": 0,
+        "origSeats": 4,
+        "valid": 34525
+      },
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "sideCorrection2005": {
+      "list": 1,
+      "party": "台灣團結聯盟",
+      "rank": 42,
+      "name": "蔣月琴",
+      "page": 1
+    }
+  },
+  "sourceReview": {
+    "priorFormalSameHead": "dbd0f3d5cc74d62c321cfd52c43c18aa0c8f3cc3",
+    "evidence": {
+      "researchPR": 174,
+      "fixedHead": "dbd0f3d5cc74d62c321cfd52c43c18aa0c8f3cc3",
+      "office": "national-assembly",
+      "nature": "by-election",
+      "date": "1999-03-27",
+      "county": "金門縣",
+      "district": "金門縣選舉區",
+      "value": 0,
+      "ordinaryCountySeats": 2,
+      "vacancySeats": 1,
+      "minimumThreshold": 5,
+      "method": "derived_from_contemporaneous_constitution_and_official_seat_allocation",
+      "sourceRule": "https://www.president.gov.tw/Page/294/34079",
+      "ruleDate": "1997-07-21",
+      "ruleGazette": 6167,
+      "ruleArticle": "1(2)",
+      "officialSeatSource": "https://web.cec.gov.tw/api/file/3ee46810-8aed-4efd-b842-0a7a36b4cce2.pdf#page=5",
+      "officialSeatPdfPage": 5,
+      "officialSeatSha256": "33723b4f431bbde65aebfff8997887492c5c2b6f173e8167d62f4d344a25e0a7",
+      "officialResultSource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=3",
+      "officialResultPdfPage": 3,
+      "officialResultSha256": "5b709184258e9f05e2b380dc5c907eb2da04e9878525a110242ce03a45000f64",
+      "imageReview": "both official PDF pages independently viewed",
+      "decision": "1997条文规定按县市原应选名额5席起设妇保；1999年金门县第三届原应选2席，此次补选1席。未达门槛，制度名额0；非按实际女当选人数推定，不外推至宜兰、台南的分选区。"
+    },
+    "previousVerifiedSource": "Formal runtime record pins exact #174 research head; official seat/result PDF pages independently viewed then. Equivalent same-name 1998 official person source adopted in #562.",
+    "thisReview": "Direct requests to four core original URLs for law, seat decision, result decision and 2009 gender all timed out; not claimed fresh originals. Reuse fixed previously formally verified evidence only."
+  },
+  "preservedUnknowns": {
+    "kinmen": [
+      "当届号码及正式推荐清册",
+      "王水彰性别",
+      "现任",
+      "正式分乡镇票表",
+      "选举人数、投票人数与无效票",
+      "独立有效票汇总表"
+    ],
+    "tainan": [
+      "当届候选人公报及正式推荐",
+      "其他候选人性别与现任",
+      "县市／分区与乡镇四项原表",
+      "补选共享妇保适用公告"
+    ],
+    "notes": "14,017 为两候选票和；县志没有独立有效票。台南现有汇总数字不升级为官方。"
+  },
+  "retainedTaskKeys": [
+    "village:national-assembly:1999-03-27:金門縣:金門縣選舉區"
+  ],
+  "retainedVillageFields": [
+    "actual_scope",
+    "election_date_roster",
+    "original_returns",
+    "statistics",
+    "boundary",
+    "mapping"
+  ],
+  "retainedAuditMissingFields": [
+    "王水彰现任",
+    "李沃士现任",
+    "registered_voters",
+    "ballots_cast",
+    "invalid_votes",
+    "townVotes"
+  ],
+  "limits": [
+    "14017 is candidate-vote arithmetic, not independently observed original valid-vote statistical source.",
+    "Candidate names, gender and quota evidence must not be generalized to official registration, other by-election districts, or current party affiliation.",
+    "County and township historical wording disagreement retained."
+  ],
+  "netNewVotes": 0,
+  "netNewFields": 0,
+  "taskDelta": 0,
+  "closureApproved": true,
+  "onlineVerification": [
+    {
+      "path": "assets/history-national-assembly-2005.json",
+      "bytes": 323210,
+      "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045",
+      "status": "HTTP200 exact main Git blob independently fetched by main release executor"
+    },
+    {
+      "path": "history-coverage.js",
+      "bytes": 831143,
+      "blob": "bdd639ff0d2fc878bceb53495569a02eff066ffb",
+      "status": "HTTP200 exact main Git blob independently fetched by main release executor"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+      "bytes": 26886,
+      "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+      "status": "HTTP200 exact main Git blob independently fetched by main release executor"
+    }
+  ],
+  "closureScope": "Original #174 only proposed one identity-matched gender and one rule-derived legal quota; both current formally accepted runtime. Other original provenance and explicitly non-imported / unresolved material retained exactly, no claim of source re-download, task completion, or wider election coverage."
+}

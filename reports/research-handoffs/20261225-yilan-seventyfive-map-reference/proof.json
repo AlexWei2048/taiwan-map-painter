@@ -1,0 +1,3312 @@
+{
+  "schemaVersion": 1,
+  "dataBase": "475d0b0638e45a3c0eec788d0050e85cf2b6862f",
+  "mapBase": "3925429cf4fe012126949203ea5b0b2c47faa1e1",
+  "electionDate": "2026-11-28",
+  "referenceDate": "2026-11-26",
+  "electionDayLegalBoundary": false,
+  "sourceProof": "reports/research-handoffs/20261225-yilan-mountain-seventyfive/proof.json",
+  "sourceProofSHA256": "329fd396478bcbf3f903b15e08a95e8fcc40ae814813292fcfc0d021391ec86c",
+  "sourceUnitsSHA256": "4ca52e4ee19f2acc9e80877d4ca34cccb2852d0b2bcd64fdcfa87448ac9264ad",
+  "geometrySource": {
+    "nlsc": {
+      "url": "https://maps.nlsc.gov.tw/download/%E6%9D%91%28%E9%87%8C%29%E7%95%8C%28TWD97%E7%B6%93%E7%B7%AF%E5%BA%A6%29.zip",
+      "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d"
+    },
+    "cec": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10002_deptLi.json",
+      "sha256": "104d862afb56488acca615aeea562ce0a1d3c14f16fe1759262c7c66efaad041"
+    }
+  },
+  "geometry": {
+    "sources": {
+      "nlsc": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+      "cec": "104d862afb56488acca615aeea562ce0a1d3c14f16fe1759262c7c66efaad041",
+      "canonical": "61ad68115272dfc9e3857529f4d1635d0e182a01c3bd6e707a92eb087a1adc74",
+      "regional": "e93f0dd778b2af93abbf4493e57af905d7a6362188bcecfa4b51461e6a7d481e",
+      "mountain": "6ad3060bc576f1f7dd9bd794181dab4214d76d0ab012425c654e3173b34d0a9f"
+    },
+    "rawFeatures": 237,
+    "canonicalVerified": 236,
+    "invalid": {
+      "10002040003": "projection difference"
+    },
+    "alreadyUsed": [
+      "10002010001",
+      "10002010002",
+      "10002010008",
+      "10002010009",
+      "10002010010",
+      "10002010011",
+      "10002010012",
+      "10002010013",
+      "10002010014",
+      "10002010015",
+      "10002010016",
+      "10002010017",
+      "10002010018",
+      "10002010019",
+      "10002010021",
+      "10002010022",
+      "10002010023",
+      "10002010024",
+      "10002010025",
+      "10002010026",
+      "10002010028",
+      "10002010031",
+      "10002010032",
+      "10002010034",
+      "10002010035",
+      "10002010036",
+      "10002010037",
+      "10002010038",
+      "10002010040",
+      "10002010041",
+      "10002010042",
+      "10002010043",
+      "10002010044",
+      "10002010045",
+      "10002010046",
+      "10002010047",
+      "10002020023",
+      "10002020025",
+      "10002020026",
+      "10002030014",
+      "10002030015",
+      "10002030016",
+      "10002030018",
+      "10002030019",
+      "10002030020",
+      "10002030021",
+      "10002030022",
+      "10002030023",
+      "10002030024",
+      "10002030025",
+      "10002030027",
+      "10002040001",
+      "10002040002",
+      "10002040003",
+      "10002040004",
+      "10002040005",
+      "10002040006",
+      "10002040007",
+      "10002040008",
+      "10002040009",
+      "10002040010",
+      "10002040011",
+      "10002040012",
+      "10002040013",
+      "10002040014",
+      "10002040015",
+      "10002040016",
+      "10002040020",
+      "10002040021",
+      "10002040022",
+      "10002040023",
+      "10002040024",
+      "10002050001",
+      "10002050003",
+      "10002050006",
+      "10002050007",
+      "10002050008",
+      "10002050009",
+      "10002050010",
+      "10002050011",
+      "10002050012",
+      "10002050013",
+      "10002050014",
+      "10002050015",
+      "10002050016",
+      "10002050017",
+      "10002050018",
+      "10002060001",
+      "10002060002",
+      "10002060003",
+      "10002060004",
+      "10002060005",
+      "10002060006",
+      "10002060007",
+      "10002060009",
+      "10002060010",
+      "10002060011",
+      "10002060012",
+      "10002060013",
+      "10002060014",
+      "10002060015",
+      "10002060016",
+      "10002060017",
+      "10002070004",
+      "10002070005",
+      "10002070008",
+      "10002070011",
+      "10002080001",
+      "10002080002",
+      "10002080003",
+      "10002080004",
+      "10002080005",
+      "10002080006",
+      "10002080007",
+      "10002080008",
+      "10002080009",
+      "10002080010",
+      "10002080011",
+      "10002080012",
+      "10002080013",
+      "10002080014",
+      "10002080015",
+      "10002080016",
+      "10002080018",
+      "10002080020",
+      "10002080021",
+      "10002080022",
+      "10002080023",
+      "10002080024",
+      "10002090003",
+      "10002090007",
+      "10002090008",
+      "10002090015",
+      "10002100018",
+      "10002110001",
+      "10002110002",
+      "10002110003",
+      "10002110004",
+      "10002110005",
+      "10002110006",
+      "10002110007",
+      "10002110008",
+      "10002110009",
+      "10002110010"
+    ],
+    "candidateRows": [
+      {
+        "code": "10002010027",
+        "town": "宜蘭市",
+        "name": "梅洲里",
+        "mapName": "梅洲里",
+        "townId": "10002010",
+        "regionalId": "2026-11-28:council:10002:01:宜蘭市:梅洲里",
+        "area": 9.522214051676864,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002010039",
+        "town": "宜蘭市",
+        "name": "文化里",
+        "mapName": "文化里",
+        "townId": "10002010",
+        "regionalId": "2026-11-28:council:10002:01:宜蘭市:文化里",
+        "area": 0.6819790224099114,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020004",
+        "town": "羅東鎮",
+        "name": "大新里",
+        "mapName": "大新里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:大新里",
+        "area": 0.3708766035074902,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020005",
+        "town": "羅東鎮",
+        "name": "東安里",
+        "mapName": "东安里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:東安里",
+        "area": 2.3426033281733987,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020006",
+        "town": "羅東鎮",
+        "name": "新群里",
+        "mapName": "新群里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:新群里",
+        "area": 5.530593936868828,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020007",
+        "town": "羅東鎮",
+        "name": "羅莊里",
+        "mapName": "罗庄里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:羅莊里",
+        "area": 1.5861196846578194,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020008",
+        "town": "羅東鎮",
+        "name": "南昌里",
+        "mapName": "南昌里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:南昌里",
+        "area": 0.48763307963631064,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020009",
+        "town": "羅東鎮",
+        "name": "南豪里",
+        "mapName": "南豪里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:南豪里",
+        "area": 0.1876943959399151,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020010",
+        "town": "羅東鎮",
+        "name": "成功里",
+        "mapName": "成功里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:成功里",
+        "area": 0.5594784714922814,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020011",
+        "town": "羅東鎮",
+        "name": "仁德里",
+        "mapName": "仁德里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:仁德里",
+        "area": 0.1535093454819787,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020016",
+        "town": "羅東鎮",
+        "name": "漢民里",
+        "mapName": "汉民里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:漢民里",
+        "area": 0.6040887913551434,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020017",
+        "town": "羅東鎮",
+        "name": "西安里",
+        "mapName": "西安里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:西安里",
+        "area": 1.2407066620527523,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020018",
+        "town": "羅東鎮",
+        "name": "北成里",
+        "mapName": "北成里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:北成里",
+        "area": 3.111715758703115,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020019",
+        "town": "羅東鎮",
+        "name": "賢文里",
+        "mapName": "贤文里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:賢文里",
+        "area": 0.6595346371950139,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020020",
+        "town": "羅東鎮",
+        "name": "公正里",
+        "mapName": "公正里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:公正里",
+        "area": 0.4707562412904651,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020021",
+        "town": "羅東鎮",
+        "name": "集祥里",
+        "mapName": "集祥里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:集祥里",
+        "area": 0.2392021803895119,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020022",
+        "town": "羅東鎮",
+        "name": "信義里",
+        "mapName": "信义里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:信義里",
+        "area": 1.1682241017469437,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020024",
+        "town": "羅東鎮",
+        "name": "仁愛里",
+        "mapName": "仁爱里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:仁愛里",
+        "area": 4.01731253213517,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020027",
+        "town": "羅東鎮",
+        "name": "維揚里",
+        "mapName": "维扬里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:維揚里",
+        "area": 0.6228772952165311,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020028",
+        "town": "羅東鎮",
+        "name": "開明里",
+        "mapName": "开明里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:開明里",
+        "area": 0.32417191425153574,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020029",
+        "town": "羅東鎮",
+        "name": "中山里",
+        "mapName": "中山里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:中山里",
+        "area": 0.19294525936453144,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002020030",
+        "town": "羅東鎮",
+        "name": "仁和里",
+        "mapName": "仁和里",
+        "townId": "10002020",
+        "regionalId": "2026-11-28:council:10002:06:羅東鎮:仁和里",
+        "area": 0.1433765722704674,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030001",
+        "town": "蘇澳鎮",
+        "name": "龍德里",
+        "mapName": "龙德里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:龍德里",
+        "area": 7.565217728335769,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030002",
+        "town": "蘇澳鎮",
+        "name": "頂寮里",
+        "mapName": "顶寮里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:頂寮里",
+        "area": 4.3852583528245805,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030003",
+        "town": "蘇澳鎮",
+        "name": "永榮里",
+        "mapName": "永荣里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:永榮里",
+        "area": 2.3664261708930683,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030004",
+        "town": "蘇澳鎮",
+        "name": "存仁里",
+        "mapName": "存仁里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:存仁里",
+        "area": 6.013860946733865,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030005",
+        "town": "蘇澳鎮",
+        "name": "港邊里",
+        "mapName": "港边里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:港邊里",
+        "area": 7.716234660231707,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030007",
+        "town": "蘇澳鎮",
+        "name": "隘丁里",
+        "mapName": "隘丁里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:隘丁里",
+        "area": 4.731110462225589,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030008",
+        "town": "蘇澳鎮",
+        "name": "新城里",
+        "mapName": "新城里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:新城里",
+        "area": 19.464254887386222,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030009",
+        "town": "蘇澳鎮",
+        "name": "聖湖里",
+        "mapName": "圣湖里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:聖湖里",
+        "area": 2.1391283554975367,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030010",
+        "town": "蘇澳鎮",
+        "name": "蘇西里",
+        "mapName": "苏西里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:蘇西里",
+        "area": 2.108489489189113,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030011",
+        "town": "蘇澳鎮",
+        "name": "蘇北里",
+        "mapName": "苏北里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:蘇北里",
+        "area": 1.9831536731799337,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030012",
+        "town": "蘇澳鎮",
+        "name": "蘇南里",
+        "mapName": "苏南里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:蘇南里",
+        "area": 0.21323327802849334,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030013",
+        "town": "蘇澳鎮",
+        "name": "蘇東里",
+        "mapName": "苏东里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:蘇東里",
+        "area": 11.928085030831205,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030017",
+        "town": "蘇澳鎮",
+        "name": "永樂里",
+        "mapName": "永乐里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:永樂里",
+        "area": 33.39076698506047,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002030026",
+        "town": "蘇澳鎮",
+        "name": "朝陽里",
+        "mapName": "朝阳里",
+        "townId": "10002030",
+        "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:朝陽里",
+        "area": 32.52604785256918,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002040017",
+        "town": "頭城鎮",
+        "name": "福成里",
+        "mapName": "福成里",
+        "townId": "10002040",
+        "regionalId": "2026-11-28:council:10002:02:頭城鎮:福成里",
+        "area": 29.844917245430853,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002040018",
+        "town": "頭城鎮",
+        "name": "金面里",
+        "mapName": "金面里",
+        "townId": "10002040",
+        "regionalId": "2026-11-28:council:10002:02:頭城鎮:金面里",
+        "area": 13.624710812847876,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002040019",
+        "town": "頭城鎮",
+        "name": "金盈里",
+        "mapName": "金盈里",
+        "townId": "10002040",
+        "regionalId": "2026-11-28:council:10002:02:頭城鎮:金盈里",
+        "area": 2.979131629839216,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002050002",
+        "town": "礁溪鄉",
+        "name": "玉石村",
+        "mapName": "玉石村",
+        "townId": "10002050",
+        "regionalId": "2026-11-28:council:10002:03:礁溪鄉:玉石村",
+        "area": 9.362060620356125,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002050004",
+        "town": "礁溪鄉",
+        "name": "大忠村",
+        "mapName": "大忠村",
+        "townId": "10002050",
+        "regionalId": "2026-11-28:council:10002:03:礁溪鄉:大忠村",
+        "area": 29.86593722738738,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002050005",
+        "town": "礁溪鄉",
+        "name": "大義村",
+        "mapName": "大义村",
+        "townId": "10002050",
+        "regionalId": "2026-11-28:council:10002:03:礁溪鄉:大義村",
+        "area": 0.23955369342299448,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070001",
+        "town": "員山鄉",
+        "name": "員山村",
+        "mapName": "员山村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:員山村",
+        "area": 1.7333461215992787,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070002",
+        "town": "員山鄉",
+        "name": "尚德村",
+        "mapName": "尚德村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:尚德村",
+        "area": 9.695485272844062,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070003",
+        "town": "員山鄉",
+        "name": "惠好村",
+        "mapName": "惠好村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:惠好村",
+        "area": 5.767406162203493,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070006",
+        "town": "員山鄉",
+        "name": "蓁巷村",
+        "mapName": "蓁巷村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:蓁巷村",
+        "area": 13.35898984382375,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070007",
+        "town": "員山鄉",
+        "name": "內城村",
+        "mapName": "内城村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:內城村",
+        "area": 10.3621569304485,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070009",
+        "town": "員山鄉",
+        "name": "永和村",
+        "mapName": "永和村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:永和村",
+        "area": 7.461902933917429,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070010",
+        "town": "員山鄉",
+        "name": "頭分村",
+        "mapName": "头分村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:頭分村",
+        "area": 2.8786144879963875,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070012",
+        "town": "員山鄉",
+        "name": "同樂村",
+        "mapName": "同乐村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:同樂村",
+        "area": 3.3778052719847524,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070013",
+        "town": "員山鄉",
+        "name": "湖東村",
+        "mapName": "湖东村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:湖東村",
+        "area": 10.379526914123009,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070014",
+        "town": "員山鄉",
+        "name": "逸仙村",
+        "mapName": "逸仙村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:逸仙村",
+        "area": 9.576272955706571,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070015",
+        "town": "員山鄉",
+        "name": "湖北村",
+        "mapName": "湖北村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:湖北村",
+        "area": 3.1475084800344204,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070016",
+        "town": "員山鄉",
+        "name": "湖西村",
+        "mapName": "湖西村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:湖西村",
+        "area": 126.71494151342522,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070017",
+        "town": "員山鄉",
+        "name": "金古村",
+        "mapName": "金古村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:金古村",
+        "area": 2.283923898774443,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002070018",
+        "town": "員山鄉",
+        "name": "金泰村",
+        "mapName": "金泰村",
+        "townId": "10002070",
+        "regionalId": "2026-11-28:council:10002:04:員山鄉:金泰村",
+        "area": 2.2936663218843054,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002080017",
+        "town": "冬山鄉",
+        "name": "群英村",
+        "mapName": "群英村",
+        "townId": "10002080",
+        "regionalId": "2026-11-28:council:10002:08:冬山鄉:群英村",
+        "area": 4.828823298466399,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002080019",
+        "town": "冬山鄉",
+        "name": "鹿埔村",
+        "mapName": "鹿埔村",
+        "townId": "10002080",
+        "regionalId": "2026-11-28:council:10002:08:冬山鄉:鹿埔村",
+        "area": 6.842527331575106,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002090001",
+        "town": "五結鄉",
+        "name": "三興村",
+        "mapName": "三兴村",
+        "townId": "10002090",
+        "regionalId": "2026-11-28:council:10002:07:五結鄉:三興村",
+        "area": 6.850758744576748,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002090002",
+        "town": "五結鄉",
+        "name": "二結村",
+        "mapName": "二结村",
+        "townId": "10002090",
+        "regionalId": "2026-11-28:council:10002:07:五結鄉:二結村",
+        "area": 1.2929403910333868,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002090004",
+        "town": "五結鄉",
+        "name": "上四村",
+        "mapName": "上四村",
+        "townId": "10002090",
+        "regionalId": "2026-11-28:council:10002:07:五結鄉:上四村",
+        "area": 1.7166048437621757,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002090005",
+        "town": "五結鄉",
+        "name": "中興村",
+        "mapName": "中兴村",
+        "townId": "10002090",
+        "regionalId": "2026-11-28:council:10002:07:五結鄉:中興村",
+        "area": 3.639087099687128,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002090006",
+        "town": "五結鄉",
+        "name": "四結村",
+        "mapName": "四结村",
+        "townId": "10002090",
+        "regionalId": "2026-11-28:council:10002:07:五結鄉:四結村",
+        "area": 1.5519842770759809,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002090009",
+        "town": "五結鄉",
+        "name": "大吉村",
+        "mapName": "大吉村",
+        "townId": "10002090",
+        "regionalId": "2026-11-28:council:10002:07:五結鄉:大吉村",
+        "area": 9.642031729851006,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002090010",
+        "town": "五結鄉",
+        "name": "協和村",
+        "mapName": "协和村",
+        "townId": "10002090",
+        "regionalId": "2026-11-28:council:10002:07:五結鄉:協和村",
+        "area": 9.589613323425596,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002090011",
+        "town": "五結鄉",
+        "name": "孝威村",
+        "mapName": "孝威村",
+        "townId": "10002090",
+        "regionalId": "2026-11-28:council:10002:07:五結鄉:孝威村",
+        "area": 6.406977895872529,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002090012",
+        "town": "五結鄉",
+        "name": "錦眾村",
+        "mapName": "锦众村",
+        "townId": "10002090",
+        "regionalId": "2026-11-28:council:10002:07:五結鄉:錦眾村",
+        "area": 15.11413574148875,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002090013",
+        "town": "五結鄉",
+        "name": "利澤村",
+        "mapName": "利泽村",
+        "townId": "10002090",
+        "regionalId": "2026-11-28:council:10002:07:五結鄉:利澤村",
+        "area": 5.185585914872739,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002090014",
+        "town": "五結鄉",
+        "name": "成興村",
+        "mapName": "成兴村",
+        "townId": "10002090",
+        "regionalId": "2026-11-28:council:10002:07:五結鄉:成興村",
+        "area": 11.554710014527037,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100001",
+        "town": "三星鄉",
+        "name": "員山村",
+        "mapName": "员山村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:員山村",
+        "area": 33.19744054644029,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100002",
+        "town": "三星鄉",
+        "name": "天山村",
+        "mapName": "天山村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:天山村",
+        "area": 14.261520017942237,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100003",
+        "town": "三星鄉",
+        "name": "天福村",
+        "mapName": "天福村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:天福村",
+        "area": 10.75044928140352,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100004",
+        "town": "三星鄉",
+        "name": "雙賢村",
+        "mapName": "双贤村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:雙賢村",
+        "area": 6.213871586378787,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100005",
+        "town": "三星鄉",
+        "name": "人和村",
+        "mapName": "人和村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:人和村",
+        "area": 8.081877647413425,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100006",
+        "town": "三星鄉",
+        "name": "義德村",
+        "mapName": "义德村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:義德村",
+        "area": 5.654581108555094,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100007",
+        "town": "三星鄉",
+        "name": "集慶村",
+        "mapName": "集庆村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:集慶村",
+        "area": 7.790015642117026,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100008",
+        "town": "三星鄉",
+        "name": "月眉村",
+        "mapName": "月眉村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:月眉村",
+        "area": 2.605785680566037,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100009",
+        "town": "三星鄉",
+        "name": "拱照村",
+        "mapName": "拱照村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:拱照村",
+        "area": 25.874332253978178,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100010",
+        "town": "三星鄉",
+        "name": "大隱村",
+        "mapName": "大隐村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:大隱村",
+        "area": 26.23926756758592,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100011",
+        "town": "三星鄉",
+        "name": "行健村",
+        "mapName": "行健村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:行健村",
+        "area": 8.360718181516368,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100012",
+        "town": "三星鄉",
+        "name": "萬德村",
+        "mapName": "万德村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:萬德村",
+        "area": 5.968359861980559,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100013",
+        "town": "三星鄉",
+        "name": "貴林村",
+        "mapName": "贵林村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:貴林村",
+        "area": 18.656359685599643,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100014",
+        "town": "三星鄉",
+        "name": "萬富村",
+        "mapName": "万富村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:萬富村",
+        "area": 7.064233266048866,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100015",
+        "town": "三星鄉",
+        "name": "大義村",
+        "mapName": "大义村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:大義村",
+        "area": 9.041417492128362,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100016",
+        "town": "三星鄉",
+        "name": "尚武村",
+        "mapName": "尚武村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:尚武村",
+        "area": 10.34917605727071,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002100017",
+        "town": "三星鄉",
+        "name": "大洲村",
+        "mapName": "大洲村",
+        "townId": "10002100",
+        "regionalId": "2026-11-28:council:10002:09:三星鄉:大洲村",
+        "area": 8.58707253851535,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002120001",
+        "town": "南澳鄉",
+        "name": "南澳村",
+        "mapName": "南澳村",
+        "townId": "10002120",
+        "regionalId": "2026-11-28:council:10002:10:南澳鄉:南澳村",
+        "area": 93.52684160098586,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002120002",
+        "town": "南澳鄉",
+        "name": "碧候村",
+        "mapName": "碧候村",
+        "townId": "10002120",
+        "regionalId": "2026-11-28:council:10002:10:南澳鄉:碧候村",
+        "area": 57.38534035940427,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002120003",
+        "town": "南澳鄉",
+        "name": "東岳村",
+        "mapName": "东岳村",
+        "townId": "10002120",
+        "regionalId": "2026-11-28:council:10002:10:南澳鄉:東岳村",
+        "area": 154.8318074442079,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002120004",
+        "town": "南澳鄉",
+        "name": "金岳村",
+        "mapName": "金岳村",
+        "townId": "10002120",
+        "regionalId": "2026-11-28:council:10002:10:南澳鄉:金岳村",
+        "area": 267.4659597639173,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002120005",
+        "town": "南澳鄉",
+        "name": "武塔村",
+        "mapName": "武塔村",
+        "townId": "10002120",
+        "regionalId": "2026-11-28:council:10002:10:南澳鄉:武塔村",
+        "area": 212.94404398598837,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002120006",
+        "town": "南澳鄉",
+        "name": "金洋村",
+        "mapName": "金洋村",
+        "townId": "10002120",
+        "regionalId": "2026-11-28:council:10002:10:南澳鄉:金洋村",
+        "area": 784.8709195866304,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      },
+      {
+        "code": "10002120007",
+        "town": "南澳鄉",
+        "name": "澳花村",
+        "mapName": "澳花村",
+        "townId": "10002120",
+        "regionalId": "2026-11-28:council:10002:10:南澳鄉:澳花村",
+        "area": 188.7834945052458,
+        "rawExactProjectedSymDiff": 0,
+        "held": []
+      }
+    ]
+  },
+  "accepted": [
+    {
+      "code": "10002100005",
+      "town": "三星鄉",
+      "name": "人和村",
+      "mapName": "人和村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:人和村",
+      "area": 8.081877647413425,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:人和村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:人和村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:人和村",
+        "mapId": "10002100005",
+        "target": "10002100005",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100001",
+      "town": "三星鄉",
+      "name": "員山村",
+      "mapName": "员山村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:員山村",
+      "area": 33.19744054644029,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:員山村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:員山村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:員山村",
+        "mapId": "10002100001",
+        "target": "10002100001",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100015",
+      "town": "三星鄉",
+      "name": "大義村",
+      "mapName": "大义村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:大義村",
+      "area": 9.041417492128362,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:大義村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:大義村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:大義村",
+        "mapId": "10002100015",
+        "target": "10002100015",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100010",
+      "town": "三星鄉",
+      "name": "大隱村",
+      "mapName": "大隐村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:大隱村",
+      "area": 26.23926756758592,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:大隱村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:大隱村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:大隱村",
+        "mapId": "10002100010",
+        "target": "10002100010",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100002",
+      "town": "三星鄉",
+      "name": "天山村",
+      "mapName": "天山村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:天山村",
+      "area": 14.261520017942237,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:天山村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:天山村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:天山村",
+        "mapId": "10002100002",
+        "target": "10002100002",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100003",
+      "town": "三星鄉",
+      "name": "天福村",
+      "mapName": "天福村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:天福村",
+      "area": 10.75044928140352,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:天福村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:天福村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:天福村",
+        "mapId": "10002100003",
+        "target": "10002100003",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100009",
+      "town": "三星鄉",
+      "name": "拱照村",
+      "mapName": "拱照村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:拱照村",
+      "area": 25.874332253978178,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:拱照村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:拱照村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:拱照村",
+        "mapId": "10002100009",
+        "target": "10002100009",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100008",
+      "town": "三星鄉",
+      "name": "月眉村",
+      "mapName": "月眉村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:月眉村",
+      "area": 2.605785680566037,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:月眉村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:月眉村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:月眉村",
+        "mapId": "10002100008",
+        "target": "10002100008",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100006",
+      "town": "三星鄉",
+      "name": "義德村",
+      "mapName": "义德村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:義德村",
+      "area": 5.654581108555094,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:義德村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:義德村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:義德村",
+        "mapId": "10002100006",
+        "target": "10002100006",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100014",
+      "town": "三星鄉",
+      "name": "萬富村",
+      "mapName": "万富村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:萬富村",
+      "area": 7.064233266048866,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:萬富村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:萬富村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:萬富村",
+        "mapId": "10002100014",
+        "target": "10002100014",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100012",
+      "town": "三星鄉",
+      "name": "萬德村",
+      "mapName": "万德村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:萬德村",
+      "area": 5.968359861980559,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:萬德村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:萬德村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:萬德村",
+        "mapId": "10002100012",
+        "target": "10002100012",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100011",
+      "town": "三星鄉",
+      "name": "行健村",
+      "mapName": "行健村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:行健村",
+      "area": 8.360718181516368,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:行健村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:行健村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:行健村",
+        "mapId": "10002100011",
+        "target": "10002100011",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100013",
+      "town": "三星鄉",
+      "name": "貴林村",
+      "mapName": "贵林村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:貴林村",
+      "area": 18.656359685599643,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:貴林村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:貴林村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:貴林村",
+        "mapId": "10002100013",
+        "target": "10002100013",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100007",
+      "town": "三星鄉",
+      "name": "集慶村",
+      "mapName": "集庆村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:集慶村",
+      "area": 7.790015642117026,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:集慶村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:集慶村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:集慶村",
+        "mapId": "10002100007",
+        "target": "10002100007",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002100004",
+      "town": "三星鄉",
+      "name": "雙賢村",
+      "mapName": "双贤村",
+      "townId": "10002100",
+      "regionalId": "2026-11-28:council:10002:09:三星鄉:雙賢村",
+      "area": 6.213871586378787,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:三星鄉:雙賢村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:三星鄉:雙賢村",
+        "regional": "2026-11-28:council:10002:09:三星鄉:雙賢村",
+        "mapId": "10002100004",
+        "target": "10002100004",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070007",
+      "town": "員山鄉",
+      "name": "內城村",
+      "mapName": "内城村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:內城村",
+      "area": 10.3621569304485,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:內城村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:內城村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:內城村",
+        "mapId": "10002070007",
+        "target": "10002070007",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070012",
+      "town": "員山鄉",
+      "name": "同樂村",
+      "mapName": "同乐村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:同樂村",
+      "area": 3.3778052719847524,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:同樂村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:同樂村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:同樂村",
+        "mapId": "10002070012",
+        "target": "10002070012",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070001",
+      "town": "員山鄉",
+      "name": "員山村",
+      "mapName": "员山村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:員山村",
+      "area": 1.7333461215992787,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:員山村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:員山村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:員山村",
+        "mapId": "10002070001",
+        "target": "10002070001",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070002",
+      "town": "員山鄉",
+      "name": "尚德村",
+      "mapName": "尚德村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:尚德村",
+      "area": 9.695485272844062,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:尚德村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:尚德村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:尚德村",
+        "mapId": "10002070002",
+        "target": "10002070002",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070003",
+      "town": "員山鄉",
+      "name": "惠好村",
+      "mapName": "惠好村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:惠好村",
+      "area": 5.767406162203493,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:惠好村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:惠好村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:惠好村",
+        "mapId": "10002070003",
+        "target": "10002070003",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070009",
+      "town": "員山鄉",
+      "name": "永和村",
+      "mapName": "永和村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:永和村",
+      "area": 7.461902933917429,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:永和村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:永和村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:永和村",
+        "mapId": "10002070009",
+        "target": "10002070009",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070015",
+      "town": "員山鄉",
+      "name": "湖北村",
+      "mapName": "湖北村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:湖北村",
+      "area": 3.1475084800344204,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:湖北村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:湖北村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:湖北村",
+        "mapId": "10002070015",
+        "target": "10002070015",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070006",
+      "town": "員山鄉",
+      "name": "蓁巷村",
+      "mapName": "蓁巷村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:蓁巷村",
+      "area": 13.35898984382375,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:蓁巷村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:蓁巷村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:蓁巷村",
+        "mapId": "10002070006",
+        "target": "10002070006",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070014",
+      "town": "員山鄉",
+      "name": "逸仙村",
+      "mapName": "逸仙村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:逸仙村",
+      "area": 9.576272955706571,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:逸仙村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:逸仙村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:逸仙村",
+        "mapId": "10002070014",
+        "target": "10002070014",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070017",
+      "town": "員山鄉",
+      "name": "金古村",
+      "mapName": "金古村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:金古村",
+      "area": 2.283923898774443,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:金古村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:金古村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:金古村",
+        "mapId": "10002070017",
+        "target": "10002070017",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070018",
+      "town": "員山鄉",
+      "name": "金泰村",
+      "mapName": "金泰村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:金泰村",
+      "area": 2.2936663218843054,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:金泰村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:金泰村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:金泰村",
+        "mapId": "10002070018",
+        "target": "10002070018",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002070010",
+      "town": "員山鄉",
+      "name": "頭分村",
+      "mapName": "头分村",
+      "townId": "10002070",
+      "regionalId": "2026-11-28:council:10002:04:員山鄉:頭分村",
+      "area": 2.8786144879963875,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:12:員山鄉:頭分村",
+      "contest": "council:10002:12",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:12:員山鄉:頭分村",
+        "regional": "2026-11-28:council:10002:04:員山鄉:頭分村",
+        "mapId": "10002070010",
+        "target": "10002070010",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002090001",
+      "town": "五結鄉",
+      "name": "三興村",
+      "mapName": "三兴村",
+      "townId": "10002090",
+      "regionalId": "2026-11-28:council:10002:07:五結鄉:三興村",
+      "area": 6.850758744576748,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:五結鄉:三興村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:五結鄉:三興村",
+        "regional": "2026-11-28:council:10002:07:五結鄉:三興村",
+        "mapId": "10002090001",
+        "target": "10002090001",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002090004",
+      "town": "五結鄉",
+      "name": "上四村",
+      "mapName": "上四村",
+      "townId": "10002090",
+      "regionalId": "2026-11-28:council:10002:07:五結鄉:上四村",
+      "area": 1.7166048437621757,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:五結鄉:上四村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:五結鄉:上四村",
+        "regional": "2026-11-28:council:10002:07:五結鄉:上四村",
+        "mapId": "10002090004",
+        "target": "10002090004",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002090005",
+      "town": "五結鄉",
+      "name": "中興村",
+      "mapName": "中兴村",
+      "townId": "10002090",
+      "regionalId": "2026-11-28:council:10002:07:五結鄉:中興村",
+      "area": 3.639087099687128,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:五結鄉:中興村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:五結鄉:中興村",
+        "regional": "2026-11-28:council:10002:07:五結鄉:中興村",
+        "mapId": "10002090005",
+        "target": "10002090005",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002090002",
+      "town": "五結鄉",
+      "name": "二結村",
+      "mapName": "二结村",
+      "townId": "10002090",
+      "regionalId": "2026-11-28:council:10002:07:五結鄉:二結村",
+      "area": 1.2929403910333868,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:五結鄉:二結村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:五結鄉:二結村",
+        "regional": "2026-11-28:council:10002:07:五結鄉:二結村",
+        "mapId": "10002090002",
+        "target": "10002090002",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002090013",
+      "town": "五結鄉",
+      "name": "利澤村",
+      "mapName": "利泽村",
+      "townId": "10002090",
+      "regionalId": "2026-11-28:council:10002:07:五結鄉:利澤村",
+      "area": 5.185585914872739,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:五結鄉:利澤村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:五結鄉:利澤村",
+        "regional": "2026-11-28:council:10002:07:五結鄉:利澤村",
+        "mapId": "10002090013",
+        "target": "10002090013",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002090010",
+      "town": "五結鄉",
+      "name": "協和村",
+      "mapName": "协和村",
+      "townId": "10002090",
+      "regionalId": "2026-11-28:council:10002:07:五結鄉:協和村",
+      "area": 9.589613323425596,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:五結鄉:協和村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:五結鄉:協和村",
+        "regional": "2026-11-28:council:10002:07:五結鄉:協和村",
+        "mapId": "10002090010",
+        "target": "10002090010",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002090006",
+      "town": "五結鄉",
+      "name": "四結村",
+      "mapName": "四结村",
+      "townId": "10002090",
+      "regionalId": "2026-11-28:council:10002:07:五結鄉:四結村",
+      "area": 1.5519842770759809,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:五結鄉:四結村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:五結鄉:四結村",
+        "regional": "2026-11-28:council:10002:07:五結鄉:四結村",
+        "mapId": "10002090006",
+        "target": "10002090006",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002090009",
+      "town": "五結鄉",
+      "name": "大吉村",
+      "mapName": "大吉村",
+      "townId": "10002090",
+      "regionalId": "2026-11-28:council:10002:07:五結鄉:大吉村",
+      "area": 9.642031729851006,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:五結鄉:大吉村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:五結鄉:大吉村",
+        "regional": "2026-11-28:council:10002:07:五結鄉:大吉村",
+        "mapId": "10002090009",
+        "target": "10002090009",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002090011",
+      "town": "五結鄉",
+      "name": "孝威村",
+      "mapName": "孝威村",
+      "townId": "10002090",
+      "regionalId": "2026-11-28:council:10002:07:五結鄉:孝威村",
+      "area": 6.406977895872529,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:五結鄉:孝威村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:五結鄉:孝威村",
+        "regional": "2026-11-28:council:10002:07:五結鄉:孝威村",
+        "mapId": "10002090011",
+        "target": "10002090011",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002090014",
+      "town": "五結鄉",
+      "name": "成興村",
+      "mapName": "成兴村",
+      "townId": "10002090",
+      "regionalId": "2026-11-28:council:10002:07:五結鄉:成興村",
+      "area": 11.554710014527037,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:五結鄉:成興村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:五結鄉:成興村",
+        "regional": "2026-11-28:council:10002:07:五結鄉:成興村",
+        "mapId": "10002090014",
+        "target": "10002090014",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002090012",
+      "town": "五結鄉",
+      "name": "錦眾村",
+      "mapName": "锦众村",
+      "townId": "10002090",
+      "regionalId": "2026-11-28:council:10002:07:五結鄉:錦眾村",
+      "area": 15.11413574148875,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:五結鄉:錦眾村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:五結鄉:錦眾村",
+        "regional": "2026-11-28:council:10002:07:五結鄉:錦眾村",
+        "mapId": "10002090012",
+        "target": "10002090012",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002120001",
+      "town": "南澳鄉",
+      "name": "南澳村",
+      "mapName": "南澳村",
+      "townId": "10002120",
+      "regionalId": "2026-11-28:council:10002:10:南澳鄉:南澳村",
+      "area": 93.52684160098586,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:南澳鄉:南澳村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:南澳鄉:南澳村",
+        "regional": "2026-11-28:council:10002:10:南澳鄉:南澳村",
+        "mapId": "10002120001",
+        "target": "10002120001",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002120003",
+      "town": "南澳鄉",
+      "name": "東岳村",
+      "mapName": "东岳村",
+      "townId": "10002120",
+      "regionalId": "2026-11-28:council:10002:10:南澳鄉:東岳村",
+      "area": 154.8318074442079,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:南澳鄉:東岳村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:南澳鄉:東岳村",
+        "regional": "2026-11-28:council:10002:10:南澳鄉:東岳村",
+        "mapId": "10002120003",
+        "target": "10002120003",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002120005",
+      "town": "南澳鄉",
+      "name": "武塔村",
+      "mapName": "武塔村",
+      "townId": "10002120",
+      "regionalId": "2026-11-28:council:10002:10:南澳鄉:武塔村",
+      "area": 212.94404398598837,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:南澳鄉:武塔村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:南澳鄉:武塔村",
+        "regional": "2026-11-28:council:10002:10:南澳鄉:武塔村",
+        "mapId": "10002120005",
+        "target": "10002120005",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002120007",
+      "town": "南澳鄉",
+      "name": "澳花村",
+      "mapName": "澳花村",
+      "townId": "10002120",
+      "regionalId": "2026-11-28:council:10002:10:南澳鄉:澳花村",
+      "area": 188.7834945052458,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:南澳鄉:澳花村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:南澳鄉:澳花村",
+        "regional": "2026-11-28:council:10002:10:南澳鄉:澳花村",
+        "mapId": "10002120007",
+        "target": "10002120007",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002120002",
+      "town": "南澳鄉",
+      "name": "碧候村",
+      "mapName": "碧候村",
+      "townId": "10002120",
+      "regionalId": "2026-11-28:council:10002:10:南澳鄉:碧候村",
+      "area": 57.38534035940427,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:南澳鄉:碧候村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:南澳鄉:碧候村",
+        "regional": "2026-11-28:council:10002:10:南澳鄉:碧候村",
+        "mapId": "10002120002",
+        "target": "10002120002",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002120004",
+      "town": "南澳鄉",
+      "name": "金岳村",
+      "mapName": "金岳村",
+      "townId": "10002120",
+      "regionalId": "2026-11-28:council:10002:10:南澳鄉:金岳村",
+      "area": 267.4659597639173,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:南澳鄉:金岳村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:南澳鄉:金岳村",
+        "regional": "2026-11-28:council:10002:10:南澳鄉:金岳村",
+        "mapId": "10002120004",
+        "target": "10002120004",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002120006",
+      "town": "南澳鄉",
+      "name": "金洋村",
+      "mapName": "金洋村",
+      "townId": "10002120",
+      "regionalId": "2026-11-28:council:10002:10:南澳鄉:金洋村",
+      "area": 784.8709195866304,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:南澳鄉:金洋村",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:南澳鄉:金洋村",
+        "regional": "2026-11-28:council:10002:10:南澳鄉:金洋村",
+        "mapId": "10002120006",
+        "target": "10002120006",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020029",
+      "town": "羅東鎮",
+      "name": "中山里",
+      "mapName": "中山里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:中山里",
+      "area": 0.19294525936453144,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:中山里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:中山里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:中山里",
+        "mapId": "10002020029",
+        "target": "10002020029",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020030",
+      "town": "羅東鎮",
+      "name": "仁和里",
+      "mapName": "仁和里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:仁和里",
+      "area": 0.1433765722704674,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:仁和里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:仁和里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:仁和里",
+        "mapId": "10002020030",
+        "target": "10002020030",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020011",
+      "town": "羅東鎮",
+      "name": "仁德里",
+      "mapName": "仁德里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:仁德里",
+      "area": 0.1535093454819787,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:仁德里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:仁德里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:仁德里",
+        "mapId": "10002020011",
+        "target": "10002020011",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020024",
+      "town": "羅東鎮",
+      "name": "仁愛里",
+      "mapName": "仁爱里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:仁愛里",
+      "area": 4.01731253213517,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:仁愛里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:仁愛里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:仁愛里",
+        "mapId": "10002020024",
+        "target": "10002020024",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020022",
+      "town": "羅東鎮",
+      "name": "信義里",
+      "mapName": "信义里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:信義里",
+      "area": 1.1682241017469437,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:信義里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:信義里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:信義里",
+        "mapId": "10002020022",
+        "target": "10002020022",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020020",
+      "town": "羅東鎮",
+      "name": "公正里",
+      "mapName": "公正里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:公正里",
+      "area": 0.4707562412904651,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:公正里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:公正里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:公正里",
+        "mapId": "10002020020",
+        "target": "10002020020",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020008",
+      "town": "羅東鎮",
+      "name": "南昌里",
+      "mapName": "南昌里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:南昌里",
+      "area": 0.48763307963631064,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:南昌里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:南昌里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:南昌里",
+        "mapId": "10002020008",
+        "target": "10002020008",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020009",
+      "town": "羅東鎮",
+      "name": "南豪里",
+      "mapName": "南豪里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:南豪里",
+      "area": 0.1876943959399151,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:南豪里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:南豪里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:南豪里",
+        "mapId": "10002020009",
+        "target": "10002020009",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020004",
+      "town": "羅東鎮",
+      "name": "大新里",
+      "mapName": "大新里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:大新里",
+      "area": 0.3708766035074902,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:大新里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:大新里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:大新里",
+        "mapId": "10002020004",
+        "target": "10002020004",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020010",
+      "town": "羅東鎮",
+      "name": "成功里",
+      "mapName": "成功里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:成功里",
+      "area": 0.5594784714922814,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:成功里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:成功里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:成功里",
+        "mapId": "10002020010",
+        "target": "10002020010",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020006",
+      "town": "羅東鎮",
+      "name": "新群里",
+      "mapName": "新群里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:新群里",
+      "area": 5.530593936868828,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:新群里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:新群里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:新群里",
+        "mapId": "10002020006",
+        "target": "10002020006",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020005",
+      "town": "羅東鎮",
+      "name": "東安里",
+      "mapName": "东安里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:東安里",
+      "area": 2.3426033281733987,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:東安里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:東安里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:東安里",
+        "mapId": "10002020005",
+        "target": "10002020005",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020016",
+      "town": "羅東鎮",
+      "name": "漢民里",
+      "mapName": "汉民里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:漢民里",
+      "area": 0.6040887913551434,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:漢民里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:漢民里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:漢民里",
+        "mapId": "10002020016",
+        "target": "10002020016",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020027",
+      "town": "羅東鎮",
+      "name": "維揚里",
+      "mapName": "维扬里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:維揚里",
+      "area": 0.6228772952165311,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:維揚里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:維揚里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:維揚里",
+        "mapId": "10002020027",
+        "target": "10002020027",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020007",
+      "town": "羅東鎮",
+      "name": "羅莊里",
+      "mapName": "罗庄里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:羅莊里",
+      "area": 1.5861196846578194,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:羅莊里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:羅莊里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:羅莊里",
+        "mapId": "10002020007",
+        "target": "10002020007",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020017",
+      "town": "羅東鎮",
+      "name": "西安里",
+      "mapName": "西安里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:西安里",
+      "area": 1.2407066620527523,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:西安里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:西安里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:西安里",
+        "mapId": "10002020017",
+        "target": "10002020017",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020028",
+      "town": "羅東鎮",
+      "name": "開明里",
+      "mapName": "开明里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:開明里",
+      "area": 0.32417191425153574,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:開明里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:開明里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:開明里",
+        "mapId": "10002020028",
+        "target": "10002020028",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002020021",
+      "town": "羅東鎮",
+      "name": "集祥里",
+      "mapName": "集祥里",
+      "townId": "10002020",
+      "regionalId": "2026-11-28:council:10002:06:羅東鎮:集祥里",
+      "area": 0.2392021803895119,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:羅東鎮:集祥里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:羅東鎮:集祥里",
+        "regional": "2026-11-28:council:10002:06:羅東鎮:集祥里",
+        "mapId": "10002020021",
+        "target": "10002020021",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030008",
+      "town": "蘇澳鎮",
+      "name": "新城里",
+      "mapName": "新城里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:新城里",
+      "area": 19.464254887386222,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:新城里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:新城里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:新城里",
+        "mapId": "10002030008",
+        "target": "10002030008",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030026",
+      "town": "蘇澳鎮",
+      "name": "朝陽里",
+      "mapName": "朝阳里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:朝陽里",
+      "area": 32.52604785256918,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:朝陽里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:朝陽里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:朝陽里",
+        "mapId": "10002030026",
+        "target": "10002030026",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030003",
+      "town": "蘇澳鎮",
+      "name": "永榮里",
+      "mapName": "永荣里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:永榮里",
+      "area": 2.3664261708930683,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:永榮里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:永榮里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:永榮里",
+        "mapId": "10002030003",
+        "target": "10002030003",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030017",
+      "town": "蘇澳鎮",
+      "name": "永樂里",
+      "mapName": "永乐里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:永樂里",
+      "area": 33.39076698506047,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:永樂里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:永樂里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:永樂里",
+        "mapId": "10002030017",
+        "target": "10002030017",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030009",
+      "town": "蘇澳鎮",
+      "name": "聖湖里",
+      "mapName": "圣湖里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:聖湖里",
+      "area": 2.1391283554975367,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:聖湖里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:聖湖里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:聖湖里",
+        "mapId": "10002030009",
+        "target": "10002030009",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030011",
+      "town": "蘇澳鎮",
+      "name": "蘇北里",
+      "mapName": "苏北里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:蘇北里",
+      "area": 1.9831536731799337,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇北里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇北里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:蘇北里",
+        "mapId": "10002030011",
+        "target": "10002030011",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030012",
+      "town": "蘇澳鎮",
+      "name": "蘇南里",
+      "mapName": "苏南里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:蘇南里",
+      "area": 0.21323327802849334,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇南里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇南里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:蘇南里",
+        "mapId": "10002030012",
+        "target": "10002030012",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030013",
+      "town": "蘇澳鎮",
+      "name": "蘇東里",
+      "mapName": "苏东里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:蘇東里",
+      "area": 11.928085030831205,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇東里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇東里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:蘇東里",
+        "mapId": "10002030013",
+        "target": "10002030013",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030010",
+      "town": "蘇澳鎮",
+      "name": "蘇西里",
+      "mapName": "苏西里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:蘇西里",
+      "area": 2.108489489189113,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇西里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:蘇西里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:蘇西里",
+        "mapId": "10002030010",
+        "target": "10002030010",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030007",
+      "town": "蘇澳鎮",
+      "name": "隘丁里",
+      "mapName": "隘丁里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:隘丁里",
+      "area": 4.731110462225589,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:隘丁里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:隘丁里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:隘丁里",
+        "mapId": "10002030007",
+        "target": "10002030007",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030002",
+      "town": "蘇澳鎮",
+      "name": "頂寮里",
+      "mapName": "顶寮里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:頂寮里",
+      "area": 4.3852583528245805,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:頂寮里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:頂寮里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:頂寮里",
+        "mapId": "10002030002",
+        "target": "10002030002",
+        "stationSubset": true
+      }
+    },
+    {
+      "code": "10002030001",
+      "town": "蘇澳鎮",
+      "name": "龍德里",
+      "mapName": "龙德里",
+      "townId": "10002030",
+      "regionalId": "2026-11-28:council:10002:10:蘇澳鎮:龍德里",
+      "area": 7.565217728335769,
+      "rawExactProjectedSymDiff": 0,
+      "held": [],
+      "id": "2026-11-28:council:10002:13:蘇澳鎮:龍德里",
+      "contest": "council:10002:13",
+      "regionalRuntime": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:龍德里",
+        "regional": "2026-11-28:council:10002:10:蘇澳鎮:龍德里",
+        "mapId": "10002030001",
+        "target": "10002030001",
+        "stationSubset": true
+      }
+    }
+  ],
+  "prior": {
+    "singles": [
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:功勞村",
+        "10002060010"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:古亭村",
+        "10002060009"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:吉祥村",
+        "10002060001"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:壯六村",
+        "10002060015"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:大福村",
+        "10002060013"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:復興村",
+        "10002060005"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:新社村",
+        "10002060012"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:東港村",
+        "10002060004"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:永鎮村",
+        "10002060007"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:美城村",
+        "10002060011"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:美福村",
+        "10002060002"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:美間村",
+        "10002060017"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:過嶺村",
+        "10002060006"
+      ],
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:順和村",
+        "10002060016"
+      ],
+      [
+        "2026-11-28:council:10002:12:大同鄉:南山村",
+        "10002110009"
+      ],
+      [
+        "2026-11-28:council:10002:12:大同鄉:四季村",
+        "10002110008"
+      ],
+      [
+        "2026-11-28:council:10002:12:大同鄉:太平村",
+        "10002110007"
+      ],
+      [
+        "2026-11-28:council:10002:12:大同鄉:寒溪村",
+        "10002110001"
+      ],
+      [
+        "2026-11-28:council:10002:12:大同鄉:崙埤村",
+        "10002110002"
+      ],
+      [
+        "2026-11-28:council:10002:12:大同鄉:復興村",
+        "10002110004"
+      ],
+      [
+        "2026-11-28:council:10002:12:大同鄉:松羅村",
+        "10002110003"
+      ],
+      [
+        "2026-11-28:council:10002:12:大同鄉:樂水村",
+        "10002110006"
+      ],
+      [
+        "2026-11-28:council:10002:12:大同鄉:英士村",
+        "10002110005"
+      ],
+      [
+        "2026-11-28:council:10002:12:大同鄉:茂安村",
+        "10002110010"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:七張里",
+        "10002010016"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:七結里",
+        "10002010043"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:中興里",
+        "10002010046"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:凱旋里",
+        "10002010012"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:北津里",
+        "10002010026"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:北門里",
+        "10002010028"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:南橋里",
+        "10002010009"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:南津里",
+        "10002010011"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:孝廉里",
+        "10002010023"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:小東里",
+        "10002010021"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:延平里",
+        "10002010015"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:建業里",
+        "10002010010"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:建軍里",
+        "10002010037"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:復興里",
+        "10002010040"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:思源里",
+        "10002010038"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:慈安里",
+        "10002010017"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:成功里",
+        "10002010041"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:擺厘里",
+        "10002010047"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:新東里",
+        "10002010042"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:新生里",
+        "10002010024"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:東村里",
+        "10002010014"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:東門里",
+        "10002010019"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:民族里",
+        "10002010036"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:民權里",
+        "10002010002"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:泰山里",
+        "10002010044"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:神農里",
+        "10002010001"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:茭白里",
+        "10002010025"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:菜園里",
+        "10002010022"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:西門里",
+        "10002010032"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:負郭里",
+        "10002010035"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:進士里",
+        "10002010008"
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:黎明里",
+        "10002010013"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:三民村",
+        "10002050010"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:二結村",
+        "10002050018"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:二龍村",
+        "10002050007"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:光武村",
+        "10002050014"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:六結村",
+        "10002050006"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:匏崙村",
+        "10002050017"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:吳沙村",
+        "10002050015"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:德陽村",
+        "10002050003"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:時潮村",
+        "10002050008"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:林美村",
+        "10002050011"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:玉光村",
+        "10002050013"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:玉田村",
+        "10002050009"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:白雲村",
+        "10002050001"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:白鵝村",
+        "10002050012"
+      ],
+      [
+        "2026-11-28:council:10002:12:礁溪鄉:龍潭村",
+        "10002050016"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:二城里",
+        "10002040023"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:合興里",
+        "10002040004"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:城南里",
+        "10002040013"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:城西里",
+        "10002040012"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:外澳里",
+        "10002040006"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:大坑里",
+        "10002040009"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:大溪里",
+        "10002040003"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:大里里",
+        "10002040002"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:拔雅里",
+        "10002040016"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:新建里",
+        "10002040015"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:更新里",
+        "10002040005"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:武營里",
+        "10002040008"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:港口里",
+        "10002040007"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:石城里",
+        "10002040001"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:竹安里",
+        "10002040014"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:頂埔里",
+        "10002040020"
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:龜山里",
+        "10002040024"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:三奇村",
+        "10002080004"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:中山村",
+        "10002080014"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:丸山村",
+        "10002080013"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:八寶村",
+        "10002080012"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:冬山村",
+        "10002080009"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:南興村",
+        "10002080008"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:大興村",
+        "10002080005"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:太和村",
+        "10002080011"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:安平村",
+        "10002080010"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:廣安村",
+        "10002080022"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:廣興村",
+        "10002080021"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:東城村",
+        "10002080006"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:柯林村",
+        "10002080023"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:武淵村",
+        "10002080001"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:永美村",
+        "10002080016"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:清溝村",
+        "10002080018"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:珍珠村",
+        "10002080002"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:補城村",
+        "10002080003"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:順安村",
+        "10002080015"
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:香和村",
+        "10002080007"
+      ],
+      [
+        "2026-11-28:council:10002:13:蘇澳鎮:長安里",
+        "10002030014"
+      ],
+      [
+        "2026-11-28:council:10002:12:三星鄉:尾塹村",
+        "10002100018"
+      ],
+      [
+        "2026-11-28:council:10002:12:員山鄉:七賢村",
+        "10002070004"
+      ],
+      [
+        "2026-11-28:council:10002:12:員山鄉:中華村",
+        "10002070008"
+      ],
+      [
+        "2026-11-28:council:10002:12:員山鄉:枕山村",
+        "10002070011"
+      ],
+      [
+        "2026-11-28:council:10002:12:員山鄉:深溝村",
+        "10002070005"
+      ],
+      [
+        "2026-11-28:council:10002:13:五結鄉:五結村",
+        "10002090008"
+      ],
+      [
+        "2026-11-28:council:10002:13:五結鄉:季新村",
+        "10002090015"
+      ],
+      [
+        "2026-11-28:council:10002:13:五結鄉:福興村",
+        "10002090007"
+      ],
+      [
+        "2026-11-28:council:10002:13:五結鄉:鎮安村",
+        "10002090003"
+      ],
+      [
+        "2026-11-28:council:10002:13:羅東鎮:國華里",
+        "10002020026"
+      ],
+      [
+        "2026-11-28:council:10002:13:羅東鎮:樹林里",
+        "10002020025"
+      ],
+      [
+        "2026-11-28:council:10002:13:羅東鎮:竹林里",
+        "10002020023"
+      ],
+      [
+        "2026-11-28:council:10002:13:蘇澳鎮:南成里",
+        "10002030020"
+      ],
+      [
+        "2026-11-28:council:10002:13:蘇澳鎮:南興里",
+        "10002030021"
+      ],
+      [
+        "2026-11-28:council:10002:13:蘇澳鎮:聖愛里",
+        "10002030027"
+      ]
+    ],
+    "groups": [
+      [
+        "2026-11-28:council:10002:12:壯圍鄉:新南村、古結村",
+        [
+          "10002060003",
+          "10002060014"
+        ]
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:中山里、南門里",
+        [
+          "10002010031",
+          "10002010034"
+        ]
+      ],
+      [
+        "2026-11-28:council:10002:12:宜蘭市:新民里、大新里",
+        [
+          "10002010018",
+          "10002010045"
+        ]
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:下埔里、中崙里",
+        [
+          "10002040021",
+          "10002040022"
+        ]
+      ],
+      [
+        "2026-11-28:council:10002:12:頭城鎮:城東里、城北里",
+        [
+          "10002040010",
+          "10002040011"
+        ]
+      ],
+      [
+        "2026-11-28:council:10002:13:冬山鄉:得安村、大進村",
+        [
+          "10002080020",
+          "10002080024"
+        ]
+      ],
+      [
+        "2026-11-28:council:10002:13:蘇澳鎮:南安里、南正里",
+        [
+          "10002030018",
+          "10002030019"
+        ]
+      ],
+      [
+        "2026-11-28:council:10002:13:蘇澳鎮:南寧里、南建里",
+        [
+          "10002030022",
+          "10002030023"
+        ]
+      ],
+      [
+        "2026-11-28:council:10002:13:蘇澳鎮:東澳里、南強里",
+        [
+          "10002030024",
+          "10002030025"
+        ]
+      ],
+      [
+        "2026-11-28:council:10002:13:蘇澳鎮:永光里、永春里",
+        [
+          "10002030015",
+          "10002030016"
+        ]
+      ]
+    ]
+  },
+  "summary": {
+    "oldSingles": 124,
+    "newSingles": 199,
+    "oldCombined": 10,
+    "newCombined": 10,
+    "addedReferences": 75,
+    "existingVoteCells": 150,
+    "existingStatistics": 300,
+    "rawSourceGeometries": 237,
+    "exactCanonicalGeometries": 236,
+    "sourceGeometryUnchanged": true
+  },
+  "originalReplay": {
+    "workbookOriginalRows": 139,
+    "mapOriginalGroups": 75,
+    "totals": {
+      "valid_votes": 4151,
+      "invalid_votes": 123,
+      "ballots_cast": 4274,
+      "registered_voters": 5608
+    },
+    "townParentChecks": 6,
+    "countyParentChecks": 2,
+    "currentAmendmentUnaffected": [
+      "0018",
+      "0074",
+      "0257",
+      "0348",
+      "0349"
+    ],
+    "sourceProofSHA256": "329fd396478bcbf3f903b15e08a95e8fcc40ae814813292fcfc0d021391ec86c"
+  }
+}
