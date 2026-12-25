@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "88d22aff68b0c9b09a28cfa25df853f9d2017a93",
+  "revision": "de18d2f88243f33ddd26becfff5bcdb2861098db",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5473,
+  "taskCount": 5472,
   "byPriority": {
     "P0": 486,
     "P1": 313,
     "P2": 193,
     "P3": 3716,
-    "P4": 765
+    "P4": 764
   },
   "byYear": {
     "1989": 639,
     "1990": 250,
     "1991": 259,
     "1992": 115,
-    "1994": 1669,
+    "1994": 1668,
     "1995": 78,
     "1996": 170,
     "1998": 279,
@@ -42,7 +42,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1743,
+    "council": 1742,
     "legislative": 1128,
     "provincial-council": 298,
     "township": 829,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 51,
-    "missing": 1045,
+    "missing": 1044,
     "unverified": 4137,
     "partial": 240
   },
@@ -124788,28 +124788,6 @@
       "recordId": "1994-council-counties:台南市:regional:第4选举区:15",
       "name": "徐富美",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "2b03187ec5a592b34d2c467e",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "连江县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:连江县:regional:第4选举区:1",
-      "name": "陈凤仪",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
