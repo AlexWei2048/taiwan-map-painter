@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "c0b2acd56032ed212ad807cfbeb0d174d75b8c3a",
+  "revision": "2a90d4f99f6547c5a27b2b54ed24ba3f36996a30",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -2357,7 +2357,7 @@
         {
           "group": "identity",
           "label": "候选人性别",
-          "complete": 43,
+          "complete": 99,
           "total": 157
         },
         {
@@ -2406,6 +2406,12 @@
           "label": "区域妇保：初次公告原印数复核",
           "complete": 9,
           "total": 21
+        },
+        {
+          "group": "identity",
+          "label": "正式当选标记独立核实",
+          "complete": 76,
+          "total": 77
         }
       ],
       "conflicts": [],
