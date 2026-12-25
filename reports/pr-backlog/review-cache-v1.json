@@ -24073,6 +24073,254 @@
         "taskDelta": 0,
         "runtimeRecheck": "Actual staged and runtime 1999 Kinmen statutory derived0, seats2/5 threshold, vacancy1, votes and both male unchanged, other 1999 Hsinchu unchanged; five malicious variants refused. Prior fixed-head formal source decision reused, direct URLs timed out."
       }
+    },
+    {
+      "number": 88,
+      "head": "0d4fb7b244cfdb4d47dc26648b27af8c1e4443f0",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr88-kaohsiung-assembly1996-three-incumbents-original-scope",
+      "reviewedAtMain": "41c33cdd20a3d4be2adb42c2f9ed66750b7e2ecd",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "national-assembly:1996:regional:02|000|01:11#incumbency-original-bulletin",
+        "national-assembly:1996:regional:02|000|01:14#incumbency-original-bulletin",
+        "national-assembly:1996:regional:02|000|02:2#incumbency-original-bulletin"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+          "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+          "blob": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+          "blob": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+          "blob": "6ab93dd92f910000d9481ea68ffa4664bbd270d1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-1996-list-election-evidence.json",
+          "blob": "870e3854a5a476f15fbb78f3da05c218831e5309"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+          "blob": "e46a160e803661d1d39f954083906623351bb852"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+          "blob": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+          "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+          "blob": "8614a6bc4e97943aea501330161512c6db4a2f90"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json",
+          "blob": "12d68bc3678bdb5656cec5918336d24de970341c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-1996-nccu-party-count-review.json",
+          "blob": "368e78627e87d336f69415eef810699cd8558483"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-1996-kaohsiung-county-original-review.json",
+          "blob": "06e287c8a530f6ccae06dd84f14991b465eaab59"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-taipei-1996-original-review.json",
+          "blob": "3af640d78bd06a574442fcdc4cdc54d804d6275e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-1996-assembly-nccu-town-verification.json",
+          "blob": "ccb000eef60ed686fe914d8460fe0f032408b11f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+          "blob": "89dfac6983928322f68bbe1a908120ed67a256f3"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-assembly96-four-additional-rosters.json",
+          "blob": "501799380545b2ef2824f6eb33cb885b5cd55a86"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json",
+          "blob": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json",
+          "blob": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json",
+          "blob": "a98c96813944835571555372ff1016c228fe8131"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json",
+          "blob": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "9bd3ce1f0156a2a4b0e15ac273dc548cdecf4ccb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "c438382b6b8bd8c8ff34e6fbfde52d7bf3702af7"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-assembly-1996-kaohsiung-city-incumbency.test.cjs",
+          "blob": "31e3ecca04f770d86eb7a2051dcb98924d10198c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1996-assembly-kaohsiung-city-incumbency.md",
+          "blob": "4c3559492134867556d6a15abf129cd2a3840028"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/EFFECTIVE-INCUMBENCY-REVIEW.md",
+          "blob": "1b7ad30365bc5066807855dfafb44a7f8587d6b9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/candidate-evidence.csv",
+          "blob": "f6a6a88902f1a5a42e9104486f51157e0f772718"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/candidate-evidence.json",
+          "blob": "7b5d6e4507f4447c5776fad8f18ee2a61d3f98de"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/effective-incumbency-candidate.json",
+          "blob": "72a3a1fc01107daffaed20a77b324321e374d7ab"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/extract.py",
+          "blob": "9e2dac27d2c45ea2c9f1354d83e47d931d891a26"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/replay-incumbency-receipt.cjs",
+          "blob": "cff0be4cd089c888d0c82879d19517b971506e32"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr88-original-incumbency-archive-proof.json",
+          "blob": "09467bcdd774f890c1cd81dcc59aef3a3a4a9fd5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr88-live-runtime-closure-proof.json",
+          "blob": "80bebc30a4c4e2ee60c2b05f2d303f9f828a14d4"
+        }
+      ],
+      "release": {
+        "releasePR": 1372,
+        "releaseHead": "7bdc889b9bc7d5f7857514a576f6a8ae5d323282",
+        "mergeSha": "41c33cdd20a3d4be2adb42c2f9ed66750b7e2ecd",
+        "regressionRun": 51767548485,
+        "visualRun": 51767548479,
+        "pagesRun": 51769536402,
+        "verifyLiveRun": 51769538223
+      },
+      "exclusions": [
+        "Narrow original delivery only: three positive incumbent identities from contemporaneous CEC bulletins, already adopted by #1026; archived all original seven files in #1372. No whole-county data or source completeness certification.",
+        "95071c69f6749ae75fde728a remains unverified/pending, 4/29; 14130cecac8d9396690fe631 remains unresolved and not_in_current_audit_needs_acceptance. Seven named candidates remain null and all 25 unknown remain unknown; matched aggregate does not identify individuals.",
+        "No additional candidate data, votes, official nomination, sex, seats, geography, or maps changed. Preserve historical source and release hold receipt closureApproved=false unchanged. Earlier NCCU same digest independently documented; current NCCU HTTP503 not claimed as new fetch."
+      ],
+      "review": {
+        "originalScopeProof": "reports/research-handoffs/20261225-pr88-original-incumbency-archive-proof.json",
+        "liveRuntimeProof": "reports/research-handoffs/20261225-pr88-live-runtime-closure-proof.json",
+        "alreadyAcceptedFields": 3,
+        "exactOriginalArchiveFiles": 7,
+        "retainedTaskKeys": [
+          "95071c69f6749ae75fde728a",
+          "14130cecac8d9396690fe631"
+        ],
+        "verifiedPublic": "24/24 exact HTTP200 runtime and inputs + 1 queue HTTP200 actual independently downloaded after #1372 Pages and verify-live both successful",
+        "netNew": 0,
+        "taskDelta": 0,
+        "runtimeRecheck": "Full actual fixed old/new JavaScript snapshot and entire 25-range coverage outputs deeply identical; 432 candidates,3161 rows,29 Kaohsiung candidates with four known; three original true values and seven individual held null, county metric4/29 unverified. Actual published bytes exact code+21 input JSON. 3 source scope fields only."
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"

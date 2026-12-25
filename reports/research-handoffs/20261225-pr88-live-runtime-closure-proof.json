@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 88,
+  "fixedHead": "0d4fb7b244cfdb4d47dc26648b27af8c1e4443f0",
+  "branch": "research/1996-assembly-kaohsiung-city-incumbency-401aa48",
+  "baseline": "41c33cdd20a3d4be2adb42c2f9ed66750b7e2ecd",
+  "status": "Original research delivery incorporated in #1026 and fully archived/public in #1372; narrow scope only, no other data inferred.",
+  "release": {
+    "releasePR": 1372,
+    "releaseHead": "7bdc889b9bc7d5f7857514a576f6a8ae5d323282",
+    "mergeSha": "41c33cdd20a3d4be2adb42c2f9ed66750b7e2ecd",
+    "regressionRun": 51767548485,
+    "visualRun": 51767548479,
+    "pagesRun": 51769536402,
+    "verifyLiveRun": 51769538223
+  },
+  "originalScopeProof": {
+    "path": "reports/research-handoffs/20261225-pr88-original-incumbency-archive-proof.json",
+    "blob": "09467bcdd774f890c1cd81dcc59aef3a3a4a9fd5"
+  },
+  "originalSourceReplay": [
+    {
+      "key": "CEC north",
+      "http": 200,
+      "bytes": 8661076,
+      "sha256": "678276e49bacebe6984d9f0380ad78f87786b038a299e3bd1827d89b81b21f39"
+    },
+    {
+      "key": "CEC south",
+      "http": 200,
+      "bytes": 8091336,
+      "sha256": "06a9aeb733412f5265f82cf0499413cfbd7e97d86e65ef86e7b2eda16769f27e"
+    },
+    {
+      "key": "NCCU candidate",
+      "http": 503,
+      "priorFixedSHA256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1",
+      "note": "Previous independent same-fingerprint fetch documented on PR; no new fetch claimed."
+    }
+  ],
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/1996-assembly-kaohsiung-city-incumbency.md",
+      "blob": "4c3559492134867556d6a15abf129cd2a3840028",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/EFFECTIVE-INCUMBENCY-REVIEW.md",
+      "blob": "1b7ad30365bc5066807855dfafb44a7f8587d6b9",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/candidate-evidence.csv",
+      "blob": "f6a6a88902f1a5a42e9104486f51157e0f772718",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/candidate-evidence.json",
+      "blob": "7b5d6e4507f4447c5776fad8f18ee2a61d3f98de",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/effective-incumbency-candidate.json",
+      "blob": "72a3a1fc01107daffaed20a77b324321e374d7ab",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/extract.py",
+      "blob": "9e2dac27d2c45ea2c9f1354d83e47d931d891a26",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-kaohsiung-city-incumbency/replay-incumbency-receipt.cjs",
+      "blob": "cff0be4cd089c888d0c82879d19517b971506e32",
+      "exact": true
+    }
+  ],
+  "actualAfterPagesAndVerifySuccess": [
+    {
+      "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+      "status": 200,
+      "bytes": 210636,
+      "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+      "sha256": "61162fe1b6f2d8f5153991de834eb39daf39e80c566e517f6b6e0fcb2441ccf7",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+      "status": 200,
+      "bytes": 7189,
+      "blob": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+      "sha256": "13338137919636d6263aeaef6cff442fe62b3a8960c7b708caf22570efce74cf",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+      "status": 200,
+      "bytes": 95362,
+      "blob": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82",
+      "sha256": "55dd3f7119a374ffe205de634d8cc133a960587ece1bb3e415a83a96261dcda3",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+      "status": 200,
+      "bytes": 24029,
+      "blob": "6ab93dd92f910000d9481ea68ffa4664bbd270d1",
+      "sha256": "7111d66382e68c4b7b33572db9d896044370677a8f52b444a4013015699c1768",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-list-election-evidence.json",
+      "status": 200,
+      "bytes": 3886,
+      "blob": "870e3854a5a476f15fbb78f3da05c218831e5309",
+      "sha256": "d854197eb0fcfacf8d143bcf5e677d1d5920c8bb8b2492d65947d41da8652cea",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+      "status": 200,
+      "bytes": 22001,
+      "blob": "e46a160e803661d1d39f954083906623351bb852",
+      "sha256": "3884201f3aaa74784ebf0379402f6d5ba003e18a37df8dd61513875c0c9cd1f9",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+      "status": 200,
+      "bytes": 32028,
+      "blob": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+      "sha256": "6178d25f4761ab1ed43bdb38598895b3963b2a51de1c2c89d1516789cd323a1c",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+      "status": 200,
+      "bytes": 58026,
+      "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97",
+      "sha256": "d5d18bb731f5b6b1ef5e9c3c54f43d57bde7b8fecd9ccc84f9a5bcd5d9a38395",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+      "status": 200,
+      "bytes": 13213,
+      "blob": "8614a6bc4e97943aea501330161512c6db4a2f90",
+      "sha256": "feced6ff5fc3fc91e974bc298eaab9ef5233993ca27ed57642544b7c119035ab",
+      "exact": true
+    },
+    {
+      "path": "config/election-data-requirements.json",
+      "status": 200,
+      "bytes": 21903,
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "sha256": "4af6692a521f469de239231cdea28098e6244106d4afaf9aa109f77a602f1cc6",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json",
+      "status": 200,
+      "bytes": 12536,
+      "blob": "12d68bc3678bdb5656cec5918336d24de970341c",
+      "sha256": "33c0fee2db457f5002227803150194fb60d3c34d2380a2562c7ff96916ca9ed4",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-nccu-party-count-review.json",
+      "status": 200,
+      "bytes": 18665,
+      "blob": "368e78627e87d336f69415eef810699cd8558483",
+      "sha256": "6111847136027c0cf9f5e6994f96d007377c61ddca4a71d7704b85c4ce4a62f8",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-kaohsiung-county-original-review.json",
+      "status": 200,
+      "bytes": 11681,
+      "blob": "06e287c8a530f6ccae06dd84f14991b465eaab59",
+      "sha256": "5fcd12359b39c8d0d85aa16bb9e28fb6b0c0dbb7f1a20ba2652f776c6aef1777",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-taipei-1996-original-review.json",
+      "status": 200,
+      "bytes": 29693,
+      "blob": "3af640d78bd06a574442fcdc4cdc54d804d6275e",
+      "sha256": "461eb3dc0807e3bfc40bc032718e5253b5dda3cdede66dd7df9e3c940ccede44",
+      "exact": true
+    },
+    {
+      "path": "reports/history-expansion-1996-assembly-nccu-town-verification.json",
+      "status": 200,
+      "bytes": 238380,
+      "blob": "ccb000eef60ed686fe914d8460fe0f032408b11f",
+      "sha256": "8fb175644c8e624d78c767a33b899723f80b5c284bef5506c3138b6736377f94",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+      "status": 200,
+      "bytes": 142689,
+      "blob": "89dfac6983928322f68bbe1a908120ed67a256f3",
+      "sha256": "b75c09450fe76b9ac2bfd3f3bb938c1c5ae380582ef43657c4297fe6f503fcc7",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261207-assembly96-four-additional-rosters.json",
+      "status": 200,
+      "bytes": 93263,
+      "blob": "501799380545b2ef2824f6eb33cb885b5cd55a86",
+      "sha256": "8262665241f46a5833b8a9b82a7043f5063c29d32d82dca0a911f5e7065c1c4f",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json",
+      "status": 200,
+      "bytes": 3588,
+      "blob": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+      "sha256": "3e9c66ce549a62e5642abfc4109099af08c3edbf24c79d631cfed6af2afa6f3d",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json",
+      "status": 200,
+      "bytes": 53499,
+      "blob": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae",
+      "sha256": "85aa20fa960477bae1512d36b1408a5c37a2d1345ae493b023777cb0a087a2c1",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json",
+      "status": 200,
+      "bytes": 1204,
+      "blob": "a98c96813944835571555372ff1016c228fe8131",
+      "sha256": "334fae86ce318ad54a212250e45f48af05028e44f8f0dde02a6409913527d320",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json",
+      "status": 200,
+      "bytes": 23838,
+      "blob": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+      "sha256": "ee7fa39cae4460b6b92289debc86f4aa4cef7bb4e160a5aac0998e7f99df77e4",
+      "exact": true
+    },
+    {
+      "path": "history-assembly-1996.js",
+      "status": 200,
+      "bytes": 36891,
+      "blob": "9bd3ce1f0156a2a4b0e15ac273dc548cdecf4ccb",
+      "sha256": "af67c50c662bebbb7fc75358a40bf3c1c12ed8a873dc19329a0dab8be267e266",
+      "exact": true
+    },
+    {
+      "path": "history-coverage.js",
+      "status": 200,
+      "bytes": 833203,
+      "blob": "c438382b6b8bd8c8ff34e6fbfde52d7bf3702af7",
+      "sha256": "446faf63d96437b74de2d726639e6ea98742d26f52ba827e7a6d45d8c9d5f05b",
+      "exact": true
+    },
+    {
+      "path": "assets/opencc.js",
+      "status": 200,
+      "bytes": 69931,
+      "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "sha256": "dd83e327be1845bf30cae59b5c4a365f2ea883fcf4934080caf340e356243707",
+      "exact": true
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "status": 200,
+      "bytes": 5252281,
+      "blob": "4526a20854da83dab51a36f9228c9e9d144024fa",
+      "sha256": "13ab9083546a1f47e7b641270110f67c8e2cb25d84d9f1cf9fa90799506b961d",
+      "exact": true,
+      "tasks": {
+        "95071c69f6749ae75fde728a": {
+          "auditStatus": "unverified",
+          "verificationState": "pending",
+          "state": null,
+          "notes": [
+            "区域候选人现任（含逐人证据裁定）：4 / 29；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "researchState": "unresolved"
+        },
+        "14130cecac8d9396690fe631": {
+          "auditStatus": null,
+          "verificationState": null,
+          "state": "not_in_current_audit_needs_acceptance",
+          "notes": null,
+          "researchState": "unresolved"
+        }
+      }
+    }
+  ],
+  "actualRuntimeComparison": {
+    "oldMain": "0490b7012e3b09bb0d23e24432ba5a99e9169e46",
+    "newProtectedHead": "7bdc889b9bc7d5f7857514a576f6a8ae5d323282",
+    "newPublishedMain": "41c33cdd20a3d4be2adb42c2f9ed66750b7e2ecd",
+    "oldCoverageBlob": "bdd639ff0d2fc878bceb53495569a02eff066ffb",
+    "newCoverageBlob": "c438382b6b8bd8c8ff34e6fbfde52d7bf3702af7",
+    "method": "Actual JavaScript runtime evaluated separately for both fixed versions; each reader fetched and verified exact Git blobs for 42 input accesses (21 unique JSON paths), including actual 1996 loader, coverage and OpenCC. Subsequently independently downloaded all 24 runtime+inputs actual Pages bytes after both release workflows completed successfully. Those execution inputs exactly equal actual published bytes, no untested pin substitution.",
+    "workspaceSnapshotDeepEqual": true,
+    "entireCoverageDeepEqual": true,
+    "counts": {
+      "elections": 3,
+      "contests": 58,
+      "candidates": 432,
+      "rows": 3161,
+      "townProfiles": 369,
+      "listGroups": 7,
+      "coverageCounties": 25
+    },
+    "actualKaohsiungScope": {
+      "actualOnlineInputs": 10,
+      "actualRuntimeNodeExit": 0,
+      "candidates": 29,
+      "known": 4,
+      "newOriginalScope": [
+        [
+          "02|000|01:11",
+          "顏明聖",
+          25147,
+          true,
+          true
+        ],
+        [
+          "02|000|01:14",
+          "周信男",
+          22149,
+          false,
+          true
+        ],
+        [
+          "02|000|02:2",
+          "劉貞祥",
+          49208,
+          true,
+          true
+        ]
+      ],
+      "alreadyAdopted": [
+        "02|000|01:4",
+        "劉憲同",
+        49700,
+        true,
+        true
+      ],
+      "held": [
+        [
+          "02|000|01:2",
+          "謝仲瑜",
+          28529,
+          true,
+          null
+        ],
+        [
+          "02|000|02:1",
+          "于樹潔",
+          38522,
+          true,
+          null
+        ],
+        [
+          "02|000|02:3",
+          "黃哲三",
+          48716,
+          true,
+          null
+        ],
+        [
+          "02|000|02:7",
+          "蔡信德",
+          26342,
+          true,
+          null
+        ],
+        [
+          "02|000|02:8",
+          "吳靜瑜",
+          33114,
+          true,
+          null
+        ],
+        [
+          "02|000|02:13",
+          "陳村雄",
+          34900,
+          true,
+          null
+        ],
+        [
+          "02|000|02:14",
+          "劉孟昌",
+          21071,
+          true,
+          null
+        ]
+      ],
+      "note": "Runtime actual public Node vm loaded all 9 JSON input documents and public loader. 25 unknown, seven individually held; no false inferred. No field or map changes in archive."
+    },
+    "countyMetric": {
+      "key": "incumbent_at_election",
+      "label": "区域候选人现任（含逐人证据裁定）",
+      "complete": 4,
+      "total": 29,
+      "group": "identity",
+      "auditField": "incumbent_at_election",
+      "auditState": "unverified"
+    },
+    "incumbencyAggregateReview": {
+      "original": 1,
+      "reference": 4,
+      "afterAdjudication": 4,
+      "status": "reconciled",
+      "source": "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json"
+    },
+    "actualRetainedTasks": {
+      "95071c69f6749ae75fde728a": {
+        "auditStatus": "unverified",
+        "verificationState": "pending",
+        "state": null,
+        "notes": [
+          "区域候选人现任（含逐人证据裁定）：4 / 29；专项统计及来源核查，不等同缺失候选人数。"
+        ],
+        "researchState": "unresolved"
+      },
+      "14130cecac8d9396690fe631": {
+        "auditStatus": null,
+        "verificationState": null,
+        "state": "not_in_current_audit_needs_acceptance",
+        "notes": null,
+        "researchState": "unresolved"
+      }
+    }
+  },
+  "remainingScope": "Original proposal only three positive incumbency fields. Full county 4/29 remains unverified and all 25 unknown (seven named held) remain. Original source variant, party/nomination, votes, names, elected flags, geography unchanged. Two original related unresolved task IDs retained; no change to queue counts, no new data or coverage."
+}
