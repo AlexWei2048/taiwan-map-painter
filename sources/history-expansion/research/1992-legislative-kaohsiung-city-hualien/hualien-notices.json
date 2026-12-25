@@ -1,0 +1,69 @@
+{
+  "contestId": "legislative:1992:regional:花莲县:花莲县",
+  "electionDate": "1992-12-19",
+  "election": "regular",
+  "districtRaw": "臺灣省第十五選舉區花蓮縣",
+  "notices": [
+    {
+      "evidenceId": "CEC-1992-12-26",
+      "date": "1992-12-26",
+      "number": "八十一中選一字第四四九九一號",
+      "kind": "initial_winner_announcement",
+      "nameRaw": "謝深山",
+      "ballot": "02",
+      "candidacyId": "legislative:1992:regional:花莲县:花莲县:02:谢深山",
+      "votes": 46527,
+      "genderRaw": "男",
+      "partyRaw": "中國國民黨",
+      "partyCanonical": "中国国民党"
+    },
+    {
+      "evidenceId": "CEC-1993-03-18",
+      "date": "1993-03-18",
+      "number": "八十二中選一字第四五四二五號",
+      "kind": "supplementary_winner_announcement",
+      "nameRaw": "黃信介",
+      "ballot": "06",
+      "candidacyId": "legislative:1992:regional:花莲县:花莲县:06:黄信介",
+      "votes": 26605,
+      "genderRaw": "男",
+      "partyRaw": "民主進步黨",
+      "partyCanonical": "民主进步党"
+    }
+  ],
+  "discrepancy": {
+    "all_hualien_city_stations": 54,
+    "stations_with_reported_discrepancies": 12,
+    "reported_tallied_vs_issued_difference": 738,
+    "votes_attributed_and_deducted_from_wei_mu_cun": 534,
+    "discrepancy_is_not_invalid_votes": true,
+    "amended_station_breakdown": null
+  },
+  "evidence": [
+    {
+      "id": "CEC-1992-12-26",
+      "rawPath": "raw/dec-initial.pdf",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48430-ad0fb0d0ea22462aaf66a2c49400be38.html",
+      "locator": "司法院公報35卷1期印36–41；物理1/印36公文头，物理3/印38下方花莲列与说明",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "sha256": "78f9f8db35162f47a8bb2f930d1804e87929b92b936b5cd91279e443615bdd53"
+    },
+    {
+      "id": "CEC-1993-03-18",
+      "rawPath": "raw/march-hualien.pdf",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48336-c9dd46302d404e7f9e3e6c9ba66d877e.html",
+      "locator": "司法院公報35卷5期印14–15；物理1/印14公文头，物理2/印15说明与当选表",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "sha256": "6a54ddfebf6b1ed67b4c744ca608cb11d850f578e3cd78870513576a96851515"
+    }
+  ],
+  "sourceNote": "中選會原公告，司法院公報为刊载载体，不算第二个独立投票来源；政大及TaiwanVotes同一公告未复核。"
+}

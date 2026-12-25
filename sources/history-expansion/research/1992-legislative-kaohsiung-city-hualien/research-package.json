@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "05dd6d44d3366d6b9b81def6955eb3e045bd5e37",
+  "batchId": "pr179-hualien-two-original-cec-notices",
+  "owner": "蛋卷",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "6f6f2c1755831de60bca5118",
+      "scope": "1992-12-19 区域立委花莲第15区，分次公告的原始公告证据；不涉及补选或统计变更"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "CEC-1992-12-26",
+      "rawPath": "raw/dec-initial.pdf",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48430-ad0fb0d0ea22462aaf66a2c49400be38.html",
+      "locator": "司法院公報35卷1期印36–41；物理1/印36公文头，物理3/印38下方花莲列与说明",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "sha256": "78f9f8db35162f47a8bb2f930d1804e87929b92b936b5cd91279e443615bdd53"
+    },
+    {
+      "id": "CEC-1993-03-18",
+      "rawPath": "raw/march-hualien.pdf",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48336-c9dd46302d404e7f9e3e6c9ba66d877e.html",
+      "locator": "司法院公報35卷5期印14–15；物理1/印14公文头，物理2/印15说明与当选表",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "sha256": "6a54ddfebf6b1ed67b4c744ca608cb11d850f578e3cd78870513576a96851515"
+    }
+  ],
+  "specializedCandidate": "candidate-intake.json",
+  "candidates": [],
+  "remaining": [
+    "花莲修正后的逐所/分乡正式票表，以及选举人数、实投、无效；12所的精确分布、其余204票性质未明。",
+    "原高雄市11区实投、无效票及妇保名额仍缺，本包不改。"
+  ],
+  "checks": [
+    {
+      "id": "existing_final_candidate_sum",
+      "kind": "sum",
+      "parts": [
+        22022,
+        46527,
+        343,
+        303,
+        26133,
+        26605,
+        369,
+        93
+      ],
+      "total": 122395
+    }
+  ],
+  "files": [
+    {
+      "path": "raw/dec-initial.pdf",
+      "role": "raw",
+      "sha256": "78f9f8db35162f47a8bb2f930d1804e87929b92b936b5cd91279e443615bdd53"
+    },
+    {
+      "path": "raw/march-hualien.pdf",
+      "role": "raw",
+      "sha256": "6a54ddfebf6b1ed67b4c744ca608cb11d850f578e3cd78870513576a96851515"
+    },
+    {
+      "path": "hualien-notices.json",
+      "role": "evidence",
+      "sha256": "8f4db016f058a3c198f20804a9acc234a368eb4db851ad28f3ccf8e55836885f"
+    },
+    {
+      "path": "candidate-intake.json",
+      "role": "candidate",
+      "sha256": "69d97b7b876505f7c50c040f4f905e80d33e8164b05f889d6efeec5ba92b2495"
+    },
+    {
+      "path": "reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "b3d9337d2da6e183b8b85b7c21e7eb9190899fd8b940e4d5a9db7084a7280558"
+    },
+    {
+      "path": "structured-notices.json",
+      "role": "structured",
+      "sha256": "0ef024f2e3ae5b1ea785328b55f025fa496dacc8d63980e136bcab9f0495351c"
+    },
+    {
+      "path": "replay-hualien-notices.py",
+      "role": "replay",
+      "sha256": "d019accd30d81708e6137b206b70ed30a352b511ab3e3165a75f5274f8e6532f"
+    },
+    {
+      "path": "remaining.json",
+      "role": "remaining",
+      "sha256": "e480c1ee69607e150df4b1ea831c144223aef2367c61a4b73dfd21e5821718b5"
+    }
+  ]
+}

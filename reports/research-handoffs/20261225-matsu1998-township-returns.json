@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "fixedParent": "457c88d25228ec150ff547890f6de12d3a76cc74",
+  "scope": {
+    "year": 1998,
+    "date": "1998-01-24",
+    "office": "township",
+    "ballot": "regional",
+    "county": "连江县",
+    "countyCode": "09007"
+  },
+  "sourceReplay": {
+    "sourceFiles": [
+      {
+        "id": "1998-elbase",
+        "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1998%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/elbase.csv",
+        "sha256": "8dabea0acac219a60189a9ec5f80d0ff3405813b0984d7f403e41d101f08b180",
+        "access": "record",
+        "delivery": "fixed_original_archive_or_nccu_public_mirror"
+      },
+      {
+        "id": "1998-elctks",
+        "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1998%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/elctks.csv",
+        "sha256": "5681e58a904b1aaa308496d1cffcc26ac54c32b2e61b3465ae0919c959b058ab",
+        "access": "record",
+        "delivery": "fixed_original_archive_or_nccu_public_mirror"
+      },
+      {
+        "id": "1998-elcand",
+        "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1998%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/elcand.csv",
+        "sha256": "890ef67998d1f1255c6290325c5f93fdff59992596eebc3281348a40a2949713",
+        "access": "record",
+        "delivery": "fixed_original_archive_or_nccu_public_mirror"
+      },
+      {
+        "id": "1998-elprof",
+        "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1998%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/elprof.csv",
+        "sha256": "696bb781240172c1917050e559a34b25c7083b15804b403a6639555584ee06be",
+        "access": "record",
+        "delivery": "fixed_original_archive_or_nccu_public_mirror"
+      },
+      {
+        "id": "nccu-stats",
+        "url": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E9%84%89%E9%8E%AE/%E7%AC%AC13%E5%B1%86%E9%84%89%E9%8E%AE%28%E7%B8%A3%E8%BD%84%E5%B8%82%29%E9%95%B7%E9%81%B8%E8%88%89.csv",
+        "sha256": "08940226b6cf81be66c23d2963e40de2ec6141c18e9e7cc4fb822763c140502d",
+        "access": "record",
+        "delivery": "fixed_original_archive_or_nccu_public_mirror"
+      },
+      {
+        "id": "nccu-votes",
+        "url": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/%E7%AC%AC13%E5%B1%86%E9%84%89%E9%8E%AE%28%E7%B8%A3%E8%BD%84%E5%B8%82%29%E9%95%B7%E9%81%B8%E8%88%89.csv",
+        "sha256": "fef6cdfbfe3f235d3be237ee4b6c066f0faa936d05d7ec0bdd70979501ddbd07",
+        "access": "record",
+        "delivery": "fixed_original_archive_or_nccu_public_mirror"
+      },
+      {
+        "id": "matsunews-1998-01-09-page17",
+        "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=17",
+        "sha256": "3034277ecf2545fe141dcb232ab935b0c2b2b5ef1393d6ec2ba9099c120b9e56",
+        "date": "1998-01-09",
+        "page": 17,
+        "scope": "official county election commission announcement of all eight polling stations and explicit assigned villages, same date/ballot for council and township chief"
+      },
+      {
+        "id": "matsunews-1998-01-25-page48",
+        "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+        "sha256": "3034277ecf2545fe141dcb232ab935b0c2b2b5ef1393d6ec2ba9099c120b9e56",
+        "date": "1998-01-25",
+        "page": 48,
+        "scope": "official county election commission published separate township and council candidate totals and four township statistics; township only used for this dataset"
+      },
+      {
+        "id": "1998-03018-profiles-D",
+        "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/1ede7a634ea2fcf6732faa49a71c5af8/D/03_018_00_000_0000.json",
+        "sha256": "a5f926ec9dc9b79c9133c6e406fe581261d827a0ed8e7480d950a884d14be7e4",
+        "access": "record",
+        "delivery": "official_direct_town_parent"
+      },
+      {
+        "id": "1998-03018-tickets-D",
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/1ede7a634ea2fcf6732faa49a71c5af8/D/03_018_00_000_0000.json",
+        "sha256": "fa2d02c3cc02ba8c86878c3f0254523a1f17b7250e4f8a0a7541497c562aed02",
+        "access": "record",
+        "delivery": "official_direct_town_parent"
+      }
+    ],
+    "contemporaneousAnnouncement": {
+      "date": "1998-01-09",
+      "pdfPage": 17,
+      "scope": [
+        {
+          "station": 1,
+          "members": [
+            "介壽村"
+          ]
+        },
+        {
+          "station": 2,
+          "members": [
+            "復興村",
+            "經澤村"
+          ]
+        },
+        {
+          "station": 3,
+          "members": [
+            "清水村",
+            "仁愛村",
+            "津沙村",
+            "馬祖村",
+            "珠螺村",
+            "四維村"
+          ]
+        },
+        {
+          "station": 4,
+          "members": [
+            "塘岐村",
+            "后沃村",
+            "橋仔村"
+          ]
+        },
+        {
+          "station": 5,
+          "members": [
+            "坂里村",
+            "白沙村",
+            "芹壁村"
+          ]
+        },
+        {
+          "station": 6,
+          "members": [
+            "青帆村",
+            "田沃村",
+            "西坵村"
+          ]
+        },
+        {
+          "station": 7,
+          "members": [
+            "大坪村",
+            "福正村"
+          ]
+        },
+        {
+          "station": 8,
+          "members": [
+            "中柳村",
+            "樂華村"
+          ]
+        }
+      ],
+      "independentVisualReview": "Two reviewers separately read the same historical PDF, exact SHA checked; announcement titled 縣選委會公告議員、鄉長投開票所設置地點, explicitly assigns villages, not a polling location address inference."
+    },
+    "officialCountyReturn": {
+      "date": "1998-01-25",
+      "pdfPage": 48,
+      "fields": [
+        "registered_voters",
+        "ballots_cast",
+        "valid_votes",
+        "invalid_votes"
+      ],
+      "towns": [
+        [
+          "南竿乡",
+          [
+            1105,
+            1213
+          ],
+          [
+            3214,
+            2406,
+            2318,
+            88
+          ]
+        ],
+        [
+          "北竿乡",
+          [
+            452,
+            576
+          ],
+          [
+            1332,
+            1057,
+            1028,
+            29
+          ]
+        ],
+        [
+          "莒光乡",
+          [
+            450,
+            380
+          ],
+          [
+            1103,
+            847,
+            830,
+            17
+          ]
+        ],
+        [
+          "东引乡",
+          [
+            328
+          ],
+          [
+            497,
+            378,
+            328,
+            50
+          ]
+        ]
+      ],
+      "candidateRoster": "Seven candidate identities by official CEC number/name/party entries and 1998 NCCU raw are identical to fixed local parent. Newspaper page 48 separately confirms township candidate numbers and votes; Nangan candidate #1 printed name glyph differs from official/NCCU 陳瑄健, no name override or new candidate metadata claimed."
+    },
+    "nccuOriginalRows": [
+      {
+        "no": 1,
+        "town": "南竿乡",
+        "name": "介寿村",
+        "label": "介壽村",
+        "p": [
+          1215,
+          855,
+          826,
+          29
+        ],
+        "v": [
+          388,
+          438
+        ],
+        "statsRow": 5783,
+        "voteRows": [
+          15633,
+          15636
+        ],
+        "fullRepresentativeLabel": "連江縣南竿鄉介壽村",
+        "assignedVillages": [
+          "介壽村"
+        ]
+      },
+      {
+        "no": 2,
+        "town": "南竿乡",
+        "name": "复兴村、经泽村",
+        "label": "復興村",
+        "p": [
+          1053,
+          836,
+          807,
+          29
+        ],
+        "v": [
+          411,
+          396
+        ],
+        "statsRow": 5784,
+        "voteRows": [
+          15634,
+          15637
+        ],
+        "fullRepresentativeLabel": "連江縣南竿鄉復興村",
+        "assignedVillages": [
+          "復興村",
+          "經澤村"
+        ]
+      },
+      {
+        "no": 3,
+        "town": "南竿乡",
+        "name": "清水村、仁爱村、津沙村、马祖村、珠螺村、四维村",
+        "label": "清水村",
+        "p": [
+          946,
+          715,
+          685,
+          30
+        ],
+        "v": [
+          306,
+          379
+        ],
+        "statsRow": 5785,
+        "voteRows": [
+          15635,
+          15638
+        ],
+        "fullRepresentativeLabel": "連江縣南竿鄉清水村",
+        "assignedVillages": [
+          "清水村",
+          "仁愛村",
+          "津沙村",
+          "馬祖村",
+          "珠螺村",
+          "四維村"
+        ]
+      },
+      {
+        "no": 8,
+        "town": "东引乡",
+        "name": "中柳村、乐华村",
+        "label": "中柳村",
+        "p": [
+          497,
+          378,
+          328,
+          50
+        ],
+        "v": [
+          328
+        ],
+        "statsRow": 5790,
+        "voteRows": [
+          15647
+        ],
+        "fullRepresentativeLabel": "連江縣東引鄉中柳村",
+        "assignedVillages": [
+          "中柳村",
+          "樂華村"
+        ]
+      }
+    ],
+    "excluded": [
+      {
+        "town": "北竿乡",
+        "originalRows": [
+          {
+            "name": "塘岐村",
+            "votes": [
+              452,
+              576
+            ],
+            "statistics": [
+              1332,
+              1057,
+              1028,
+              29
+            ],
+            "voteRows": [
+              15639,
+              15641
+            ],
+            "statsRow": 5786
+          },
+          {
+            "name": "板里村",
+            "votes": [
+              0,
+              0
+            ],
+            "statistics": [
+              "--",
+              "--",
+              "--",
+              "--"
+            ],
+            "voteRows": [
+              15640,
+              15642
+            ],
+            "statsRow": 5787
+          }
+        ],
+        "reason": "The first representative label has exactly the whole-town totals, second has all missing stats; official announcement separately identifies two stations and no station-specific counts. Do not treat first as a village or second as true zero."
+      },
+      {
+        "town": "莒光乡",
+        "originalRows": [
+          {
+            "name": "青帆村",
+            "votes": [
+              450,
+              380
+            ],
+            "statistics": [
+              1103,
+              847,
+              830,
+              17
+            ],
+            "voteRows": [
+              15643,
+              15645
+            ],
+            "statsRow": 5788
+          },
+          {
+            "name": "大坪村",
+            "votes": [
+              0,
+              0
+            ],
+            "statistics": [
+              "--",
+              "--",
+              "--",
+              "--"
+            ],
+            "voteRows": [
+              15644,
+              15646
+            ],
+            "statsRow": 5789
+          }
+        ],
+        "reason": "Same whole-town/placeholder pattern; no village-specific counts."
+      }
+    ],
+    "formalParent": {
+      "path": "assets/history-local-1998.json",
+      "blobSha": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "unchanged": true
+    },
+    "independentElectronicReplay": "Both reviewers independently retrieved the eight electronic files (4 fixed CEC CSV, 2 NCCU CSV mirror, 2 direct CEC parent JSON) and matched their pinned SHA-256. Independently parsed the 7 admitted vote cells, 16 statistics and explicitly held Beigan/Juguang whole-town aggregate plus -- placeholder rows."
+  },
+  "delta": {
+    "originalUnits": 4,
+    "singleVillage": 1,
+    "combinedGroups": 3,
+    "explicitMemberVillages": 11,
+    "candidateVoteCells": 7,
+    "votingStatistics": 16,
+    "newUpperParentFields": 0,
+    "referenceMaps": 0
+  },
+  "constraints": [
+    "Same election, same office, ballot-specific statistics; no mixing with county council votes",
+    "Do not split combined groups",
+    "Do not treat zero with all -- as observed true-zero",
+    "No exact election day boundary claimed or fabricated",
+    "No change in upper-level results"
+  ]
+}

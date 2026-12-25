@@ -4030,25 +4030,21 @@
       ]
     },
     {
-      "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex授权的正式发布执行者）",
-      "reviewedAtMain": "5164e05a065fc948311783bc41e28f7ffe4af283",
-      "scope": "data",
-      "disposition": "verified",
-      "closureApproved": false,
-      "freezeApproved": false,
       "number": 335,
       "head": "fddee6d444c1add79beaf273820bffd693db03d1",
-      "reviewId": "20261222-pr335-form8-live-and-kaohsiung-partial",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr335-two-original-village-scope-delivery",
+      "reviewedAtMain": "457c88d25228ec150ff547890f6de12d3a76cc74",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
       "taskKeys": [
-        "village:by:legislative:2023-01-08:台北市:3#original_returns",
-        "village:by:legislative:2023-01-08:台北市:3#statistics",
-        "by:legislative:2011-03-05:高雄市:4#electorate_registry"
+        "by:legislative:2023-01-08:台北市:3#original-form8-and-assignment-evidence",
+        "by:legislative:2011-03-05:高雄市:4#registered-electorate-and-station-scope"
       ],
-      "remaining": [
-        "2011高雄第10次会议性别实投合计77,731；新独立取回中选会100年性别主流化报告第5页仍为男性39,383、女性38,348，正式实投77,730。无更正说明；不得将任何性别分项任减1。",
-        "台北233所名录并非逐所票表；正式62参考图不等同投票日法定边界。"
-      ],
+      "remaining": [],
       "dependencies": [
         {
           "kind": "rule",
@@ -4078,7 +4074,7 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
         },
         {
           "kind": "rule",
@@ -4087,13 +4083,98 @@
         },
         {
           "kind": "audit",
-          "path": "reports/research-handoffs/20261222-pr335-414-reuse/scoped-review.json",
-          "blob": "7d194c3b9c4dd8d71b71aac57c0088408db6d8f8"
+          "path": "reports/research-handoffs/20261207-taipei2023-village-kaohsiung2011-registry.md",
+          "blob": "5d8105c8b027c3f404a792617ac77ee4dd9c2b08"
         },
         {
           "kind": "evidence",
-          "path": "sources/history-by-election-taipei-2023-01-08-xls-audit.json",
-          "blob": "7c5ae3efa5cd467a4e7a7dcfc216df82d849c1e1"
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/SCENARIO-ROUTING-HANDOFF.md",
+          "blob": "1134a99cb5dfea3b8c6bf3b5961dcd2ff7a5d39a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/check-scenario-routing.cjs",
+          "blob": "d044badb4847537e171b9c4344f6f65914896a1c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/evidence.json",
+          "blob": "ef4bd8fbb6adbaedcacdb1882a787f68a3fb489a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/extract.py",
+          "blob": "0c7270dddaabcdc4a6a60559db991b09d6cebca9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/kaohsiung-scope-registry.csv",
+          "blob": "654e0e7c18153f899e18a11efa6ae7da06b15a32"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/loader-preview-receipt.md",
+          "blob": "ff2e89e037847e1e2e7b33745f4ab85d3e1b2746"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/preview-by-election-loader.cjs",
+          "blob": "bea479457eb14cb51ee15a40e1b21a957ea2cf2e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/replay-taipei-villages.py",
+          "blob": "8aa3f671eaebf3146ec93278ebb7dcd557b01b34"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/research-package.json",
+          "blob": "ec7cb81b2de661ea174857a0f7919a6e1530e58d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/scenario-routing-receipt.json",
+          "blob": "50479aca63b53d88071663e2e2988fbc8f8daeea"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/taipei-form8-original.pdf",
+          "blob": "6f71c471ec13994d01ffa3f92f63d963e46a40d5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/taipei-station-scope.csv",
+          "blob": "addd085fd7d377c3da96ce5ecc3335cfab103300"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/taipei-village-intake.json",
+          "blob": "811d8820b3c6cec81976e04221099267f9fb7068"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/taipei-village-reconciliation.json",
+          "blob": "a89c92e4c25bf6cca4ad225da856624760c7981d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/taipei-village-remaining.md",
+          "blob": "e3e26297adeb689e383d054e31546198b0250a79"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2023-taipei-village-and-2011-kaohsiung-scope/taipei-village-results.csv",
+          "blob": "19e1826c9259c66a811efe16b884d106fba46953"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr335-taipei-kaohsiung-original-scope.json",
+          "blob": "e43667490d9ca9547c2524ca066b23c05e02149a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261222-pr335-414-reuse/scoped-review.json",
+          "blob": "7d194c3b9c4dd8d71b71aac57c0088408db6d8f8"
         },
         {
           "kind": "audit",
@@ -4116,6 +4197,16 @@
           "blob": "69f49207c8ebcc26359ec9b979c363aae94b710a"
         },
         {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261220-2011-march-legal-scope/kaohsiung-station-scope.json",
+          "blob": "6f6a47b1a80a3165f8a621677296945a9e37159a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-by-election-taipei-2023-01-08-xls-audit.json",
+          "blob": "7c5ae3efa5cd467a4e7a7dcfc216df82d849c1e1"
+        },
+        {
           "kind": "production",
           "path": "assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json",
           "blob": "fa166a294952c420f7bd60335377ff62927033b2"
@@ -4131,36 +4222,62 @@
           "blob": "560c5414ae4d2ca447a038e64b5d12ff58e4c53e"
         },
         {
+          "kind": "production",
+          "path": "assets/by-election-village-reference/2011-10012/64000.json",
+          "blob": "a7d04ef0ba8d13d021c70cc30061625756603cb3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d"
+        },
+        {
           "kind": "runtime",
           "path": "history-by-election-core.js",
-          "blob": "48ed6f52b8364b38a85e7cb9081ae2f6073566f4"
+          "blob": "36f3b51efef0a6547f5a69438defbc2411664896"
         },
         {
           "kind": "runtime",
           "path": "history-by-election-ui.js",
-          "blob": "b5abe61c999b1d73393d9039ff846e4ef979de93"
+          "blob": "87294972b7582c748eae11c547f16ad0db77f4e2"
         }
       ],
       "release": {
-        "releasePR": 1128,
-        "releaseHead": "4f4c86d0fc839c96a9f2f4e3a4083e1c97422e8f",
-        "mergeSha": "f16d4ec7791e938c6d90ae49c2f5440b4a4a9882",
-        "regressionRun": 50517991597,
-        "visualRun": 50517991662,
-        "pagesRun": 50521135075,
-        "verifyLiveRun": 50521136033
+        "releasePR": 1367,
+        "releaseHead": "464d45e598b7ad4f8f6a937271745c1c5e56e2a2",
+        "mergeSha": "457c88d25228ec150ff547890f6de12d3a76cc74",
+        "regressionRun": 51735001414,
+        "visualRun": 51735001440,
+        "pagesRun": 51736680876,
+        "verifyLiveRun": 51736682506
       },
+      "exclusions": [
+        "Original 2011 reported gender turnout77731 vs formal77730 remains conflict; never adjust either gender or infer issued/unused. Original handoff explicitly noted future source search, not claim repair.",
+        "Taipei 233 and Kaohsiung 204 station lists are scope evidence, not station votes; no station completion target. Preserve all actual village-map/roster tasks; 62+72 historical references not election-day legal boundaries.",
+        "No claim independent three sources; no field values, maps or tasks counted newly completed."
+      ],
       "review": {
-        "currentLiveCheckpoint": {
-          "releasePR": 1265,
-          "releaseHead": "b07ff388819597e75107f132ea02fcad9ac322c8",
-          "mergeSha": "5164e05a065fc948311783bc41e28f7ffe4af283",
-          "regressionRun": 50973918620,
-          "visualRun": 50973918594,
-          "pagesRun": 50975955725,
-          "verifyLiveRun": 50975957086
-        },
-        "netNew": 0
+        "originalScopeProof": "reports/research-handoffs/20261225-pr335-taipei-kaohsiung-original-scope.json",
+        "exactOriginalArchiveFiles": 17,
+        "verifiedExistingTaipeiVillages": 62,
+        "verifiedTaipeiStationScope": 233,
+        "verifiedKaohsiungRegistryAreas": 4,
+        "verifiedKaohsiungStationScope": 204,
+        "verifiedExistingKaohsiungVillages": 72,
+        "previousPartialReceipt": "20261222-pr335-form8-live-and-kaohsiung-partial",
+        "retainedTaskKeys": [
+          "village:by:legislative:2023-01-08:台北市:3",
+          "village:by:legislative:2011-03-05:高雄市:4"
+        ],
+        "verifiedPublic": "4/4 HTTP200 exact current main independently fetched by main release executor",
+        "netNew": 0,
+        "taskDelta": 0,
+        "runtimeRecheck": "B.validate 0; 62 and 72 exact historical-reference rows, preserve remaining legal boundary and roster tasks."
       }
     },
     {
@@ -23031,6 +23148,182 @@
         "taskDelta": 0,
         "sourceBinaryReplay": "Two archived original PDFs independently decoded and SHA256 recomputed exact original fingerprints",
         "runtimeRecheck": "B.validate zero; 189 Chiayi rows exact all fields and all 108 village aggregation; 20 Shoufeng rows and 1 isolated conflict deep exact."
+      }
+    },
+    {
+      "number": 639,
+      "head": "933be4867fb3a3e4f1f16ad37284126a19243287",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261225-pr639-source-geography-original-scope",
+      "reviewedAtMain": "457c88d25228ec150ff547890f6de12d3a76cc74",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "97074f99e7e813236938c56f",
+        "1e38d8dd194480c9aba2fbce"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261211-1998-chiayi-city-council-source-geography.md",
+          "blob": "8771eaa56ed5d6687297e1ec5dd812633a5e71ec"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/chiayi-archive-replay-receipt.json",
+          "blob": "e0a6cbd9eae54b320cdaaf3a8e1b5bb52381f7b5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/evidence.json",
+          "blob": "8d7b6b9002a7dc8fcf560ae14dedc9a8855ecfe6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/recheck-archive-and-city-totals.py",
+          "blob": "bad348b8eceed5fc856628f678e563254aff9d28"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/reserved-seat-derivation.json",
+          "blob": "df7acf8f49a8326384fc955d245d9791a99173bb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/sources.json",
+          "blob": "34dee5047487330c17a4208a7f48e61454f9275e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/verify.py",
+          "blob": "09ac3e3a92cf8fe606af368be463458b9e067824"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr639-chiayi-source-geography-scope.json",
+          "blob": "a542a0cb36629ef08830292ae99f899db11e6578"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/formal-acceptance.json",
+          "blob": "2e70dc9e3da19b7ecd1422dfa8ada30a0a2d81df"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-1998-chiayi-council-verification.test.cjs",
+          "blob": "5f2850797ae1e2910d14ce28263e99c86aa40d40"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-1998.json",
+          "blob": "a3b21d276e2574204735859073d311f038b341d1"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-1998.json",
+          "blob": "55974305b1df7085364e3f521c2147f1f2402f80"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "f33eb4ea8118c7ff4e6e78f61a95f5b08668becf"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "bdd639ff0d2fc878bceb53495569a02eff066ffb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        }
+      ],
+      "release": {
+        "releasePR": 1367,
+        "releaseHead": "464d45e598b7ad4f8f6a937271745c1c5e56e2a2",
+        "mergeSha": "457c88d25228ec150ff547890f6de12d3a76cc74",
+        "regressionRun": 51735001414,
+        "visualRun": 51735001440,
+        "pagesRun": 51736680876,
+        "verifyLiveRun": 51736682506
+      },
+      "exclusions": [
+        "Statutory reserved_seats still null in both contests and supplemental table; proposed 1/1 remains derived proposal only, not original announcement, no formal write.",
+        "1997-11-24 electoral announcement and per-village legal boundaries missing; not geographically certified.",
+        "Original CEC town elected-mark anomaly and unrelated population/candidate/elected-count anomalies remain isolated. Candidate map scope and counts unchanged."
+      ],
+      "review": {
+        "originalScopeProof": "reports/research-handoffs/20261225-pr639-chiayi-source-geography-scope.json",
+        "exactOriginalArchiveFiles": 7,
+        "candidateKeys": 38,
+        "statsCells": 20,
+        "scopeMatches": 2,
+        "alreadyResolvedTaskKeys": [
+          "97074f99e7e813236938c56f",
+          "1e38d8dd194480c9aba2fbce"
+        ],
+        "retainedTaskKeys": [
+          "8753b366adeaf25cddf0ef29"
+        ],
+        "verifiedPublic": "4/4 HTTP200 exact current main independently fetched by main release executor",
+        "netNew": 0,
+        "taskDelta": 0,
+        "runtimeRecheck": "Actual fixed loader 4/4 positive/negative scope checks, only source/geography become true; boundary remains unverified."
       }
     }
   ],

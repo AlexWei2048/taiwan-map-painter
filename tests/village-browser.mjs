@@ -1461,3 +1461,15 @@ test('2005 four office newly displayable reference maps render original vote pop
   assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));const detail=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of u.votes)assert.ok(detail.includes(String(v[1])));await p.close();
  }
 });
+
+test('Village 1992 Lienchiang countywide original district and month-precision map label do not expose NaN',{timeout:90000},async t=>{
+ const p=await page(t,route('legislative',1992,'连江县'));
+ await p.waitForFunction(()=>HistoryVillages.getData()?.shards?.[0]?.countyCode==='09007');
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size]}),[13,5,2]);
+ assert.equal(await p.locator('#villageDistrictFilter option[value=county]').textContent(),'全县选区');
+ assert.doesNotMatch(await p.locator('#villageResultsSection').innerText(),/NaN选区/);
+ assert.equal(await p.locator('#villageResultsSection .history-group-meta').filter({hasText:'全县选区'}).count(),13);
+ assert.match(await p.locator('.village-boundary-badge').first().innerText(),/2011-01.*非投票日法定边界/);
+ await p.selectOption('#villageDistrictFilter','county');
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),7);
+});

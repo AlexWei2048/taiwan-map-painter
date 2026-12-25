@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "mode": "detached-route-contract-only",
+  "baseMain": "472d60f9f0ee0511d0cc67e45836276f3a650d93",
+  "retainedOriginalDigests": {
+    "assets/village-elections/manifest.json": "4b2dce45585f1936a4ae7c7ba5b85cab794cc537a44c46bc1461ff1053307271",
+    "reports/village-backfill-queue.json": "1a84d178cfe12d690b8826d57fa8ae8c8ce0989b9ec6294f9ac2f554b8239262",
+    "reports/village-by-election-queue.json": "30da05f37416e6dba7b4f28c4e836dced0e1db7c90acb9d42a00db8247969173",
+    "assets/history-by-elections.json": "8129ad560d7f546d3b7442a57722a1690abb6861b9187762549f3d1f2c160cd9",
+    "history-village-core.js": "72b9c3073ab00ee553c0286d4bb51eec6e4d9022b6e128293790fb29bd454e3b",
+    "history-villages.js": "b8a0aaa7f074381b957d3bf8bb8d485fb3e2ca3518b0581605b55d5905411ede"
+  },
+  "experimentalIndex": {
+    "schemaVersion": 1,
+    "nature": "by-election",
+    "kind": "research-contract-only",
+    "entries": [
+      {
+        "nature": "by-election",
+        "office": "legislative",
+        "date": "2023-01-08",
+        "contestId": "by:legislative:2023-01-08:台北市:3",
+        "ballot": "regional",
+        "countyCode": "63000",
+        "file": "by-election-villages/2023-01-08/taipei-d3/63000.json",
+        "sha256": "39247d60d5e4dc30f870f36d081faebd0b416eb470f822b27d454f3362e6058a"
+      }
+    ]
+  },
+  "trialResult": {
+    "key": "[\"by-election\",\"legislative\",\"2023-01-08\",\"by:legislative:2023-01-08:台北市:3\",\"regional\",\"63000\"]",
+    "sourceVillageRows": 62,
+    "candidateVoteCells": 186,
+    "statisticsCells": 248,
+    "mapRenderable": false,
+    "certifiedHistoricalVillageCodeCount": 0,
+    "precinctReturns": null,
+    "catalogCoverage": "not_yet_catalogued",
+    "originalTaskState": "missing",
+    "acceptedTrialEvidenceOnly": true
+  },
+  "nonMatches": [
+    "regular mode",
+    "annual/no-contest",
+    "date-only fallback",
+    "other date",
+    "other contest same year and office",
+    "other county",
+    "indigenous ballot",
+    "wrong office"
+  ],
+  "rejections": [
+    "duplicate registration",
+    "wrong directory",
+    "changed bytes",
+    "cross-contest data with valid digest",
+    "unverified village code with valid digest",
+    "unverified station rows",
+    "unreconciled vote totals"
+  ],
+  "controls": {
+    "otherByElection": "by:legislative:2023-03-04:南投县:2",
+    "realAnnualControl": "2024-legislative-regional",
+    "regularDatasets": 15,
+    "unchangedRegularQueue": 4330,
+    "unchangedByElectionQueue": 175,
+    "formalCatalogCoverage": "not_yet_catalogued",
+    "formalTaskState": "missing"
+  }
+}

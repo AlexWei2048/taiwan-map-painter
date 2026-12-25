@@ -11,6 +11,17 @@ test('Pre-split footprints use only checked source geometries and reconciled his
  const totals={};let partial=0;
  for(const [k,spec] of Object.entries(pack.cases)){
   const s=read(k),old=JSON.stringify(s);
+  // This exact election-day announcement supersedes one whole-town reverse-split fallback.
+  if(k==='1998-council-regional-09007'){
+   const plan=C.shardGeometrySelection(reg,s);assert.equal(plan.status,'historical_reference');assert.equal(plan.exactElectionDayBoundary,false);
+   const features=plan.files.flatMap(f=>require('../'+f)),m=C.shardReferenceMatches(s,features),g=C.shardCombinedReferences(s,features);
+   assert.equal(m.size,1);assert.equal(g.size,7);assert.equal(spec.links.length,1);
+   const [id,code,town,name,type,shape,level]=spec.links[0],u=s.units.find(u=>u.id===id),current=g.get(id);
+   assert.equal(u.originalScopeLabel,name);assert.equal(u.unitType,'combined');assert.equal(u.townCode,code);
+   assert.ok(current);assert.deepEqual(current.memberIds.slice().sort(),pack.geos[shape].parts.slice().sort());assert.notEqual(current.exactElectionDayBoundary,true);
+   const replay=R.reconcile(s);assert.ok(replay.checks>0);assert.deepEqual(replay.issues,[]);
+   totals[s.countyCode]=(totals[s.countyCode]||0)+spec.links.length;assert.equal(JSON.stringify(s),old);continue;
+  }
   assert.equal(C.shardGeometrySelection(reg,s).status,'boundary_pending');
   const {single,combined}=C.reconstructedReferences(s,pack);
   const replay=R.reconcile(s);assert.ok(replay.checks>0);
@@ -45,7 +56,11 @@ test('Generated audit records reconstructed singles and unsplit groups without u
   assert.deepEqual(gm.sort(),spec.links.filter(x=>x[6]!=='village').map(x=>x[0]).sort());
   assert.equal(c.towns.reduce((n,t)=>n+t.exactBoundaryCount,0),0);singles+=sm;combined+=gm.length;
  }
- assert.deepEqual([cases,singles,combined],[24,1461,2]);
+ assert.deepEqual([cases,singles,combined],[23,1461,1]);
+ const matsu=audit.datasets.find(d=>d.dataset==='1998-council-regional').counties.find(c=>c.countyCode==='09007');
+ assert.equal(matsu.geometryStatus,'historical_reference');assert.equal(matsu.towns.reduce((n,t)=>n+t.referenceMatched,0),1);
+ assert.equal(matsu.towns.flatMap(t=>t.combinedReferenceUnits||[]).length,7);
+ assert.equal(matsu.towns.reduce((n,t)=>n+t.exactBoundaryCount,0),0);
  const replacements=Object.keys(pack.cases).filter(k=>k.endsWith('-10021'));
  assert.equal(replacements.length,12);
  const ann=require('../assets/village-history/partial-10021.json');

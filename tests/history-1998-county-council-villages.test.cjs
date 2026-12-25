@@ -3,7 +3,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 test('1998 county council regional and indigenous ballots bind distinct candidate rosters and direct same-day historical reference geometry',()=>{
  const m=read('assets/village-elections/manifest.json'),reg=read('assets/village-geography.json');
- for(const [ballot,groups,votes,maps,n]of [['regional',6374,91936,2360,23],['plains',3138,12142,904,9],['mountain',3800,9329,1449,12]]){
+ for(const [ballot,groups,votes,maps,n]of [['regional',6374,91936,2361,23],['plains',3138,12142,904,9],['mountain',3800,9329,1449,12]]){
   const d=m.datasets.find(x=>x.id==='1998-council-'+ballot);const countyEntries=d.counties.filter(e=>!['63000','64000'].includes(e.code));assert.equal(countyEntries.length,n);let u=0,v=0,g=0;
   for(const e of countyEntries){const s=read(e.file);assert.deepEqual(C.validate(s),[]);u+=s.units.length;v+=s.units.reduce((n,x)=>n+x.votes.length,0);for(const x of s.units)assert.ok(x.votes.every(([id])=>id.startsWith(x.contestId+':')));const p=C.shardGeometrySelection(reg,s),expected=Object.keys(s.historicalReferenceScope.unitCodes).length;if(expected){assert.equal(p.status,'historical_reference');assert.equal(p.exactElectionDayBoundary,false);const mm=originalReferenceMatches(C,s,p.files.flatMap(read));assert.equal(mm.size,expected);g+=mm.size;}else assert.equal(p.status,'boundary_pending')}
   assert.deepEqual([u,v,g],[groups,votes,maps]);
