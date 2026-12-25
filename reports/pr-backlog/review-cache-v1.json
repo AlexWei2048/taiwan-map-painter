@@ -25380,6 +25380,442 @@
         "netNew": 0,
         "taskDelta": 0
       }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1376,
+        "releaseHead": "ff4b8b026dce42788fa4764d6a78cf28c15d5732",
+        "mergeSha": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+        "pagesRun": 51784719021,
+        "verifyLiveRun": 51784720676,
+        "status": "success",
+        "regressionRun": 51782769598,
+        "visualRun": 51782769578
+      },
+      "number": 177,
+      "head": "3c3e9828bc4bed484a13495a09723415fd018bdd",
+      "reviewId": "20261225-pr177-1989-two-municipal-turnout-source-crosscheck-narrow",
+      "taskKeys": [
+        "1989-legislative:原高雄市:regional#city-aggregate-source-crosscheck",
+        "1989-legislative:臺北市:regional#registered-voters-and-preserved-turnout-conflict"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/turnout.csv",
+          "blob": "b3b72e9d529c50e1e5362d5c3859cc3c5b25447d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/regional-results.csv",
+          "blob": "84b8e180b1ea16a6356e6a04b1f70e0492c70800"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/verify.py",
+          "blob": "dcd73a3d4442f8340792475e2031e75153ec9ada"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/evidence.json",
+          "blob": "c820e3fc265449d1c832340587582a0cc3b255df"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/evidence.json",
+          "blob": "bfa3325bebe69d58eae298935c1bc0239ecbf9c1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-taipei-legislative-boundaries/evidence.json",
+          "blob": "ab5e663ec16fcfdf4432c2e8e1c1caee0705bc56"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/district-seats-and-reservations.csv",
+          "blob": "a8373e5e1fef076530bf30a120dab037729da567"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "88b950ca6fdaa99033a582f6eed3468399484f1c"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "595723ada9b41a8dff524ec98ca744aaa78cec3c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-legislative-municipal-turnout.md",
+          "blob": "a9f61e76a48c17443fd2dba1bdb78cef7a516a0b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-municipal-turnout/evidence.json",
+          "blob": "09b4b6da2b42f54e5df8f97ebd27c74e2c0ab8ff"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr177-two-municipal-regional-turnout-narrow-proof.json",
+          "blob": "24220338c4eb910ed38c1cd0b3d263e12607482b"
+        }
+      ],
+      "exclusions": [
+        "Taipei printed 1064880 vs district total 1046880, 18000 difference; printed69.10% vs source count70.06% and staging68.88%, no allocate or adjudicate.",
+        "KHH county-level source is original city only; do not mix county or ballot types. Old 2010/2006 municipal yearbook printed wrong cycle/year labels retained as originally recorded; neither newly retrieved and no new independent evidence claimed for labels.",
+        "Independent original precinct/town returns, legal geography, formal nomination, gender, other fields and source scope remain unverified; no new task closure or data value claimed.",
+        "Public data and statistics untouched; source cross-check narrow original PR only."
+      ],
+      "review": {
+        "proof": "reports/research-handoffs/20261225-pr177-two-municipal-regional-turnout-narrow-proof.json",
+        "originalArchive": 2,
+        "actualPublic": "8/8 HTTP200 exact published main",
+        "formalScope": "KHH 749116/596203/24/8 and Taipei registered1519847; preserve conflicting printed and staged totals and rates; 24 primary candidate exact, no broader closure",
+        "retainedTaskKeys": [
+          "4461010dfd177ee51b3b40d4",
+          "526d7003e568aac28a6ee0f8",
+          "7378a731c0ac21efd61626ff",
+          "f55903b17df8e55c424c8d89",
+          "0a726589e6809817046f1cb4",
+          "0d6418284fc375aedb3f5a86",
+          "13d684f80d867daef1048d08",
+          "33abed90396a585a1fadb593",
+          "46e27e49f73d5c383eae9800",
+          "525cb67ebea7b834b11b51f1",
+          "5c6625d9d6999416224bcc24",
+          "6bf14157ff456006ceb08ef2",
+          "8a7d2a5c8371b529883e2b2a",
+          "9790e9a4f880f314d87d3f71",
+          "97e32d705885a67455c8f431",
+          "ada4efa84655357c96755c95",
+          "b281f5a4aff03f4cfdf26fd8",
+          "c7372b4de5ac2e79bc978c41",
+          "ca19115aa99b89acb2820edd",
+          "cae2ec55e73db689211fc3b6",
+          "d6115d6528d1276a79986c94",
+          "df7154e21dd4a535bfcc5d0a",
+          "f027bc1e0279004af0f004bc",
+          "22267e144f3834b52a2fc7f5",
+          "2cc5b9c3b26e072932893b27",
+          "a8e6f644d1343eceebd7fc5e",
+          "fa778aeb681f383d320f7db2"
+        ],
+        "netNew": 0,
+        "taskDelta": 0
+      }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1376,
+        "releaseHead": "ff4b8b026dce42788fa4764d6a78cf28c15d5732",
+        "mergeSha": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+        "pagesRun": 51784719021,
+        "verifyLiveRun": 51784720676,
+        "status": "success",
+        "regressionRun": 51782769598,
+        "visualRun": 51782769578
+      },
+      "number": 112,
+      "head": "0fffaf4d7061732c7617ff4ff599d17ee8e9dcc6",
+      "reviewId": "20261225-pr112-1989-1994-provincial-quota-law-minimum-narrow",
+      "taskKeys": [
+        "1989-provincial-council:regional#eight-printed-positive-plus-one-taichung-application-research",
+        "1994-provincial-council:regional#nine-statutory-minimum-trigger-and-fifteen-below-trigger-observation"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-kaohsiung-1989-official.json",
+          "blob": "c8a2da92710ccf4f9c9d1d4923656a8aa6f69b35"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+          "blob": "a0ed8d607a9767039b3070c470cdcc8e2be0cb7e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json",
+          "blob": "869e37296aa0d5344b020dc7b3d6ead424e1dd7c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/early-election-aggregate-staging.json",
+          "blob": "9694f9464f6c84f50b0b0ae9d2c87d2bf4a99984"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json",
+          "blob": "a15b905698f7956766415d243c9ed8b29359c5f5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json",
+          "blob": "2f925d8906f2ec29415ecf06571811561d37465c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json",
+          "blob": "8a82e5651d870d657fc940a32de7b75e860c4cd0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-taipei-1989-official.json",
+          "blob": "982a3da7fc0ce38eec77575a20346f482e1bfbdb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "blob": "6a206949fd20a67976a4099d2e20ce3051734ef6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json",
+          "blob": "98ee71a875d5d96ee8100db203af1adfb2b74c59"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+          "blob": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+          "blob": "608729707d5082508361881690826094b25cfd4c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+          "blob": "b3353885627ca562ee1dadb18fc2cb735971bdb2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json",
+          "blob": "5754e2a8264e44cf510f7cb789ca853e856a6d33"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994.json",
+          "blob": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json",
+          "blob": "d4912fe6ec21601abd14e56ee67800a117eef6e7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json",
+          "blob": "090e8893f69ab0eeb26b6700356cb1f1a0f5684c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json",
+          "blob": "594250745800ca522adf286ca22e2d662b6136a0"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-core.js",
+          "blob": "6824266beaf11809980e7a1bf161f3a95c156f29"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-seat-map.js",
+          "blob": "fa1c1c84bf196682092e5c4bc928fa572d853fa6"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "595723ada9b41a8dff524ec98ca744aaa78cec3c"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-provincial-council.js",
+          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-womens-reserved-seats/evidence.json",
+          "blob": "0cbd9ea430923bcabc32568fab7f6f825e4ce4c0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/raw/official-gazette.pdf",
+          "blob": "902ddb4c15a8b89eda5b75a9ea13c665571bce28"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-1994-provincial-quota-evidence.md",
+          "blob": "ba24630fb118a660789cf9269a618095c4840822"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1994-provincial-quota-evidence/district-quota-status.csv",
+          "blob": "501d6a979a73415feff6fad97776236742900d90"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-1994-provincial-quota-evidence/quota-evidence.json",
+          "blob": "d9819fd3235c2fad7f9caf431fc7287cdf19fea1"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr112-provincial-quota-source-minimum-narrow-proof.json",
+          "blob": "7622c726b150a45d41a3901f8407eb76f339ecfe"
+        }
+      ],
+      "exclusions": [
+        "Original 1989 positive eight and Taichung application minimum1 separately preserved; original later archive has ninth positive actual initial notice. 12 other original cells blank not treated as printed zero.",
+        "1994 nine regional legal triggers at four seats+; provincial total9 independently printed; below trigger15 (including minority3) original records not promoted to officially printed zero or exact district notice, current runtime marks original notice verification0/21 and minority0/3.",
+        "1994 provincial aggregate 79 total,16 actual female winners (effective adjudications) not statutory quota; no candidate field changes.",
+        "Original election-day announcement, later correction, original signed counts and geography outside original narrow scope remain pending; 39 current true quota tasks preserved, no current audit or queue reduction."
+      ],
+      "review": {
+        "proof": "reports/research-handoffs/20261225-pr112-provincial-quota-source-minimum-narrow-proof.json",
+        "originalArchive": 3,
+        "formalScope": "48 original seat inputs exact; 1989 9 initial-notice positive rows, 1994 nine lower bounds pursuant to Article17 and aggregate9, two original scope limits preserved",
+        "actualPublic": "25/25 HTTP200 exact current main; contemporaneous paper prior certified proof only; law and comparative wholePDF actually re-fetched and rendered; root fixed original September notice",
+        "retainedTaskKeys": [
+          "0afc667afd41f2e4c6e2365f",
+          "0de9847ee395deed46d17a0f",
+          "137bd921cd92d9c7215a7398",
+          "1463e02a992df143981f2077",
+          "28e9d9deb2828c92c6d1d566",
+          "2ea696b263b88a9a97f723a8",
+          "34968862a7a15c0df4a63fa1",
+          "405db75e12e7033b0156b138",
+          "47122f6a40a98ca78b34eb7c",
+          "ab3006d59951f652800b2496",
+          "aee13d7f184d181c0e2d7fc2",
+          "c4a8be92e1eeaa36ab38f882",
+          "cc62204cc656de0eaca424f3",
+          "d2391a5ff19a8c7473e4bf92",
+          "fb54eab95389de3831b5f0b7",
+          "1ec587622dab17c0597456a8",
+          "4125bc4d53caa04087afd069",
+          "473853f89ac6d77311659451",
+          "519ce780445e46f50586079b",
+          "563a3502c8561b6fbdc074c7",
+          "5e234f7ac69d3ddd03ad438d",
+          "6fa18d193a83e337651bb81a",
+          "77f9d32b9ea79718cb8687b8",
+          "782158e7670a2e99f20b6ecc",
+          "7c9812b203907819b3cb8395",
+          "809c2106c6d929cf5fa4dbb4",
+          "81469cf0db691030a6955ba7",
+          "83acf30dabc29818fdfe4e07",
+          "98c1f8e09c7a543450ce34ee",
+          "9fbb27bf0b026703bf5d0c08",
+          "a0d0be015936357cf61eabaf",
+          "a63819485bbd44c04c06689b",
+          "a6c7086f8456f0908a4b0f1f",
+          "a897efe9f28320a285e9eff6",
+          "aed0a99ce702d0d3846ab8da",
+          "bcd947f750022da3b0c9beb3",
+          "caebbd35c4b0cb7b05f334b0",
+          "f447278a156c745cc7d8b550",
+          "f46e39c76c7dbae05579d2c2"
+        ],
+        "netNew": 0,
+        "taskDelta": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"

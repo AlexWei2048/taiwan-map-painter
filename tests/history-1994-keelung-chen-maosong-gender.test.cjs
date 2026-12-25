@@ -12,5 +12,5 @@ test('1994 Keelung Chen Mao-song cross-election gender evidence retains result a
  assert.equal(evidence.sources[0].observed.birthROC,evidence.sources[1].observed.birthROC);
  const rows=data.districts.filter(d=>d.county==='基隆市').flatMap(d=>d.candidates);
  assert.equal(rows.length,71); assert.equal(rows.reduce((a,c)=>a+c[2],0),148355);
- assert.equal(rows.filter(c=>c[4]==='男').length,45); assert.equal(rows.filter(c=>c[4]==='女').length,5); assert.equal(rows.filter(c=>!c[4]).length,21);
+ assert.equal(rows.filter(c=>c[4]==='男').length,45); assert.equal(rows.filter(c=>c[4]==='女').length,6); assert.equal(rows.filter(c=>!c[4]).length,20);
 });

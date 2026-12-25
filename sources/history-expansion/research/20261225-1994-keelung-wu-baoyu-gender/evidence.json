@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-25",
+  "baseCommit": "b50a4945b7fdaa1a72241b9f20e4e7b6bdbff3d1",
+  "baseDataBlob": "9a6e6928f25995787a7e5a9fdbb03b5ec623c230",
+  "taskId": "ebf100793e903a1bd6191b0a",
+  "target": {
+    "year": 1994,
+    "electionDate": "1994-01-29",
+    "office": "council",
+    "county": "基隆市",
+    "district": 4,
+    "scope": "仁愛區",
+    "candidateId": "1994-council-counties:基隆市:regional:第4选举区:10",
+    "originalName": "吳寶玉",
+    "ballotNumber": 10,
+    "votes": 1678,
+    "party": "民主進步黨",
+    "elected": false,
+    "oldGender": "",
+    "newGender": "女",
+    "targetBirthDate": null
+  },
+  "sources": [
+    {
+      "id": "cec-2014",
+      "url": "https://eebulletin.cec.gov.tw/103/04%E6%A1%83%E5%9C%92%E5%B8%82/%E5%B8%82%E8%AD%B0%E5%93%A1/%E6%A1%83%E5%9C%92%E5%B8%82%E7%AC%AC04%E9%81%B8%E8%88%89%E5%8D%80.pdf",
+      "httpStatus": 200,
+      "byteLength": 1346104,
+      "sha256": "487fee303707556d5898afe00f76b565f52b4bdaa60dd637a52cca1abd1ff207",
+      "locator": "PDF 1，第4號，兩次原始PDF重取SHA一致，pdftotext原文字層复读",
+      "observed": {
+        "name": "吳寶玉",
+        "gender": "女",
+        "birthROC": "49/03/10",
+        "birthPlace": "臺灣省桃園縣",
+        "candidateNumber": 4,
+        "party": "無",
+        "experience": [
+          "參與民主社會運動三十多年",
+          "民進黨第二屆全國黨代表",
+          "桃園縣第15屆議員"
+        ]
+      }
+    },
+    {
+      "id": "city-nomination",
+      "url": "https://tm.ncl.edu.tw/article?u=017_087_0000837869",
+      "locator": "重修基隆市志 卷首 大事記（2003），藏品002529769",
+      "observed": {
+        "name": "吳寶玉",
+        "county": "基隆市",
+        "scope": "仁愛區",
+        "party": "民主進步黨",
+        "term": 13
+      }
+    },
+    {
+      "id": "wufi-1994",
+      "url": "https://wufi.org.tw/history-of-wufi/1991-2000",
+      "locator": "1994年1月29日盟員參加地方選舉條目",
+      "observed": {
+        "sameNameCandidate": "吳寶玉",
+        "county": "基隆市",
+        "electionDate": "1994-01-29"
+      },
+      "limitation": "組織網頁僅用作確認當屆參選及組織身分，不作逐候選人勝負證據；1994未當選與1678票取自固定正式1994候選人票表。"
+    },
+    {
+      "id": "moc-1992",
+      "url": "https://file.moc.gov.tw/Download.ashx?n=5ZyL56uL6Ie654Gj5q235Y%2By5Y2a54mp6aSo56CU56m26LOH5paZ5oiQ5p6c55uu6YyEKOiHuueNqOiBr%2BebnykucGRm&u=LzAwMS9VcGxvYWQvNTI4L3JlbGZpbGUvMTUyODUvMjAzNjQyLzJiMWYwZDY0LTk1ZmEtNDMxYi1iN2Y1LTg4ZWMzZGQzOGQ1Ni5wZGY%3D",
+      "httpStatus": 200,
+      "byteLength": 1658204,
+      "sha256": "0b7fbd71cfc2369a3f51f82b799695e68f0d4d102251724e49aecb1af72add8d",
+      "locator": "PDF 133，WUF0363 1992-04-09，兩次實取SHA一致，原文字層復讀",
+      "observed": {
+        "title": "WUFI總本部－聲援張燦鍙等人的公開聲明〈我們的控訴〉",
+        "indexedPersons": [
+          "吳寶玉",
+          "張丁蘭",
+          "黃月桂",
+          "蘇惠珍",
+          "黃鑫哲"
+        ],
+        "scope": "官方館藏目錄，不冒稱閱見聲明全文"
+      }
+    },
+    {
+      "id": "ntu-1990",
+      "url": "https://multimedia.lib.ntu.edu.tw/Book?BMID=1571",
+      "locator": "國立臺灣大學圖書館藏民主進步黨影音史料庫，ntuldpp-0314；1990-03-20婚禮公開編目簡介",
+      "observed": {
+        "name": "吳寶玉",
+        "spouse": "黃華",
+        "sharedActivity": "新國家運動"
+      },
+      "limitation": "僅使用公開編目，不讀館內限用影片"
+    },
+    {
+      "id": "participant-photo",
+      "url": "https://n.yam.com/Article/20240522763507",
+      "locator": "陳婉真2024-05-22回憶，100行動聯盟成立照片圖說（網頁實讀第66行；黃鑫哲明載為李鎮源院士手中所抱黃華長子）",
+      "observed": {
+        "name": "吳寶玉",
+        "spouse": "黃華",
+        "samePhoto": [
+          "張丁蘭",
+          "黃月桂",
+          "蘇惠珍",
+          "黃鑫哲"
+        ]
+      },
+      "limitation": "用見證者明確文字身分而非照片外觀推性別"
+    },
+    {
+      "id": "participant-text",
+      "url": "https://www.peopo.org/news/102350",
+      "locator": "江蓋世〈望你早歸〉原回憶文字後來公開重刊",
+      "observed": {
+        "name": "吳寶玉",
+        "spouse": "黃華",
+        "scope": "同一政治運動時期"
+      }
+    },
+    {
+      "id": "national-archives",
+      "url": "https://aa.archives.gov.tw/ELK/SearchDetailed?FullPath=AA11010000F%2F0080%2F3%2F70592",
+      "locator": "法務部調查局基隆市民進黨部案，民國80–83年，公開詳細編目與人名索引；實取編目，不讀限制原影像",
+      "observed": {
+        "name": "吳寶玉",
+        "coIndexedName": "黃華",
+        "county": "基隆市"
+      }
+    },
+    {
+      "id": "cec-1998-asset",
+      "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "assetPath": "assets/history-local-1998.json",
+      "assetBlob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "recordId": "1998-council:桃园县:regional:第1选举区:5",
+      "observed": {
+        "name": "吳寶玉",
+        "gender": "女",
+        "birthYear": 1960,
+        "party": "民主進步黨",
+        "ballotNumber": 5,
+        "votes": 3362,
+        "elected": false
+      },
+      "sourceLayer": "固定正式資產CEC來源，原ZIP未於本輪重抓"
+    },
+    {
+      "id": "cec-2002-asset",
+      "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "assetPath": "assets/history-local-2002.json",
+      "assetBlob": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "recordId": "2002-council:桃园县:regional:第1选举区:26",
+      "observed": {
+        "name": "吳寶玉",
+        "gender": "女",
+        "birthYear": 1960,
+        "party": "民主進步黨",
+        "ballotNumber": 26,
+        "votes": 4263,
+        "elected": true
+      },
+      "sourceLayer": "固定正式資產CEC來源，原ZIP未於本輪重抓"
+    },
+    {
+      "id": "tvbs-2003",
+      "url": "https://news.tvbs.com.tw/life/398594",
+      "locator": "廖宗慶，2003-10-08人物資料，於首次當選後明確指出黃華為丈夫、此前兩次議員選舉落敗",
+      "observed": {
+        "name": "吳寶玉",
+        "spouse": "黃華",
+        "county": "桃園縣",
+        "firstElectionWin": 2002,
+        "previousLosses": 2
+      },
+      "limitation": "未直接列前兩次地區，不作原始票數證據"
+    },
+    {
+      "id": "city-tally",
+      "url": "https://www.klcg.gov.tw/wSite/public/Attachment/022/f1638788734051.pdf",
+      "byteLength": 930102,
+      "sha256": "cbdc1e5311d24bc911a0817c2d8ce52489f6e314b337e4219c7db38da6be6310",
+      "locator": "既有已核市統計年報3-9 PDF33–34，非本輪重新下載",
+      "observed": {
+        "candidateCount": 71,
+        "male": 64,
+        "female": 7,
+        "validVotes": 148355,
+        "elected": 28,
+        "electedMale": 25,
+        "electedFemale": 3
+      }
+    }
+  ],
+  "adjudication": {
+    "value": "女",
+    "method": "multi_source_cross_election_identity_with_political_organization_continuity",
+    "evidenceIds": [
+      "cec-2014",
+      "city-nomination",
+      "wufi-1994",
+      "moc-1992",
+      "ntu-1990",
+      "participant-photo",
+      "participant-text",
+      "national-archives",
+      "cec-1998-asset",
+      "cec-2002-asset",
+      "tvbs-2003"
+    ],
+    "reason": "性別以2014官方選舉公報女欄為準。1994年市志行政區與推薦、同一組織1994参選、1992文化部檔案同活動群組、1990婚禮典藏與1991/92當事人活動記述、2003同人物兩次落選後首次當選的履歷及正式1998/2002候選紀錄形成連續身分橋；1994、1998、2002正式資產每年只有一位同名，1998/2002同生年、同黨；2014公報生年一致。不同縣市不只靠同名、婚姻或姓名推性別。",
+    "limitation": "未取得1994候選人出生年月日或同屆公報，故不是逐人當屆原件直接核驗；不從此推改政黨、票數、當選或現任，亦不推算其他人性別。"
+  },
+  "checks": {
+    "existingCityCandidates": 71,
+    "cityCandidateVotes": 148355,
+    "elected": 28,
+    "scopeVotes": 26427,
+    "genderBefore": {
+      "male": 45,
+      "female": 5,
+      "missing": 21
+    },
+    "genderAfter": {
+      "male": 45,
+      "female": 6,
+      "missing": 20
+    },
+    "changedFields": 1,
+    "uniqueExactNamePerCycle": true
+  },
+  "holds": [
+    "賴翠霞仍無充分原件性別證明；其他未知性別不以總數差額推論",
+    "不改候選人票、推薦政黨、當選或現任欄位；不新增村里長選舉"
+  ]
+}

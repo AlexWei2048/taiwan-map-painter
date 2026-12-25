@@ -7,6 +7,8 @@ on:
     paths:
       - 'scripts/pr_lifecycle_scan.py'
       - 'scripts/test_pr_lifecycle_scan.py'
+      - 'scripts/pr_review_cache.py'
+      - 'reports/pr-backlog/review-cache-v1.json'
       - 'scripts/pr_backlog_audit.py'
       - 'scripts/test_pr_backlog_audit.py'
       - '.github/workflows/pr-lifecycle-inventory.yml'
@@ -61,7 +63,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          python scripts/pr_lifecycle_scan.py --repo "$GITHUB_REPOSITORY" --previous previous/inventory.json --out result/inventory.json
+          python scripts/pr_lifecycle_scan.py --repo "$GITHUB_REPOSITORY" --previous previous/inventory.json --dependency-receipts --out result/inventory.json
           python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
           with open('result/inventory.json') as f:
@@ -69,9 +71,11 @@ jobs:
           print('## PR lifecycle inventory (read-only)')
           print('Main:', r['baselineMain'])
           print('Counts:', r['counts'])
-          for k in ('unchangedHead','needsSourceReview','needsFormalRecheck','missingFromScan','openRelease'):
+          for k in ('unchangedHead','needsSourceReview','needsFormalRecheck','reusableDependencyReceipt','missingFromScan','openRelease'):
               print(f'- {k}: {len(r[k])}')
-          print('Metadata delta only; no acceptance, closure or deployment inferred.')
+          from collections import Counter
+          print('Formal recheck reasons:', dict(Counter(x['reason'] for x in r['formalRecheckReasons'])))
+          print('Pinned-receipt reuse is advisory only; no acceptance, closure or deployment inferred.')
           PY
       - uses: actions/upload-artifact@v4
         with:
