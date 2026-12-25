@@ -14,10 +14,10 @@ async function loadWith(variant){
  }finally{global.fetch=original}
 }
 function joint(rows){return rows.filter(r=>r.ballot==='regional'&&r.county.includes('金門縣')&&r.county.includes('連江縣'))}
-test('incumbent is verified only for the exact joint-district candidate, without certifying winner or recommendation',async()=>{
+test('incumbent is verified only for the exact joint-district candidate, without changing separately certified initial winner or recommendation',async()=>{
  const rows=await loadWith('normal'),base=await loadWith('missing'),candidate=joint(rows).find(r=>r.number===2),old=joint(base).find(r=>r.number===2);
  assert.equal(candidate.name,'黃武仁');assert.equal(candidate.votes,10736);assert.equal(old.incumbent,null);assert.equal(candidate.incumbent,true);
- assert.equal(candidate.elected,null);assert.equal(candidate.reportedElected,true);assert.equal(candidate.bulletinRecommendation,old.bulletinRecommendation);
+ assert.equal(candidate.elected,true);assert.equal(candidate.reportedElected,true);assert.equal(candidate.bulletinRecommendation,old.bulletinRecommendation);
  assert.equal(joint(rows).filter(r=>r.incumbent===true).length,1);
  for(let i=0;i<rows.length;i++){const {incumbent,incumbentSource,sourceStatus,...rest}=rows[i];const {incumbent:bi,incumbentSource:bis,sourceStatus:bss,...before}=base[i];assert.deepEqual(rest,before);if(rows[i]!==candidate)assert.deepEqual(rows[i],base[i]);}
  const rejected=await loadWith('tampered');assert.deepEqual(rejected,base);

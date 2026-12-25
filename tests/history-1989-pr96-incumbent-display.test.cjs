@@ -19,7 +19,7 @@ test('PR96 same-election positive incumbent only, with proof-required visitor pa
  assert.deepEqual(tampered,before);
  assert.equal(before.find(key).incumbent,null);assert.equal(after.find(key).incumbent,true);
  assert.equal(after.find(key).name,'蔡中涵');assert.equal(after.find(key).votes,10947);
- assert.equal(after.find(key).elected,null);assert.equal(after.find(key).reportedElected,true);
+ assert.equal(after.find(key).elected,true);assert.equal(after.find(key).reportedElected,true);
  assert.deepEqual(after.filter(r=>!key(r)&&!nomKey(r)),before.filter(r=>!key(r)&&!nomKey(r)));
  const {incumbent,incumbentSource,sourceStatus,...a}=after.find(key);
  const {incumbent:old,incumbentSource:oldSource,sourceStatus:oldStatus,...b}=before.find(key);

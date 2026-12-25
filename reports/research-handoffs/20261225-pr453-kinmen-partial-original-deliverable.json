@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 1,
+  "pr": 453,
+  "head": "14658061ab5694e1b95c9da3e19309fcb461e821",
+  "scope": "original partial delivery only, not complete elections",
+  "reviewedMain": "fd0084e2bc2ba0492e68591a5148e043e6e28ad7",
+  "candidateBase": "f549d9a084e1437638c48ac3da3ec647c8fe5c82",
+  "originalArchive": [
+    {
+      "originalPath": "reports/research-handoffs/20261208-kinmen1990-jincheng1992-returns.md",
+      "archivePath": "reports/research-handoffs/20261208-kinmen1990-jincheng1992-returns.md",
+      "blob": "d9d4202787544fb80340c537fcd46c5019d2fbb2"
+    },
+    {
+      "originalPath": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+      "archivePath": "sources/pr-archive/453/1990-1992-kinmen-township-returns-evidence.json",
+      "blob": "34537dea871a00b90c7d8795d1f5f7d5c7fd58ee"
+    },
+    {
+      "originalPath": "sources/history-expansion/research/1990-1992-kinmen-township-returns/verify.py",
+      "archivePath": "sources/history-expansion/research/1990-1992-kinmen-township-returns/verify.py",
+      "blob": "c23d7e12b45f3a07e02ee25b6645a9e3800bd222"
+    }
+  ],
+  "originalEvidenceSemanticallyPreserved": true,
+  "originalEvidenceOldBlob": "34537dea871a00b90c7d8795d1f5f7d5c7fd58ee",
+  "productionEvidenceBlob": "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+  "productionEvidenceOnlyAdditionalTopLevelKeys": [
+    "incumbencyReview"
+  ],
+  "priorControlledReceipt": {
+    "pr": 125,
+    "head": "9bd5e8318afba43c0a54e9a2a44850caecf58724",
+    "reviewId": "20261217-kinmen-lienchiang-absorbed-scope-125",
+    "closureApproved": true,
+    "closedBy": "islandpalette-automation[bot]",
+    "closedAt": "2026-12-17T09:49:09Z",
+    "eventId": 39698567800,
+    "release": {
+      "releasePR": 958,
+      "releaseHead": "d9056a378b3c992e34b06e642656ce8d4f3f3b9c",
+      "mergeSha": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+      "regressionRun": 49497026747,
+      "visualRun": 49497026790,
+      "pagesRun": 49498801940,
+      "verifyLiveRun": 49498803315
+    },
+    "review": {
+      "pollDateAndCandidateRows": "1992-03-28, 許永鎮 true and 許金象 false, via #453",
+      "scope1990": {
+        "electors": 23944,
+        "cast": 20753,
+        "candidates": 9,
+        "printedTurnout": 86.67,
+        "annalsWinners": 5,
+        "printedRatioImpliedWinners": 6
+      },
+      "yearbookSha256": "0e23a4952500d19019d114bf08def977a5b69d9513b25435b39f739565a9955a",
+      "countyAnnalsSha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59"
+    },
+    "exclusions": [
+      "1990五/六人口径冲突(57c0248f62fb709e589e9269)、四项及各乡统计(3fad6f2a6e54cdb7cb771b6c)、其余候选人票表(e7bc76d3a6d7dbfe4835be6f)保持开放。",
+      "1992未交正式原票、号次、推荐和四项，由 by:township:1992-03-28:金门县:金城鎮#tickets 继续追踪；不把结案当完整场次。"
+    ],
+    "scopeRelation": "overlapping original county yearbook 1990 and basic Jincheng 1992 catalog, explicitly records #453 online adoption; not treated as new independent source"
+  },
+  "freshSourceReplay": {
+    "countyChronicle": {
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf",
+      "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "bytes": 6032454,
+      "pages": [
+        106,
+        116
+      ],
+      "result": "1990-01-20 actual polling five township winners, nine candidates; 1992-03-28 two candidates 許永鎮 and 許金象, former elected; actual PDF text independently checked"
+    },
+    "countyWinners": {
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/c035945e-0950-4aa7-aacc-1e2e1d815dc9.pdf",
+      "sha256": "e98c5c1fff9cfca4352b4a32cb6d1a82ade588efd512b092f564b6a8a0dbe909",
+      "bytes": 6591677,
+      "pages": [
+        63,
+        64
+      ],
+      "result": "Rendered physical p63 printed 283: visually verified five 1990 vote counts 6306,3266,2909,2240,1246 and 許永鎮 1992-03-28 3281; 烏坵 row no votes. Physical p64 text garbled, gender cross-check reused existing original evidence."
+    },
+    "adminYearbook": {
+      "url": "https://ws.kinmen.gov.tw/Download.ashx?n=6KGM5pS%2F57WE57mU5ZCI5L21LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvODA0Ni8xNDY2NS9hODE0ZTRhZi04MWVmLTRjYjItYjMzNy0zYmE1ZTA1NDZlOWYucGRm",
+      "priorVerifiedSha256": "0e23a4952500d19019d114bf08def977a5b69d9513b25435b39f739565a9955a",
+      "currentFetch": "HTTP503; reuse controlled #125 prior verification; 23944/20753/9/86.67 with five/six winner count conflict still pending."
+    },
+    "olderIndicators": {
+      "url": "https://ws.kinmen.gov.tw/Download.ashx?n=56S%2B5pyD5oyH5qiZLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTAwMTAvMzI3NjgwL%2Bekvuacg%2BaMh%2BaomS5wZGY%3D",
+      "priorVerifiedSha256": "ab7d4b7786396b506329486dcc590dd509d5bdb701becebb89d7509cf769aa94",
+      "currentFetch": "HTTP503; existing six-person conflicting scope preserved."
+    },
+    "tenure": {
+      "url": "https://jincheng.kinmen.gov.tw/cp.aspx?n=C2339A8CEBE6FB41",
+      "textObserved": "official town site current text lines 229–231 and table: 徐文理 died 1991-11-29, 陳世基 acting 1991-11-30 to 1992-04-07, 許永鎮 sworn in 1992-04-08, 許金象 took office 1994-03-01; both 1992 contestants non-incumbents."
+    }
+  },
+  "runtime": [
+    {
+      "ref": "fd0084e2bc2ba0492e68591a5148e043e6e28ad7",
+      "runtimeBlob": "4de5a4863e5a3ca11f8b966e99593051aac2733b",
+      "archiveRuntimeBlob": "517b65305975deff3ac4b9572f096ea2dc9a1b63",
+      "status": "partial_verified",
+      "rosterVerified": false,
+      "partial": {
+        "winners": [
+          {
+            "district": "金城鎮",
+            "name": "徐文理",
+            "votes": 6306,
+            "gender": "男",
+            "elected": true,
+            "partyMembershipPrinted": "中國國民黨",
+            "partyRecommendation": null,
+            "ballotNumber": null,
+            "incumbent": false,
+            "incumbentSource": "https://jincheng.kinmen.gov.tw/cp.aspx?n=C2339A8CEBE6FB41"
+          },
+          {
+            "district": "金寧鄉",
+            "name": "許加發",
+            "votes": 3266,
+            "gender": "男",
+            "elected": true,
+            "partyMembershipPrinted": "中國國民黨",
+            "partyRecommendation": null,
+            "ballotNumber": null,
+            "incumbent": true,
+            "incumbentSource": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTAwMTAvMzMwNDAzLzM5OS00MjIucGRm&n=Mzk5LTQyMi5wZGY%3d&icon=..pdf#page=10"
+          },
+          {
+            "district": "金湖鎮",
+            "name": "陳永財",
+            "votes": 2909,
+            "gender": "男",
+            "elected": true,
+            "partyMembershipPrinted": "中國國民黨",
+            "partyRecommendation": null,
+            "ballotNumber": null,
+            "incumbent": false,
+            "incumbentSource": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B"
+          },
+          {
+            "district": "金沙鎮",
+            "name": "陳佳結",
+            "votes": 2240,
+            "gender": "男",
+            "elected": true,
+            "partyMembershipPrinted": "中國國民黨",
+            "partyRecommendation": null,
+            "ballotNumber": null,
+            "incumbent": true,
+            "incumbentSource": "https://kinsha.kinmen.gov.tw/cp.aspx?n=8F975A25CF6E91F4"
+          },
+          {
+            "district": "烈嶼鄉",
+            "name": "林媽端",
+            "votes": 1246,
+            "gender": "男",
+            "elected": true,
+            "partyMembershipPrinted": "中國國民黨",
+            "partyRecommendation": null,
+            "ballotNumber": null,
+            "incumbent": null
+          }
+        ],
+        "countyProfile": {
+          "registeredVoters": 23944,
+          "ballotsCast": 20753,
+          "validVotes": null,
+          "invalidVotes": null,
+          "turnoutPrintedPct": 86.67,
+          "candidateCount": 9,
+          "candidatesMale": 9,
+          "source": "admin"
+        },
+        "scopeConflict": {
+          "recordedDirectElectionWinners": 5,
+          "referenceAggregateWinnerCount": 6,
+          "referenceAggregateWinnerRatePct": 66.67,
+          "adjudication": "按县志大事记的实际投票五人和县志分区票数行交付。楊瑞大系另记任职人员；第106页另载1990-04-10县府核派续任，故不将其当选或缺票。旧表六人和66.67%保留为口径冲突；不确定旧统计为何多一人。"
+        }
+      },
+      "authoritativeFullArchiveRows": 0,
+      "gaps": [
+        {
+          "field": "candidate_results",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "其余4人姓名和得票、完整各乡票表待核",
+          "status": "missing"
+        },
+        {
+          "field": "independent_roster",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "正式登记清册待核",
+          "status": "unverified"
+        },
+        {
+          "field": "party",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "党籍不等于推荐，9人正式推荐待核",
+          "status": "missing"
+        },
+        {
+          "field": "ballot_number",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "9人号次待核",
+          "status": "missing"
+        },
+        {
+          "field": "incumbent_at_election",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "已核4人投票日在任；其余5人待核",
+          "status": "missing"
+        },
+        {
+          "field": "turnout",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "县级有效无效票及各乡四项统计待核",
+          "status": "missing"
+        },
+        {
+          "field": "source_conflict",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "旧表6人与五个有票数当选者的口径待核",
+          "status": "conflict"
+        },
+        {
+          "field": "historical_boundary",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "当届历史边界待核",
+          "status": "unverified"
+        }
+      ]
+    },
+    {
+      "ref": "f549d9a084e1437638c48ac3da3ec647c8fe5c82",
+      "runtimeBlob": "e29bc5886c52e3ecdf6f0f4e1a605fc07507cf17",
+      "archiveRuntimeBlob": "517b65305975deff3ac4b9572f096ea2dc9a1b63",
+      "status": "partial_verified",
+      "rosterVerified": false,
+      "partial": {
+        "winners": [
+          {
+            "district": "金城鎮",
+            "name": "徐文理",
+            "votes": 6306,
+            "gender": "男",
+            "elected": true,
+            "partyMembershipPrinted": "中國國民黨",
+            "partyRecommendation": null,
+            "ballotNumber": null,
+            "incumbent": false,
+            "incumbentSource": "https://jincheng.kinmen.gov.tw/cp.aspx?n=C2339A8CEBE6FB41"
+          },
+          {
+            "district": "金寧鄉",
+            "name": "許加發",
+            "votes": 3266,
+            "gender": "男",
+            "elected": true,
+            "partyMembershipPrinted": "中國國民黨",
+            "partyRecommendation": null,
+            "ballotNumber": null,
+            "incumbent": true,
+            "incumbentSource": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTAwMTAvMzMwNDAzLzM5OS00MjIucGRm&n=Mzk5LTQyMi5wZGY%3d&icon=..pdf#page=10"
+          },
+          {
+            "district": "金湖鎮",
+            "name": "陳永財",
+            "votes": 2909,
+            "gender": "男",
+            "elected": true,
+            "partyMembershipPrinted": "中國國民黨",
+            "partyRecommendation": null,
+            "ballotNumber": null,
+            "incumbent": false,
+            "incumbentSource": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B"
+          },
+          {
+            "district": "金沙鎮",
+            "name": "陳佳結",
+            "votes": 2240,
+            "gender": "男",
+            "elected": true,
+            "partyMembershipPrinted": "中國國民黨",
+            "partyRecommendation": null,
+            "ballotNumber": null,
+            "incumbent": true,
+            "incumbentSource": "https://kinsha.kinmen.gov.tw/cp.aspx?n=8F975A25CF6E91F4"
+          },
+          {
+            "district": "烈嶼鄉",
+            "name": "林媽端",
+            "votes": 1246,
+            "gender": "男",
+            "elected": true,
+            "partyMembershipPrinted": "中國國民黨",
+            "partyRecommendation": null,
+            "ballotNumber": null,
+            "incumbent": null
+          }
+        ],
+        "countyProfile": {
+          "registeredVoters": 23944,
+          "ballotsCast": 20753,
+          "validVotes": null,
+          "invalidVotes": null,
+          "turnoutPrintedPct": 86.67,
+          "candidateCount": 9,
+          "candidatesMale": 9,
+          "source": "admin"
+        },
+        "scopeConflict": {
+          "recordedDirectElectionWinners": 5,
+          "referenceAggregateWinnerCount": 6,
+          "referenceAggregateWinnerRatePct": 66.67,
+          "adjudication": "按县志大事记的实际投票五人和县志分区票数行交付。楊瑞大系另记任职人员；第106页另载1990-04-10县府核派续任，故不将其当选或缺票。旧表六人和66.67%保留为口径冲突；不确定旧统计为何多一人。"
+        }
+      },
+      "authoritativeFullArchiveRows": 0,
+      "gaps": [
+        {
+          "field": "candidate_results",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "其余4人姓名和得票、完整各乡票表待核",
+          "status": "missing"
+        },
+        {
+          "field": "independent_roster",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "正式登记清册待核",
+          "status": "unverified"
+        },
+        {
+          "field": "party",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "党籍不等于推荐，9人正式推荐待核",
+          "status": "missing"
+        },
+        {
+          "field": "ballot_number",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "9人号次待核",
+          "status": "missing"
+        },
+        {
+          "field": "incumbent_at_election",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "已核4人投票日在任；其余5人待核",
+          "status": "missing"
+        },
+        {
+          "field": "turnout",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "县级有效无效票及各乡四项统计待核",
+          "status": "missing"
+        },
+        {
+          "field": "source_conflict",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "旧表6人与五个有票数当选者的口径待核",
+          "status": "conflict"
+        },
+        {
+          "field": "historical_boundary",
+          "source": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "note": "当届历史边界待核",
+          "status": "unverified"
+        }
+      ]
+    }
+  ],
+  "formalByElection": {
+    "id": "by:township:1992-03-28:金门县:金城鎮",
+    "status": "catalog-only",
+    "scheduledSeats": 1,
+    "stats": null,
+    "partial": {
+      "rosterComplete": true,
+      "expectedCandidates": 2,
+      "notes": "2026-12-08：采纳研究 #453（与 #125 重叠）。县志大事记第116页明确1992年3月28日两人参选、許永鎮当选；县志政事志第283页原图核得3,281票；镇公所历届镇长表载徐文理病故、陳世基代理至1992年4月7日，兩人均非现任。許金象性别由1994县志记录交叉支持。未取得当届正式清册、另一人得票、号次、推荐政党及投票统计；县志党籍不作为正式推荐。",
+      "rows": [
+        {
+          "number": null,
+          "name": "許永鎮",
+          "gender": "男",
+          "party": null,
+          "votes": 3281,
+          "elected": true,
+          "incumbent": false,
+          "source": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+          "winnerSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+          "voteSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/c035945e-0950-4aa7-aacc-1e2e1d815dc9.pdf#page=63",
+          "genderSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/c035945e-0950-4aa7-aacc-1e2e1d815dc9.pdf#page=63",
+          "incumbentSource": "https://jincheng.kinmen.gov.tw/cp.aspx?n=C2339A8CEBE6FB41",
+          "incumbentSourceStatus": "vacancy-and-officeholder-cross-checked",
+          "incumbentEvidenceReport": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+        },
+        {
+          "number": null,
+          "name": "許金象",
+          "gender": "男",
+          "party": null,
+          "votes": null,
+          "elected": false,
+          "incumbent": false,
+          "source": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+          "winnerSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+          "genderSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/c035945e-0950-4aa7-aacc-1e2e1d815dc9.pdf#page=64",
+          "genderSourceStatus": "cross-checked-other-records",
+          "genderEvidenceReport": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "incumbentSource": "https://jincheng.kinmen.gov.tw/cp.aspx?n=C2339A8CEBE6FB41",
+          "incumbentSourceStatus": "vacancy-and-officeholder-cross-checked",
+          "incumbentEvidenceReport": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+        }
+      ]
+    },
+    "sourceCatalogMatch": true,
+    "manifestValidationErrors": []
+  },
+  "live": {
+    "release": {
+      "releasePR": 1362,
+      "releaseHead": "9801723bc808beb2bd51fb9c9ac0ed61f4fa478e",
+      "mergeSha": "fd0084e2bc2ba0492e68591a5148e043e6e28ad7",
+      "regressionRun": 51713952803,
+      "visualRun": 51713952808,
+      "pagesRun": 51716129826,
+      "verifyLiveRun": 51716131538
+    },
+    "files": [
+      {
+        "path": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+        "blob": "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+        "bytes": 12169,
+        "sha256": "a6a45b9fe8c280fd777ccd9f6eb9fb4102c200bb6844cd50969018a9faa754bf",
+        "http": 200
+      },
+      {
+        "path": "assets/history-by-elections.json",
+        "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+        "bytes": 1113408,
+        "sha256": "a66833aefb0242e9a56f3e4fd3d5a82bdd3ad9a8887d0fb77dbd44617e016819",
+        "http": 200
+      },
+      {
+        "path": "history-coverage.js",
+        "blob": "4de5a4863e5a3ca11f8b966e99593051aac2733b",
+        "bytes": 813668,
+        "sha256": "7993d91d27148337623d6ac7e3dfb6bc86568e04cfc5fabb3667fa884efbd27e",
+        "http": 200
+      }
+    ]
+  },
+  "retainedTasks": {
+    "regular": [
+      {
+        "taskId": "57c0248f62fb709e589e9269",
+        "field": "source_conflict",
+        "auditStatus": "conflict",
+        "collectionState": "not_determined",
+        "verificationState": "conflict"
+      },
+      {
+        "taskId": "3fad6f2a6e54cdb7cb771b6c",
+        "field": "turnout",
+        "auditStatus": "missing",
+        "collectionState": "gap",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "1d9b7206849e40d1adffa72b",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "b207de76c8fad5e95a53e0f7",
+        "field": "source_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "b7bf2ddb7afa93d3d9bd79e6",
+        "field": "geography_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "bd47aba5df3f7ec913c79980",
+        "field": "independent_roster",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "e7bc76d3a6d7dbfe4835be6f",
+        "field": "candidate_results",
+        "auditStatus": "missing",
+        "collectionState": "gap",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "ead06716724d2f7cdc73a9d0",
+        "field": "historical_boundary",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "edc6f9bd0e24a8391ee78984",
+        "field": "independent_roster",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "fea295ecaf4beaa0ed9a1a78",
+        "field": "ballot_number",
+        "auditStatus": "missing",
+        "collectionState": "gap",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "ff5a83e5108f20a60e0e5cc1",
+        "field": "party",
+        "auditStatus": "missing",
+        "collectionState": "gap",
+        "verificationState": "pending"
+      },
+      {
+        "taskId": "5bdaca37a9b53c33f73a988c",
+        "field": "incumbent_at_election",
+        "auditStatus": "missing",
+        "collectionState": "gap",
+        "verificationState": "pending"
+      }
+    ],
+    "byElection": [
+      {
+        "taskId": "by:township:1992-03-28:金门县:金城鎮#tickets",
+        "nature": "by-election",
+        "contestId": "by:township:1992-03-28:金门县:金城鎮",
+        "year": 1992,
+        "date": "1992-03-28",
+        "office": "township",
+        "county": "金门县",
+        "district": "金城鎮",
+        "field": "tickets",
+        "priority": 1,
+        "missingCount": null,
+        "source": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+        "research": {
+          "date": "2026-12-08",
+          "state": "pending",
+          "findings": "2026-12-08：采纳研究 #453（与 #125 重叠）。县志大事记第116页明确1992年3月28日两人参选、許永鎮当选；县志政事志第283页原图核得3,281票；镇公所历届镇长表载徐文理病故、陳世基代理至1992年4月7日，兩人均非现任。許金象性别由1994县志记录交叉支持。未取得当届正式清册、另一人得票、号次、推荐政党及投票统计；县志党籍不作为正式推荐。",
+          "sources": [
+            "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+            "https://cabkc.kinmen.gov.tw/uploads/files/202304/c035945e-0950-4aa7-aacc-1e2e1d815dc9.pdf#page=63",
+            "https://cabkc.kinmen.gov.tw/uploads/files/202304/c035945e-0950-4aa7-aacc-1e2e1d815dc9.pdf#page=64",
+            "https://jincheng.kinmen.gov.tw/cp.aspx?n=C2339A8CEBE6FB41"
+          ],
+          "acceptance": "取得当届正式清册及完整票表，核对两名候选人号次、推荐政党、票数和投票统计；不以单一当选人票数代替有效票。"
+        },
+        "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+      }
+    ],
+    "regularCount": 12,
+    "byElectionCount": 1
+  },
+  "exclusions": [
+    "表内黨籍不等於正式推薦政黨。",
+    "1990县级有效／无效票及另外4名候选人的得票、号次仍缺。五名当选者之和不是有效票。",
+    "1992補選只新增許永鎮確數、兩人名單及當選標記等，未取得許金象票數或選舉統計。",
+    "1994同源四项及既有名单不重复交付。",
+    "1990五名当选人与旧表隐含六人的口径冲突保留；乌坵非民选，不增选举；烈屿在任仍未知，另外四候选人及所有号次、正式推荐、县四项及各乡统计和边界未补。1992许金象票、号次、推荐及四统计、选区边界/正式公告仍待核。"
+  ],
+  "netNew": {
+    "votes": 0,
+    "stats": 0,
+    "taskCompletion": 0,
+    "geometry": 0
+  }
+}

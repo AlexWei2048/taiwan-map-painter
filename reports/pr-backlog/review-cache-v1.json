@@ -7251,6 +7251,189 @@
       ]
     },
     {
+      "number": 453,
+      "head": "14658061ab5694e1b95c9da3e19309fcb461e821",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261225-pr453-kinmen-partial-original-deliverable-closure",
+      "reviewedAtMain": "fd0084e2bc2ba0492e68591a5148e043e6e28ad7",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:1990-01-20:kinmen:township:five-winners-original-partial-delivery",
+        "legacy-delivery:1992-03-28:jincheng:partial-original-winner-delivery"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-kinmen1990-jincheng1992-returns.md",
+          "blob": "d9d4202787544fb80340c537fcd46c5019d2fbb2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/453/1990-1992-kinmen-township-returns-evidence.json",
+          "blob": "34537dea871a00b90c7d8795d1f5f7d5c7fd58ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1992-kinmen-township-returns/verify.py",
+          "blob": "c23d7e12b45f3a07e02ee25b6645a9e3800bd222"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr453-kinmen-partial-original-deliverable.json",
+          "blob": "179df0e3b631ce6109486ae0f0ed050a8f0caa00"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "blob": "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "f2a89896fab4ccbdbc29fe362a3dd4218c11f85f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-local-archive.js",
+          "blob": "517b65305975deff3ac4b9572f096ea2dc9a1b63"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "36f3b51efef0a6547f5a69438defbc2411664896"
+        },
+        {
+          "kind": "audit",
+          "path": "tests/history-kinmen1990-partial.test.cjs",
+          "blob": "01cf6729444433b94f00a795c800a002b08cc8aa"
+        },
+        {
+          "kind": "audit",
+          "path": "tests/history-by-election-jincheng1992.test.cjs",
+          "blob": "e0eb797d74a23475eaff193627f97dccdc1d85d8"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/kinmen-1990-township-1992-jincheng-by-election.md",
+          "blob": "eb151453339d8c0c55784febd932b389414615e4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/kinmen-1990-township-1992-jincheng-by-election/evidence.json",
+          "blob": "a3102668561d3c3a63a68da51d72c2604b1cd981"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/kinmen-1990-township-1992-jincheng-by-election/check.py",
+          "blob": "3d07da2ce6656386882c37052aa76bfad4cec8e0"
+        }
+      ],
+      "release": {
+        "releasePR": 1362,
+        "releaseHead": "9801723bc808beb2bd51fb9c9ac0ed61f4fa478e",
+        "mergeSha": "fd0084e2bc2ba0492e68591a5148e043e6e28ad7",
+        "regressionRun": 51713952803,
+        "visualRun": 51713952808,
+        "pagesRun": 51716129826,
+        "verifyLiveRun": 51716131538
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261225-pr453-kinmen-partial-original-deliverable.json",
+        "proofCommit": "c6ef51bb93d813d5c63906cfb506c9dd811b4dd1",
+        "originalArchiveScopeOnly": true,
+        "originalEvidenceSemanticPreservation": true,
+        "exactOriginalArchiveFiles": 3,
+        "verifiedRegularWinnerVoteRows": 5,
+        "verifiedCountyPartialStatistics": 2,
+        "verifiedByElectionCandidateRows": 2,
+        "verifiedByElectionWinnerVotes": 1,
+        "previousControlledOverlappingPR": 125,
+        "retainedTaskKeys": [
+          "57c0248f62fb709e589e9269",
+          "3fad6f2a6e54cdb7cb771b6c",
+          "1d9b7206849e40d1adffa72b",
+          "b207de76c8fad5e95a53e0f7",
+          "b7bf2ddb7afa93d3d9bd79e6",
+          "bd47aba5df3f7ec913c79980",
+          "e7bc76d3a6d7dbfe4835be6f",
+          "ead06716724d2f7cdc73a9d0",
+          "edc6f9bd0e24a8391ee78984",
+          "fea295ecaf4beaa0ed9a1a78",
+          "ff5a83e5108f20a60e0e5cc1",
+          "5bdaca37a9b53c33f73a988c",
+          "by:township:1992-03-28:金门县:金城鎮#tickets"
+        ],
+        "netNew": 0,
+        "verifiedPublic": "3/3 exact current main",
+        "runtimeDependencyRecheck": "Fixed current public 4de5a486 and #1363 candidate e29bc588 independently ran same entire 1990 loader; no candidate fields or task states changed. 1992 formal catalog validates zero errors and partial result matches source exactly; remain catalog-only.",
+        "originalReplay": "Fresh exact county chronicle 6,032,454 bytes, county winners PDF 6,591,677 bytes, physically p63 printed283 visual row check; earlier controlled #125 yearly statistics original hash reused owing current 503; official town tenure website rechecked.",
+        "compatibilityReplay": {
+          "head": "011522a8cd5199a02f3329f1c2a4cf5cbfa0cad7",
+          "newBlob": "f2a89896fab4ccbdbc29fe362a3dd4218c11f85f",
+          "previousBlob": "e29bc5886c52e3ecdf6f0f4e1a605fc07507cf17",
+          "independentDeepEqual": true,
+          "scope": "loadEarlyLocalCoverage('township',1990) 28 fixed JSON inputs and archive.records; five winners, prior statistics and all gaps deep equal"
+        }
+      },
+      "exclusions": [
+        "表内黨籍不等於正式推薦政黨。",
+        "1990县级有效／无效票及另外4名候选人的得票、号次仍缺。五名当选者之和不是有效票。",
+        "1992補選只新增許永鎮確數、兩人名單及當選標記等，未取得許金象票數或選舉統計。",
+        "1994同源四项及既有名单不重复交付。",
+        "1990五名当选人与旧表隐含六人的口径冲突保留；乌坵非民选，不增选举；烈屿在任仍未知，另外四候选人及所有号次、正式推荐、县四项及各乡统计和边界未补。1992许金象票、号次、推荐及四统计、选区边界/正式公告仍待核。"
+      ]
+    },
+    {
       "number": 454,
       "head": "af6630faeb243536d19502c4839f54bd94b01fff",
       "reviewActor": "main-chat",
@@ -7710,12 +7893,12 @@
       "head": "8f5999b5b305eac0e0f86c03a9c6fbc6856692ae",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授權的唯一正式發布執行者）",
-      "reviewId": "20261219-taichung-1993-initial-winners-463",
-      "reviewedAtMain": "47943fede40580df7bdc66a09fd77098d530590c",
+      "reviewId": "20261225-pr463-duplicate-original-winner-deliverable-closure",
+      "reviewedAtMain": "fd0084e2bc2ba0492e68591a5148e043e6e28ad7",
       "scope": "data",
       "disposition": "verified",
-      "closureApproved": false,
-      "freezeApproved": false,
+      "closureApproved": true,
+      "freezeApproved": true,
       "taskKeys": [
         "by:national-assembly:1993-10-02:臺中縣:第三選舉區#official-initial-winners"
       ],
@@ -7749,12 +7932,12 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
         },
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "e2b2f7c22839b8586219ee33c20d6423f2301b6c"
+          "blob": "f2a89896fab4ccbdbc29fe362a3dd4218c11f85f"
         },
         {
           "kind": "audit",
@@ -7794,7 +7977,7 @@
         {
           "kind": "production",
           "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
-          "blob": "650123d471366eb75fa067bfb0ffc64c35e441d1"
+          "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc"
         },
         {
           "kind": "evidence",
@@ -7825,16 +8008,21 @@
           "kind": "evidence",
           "path": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/verify.py",
           "blob": "9a5e991b5e197e09c3ea324f19b2a4b772b56fe7"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr463-duplicate-original-winner-deliverable.json",
+          "blob": "307228f9005d98836710587cd230bf85eac17713"
         }
       ],
       "release": {
-        "releasePR": 996,
-        "releaseHead": "715e2125f752f2aeb2dc7d16effa1df63054059d",
-        "mergeSha": "8418219620c8a9c4c5756208f3219392d217c6b0",
-        "regressionRun": 49978424151,
-        "visualRun": 49978424084,
-        "pagesRun": 49979584060,
-        "verifyLiveRun": 49979585391
+        "releasePR": 1362,
+        "releaseHead": "9801723bc808beb2bd51fb9c9ac0ed61f4fa478e",
+        "mergeSha": "fd0084e2bc2ba0492e68591a5148e043e6e28ad7",
+        "regressionRun": 51713952803,
+        "visualRun": 51713952808,
+        "pagesRun": 51716129826,
+        "verifyLiveRun": 51716131538
       },
       "exclusions": [
         "完整名錄、號次、未當選者及逐人得票",
@@ -7843,9 +8031,32 @@
         "法定名額及婦保原件"
       ],
       "review": {
-        "scopeProof": "reports/pr-backlog/20261219-pr171-463-scoped-closure.json",
+        "scopeProof": "reports/research-handoffs/20261225-pr463-duplicate-original-winner-deliverable.json",
         "netNew": 0,
-        "duplicateCandidateSource": true
+        "duplicateCandidateSource": true,
+        "proofCommit": "f7c06da3929418947530279d6c9e7860eaec38c3",
+        "duplicateOfControlledClosure": 171,
+        "originalArchiveScopeOnly": true,
+        "exactArchiveFiles": 8,
+        "exactPr463ArchiveFiles": 3,
+        "verifiedOfficialWinnerRows": 2,
+        "verifiedPublic": "2/2 exact current main",
+        "originalSourceReuse": "#171/463 earlier exact official notice independent controlled proof and GitHub PR171 comment; fresh original notice fetch unavailable, not asserted as newly fetched. Fresh CEC chronicle exact 1410841 bytes.",
+        "runtimeRecheck": "Latest actual online main 4de5a486 and in-flight candidate e29bc588 both independently produce precisely 2 verified initial winners, same incomplete archive-only output, all four statistics/number/incumbency null, all legal geometry unverified.",
+        "preservedMissingFields": [
+          "完整名錄、號次、未當選者及逐人得票",
+          "四項區級統計及現任",
+          "分鄉票表、當屆投開票所配置與歷史選區幾何",
+          "法定名額及婦保原件"
+        ],
+        "taskDelta": 0,
+        "compatibilityReplay": {
+          "head": "011522a8cd5199a02f3329f1c2a4cf5cbfa0cad7",
+          "newBlob": "f2a89896fab4ccbdbc29fe362a3dd4218c11f85f",
+          "previousBlob": "e29bc5886c52e3ecdf6f0f4e1a605fc07507cf17",
+          "independentDeepEqual": true,
+          "scope": "assemblyByElectionCoverage exact selected row; previous 2 winners, roster and all unknown fields unchanged"
+        }
       }
     },
     {

@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 463,
+  "head": "8f5999b5b305eac0e0f86c03a9c6fbc6856692ae",
+  "reviewedMain": "fd0084e2bc2ba0492e68591a5148e043e6e28ad7",
+  "base": "f549d9a084e1437638c48ac3da3ec647c8fe5c82",
+  "scope": "duplicate official initial-winner original research deliverable only",
+  "archive": [
+    {
+      "pr": 171,
+      "path": "reports/research-handoffs/1993-assembly-taichung-d3-by-election.md",
+      "blob": "d19d09fb58d33eb8c0a80ac3d5544650fe6b654f"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/ORIGINAL-REPLAY-HANDOFF.md",
+      "blob": "3f7d77903ccfae0874203a9b6d6e9674f4427422"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/evidence.json",
+      "blob": "84001052a885862ca9462e22202a69924e9c5f05"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/official-winners.csv",
+      "blob": "803ae8e0eb988e3d8c8f4784453949d5ec47488c"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/taichung-1993-archive-replay.json",
+      "blob": "2269c42556de71f17fff10d64ddc7f4ecb8cc593"
+    },
+    {
+      "pr": 463,
+      "path": "reports/research-handoffs/20261208-taichung1993-na-d3-winners.md",
+      "blob": "6a61c4fc23856105619742733fb9c40d7d1d174d"
+    },
+    {
+      "pr": 463,
+      "path": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/evidence.json",
+      "blob": "3b27e2a57e05861c2861e7f272c7387ca0d7f60e"
+    },
+    {
+      "pr": 463,
+      "path": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/verify.py",
+      "blob": "9a5e991b5e197e09c3ea324f19b2a4b772b56fe7"
+    }
+  ],
+  "previous463Receipt": {
+    "reviewId": "20261219-taichung-1993-initial-winners-463",
+    "remaining": [],
+    "closureApproved": false,
+    "duplicateCandidateSource": true
+  },
+  "priorControlledClosure": {
+    "pr": 171,
+    "head": "af2627b2b5d8f8cfdc007193687d729276aaf805",
+    "receipt": "20261219-taichung-1993-initial-winners-171",
+    "closureApproved": true,
+    "remaining": [],
+    "sameTaskKey": "by:national-assembly:1993-10-02:臺中縣:第三選舉區#official-initial-winners",
+    "closedBy": "islandpalette-automation[bot]",
+    "closedAt": "2026-12-19T00:04:19Z",
+    "eventId": 39911016860,
+    "release": {
+      "releasePR": 996,
+      "releaseHead": "715e2125f752f2aeb2dc7d16effa1df63054059d",
+      "mergeSha": "8418219620c8a9c4c5756208f3219392d217c6b0",
+      "regressionRun": 49978424151,
+      "visualRun": 49978424084,
+      "pagesRun": 49979584060,
+      "verifyLiveRun": 49979585391
+    },
+    "formalProof": "reports/pr-backlog/20261219-pr171-463-scoped-closure.json",
+    "originalIndependentReplay": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/taichung-1993-archive-replay.json",
+    "originalIndependentVisualCheck": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/ORIGINAL-REPLAY-HANDOFF.md",
+    "sourceUse": "Previously controlled proof: four source originals redownloaded with exact SHA and official notice printed page 37 visually verified. #171 fixed PR comment confirms #463 same official notice and no separate submission; same original scope. Prior proof reused, not counted as fresh PDF verification."
+  },
+  "freshSource": {
+    "chronicle": {
+      "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=6",
+      "bytes": 1410841,
+      "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+      "pdfPage": 6,
+      "confirmed": "ROC 82 (1993): announcement 08-20; polling 10-02"
+    },
+    "winnerNotice": {
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48175-ae175dd061a741ff82e7492d591de5f0.html",
+      "previouslyVerifiedSha256": "b5092cb603edbbbf1134a59c993c24b6cd8ac9f13e2a14b5d917e1e2e610662d",
+      "currentFetch": "HTTP503 and retries timed out; no new raw byte claim. Reuse earlier exact controlled proof and archive, no new result."
+    }
+  },
+  "formalRuntime": {
+    "id": "1993-10-02|臺中縣|第三選舉區",
+    "candidates": [
+      {
+        "number": null,
+        "name": "蘇秀姃",
+        "party": "中國國民黨",
+        "gender": "女",
+        "incumbent": null,
+        "votes": 36278,
+        "elected": true
+      },
+      {
+        "number": null,
+        "name": "周家齊",
+        "party": "民主進步黨",
+        "gender": "男",
+        "incumbent": null,
+        "votes": 34566,
+        "elected": true
+      }
+    ],
+    "stats": {
+      "registered_voters": null,
+      "ballots_cast": null,
+      "valid_votes": null,
+      "invalid_votes": null
+    },
+    "state": [
+      true,
+      false,
+      "pending",
+      "pending",
+      null,
+      false
+    ],
+    "towns": [
+      "沙鹿鎮",
+      "龍井鄉",
+      "大肚鄉",
+      "烏日鄉",
+      "梧棲鎮",
+      "清水鎮"
+    ]
+  },
+  "formalLive": {
+    "release": {
+      "releasePR": 1362,
+      "releaseHead": "9801723bc808beb2bd51fb9c9ac0ed61f4fa478e",
+      "mergeSha": "fd0084e2bc2ba0492e68591a5148e043e6e28ad7",
+      "regressionRun": 51713952803,
+      "visualRun": 51713952808,
+      "pagesRun": 51716129826,
+      "verifyLiveRun": 51716131538
+    },
+    "files": [
+      {
+        "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+        "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+        "sha256": "b4ec93c5fe7cf2c2312ba3d7cda2b0871921269e06cd7fb56892a00da239438b",
+        "bytes": 26886,
+        "http": 200
+      },
+      {
+        "path": "history-coverage.js",
+        "blob": "4de5a4863e5a3ca11f8b966e99593051aac2733b",
+        "sha256": "7993d91d27148337623d6ac7e3dfb6bc86568e04cfc5fabb3667fa884efbd27e",
+        "bytes": 813668,
+        "http": 200
+      }
+    ],
+    "candidateRuntime": {
+      "path": "history-coverage.js",
+      "blob": "e29bc5886c52e3ecdf6f0f4e1a605fc07507cf17",
+      "status": "candidate, not online at review",
+      "independentRuntimeOutputsEqual": true
+    }
+  },
+  "gaps": {
+    "stagingAudit": "reports/assembly-by-election-staging-audit-20261209.json",
+    "fourStatsStillNull": true,
+    "rosterIncomplete": true,
+    "fullBallotListMissing": true,
+    "townVotesNull": true,
+    "exactElectionBoundariesUnverified": true,
+    "byElectionQueue": {
+      "path": "reports/by-election-backfill-queue.json",
+      "sha": "d9715f57b610d353b3f82e824cb3c7bcfc775a58",
+      "count": 101,
+      "matches": [],
+      "limitations": [
+        "仅统计补选；历史完整目录应有总量未知，不得作为100%完整。",
+        "任务单位为场次及字段类别，不是缺失人数或缺失字段值；缺完整票表的场次只先排票表任务，其他字段待取得票表后重审。",
+        "选举人男女分项、村里明细与票券管理字段不列任务；乡镇市区长本级不重复统计分乡镇明细。",
+        "保留原始资料和人工检索记录；任务消失不等于自动验收。",
+        "优先级仅供分类，按原件可得性、证据充分性、修复成本与实际增益动态选批，由易到难。"
+      ]
+    },
+    "originalRemainingFields": [
+      "完整名錄、號次、未當選者及逐人得票",
+      "四項區級統計及現任",
+      "分鄉票表、當屆投開票所配置與歷史選區幾何",
+      "法定名額及婦保原件"
+    ],
+    "meetingMinutesNext": "第182次會議第五案，第八輯85–89頁，未取得"
+  },
+  "netNew": {
+    "candidateVotes": 0,
+    "statistics": 0,
+    "geometry": 0,
+    "completedTasks": 0
+  }
+}

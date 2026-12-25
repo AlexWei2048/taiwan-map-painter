@@ -4703,6 +4703,23 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
  // 1989 direct ballots remain explicitly staged. Do not treat a secondary party field as nomination.
  const legislative1989Path='sources/history-expansion/legislative-1989-secondary-staging.json';
  const legislative1989Audit='reports/history-expansion-legislative-1989-audit.json';
+ // Official 1989 initial winner notice: exact original district/name/vote match only.
+ function legislative1989InitialWinners(raw){
+  const p=raw?.localResearch?.initialWinnerNotice;
+  if(!p)return new Map();
+  const fail=()=>{throw Error('1989民代首次当选公告核验不符')};
+  if(raw.office!=='legislative'||raw.date!=='1989-12-02'||p.schemaVersion!==1||p.office!==raw.office||p.pollingDate!==raw.date||p.noticeDate!=='1989-12-09'||p.noticeNumber!=='七十八中選一字第二七八二九號'||p.source?.catalogId!=='D8904191'||p.source.sha256!=='d618377f1a497096fdb08fa851c059ed8d3e2e05dd7350dad927c4a75e89377f'||p.source.originalImageReviewed!==true||p.continuation?.catalogId!=='D8904193'||p.continuation.issue!==5180||p.rows?.length!==83||p.sourceDistrictSequence?.length!==28)fail();
+  const contests=raw.contests.filter(c=>['regional','plains','mountain'].includes(c.electorate)),expected=p.sourceDistrictSequence.flatMap(([d,n])=>Array(n).fill(d)),counts=new Map(),out=new Map();
+  if(contests.length!==28||expected.length!==83||new Set(p.sourceDistrictSequence.map(x=>x[0])).size!==28)fail();
+  for(const [i,x] of p.rows.entries()){
+   const c=contests.find(c=>c.district===x.district&&c.electorate===x.ballot&&(c.county||'')===x.county),v=c?.candidates.find(v=>v.number===x.number&&v.name===x.name&&v.votes===x.votes),k=x.district+':'+x.number;
+   const page=i<17?1:i<41?2:i<64?3:4;
+   if(!v||!valid(v.votes)||v.elected_as_listed!==true||x.initialElected!==true||!['男','女'].includes(x.gender)||v.gender!=null&&v.gender!==x.gender||x.pdfPage!==page||x.printedPage!==page+4||x.district!==expected[i]||out.has(k))fail();
+   out.set(k,x);counts.set(x.district,(counts.get(x.district)||0)+1);
+  }
+  for(const c of contests)if(counts.get(c.district)!==c.sourceSeats||c.candidates.filter(v=>v.elected_as_listed===true).length!==c.sourceSeats)fail();
+  return out;
+ }
  function legislative1989Coverage(raw,norm=defaultNorm){
   const ge=raw?.localResearch?.genderEvidence||[];
   if(ge.length){
@@ -4711,6 +4728,8 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    raw={...raw,contests:raw.contests.map(c=>({...c,candidates:c.candidates.map(v=>{const g=ge.find(x=>x.district===c.district&&x.number===v.number);return g?{...v,gender:g.gender,genderEvidence:g}:v})}))};
   }
   if(raw?.office!=='legislative'||raw.year!==1989||raw.date!=='1989-12-02'||!Array.isArray(raw.contests)||!raw.contests.length)throw Error('1989民代档案结构错误');
+  const initial=legislative1989InitialWinners(raw);
+  if(initial.size)raw={...raw,contests:raw.contests.map(c=>({...c,candidates:c.candidates.map(v=>{const x=initial.get(c.district+':'+v.number);return x?{...v,gender:x.gender,initialElectedVerified:true,initialElectedNotice:raw.localResearch.initialWinnerNotice.noticeNumber}:v})}))};
   const groups=new Map(),seen=new Set();
   for(const c of raw.contests){
    if(seen.has(c.district)||!Array.isArray(c.candidates)||!c.candidates.length||!['regional','plains','mountain','occupation'].includes(c.electorate))throw Error('1989民代重复或无效选区');
@@ -4734,9 +4753,9 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
     metric('coverage','已收录选区票表（应有目录待核）',cs.length,null),metric('coverage','已收录候选人（应有名录待核）',people.length,null),
     metric('core','选区内部候选人票数对账',cs.length-conflicts.length,cs.length),metric('statistics','选区四项投票统计内部对账',profiles,cs.length),
     metric('identity','候选人号次',people.filter(c=>valid(c.number)).length,people.length),metric('identity','正式推荐政党',people.filter(c=>typeof c.nomination==='string'&&c.nomination.trim()).length,people.length),
-    metric('identity','候选人性别',people.filter(c=>['男','女'].includes(c.gender)).length,people.length),metric('identity','当届现任身份',people.filter(c=>typeof c.incumbent==='boolean').length,people.length),metric('identity','正式当选标记独立核实',0,people.length),
+    metric('identity','候选人性别',people.filter(c=>['男','女'].includes(c.gender)).length,people.length),metric('identity','当届现任身份',people.filter(c=>typeof c.incumbent==='boolean').length,people.length),metric('identity','正式当选标记独立核实',people.filter(c=>c.initialElectedVerified===true).length,people.length),
     metric('geography','新增分乡镇候选票格（部分档案）',townRows,null),{...metric('geography','已收录县市级少数民族候选票格（部分档案）',countyVoteRows,null),auditField:'county_returns'},metric('statistics','新增地方非区域票四项统计（非全域票）',localStats.length*4,null),metric('identity','原计票清册候选与当选标记核对',verified.length,people.length)],
-    verificationReports:[legislative1989Audit,legislative1989Path,...(research.source?[research.source]:[]),...townGroups.flatMap(g=>g.sourcePaths||[]),...cityGroups.flatMap(g=>g.sourcePaths||[]),...ge.filter(g=>districts.has(g.district)).map(g=>g.sourceReport)],coverageNotes:['二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认。','职业团体不绘制地域地图；1989年金门、马祖为共同选区（原称福建省选举区），应选1席；候选人票数和席次只统计一次，不视为两场县级选举。两地各自的分地区得票仍待原表核查。',...(all?['侨选名录与适用范围仍待确认；应有场次及名录分母未知。']:[]),...conflicts.map(c=>norm(c.district)+'：候选票合计 '+sum(c)+'，表列有效票 '+c.statistics?.valid_votes+'，差 '+(sum(c)-c.statistics?.valid_votes)+'；待原件裁定。')],earlyLegislative1989:cs};
+    verificationReports:[legislative1989Audit,legislative1989Path,...(research.source?[research.source]:[]),...townGroups.flatMap(g=>g.sourcePaths||[]),...cityGroups.flatMap(g=>g.sourcePaths||[]),...ge.filter(g=>districts.has(g.district)).map(g=>g.sourceReport)],coverageNotes:['二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认；初次当选公告已核名单单列，未列者不推定。','职业团体不绘制地域地图；1989年金门、马祖为共同选区（原称福建省选举区），应选1席；候选人票数和席次只统计一次，不视为两场县级选举。两地各自的分地区得票仍待原表核查。',...(all?['侨选名录与适用范围仍待确认；应有场次及名录分母未知。']:[]),...conflicts.map(c=>norm(c.district)+'：候选票合计 '+sum(c)+'，表列有效票 '+c.statistics?.valid_votes+'，差 '+(sum(c)-c.statistics?.valid_votes)+'；待原件裁定。')],earlyLegislative1989:cs};
   }
   return {office:'legislative',year:1989,all:entry('全部地区',raw.contests,true),counties:[...groups].map(([k,v])=>entry(k,v))};
  }
@@ -4758,7 +4777,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   return {...entry,status,metrics,scopeOnly:true,dataStatus:conflict?'conflict':gap?'partial':paired?'complete':'unknown',
    verificationStatus:status==='recorded'?'verified':status==='partial_verified'?'partial':conflict?'conflict':'unverified'};
  }
- const api={levelRows,publicCoverageNote,verifyTaichung2020,verifyPenghu2020,append2020LocalOriginals,minorityVotingSummary,townCoverage,appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={levelRows,publicCoverageNote,verifyTaichung2020,verifyPenghu2020,append2020LocalOriginals,minorityVotingSummary,townCoverage,appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989InitialWinners,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -4936,7 +4955,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    const panel=element('details',undefined,'region-trend-disclosure'),wrap=element('div',undefined,'coverage-scroll'),t=element('table',undefined,'history-candidate-table'),head=element('thead'),hr=element('tr'),body=element('tbody'),norm=typeof simplify==='function'?simplify:defaultNorm;
    panel.append(element('summary','查看1989年已存候选人票表（待原件核验）'),element('p','保留原始表列党别和当选状态，未裁定的票数差额不修补。非地域票种不画地图。','data-help'));
    for(const k of ['选区','号次','姓名','表列政党','正式推荐','性别','现任','得票','表列当选'])hr.append(element('th',k));head.append(hr);t.append(head,body);
-   for(const c of entry.earlyLegislative1989)for(const p of [...c.candidates].sort((a,b)=>b.votes-a.votes)){const tr=element('tr');for(const v of [norm(c.district),p.number??'待核',norm(p.name),p.party_as_listed?norm(p.party_as_listed):'待核',p.nomination?norm(p.nomination):'待核',p.gender??'待核',p.incumbent===true?'是':p.incumbent===false?'否':'待核',valid(p.votes)?p.votes.toLocaleString('zh-CN'):'待核',p.elected_as_listed===true?'表列当选':p.elected_as_listed===false?'—':'待核'])tr.append(element('td',String(v)));body.append(tr)}
+   for(const c of entry.earlyLegislative1989)for(const p of [...c.candidates].sort((a,b)=>b.votes-a.votes)){const tr=element('tr');for(const v of [norm(c.district),p.number??'待核',norm(p.name),p.party_as_listed?norm(p.party_as_listed):'待核',p.nomination?norm(p.nomination):'待核',p.gender??'待核',p.incumbent===true?'是':p.incumbent===false?'否':'待核',valid(p.votes)?p.votes.toLocaleString('zh-CN'):'待核',p.initialElectedVerified===true?'初次公告当选':p.elected_as_listed===true?'表列当选':p.elected_as_listed===false?'—':'待核'])tr.append(element('td',String(v)));body.append(tr)}
    wrap.append(t);panel.append(wrap);detail.append(panel);
    const local=entry.legislative1989LocalResearch;
    if(local?.townGroups.length||local?.localStats.length||local?.countyGroups?.length){

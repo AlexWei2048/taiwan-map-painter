@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "base": "d87999732010648d34ddcdf4d82290e1d1ae0010",
+  "sources": {
+    "admin": {
+      "url": "https://ws.kinmen.gov.tw/Download.ashx?n=6KGM5pS%2F57WE57mU5ZCI5L21LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvODA0Ni8xNDY2NS9hODE0ZTRhZi04MWVmLTRjYjItYjMzNy0zYmE1ZTA1NDZlOWYucGRm",
+      "sha256": "0e23a4952500d19019d114bf08def977a5b69d9513b25435b39f739565a9955a",
+      "pdfPages": [
+        25,
+        26
+      ],
+      "printedPages": [
+        111,
+        112
+      ],
+      "table": "3-11"
+    },
+    "winners": {
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/c035945e-0950-4aa7-aacc-1e2e1d815dc9.pdf",
+      "sha256": "e98c5c1fff9cfca4352b4a32cb6d1a82ade588efd512b092f564b6a8a0dbe909",
+      "pdfPages": [
+        63,
+        64
+      ],
+      "printedPages": [
+        283,
+        284
+      ],
+      "method": "原页渲染，目视逐行核对第63页，不以乱码文字层识别姓名"
+    },
+    "chronicle": {
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf",
+      "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "pdfPages": [
+        106,
+        116
+      ],
+      "locator": "第106頁1990-01-20實際投票，五位鄉鎮長；第116頁1992-03-28實際投票，許永鎮與許金象兩人參選"
+    },
+    "tenures": {
+      "url": "https://jincheng.kinmen.gov.tw/cp.aspx?n=C2339A8CEBE6FB41",
+      "locator": "第五屆徐文理1991-11-29病故，陳世基代理；許永鎮1992-04-08宣誓就職"
+    },
+    "olderIndicators": {
+      "url": "https://ws.kinmen.gov.tw/Download.ashx?n=56S%2B5pyD5oyH5qiZLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTAwMTAvMzI3NjgwL%2Bekvuacg%2BaMh%2BaomS5wZGY%3D",
+      "sha256": "ab7d4b7786396b506329486dcc590dd509d5bdb701becebb89d7509cf769aa94",
+      "pdfPages": [
+        103,
+        104
+      ],
+      "printedPages": [
+        102,
+        103
+      ],
+      "table": "34"
+    }
+  },
+  "regular": {
+    "date": "1990-01-20",
+    "nature": "regular",
+    "county": "金門縣",
+    "term": 5,
+    "office": "township",
+    "countyProfile": {
+      "registeredVoters": 23944,
+      "ballotsCast": 20753,
+      "validVotes": null,
+      "invalidVotes": null,
+      "turnoutPrintedPct": 86.67,
+      "candidateCount": 9,
+      "candidatesMale": 9,
+      "source": "admin"
+    },
+    "winnerSource": "winners",
+    "winners": [
+      {
+        "district": "金城鎮",
+        "name": "徐文理",
+        "votes": 6306,
+        "gender": "男",
+        "elected": true,
+        "partyMembershipPrinted": "中國國民黨",
+        "partyRecommendation": null,
+        "ballotNumber": null,
+        "incumbent": null
+      },
+      {
+        "district": "金寧鄉",
+        "name": "許加發",
+        "votes": 3266,
+        "gender": "男",
+        "elected": true,
+        "partyMembershipPrinted": "中國國民黨",
+        "partyRecommendation": null,
+        "ballotNumber": null,
+        "incumbent": null
+      },
+      {
+        "district": "金湖鎮",
+        "name": "陳永財",
+        "votes": 2909,
+        "gender": "男",
+        "elected": true,
+        "partyMembershipPrinted": "中國國民黨",
+        "partyRecommendation": null,
+        "ballotNumber": null,
+        "incumbent": null
+      },
+      {
+        "district": "金沙鎮",
+        "name": "陳佳結",
+        "votes": 2240,
+        "gender": "男",
+        "elected": true,
+        "partyMembershipPrinted": "中國國民黨",
+        "partyRecommendation": null,
+        "ballotNumber": null,
+        "incumbent": null
+      },
+      {
+        "district": "烈嶼鄉",
+        "name": "林媽端",
+        "votes": 1246,
+        "gender": "男",
+        "elected": true,
+        "partyMembershipPrinted": "中國國民黨",
+        "partyRecommendation": null,
+        "ballotNumber": null,
+        "incumbent": null
+      }
+    ],
+    "winnerCountScope": {
+      "recordedDirectElectionWinners": 5,
+      "referenceAggregateWinnerCount": 6,
+      "referenceAggregateWinnerRatePct": 66.67,
+      "adjudication": "按县志大事记的实际投票五人和县志分区票数行交付。楊瑞大系另记任职人员；第106页另载1990-04-10县府核派续任，故不将其当选或缺票。旧表六人和66.67%保留为口径冲突；不确定旧统计为何多一人。"
+    },
+    "notElectedEntry": {
+      "district": "烏坵鄉",
+      "name": "楊瑞大",
+      "votes": null,
+      "participation": "appointed-continuation",
+      "source": "chronicle"
+    }
+  },
+  "byElection": {
+    "id": "by:township:1992-03-28:金门县:金城鎮",
+    "date": "1992-03-28",
+    "nature": "by-election",
+    "office": "township",
+    "term": 5,
+    "county": "金門縣",
+    "district": "金城鎮",
+    "seats": 1,
+    "rosterCompleteAccordingToGazette": true,
+    "rosterSource": "chronicle",
+    "expectedCandidates": 2,
+    "swornDate": "1992-04-08",
+    "previousHolder": "徐文理",
+    "deathDate": "1991-11-29",
+    "actingHolder": "陳世基",
+    "candidates": [
+      {
+        "name": "許永鎮",
+        "gender": "男",
+        "votes": 3281,
+        "elected": true,
+        "ballotNumber": null,
+        "partyRecommendation": null,
+        "partyMembershipPrinted": "中國國民黨",
+        "incumbent": false,
+        "fieldSources": {
+          "votes": "winners",
+          "gender": "winners",
+          "elected": "chronicle",
+          "incumbent": "tenures"
+        }
+      },
+      {
+        "name": "許金象",
+        "gender": "男",
+        "votes": null,
+        "elected": false,
+        "ballotNumber": null,
+        "partyRecommendation": null,
+        "incumbent": false,
+        "fieldSources": {
+          "gender": "winners PDF pp63–64, 1994 row",
+          "elected": "chronicle",
+          "incumbent": "tenures"
+        }
+      }
+    ],
+    "registeredVoters": null,
+    "ballotsCast": null,
+    "validVotes": null,
+    "invalidVotes": null
+  },
+  "limitations": [
+    "表内黨籍不等於正式推薦政黨。",
+    "1990县级有效／无效票及另外4名候选人的得票、号次仍缺。五名当选者之和不是有效票。",
+    "1992補選只新增許永鎮確數、兩人名單及當選標記等，未取得許金象票數或選舉統計。",
+    "1994同源四项及既有名单不重复交付。"
+  ]
+}
