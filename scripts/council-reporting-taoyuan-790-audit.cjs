@@ -67,5 +67,6 @@ function auditPrior(read,s,main){
  for(const x of roster){A.equal([...totals.values()].reduce((n,t)=>n+t.votes[x.candidacy_id],0),x.votes);checks++;}
  return {checks,issues:[],groups:c.rows,archiveOnly:c.archive,unallocatedToLegalVillages:c.unresolved.reduce((n,z)=>n+z[1],0)};
 }
-function audit(read,s,main){const b=require('./council-reporting-taoyuan-bade-47-exact.cjs').check(read,s,main),old=require('./council-reporting-tainan-taoyuan-828-830-direct-audit.cjs').auditDirect(read,b.base,main,auditPrior);return b.checks?{...old,checks:old.checks+b.checks,badeExtensionGroups:47,formalGroups:484,currentArchiveOnlyGroups:45}:old;}
+function auditBade(read,s,main){const b=require('./council-reporting-taoyuan-bade-47-exact.cjs').check(read,s,main),old=require('./council-reporting-tainan-taoyuan-828-830-direct-audit.cjs').auditDirect(read,b.base,main,auditPrior);return b.checks?{...old,checks:old.checks+b.checks,badeExtensionGroups:47,formalGroups:484,currentArchiveOnlyGroups:45}:old;}
+function audit(read,s,main){const b=require('./council-reporting-taoyuan-pingzhen-43-exact.cjs').check(read,s,main),old=auditBade(read,b.base,main);return b.checks?{...old,checks:old.checks+b.checks,pingzhenExtensionGroups:43,formalGroups:527,currentArchiveOnlyGroups:2}:old;}
 module.exports={audit,oldFile,dataFile};

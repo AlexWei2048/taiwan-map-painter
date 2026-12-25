@@ -1,0 +1,318 @@
+{
+  "cases": [
+    {
+      "disposition": "same_station_same_values_previous_research_alias_non_increment",
+      "importCandidate": false,
+      "legalMappingVerified": false,
+      "original": {
+        "originalLabels": [
+          "下楫村、",
+          "溪下村"
+        ],
+        "rows": [
+          400,
+          401
+        ],
+        "station": "0349",
+        "statistics": {
+          "ballots_cast": 1,
+          "invalid_votes": 0,
+          "registered_voters": 7,
+          "valid_votes": 1
+        },
+        "votes": {
+          "1": 1
+        }
+      },
+      "priorPartialUnit": {
+        "candidateVotes": {
+          "council:10010:07:001": 1
+        },
+        "contestId": "council:10010:07",
+        "countyCode": "10010",
+        "coverage": "reviewed_original_unit",
+        "electionDate": "2026-11-28",
+        "electorate": "mountain",
+        "flags": [],
+        "office": "council",
+        "stationNumbers": [
+          "0349"
+        ],
+        "statistics": {
+          "ballots_cast": 1,
+          "invalid_votes": 0,
+          "registered_voters": 7,
+          "valid_votes": 1
+        },
+        "taiwanvotesSameLabelComparison": "same_unit_value_agrees",
+        "town": "東石鄉",
+        "townCecId": "090",
+        "unit": "combined_villages",
+        "villageMembers": [
+          {
+            "referenceMapId": "10010090010",
+            "village": "下揖村",
+            "villageCecId": "010"
+          },
+          {
+            "referenceMapId": "10010090012",
+            "village": "溪下村",
+            "villageCecId": "012"
+          }
+        ]
+      },
+      "rollup": {
+        "arithmeticOnly": {
+          "ballots_cast": 1,
+          "invalid_votes": 0,
+          "registered_voters": 7,
+          "valid_votes": 1
+        },
+        "evidenceFile": "final-counties.ndjson",
+        "evidenceLine": 1,
+        "source": "mountain-10010.csv",
+        "sourceRows": [
+          167
+        ],
+        "stations": [
+          {
+            "originalLabels": [
+              "下揖村"
+            ],
+            "rows": [
+              397
+            ],
+            "station": "0346",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 0,
+              "valid_votes": 0
+            },
+            "votes": {
+              "1": 0
+            }
+          },
+          {
+            "originalLabels": [
+              "下楫村、",
+              "溪下村"
+            ],
+            "rows": [
+              400,
+              401
+            ],
+            "station": "0349",
+            "statistics": {
+              "ballots_cast": 1,
+              "invalid_votes": 0,
+              "registered_voters": 7,
+              "valid_votes": 1
+            },
+            "votes": {
+              "1": 1
+            }
+          }
+        ]
+      },
+      "town": "東石鄉"
+    },
+    {
+      "disposition": "same_station_same_values_previous_research_alias_non_increment",
+      "importCandidate": false,
+      "legalMappingVerified": false,
+      "original": {
+        "originalLabels": [
+          "後寮村、",
+          "豐稠村"
+        ],
+        "rows": [
+          56,
+          57
+        ],
+        "station": "0045",
+        "statistics": {
+          "ballots_cast": 0,
+          "invalid_votes": 0,
+          "registered_voters": 2,
+          "valid_votes": 0
+        },
+        "votes": {
+          "1": 0
+        }
+      },
+      "priorPartialUnit": {
+        "candidateVotes": {
+          "council:10010:07:001": 0
+        },
+        "contestId": "council:10010:07",
+        "countyCode": "10010",
+        "coverage": "reviewed_original_unit",
+        "electionDate": "2026-11-28",
+        "electorate": "mountain",
+        "flags": [],
+        "office": "council",
+        "stationNumbers": [
+          "0045"
+        ],
+        "statistics": {
+          "ballots_cast": 0,
+          "invalid_votes": 0,
+          "registered_voters": 2,
+          "valid_votes": 0
+        },
+        "taiwanvotesSameLabelComparison": "same_unit_value_agrees",
+        "town": "鹿草鄉",
+        "townCecId": "110",
+        "unit": "combined_villages",
+        "villageMembers": [
+          {
+            "referenceMapId": "10010110001",
+            "village": "後寮村",
+            "villageCecId": "001"
+          },
+          {
+            "referenceMapId": "10010110005",
+            "village": "豊稠村",
+            "villageCecId": "005"
+          }
+        ]
+      },
+      "town": "鹿草鄉"
+    },
+    {
+      "disposition": "wider_vote_rollup_matches_but_no_import",
+      "importCandidate": false,
+      "legalMappingVerified": false,
+      "original": {
+        "originalLabels": [
+          "復金村、",
+          "緞繻村"
+        ],
+        "rows": [
+          569,
+          570
+        ],
+        "station": "0495",
+        "statistics": {
+          "ballots_cast": 1,
+          "invalid_votes": 0,
+          "registered_voters": 3,
+          "valid_votes": 1
+        },
+        "votes": {
+          "1": 1
+        }
+      },
+      "priorTaiwanVotes": {
+        "candidateVotes": {
+          "council:10010:07:001": 2
+        },
+        "csvLine": 261,
+        "originalScopeLabel": "復金村、緞繻村",
+        "scopeMembersRaw": [
+          "復金村",
+          "緞繻村"
+        ],
+        "status": "source_transcription_only_no_precinct_or_statistics_assignment",
+        "town": "竹崎鄉"
+      },
+      "rollup": {
+        "arithmeticOnly": {
+          "ballots_cast": 2,
+          "invalid_votes": 0,
+          "registered_voters": 5,
+          "valid_votes": 2
+        },
+        "evidenceFile": "additional-counties.ndjson",
+        "evidenceLine": 11,
+        "source": "mountain-10010.csv",
+        "sourceRows": [
+          261
+        ],
+        "stations": [
+          {
+            "originalLabels": [
+              "復金村"
+            ],
+            "rows": [
+              568
+            ],
+            "station": "0494",
+            "statistics": {
+              "ballots_cast": 1,
+              "invalid_votes": 0,
+              "registered_voters": 2,
+              "valid_votes": 1
+            },
+            "votes": {
+              "1": 1
+            }
+          },
+          {
+            "originalLabels": [
+              "復金村、",
+              "緞繻村"
+            ],
+            "rows": [
+              569,
+              570
+            ],
+            "station": "0495",
+            "statistics": {
+              "ballots_cast": 1,
+              "invalid_votes": 0,
+              "registered_voters": 3,
+              "valid_votes": 1
+            },
+            "votes": {
+              "1": 1
+            }
+          },
+          {
+            "originalLabels": [
+              "緞繻村"
+            ],
+            "rows": [
+              571
+            ],
+            "station": "0496",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 0,
+              "valid_votes": 0
+            },
+            "votes": {
+              "1": 0
+            }
+          },
+          {
+            "originalLabels": [
+              "緞繻村"
+            ],
+            "rows": [
+              572
+            ],
+            "station": "0497",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 0,
+              "valid_votes": 0
+            },
+            "votes": {
+              "1": 0
+            }
+          }
+        ]
+      },
+      "town": "竹崎鄉"
+    }
+  ],
+  "existingCandidatesUnchanged": 148,
+  "newImportCandidates": 0,
+  "sheet": "第7選舉區",
+  "sourceWorkbookSha256": "525171f4c6636334051b5067abd8770bae77013e3e5e77b83a74dcb1dfdd7a8a",
+  "taskId": "village:2026-council-mountain:10010"
+}
