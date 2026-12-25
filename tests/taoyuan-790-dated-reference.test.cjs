@@ -3,7 +3,7 @@ const test=require('node:test'), A=require('node:assert/strict'),fs=require('nod
 const C=require('../history-village-core.js'),reg=require('../assets/village-geography.json');
 const read=f=>JSON.parse(fs.readFileSync(f));
 test('Only exact matched 2026 Taoyuan Indigenous single villages display dated reference geometry',()=>{
- for(const [ballot,units,shown] of [['plains',437,437],['mountain',379,378]]){
+ for(const [ballot,units,shown] of [['plains',484,484],['mountain',379,378]]){
   const s=read('assets/village-elections/2026-council-'+ballot+'/68000.json');
   A.equal(s.units.length,units);
   const g=C.shardGeometrySelection(reg,s);
@@ -18,3 +18,16 @@ test('Only exact matched 2026 Taoyuan Indigenous single villages display dated r
  }
 });
 
+
+test('Bade 47 exact source, zero stations, geometry and old 437 maps remain isolated',()=>{
+ const s=read('assets/village-elections/2026-council-plains/68000.json'),features=C.shardGeometrySelection(reg,s).files.flatMap(read),p=read('reports/research-handoffs/20261225-taoyuan-bade-plains-exact/proof.json'),m=C.shardReferenceMatches(s,features);
+ const old=s.units.filter(u=>u.sourceId!=='20261225-taoyuan-bade-plains-exact'),next=s.units.filter(u=>u.sourceId==='20261225-taoyuan-bade-plains-exact');
+ A.equal(old.length,437);A.equal(next.length,47);A.equal(m.size,484);
+ const base={...s,units:old};delete base.bade2026PlainsReference;const oldmap=C.shardReferenceMatches(base,features);
+ A.equal(oldmap.size,437);for(const [k,v] of oldmap)A.deepEqual(m.get(k),v);
+ for(const x of p.rows){A.equal(m.get(x.id).id,x.geometry.code);A.deepEqual(s.units.find(u=>u.id===x.id),x.row);}
+ for(const bad of [s=>s.units.find(u=>u.sourceId==='20261225-taoyuan-bade-plains-exact').votes[0][1]++,s=>s.bade2026PlainsReference.electionDayLegalBoundary=true,s=>s.bade2026PlainsReference.unitCodes[next[0].id]=['68000080024','大信里']]){
+  const t=structuredClone(s);bad(t);const a=C.shardReferenceMatches(t,features);A.equal(a.size,437);A.deepEqual([...a],[...oldmap]);
+ }
+ A.ok(!s.units.some(u=>u.townOfficial==='八德區'&&u.nameOfficial==='大信里'));
+});
