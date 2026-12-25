@@ -1,0 +1,2746 @@
+{
+  "schemaVersion": 1,
+  "scope": "2012两县五票种4独立村，共20个真实原票历史地图关联；复用2011原始零面积修复，非投票日法定界。",
+  "source2012MapPreflight": "reports/research-handoffs/20261222-2012-national/map-preflight.json",
+  "source2012MapPreflightBlob": "db17657be4226c9cef33206812a20f473c6c67b1",
+  "source2012GeometryProof": "reports/research-handoffs/20261222-2012-national/geometry-proof.json",
+  "source2012GeometryProofBlob": "1ca6061009eb46bf35158e733d64f0ac7dec4e88",
+  "geometryCounty": {
+    "10008": {
+      "old2012": {
+        "sourceSHA256": "2fc600636e7cf0dee7859b2634fce182328a413408d9471ef2cd1d81e9130d4f",
+        "renderSHA256": "fb885ca87264cc65ceb7869ed7fb80f616a35c2c409368bd97f4d9f9a2d6b673",
+        "rendered": 257,
+        "checkedBoundingBoxPairs": 958,
+        "materialOverlapPairs": [],
+        "precision8": 0,
+        "referenceDate": "2011-01",
+        "exactElectionDayBoundary": false,
+        "file": "assets/village-history/2011-01-01/10008-2012-reference.json"
+      },
+      "old2008": "assets/village-history/2011-01-01/10008-2008-reference.json",
+      "old2008Sha": "3a734b72d8f24e78720c71a22adabb8bc62ec0ccdaa7a2ed4f95500886a1b763",
+      "geometryProof": "reports/research-handoffs/20261225-nantou2008-shared-retrace/proof.json",
+      "sharedAsset": "assets/village-history/2011-01-01/10008-2008-shared-retrace-reference.json",
+      "sharedAssetSHA256": "39376bf8162d30512ae99947914db16c9b908603851657de51850f6495957f4a",
+      "old2012ShapeCount": 257,
+      "old2008ShapeCount": 257,
+      "identicalPathCount": 257,
+      "neighbors": [
+        {
+          "id": "10008120011",
+          "old2012Neighbors": [
+            "10008120001",
+            "10008120004",
+            "10008120007",
+            "10008120008",
+            "10008120009",
+            "10008120014"
+          ],
+          "old2008Neighbors": [
+            "10008120001",
+            "10008120004",
+            "10008120007",
+            "10008120008",
+            "10008120009",
+            "10008120014"
+          ],
+          "same2012Paths": true
+        },
+        {
+          "id": "10008120012",
+          "old2012Neighbors": [
+            "10008110015",
+            "10008120001",
+            "10008120002",
+            "10008120003",
+            "10008120004",
+            "10008120008",
+            "10008120009",
+            "10008120014"
+          ],
+          "old2008Neighbors": [
+            "10008110015",
+            "10008120001",
+            "10008120002",
+            "10008120003",
+            "10008120004",
+            "10008120008",
+            "10008120009",
+            "10008120014"
+          ],
+          "same2012Paths": true
+        }
+      ],
+      "sameRawSourceSHA256": true,
+      "exactElectionDayBoundary": false
+    },
+    "10015": {
+      "old2012": {
+        "sourceSHA256": "44b54f531b703a4b19596e65033c2eb997093ff18eaed26f0b0c1561be8feb53",
+        "renderSHA256": "bca03cf4e8b15fb9758939ab03ff5df66931fe910829f334165c38f29586e301",
+        "rendered": 169,
+        "checkedBoundingBoxPairs": 602,
+        "materialOverlapPairs": [],
+        "precision8": 0,
+        "referenceDate": "2011-01",
+        "exactElectionDayBoundary": false,
+        "file": "assets/village-history/2011-01-01/10015-2012-reference.json"
+      },
+      "old2008": "assets/village-history/2011-01-01/10015-2008-reference.json",
+      "old2008Sha": "787d853ebf73f9932b911751d2b67ecd0a7408213cb93e831c44bf625d1a48d5",
+      "geometryProof": "reports/research-handoffs/20261225-hualien2008-shared-retrace/proof.json",
+      "sharedAsset": "assets/village-history/2011-01-01/10015-2008-shared-retrace-reference.json",
+      "sharedAssetSHA256": "8c25e665e7c3f23fe09e8ea1bbec2f1337d2d931fd81910b918bc3a7380648b0",
+      "old2012ShapeCount": 169,
+      "old2008ShapeCount": 173,
+      "identicalPathCount": 169,
+      "neighbors": [
+        {
+          "id": "10015110002",
+          "old2012Neighbors": [
+            "10015040001",
+            "10015040002",
+            "10015040003",
+            "10015110001",
+            "10015110003",
+            "10015110004",
+            "10015110007",
+            "10015110008",
+            "10015110009"
+          ],
+          "old2008Neighbors": [
+            "10015040001",
+            "10015040002",
+            "10015040003",
+            "10015110001",
+            "10015110003",
+            "10015110004",
+            "10015110007",
+            "10015110008",
+            "10015110009"
+          ],
+          "same2012Paths": true
+        },
+        {
+          "id": "10015110005",
+          "old2012Neighbors": [
+            "10015050006",
+            "10015050007",
+            "10015050008",
+            "10015050009",
+            "10015060009",
+            "10015060010",
+            "10015060011",
+            "10015060013",
+            "10015110004",
+            "10015110006",
+            "10015110007",
+            "10015110008",
+            "10015120001"
+          ],
+          "old2008Neighbors": [
+            "10015050006",
+            "10015050007",
+            "10015050008",
+            "10015050009",
+            "10015060009",
+            "10015060010",
+            "10015060011",
+            "10015060013",
+            "10015110004",
+            "10015110006",
+            "10015110007",
+            "10015110008",
+            "10015120001"
+          ],
+          "same2012Paths": true
+        }
+      ],
+      "sameRawSourceSHA256": true,
+      "exactElectionDayBoundary": false
+    }
+  },
+  "cases": {
+    "president-regional-10008": {
+      "date": "2012-01-14",
+      "county": "南投县",
+      "countyCode": "10008",
+      "count": 264,
+      "oldSingles": 257,
+      "oldGeometryCount": 257,
+      "town": "信義鄉",
+      "version": "atlas-segis-201101-2012-national-corroborated",
+      "baseHash": "fb885ca87264cc65ceb7869ed7fb80f616a35c2c409368bd97f4d9f9a2d6b673",
+      "baseFile": "assets/village-history/2011-01-01/10008-2012-reference.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "06:006:00:013:0260",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "东埔村",
+            "nameOfficial": "東埔村",
+            "sourceCode": null,
+            "originalReportingCode": "0260",
+            "originalReportingKey": "06:006:00:013:0260",
+            "referenceReportingKey": "06:006:00:013:0260",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 910,
+              "ballots_cast": 591,
+              "valid_votes": 578,
+              "invalid_votes": 13
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                164
+              ],
+              [
+                "00:000:01:2",
+                399
+              ],
+              [
+                "00:000:01:3",
+                15
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120011"
+        },
+        {
+          "unit": {
+            "id": "06:006:00:013:0263",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "双龙村",
+            "nameOfficial": "雙龍村",
+            "sourceCode": null,
+            "originalReportingCode": "0263",
+            "originalReportingKey": "06:006:00:013:0263",
+            "referenceReportingKey": "06:006:00:013:0263",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 575,
+              "ballots_cast": 377,
+              "valid_votes": 374,
+              "invalid_votes": 3
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                56
+              ],
+              [
+                "00:000:01:2",
+                313
+              ],
+              [
+                "00:000:01:3",
+                5
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120012"
+        }
+      ],
+      "roster": [
+        {
+          "id": "06:006:00:013:0251",
+          "nameOfficial": "明德村",
+          "sourceReportingKey": "06:006:00:013:0251",
+          "geometry": "10008120004"
+        },
+        {
+          "id": "06:006:00:013:0252",
+          "nameOfficial": "愛國村",
+          "sourceReportingKey": "06:006:00:013:0252",
+          "geometry": "10008120005"
+        },
+        {
+          "id": "06:006:00:013:0253",
+          "nameOfficial": "自強村",
+          "sourceReportingKey": "06:006:00:013:0253",
+          "geometry": "10008120006"
+        },
+        {
+          "id": "06:006:00:013:0254",
+          "nameOfficial": "豐丘村",
+          "sourceReportingKey": "06:006:00:013:0254",
+          "geometry": "10008120014"
+        },
+        {
+          "id": "06:006:00:013:0255",
+          "nameOfficial": "新鄉村",
+          "sourceReportingKey": "06:006:00:013:0255",
+          "geometry": "10008120013"
+        },
+        {
+          "id": "06:006:00:013:0256",
+          "nameOfficial": "羅娜村",
+          "sourceReportingKey": "06:006:00:013:0256",
+          "geometry": "10008120007"
+        },
+        {
+          "id": "06:006:00:013:0257",
+          "nameOfficial": "望美村",
+          "sourceReportingKey": "06:006:00:013:0257",
+          "geometry": "10008120008"
+        },
+        {
+          "id": "06:006:00:013:0258",
+          "nameOfficial": "同富村",
+          "sourceReportingKey": "06:006:00:013:0258",
+          "geometry": "10008120009"
+        },
+        {
+          "id": "06:006:00:013:0259",
+          "nameOfficial": "神木村",
+          "sourceReportingKey": "06:006:00:013:0259",
+          "geometry": "10008120010"
+        },
+        {
+          "id": "06:006:00:013:0260",
+          "nameOfficial": "東埔村",
+          "sourceReportingKey": "06:006:00:013:0260",
+          "geometry": null
+        },
+        {
+          "id": "06:006:00:013:0261",
+          "nameOfficial": "人和村",
+          "sourceReportingKey": "06:006:00:013:0261",
+          "geometry": "10008120001"
+        },
+        {
+          "id": "06:006:00:013:0262",
+          "nameOfficial": "地利村",
+          "sourceReportingKey": "06:006:00:013:0262",
+          "geometry": "10008120002"
+        },
+        {
+          "id": "06:006:00:013:0263",
+          "nameOfficial": "雙龍村",
+          "sourceReportingKey": "06:006:00:013:0263",
+          "geometry": null
+        },
+        {
+          "id": "06:006:00:013:0264",
+          "nameOfficial": "潭南村",
+          "sourceReportingKey": "06:006:00:013:0264",
+          "geometry": "10008120003"
+        }
+      ],
+      "mappingPreflight": [
+        [
+          "06:006:00:013:0260",
+          [
+            "10008120011",
+            "南投縣",
+            "信義鄉",
+            "東埔村"
+          ]
+        ],
+        [
+          "06:006:00:013:0263",
+          [
+            "10008120012",
+            "南投縣",
+            "信義鄉",
+            "雙龍村"
+          ]
+        ]
+      ],
+      "geometryHeldProof": [
+        [
+          "06:006:00:013:0260",
+          [
+            "南投縣",
+            "信義鄉",
+            "東埔村",
+            "raw_geometry_invalid"
+          ]
+        ],
+        [
+          "06:006:00:013:0263",
+          [
+            "南投縣",
+            "信義鄉",
+            "雙龍村",
+            "raw_geometry_invalid"
+          ]
+        ]
+      ]
+    },
+    "legislative-regional-10008": {
+      "date": "2012-01-14",
+      "county": "南投县",
+      "countyCode": "10008",
+      "count": 264,
+      "oldSingles": 257,
+      "oldGeometryCount": 257,
+      "town": "信義鄉",
+      "version": "atlas-segis-201101-2012-national-corroborated",
+      "baseHash": "fb885ca87264cc65ceb7869ed7fb80f616a35c2c409368bd97f4d9f9a2d6b673",
+      "baseFile": "assets/village-history/2011-01-01/10008-2012-reference.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "06:006:02:013:0260",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "东埔村",
+            "nameOfficial": "東埔村",
+            "sourceCode": null,
+            "originalReportingCode": "0260",
+            "originalReportingKey": "06:006:02:013:0260",
+            "referenceReportingKey": "06:006:00:013:0260",
+            "districtCode": "02",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 308,
+              "ballots_cast": 195,
+              "valid_votes": 190,
+              "invalid_votes": 5
+            },
+            "votes": [
+              [
+                "legislative:2012:regional:南投县:南投县第02选区:1:赖燕雪",
+                114
+              ],
+              [
+                "legislative:2012:regional:南投县:南投县第02选区:2:林明溱",
+                76
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "contestId": "legislative:2012:regional:南投县:南投县第02选区"
+          },
+          "geoId": "10008120011"
+        },
+        {
+          "unit": {
+            "id": "06:006:02:013:0263",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "双龙村",
+            "nameOfficial": "雙龍村",
+            "sourceCode": null,
+            "originalReportingCode": "0263",
+            "originalReportingKey": "06:006:02:013:0263",
+            "referenceReportingKey": "06:006:00:013:0263",
+            "districtCode": "02",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 15,
+              "ballots_cast": 11,
+              "valid_votes": 9,
+              "invalid_votes": 2
+            },
+            "votes": [
+              [
+                "legislative:2012:regional:南投县:南投县第02选区:1:赖燕雪",
+                1
+              ],
+              [
+                "legislative:2012:regional:南投县:南投县第02选区:2:林明溱",
+                8
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "contestId": "legislative:2012:regional:南投县:南投县第02选区"
+          },
+          "geoId": "10008120012"
+        }
+      ],
+      "roster": [
+        {
+          "id": "06:006:02:013:0251",
+          "nameOfficial": "明德村",
+          "sourceReportingKey": "06:006:00:013:0251",
+          "geometry": "10008120004"
+        },
+        {
+          "id": "06:006:02:013:0252",
+          "nameOfficial": "愛國村",
+          "sourceReportingKey": "06:006:00:013:0252",
+          "geometry": "10008120005"
+        },
+        {
+          "id": "06:006:02:013:0253",
+          "nameOfficial": "自強村",
+          "sourceReportingKey": "06:006:00:013:0253",
+          "geometry": "10008120006"
+        },
+        {
+          "id": "06:006:02:013:0254",
+          "nameOfficial": "豐丘村",
+          "sourceReportingKey": "06:006:00:013:0254",
+          "geometry": "10008120014"
+        },
+        {
+          "id": "06:006:02:013:0255",
+          "nameOfficial": "新鄉村",
+          "sourceReportingKey": "06:006:00:013:0255",
+          "geometry": "10008120013"
+        },
+        {
+          "id": "06:006:02:013:0256",
+          "nameOfficial": "羅娜村",
+          "sourceReportingKey": "06:006:00:013:0256",
+          "geometry": "10008120007"
+        },
+        {
+          "id": "06:006:02:013:0257",
+          "nameOfficial": "望美村",
+          "sourceReportingKey": "06:006:00:013:0257",
+          "geometry": "10008120008"
+        },
+        {
+          "id": "06:006:02:013:0258",
+          "nameOfficial": "同富村",
+          "sourceReportingKey": "06:006:00:013:0258",
+          "geometry": "10008120009"
+        },
+        {
+          "id": "06:006:02:013:0259",
+          "nameOfficial": "神木村",
+          "sourceReportingKey": "06:006:00:013:0259",
+          "geometry": "10008120010"
+        },
+        {
+          "id": "06:006:02:013:0260",
+          "nameOfficial": "東埔村",
+          "sourceReportingKey": "06:006:00:013:0260",
+          "geometry": null
+        },
+        {
+          "id": "06:006:02:013:0261",
+          "nameOfficial": "人和村",
+          "sourceReportingKey": "06:006:00:013:0261",
+          "geometry": "10008120001"
+        },
+        {
+          "id": "06:006:02:013:0262",
+          "nameOfficial": "地利村",
+          "sourceReportingKey": "06:006:00:013:0262",
+          "geometry": "10008120002"
+        },
+        {
+          "id": "06:006:02:013:0263",
+          "nameOfficial": "雙龍村",
+          "sourceReportingKey": "06:006:00:013:0263",
+          "geometry": null
+        },
+        {
+          "id": "06:006:02:013:0264",
+          "nameOfficial": "潭南村",
+          "sourceReportingKey": "06:006:00:013:0264",
+          "geometry": "10008120003"
+        }
+      ],
+      "mappingPreflight": [
+        [
+          "06:006:00:013:0260",
+          [
+            "10008120011",
+            "南投縣",
+            "信義鄉",
+            "東埔村"
+          ]
+        ],
+        [
+          "06:006:00:013:0263",
+          [
+            "10008120012",
+            "南投縣",
+            "信義鄉",
+            "雙龍村"
+          ]
+        ]
+      ],
+      "geometryHeldProof": [
+        [
+          "06:006:00:013:0260",
+          [
+            "南投縣",
+            "信義鄉",
+            "東埔村",
+            "raw_geometry_invalid"
+          ]
+        ],
+        [
+          "06:006:00:013:0263",
+          [
+            "南投縣",
+            "信義鄉",
+            "雙龍村",
+            "raw_geometry_invalid"
+          ]
+        ]
+      ]
+    },
+    "legislative-party-10008": {
+      "date": "2012-01-14",
+      "county": "南投县",
+      "countyCode": "10008",
+      "count": 264,
+      "oldSingles": 257,
+      "oldGeometryCount": 257,
+      "town": "信義鄉",
+      "version": "atlas-segis-201101-2012-national-corroborated",
+      "baseHash": "fb885ca87264cc65ceb7869ed7fb80f616a35c2c409368bd97f4d9f9a2d6b673",
+      "baseFile": "assets/village-history/2011-01-01/10008-2012-reference.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "06:006:00:013:0260",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "东埔村",
+            "nameOfficial": "東埔村",
+            "sourceCode": null,
+            "originalReportingCode": "0260",
+            "originalReportingKey": "06:006:00:013:0260",
+            "referenceReportingKey": "06:006:00:013:0260",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 910,
+              "ballots_cast": 591,
+              "valid_votes": 547,
+              "invalid_votes": 44
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                11
+              ],
+              [
+                "00:000:01:2",
+                8
+              ],
+              [
+                "00:000:01:3",
+                125
+              ],
+              [
+                "00:000:01:4",
+                24
+              ],
+              [
+                "00:000:01:5",
+                333
+              ],
+              [
+                "00:000:01:6",
+                7
+              ],
+              [
+                "00:000:01:7",
+                15
+              ],
+              [
+                "00:000:01:8",
+                4
+              ],
+              [
+                "00:000:01:9",
+                16
+              ],
+              [
+                "00:000:01:10",
+                0
+              ],
+              [
+                "00:000:01:11",
+                4
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120011"
+        },
+        {
+          "unit": {
+            "id": "06:006:00:013:0263",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "双龙村",
+            "nameOfficial": "雙龍村",
+            "sourceCode": null,
+            "originalReportingCode": "0263",
+            "originalReportingKey": "06:006:00:013:0263",
+            "referenceReportingKey": "06:006:00:013:0263",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 575,
+              "ballots_cast": 377,
+              "valid_votes": 355,
+              "invalid_votes": 22
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                2
+              ],
+              [
+                "00:000:01:2",
+                3
+              ],
+              [
+                "00:000:01:3",
+                28
+              ],
+              [
+                "00:000:01:4",
+                5
+              ],
+              [
+                "00:000:01:5",
+                292
+              ],
+              [
+                "00:000:01:6",
+                1
+              ],
+              [
+                "00:000:01:7",
+                6
+              ],
+              [
+                "00:000:01:8",
+                5
+              ],
+              [
+                "00:000:01:9",
+                9
+              ],
+              [
+                "00:000:01:10",
+                0
+              ],
+              [
+                "00:000:01:11",
+                4
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120012"
+        }
+      ],
+      "roster": [
+        {
+          "id": "06:006:00:013:0251",
+          "nameOfficial": "明德村",
+          "sourceReportingKey": "06:006:00:013:0251",
+          "geometry": "10008120004"
+        },
+        {
+          "id": "06:006:00:013:0252",
+          "nameOfficial": "愛國村",
+          "sourceReportingKey": "06:006:00:013:0252",
+          "geometry": "10008120005"
+        },
+        {
+          "id": "06:006:00:013:0253",
+          "nameOfficial": "自強村",
+          "sourceReportingKey": "06:006:00:013:0253",
+          "geometry": "10008120006"
+        },
+        {
+          "id": "06:006:00:013:0254",
+          "nameOfficial": "豐丘村",
+          "sourceReportingKey": "06:006:00:013:0254",
+          "geometry": "10008120014"
+        },
+        {
+          "id": "06:006:00:013:0255",
+          "nameOfficial": "新鄉村",
+          "sourceReportingKey": "06:006:00:013:0255",
+          "geometry": "10008120013"
+        },
+        {
+          "id": "06:006:00:013:0256",
+          "nameOfficial": "羅娜村",
+          "sourceReportingKey": "06:006:00:013:0256",
+          "geometry": "10008120007"
+        },
+        {
+          "id": "06:006:00:013:0257",
+          "nameOfficial": "望美村",
+          "sourceReportingKey": "06:006:00:013:0257",
+          "geometry": "10008120008"
+        },
+        {
+          "id": "06:006:00:013:0258",
+          "nameOfficial": "同富村",
+          "sourceReportingKey": "06:006:00:013:0258",
+          "geometry": "10008120009"
+        },
+        {
+          "id": "06:006:00:013:0259",
+          "nameOfficial": "神木村",
+          "sourceReportingKey": "06:006:00:013:0259",
+          "geometry": "10008120010"
+        },
+        {
+          "id": "06:006:00:013:0260",
+          "nameOfficial": "東埔村",
+          "sourceReportingKey": "06:006:00:013:0260",
+          "geometry": null
+        },
+        {
+          "id": "06:006:00:013:0261",
+          "nameOfficial": "人和村",
+          "sourceReportingKey": "06:006:00:013:0261",
+          "geometry": "10008120001"
+        },
+        {
+          "id": "06:006:00:013:0262",
+          "nameOfficial": "地利村",
+          "sourceReportingKey": "06:006:00:013:0262",
+          "geometry": "10008120002"
+        },
+        {
+          "id": "06:006:00:013:0263",
+          "nameOfficial": "雙龍村",
+          "sourceReportingKey": "06:006:00:013:0263",
+          "geometry": null
+        },
+        {
+          "id": "06:006:00:013:0264",
+          "nameOfficial": "潭南村",
+          "sourceReportingKey": "06:006:00:013:0264",
+          "geometry": "10008120003"
+        }
+      ],
+      "mappingPreflight": [
+        [
+          "06:006:00:013:0260",
+          [
+            "10008120011",
+            "南投縣",
+            "信義鄉",
+            "東埔村"
+          ]
+        ],
+        [
+          "06:006:00:013:0263",
+          [
+            "10008120012",
+            "南投縣",
+            "信義鄉",
+            "雙龍村"
+          ]
+        ]
+      ],
+      "geometryHeldProof": [
+        [
+          "06:006:00:013:0260",
+          [
+            "南投縣",
+            "信義鄉",
+            "東埔村",
+            "raw_geometry_invalid"
+          ]
+        ],
+        [
+          "06:006:00:013:0263",
+          [
+            "南投縣",
+            "信義鄉",
+            "雙龍村",
+            "raw_geometry_invalid"
+          ]
+        ]
+      ]
+    },
+    "legislative-plains-10008": {
+      "date": "2012-01-14",
+      "county": "南投县",
+      "countyCode": "10008",
+      "count": 264,
+      "oldSingles": 257,
+      "oldGeometryCount": 257,
+      "town": "信義鄉",
+      "version": "atlas-segis-201101-2012-national-corroborated",
+      "baseHash": "fb885ca87264cc65ceb7869ed7fb80f616a35c2c409368bd97f4d9f9a2d6b673",
+      "baseFile": "assets/village-history/2011-01-01/10008-2012-reference.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "06:006:00:013:0260",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "东埔村",
+            "nameOfficial": "東埔村",
+            "sourceCode": null,
+            "originalReportingCode": "0260",
+            "originalReportingKey": "06:006:00:013:0260",
+            "referenceReportingKey": "06:006:00:013:0260",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 5,
+              "ballots_cast": 5,
+              "valid_votes": 5,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+                2
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+                1
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+                2
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120011"
+        },
+        {
+          "unit": {
+            "id": "06:006:00:013:0263",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "双龙村",
+            "nameOfficial": "雙龍村",
+            "sourceCode": null,
+            "originalReportingCode": "0263",
+            "originalReportingKey": "06:006:00:013:0263",
+            "referenceReportingKey": "06:006:00:013:0263",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 0,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120012"
+        }
+      ],
+      "roster": [
+        {
+          "id": "06:006:00:013:0251",
+          "nameOfficial": "明德村",
+          "sourceReportingKey": "06:006:00:013:0251",
+          "geometry": "10008120004"
+        },
+        {
+          "id": "06:006:00:013:0252",
+          "nameOfficial": "愛國村",
+          "sourceReportingKey": "06:006:00:013:0252",
+          "geometry": "10008120005"
+        },
+        {
+          "id": "06:006:00:013:0253",
+          "nameOfficial": "自強村",
+          "sourceReportingKey": "06:006:00:013:0253",
+          "geometry": "10008120006"
+        },
+        {
+          "id": "06:006:00:013:0254",
+          "nameOfficial": "豐丘村",
+          "sourceReportingKey": "06:006:00:013:0254",
+          "geometry": "10008120014"
+        },
+        {
+          "id": "06:006:00:013:0255",
+          "nameOfficial": "新鄉村",
+          "sourceReportingKey": "06:006:00:013:0255",
+          "geometry": "10008120013"
+        },
+        {
+          "id": "06:006:00:013:0256",
+          "nameOfficial": "羅娜村",
+          "sourceReportingKey": "06:006:00:013:0256",
+          "geometry": "10008120007"
+        },
+        {
+          "id": "06:006:00:013:0257",
+          "nameOfficial": "望美村",
+          "sourceReportingKey": "06:006:00:013:0257",
+          "geometry": "10008120008"
+        },
+        {
+          "id": "06:006:00:013:0258",
+          "nameOfficial": "同富村",
+          "sourceReportingKey": "06:006:00:013:0258",
+          "geometry": "10008120009"
+        },
+        {
+          "id": "06:006:00:013:0259",
+          "nameOfficial": "神木村",
+          "sourceReportingKey": "06:006:00:013:0259",
+          "geometry": "10008120010"
+        },
+        {
+          "id": "06:006:00:013:0260",
+          "nameOfficial": "東埔村",
+          "sourceReportingKey": "06:006:00:013:0260",
+          "geometry": null
+        },
+        {
+          "id": "06:006:00:013:0261",
+          "nameOfficial": "人和村",
+          "sourceReportingKey": "06:006:00:013:0261",
+          "geometry": "10008120001"
+        },
+        {
+          "id": "06:006:00:013:0262",
+          "nameOfficial": "地利村",
+          "sourceReportingKey": "06:006:00:013:0262",
+          "geometry": "10008120002"
+        },
+        {
+          "id": "06:006:00:013:0263",
+          "nameOfficial": "雙龍村",
+          "sourceReportingKey": "06:006:00:013:0263",
+          "geometry": null
+        },
+        {
+          "id": "06:006:00:013:0264",
+          "nameOfficial": "潭南村",
+          "sourceReportingKey": "06:006:00:013:0264",
+          "geometry": "10008120003"
+        }
+      ],
+      "mappingPreflight": [
+        [
+          "06:006:00:013:0260",
+          [
+            "10008120011",
+            "南投縣",
+            "信義鄉",
+            "東埔村"
+          ]
+        ],
+        [
+          "06:006:00:013:0263",
+          [
+            "10008120012",
+            "南投縣",
+            "信義鄉",
+            "雙龍村"
+          ]
+        ]
+      ],
+      "geometryHeldProof": [
+        [
+          "06:006:00:013:0260",
+          [
+            "南投縣",
+            "信義鄉",
+            "東埔村",
+            "raw_geometry_invalid"
+          ]
+        ],
+        [
+          "06:006:00:013:0263",
+          [
+            "南投縣",
+            "信義鄉",
+            "雙龍村",
+            "raw_geometry_invalid"
+          ]
+        ]
+      ]
+    },
+    "legislative-mountain-10008": {
+      "date": "2012-01-14",
+      "county": "南投县",
+      "countyCode": "10008",
+      "count": 264,
+      "oldSingles": 257,
+      "oldGeometryCount": 257,
+      "town": "信義鄉",
+      "version": "atlas-segis-201101-2012-national-corroborated",
+      "baseHash": "fb885ca87264cc65ceb7869ed7fb80f616a35c2c409368bd97f4d9f9a2d6b673",
+      "baseFile": "assets/village-history/2011-01-01/10008-2012-reference.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "06:006:00:013:0260",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "东埔村",
+            "nameOfficial": "東埔村",
+            "sourceCode": null,
+            "originalReportingCode": "0260",
+            "originalReportingKey": "06:006:00:013:0260",
+            "referenceReportingKey": "06:006:00:013:0260",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 597,
+              "ballots_cast": 391,
+              "valid_votes": 384,
+              "invalid_votes": 7
+            },
+            "votes": [
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+                10
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+                99
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+                3
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+                145
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+                80
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+                47
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120011"
+        },
+        {
+          "unit": {
+            "id": "06:006:00:013:0263",
+            "county": "南投县",
+            "countyOfficial": "南投縣",
+            "countyCode": "10008",
+            "town": "信义乡",
+            "townOfficial": "信義鄉",
+            "townCode": "10008120",
+            "name": "双龙村",
+            "nameOfficial": "雙龍村",
+            "sourceCode": null,
+            "originalReportingCode": "0263",
+            "originalReportingKey": "06:006:00:013:0263",
+            "referenceReportingKey": "06:006:00:013:0263",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 560,
+              "ballots_cast": 366,
+              "valid_votes": 358,
+              "invalid_votes": 8
+            },
+            "votes": [
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+                17
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+                43
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+                3
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+                184
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+                87
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+                24
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10008120012"
+        }
+      ],
+      "roster": [
+        {
+          "id": "06:006:00:013:0251",
+          "nameOfficial": "明德村",
+          "sourceReportingKey": "06:006:00:013:0251",
+          "geometry": "10008120004"
+        },
+        {
+          "id": "06:006:00:013:0252",
+          "nameOfficial": "愛國村",
+          "sourceReportingKey": "06:006:00:013:0252",
+          "geometry": "10008120005"
+        },
+        {
+          "id": "06:006:00:013:0253",
+          "nameOfficial": "自強村",
+          "sourceReportingKey": "06:006:00:013:0253",
+          "geometry": "10008120006"
+        },
+        {
+          "id": "06:006:00:013:0254",
+          "nameOfficial": "豐丘村",
+          "sourceReportingKey": "06:006:00:013:0254",
+          "geometry": "10008120014"
+        },
+        {
+          "id": "06:006:00:013:0255",
+          "nameOfficial": "新鄉村",
+          "sourceReportingKey": "06:006:00:013:0255",
+          "geometry": "10008120013"
+        },
+        {
+          "id": "06:006:00:013:0256",
+          "nameOfficial": "羅娜村",
+          "sourceReportingKey": "06:006:00:013:0256",
+          "geometry": "10008120007"
+        },
+        {
+          "id": "06:006:00:013:0257",
+          "nameOfficial": "望美村",
+          "sourceReportingKey": "06:006:00:013:0257",
+          "geometry": "10008120008"
+        },
+        {
+          "id": "06:006:00:013:0258",
+          "nameOfficial": "同富村",
+          "sourceReportingKey": "06:006:00:013:0258",
+          "geometry": "10008120009"
+        },
+        {
+          "id": "06:006:00:013:0259",
+          "nameOfficial": "神木村",
+          "sourceReportingKey": "06:006:00:013:0259",
+          "geometry": "10008120010"
+        },
+        {
+          "id": "06:006:00:013:0260",
+          "nameOfficial": "東埔村",
+          "sourceReportingKey": "06:006:00:013:0260",
+          "geometry": null
+        },
+        {
+          "id": "06:006:00:013:0261",
+          "nameOfficial": "人和村",
+          "sourceReportingKey": "06:006:00:013:0261",
+          "geometry": "10008120001"
+        },
+        {
+          "id": "06:006:00:013:0262",
+          "nameOfficial": "地利村",
+          "sourceReportingKey": "06:006:00:013:0262",
+          "geometry": "10008120002"
+        },
+        {
+          "id": "06:006:00:013:0263",
+          "nameOfficial": "雙龍村",
+          "sourceReportingKey": "06:006:00:013:0263",
+          "geometry": null
+        },
+        {
+          "id": "06:006:00:013:0264",
+          "nameOfficial": "潭南村",
+          "sourceReportingKey": "06:006:00:013:0264",
+          "geometry": "10008120003"
+        }
+      ],
+      "mappingPreflight": [
+        [
+          "06:006:00:013:0260",
+          [
+            "10008120011",
+            "南投縣",
+            "信義鄉",
+            "東埔村"
+          ]
+        ],
+        [
+          "06:006:00:013:0263",
+          [
+            "10008120012",
+            "南投縣",
+            "信義鄉",
+            "雙龍村"
+          ]
+        ]
+      ],
+      "geometryHeldProof": [
+        [
+          "06:006:00:013:0260",
+          [
+            "南投縣",
+            "信義鄉",
+            "東埔村",
+            "raw_geometry_invalid"
+          ]
+        ],
+        [
+          "06:006:00:013:0263",
+          [
+            "南投縣",
+            "信義鄉",
+            "雙龍村",
+            "raw_geometry_invalid"
+          ]
+        ]
+      ]
+    },
+    "president-regional-10015": {
+      "date": "2012-01-14",
+      "county": "花莲县",
+      "countyCode": "10015",
+      "count": 175,
+      "oldSingles": 169,
+      "oldGeometryCount": 169,
+      "town": "秀林鄉",
+      "version": "atlas-segis-201101-2012-national-corroborated",
+      "baseHash": "bca03cf4e8b15fb9758939ab03ff5df66931fe910829f334165c38f29586e301",
+      "baseFile": "assets/village-history/2011-01-01/10015-2012-reference.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "06:011:00:003:0053",
+            "county": "花莲县",
+            "countyOfficial": "花蓮縣",
+            "countyCode": "10015",
+            "town": "秀林乡",
+            "townOfficial": "秀林鄉",
+            "townCode": "10015110",
+            "name": "富世村",
+            "nameOfficial": "富世村",
+            "sourceCode": null,
+            "originalReportingCode": "0053",
+            "originalReportingKey": "06:011:00:003:0053",
+            "referenceReportingKey": "06:011:00:003:0053",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1494,
+              "ballots_cast": 935,
+              "valid_votes": 918,
+              "invalid_votes": 17
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                188
+              ],
+              [
+                "00:000:01:2",
+                686
+              ],
+              [
+                "00:000:01:3",
+                44
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10015110002"
+        },
+        {
+          "unit": {
+            "id": "06:011:00:003:0058",
+            "county": "花莲县",
+            "countyOfficial": "花蓮縣",
+            "countyCode": "10015",
+            "town": "秀林乡",
+            "townOfficial": "秀林鄉",
+            "townCode": "10015110",
+            "name": "铜门村",
+            "nameOfficial": "銅門村",
+            "sourceCode": null,
+            "originalReportingCode": "0058",
+            "originalReportingKey": "06:011:00:003:0058",
+            "referenceReportingKey": "06:011:00:003:0058",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1035,
+              "ballots_cast": 668,
+              "valid_votes": 664,
+              "invalid_votes": 4
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                61
+              ],
+              [
+                "00:000:01:2",
+                563
+              ],
+              [
+                "00:000:01:3",
+                40
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10015110005"
+        }
+      ],
+      "roster": [
+        {
+          "id": "06:011:00:003:0051",
+          "nameOfficial": "和平村",
+          "sourceReportingKey": "06:011:00:003:0051",
+          "geometry": "10015110009"
+        },
+        {
+          "id": "06:011:00:003:0052",
+          "nameOfficial": "崇德村",
+          "sourceReportingKey": "06:011:00:003:0052",
+          "geometry": "10015110001"
+        },
+        {
+          "id": "06:011:00:003:0053",
+          "nameOfficial": "富世村",
+          "sourceReportingKey": "06:011:00:003:0053",
+          "geometry": null
+        },
+        {
+          "id": "06:011:00:003:0054",
+          "nameOfficial": "秀林村",
+          "sourceReportingKey": "06:011:00:003:0054",
+          "geometry": "10015110003"
+        },
+        {
+          "id": "06:011:00:003:0055",
+          "nameOfficial": "景美村",
+          "sourceReportingKey": "06:011:00:003:0055",
+          "geometry": "10015110007"
+        },
+        {
+          "id": "06:011:00:003:0056",
+          "nameOfficial": "佳民村",
+          "sourceReportingKey": "06:011:00:003:0056",
+          "geometry": "10015110008"
+        },
+        {
+          "id": "06:011:00:003:0057",
+          "nameOfficial": "水源村",
+          "sourceReportingKey": "06:011:00:003:0057",
+          "geometry": "10015110004"
+        },
+        {
+          "id": "06:011:00:003:0058",
+          "nameOfficial": "銅門村",
+          "sourceReportingKey": "06:011:00:003:0058",
+          "geometry": null
+        },
+        {
+          "id": "06:011:00:003:0059",
+          "nameOfficial": "文蘭村",
+          "sourceReportingKey": "06:011:00:003:0059",
+          "geometry": "10015110006"
+        }
+      ],
+      "mappingPreflight": [
+        [
+          "06:011:00:003:0053",
+          [
+            "10015110002",
+            "花蓮縣",
+            "秀林鄉",
+            "富世村"
+          ]
+        ],
+        [
+          "06:011:00:003:0058",
+          [
+            "10015110005",
+            "花蓮縣",
+            "秀林鄉",
+            "銅門村"
+          ]
+        ]
+      ],
+      "geometryHeldProof": [
+        [
+          "06:011:00:003:0053",
+          [
+            "花蓮縣",
+            "秀林鄉",
+            "富世村",
+            "raw_geometry_invalid"
+          ]
+        ],
+        [
+          "06:011:00:003:0058",
+          [
+            "花蓮縣",
+            "秀林鄉",
+            "銅門村",
+            "raw_geometry_invalid"
+          ]
+        ]
+      ]
+    },
+    "legislative-regional-10015": {
+      "date": "2012-01-14",
+      "county": "花莲县",
+      "countyCode": "10015",
+      "count": 175,
+      "oldSingles": 169,
+      "oldGeometryCount": 169,
+      "town": "秀林鄉",
+      "version": "atlas-segis-201101-2012-national-corroborated",
+      "baseHash": "bca03cf4e8b15fb9758939ab03ff5df66931fe910829f334165c38f29586e301",
+      "baseFile": "assets/village-history/2011-01-01/10015-2012-reference.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "06:011:01:003:0053",
+            "county": "花莲县",
+            "countyOfficial": "花蓮縣",
+            "countyCode": "10015",
+            "town": "秀林乡",
+            "townOfficial": "秀林鄉",
+            "townCode": "10015110",
+            "name": "富世村",
+            "nameOfficial": "富世村",
+            "sourceCode": null,
+            "originalReportingCode": "0053",
+            "originalReportingKey": "06:011:01:003:0053",
+            "referenceReportingKey": "06:011:00:003:0053",
+            "districtCode": "01",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 286,
+              "ballots_cast": 158,
+              "valid_votes": 155,
+              "invalid_votes": 3
+            },
+            "votes": [
+              [
+                "legislative:2012:regional:花莲县:花莲县第01选区:1:王廷升",
+                91
+              ],
+              [
+                "legislative:2012:regional:花莲县:花莲县第01选区:2:释杨悟空",
+                3
+              ],
+              [
+                "legislative:2012:regional:花莲县:花莲县第01选区:3:赖坤成",
+                29
+              ],
+              [
+                "legislative:2012:regional:花莲县:花莲县第01选区:4:张智超",
+                32
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "contestId": "legislative:2012:regional:花莲县:花莲县第01选区"
+          },
+          "geoId": "10015110002"
+        },
+        {
+          "unit": {
+            "id": "06:011:01:003:0058",
+            "county": "花莲县",
+            "countyOfficial": "花蓮縣",
+            "countyCode": "10015",
+            "town": "秀林乡",
+            "townOfficial": "秀林鄉",
+            "townCode": "10015110",
+            "name": "铜门村",
+            "nameOfficial": "銅門村",
+            "sourceCode": null,
+            "originalReportingCode": "0058",
+            "originalReportingKey": "06:011:01:003:0058",
+            "referenceReportingKey": "06:011:00:003:0058",
+            "districtCode": "01",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 68,
+              "ballots_cast": 36,
+              "valid_votes": 34,
+              "invalid_votes": 2
+            },
+            "votes": [
+              [
+                "legislative:2012:regional:花莲县:花莲县第01选区:1:王廷升",
+                24
+              ],
+              [
+                "legislative:2012:regional:花莲县:花莲县第01选区:2:释杨悟空",
+                3
+              ],
+              [
+                "legislative:2012:regional:花莲县:花莲县第01选区:3:赖坤成",
+                2
+              ],
+              [
+                "legislative:2012:regional:花莲县:花莲县第01选区:4:张智超",
+                5
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "contestId": "legislative:2012:regional:花莲县:花莲县第01选区"
+          },
+          "geoId": "10015110005"
+        }
+      ],
+      "roster": [
+        {
+          "id": "06:011:01:003:0051",
+          "nameOfficial": "和平村",
+          "sourceReportingKey": "06:011:00:003:0051",
+          "geometry": "10015110009"
+        },
+        {
+          "id": "06:011:01:003:0052",
+          "nameOfficial": "崇德村",
+          "sourceReportingKey": "06:011:00:003:0052",
+          "geometry": "10015110001"
+        },
+        {
+          "id": "06:011:01:003:0053",
+          "nameOfficial": "富世村",
+          "sourceReportingKey": "06:011:00:003:0053",
+          "geometry": null
+        },
+        {
+          "id": "06:011:01:003:0054",
+          "nameOfficial": "秀林村",
+          "sourceReportingKey": "06:011:00:003:0054",
+          "geometry": "10015110003"
+        },
+        {
+          "id": "06:011:01:003:0055",
+          "nameOfficial": "景美村",
+          "sourceReportingKey": "06:011:00:003:0055",
+          "geometry": "10015110007"
+        },
+        {
+          "id": "06:011:01:003:0056",
+          "nameOfficial": "佳民村",
+          "sourceReportingKey": "06:011:00:003:0056",
+          "geometry": "10015110008"
+        },
+        {
+          "id": "06:011:01:003:0057",
+          "nameOfficial": "水源村",
+          "sourceReportingKey": "06:011:00:003:0057",
+          "geometry": "10015110004"
+        },
+        {
+          "id": "06:011:01:003:0058",
+          "nameOfficial": "銅門村",
+          "sourceReportingKey": "06:011:00:003:0058",
+          "geometry": null
+        },
+        {
+          "id": "06:011:01:003:0059",
+          "nameOfficial": "文蘭村",
+          "sourceReportingKey": "06:011:00:003:0059",
+          "geometry": "10015110006"
+        }
+      ],
+      "mappingPreflight": [
+        [
+          "06:011:00:003:0053",
+          [
+            "10015110002",
+            "花蓮縣",
+            "秀林鄉",
+            "富世村"
+          ]
+        ],
+        [
+          "06:011:00:003:0058",
+          [
+            "10015110005",
+            "花蓮縣",
+            "秀林鄉",
+            "銅門村"
+          ]
+        ]
+      ],
+      "geometryHeldProof": [
+        [
+          "06:011:00:003:0053",
+          [
+            "花蓮縣",
+            "秀林鄉",
+            "富世村",
+            "raw_geometry_invalid"
+          ]
+        ],
+        [
+          "06:011:00:003:0058",
+          [
+            "花蓮縣",
+            "秀林鄉",
+            "銅門村",
+            "raw_geometry_invalid"
+          ]
+        ]
+      ]
+    },
+    "legislative-party-10015": {
+      "date": "2012-01-14",
+      "county": "花莲县",
+      "countyCode": "10015",
+      "count": 175,
+      "oldSingles": 169,
+      "oldGeometryCount": 169,
+      "town": "秀林鄉",
+      "version": "atlas-segis-201101-2012-national-corroborated",
+      "baseHash": "bca03cf4e8b15fb9758939ab03ff5df66931fe910829f334165c38f29586e301",
+      "baseFile": "assets/village-history/2011-01-01/10015-2012-reference.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "06:011:00:003:0053",
+            "county": "花莲县",
+            "countyOfficial": "花蓮縣",
+            "countyCode": "10015",
+            "town": "秀林乡",
+            "townOfficial": "秀林鄉",
+            "townCode": "10015110",
+            "name": "富世村",
+            "nameOfficial": "富世村",
+            "sourceCode": null,
+            "originalReportingCode": "0053",
+            "originalReportingKey": "06:011:00:003:0053",
+            "referenceReportingKey": "06:011:00:003:0053",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1495,
+              "ballots_cast": 934,
+              "valid_votes": 880,
+              "invalid_votes": 54
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                11
+              ],
+              [
+                "00:000:01:2",
+                13
+              ],
+              [
+                "00:000:01:3",
+                144
+              ],
+              [
+                "00:000:01:4",
+                17
+              ],
+              [
+                "00:000:01:5",
+                570
+              ],
+              [
+                "00:000:01:6",
+                8
+              ],
+              [
+                "00:000:01:7",
+                12
+              ],
+              [
+                "00:000:01:8",
+                6
+              ],
+              [
+                "00:000:01:9",
+                92
+              ],
+              [
+                "00:000:01:10",
+                2
+              ],
+              [
+                "00:000:01:11",
+                5
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10015110002"
+        },
+        {
+          "unit": {
+            "id": "06:011:00:003:0058",
+            "county": "花莲县",
+            "countyOfficial": "花蓮縣",
+            "countyCode": "10015",
+            "town": "秀林乡",
+            "townOfficial": "秀林鄉",
+            "townCode": "10015110",
+            "name": "铜门村",
+            "nameOfficial": "銅門村",
+            "sourceCode": null,
+            "originalReportingCode": "0058",
+            "originalReportingKey": "06:011:00:003:0058",
+            "referenceReportingKey": "06:011:00:003:0058",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1035,
+              "ballots_cast": 668,
+              "valid_votes": 633,
+              "invalid_votes": 35
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                6
+              ],
+              [
+                "00:000:01:2",
+                6
+              ],
+              [
+                "00:000:01:3",
+                46
+              ],
+              [
+                "00:000:01:4",
+                4
+              ],
+              [
+                "00:000:01:5",
+                489
+              ],
+              [
+                "00:000:01:6",
+                6
+              ],
+              [
+                "00:000:01:7",
+                3
+              ],
+              [
+                "00:000:01:8",
+                1
+              ],
+              [
+                "00:000:01:9",
+                69
+              ],
+              [
+                "00:000:01:10",
+                1
+              ],
+              [
+                "00:000:01:11",
+                2
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10015110005"
+        }
+      ],
+      "roster": [
+        {
+          "id": "06:011:00:003:0051",
+          "nameOfficial": "和平村",
+          "sourceReportingKey": "06:011:00:003:0051",
+          "geometry": "10015110009"
+        },
+        {
+          "id": "06:011:00:003:0052",
+          "nameOfficial": "崇德村",
+          "sourceReportingKey": "06:011:00:003:0052",
+          "geometry": "10015110001"
+        },
+        {
+          "id": "06:011:00:003:0053",
+          "nameOfficial": "富世村",
+          "sourceReportingKey": "06:011:00:003:0053",
+          "geometry": null
+        },
+        {
+          "id": "06:011:00:003:0054",
+          "nameOfficial": "秀林村",
+          "sourceReportingKey": "06:011:00:003:0054",
+          "geometry": "10015110003"
+        },
+        {
+          "id": "06:011:00:003:0055",
+          "nameOfficial": "景美村",
+          "sourceReportingKey": "06:011:00:003:0055",
+          "geometry": "10015110007"
+        },
+        {
+          "id": "06:011:00:003:0056",
+          "nameOfficial": "佳民村",
+          "sourceReportingKey": "06:011:00:003:0056",
+          "geometry": "10015110008"
+        },
+        {
+          "id": "06:011:00:003:0057",
+          "nameOfficial": "水源村",
+          "sourceReportingKey": "06:011:00:003:0057",
+          "geometry": "10015110004"
+        },
+        {
+          "id": "06:011:00:003:0058",
+          "nameOfficial": "銅門村",
+          "sourceReportingKey": "06:011:00:003:0058",
+          "geometry": null
+        },
+        {
+          "id": "06:011:00:003:0059",
+          "nameOfficial": "文蘭村",
+          "sourceReportingKey": "06:011:00:003:0059",
+          "geometry": "10015110006"
+        }
+      ],
+      "mappingPreflight": [
+        [
+          "06:011:00:003:0053",
+          [
+            "10015110002",
+            "花蓮縣",
+            "秀林鄉",
+            "富世村"
+          ]
+        ],
+        [
+          "06:011:00:003:0058",
+          [
+            "10015110005",
+            "花蓮縣",
+            "秀林鄉",
+            "銅門村"
+          ]
+        ]
+      ],
+      "geometryHeldProof": [
+        [
+          "06:011:00:003:0053",
+          [
+            "花蓮縣",
+            "秀林鄉",
+            "富世村",
+            "raw_geometry_invalid"
+          ]
+        ],
+        [
+          "06:011:00:003:0058",
+          [
+            "花蓮縣",
+            "秀林鄉",
+            "銅門村",
+            "raw_geometry_invalid"
+          ]
+        ]
+      ]
+    },
+    "legislative-plains-10015": {
+      "date": "2012-01-14",
+      "county": "花莲县",
+      "countyCode": "10015",
+      "count": 175,
+      "oldSingles": 169,
+      "oldGeometryCount": 169,
+      "town": "秀林鄉",
+      "version": "atlas-segis-201101-2012-national-corroborated",
+      "baseHash": "bca03cf4e8b15fb9758939ab03ff5df66931fe910829f334165c38f29586e301",
+      "baseFile": "assets/village-history/2011-01-01/10015-2012-reference.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "06:011:00:003:0053",
+            "county": "花莲县",
+            "countyOfficial": "花蓮縣",
+            "countyCode": "10015",
+            "town": "秀林乡",
+            "townOfficial": "秀林鄉",
+            "townCode": "10015110",
+            "name": "富世村",
+            "nameOfficial": "富世村",
+            "sourceCode": null,
+            "originalReportingCode": "0053",
+            "originalReportingKey": "06:011:00:003:0053",
+            "referenceReportingKey": "06:011:00:003:0053",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 59,
+              "ballots_cast": 36,
+              "valid_votes": 36,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+                4
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+                1
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+                11
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+                12
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+                8
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10015110002"
+        },
+        {
+          "unit": {
+            "id": "06:011:00:003:0058",
+            "county": "花莲县",
+            "countyOfficial": "花蓮縣",
+            "countyCode": "10015",
+            "town": "秀林乡",
+            "townOfficial": "秀林鄉",
+            "townCode": "10015110",
+            "name": "铜门村",
+            "nameOfficial": "銅門村",
+            "sourceCode": null,
+            "originalReportingCode": "0058",
+            "originalReportingKey": "06:011:00:003:0058",
+            "referenceReportingKey": "06:011:00:003:0058",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 22,
+              "ballots_cast": 16,
+              "valid_votes": 16,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+                2
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+                2
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+                0
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+                6
+              ],
+              [
+                "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+                6
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10015110005"
+        }
+      ],
+      "roster": [
+        {
+          "id": "06:011:00:003:0051",
+          "nameOfficial": "和平村",
+          "sourceReportingKey": "06:011:00:003:0051",
+          "geometry": "10015110009"
+        },
+        {
+          "id": "06:011:00:003:0052",
+          "nameOfficial": "崇德村",
+          "sourceReportingKey": "06:011:00:003:0052",
+          "geometry": "10015110001"
+        },
+        {
+          "id": "06:011:00:003:0053",
+          "nameOfficial": "富世村",
+          "sourceReportingKey": "06:011:00:003:0053",
+          "geometry": null
+        },
+        {
+          "id": "06:011:00:003:0054",
+          "nameOfficial": "秀林村",
+          "sourceReportingKey": "06:011:00:003:0054",
+          "geometry": "10015110003"
+        },
+        {
+          "id": "06:011:00:003:0055",
+          "nameOfficial": "景美村",
+          "sourceReportingKey": "06:011:00:003:0055",
+          "geometry": "10015110007"
+        },
+        {
+          "id": "06:011:00:003:0056",
+          "nameOfficial": "佳民村",
+          "sourceReportingKey": "06:011:00:003:0056",
+          "geometry": "10015110008"
+        },
+        {
+          "id": "06:011:00:003:0057",
+          "nameOfficial": "水源村",
+          "sourceReportingKey": "06:011:00:003:0057",
+          "geometry": "10015110004"
+        },
+        {
+          "id": "06:011:00:003:0058",
+          "nameOfficial": "銅門村",
+          "sourceReportingKey": "06:011:00:003:0058",
+          "geometry": null
+        },
+        {
+          "id": "06:011:00:003:0059",
+          "nameOfficial": "文蘭村",
+          "sourceReportingKey": "06:011:00:003:0059",
+          "geometry": "10015110006"
+        }
+      ],
+      "mappingPreflight": [
+        [
+          "06:011:00:003:0053",
+          [
+            "10015110002",
+            "花蓮縣",
+            "秀林鄉",
+            "富世村"
+          ]
+        ],
+        [
+          "06:011:00:003:0058",
+          [
+            "10015110005",
+            "花蓮縣",
+            "秀林鄉",
+            "銅門村"
+          ]
+        ]
+      ],
+      "geometryHeldProof": [
+        [
+          "06:011:00:003:0053",
+          [
+            "花蓮縣",
+            "秀林鄉",
+            "富世村",
+            "raw_geometry_invalid"
+          ]
+        ],
+        [
+          "06:011:00:003:0058",
+          [
+            "花蓮縣",
+            "秀林鄉",
+            "銅門村",
+            "raw_geometry_invalid"
+          ]
+        ]
+      ]
+    },
+    "legislative-mountain-10015": {
+      "date": "2012-01-14",
+      "county": "花莲县",
+      "countyCode": "10015",
+      "count": 175,
+      "oldSingles": 169,
+      "oldGeometryCount": 169,
+      "town": "秀林鄉",
+      "version": "atlas-segis-201101-2012-national-corroborated",
+      "baseHash": "bca03cf4e8b15fb9758939ab03ff5df66931fe910829f334165c38f29586e301",
+      "baseFile": "assets/village-history/2011-01-01/10015-2012-reference.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "06:011:00:003:0053",
+            "county": "花莲县",
+            "countyOfficial": "花蓮縣",
+            "countyCode": "10015",
+            "town": "秀林乡",
+            "townOfficial": "秀林鄉",
+            "townCode": "10015110",
+            "name": "富世村",
+            "nameOfficial": "富世村",
+            "sourceCode": null,
+            "originalReportingCode": "0053",
+            "originalReportingKey": "06:011:00:003:0053",
+            "referenceReportingKey": "06:011:00:003:0053",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1150,
+              "ballots_cast": 741,
+              "valid_votes": 712,
+              "invalid_votes": 29
+            },
+            "votes": [
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+                75
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+                276
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+                11
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+                209
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+                96
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+                45
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10015110002"
+        },
+        {
+          "unit": {
+            "id": "06:011:00:003:0058",
+            "county": "花莲县",
+            "countyOfficial": "花蓮縣",
+            "countyCode": "10015",
+            "town": "秀林乡",
+            "townOfficial": "秀林鄉",
+            "townCode": "10015110",
+            "name": "铜门村",
+            "nameOfficial": "銅門村",
+            "sourceCode": null,
+            "originalReportingCode": "0058",
+            "originalReportingKey": "06:011:00:003:0058",
+            "referenceReportingKey": "06:011:00:003:0058",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 944,
+              "ballots_cast": 616,
+              "valid_votes": 601,
+              "invalid_votes": 15
+            },
+            "votes": [
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+                16
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+                295
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+                2
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+                175
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+                92
+              ],
+              [
+                "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+                21
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10015110005"
+        }
+      ],
+      "roster": [
+        {
+          "id": "06:011:00:003:0051",
+          "nameOfficial": "和平村",
+          "sourceReportingKey": "06:011:00:003:0051",
+          "geometry": "10015110009"
+        },
+        {
+          "id": "06:011:00:003:0052",
+          "nameOfficial": "崇德村",
+          "sourceReportingKey": "06:011:00:003:0052",
+          "geometry": "10015110001"
+        },
+        {
+          "id": "06:011:00:003:0053",
+          "nameOfficial": "富世村",
+          "sourceReportingKey": "06:011:00:003:0053",
+          "geometry": null
+        },
+        {
+          "id": "06:011:00:003:0054",
+          "nameOfficial": "秀林村",
+          "sourceReportingKey": "06:011:00:003:0054",
+          "geometry": "10015110003"
+        },
+        {
+          "id": "06:011:00:003:0055",
+          "nameOfficial": "景美村",
+          "sourceReportingKey": "06:011:00:003:0055",
+          "geometry": "10015110007"
+        },
+        {
+          "id": "06:011:00:003:0056",
+          "nameOfficial": "佳民村",
+          "sourceReportingKey": "06:011:00:003:0056",
+          "geometry": "10015110008"
+        },
+        {
+          "id": "06:011:00:003:0057",
+          "nameOfficial": "水源村",
+          "sourceReportingKey": "06:011:00:003:0057",
+          "geometry": "10015110004"
+        },
+        {
+          "id": "06:011:00:003:0058",
+          "nameOfficial": "銅門村",
+          "sourceReportingKey": "06:011:00:003:0058",
+          "geometry": null
+        },
+        {
+          "id": "06:011:00:003:0059",
+          "nameOfficial": "文蘭村",
+          "sourceReportingKey": "06:011:00:003:0059",
+          "geometry": "10015110006"
+        }
+      ],
+      "mappingPreflight": [
+        [
+          "06:011:00:003:0053",
+          [
+            "10015110002",
+            "花蓮縣",
+            "秀林鄉",
+            "富世村"
+          ]
+        ],
+        [
+          "06:011:00:003:0058",
+          [
+            "10015110005",
+            "花蓮縣",
+            "秀林鄉",
+            "銅門村"
+          ]
+        ]
+      ],
+      "geometryHeldProof": [
+        [
+          "06:011:00:003:0053",
+          [
+            "花蓮縣",
+            "秀林鄉",
+            "富世村",
+            "raw_geometry_invalid"
+          ]
+        ],
+        [
+          "06:011:00:003:0058",
+          [
+            "花蓮縣",
+            "秀林鄉",
+            "銅門村",
+            "raw_geometry_invalid"
+          ]
+        ]
+      ]
+    }
+  },
+  "runtimeReplay": [
+    [
+      "president-regional-10008",
+      0,
+      257,
+      259,
+      true,
+      2,
+      true,
+      1,
+      257,
+      0,
+      0
+    ],
+    [
+      "legislative-regional-10008",
+      0,
+      257,
+      259,
+      true,
+      2,
+      true,
+      1,
+      257,
+      0,
+      0
+    ],
+    [
+      "legislative-party-10008",
+      0,
+      257,
+      259,
+      true,
+      2,
+      true,
+      1,
+      257,
+      0,
+      0
+    ],
+    [
+      "legislative-plains-10008",
+      0,
+      257,
+      259,
+      true,
+      2,
+      true,
+      1,
+      257,
+      0,
+      0
+    ],
+    [
+      "legislative-mountain-10008",
+      0,
+      257,
+      259,
+      true,
+      2,
+      true,
+      1,
+      257,
+      0,
+      0
+    ],
+    [
+      "president-regional-10015",
+      0,
+      169,
+      171,
+      true,
+      2,
+      true,
+      1,
+      169,
+      0,
+      0
+    ],
+    [
+      "legislative-regional-10015",
+      0,
+      169,
+      171,
+      true,
+      2,
+      true,
+      1,
+      169,
+      0,
+      0
+    ],
+    [
+      "legislative-party-10015",
+      0,
+      169,
+      171,
+      true,
+      2,
+      true,
+      1,
+      169,
+      0,
+      0
+    ],
+    [
+      "legislative-plains-10015",
+      0,
+      169,
+      171,
+      true,
+      2,
+      true,
+      1,
+      169,
+      0,
+      0
+    ],
+    [
+      "legislative-mountain-10015",
+      0,
+      169,
+      171,
+      true,
+      2,
+      true,
+      1,
+      169,
+      0,
+      0
+    ]
+  ],
+  "limits": [
+    "四村各届原报在原2012预检已按原referenceReportingKey、官方精确码名及唯一乡镇匹配，后续仅原形态无效被保留。",
+    "两县2012共426原路径逐一等同于2008已证的同版原投影，四修复形态及邻接区域由原证明严格守恒。两县图层精确同一数据源但非2012投票日法律界。",
+    "2012区域票须保留真实单位ID及不同sourceReportingKey；不能从其他票种借票或把区域ID当作原报名。",
+    "南投雙龍2012平地原真零保留；其他范围继续hold。"
+  ]
+}

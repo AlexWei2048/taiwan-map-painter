@@ -124,6 +124,7 @@ function auditPrior(read,s,parent,full=s){
  auditScopedReference(read,s,full);
  return {checks,issues:[],newGroups:463,archiveOnlyGroups:125,unallocatedToLegalVillages:37};
 }
-function audit(read,s,parent){return require('./council-reporting-tainan-taoyuan-828-830-direct-audit.cjs').auditDirect(read,s,parent,auditPrior);}
+function auditOld(read,s,parent){return require('./council-reporting-tainan-taoyuan-828-830-direct-audit.cjs').auditDirect(read,s,parent,auditPrior);}
+function audit(read,s,parent){return require('./council-reporting-tainan-20261225-eight-exact.cjs').auditEight(read,s,parent,auditOld);}
 module.exports={audit,dataFile,oldFile,witnesses};
 

@@ -1,0 +1,27 @@
+const test=require('node:test'),assert=require('node:assert/strict'),C=require('../history-coverage.js'),E=require('../history-early-local-archive.js');
+const k=require('../sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json'),t=require('../sources/history-expansion/research/1989-taipei-city-council/evidence.json'),p=require('../sources/history-expansion/kaohsiung-city-1989-independent-roster.json');
+test('1989 Kaohsiung city councillor incumbency uses exact official tenure records, not prior election results',()=>{
+ const old=structuredClone(k);delete old.incumbencyReview;
+ const a=C.council1989Coverage(old,t,p),b=C.council1989Coverage(k,t,p),ar=E.records(a),br=E.records(b);
+ const stable=r=>Object.fromEntries(Object.entries(r).filter(([f])=>!['incumbent','incumbentSource','sourceStatus'].includes(f)));
+ assert.equal(ar.length,194);assert.equal(br.length,194);
+ assert.equal(ar.filter(r=>r.incumbent!==null).length,0);
+ assert.equal(br.filter(r=>r.incumbent===true).length,31);
+ assert.equal(br.filter(r=>r.incumbent===false).length,0);
+ br.forEach((r,i)=>{assert.deepEqual(stable(r),stable(ar[i]));if(r.incumbent!==true)assert.deepEqual(r,ar[i]);});
+ assert.equal(b.all.metrics.find(x=>x.label==='原高雄市投票日现任身份').complete,31);
+ assert.equal(b.all.metrics.find(x=>x.label==='原高雄市投票日现任身份').total,94);
+ assert.equal(k.candidates.filter(x=>x.incumbent_at_election===null).length,94);
+ assert.equal(b.counties.find(x=>x.county==='原高雄市').earlyAuditGaps.length,2);
+ for(const mutate of [x=>x.incumbencyReview.rows[0].number++,x=>x.incumbencyReview.rows[0].votesAsPrinted++,x=>x.incumbencyReview.termEnd='1989-11-30',x=>x.incumbencyReview.priorTermMembers.pop(),x=>x.incumbencyReview.sources[0].stableSectionSha256='tampered',x=>x.incumbencyReview.sources[2].pdfPage=50]){const corrupt=structuredClone(k);mutate(corrupt);assert.throws(()=>C.council1989Coverage(corrupt,t,p));}
+});
+
+test('1989 incumbent evidence is fetched independently and both entrypoints use versioned loaders',async()=>{
+ const fs=require('node:fs'),path=require('node:path'),L=require('../history-loader.js'),read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8');
+ const files=['history-coverage.js','history-early-local-archive.js'],seen=[],pre=[],doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{seen.push(n.src);n.onload()}}};
+ L.domScriptPreloader(doc)(files);for(const f of files)await L.domScriptLoader(doc)(f);
+ assert.deepEqual(seen,pre);assert(seen.every(s=>s.endsWith('-kaohsiung1989-incumbency-v1')));
+ const entry=read('index.html').match(/history-loader[.]js[?]v=([^"']+)/)?.[1];assert(entry?.endsWith('-kaohsiung1989-incumbency-v1-tainan2026-eight-v1'));
+ assert.equal(read('map-v60.html').match(/history-loader[.]js[?]v=([^"']+)/)?.[1],entry);
+ assert.match(read('history-coverage.js'),/\[kaohsiungCity1989Path,taipeiCity1989Path,city1989RosterPath\]\.map\(async path=>\{const r=await fetch\(path,\{cache:'no-cache'\}\)/);
+});
