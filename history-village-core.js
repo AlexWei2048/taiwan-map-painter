@@ -3001,7 +3001,10 @@ function shardReferenceMatchesBase(s,features){
   const m=county2009MayorMatches(s,features);
   if(checkedPingtung2009Waya(s))for(const [i,shape] of pingtung2009WayaShapes.entries()){
    const found=features.filter(f=>f.id===shape.id), f=found[0];
-   if(found.length===1&&Object.keys(shape).every(k=>JSON.stringify(f[k])===JSON.stringify(shape[k])))m.set(pingtung2009WayaRows[i].id,f);
+   if(found.length===1&&Object.keys(shape).every(k=>JSON.stringify(f[k])===JSON.stringify(shape[k]))){
+    const row=pingtung2009WayaRows[i];
+    m.set(row.id,{...f,geoNameOfficial:f.nameOfficial,nameOfficial:row.nameOfficial,originalReportingKey:row.originalReportingKey,archiveReportingKey:row.archiveReportingKey,historicalReferenceKind:'official_roster_historical_reference',exactElectionDayBoundary:false});
+   }
   }
   return m;
  }
