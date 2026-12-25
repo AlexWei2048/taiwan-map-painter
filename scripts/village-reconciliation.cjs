@@ -106,6 +106,20 @@ function datongVersionParents(s,c,units,roster,parent){
  return {profile:previous,votes,metadata:{scope:id,villageVersion:'opening_count',townshipVersion:'court_recount',source:authority,stationCount:10,precinctRecountAvailable:false}};
 }
 // Contemporary Matsu county commission returns preserved in the 1991 newspaper.
+function reconcileMatsu1992(s){
+ const issues=[],fail=(scope,field)=>issues.push({scope,field,state:'conflict'}),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),json=p=>read(p,f=>JSON.parse(fs.readFileSync(f)));
+ const p=json('reports/research-handoffs/20261225-matsu1992-village-returns.json'),v=p.sourceReplay,formal=json('assets/history-legislative-1992.json'),local=json('assets/history-legislative-1992-local.json').ballots.regional,county=local.districts.find(d=>d.county==='连江县'),cand=formal.candidacies.filter(c=>c.contest_id==='legislative:1992:regional:连江县:连江县').sort((a,b)=>Number(a.ballot_number)-Number(b.ballot_number)),scope=formal.contests.find(c=>c.contest_id==='legislative:1992:regional:连江县:连江县'),raw=local.matsuArchive.raw.flatMap(x=>x.polls);
+ const hash='6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb',missing=['registered_voters','ballots_cast','invalid_votes'];
+ if(s.year!==1992||s.electionDate!=='1992-12-19'||s.office!=='legislative'||s.ballot!=='regional'||s.nature!=='regular'||s.countyCode!=='09007'||s.county!=='连江县'||s.coverageScope!=='matsu1992_contemporary_village_group_returns'||s.units.length!==13||!same(v.parent.towns,county.towns)||raw.length!==13||v.originalRows.length!==13||v.documents.length!==4||!v.documents.every(x=>x.sha256===hash)||!same(v.countyMixedBallots.regional,[3739,2851,2807,44])||!same(v.countyMixedBallots.mountain,[3,2,2,0])||scope?.valid_votes!==2807||cand.length!==2||s.candidates.length!==2||!cand.every((x,i)=>x.candidacy_id===s.candidates[i].id&&x.candidate_name===s.candidates[i].name&&x.ballot_number===s.candidates[i].number&&x.party_name===s.candidates[i].party&&x.elected_official===s.candidates[i].officialElected))return {checks:0,issues:[{scope:s.county,field:'matsu1992_scope',state:'conflict'}]};
+ let checks=0;const totals=[0,0],towns=new Map();
+ for(const [i,u] of s.units.entries()){const r=v.originalRows[i],nums=u.votes.map(x=>x[1]),rv=Object.values(r.raw),cv=Object.values(r.corrected);
+  if(u.id!=='matsu:1992:legislative:'+String(i+1).padStart(4,'0')||u.sourceRow!==r.row||u.sourcePage!==39||u.town!==r.town||u.nameOfficial!==r.nameRaw||u.unitType!==r.unitType||!same(u.originalExplicitMemberNames??null,r.explicitMembers)||!same(Object.values(u.originalRawCandidateVotes),rv)||!same(raw[i].slice(1),rv)||!same(nums,cv)||u.votes.length!==2||!u.votes.every(([id],j)=>id===cand[j].candidacy_id)||u.statistics.valid_votes!==nums[0]+nums[1]||missing.some(k=>u.statistics[k]!==null)||!same(u.missingStatisticsFields,missing)||u.statisticsCoverage!=='partial_original'||u.sourceId!==v.documents[0].id||u.sourceCode!==null||(i===6?u.correctionEvidence?.sha256!==hash||!same(Object.values(u.correctionEvidence.correctedCandidateVotes),[138,171]):!!u.correctionEvidence)){fail(u.id,'matsu1992_original_group');continue;}
+  checks+=3;const t=towns.get(r.town)||[0,0];nums.forEach((n,j)=>{t[j]+=n;totals[j]+=n});towns.set(r.town,t);
+ }
+ for(const [town,nums,stat] of county.towns){const x=towns.get(town);if(!same(x,nums)||x.reduce((a,b)=>a+b,0)!==stat[2])fail(town,'matsu1992_town_total');else checks+=3;for(const k of missing)issues.push({scope:town,field:k,state:'unknown'});}
+ if(!same(totals,cand.map(x=>x.votes))||!same(totals,[1159,1648])||totals.reduce((a,b)=>a+b,0)!==scope.valid_votes)fail(s.county,'matsu1992_county_total');else checks+=3;
+ return {checks,issues};
+}
 function reconcileMatsu1991(s){
  const issues=[],fail=(scope,field)=>issues.push({scope,field,state:'conflict'});
  const p=read('sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json',p=>JSON.parse(fs.readFileSync(p)));
@@ -781,6 +795,7 @@ function reconcile(s){
   for(const t of new Set(s.units.map(u=>u.town))){const x=ds.townProfiles.find(z=>z.office==='mayor'&&z.county===s.county&&z.town===t),v=ds.rows.find(z=>z.type==='mayor'&&z.county===s.county&&z.town===t&&z.level==='town');const z=compare(s.units.filter(u=>u.town===t),ids,x,{'1':v?.votes});checks+=z.checks;if(z.issues.length)return {checks,issues:z.issues};}
   return {checks,issues:[]};
  }
+ if(s?.coverageScope==='matsu1992_contemporary_village_group_returns')return reconcileMatsu1992(s);
  if(s?.coverageScope==='matsu1991_contemporary_village_group_returns')return reconcileMatsu1991(s);
  const localContest=s.year===2026&&['council','township'].includes(s.office)||s.year===2022&&['township','council'].includes(s.office);
  const island2018=s.year===2018&&s.electionDate==='2018-11-24'&&s.ballot==='regional'&&['10016','09020','09007','10004','10002','10013','65000','63000','10015','68000','64000','67000','66000','10020','10005','10008','10018','10007','10009','10010','10014','10017'].includes(s.countyCode);

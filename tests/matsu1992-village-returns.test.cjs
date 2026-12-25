@@ -51,3 +51,5 @@ test('1992 Matsu exact historical references: five single rows and two whole gro
  const dup=[...features,features.find(f=>f.id==='09007010001')];assert.equal(C.shardReferenceMatches(s,dup).has('matsu:1992:legislative:0001'),false);
  const wrong=features.map(f=>f.id==='09007020001'?{...f,d:f.d+'M0,0Z'}:f);assert.equal(C.shardCombinedReferences(s,wrong).has('matsu:1992:legislative:0007'),false);
 });
+
+test('1992 Matsu independent official parent reconciliation retains unknown statistics',()=>{const {reconcile}=require('../scripts/village-reconciliation.cjs');const r=reconcile(s);assert.equal(r.checks,54);assert.equal(r.issues.length,12);assert.ok(r.issues.every(x=>x.state==='unknown'));const bad=structuredClone(s);bad.units[6].votes[0][1]=128;assert.ok(reconcile(bad).issues.some(x=>x.state==='conflict'));});
