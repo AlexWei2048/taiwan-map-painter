@@ -1,0 +1,6396 @@
+{
+  "schemaVersion": 1,
+  "pr": 833,
+  "originalHead": "6b9638d73dd9a09df4cc4d497b5f71267cc3037b",
+  "candidateBase": "791adc4e856af51e723f43b6fc23800cae0b4e6b",
+  "reviewedMain": "18ba5087253a0a7c2633c10ee1d0dab1b13b07aa",
+  "scope": "original-research-deliverable-only",
+  "archiveBlobs": [
+    {
+      "path": "reports/research-handoffs/2026-miaoli-indigenous-original-village-statistics.md",
+      "blob": "40b2541b0b2db35d0574d1e6615aa2681f2041dc"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/MIAOLI-INTAKE.md",
+      "blob": "5c23dc3213c289d23ca72fe9e6b3c71cef2b0761"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/candidate-miaoli-reporting-mountain.json.gz",
+      "blob": "b1bec82559cef2314821b9c5aa0e4a4af2c362b7"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/candidate-miaoli-reporting-plains.json.gz",
+      "blob": "0d66e3fb2e6ee3bf7fcb942588bee4949ac228f1"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/cec-miaoli-table-3-2.xls.gz",
+      "blob": "abdb485324df83bddccde015a8362f7bd4c1ab68"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/fetch-inputs.sh",
+      "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/held-report-differences.json.gz",
+      "blob": "f55fc187494b662dffc925ae2541080733e298fb"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/metrics-and-sources.json",
+      "blob": "e1be4deffbd32818da0d28f2ff1794a8fc64111f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/miaoli-intake.py",
+      "blob": "caec3725b8b8783f4fb1bb846358373d0cba1cda"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/miaoli-scope-disposition.json.gz",
+      "blob": "5a75733f73da6102103c05cda35296bf12b1b37f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/new-report-unit-statistics.json.gz",
+      "blob": "afacd2186280e2346db6daadaecc3f2398d7aa7f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/reconcile-miaoli.py",
+      "blob": "76f10ec349ad1d849266fdc144ab8c6fa7258fd4"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/reference-inputs.tsv",
+      "blob": "ff76dc28583ce0d10d026fc2dfc2bc925495a3b0"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/research-package.json",
+      "blob": "7e207d951c6a86891b768defaa286729ee4e6b6f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/verify-county.py",
+      "blob": "20dc64bee876c344eea4dc4a2700c7e511ddbc00"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/verify-xihu-label-hold.py",
+      "blob": "9855248d3d9c7cd9853323b8b0e796e669a0602c"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/xihu-label-hold-review.json",
+      "blob": "25c5cfa24bb7ea7c838fca10fcceb4923e15b24f"
+    }
+  ],
+  "independentWorkbookReplay": {
+    "workbookBlob": "abdb485324df83bddccde015a8362f7bd4c1ab68",
+    "workbookBytes": 420864,
+    "workbookSha": "4c414e649bdab676be6db02239af8981d29e27a28e5cc9999d19571f05632858",
+    "results": {
+      "plains": {
+        "candidateBlob": "0d66e3fb2e6ee3bf7fcb942588bee4949ac228f1",
+        "productionBlob": "fd42ce756058a388c0f901dd4a55a16ec261d6e8",
+        "candidateGroups": 42,
+        "productionGroups": 41,
+        "held": [
+          "5823087abb3181dd595a259e"
+        ],
+        "stationEvidenceRows": 53,
+        "allStationRows": 508,
+        "allStationCandidateVotes": [
+          984,
+          1111
+        ],
+        "allStationStatistics": {
+          "valid_votes": 2095,
+          "invalid_votes": 57,
+          "ballots_cast": 2152,
+          "registered_voters": 3711
+        },
+        "matchedKeys": [
+          "03ddd3fc14e81c43f16886f9",
+          "07df8a4f6508eb7900c7d3b1",
+          "0b1e85dadfc56046c2ebd922",
+          "0cc07901a821dd13bd8dd8f5",
+          "0ec656e8f9cd2fe5cf7dfe73",
+          "2be8bab0eec349dc4d13740f",
+          "2cf3285272ee8fd3d99aca27",
+          "3428656d45524c98097c6470",
+          "344d5cb44900b3081b8fcdee",
+          "3d010ab88e34ee413d16dff0",
+          "41d20adf5133758824a6ce03",
+          "53dc72397ca02eccc0cc91f5",
+          "554e86da4892b6524c6ee6d2",
+          "5887a929a9cc860dfb1513fc",
+          "613241d8ba6510abcfe7ebc7",
+          "65acb0ac9748e0381d398bca",
+          "6b12112f5c59d108d73c5f1c",
+          "6d5308686961aea33f0be195",
+          "757d82ced2aba96ec1c15b44",
+          "79f2318f0e2c703db58620cc",
+          "7b3c4efee0e49323144fe01d",
+          "814229a9dd0e28072e04a3fb",
+          "84d7f2a06e0cf8647b213e0f",
+          "86691792567d6addb6491e09",
+          "8dc6b02be37e56793ebd04b5",
+          "95a2741e01fb3c6ff2e962e4",
+          "a0bd5360fbfba5a5f131139e",
+          "a12097487d388b7187910f71",
+          "a92de6f4d18348712e8fe9f8",
+          "aadfa8cbb42e4a74d81942e0",
+          "b4f0b4b21b0086fc4bce29d9",
+          "bc4fb130d353c6b3cc28bff9",
+          "bdf2a284ed9c58e5a28bc951",
+          "be2cb7dec04eaadd547aaa06",
+          "c635b4bcd243f642ed045105",
+          "ce3552998d4e5d8b579f9337",
+          "cf36234547debaf04521fc64",
+          "e376dacba3750f92928ac0ff",
+          "e57d4fad7785c5ea4c549c8a",
+          "e93e8ab556de365d529248c6",
+          "fadc146d619b9f218e95b98a"
+        ],
+        "evidence": [
+          [
+            "03ddd3fc14e81c43f16886f9",
+            "0446",
+            [
+              486
+            ],
+            [
+              "大河村"
+            ]
+          ],
+          [
+            "554e86da4892b6524c6ee6d2",
+            "0149",
+            [
+              169
+            ],
+            [
+              "龍騰村"
+            ]
+          ],
+          [
+            "07df8a4f6508eb7900c7d3b1",
+            "0105",
+            [
+              119
+            ],
+            [
+              "南河村"
+            ]
+          ],
+          [
+            "cf36234547debaf04521fc64",
+            "0091",
+            [
+              104
+            ],
+            [
+              "石墻村"
+            ]
+          ],
+          [
+            "cf36234547debaf04521fc64",
+            "0092",
+            [
+              105
+            ],
+            [
+              "石墻村"
+            ]
+          ],
+          [
+            "b4f0b4b21b0086fc4bce29d9",
+            "0088",
+            [
+              101
+            ],
+            [
+              "福德村"
+            ]
+          ],
+          [
+            "814229a9dd0e28072e04a3fb",
+            "0490",
+            [
+              540
+            ],
+            [
+              "上新里"
+            ]
+          ],
+          [
+            "814229a9dd0e28072e04a3fb",
+            "0491",
+            [
+              541
+            ],
+            [
+              "上新里"
+            ]
+          ],
+          [
+            "814229a9dd0e28072e04a3fb",
+            "0492",
+            [
+              542
+            ],
+            [
+              "上新里"
+            ]
+          ],
+          [
+            "344d5cb44900b3081b8fcdee",
+            "0489",
+            [
+              539
+            ],
+            [
+              "苗豐里"
+            ]
+          ],
+          [
+            "79f2318f0e2c703db58620cc",
+            "0487",
+            [
+              537
+            ],
+            [
+              "豐田里"
+            ]
+          ],
+          [
+            "95a2741e01fb3c6ff2e962e4",
+            "0466",
+            [
+              510
+            ],
+            [
+              "大南村"
+            ]
+          ],
+          [
+            "84d7f2a06e0cf8647b213e0f",
+            "0461",
+            [
+              504
+            ],
+            [
+              "大寮村"
+            ]
+          ],
+          [
+            "6d5308686961aea33f0be195",
+            "0464",
+            [
+              508
+            ],
+            [
+              "富興村"
+            ]
+          ],
+          [
+            "6d5308686961aea33f0be195",
+            "0465",
+            [
+              509
+            ],
+            [
+              "富興村"
+            ]
+          ],
+          [
+            "41d20adf5133758824a6ce03",
+            "0473",
+            [
+              518
+            ],
+            [
+              "新開村"
+            ]
+          ],
+          [
+            "7b3c4efee0e49323144fe01d",
+            "0460",
+            [
+              503
+            ],
+            [
+              "明湖村"
+            ]
+          ],
+          [
+            "e376dacba3750f92928ac0ff",
+            "0472",
+            [
+              517
+            ],
+            [
+              "栗林村"
+            ]
+          ],
+          [
+            "be2cb7dec04eaadd547aaa06",
+            "0469",
+            [
+              514
+            ],
+            [
+              "武榮村"
+            ]
+          ],
+          [
+            "bdf2a284ed9c58e5a28bc951",
+            "0239",
+            [
+              272
+            ],
+            [
+              "北龍里"
+            ]
+          ],
+          [
+            "bdf2a284ed9c58e5a28bc951",
+            "0240",
+            [
+              273
+            ],
+            [
+              "北龍里"
+            ]
+          ],
+          [
+            "53dc72397ca02eccc0cc91f5",
+            "0236",
+            [
+              269
+            ],
+            [
+              "南龍里"
+            ]
+          ],
+          [
+            "53dc72397ca02eccc0cc91f5",
+            "0237",
+            [
+              270
+            ],
+            [
+              "南龍里"
+            ]
+          ],
+          [
+            "aadfa8cbb42e4a74d81942e0",
+            "0256",
+            [
+              291
+            ],
+            [
+              "復興里"
+            ]
+          ],
+          [
+            "3d010ab88e34ee413d16dff0",
+            "0475",
+            [
+              521
+            ],
+            [
+              "永興村"
+            ]
+          ],
+          [
+            "8dc6b02be37e56793ebd04b5",
+            "0227",
+            [
+              259
+            ],
+            [
+              "上舘里"
+            ]
+          ],
+          [
+            "8dc6b02be37e56793ebd04b5",
+            "0228",
+            [
+              260
+            ],
+            [
+              "上舘里"
+            ]
+          ],
+          [
+            "757d82ced2aba96ec1c15b44",
+            "0217",
+            [
+              246
+            ],
+            [
+              "山脚里"
+            ]
+          ],
+          [
+            "757d82ced2aba96ec1c15b44",
+            "0218",
+            [
+              247
+            ],
+            [
+              "山脚里"
+            ]
+          ],
+          [
+            "65acb0ac9748e0381d398bca",
+            "0216",
+            [
+              245
+            ],
+            [
+              "新復里"
+            ]
+          ],
+          [
+            "ce3552998d4e5d8b579f9337",
+            "0222",
+            [
+              254
+            ],
+            [
+              "石鎮里"
+            ]
+          ],
+          [
+            "2be8bab0eec349dc4d13740f",
+            "0198",
+            [
+              226
+            ],
+            [
+              "苑南里"
+            ]
+          ],
+          [
+            "2be8bab0eec349dc4d13740f",
+            "0199",
+            [
+              227
+            ],
+            [
+              "苑南里"
+            ]
+          ],
+          [
+            "c635b4bcd243f642ed045105",
+            "0201",
+            [
+              230
+            ],
+            [
+              "西平里"
+            ]
+          ],
+          [
+            "c635b4bcd243f642ed045105",
+            "0202",
+            [
+              231
+            ],
+            [
+              "西平里"
+            ]
+          ],
+          [
+            "a12097487d388b7187910f71",
+            "0020",
+            [
+              28
+            ],
+            [
+              "大同里"
+            ]
+          ],
+          [
+            "a92de6f4d18348712e8fe9f8",
+            "0019",
+            [
+              27
+            ],
+            [
+              "玉苗里"
+            ]
+          ],
+          [
+            "5823087abb3181dd595a259e",
+            "0156",
+            [
+              178
+            ],
+            [
+              "三湖村"
+            ]
+          ],
+          [
+            "0ec656e8f9cd2fe5cf7dfe73",
+            "0154",
+            [
+              176
+            ],
+            [
+              "五湖村"
+            ]
+          ],
+          [
+            "e57d4fad7785c5ea4c549c8a",
+            "0158",
+            [
+              180
+            ],
+            [
+              "金獅村"
+            ]
+          ],
+          [
+            "e93e8ab556de365d529248c6",
+            "0192",
+            [
+              219
+            ],
+            [
+              "內島里"
+            ]
+          ],
+          [
+            "6b12112f5c59d108d73c5f1c",
+            "0182",
+            [
+              208
+            ],
+            [
+              "南和里"
+            ]
+          ],
+          [
+            "2cf3285272ee8fd3d99aca27",
+            "0176",
+            [
+              202
+            ],
+            [
+              "楓樹里"
+            ]
+          ],
+          [
+            "fadc146d619b9f218e95b98a",
+            "0183",
+            [
+              209
+            ],
+            [
+              "福興里"
+            ]
+          ],
+          [
+            "bc4fb130d353c6b3cc28bff9",
+            "0178",
+            [
+              204
+            ],
+            [
+              "福龍里"
+            ]
+          ],
+          [
+            "a0bd5360fbfba5a5f131139e",
+            "0274",
+            [
+              310
+            ],
+            [
+              "平興村"
+            ]
+          ],
+          [
+            "3428656d45524c98097c6470",
+            "0275",
+            [
+              311
+            ],
+            [
+              "豐湖村"
+            ]
+          ],
+          [
+            "613241d8ba6510abcfe7ebc7",
+            "0279",
+            [
+              315
+            ],
+            [
+              "錦水村"
+            ]
+          ],
+          [
+            "0cc07901a821dd13bd8dd8f5",
+            "0134",
+            [
+              152
+            ],
+            [
+              "盛隆村"
+            ]
+          ],
+          [
+            "86691792567d6addb6491e09",
+            "0392",
+            [
+              430
+            ],
+            [
+              "和平里"
+            ]
+          ],
+          [
+            "5887a929a9cc860dfb1513fc",
+            "0117",
+            [
+              133
+            ],
+            [
+              "明德村"
+            ]
+          ],
+          [
+            "5887a929a9cc860dfb1513fc",
+            "0118",
+            [
+              134
+            ],
+            [
+              "明德村"
+            ]
+          ],
+          [
+            "0b1e85dadfc56046c2ebd922",
+            "0119",
+            [
+              135
+            ],
+            [
+              "鳴鳳村"
+            ]
+          ]
+        ]
+      },
+      "mountain": {
+        "candidateBlob": "b1bec82559cef2314821b9c5aa0e4a4af2c362b7",
+        "productionBlob": "0042dcaffba39f04ce0632d8dda9305bdcf42bf8",
+        "candidateGroups": 46,
+        "productionGroups": 46,
+        "held": [],
+        "stationEvidenceRows": 47,
+        "allStationRows": 508,
+        "allStationCandidateVotes": [
+          1972,
+          1909
+        ],
+        "allStationStatistics": {
+          "valid_votes": 3881,
+          "invalid_votes": 83,
+          "ballots_cast": 3964,
+          "registered_voters": 5393
+        },
+        "matchedKeys": [
+          "02a89328836f07348dac2b8a",
+          "1eabe297c49a1c1385957ea7",
+          "1fade76990e2b37e79f36663",
+          "231575d90dfe5887e1cf7e6c",
+          "2489dca78d8da624308785fb",
+          "29538bde9198928e6d19e4bf",
+          "2b53367697d62597dd10c69a",
+          "2e15314e2810263ffa55a696",
+          "31ee711f9a6c444a30684b15",
+          "33b9a8b03dece81dc0569584",
+          "35943e531c2247d857daf3ac",
+          "3697791a706f2f1c8c2518e0",
+          "443196f1abe029a3bbb3e8b4",
+          "44c51da6a074df8d3a711b84",
+          "45642c3c10140eff9bd51db1",
+          "4944a13b13144595081d2d2a",
+          "5562bd8d4ad25111fb76c82c",
+          "56bf5730e87e3204990c8153",
+          "5a3303fe8fe2860871900704",
+          "5cd2d69270e8472d2d3c782d",
+          "5d242b8db950bb270ed0d3c8",
+          "6d23db443e05b487aceb932e",
+          "7132bdb1cd159ade38f9d3d0",
+          "74279fbbb525ca4883991a78",
+          "8378e03f223157af65089418",
+          "873181b1537e940f68ca04a4",
+          "886b35bbb8cd3aa3df53d9a4",
+          "8b56694c3cf0c9f91bf33c17",
+          "8f10154e430adda3efd23317",
+          "a1ed6a6b11c7f6d58d0e105c",
+          "abaf96200161c90017084088",
+          "b1c6baa10d398750b6786222",
+          "b7d05c48d236fcf804b52fbf",
+          "b85156679ab0a68e2cc85fda",
+          "bad631e7c8c1b2cbc84148f3",
+          "c1fce48f4e9e84476ca474a4",
+          "c99d93f52a86bae2d44ef1e9",
+          "d3ac6ac29b54e1bd7a509c55",
+          "de99355c05037a6e992fa52e",
+          "df48c44b21af9cf6e73c5efd",
+          "e0fb75305243af6c40c075c1",
+          "e46d2b9d5001c9bc1c6a2a8e",
+          "f0edc4c068ef9a8b1b423c2f",
+          "fb9654217e4319e6065875aa",
+          "fba1590fcf0d220eba2634c5",
+          "fc14ad47442a43375e17beaf"
+        ],
+        "evidence": [
+          [
+            "886b35bbb8cd3aa3df53d9a4",
+            "0442",
+            [
+              483
+            ],
+            [
+              "內灣村"
+            ]
+          ],
+          [
+            "e0fb75305243af6c40c075c1",
+            "0445",
+            [
+              486
+            ],
+            [
+              "北埔村"
+            ]
+          ],
+          [
+            "29538bde9198928e6d19e4bf",
+            "0447",
+            [
+              489
+            ],
+            [
+              "大坪村"
+            ]
+          ],
+          [
+            "c99d93f52a86bae2d44ef1e9",
+            "0444",
+            [
+              485
+            ],
+            [
+              "頂寮村"
+            ]
+          ],
+          [
+            "4944a13b13144595081d2d2a",
+            "0149",
+            [
+              167
+            ],
+            [
+              "龍騰村"
+            ]
+          ],
+          [
+            "b7d05c48d236fcf804b52fbf",
+            "0106",
+            [
+              119
+            ],
+            [
+              "北河村"
+            ]
+          ],
+          [
+            "3697791a706f2f1c8c2518e0",
+            "0088",
+            [
+              99
+            ],
+            [
+              "福德村"
+            ]
+          ],
+          [
+            "c1fce48f4e9e84476ca474a4",
+            "0093",
+            [
+              104
+            ],
+            [
+              "開礦村"
+            ]
+          ],
+          [
+            "f0edc4c068ef9a8b1b423c2f",
+            "0483",
+            [
+              532
+            ],
+            [
+              "新榮里"
+            ]
+          ],
+          [
+            "2489dca78d8da624308785fb",
+            "0453",
+            [
+              497
+            ],
+            [
+              "獅山村"
+            ]
+          ],
+          [
+            "5d242b8db950bb270ed0d3c8",
+            "0267",
+            [
+              301
+            ],
+            [
+              "福寧里"
+            ]
+          ],
+          [
+            "35943e531c2247d857daf3ac",
+            "0475",
+            [
+              523
+            ],
+            [
+              "永興村"
+            ]
+          ],
+          [
+            "443196f1abe029a3bbb3e8b4",
+            "0480",
+            [
+              528
+            ],
+            [
+              "竹木村"
+            ]
+          ],
+          [
+            "31ee711f9a6c444a30684b15",
+            "0227",
+            [
+              253
+            ],
+            [
+              "上舘里"
+            ]
+          ],
+          [
+            "31ee711f9a6c444a30684b15",
+            "0228",
+            [
+              254
+            ],
+            [
+              "上舘里"
+            ]
+          ],
+          [
+            "fb9654217e4319e6065875aa",
+            "0233",
+            [
+              260
+            ],
+            [
+              "山柑里"
+            ]
+          ],
+          [
+            "8378e03f223157af65089418",
+            "0216",
+            [
+              242
+            ],
+            [
+              "新復里"
+            ]
+          ],
+          [
+            "abaf96200161c90017084088",
+            "0206",
+            [
+              232
+            ],
+            [
+              "海岸里"
+            ]
+          ],
+          [
+            "74279fbbb525ca4883991a78",
+            "0222",
+            [
+              248
+            ],
+            [
+              "石鎮里"
+            ]
+          ],
+          [
+            "5562bd8d4ad25111fb76c82c",
+            "0221",
+            [
+              247
+            ],
+            [
+              "福田里"
+            ]
+          ],
+          [
+            "5a3303fe8fe2860871900704",
+            "0200",
+            [
+              226
+            ],
+            [
+              "苑北里"
+            ]
+          ],
+          [
+            "1fade76990e2b37e79f36663",
+            "0223",
+            [
+              249
+            ],
+            [
+              "蕉埔里"
+            ]
+          ],
+          [
+            "bad631e7c8c1b2cbc84148f3",
+            "0020",
+            [
+              28
+            ],
+            [
+              "大同里"
+            ]
+          ],
+          [
+            "45642c3c10140eff9bd51db1",
+            "0153",
+            [
+              172
+            ],
+            [
+              "下埔村"
+            ]
+          ],
+          [
+            "5cd2d69270e8472d2d3c782d",
+            "0154",
+            [
+              173
+            ],
+            [
+              "五湖村"
+            ]
+          ],
+          [
+            "fc14ad47442a43375e17beaf",
+            "0158",
+            [
+              177
+            ],
+            [
+              "金獅村"
+            ]
+          ],
+          [
+            "8f10154e430adda3efd23317",
+            "0157",
+            [
+              176
+            ],
+            [
+              "龍洞村"
+            ]
+          ],
+          [
+            "02a89328836f07348dac2b8a",
+            "0192",
+            [
+              216
+            ],
+            [
+              "內島里"
+            ]
+          ],
+          [
+            "fba1590fcf0d220eba2634c5",
+            "0182",
+            [
+              206
+            ],
+            [
+              "南和里"
+            ]
+          ],
+          [
+            "b85156679ab0a68e2cc85fda",
+            "0168",
+            [
+              190
+            ],
+            [
+              "圳頭里"
+            ]
+          ],
+          [
+            "e46d2b9d5001c9bc1c6a2a8e",
+            "0184",
+            [
+              208
+            ],
+            [
+              "坪頂里"
+            ]
+          ],
+          [
+            "a1ed6a6b11c7f6d58d0e105c",
+            "0181",
+            [
+              205
+            ],
+            [
+              "城南里"
+            ]
+          ],
+          [
+            "44c51da6a074df8d3a711b84",
+            "0191",
+            [
+              215
+            ],
+            [
+              "新埔里"
+            ]
+          ],
+          [
+            "df48c44b21af9cf6e73c5efd",
+            "0176",
+            [
+              199
+            ],
+            [
+              "楓樹里"
+            ]
+          ],
+          [
+            "de99355c05037a6e992fa52e",
+            "0177",
+            [
+              200
+            ],
+            [
+              "烏眉里"
+            ]
+          ],
+          [
+            "231575d90dfe5887e1cf7e6c",
+            "0195",
+            [
+              219
+            ],
+            [
+              "白西里"
+            ]
+          ],
+          [
+            "b1c6baa10d398750b6786222",
+            "0178",
+            [
+              201
+            ],
+            [
+              "福龍里"
+            ]
+          ],
+          [
+            "8b56694c3cf0c9f91bf33c17",
+            "0280",
+            [
+              315
+            ],
+            [
+              "大龍村"
+            ]
+          ],
+          [
+            "33b9a8b03dece81dc0569584",
+            "0274",
+            [
+              309
+            ],
+            [
+              "平興村"
+            ]
+          ],
+          [
+            "2e15314e2810263ffa55a696",
+            "0279",
+            [
+              314
+            ],
+            [
+              "錦水村"
+            ]
+          ],
+          [
+            "6d23db443e05b487aceb932e",
+            "0284",
+            [
+              320
+            ],
+            [
+              "龍昇村"
+            ]
+          ],
+          [
+            "1eabe297c49a1c1385957ea7",
+            "0135",
+            [
+              151
+            ],
+            [
+              "新隆村"
+            ]
+          ],
+          [
+            "873181b1537e940f68ca04a4",
+            "0134",
+            [
+              150
+            ],
+            [
+              "盛隆村"
+            ]
+          ],
+          [
+            "7132bdb1cd159ade38f9d3d0",
+            "0129",
+            [
+              145
+            ],
+            [
+              "竹森村"
+            ]
+          ],
+          [
+            "2b53367697d62597dd10c69a",
+            "0133",
+            [
+              149
+            ],
+            [
+              "興隆村"
+            ]
+          ],
+          [
+            "56bf5730e87e3204990c8153",
+            "0435",
+            [
+              475
+            ],
+            [
+              "廣興里"
+            ]
+          ],
+          [
+            "d3ac6ac29b54e1bd7a509c55",
+            "0119",
+            [
+              134
+            ],
+            [
+              "鳴鳳村"
+            ]
+          ]
+        ]
+      }
+    },
+    "held0156": [
+      "",
+      "三湖村",
+      "156",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0.00"
+    ],
+    "official0159": [
+      "",
+      "龍洞村、",
+      "159",
+      "4",
+      "2",
+      "6",
+      "2",
+      "8",
+      "0",
+      "8",
+      "2",
+      "10",
+      "80.00"
+    ],
+    "official0159Labels": [
+      "龍洞村、",
+      "湖東村、",
+      "二湖村"
+    ]
+  },
+  "scopeDispositions": {
+    "same_label_different_station_set_hold": 153,
+    "same_scope_same_fields_do_not_reoffer": 243,
+    "unmatched_original_reporting_scope": 88,
+    "same_station_set_with_different_label_or_values_hold": 5,
+    "positive_statistics_already_in_mapped_subset_hold": 1
+  },
+  "existingDuplicateGroups": [
+    [
+      "38ef16fe17f30a87db97d138",
+      "2026-11-28:council:10005:07:三灣鄉:內灣村",
+      [
+        "0442"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 0
+      },
+      [
+        "內灣村"
+      ]
+    ],
+    [
+      "70722df66a747874c492e943",
+      "2026-11-28:council:10005:07:三灣鄉:北埔村、頂寮村",
+      [
+        "0445"
+      ],
+      {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 0
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 0
+      },
+      [
+        "北埔村",
+        "頂寮村"
+      ]
+    ],
+    [
+      "1dd0ff87041200f7c0a9be51",
+      "2026-11-28:council:10005:07:三灣鄉:大坪村、永和村",
+      [
+        "0447"
+      ],
+      {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 0
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 0
+      },
+      [
+        "大坪村",
+        "永和村"
+      ]
+    ],
+    [
+      "5b7944898970464269db5b2c",
+      "2026-11-28:council:10005:07:三灣鄉:銅鏡村",
+      [
+        "0443"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 0
+      },
+      [
+        "銅鏡村"
+      ]
+    ],
+    [
+      "ea11edb33a51ee5420c24c53",
+      "2026-11-28:council:10005:07:三義鄉:双湖村、双潭村",
+      [
+        "0146"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 1,
+        "registered_voters": 11,
+        "valid_votes": 8
+      },
+      {
+        "council:10005:07:001": 6,
+        "council:10005:07:002": 2
+      },
+      [
+        "双湖村",
+        "双潭村"
+      ]
+    ],
+    [
+      "08e741259faf4db5ea2c867d",
+      "2026-11-28:council:10005:07:公館鄉:五谷村",
+      [
+        "0094",
+        "0095"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 10,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 2
+      },
+      [
+        "五谷村"
+      ]
+    ],
+    [
+      "971a246b2660679db571bce1",
+      "2026-11-28:council:10005:07:公館鄉:仁安村",
+      [
+        "0104"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "仁安村"
+      ]
+    ],
+    [
+      "bfaa69aada4ddbc3df22d321",
+      "2026-11-28:council:10005:07:公館鄉:北河村",
+      [
+        "0106"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 2
+      },
+      [
+        "北河村"
+      ]
+    ],
+    [
+      "4f0649f6f99a6296792cbd89",
+      "2026-11-28:council:10005:07:公館鄉:玉泉村",
+      [
+        "0084",
+        "0085"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 11,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "玉泉村"
+      ]
+    ],
+    [
+      "bd86e0c891749123eb841b2b",
+      "2026-11-28:council:10005:07:公館鄉:玉谷村",
+      [
+        "0096",
+        "0097"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "玉谷村"
+      ]
+    ],
+    [
+      "df1c79ab391440979c7fe909",
+      "2026-11-28:council:10005:07:公館鄉:福基村、開礦村",
+      [
+        "0087"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 2
+      },
+      [
+        "福基村",
+        "開礦村"
+      ]
+    ],
+    [
+      "adfe2cad660c033531568aa2",
+      "2026-11-28:council:10005:07:公館鄉:館東村",
+      [
+        "0077",
+        "0078"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 2
+      },
+      [
+        "館東村"
+      ]
+    ],
+    [
+      "ec7d43d6487698372cf9e4ce",
+      "2026-11-28:council:10005:07:公館鄉:鶴山村、鶴岡村",
+      [
+        "0099"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "鶴山村",
+        "鶴岡村"
+      ]
+    ],
+    [
+      "1efbf0834d9a2b29278f5168",
+      "2026-11-28:council:10005:07:卓蘭鎮:中街里",
+      [
+        "0484"
+      ],
+      {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 0
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 0
+      },
+      [
+        "中街里"
+      ]
+    ],
+    [
+      "4ae70c79e402ac28de285d17",
+      "2026-11-28:council:10005:07:卓蘭鎮:新厝里、新榮里、西坪里",
+      [
+        "0486"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 1
+      },
+      [
+        "新厝里",
+        "新榮里",
+        "西坪里"
+      ]
+    ],
+    [
+      "0964e952e8fbc65326c8a1f3",
+      "2026-11-28:council:10005:07:卓蘭鎮:景山里",
+      [
+        "0498"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 4
+      },
+      [
+        "景山里"
+      ]
+    ],
+    [
+      "c8951fc83ef4cb85635a028d",
+      "2026-11-28:council:10005:07:南庄鄉:南富村",
+      [
+        "0454"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:07:001": 6,
+        "council:10005:07:002": 0
+      },
+      [
+        "南富村"
+      ]
+    ],
+    [
+      "d24368e4020a7a24e5acc821",
+      "2026-11-28:council:10005:07:南庄鄉:南江村",
+      [
+        "0451"
+      ],
+      {
+        "ballots_cast": 203,
+        "invalid_votes": 0,
+        "registered_voters": 286,
+        "valid_votes": 203
+      },
+      {
+        "council:10005:07:001": 123,
+        "council:10005:07:002": 80
+      },
+      [
+        "南江村"
+      ]
+    ],
+    [
+      "00eb90af3a09cf00945c4d86",
+      "2026-11-28:council:10005:07:南庄鄉:員林村",
+      [
+        "0455"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 3
+      },
+      [
+        "員林村"
+      ]
+    ],
+    [
+      "0b978d75b2b90c355321fd12",
+      "2026-11-28:council:10005:07:南庄鄉:東村",
+      [
+        "0449"
+      ],
+      {
+        "ballots_cast": 48,
+        "invalid_votes": 1,
+        "registered_voters": 69,
+        "valid_votes": 47
+      },
+      {
+        "council:10005:07:001": 27,
+        "council:10005:07:002": 20
+      },
+      [
+        "東村"
+      ]
+    ],
+    [
+      "572f9c6722864b11ce21909d",
+      "2026-11-28:council:10005:07:南庄鄉:東河村",
+      [
+        "0457"
+      ],
+      {
+        "ballots_cast": 383,
+        "invalid_votes": 3,
+        "registered_voters": 574,
+        "valid_votes": 380
+      },
+      {
+        "council:10005:07:001": 237,
+        "council:10005:07:002": 143
+      },
+      [
+        "東河村"
+      ]
+    ],
+    [
+      "d785b6fab9f6ec6aa06893c7",
+      "2026-11-28:council:10005:07:南庄鄉:獅山村",
+      [
+        "0453"
+      ],
+      {
+        "ballots_cast": 14,
+        "invalid_votes": 0,
+        "registered_voters": 21,
+        "valid_votes": 14
+      },
+      {
+        "council:10005:07:001": 10,
+        "council:10005:07:002": 4
+      },
+      [
+        "獅山村"
+      ]
+    ],
+    [
+      "c9acdf28f4537a9d06b952b5",
+      "2026-11-28:council:10005:07:南庄鄉:田美村",
+      [
+        "0452"
+      ],
+      {
+        "ballots_cast": 19,
+        "invalid_votes": 0,
+        "registered_voters": 24,
+        "valid_votes": 19
+      },
+      {
+        "council:10005:07:001": 15,
+        "council:10005:07:002": 4
+      },
+      [
+        "田美村"
+      ]
+    ],
+    [
+      "c4caad3883f4c554aa25b624",
+      "2026-11-28:council:10005:07:南庄鄉:蓬萊村",
+      [
+        "0456"
+      ],
+      {
+        "ballots_cast": 273,
+        "invalid_votes": 2,
+        "registered_voters": 411,
+        "valid_votes": 271
+      },
+      {
+        "council:10005:07:001": 168,
+        "council:10005:07:002": 103
+      },
+      [
+        "蓬萊村"
+      ]
+    ],
+    [
+      "8158178ae8744cc026e3b53f",
+      "2026-11-28:council:10005:07:南庄鄉:西村",
+      [
+        "0450"
+      ],
+      {
+        "ballots_cast": 41,
+        "invalid_votes": 3,
+        "registered_voters": 58,
+        "valid_votes": 38
+      },
+      {
+        "council:10005:07:001": 26,
+        "council:10005:07:002": 12
+      },
+      [
+        "西村"
+      ]
+    ],
+    [
+      "ad6639fd55ab37f3278601fc",
+      "2026-11-28:council:10005:07:大湖鄉:南湖村、東興村",
+      [
+        "0467"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 1
+      },
+      [
+        "南湖村",
+        "東興村"
+      ]
+    ],
+    [
+      "e138db5a41e4d29e08a53465",
+      "2026-11-28:council:10005:07:大湖鄉:大湖村、靜湖村",
+      [
+        "0463"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 2,
+        "registered_voters": 5,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 0
+      },
+      [
+        "大湖村",
+        "靜湖村"
+      ]
+    ],
+    [
+      "abc25af4c870fa207ab54010",
+      "2026-11-28:council:10005:07:後龍鎮:中龍里",
+      [
+        "0238"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 2
+      },
+      [
+        "中龍里"
+      ]
+    ],
+    [
+      "c03bd60d5fffe83ff44e53c2",
+      "2026-11-28:council:10005:07:後龍鎮:埔頂里",
+      [
+        "0251",
+        "0252",
+        "0253"
+      ],
+      {
+        "ballots_cast": 14,
+        "invalid_votes": 1,
+        "registered_voters": 19,
+        "valid_votes": 13
+      },
+      {
+        "council:10005:07:001": 4,
+        "council:10005:07:002": 9
+      },
+      [
+        "埔頂里"
+      ]
+    ],
+    [
+      "ae4101bf0983abefd529f502",
+      "2026-11-28:council:10005:07:後龍鎮:外埔里",
+      [
+        "0261"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 3
+      },
+      [
+        "外埔里"
+      ]
+    ],
+    [
+      "555e923b0c66dce37df89ef1",
+      "2026-11-28:council:10005:07:後龍鎮:校椅里",
+      [
+        "0250"
+      ],
+      {
+        "ballots_cast": 8,
+        "invalid_votes": 0,
+        "registered_voters": 9,
+        "valid_votes": 8
+      },
+      {
+        "council:10005:07:001": 7,
+        "council:10005:07:002": 1
+      },
+      [
+        "校椅里"
+      ]
+    ],
+    [
+      "4598a8cbcbea5c2e65ec1b35",
+      "2026-11-28:council:10005:07:後龍鎮:水尾里",
+      [
+        "0264"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "水尾里"
+      ]
+    ],
+    [
+      "4a778b3f489243c5791c7a9f",
+      "2026-11-28:council:10005:07:後龍鎮:海埔里",
+      [
+        "0262"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 1
+      },
+      [
+        "海埔里"
+      ]
+    ],
+    [
+      "ab8ba0c0caced12ea976a306",
+      "2026-11-28:council:10005:07:後龍鎮:海寶里",
+      [
+        "0248"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 0
+      },
+      [
+        "海寶里"
+      ]
+    ],
+    [
+      "ba8820ec331dce6dc3c68b10",
+      "2026-11-28:council:10005:07:後龍鎮:灣寶里",
+      [
+        "0247"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 0
+      },
+      [
+        "灣寶里"
+      ]
+    ],
+    [
+      "2e7802264cf941a3f55cbc27",
+      "2026-11-28:council:10005:07:後龍鎮:福寧里",
+      [
+        "0267"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 1,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "福寧里"
+      ]
+    ],
+    [
+      "916d437614dd8b6df01ff13d",
+      "2026-11-28:council:10005:07:後龍鎮:豐富里",
+      [
+        "0249"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 1,
+        "registered_voters": 3,
+        "valid_votes": 0
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 0
+      },
+      [
+        "豐富里"
+      ]
+    ],
+    [
+      "dc18d51fb318676e45002a2a",
+      "2026-11-28:council:10005:07:後龍鎮:龍坑里",
+      [
+        "0266"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 2
+      },
+      [
+        "龍坑里"
+      ]
+    ],
+    [
+      "1fa9a30f7c42964f99466d8c",
+      "2026-11-28:council:10005:07:後龍鎮:龍津里",
+      [
+        "0265"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 1
+      },
+      [
+        "龍津里"
+      ]
+    ],
+    [
+      "5acbd3efae9e65e76faed6cc",
+      "2026-11-28:council:10005:07:泰安鄉:中興村",
+      [
+        "0505"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 12,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 5
+      },
+      [
+        "中興村"
+      ]
+    ],
+    [
+      "6372e88e4f1ae6310128affe",
+      "2026-11-28:council:10005:07:泰安鄉:八卦村",
+      [
+        "0499"
+      ],
+      {
+        "ballots_cast": 13,
+        "invalid_votes": 0,
+        "registered_voters": 20,
+        "valid_votes": 13
+      },
+      {
+        "council:10005:07:001": 6,
+        "council:10005:07:002": 7
+      },
+      [
+        "八卦村"
+      ]
+    ],
+    [
+      "5b18595ece6a63b28e6aa361",
+      "2026-11-28:council:10005:07:泰安鄉:士林村",
+      [
+        "0508"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 1,
+        "registered_voters": 12,
+        "valid_votes": 8
+      },
+      {
+        "council:10005:07:001": 7,
+        "council:10005:07:002": 1
+      },
+      [
+        "士林村"
+      ]
+    ],
+    [
+      "4739162d00e77f59f7eaa1a8",
+      "2026-11-28:council:10005:07:泰安鄉:大興村",
+      [
+        "0504"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 11,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 4
+      },
+      [
+        "大興村"
+      ]
+    ],
+    [
+      "f63bf2f19b7e53f502e0f8c8",
+      "2026-11-28:council:10005:07:泰安鄉:梅園村",
+      [
+        "0506"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 2
+      },
+      [
+        "梅園村"
+      ]
+    ],
+    [
+      "a12f956aa9a7c5b4bfd3a26f",
+      "2026-11-28:council:10005:07:泰安鄉:象鼻村",
+      [
+        "0507"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 1,
+        "registered_voters": 8,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 3
+      },
+      [
+        "象鼻村"
+      ]
+    ],
+    [
+      "adda667ef52c973f4b684a87",
+      "2026-11-28:council:10005:07:泰安鄉:錦水村",
+      [
+        "0500",
+        "0501"
+      ],
+      {
+        "ballots_cast": 18,
+        "invalid_votes": 2,
+        "registered_voters": 21,
+        "valid_votes": 16
+      },
+      {
+        "council:10005:07:001": 10,
+        "council:10005:07:002": 6
+      },
+      [
+        "錦水村"
+      ]
+    ],
+    [
+      "f02e7f60fced0b4701406a69",
+      "2026-11-28:council:10005:07:獅潭鄉:和興村",
+      [
+        "0477"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 2
+      },
+      [
+        "和興村"
+      ]
+    ],
+    [
+      "9de098091f2d493e46cbef9c",
+      "2026-11-28:council:10005:07:獅潭鄉:新店村",
+      [
+        "0476"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 2
+      },
+      [
+        "新店村"
+      ]
+    ],
+    [
+      "7e3939fbd2cc818f2f6789f9",
+      "2026-11-28:council:10005:07:獅潭鄉:新豐村、豐林村",
+      [
+        "0478"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 4
+      },
+      [
+        "新豐村",
+        "豐林村"
+      ]
+    ],
+    [
+      "e57c899de6496f9917a4e015",
+      "2026-11-28:council:10005:07:獅潭鄉:百壽村",
+      [
+        "0474"
+      ],
+      {
+        "ballots_cast": 64,
+        "invalid_votes": 1,
+        "registered_voters": 90,
+        "valid_votes": 63
+      },
+      {
+        "council:10005:07:001": 54,
+        "council:10005:07:002": 9
+      },
+      [
+        "百壽村"
+      ]
+    ],
+    [
+      "8849653b9c7e7757da582f1b",
+      "2026-11-28:council:10005:07:獅潭鄉:竹木村",
+      [
+        "0480"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 0
+      },
+      [
+        "竹木村"
+      ]
+    ],
+    [
+      "43f7894e4f1ed79e6fbea8cd",
+      "2026-11-28:council:10005:07:竹南鎮:中港里",
+      [
+        "0327"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 12,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:07:001": 6,
+        "council:10005:07:002": 0
+      },
+      [
+        "中港里"
+      ]
+    ],
+    [
+      "2a10a4cefd1ad2ba15d3b357",
+      "2026-11-28:council:10005:07:竹南鎮:中美里",
+      [
+        "0333",
+        "0334"
+      ],
+      {
+        "ballots_cast": 7,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 7
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 4
+      },
+      [
+        "中美里"
+      ]
+    ],
+    [
+      "ae8af98782f7183a6c41ab06",
+      "2026-11-28:council:10005:07:竹南鎮:中英里",
+      [
+        "0331",
+        "0332"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 10,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 1
+      },
+      [
+        "中英里"
+      ]
+    ],
+    [
+      "ac07f186caad27b75d8b3656",
+      "2026-11-28:council:10005:07:竹南鎮:公義里",
+      [
+        "0358"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 4
+      },
+      [
+        "公義里"
+      ]
+    ],
+    [
+      "3bca41a36d7f7567297aae81",
+      "2026-11-28:council:10005:07:竹南鎮:公舘里",
+      [
+        "0344"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 1,
+        "registered_voters": 6,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 0
+      },
+      [
+        "公舘里"
+      ]
+    ],
+    [
+      "c4c66f7d224e4c3ce3b05ef3",
+      "2026-11-28:council:10005:07:竹南鎮:大埔里",
+      [
+        "0345",
+        "0346",
+        "0347",
+        "0348",
+        "0349",
+        "0350"
+      ],
+      {
+        "ballots_cast": 18,
+        "invalid_votes": 0,
+        "registered_voters": 50,
+        "valid_votes": 18
+      },
+      {
+        "council:10005:07:001": 5,
+        "council:10005:07:002": 13
+      },
+      [
+        "大埔里"
+      ]
+    ],
+    [
+      "ef9c4121206046fd2b7e1adb",
+      "2026-11-28:council:10005:07:竹南鎮:天文里",
+      [
+        "0315",
+        "0316"
+      ],
+      {
+        "ballots_cast": 11,
+        "invalid_votes": 0,
+        "registered_voters": 19,
+        "valid_votes": 11
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 8
+      },
+      [
+        "天文里"
+      ]
+    ],
+    [
+      "9a7963de32cc2ac803becb12",
+      "2026-11-28:council:10005:07:竹南鎮:山佳里",
+      [
+        "0319",
+        "0320",
+        "0321",
+        "0322",
+        "0323"
+      ],
+      {
+        "ballots_cast": 17,
+        "invalid_votes": 1,
+        "registered_voters": 42,
+        "valid_votes": 16
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 13
+      },
+      [
+        "山佳里"
+      ]
+    ],
+    [
+      "f716dda8d42fa637aa3ea8bc",
+      "2026-11-28:council:10005:07:竹南鎮:崎頂里",
+      [
+        "0353",
+        "0354",
+        "0355",
+        "0356",
+        "0357"
+      ],
+      {
+        "ballots_cast": 13,
+        "invalid_votes": 0,
+        "registered_voters": 39,
+        "valid_votes": 13
+      },
+      {
+        "council:10005:07:001": 7,
+        "council:10005:07:002": 6
+      },
+      [
+        "崎頂里"
+      ]
+    ],
+    [
+      "5ff00b7c1ca7407ba3e8c2a8",
+      "2026-11-28:council:10005:07:竹南鎮:新南里",
+      [
+        "0293",
+        "0294",
+        "0295",
+        "0296",
+        "0297"
+      ],
+      {
+        "ballots_cast": 16,
+        "invalid_votes": 0,
+        "registered_voters": 42,
+        "valid_votes": 16
+      },
+      {
+        "council:10005:07:001": 6,
+        "council:10005:07:002": 10
+      },
+      [
+        "新南里"
+      ]
+    ],
+    [
+      "1217ce1a5ad854df5ff754f9",
+      "2026-11-28:council:10005:07:竹南鎮:正南里",
+      [
+        "0290",
+        "0291",
+        "0292"
+      ],
+      {
+        "ballots_cast": 7,
+        "invalid_votes": 0,
+        "registered_voters": 15,
+        "valid_votes": 7
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 6
+      },
+      [
+        "正南里"
+      ]
+    ],
+    [
+      "4b0a350fdf0b3b36cf04d6d5",
+      "2026-11-28:council:10005:07:竹南鎮:海口里",
+      [
+        "0337",
+        "0338",
+        "0339",
+        "0340"
+      ],
+      {
+        "ballots_cast": 17,
+        "invalid_votes": 1,
+        "registered_voters": 36,
+        "valid_votes": 16
+      },
+      {
+        "council:10005:07:001": 5,
+        "council:10005:07:002": 11
+      },
+      [
+        "海口里"
+      ]
+    ],
+    [
+      "491929073122d1ff1db6788b",
+      "2026-11-28:council:10005:07:竹南鎮:港墘里",
+      [
+        "0341",
+        "0342",
+        "0343"
+      ],
+      {
+        "ballots_cast": 11,
+        "invalid_votes": 2,
+        "registered_voters": 13,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 7
+      },
+      [
+        "港墘里"
+      ]
+    ],
+    [
+      "f2e9d6eb78e9bdb4b3d0356d",
+      "2026-11-28:council:10005:07:竹南鎮:營盤里",
+      [
+        "0303",
+        "0304",
+        "0305"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 12,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 3
+      },
+      [
+        "營盤里"
+      ]
+    ],
+    [
+      "e4c4e485070b691f44508742",
+      "2026-11-28:council:10005:07:竹南鎮:竹南里",
+      [
+        "0285",
+        "0286"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 2
+      },
+      [
+        "竹南里"
+      ]
+    ],
+    [
+      "eda8dacaa841cb2b80cf904c",
+      "2026-11-28:council:10005:07:竹南鎮:竹興里",
+      [
+        "0309",
+        "0310",
+        "0311"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 0,
+        "registered_voters": 18,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 6
+      },
+      [
+        "竹興里"
+      ]
+    ],
+    [
+      "a16aced31fa781a48c98128c",
+      "2026-11-28:council:10005:07:竹南鎮:聖福里",
+      [
+        "0306",
+        "0307",
+        "0308"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 3
+      },
+      [
+        "聖福里"
+      ]
+    ],
+    [
+      "e4d5fe6c2a75991faa2df0fb",
+      "2026-11-28:council:10005:07:竹南鎮:開元里",
+      [
+        "0335",
+        "0336"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 3
+      },
+      [
+        "開元里"
+      ]
+    ],
+    [
+      "69a738774f944c91744109ff",
+      "2026-11-28:council:10005:07:竹南鎮:頂埔里",
+      [
+        "0351",
+        "0352"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 0
+      },
+      [
+        "頂埔里"
+      ]
+    ],
+    [
+      "3d2539e858e28e219d8aa097",
+      "2026-11-28:council:10005:07:竹南鎮:龍山里",
+      [
+        "0312",
+        "0313",
+        "0314"
+      ],
+      {
+        "ballots_cast": 11,
+        "invalid_votes": 0,
+        "registered_voters": 26,
+        "valid_votes": 11
+      },
+      {
+        "council:10005:07:001": 5,
+        "council:10005:07:002": 6
+      },
+      [
+        "龍山里"
+      ]
+    ],
+    [
+      "a866bf19fc77156dfdd3b269",
+      "2026-11-28:council:10005:07:竹南鎮:龍鳳里",
+      [
+        "0317",
+        "0318"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 3
+      },
+      [
+        "龍鳳里"
+      ]
+    ],
+    [
+      "a6fe7e9c702effc7d9c1069e",
+      "2026-11-28:council:10005:07:苑裡鎮:南勢里、福田里、舊社里、蕉埔里",
+      [
+        "0220"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 0
+      },
+      [
+        "南勢里",
+        "福田里",
+        "舊社里",
+        "蕉埔里"
+      ]
+    ],
+    [
+      "7a71910b85f8135907d766be",
+      "2026-11-28:council:10005:07:苑裡鎮:山柑里",
+      [
+        "0233"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "山柑里"
+      ]
+    ],
+    [
+      "17867e89d0cf25af5d8740da",
+      "2026-11-28:council:10005:07:苑裡鎮:水坡里",
+      [
+        "0215"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "水坡里"
+      ]
+    ],
+    [
+      "b52db05c78d191166a2bf7e8",
+      "2026-11-28:council:10005:07:苑裡鎮:泰田里",
+      [
+        "0225",
+        "0226"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 0
+      },
+      [
+        "泰田里"
+      ]
+    ],
+    [
+      "bf42b7ead2749b60c81b8621",
+      "2026-11-28:council:10005:07:苑裡鎮:海岸里",
+      [
+        "0206"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "海岸里"
+      ]
+    ],
+    [
+      "db795618dc2ab9cda7c2a77a",
+      "2026-11-28:council:10005:07:苑裡鎮:玉田里",
+      [
+        "0229",
+        "0230"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "玉田里"
+      ]
+    ],
+    [
+      "6986a850dcb4f3e7225d3963",
+      "2026-11-28:council:10005:07:苑裡鎮:苑北里、苑東里",
+      [
+        "0200"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "苑北里",
+        "苑東里"
+      ]
+    ],
+    [
+      "a1b9b10cf497d6d96e366bc4",
+      "2026-11-28:council:10005:07:苑裡鎮:苑港里",
+      [
+        "0203"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "苑港里"
+      ]
+    ],
+    [
+      "98bd3e85ae3a787407b0b16c",
+      "2026-11-28:council:10005:07:苗栗市:中苗里",
+      [
+        "0001"
+      ],
+      {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 0
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 0
+      },
+      [
+        "中苗里"
+      ]
+    ],
+    [
+      "2e5d1178a8c8303cce8b8f43",
+      "2026-11-28:council:10005:07:苗栗市:南勢里",
+      [
+        "0071",
+        "0072"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 14,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 1
+      },
+      [
+        "南勢里"
+      ]
+    ],
+    [
+      "df1419b6b7148b59481683df",
+      "2026-11-28:council:10005:07:苗栗市:文聖里",
+      [
+        "0066",
+        "0067",
+        "0068",
+        "0069"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 0,
+        "registered_voters": 18,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 8
+      },
+      [
+        "文聖里"
+      ]
+    ],
+    [
+      "5257ad0d4978453799ee7bc8",
+      "2026-11-28:council:10005:07:苗栗市:新川里",
+      [
+        "0070"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 1
+      },
+      [
+        "新川里"
+      ]
+    ],
+    [
+      "ef357928aca98b99fe2ddb9b",
+      "2026-11-28:council:10005:07:苗栗市:新英里",
+      [
+        "0073",
+        "0074"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 1,
+        "registered_voters": 11,
+        "valid_votes": 8
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 6
+      },
+      [
+        "新英里"
+      ]
+    ],
+    [
+      "85b4f5ae4ddd17369cfde7ca",
+      "2026-11-28:council:10005:07:苗栗市:清華里",
+      [
+        "0030",
+        "0031",
+        "0032"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 12,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 2
+      },
+      [
+        "清華里"
+      ]
+    ],
+    [
+      "5db6ba75d326ea4bf3e21326",
+      "2026-11-28:council:10005:07:苗栗市:福安里",
+      [
+        "0047",
+        "0048",
+        "0049"
+      ],
+      {
+        "ballots_cast": 13,
+        "invalid_votes": 0,
+        "registered_voters": 17,
+        "valid_votes": 13
+      },
+      {
+        "council:10005:07:001": 5,
+        "council:10005:07:002": 8
+      },
+      [
+        "福安里"
+      ]
+    ],
+    [
+      "9a462266eb8b729ce4aaab4d",
+      "2026-11-28:council:10005:07:苗栗市:綠苗里",
+      [
+        "0014"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 2
+      },
+      [
+        "綠苗里"
+      ]
+    ],
+    [
+      "fcd01c782b6f93d582e66cf7",
+      "2026-11-28:council:10005:07:苗栗市:高苗里",
+      [
+        "0015",
+        "0016",
+        "0017"
+      ],
+      {
+        "ballots_cast": 11,
+        "invalid_votes": 0,
+        "registered_voters": 13,
+        "valid_votes": 11
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 8
+      },
+      [
+        "高苗里"
+      ]
+    ],
+    [
+      "c6754e06b3e41da4fc7d4de6",
+      "2026-11-28:council:10005:07:西湖鄉:下埔村、高埔村",
+      [
+        "0152"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 2
+      },
+      [
+        "下埔村",
+        "高埔村"
+      ]
+    ],
+    [
+      "779c63f2d540e3b036f2fe5c",
+      "2026-11-28:council:10005:07:西湖鄉:四湖村",
+      [
+        "0155"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 1,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 1
+      },
+      [
+        "四湖村"
+      ]
+    ],
+    [
+      "ff582f6a55e8c7f2aba0973d",
+      "2026-11-28:council:10005:07:通霄鎮:五北里、坪頂里",
+      [
+        "0188"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 1
+      },
+      [
+        "五北里",
+        "坪頂里"
+      ]
+    ],
+    [
+      "461b87d5b7e7a7874ee24a07",
+      "2026-11-28:council:10005:07:通霄鎮:圳頭里、平安里",
+      [
+        "0167"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 1
+      },
+      [
+        "圳頭里",
+        "平安里"
+      ]
+    ],
+    [
+      "dc5ef5c3d05e067072213df8",
+      "2026-11-28:council:10005:07:通霄鎮:城北里",
+      [
+        "0180"
+      ],
+      {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 0
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 0
+      },
+      [
+        "城北里"
+      ]
+    ],
+    [
+      "1efd2b658b093567ea9bae81",
+      "2026-11-28:council:10005:07:通霄鎮:城南里",
+      [
+        "0181"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 0
+      },
+      [
+        "城南里"
+      ]
+    ],
+    [
+      "9fac650cb02a1d4d555356e6",
+      "2026-11-28:council:10005:07:通霄鎮:平元里",
+      [
+        "0164",
+        "0165"
+      ],
+      {
+        "ballots_cast": 7,
+        "invalid_votes": 0,
+        "registered_voters": 12,
+        "valid_votes": 7
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 4
+      },
+      [
+        "平元里"
+      ]
+    ],
+    [
+      "ec7a792cd0133283abc633c2",
+      "2026-11-28:council:10005:07:通霄鎮:新埔里",
+      [
+        "0191"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 9,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 4
+      },
+      [
+        "新埔里"
+      ]
+    ],
+    [
+      "fb019345214b9041f1495d13",
+      "2026-11-28:council:10005:07:通霄鎮:烏眉里",
+      [
+        "0177"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 1,
+        "registered_voters": 7,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 2
+      },
+      [
+        "烏眉里"
+      ]
+    ],
+    [
+      "acc5b0990bd117a55377d613",
+      "2026-11-28:council:10005:07:通霄鎮:白西里",
+      [
+        "0195"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 2
+      },
+      [
+        "白西里"
+      ]
+    ],
+    [
+      "01856f1a520cbbb4bd966089",
+      "2026-11-28:council:10005:07:通霄鎮:通東里",
+      [
+        "0161"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 9,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 3
+      },
+      [
+        "通東里"
+      ]
+    ],
+    [
+      "f91bb828a83e207faaaf9482",
+      "2026-11-28:council:10005:07:造橋鄉:大西村",
+      [
+        "0276",
+        "0277",
+        "0278"
+      ],
+      {
+        "ballots_cast": 7,
+        "invalid_votes": 0,
+        "registered_voters": 11,
+        "valid_votes": 7
+      },
+      {
+        "council:10005:07:001": 5,
+        "council:10005:07:002": 2
+      },
+      [
+        "大西村"
+      ]
+    ],
+    [
+      "4217e59be681b696efb640ac",
+      "2026-11-28:council:10005:07:造橋鄉:大龍村",
+      [
+        "0280"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 1
+      },
+      [
+        "大龍村"
+      ]
+    ],
+    [
+      "ef9d91f1b7f2e71b37316a5a",
+      "2026-11-28:council:10005:07:造橋鄉:談文村",
+      [
+        "0283"
+      ],
+      {
+        "ballots_cast": 11,
+        "invalid_votes": 0,
+        "registered_voters": 16,
+        "valid_votes": 11
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 11
+      },
+      [
+        "談文村"
+      ]
+    ],
+    [
+      "ab3672186239081cf2ff9b1e",
+      "2026-11-28:council:10005:07:造橋鄉:造橋村",
+      [
+        "0272",
+        "0273"
+      ],
+      {
+        "ballots_cast": 16,
+        "invalid_votes": 1,
+        "registered_voters": 24,
+        "valid_votes": 15
+      },
+      {
+        "council:10005:07:001": 13,
+        "council:10005:07:002": 2
+      },
+      [
+        "造橋村"
+      ]
+    ],
+    [
+      "14c80b6103e8c8285e1723bf",
+      "2026-11-28:council:10005:07:造橋鄉:龍昇村",
+      [
+        "0284"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 0
+      },
+      [
+        "龍昇村"
+      ]
+    ],
+    [
+      "43eab3120d8b6da751135227",
+      "2026-11-28:council:10005:07:銅鑼鄉:九湖村",
+      [
+        "0125"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 4
+      },
+      [
+        "九湖村"
+      ]
+    ],
+    [
+      "08d911e219f468c32e8bc2f9",
+      "2026-11-28:council:10005:07:銅鑼鄉:新隆村、興隆村",
+      [
+        "0133"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 0
+      },
+      [
+        "新隆村",
+        "興隆村"
+      ]
+    ],
+    [
+      "421cdae67acd91e9cffe06b8",
+      "2026-11-28:council:10005:07:銅鑼鄉:樟樹村",
+      [
+        "0124"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 0
+      },
+      [
+        "樟樹村"
+      ]
+    ],
+    [
+      "385cc0a298fa2d2cf3682d20",
+      "2026-11-28:council:10005:07:銅鑼鄉:福興村",
+      [
+        "0126"
+      ],
+      {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 0
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 0
+      },
+      [
+        "福興村"
+      ]
+    ],
+    [
+      "41a2fd73355e5ae5cf8dedc3",
+      "2026-11-28:council:10005:07:銅鑼鄉:竹森村",
+      [
+        "0129"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 1
+      },
+      [
+        "竹森村"
+      ]
+    ],
+    [
+      "a40edce901f15f120a27c9b0",
+      "2026-11-28:council:10005:07:頭份市:上埔里",
+      [
+        "0374",
+        "0375"
+      ],
+      {
+        "ballots_cast": 18,
+        "invalid_votes": 2,
+        "registered_voters": 39,
+        "valid_votes": 16
+      },
+      {
+        "council:10005:07:001": 7,
+        "council:10005:07:002": 9
+      },
+      [
+        "上埔里"
+      ]
+    ],
+    [
+      "cc135fd8d2205d8c7ab63c7b",
+      "2026-11-28:council:10005:07:頭份市:上興里",
+      [
+        "0388",
+        "0389"
+      ],
+      {
+        "ballots_cast": 19,
+        "invalid_votes": 3,
+        "registered_voters": 48,
+        "valid_votes": 16
+      },
+      {
+        "council:10005:07:001": 8,
+        "council:10005:07:002": 8
+      },
+      [
+        "上興里"
+      ]
+    ],
+    [
+      "c03f69799a259b446ad7a8f8",
+      "2026-11-28:council:10005:07:頭份市:下興里",
+      [
+        "0390",
+        "0391"
+      ],
+      {
+        "ballots_cast": 10,
+        "invalid_votes": 1,
+        "registered_voters": 23,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:07:001": 4,
+        "council:10005:07:002": 5
+      },
+      [
+        "下興里"
+      ]
+    ],
+    [
+      "d2bae23bd0fcb225fad7e29e",
+      "2026-11-28:council:10005:07:頭份市:信義里",
+      [
+        "0385"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 1,
+        "registered_voters": 18,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 2
+      },
+      [
+        "信義里"
+      ]
+    ],
+    [
+      "08ffa96fb686fb25bd5c6749",
+      "2026-11-28:council:10005:07:頭份市:合興里",
+      [
+        "0400",
+        "0401"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 0,
+        "registered_voters": 16,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:07:001": 8,
+        "council:10005:07:002": 1
+      },
+      [
+        "合興里"
+      ]
+    ],
+    [
+      "2b03d363a111b7cdc47e8a25",
+      "2026-11-28:council:10005:07:頭份市:土牛里",
+      [
+        "0376"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:07:001": 1,
+        "council:10005:07:002": 3
+      },
+      [
+        "土牛里"
+      ]
+    ],
+    [
+      "a2b8ec07258fe81d3387320b",
+      "2026-11-28:council:10005:07:頭份市:尖下里",
+      [
+        "0436",
+        "0437"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 0,
+        "registered_voters": 17,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 6
+      },
+      [
+        "尖下里"
+      ]
+    ],
+    [
+      "19da85e2621766921dca3d7f",
+      "2026-11-28:council:10005:07:頭份市:尖山里",
+      [
+        "0434"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 3
+      },
+      [
+        "尖山里"
+      ]
+    ],
+    [
+      "d43ceb609377566b2474a6a5",
+      "2026-11-28:council:10005:07:頭份市:廣興里",
+      [
+        "0435"
+      ],
+      {
+        "ballots_cast": 8,
+        "invalid_votes": 2,
+        "registered_voters": 8,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 4
+      },
+      [
+        "廣興里"
+      ]
+    ],
+    [
+      "cba08522b8be5b233b17fa6f",
+      "2026-11-28:council:10005:07:頭份市:建國里",
+      [
+        "0412",
+        "0413",
+        "0414"
+      ],
+      {
+        "ballots_cast": 16,
+        "invalid_votes": 1,
+        "registered_voters": 26,
+        "valid_votes": 15
+      },
+      {
+        "council:10005:07:001": 9,
+        "council:10005:07:002": 6
+      },
+      [
+        "建國里"
+      ]
+    ],
+    [
+      "3b22bb1625f025ce0702e68a",
+      "2026-11-28:council:10005:07:頭份市:後庄里",
+      [
+        "0396",
+        "0397",
+        "0398",
+        "0399"
+      ],
+      {
+        "ballots_cast": 18,
+        "invalid_votes": 2,
+        "registered_voters": 44,
+        "valid_votes": 16
+      },
+      {
+        "council:10005:07:001": 7,
+        "council:10005:07:002": 9
+      },
+      [
+        "後庄里"
+      ]
+    ],
+    [
+      "ba3547a7cf8748d9170b681e",
+      "2026-11-28:council:10005:07:頭份市:斗煥里",
+      [
+        "0363",
+        "0364",
+        "0365"
+      ],
+      {
+        "ballots_cast": 10,
+        "invalid_votes": 1,
+        "registered_voters": 42,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 9
+      },
+      [
+        "斗煥里"
+      ]
+    ],
+    [
+      "ebe49bf9a87d038659d13312",
+      "2026-11-28:council:10005:07:頭份市:東庄里",
+      [
+        "0420",
+        "0421"
+      ],
+      {
+        "ballots_cast": 7,
+        "invalid_votes": 0,
+        "registered_voters": 12,
+        "valid_votes": 7
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 7
+      },
+      [
+        "東庄里"
+      ]
+    ],
+    [
+      "eeacee1c2e4e773dbb64cb80",
+      "2026-11-28:council:10005:07:頭份市:民族里",
+      [
+        "0418",
+        "0419"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 0,
+        "registered_voters": 20,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:07:001": 6,
+        "council:10005:07:002": 3
+      },
+      [
+        "民族里"
+      ]
+    ],
+    [
+      "bd0eeac2fd3acb35404d395c",
+      "2026-11-28:council:10005:07:頭份市:民權里",
+      [
+        "0422",
+        "0423"
+      ],
+      {
+        "ballots_cast": 12,
+        "invalid_votes": 0,
+        "registered_voters": 26,
+        "valid_votes": 12
+      },
+      {
+        "council:10005:07:001": 4,
+        "council:10005:07:002": 8
+      },
+      [
+        "民權里"
+      ]
+    ],
+    [
+      "2d99a28ea2e692b7d37e23e2",
+      "2026-11-28:council:10005:07:頭份市:民生里",
+      [
+        "0431",
+        "0432"
+      ],
+      {
+        "ballots_cast": 12,
+        "invalid_votes": 0,
+        "registered_voters": 25,
+        "valid_votes": 12
+      },
+      {
+        "council:10005:07:001": 4,
+        "council:10005:07:002": 8
+      },
+      [
+        "民生里"
+      ]
+    ],
+    [
+      "996f28be9506624eefdc44a5",
+      "2026-11-28:council:10005:07:頭份市:流東里",
+      [
+        "0359",
+        "0360"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 0,
+        "registered_voters": 24,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:07:001": 3,
+        "council:10005:07:002": 6
+      },
+      [
+        "流東里"
+      ]
+    ],
+    [
+      "077f5f41b4700f6b5d8586fd",
+      "2026-11-28:council:10005:07:頭份市:濫坑里",
+      [
+        "0438",
+        "0439"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 0,
+        "registered_voters": 18,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:07:001": 4,
+        "council:10005:07:002": 5
+      },
+      [
+        "濫坑里"
+      ]
+    ],
+    [
+      "d8a6b6ab4ec59d10b5cd6285",
+      "2026-11-28:council:10005:07:頭份市:珊湖里",
+      [
+        "0361",
+        "0362"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 0,
+        "registered_voters": 17,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:07:001": 6,
+        "council:10005:07:002": 3
+      },
+      [
+        "珊湖里"
+      ]
+    ],
+    [
+      "8622b2bf9174bdcc789bd5ed",
+      "2026-11-28:council:10005:07:頭份市:興安里",
+      [
+        "0373"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 1,
+        "registered_voters": 11,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 2
+      },
+      [
+        "興安里"
+      ]
+    ],
+    [
+      "a1e6a6b9593900192b41c36c",
+      "2026-11-28:council:10005:07:頭份市:蘆竹里",
+      [
+        "0433"
+      ],
+      {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 0
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 0
+      },
+      [
+        "蘆竹里"
+      ]
+    ],
+    [
+      "4e5f4a2a1d7500760bb681d2",
+      "2026-11-28:council:10005:07:頭屋鄉:北坑村",
+      [
+        "0112"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 3
+      },
+      [
+        "北坑村"
+      ]
+    ],
+    [
+      "450b0e72185b6f4f6f3cb5e0",
+      "2026-11-28:council:10005:07:頭屋鄉:曲洞村、飛鳳村",
+      [
+        "0113"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 1,
+        "registered_voters": 5,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:07:001": 0,
+        "council:10005:07:002": 3
+      },
+      [
+        "曲洞村",
+        "飛鳳村"
+      ]
+    ],
+    [
+      "f7e9643808ec58711c195808",
+      "2026-11-28:council:10005:07:頭屋鄉:獅潭村",
+      [
+        "0110",
+        "0111"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:07:001": 2,
+        "council:10005:07:002": 0
+      },
+      [
+        "獅潭村"
+      ]
+    ],
+    [
+      "897fa6aaab87b23a7f025c0c",
+      "2026-11-28:council:10005:07:頭屋鄉:象山村",
+      [
+        "0115",
+        "0116"
+      ],
+      {
+        "ballots_cast": 8,
+        "invalid_votes": 1,
+        "registered_voters": 12,
+        "valid_votes": 7
+      },
+      {
+        "council:10005:07:001": 6,
+        "council:10005:07:002": 1
+      },
+      [
+        "象山村"
+      ]
+    ],
+    [
+      "403a840e15497d5eae75c998",
+      "2026-11-28:council:10005:07:頭屋鄉:頭屋村",
+      [
+        "0107",
+        "0108",
+        "0109"
+      ],
+      {
+        "ballots_cast": 12,
+        "invalid_votes": 0,
+        "registered_voters": 17,
+        "valid_votes": 12
+      },
+      {
+        "council:10005:07:001": 7,
+        "council:10005:07:002": 5
+      },
+      [
+        "頭屋村"
+      ]
+    ],
+    [
+      "41e95345171bc1a2f0f111a2",
+      "2026-11-28:council:10005:08:三灣鄉:大河村、永和村",
+      [
+        "0446"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 1
+      },
+      [
+        "大河村",
+        "永和村"
+      ]
+    ],
+    [
+      "cb0c1e4966517b07c1bbb7ba",
+      "2026-11-28:council:10005:08:三灣鄉:銅鏡村",
+      [
+        "0443"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 1
+      },
+      [
+        "銅鏡村"
+      ]
+    ],
+    [
+      "f45f56db631d21ebfcf3eef2",
+      "2026-11-28:council:10005:08:三義鄉:双湖村、双潭村",
+      [
+        "0143"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 2
+      },
+      [
+        "双湖村",
+        "双潭村"
+      ]
+    ],
+    [
+      "6a910b8534786a427a8ea698",
+      "2026-11-28:council:10005:08:公館鄉:仁安村",
+      [
+        "0104"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 0
+      },
+      [
+        "仁安村"
+      ]
+    ],
+    [
+      "cec3b5b368856386492d6fc7",
+      "2026-11-28:council:10005:08:公館鄉:福基村",
+      [
+        "0087"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 0
+      },
+      [
+        "福基村"
+      ]
+    ],
+    [
+      "ec86340be809d1ba1b9bbadd",
+      "2026-11-28:council:10005:08:公館鄉:福星村",
+      [
+        "0089",
+        "0090"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 10,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 5
+      },
+      [
+        "福星村"
+      ]
+    ],
+    [
+      "64b132defa1b8f2e4f422568",
+      "2026-11-28:council:10005:08:公館鄉:館東村",
+      [
+        "0077",
+        "0078"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 3
+      },
+      [
+        "館東村"
+      ]
+    ],
+    [
+      "d78b1345f984592e7bb5a5a4",
+      "2026-11-28:council:10005:08:卓蘭鎮:中街里",
+      [
+        "0484"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 0
+      },
+      [
+        "中街里"
+      ]
+    ],
+    [
+      "33e158927e15930be7eb59df",
+      "2026-11-28:council:10005:08:卓蘭鎮:景山里",
+      [
+        "0498"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 0
+      },
+      [
+        "景山里"
+      ]
+    ],
+    [
+      "cb9b5e05748412cd93806c37",
+      "2026-11-28:council:10005:08:卓蘭鎮:苗豐里",
+      [
+        "0489"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 10,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 2
+      },
+      [
+        "苗豐里"
+      ]
+    ],
+    [
+      "e9227ec6d8b1d3e43f1a24a3",
+      "2026-11-28:council:10005:08:卓蘭鎮:西坪里",
+      [
+        "0488"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 1,
+        "registered_voters": 6,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 1
+      },
+      [
+        "西坪里"
+      ]
+    ],
+    [
+      "600c8ae8b9cae86161f6a40c",
+      "2026-11-28:council:10005:08:卓蘭鎮:豐田里",
+      [
+        "0487"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 1
+      },
+      [
+        "豐田里"
+      ]
+    ],
+    [
+      "19b9d4850e44764b62ea67a4",
+      "2026-11-28:council:10005:08:南庄鄉:南富村、員林村",
+      [
+        "0455"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 0
+      },
+      [
+        "南富村",
+        "員林村"
+      ]
+    ],
+    [
+      "b0bf12b4c9669830fa0aef19",
+      "2026-11-28:council:10005:08:南庄鄉:南江村",
+      [
+        "0451"
+      ],
+      {
+        "ballots_cast": 30,
+        "invalid_votes": 0,
+        "registered_voters": 48,
+        "valid_votes": 30
+      },
+      {
+        "council:10005:08:001": 21,
+        "council:10005:08:002": 9
+      },
+      [
+        "南江村"
+      ]
+    ],
+    [
+      "2699f24772b56843aaa04d84",
+      "2026-11-28:council:10005:08:南庄鄉:東村、西村",
+      [
+        "0450"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 1
+      },
+      [
+        "東村",
+        "西村"
+      ]
+    ],
+    [
+      "74c1d0a03b0cc0d5995d23be",
+      "2026-11-28:council:10005:08:南庄鄉:東河村",
+      [
+        "0457"
+      ],
+      {
+        "ballots_cast": 23,
+        "invalid_votes": 1,
+        "registered_voters": 33,
+        "valid_votes": 22
+      },
+      {
+        "council:10005:08:001": 16,
+        "council:10005:08:002": 6
+      },
+      [
+        "東河村"
+      ]
+    ],
+    [
+      "ade32e75d0bc2e5ce0cf0a79",
+      "2026-11-28:council:10005:08:南庄鄉:田美村",
+      [
+        "0452"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 2
+      },
+      [
+        "田美村"
+      ]
+    ],
+    [
+      "060908d53984abb8fd7e07fa",
+      "2026-11-28:council:10005:08:南庄鄉:蓬萊村",
+      [
+        "0456"
+      ],
+      {
+        "ballots_cast": 14,
+        "invalid_votes": 0,
+        "registered_voters": 19,
+        "valid_votes": 14
+      },
+      {
+        "council:10005:08:001": 10,
+        "council:10005:08:002": 4
+      },
+      [
+        "蓬萊村"
+      ]
+    ],
+    [
+      "4de5701dfc48f4cd957ee955",
+      "2026-11-28:council:10005:08:大湖鄉:南湖村",
+      [
+        "0467"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 3
+      },
+      [
+        "南湖村"
+      ]
+    ],
+    [
+      "09056833acd5e06762acf31a",
+      "2026-11-28:council:10005:08:大湖鄉:大南村",
+      [
+        "0466"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 1
+      },
+      [
+        "大南村"
+      ]
+    ],
+    [
+      "ee3e7acc64e6747bd82baa6e",
+      "2026-11-28:council:10005:08:大湖鄉:大寮村",
+      [
+        "0461"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 4
+      },
+      [
+        "大寮村"
+      ]
+    ],
+    [
+      "0a58b9c8a47bc099e539b1b6",
+      "2026-11-28:council:10005:08:大湖鄉:大湖村",
+      [
+        "0458",
+        "0459"
+      ],
+      {
+        "ballots_cast": 20,
+        "invalid_votes": 1,
+        "registered_voters": 23,
+        "valid_votes": 19
+      },
+      {
+        "council:10005:08:001": 13,
+        "council:10005:08:002": 6
+      },
+      [
+        "大湖村"
+      ]
+    ],
+    [
+      "3ad35f982ac97ae288bebac3",
+      "2026-11-28:council:10005:08:大湖鄉:新開村、栗林村",
+      [
+        "0473"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 0
+      },
+      [
+        "新開村",
+        "栗林村"
+      ]
+    ],
+    [
+      "ab92debca82feaaa388fd97c",
+      "2026-11-28:council:10005:08:大湖鄉:明湖村",
+      [
+        "0460"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 5,
+        "council:10005:08:002": 1
+      },
+      [
+        "明湖村"
+      ]
+    ],
+    [
+      "360727410944f102e76d042e",
+      "2026-11-28:council:10005:08:大湖鄉:東興村",
+      [
+        "0468"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 2
+      },
+      [
+        "東興村"
+      ]
+    ],
+    [
+      "bca7d8e05e680a6cc3d8d303",
+      "2026-11-28:council:10005:08:大湖鄉:武榮村",
+      [
+        "0469"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 1
+      },
+      [
+        "武榮村"
+      ]
+    ],
+    [
+      "a7351aec00386dd4efe7c958",
+      "2026-11-28:council:10005:08:大湖鄉:靜湖村",
+      [
+        "0462",
+        "0463"
+      ],
+      {
+        "ballots_cast": 20,
+        "invalid_votes": 0,
+        "registered_voters": 34,
+        "valid_votes": 20
+      },
+      {
+        "council:10005:08:001": 8,
+        "council:10005:08:002": 12
+      },
+      [
+        "靜湖村"
+      ]
+    ],
+    [
+      "3958e6da099146df2eca3c5d",
+      "2026-11-28:council:10005:08:後龍鎮:中龍里",
+      [
+        "0238"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 0
+      },
+      [
+        "中龍里"
+      ]
+    ],
+    [
+      "3d7ae38cdbebf169938f5225",
+      "2026-11-28:council:10005:08:後龍鎮:外埔里",
+      [
+        "0261"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 2
+      },
+      [
+        "外埔里"
+      ]
+    ],
+    [
+      "39947cb56cfeadca5fa6e1d9",
+      "2026-11-28:council:10005:08:後龍鎮:校椅里",
+      [
+        "0250"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 1
+      },
+      [
+        "校椅里"
+      ]
+    ],
+    [
+      "26c96a93aef0addb674874a9",
+      "2026-11-28:council:10005:08:後龍鎮:水尾里",
+      [
+        "0264"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 3
+      },
+      [
+        "水尾里"
+      ]
+    ],
+    [
+      "714472a5149b1be48ed8549f",
+      "2026-11-28:council:10005:08:後龍鎮:海寶里",
+      [
+        "0248"
+      ],
+      {
+        "ballots_cast": 7,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 7
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 5
+      },
+      [
+        "海寶里"
+      ]
+    ],
+    [
+      "29d54f599cfaff60b623747a",
+      "2026-11-28:council:10005:08:後龍鎮:灣寶里",
+      [
+        "0247"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 2
+      },
+      [
+        "灣寶里"
+      ]
+    ],
+    [
+      "03165648da0dfb51b15ecae2",
+      "2026-11-28:council:10005:08:後龍鎮:豐富里",
+      [
+        "0249"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 0
+      },
+      [
+        "豐富里"
+      ]
+    ],
+    [
+      "0de342fe0f9e877e76a8c4a5",
+      "2026-11-28:council:10005:08:後龍鎮:龍津里",
+      [
+        "0265"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 2
+      },
+      [
+        "龍津里"
+      ]
+    ],
+    [
+      "f001b95b5714d721b32e36fe",
+      "2026-11-28:council:10005:08:泰安鄉:中興村",
+      [
+        "0505"
+      ],
+      {
+        "ballots_cast": 289,
+        "invalid_votes": 8,
+        "registered_voters": 353,
+        "valid_votes": 281
+      },
+      {
+        "council:10005:08:001": 124,
+        "council:10005:08:002": 157
+      },
+      [
+        "中興村"
+      ]
+    ],
+    [
+      "26460327c825b2528965a54b",
+      "2026-11-28:council:10005:08:泰安鄉:八卦村",
+      [
+        "0499"
+      ],
+      {
+        "ballots_cast": 147,
+        "invalid_votes": 0,
+        "registered_voters": 177,
+        "valid_votes": 147
+      },
+      {
+        "council:10005:08:001": 62,
+        "council:10005:08:002": 85
+      },
+      [
+        "八卦村"
+      ]
+    ],
+    [
+      "28bf1cf365da7f6677fe3e8a",
+      "2026-11-28:council:10005:08:泰安鄉:士林村",
+      [
+        "0508"
+      ],
+      {
+        "ballots_cast": 443,
+        "invalid_votes": 14,
+        "registered_voters": 522,
+        "valid_votes": 429
+      },
+      {
+        "council:10005:08:001": 212,
+        "council:10005:08:002": 217
+      },
+      [
+        "士林村"
+      ]
+    ],
+    [
+      "c919c8422d176430e48c9046",
+      "2026-11-28:council:10005:08:泰安鄉:大興村",
+      [
+        "0504"
+      ],
+      {
+        "ballots_cast": 328,
+        "invalid_votes": 8,
+        "registered_voters": 399,
+        "valid_votes": 320
+      },
+      {
+        "council:10005:08:001": 172,
+        "council:10005:08:002": 148
+      },
+      [
+        "大興村"
+      ]
+    ],
+    [
+      "4fe1e8d004259a564f22f6f2",
+      "2026-11-28:council:10005:08:泰安鄉:梅園村",
+      [
+        "0506"
+      ],
+      {
+        "ballots_cast": 389,
+        "invalid_votes": 7,
+        "registered_voters": 437,
+        "valid_votes": 382
+      },
+      {
+        "council:10005:08:001": 183,
+        "council:10005:08:002": 199
+      },
+      [
+        "梅園村"
+      ]
+    ],
+    [
+      "b3ce02b8c3c29c027011fdb5",
+      "2026-11-28:council:10005:08:泰安鄉:象鼻村",
+      [
+        "0507"
+      ],
+      {
+        "ballots_cast": 523,
+        "invalid_votes": 8,
+        "registered_voters": 592,
+        "valid_votes": 515
+      },
+      {
+        "council:10005:08:001": 280,
+        "council:10005:08:002": 235
+      },
+      [
+        "象鼻村"
+      ]
+    ],
+    [
+      "a0f78b94a777171535070401",
+      "2026-11-28:council:10005:08:泰安鄉:錦水村",
+      [
+        "0500",
+        "0501"
+      ],
+      {
+        "ballots_cast": 529,
+        "invalid_votes": 7,
+        "registered_voters": 650,
+        "valid_votes": 522
+      },
+      {
+        "council:10005:08:001": 256,
+        "council:10005:08:002": 266
+      },
+      [
+        "錦水村"
+      ]
+    ],
+    [
+      "fe955c93bd262474123f35b9",
+      "2026-11-28:council:10005:08:獅潭鄉:和興村",
+      [
+        "0477"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 0
+      },
+      [
+        "和興村"
+      ]
+    ],
+    [
+      "5881ec22c35a4f75b4068e24",
+      "2026-11-28:council:10005:08:獅潭鄉:新店村",
+      [
+        "0476"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 4
+      },
+      [
+        "新店村"
+      ]
+    ],
+    [
+      "065aee278d42d6dd34be7d42",
+      "2026-11-28:council:10005:08:獅潭鄉:新豐村",
+      [
+        "0479"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 1
+      },
+      [
+        "新豐村"
+      ]
+    ],
+    [
+      "1e8c904c132b8846904bf8a2",
+      "2026-11-28:council:10005:08:獅潭鄉:百壽村",
+      [
+        "0474"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 2
+      },
+      [
+        "百壽村"
+      ]
+    ],
+    [
+      "816c42656399eb6797e2c2fc",
+      "2026-11-28:council:10005:08:獅潭鄉:豐林村",
+      [
+        "0478"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 2
+      },
+      [
+        "豐林村"
+      ]
+    ],
+    [
+      "89d0aa290122b9367f0371b8",
+      "2026-11-28:council:10005:08:竹南鎮:中港里",
+      [
+        "0327"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 1
+      },
+      [
+        "中港里"
+      ]
+    ],
+    [
+      "90434f3e58988bd1e48be634",
+      "2026-11-28:council:10005:08:竹南鎮:中美里",
+      [
+        "0333",
+        "0334"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 15,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 4
+      },
+      [
+        "中美里"
+      ]
+    ],
+    [
+      "cd3cd89a77568aad1b42a727",
+      "2026-11-28:council:10005:08:竹南鎮:中華里",
+      [
+        "0328",
+        "0329",
+        "0330"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 10,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 2
+      },
+      [
+        "中華里"
+      ]
+    ],
+    [
+      "98e838caf8ab973ef2ec7d80",
+      "2026-11-28:council:10005:08:竹南鎮:佳興里",
+      [
+        "0324",
+        "0325",
+        "0326"
+      ],
+      {
+        "ballots_cast": 7,
+        "invalid_votes": 2,
+        "registered_voters": 10,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 3
+      },
+      [
+        "佳興里"
+      ]
+    ],
+    [
+      "17c38ef7d1cab3e5d454ca8f",
+      "2026-11-28:council:10005:08:竹南鎮:公舘里",
+      [
+        "0344"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 0
+      },
+      [
+        "公舘里"
+      ]
+    ],
+    [
+      "22ef033ff224fd6ad9b8ae29",
+      "2026-11-28:council:10005:08:竹南鎮:正南里",
+      [
+        "0290",
+        "0291",
+        "0292"
+      ],
+      {
+        "ballots_cast": 12,
+        "invalid_votes": 0,
+        "registered_voters": 26,
+        "valid_votes": 12
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 9
+      },
+      [
+        "正南里"
+      ]
+    ],
+    [
+      "f20c479ac271aa9ac006a788",
+      "2026-11-28:council:10005:08:竹南鎮:竹南里",
+      [
+        "0285",
+        "0286"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 10,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 1
+      },
+      [
+        "竹南里"
+      ]
+    ],
+    [
+      "4439f406a8ec18099bd15a50",
+      "2026-11-28:council:10005:08:竹南鎮:竹興里",
+      [
+        "0309",
+        "0310",
+        "0311"
+      ],
+      {
+        "ballots_cast": 13,
+        "invalid_votes": 0,
+        "registered_voters": 25,
+        "valid_votes": 13
+      },
+      {
+        "council:10005:08:001": 7,
+        "council:10005:08:002": 6
+      },
+      [
+        "竹興里"
+      ]
+    ],
+    [
+      "6b616aa12d63747f0bb79917",
+      "2026-11-28:council:10005:08:竹南鎮:聖福里",
+      [
+        "0306",
+        "0307",
+        "0308"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 11,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 2
+      },
+      [
+        "聖福里"
+      ]
+    ],
+    [
+      "41b0dee27fcb2ba5a5819299",
+      "2026-11-28:council:10005:08:竹南鎮:龍山里",
+      [
+        "0312",
+        "0313",
+        "0314"
+      ],
+      {
+        "ballots_cast": 12,
+        "invalid_votes": 0,
+        "registered_voters": 17,
+        "valid_votes": 12
+      },
+      {
+        "council:10005:08:001": 7,
+        "council:10005:08:002": 5
+      },
+      [
+        "龍山里"
+      ]
+    ],
+    [
+      "e6a8bac9885870f6971390c6",
+      "2026-11-28:council:10005:08:苑裡鎮:南勢里",
+      [
+        "0224"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 9,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 3
+      },
+      [
+        "南勢里"
+      ]
+    ],
+    [
+      "0bffcfb51d7b22f9be053619",
+      "2026-11-28:council:10005:08:苑裡鎮:水坡里",
+      [
+        "0215"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 1
+      },
+      [
+        "水坡里"
+      ]
+    ],
+    [
+      "99415ba7d0c20af01193ea56",
+      "2026-11-28:council:10005:08:苑裡鎮:泰田里",
+      [
+        "0225",
+        "0226"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 1
+      },
+      [
+        "泰田里"
+      ]
+    ],
+    [
+      "bd6047111b233f4486773bb2",
+      "2026-11-28:council:10005:08:苑裡鎮:苑南里、苑東里",
+      [
+        "0196"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 0
+      },
+      [
+        "苑南里",
+        "苑東里"
+      ]
+    ],
+    [
+      "7041eeadd1dac3e58a6aecbe",
+      "2026-11-28:council:10005:08:苑裡鎮:苑港里",
+      [
+        "0203"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 1,
+        "registered_voters": 5,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 2
+      },
+      [
+        "苑港里"
+      ]
+    ],
+    [
+      "d41bd1cf930b06294ce5c41a",
+      "2026-11-28:council:10005:08:苗栗市:上苗里",
+      [
+        "0033",
+        "0034"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 0
+      },
+      [
+        "上苗里"
+      ]
+    ],
+    [
+      "ea072a9765dc6a0273fd486c",
+      "2026-11-28:council:10005:08:苗栗市:中苗里",
+      [
+        "0001"
+      ],
+      {
+        "ballots_cast": 7,
+        "invalid_votes": 1,
+        "registered_voters": 9,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 2
+      },
+      [
+        "中苗里"
+      ]
+    ],
+    [
+      "07d3efe4d85f3b689eb71905",
+      "2026-11-28:council:10005:08:苗栗市:南勢里",
+      [
+        "0071",
+        "0072"
+      ],
+      {
+        "ballots_cast": 11,
+        "invalid_votes": 0,
+        "registered_voters": 24,
+        "valid_votes": 11
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 7
+      },
+      [
+        "南勢里"
+      ]
+    ],
+    [
+      "6caf1bc239d9b533cba7f338",
+      "2026-11-28:council:10005:08:苗栗市:建功里",
+      [
+        "0053",
+        "0054",
+        "0055",
+        "0056"
+      ],
+      {
+        "ballots_cast": 8,
+        "invalid_votes": 0,
+        "registered_voters": 21,
+        "valid_votes": 8
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 5
+      },
+      [
+        "建功里"
+      ]
+    ],
+    [
+      "ddb6166ba435346468723da2",
+      "2026-11-28:council:10005:08:苗栗市:文山里",
+      [
+        "0062",
+        "0063",
+        "0064",
+        "0065"
+      ],
+      {
+        "ballots_cast": 17,
+        "invalid_votes": 1,
+        "registered_voters": 23,
+        "valid_votes": 16
+      },
+      {
+        "council:10005:08:001": 9,
+        "council:10005:08:002": 7
+      },
+      [
+        "文山里"
+      ]
+    ],
+    [
+      "f16c02f99b6d78e5cd65a70c",
+      "2026-11-28:council:10005:08:苗栗市:文聖里",
+      [
+        "0066",
+        "0067",
+        "0068",
+        "0069"
+      ],
+      {
+        "ballots_cast": 17,
+        "invalid_votes": 1,
+        "registered_voters": 20,
+        "valid_votes": 16
+      },
+      {
+        "council:10005:08:001": 8,
+        "council:10005:08:002": 8
+      },
+      [
+        "文聖里"
+      ]
+    ],
+    [
+      "2f23631e894b486376bff6f3",
+      "2026-11-28:council:10005:08:苗栗市:新川里",
+      [
+        "0070"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 0
+      },
+      [
+        "新川里"
+      ]
+    ],
+    [
+      "37f136bdf3495bc66fa91f4c",
+      "2026-11-28:council:10005:08:苗栗市:新苗里、玉苗里",
+      [
+        "0019"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 0
+      },
+      [
+        "新苗里",
+        "玉苗里"
+      ]
+    ],
+    [
+      "47f9c19033fdf6243238d041",
+      "2026-11-28:council:10005:08:苗栗市:新英里",
+      [
+        "0073",
+        "0074"
+      ],
+      {
+        "ballots_cast": 8,
+        "invalid_votes": 0,
+        "registered_voters": 13,
+        "valid_votes": 8
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 4
+      },
+      [
+        "新英里"
+      ]
+    ],
+    [
+      "6fe060a6dd0dd5c8c5346e62",
+      "2026-11-28:council:10005:08:苗栗市:水源里",
+      [
+        "0023",
+        "0024",
+        "0025"
+      ],
+      {
+        "ballots_cast": 14,
+        "invalid_votes": 1,
+        "registered_voters": 28,
+        "valid_votes": 13
+      },
+      {
+        "council:10005:08:001": 8,
+        "council:10005:08:002": 5
+      },
+      [
+        "水源里"
+      ]
+    ],
+    [
+      "e05e0f8530a40c7a4425c887",
+      "2026-11-28:council:10005:08:苗栗市:清華里",
+      [
+        "0030",
+        "0031",
+        "0032"
+      ],
+      {
+        "ballots_cast": 10,
+        "invalid_votes": 0,
+        "registered_voters": 14,
+        "valid_votes": 10
+      },
+      {
+        "council:10005:08:001": 6,
+        "council:10005:08:002": 4
+      },
+      [
+        "清華里"
+      ]
+    ],
+    [
+      "00634db81df6a55ee45c9ceb",
+      "2026-11-28:council:10005:08:苗栗市:福安里",
+      [
+        "0047",
+        "0048",
+        "0049"
+      ],
+      {
+        "ballots_cast": 24,
+        "invalid_votes": 0,
+        "registered_voters": 35,
+        "valid_votes": 24
+      },
+      {
+        "council:10005:08:001": 16,
+        "council:10005:08:002": 8
+      },
+      [
+        "福安里"
+      ]
+    ],
+    [
+      "776286c719c53f3a34f6e519",
+      "2026-11-28:council:10005:08:苗栗市:維新里",
+      [
+        "0006",
+        "0007",
+        "0008"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 15,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 4
+      },
+      [
+        "維新里"
+      ]
+    ],
+    [
+      "efa5bacb626fff9a7607663a",
+      "2026-11-28:council:10005:08:苗栗市:維祥里",
+      [
+        "0003",
+        "0004",
+        "0005"
+      ],
+      {
+        "ballots_cast": 7,
+        "invalid_votes": 1,
+        "registered_voters": 10,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 2
+      },
+      [
+        "維祥里"
+      ]
+    ],
+    [
+      "f536a440401e70b3e588f6ab",
+      "2026-11-28:council:10005:08:苗栗市:青苗里",
+      [
+        "0002"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 1
+      },
+      [
+        "青苗里"
+      ]
+    ],
+    [
+      "dab45b54aa8ef20a97c5992d",
+      "2026-11-28:council:10005:08:西湖鄉:三湖村、湖東村",
+      [
+        "0159"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 5
+      },
+      [
+        "三湖村",
+        "湖東村"
+      ]
+    ],
+    [
+      "c4e76255a51c7393282f1761",
+      "2026-11-28:council:10005:08:西湖鄉:二湖村",
+      [
+        "0160"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 6
+      },
+      [
+        "二湖村"
+      ]
+    ],
+    [
+      "28b12de88818cd82e08cc169",
+      "2026-11-28:council:10005:08:西湖鄉:四湖村",
+      [
+        "0155"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 1
+      },
+      [
+        "四湖村"
+      ]
+    ],
+    [
+      "06a9718c6f6d1bc70383f252",
+      "2026-11-28:council:10005:08:西湖鄉:高埔村",
+      [
+        "0152"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 2
+      },
+      [
+        "高埔村"
+      ]
+    ],
+    [
+      "ed74c375b2e8bfda27ea6e57",
+      "2026-11-28:council:10005:08:通霄鎮:五南里",
+      [
+        "0185",
+        "0186"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 12,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 2
+      },
+      [
+        "五南里"
+      ]
+    ],
+    [
+      "2cf3230f55be8c0d38d90594",
+      "2026-11-28:council:10005:08:通霄鎮:內湖里、福源里",
+      [
+        "0175"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 3
+      },
+      [
+        "內湖里",
+        "福源里"
+      ]
+    ],
+    [
+      "5ff705791d328bae4256c0da",
+      "2026-11-28:council:10005:08:通霄鎮:城北里、福興里",
+      [
+        "0180"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 2
+      },
+      [
+        "城北里",
+        "福興里"
+      ]
+    ],
+    [
+      "1f3acc14c7da327e7e1da49d",
+      "2026-11-28:council:10005:08:通霄鎮:平元里、通東里",
+      [
+        "0161"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 2
+      },
+      [
+        "平元里",
+        "通東里"
+      ]
+    ],
+    [
+      "efab01f3604f5d08d02b2d56",
+      "2026-11-28:council:10005:08:造橋鄉:大西村",
+      [
+        "0276",
+        "0277",
+        "0278"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 1
+      },
+      [
+        "大西村"
+      ]
+    ],
+    [
+      "39e9cdab3caa3721895e447e",
+      "2026-11-28:council:10005:08:造橋鄉:朝陽村、談文村",
+      [
+        "0281"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 1
+      },
+      [
+        "朝陽村",
+        "談文村"
+      ]
+    ],
+    [
+      "df5add3b455cd7da7b46d8a1",
+      "2026-11-28:council:10005:08:造橋鄉:豐湖村",
+      [
+        "0275"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 0
+      },
+      [
+        "豐湖村"
+      ]
+    ],
+    [
+      "51f0a00b7c6c4aee1c739edf",
+      "2026-11-28:council:10005:08:造橋鄉:造橋村",
+      [
+        "0272",
+        "0273"
+      ],
+      {
+        "ballots_cast": 17,
+        "invalid_votes": 1,
+        "registered_voters": 24,
+        "valid_votes": 16
+      },
+      {
+        "council:10005:08:001": 10,
+        "council:10005:08:002": 6
+      },
+      [
+        "造橋村"
+      ]
+    ],
+    [
+      "3f1c2fdb9b5a92a588c64e68",
+      "2026-11-28:council:10005:08:銅鑼鄉:九湖村",
+      [
+        "0125"
+      ],
+      {
+        "ballots_cast": 9,
+        "invalid_votes": 0,
+        "registered_voters": 12,
+        "valid_votes": 9
+      },
+      {
+        "council:10005:08:001": 6,
+        "council:10005:08:002": 3
+      },
+      [
+        "九湖村"
+      ]
+    ],
+    [
+      "de7bcec7b8fbe3c8efc80ffa",
+      "2026-11-28:council:10005:08:銅鑼鄉:樟樹村",
+      [
+        "0124"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 1
+      },
+      [
+        "樟樹村"
+      ]
+    ],
+    [
+      "9cfc0af29bd91b40be465f69",
+      "2026-11-28:council:10005:08:銅鑼鄉:福興村",
+      [
+        "0126"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 10,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 2
+      },
+      [
+        "福興村"
+      ]
+    ],
+    [
+      "9f3eff2d7b627988f5fc71da",
+      "2026-11-28:council:10005:08:頭份市:上埔里",
+      [
+        "0374",
+        "0375"
+      ],
+      {
+        "ballots_cast": 7,
+        "invalid_votes": 0,
+        "registered_voters": 22,
+        "valid_votes": 7
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 5
+      },
+      [
+        "上埔里"
+      ]
+    ],
+    [
+      "ba98b220b6db84fd9a815c14",
+      "2026-11-28:council:10005:08:頭份市:上興里",
+      [
+        "0388",
+        "0389"
+      ],
+      {
+        "ballots_cast": 11,
+        "invalid_votes": 0,
+        "registered_voters": 45,
+        "valid_votes": 11
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 7
+      },
+      [
+        "上興里"
+      ]
+    ],
+    [
+      "d667a855f124c62a4b2a4f98",
+      "2026-11-28:council:10005:08:頭份市:下興里、和平里",
+      [
+        "0391"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 15,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 1
+      },
+      [
+        "下興里",
+        "和平里"
+      ]
+    ],
+    [
+      "31c55b977db8068b47ee7171",
+      "2026-11-28:council:10005:08:頭份市:仁愛里",
+      [
+        "0386",
+        "0387"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 14,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 1
+      },
+      [
+        "仁愛里"
+      ]
+    ],
+    [
+      "0a3c8186339a09a430a720f3",
+      "2026-11-28:council:10005:08:頭份市:信義里",
+      [
+        "0385"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 0
+      },
+      [
+        "信義里"
+      ]
+    ],
+    [
+      "62791e255a00b7248a62c866",
+      "2026-11-28:council:10005:08:頭份市:土牛里",
+      [
+        "0376"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 3
+      },
+      {
+        "council:10005:08:001": 2,
+        "council:10005:08:002": 1
+      },
+      [
+        "土牛里"
+      ]
+    ],
+    [
+      "1e8f620291210d311ae51159",
+      "2026-11-28:council:10005:08:頭份市:尖下里",
+      [
+        "0436",
+        "0437"
+      ],
+      {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 15,
+        "valid_votes": 5
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 4
+      },
+      [
+        "尖下里"
+      ]
+    ],
+    [
+      "98e104c0062150154b959b35",
+      "2026-11-28:council:10005:08:頭份市:尖山里",
+      [
+        "0434"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 1
+      },
+      [
+        "尖山里"
+      ]
+    ],
+    [
+      "013bb0060a13cf21509bbf63",
+      "2026-11-28:council:10005:08:頭份市:民族里",
+      [
+        "0418",
+        "0419"
+      ],
+      {
+        "ballots_cast": 7,
+        "invalid_votes": 1,
+        "registered_voters": 14,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 4,
+        "council:10005:08:002": 2
+      },
+      [
+        "民族里"
+      ]
+    ],
+    [
+      "efe9b08bfce3ee6e8633945f",
+      "2026-11-28:council:10005:08:頭份市:民生里",
+      [
+        "0431",
+        "0432"
+      ],
+      {
+        "ballots_cast": 10,
+        "invalid_votes": 0,
+        "registered_voters": 20,
+        "valid_votes": 10
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 10
+      },
+      [
+        "民生里"
+      ]
+    ],
+    [
+      "c9a02bfc3094c6a5deb09f06",
+      "2026-11-28:council:10005:08:頭份市:興安里",
+      [
+        "0373"
+      ],
+      {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 0
+      },
+      [
+        "興安里"
+      ]
+    ],
+    [
+      "73c8535b2f6f8e50d2158645",
+      "2026-11-28:council:10005:08:頭份市:蘆竹里",
+      [
+        "0433"
+      ],
+      {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 12,
+        "valid_votes": 4
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 1
+      },
+      [
+        "蘆竹里"
+      ]
+    ],
+    [
+      "1817684040ac691e61ce4183",
+      "2026-11-28:council:10005:08:頭屋鄉:北坑村",
+      [
+        "0112"
+      ],
+      {
+        "ballots_cast": 6,
+        "invalid_votes": 0,
+        "registered_voters": 6,
+        "valid_votes": 6
+      },
+      {
+        "council:10005:08:001": 3,
+        "council:10005:08:002": 3
+      },
+      [
+        "北坑村"
+      ]
+    ],
+    [
+      "e4d33805b0dd7c58789a9c9c",
+      "2026-11-28:council:10005:08:頭屋鄉:曲洞村、飛鳳村",
+      [
+        "0113"
+      ],
+      {
+        "ballots_cast": 3,
+        "invalid_votes": 1,
+        "registered_voters": 3,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 0,
+        "council:10005:08:002": 2
+      },
+      [
+        "曲洞村",
+        "飛鳳村"
+      ]
+    ],
+    [
+      "40386cf03b5152bff3344c6b",
+      "2026-11-28:council:10005:08:頭屋鄉:象山村",
+      [
+        "0115",
+        "0116"
+      ],
+      {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 2
+      },
+      {
+        "council:10005:08:001": 1,
+        "council:10005:08:002": 1
+      },
+      [
+        "象山村"
+      ]
+    ]
+  ],
+  "queue": {
+    "artifactId": 17817608440,
+    "artifactSha256": "a9ff0de5e61f73a9c15168d480a9393b23a17fe9ac2db8fa593d276e1fab3d13",
+    "archiveBytes": 10910839,
+    "originalKeysAllPending": [
+      "village:2026-council-mountain:10005:10005010",
+      "village:2026-council-mountain:10005:10005020",
+      "village:2026-council-mountain:10005:10005030",
+      "village:2026-council-mountain:10005:10005050",
+      "village:2026-council-mountain:10005:10005060",
+      "village:2026-council-mountain:10005:10005070",
+      "village:2026-council-mountain:10005:10005090",
+      "village:2026-council-mountain:10005:10005100",
+      "village:2026-council-mountain:10005:10005110",
+      "village:2026-council-mountain:10005:10005120",
+      "village:2026-council-mountain:10005:10005130",
+      "village:2026-council-mountain:10005:10005140",
+      "village:2026-council-mountain:10005:10005150",
+      "village:2026-council-mountain:10005:10005160",
+      "village:2026-council-mountain:10005:10005170",
+      "village:2026-council-plains:10005:10005010",
+      "village:2026-council-plains:10005:10005020",
+      "village:2026-council-plains:10005:10005030",
+      "village:2026-council-plains:10005:10005050",
+      "village:2026-council-plains:10005:10005060",
+      "village:2026-council-plains:10005:10005070",
+      "village:2026-council-plains:10005:10005080",
+      "village:2026-council-plains:10005:10005090",
+      "village:2026-council-plains:10005:10005100",
+      "village:2026-council-plains:10005:10005120",
+      "village:2026-council-plains:10005:10005130",
+      "village:2026-council-plains:10005:10005140",
+      "village:2026-council-plains:10005:10005150",
+      "village:2026-council-plains:10005:10005160",
+      "village:2026-council-plains:10005:10005170"
+    ],
+    "countyPendingKeysTotal": 36
+  },
+  "formalIndependentPages": {
+    "release": {
+      "releasePR": 1361,
+      "releaseHead": "a3a64539c1eec1ba1aa416e6d345b3f33e50e179",
+      "mergeSha": "18ba5087253a0a7c2633c10ee1d0dab1b13b07aa",
+      "regressionRun": 51705442695,
+      "visualRun": 51705442694,
+      "pagesRun": 51708137021,
+      "verifyLiveRun": 51708138673
+    },
+    "cacheBust": "18ba5087-833",
+    "verifiedBy": "蛋卷唯一发布执行者独立实际HTTP取回",
+    "files": [
+      {
+        "path": "assets/village-precincts/2026-council-reporting-10005-plains.json",
+        "blob": "fd42ce756058a388c0f901dd4a55a16ec261d6e8",
+        "sha256": "79eb7ea0f38587f7721c2f52e464344e422392e26e94a8feef52eea493230883",
+        "bytes": 64461,
+        "http": 200,
+        "exact": true
+      },
+      {
+        "path": "assets/village-precincts/2026-council-reporting-10005-mountain.json",
+        "blob": "0042dcaffba39f04ce0632d8dda9305bdcf42bf8",
+        "sha256": "34c90f5f5a885cfb7be66f2ec2ace8acbb2e1b1f34372e1ba0f9ec3dfcc1cb82",
+        "bytes": 71420,
+        "http": 200,
+        "exact": true
+      },
+      {
+        "path": "assets/village-elections/2026-council-plains/10005.json",
+        "blob": "0c6c2d8fcd5e7a1dbcfe317c138790c40abd4898",
+        "sha256": "4c3d2f805076ee08db55c82c63c3e9ca73b26c2dc4c4638cb429a16ad19d9d47",
+        "bytes": 324230,
+        "http": 200,
+        "exact": true
+      },
+      {
+        "path": "assets/village-elections/2026-council-mountain/10005.json",
+        "blob": "c3f4ab642264f38544f25ee031a8c9af61d6b921",
+        "sha256": "39100e11c27f23c705b2d30dcc0bb724b91a6e9b4bc2fb99321ba0f9c947e7d8",
+        "bytes": 321724,
+        "http": 200,
+        "exact": true
+      }
+    ]
+  },
+  "originalArtifact": {
+    "artifactId": 16724178295,
+    "bytes": 29095,
+    "sha256": "4e8bc96019dba4b12b4807f2963b5ae8cb76e193fba516c1afac56b7d348da54"
+  },
+  "netNew": {
+    "votes": 0,
+    "stats": 0,
+    "geometry": 0,
+    "completedTasks": 0
+  },
+  "held": {
+    "reportingKey": "5823087abb3181dd595a259e",
+    "reason": "西湖0156三湖村原印全零独立保留；另0159原印龙洞、湖东、二湖，实际法定投票所分组及正式层含三湖村，共4村合报；4+2有效票、2无效、8实投、10选民不得按村分摊。保留153同名不同站、5同站异标签或异值、1正值已映射子集。2026选举日法定边界及原任务键不结案。"
+  }
+}
