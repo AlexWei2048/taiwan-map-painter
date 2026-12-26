@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "base": "8bc07c030961cc217690ca305badb726c4775a7b",
+  "priorResearch": "PR #450 handoff, related location only; no prior Danei event entry located in main by-election registry, independent audit or queue",
+  "contest": {
+    "year": 2006,
+    "office": "township",
+    "county": "臺南縣",
+    "district": "大內鄉",
+    "term": 15,
+    "nature": "re-election",
+    "occurrenceStatus": "confirmed_results_ratified",
+    "scheduledPollingDate": "2006-02-18",
+    "actualPollingDate": null,
+    "resultRatificationDate": "2006-02-23",
+    "excludeFromByElectionCatalog": true,
+    "excludeFromByElectionDenominator": true
+  },
+  "sources": [
+    {
+      "id": "minutes191",
+      "url": "https://web.cec.gov.tw/api/file/a293217a-1ac9-4077-8f06-6de355f5a9ca.pdf#page=3",
+      "article": "https://web.cec.gov.tw/tnec/article/18886",
+      "page": 3,
+      "sha256": "372055d05fe9d7b6b0e3176d0f23ae1519c4b03c68ea964c23bce4a8ab85b697",
+      "meetingDate": "2005-12-26",
+      "locator": "第191次，頁1案由一核准時程；頁3交換意見寫明民國95年2月18日投票日。屬事前日程。"
+    },
+    {
+      "id": "minutes192",
+      "url": "https://web.cec.gov.tw/api/file/c2c414bb-ce1c-4d27-b11d-1aa7291b5ae4.pdf#page=2",
+      "article": "https://web.cec.gov.tw/tnec/article/18885",
+      "page": 2,
+      "sha256": "50eda4462bdb0540b02a02ac30f896230ade45dc438428dea2edfb830544ec36",
+      "meetingDate": "2006-01-27",
+      "locator": "第192次，提案一審查登記候選人資格通過；公開本文無名冊。"
+    },
+    {
+      "id": "minutes193",
+      "url": "https://web.cec.gov.tw/api/file/3464d090-7ec1-4db5-b8f1-3de465c43781.pdf#page=2",
+      "article": "https://web.cec.gov.tw/tnec/article/18884",
+      "page": 2,
+      "sha256": "6e95bbb54d2a1dc155f9c962d63050e5ee4df619eccc55d1cccb38579887a1a3",
+      "meetingDate": "2006-02-23",
+      "locator": "第193次，提案一審議重行選舉結果資料，照案通過。兩頁公開PDF未附結果清冊或重述實際投票日。"
+    },
+    {
+      "id": "control",
+      "url": "https://www.cy.gov.tw/AP_Home/Op_Upload/eDoc/%E5%87%BA%E7%89%88%E5%93%81/97/0970000141009701309b.pdf#page=252",
+      "page": 252,
+      "locator": "12月26日條列本場政治獻金會計報告；張春長等2人。以網頁索引核對原文，PDF直取403，未計算指紋。兩名申報者不是完整合格或上票名單。"
+    },
+    {
+      "id": "town-bulletin",
+      "url": "https://w3fs.tainan.gov.tw/001/Upload/182/relfile/19650/7517705/9ec9035a-f325-4d1e-88b1-4cf23105617b.pdf#page=2",
+      "page": 2,
+      "sha256": "6ef550ea40ff23b9d53dc5097dbe195a3b89e6e8fb8d58da4e2e6fd885c5c71e",
+      "locator": "《新市鄉》鄉公所刊物第2頁，春安報導稱楊信基為大內鄉長。原PDF圖像，姓名由網頁轉錄讀到，不是當選公告。"
+    },
+    {
+      "id": "initial-vacancy",
+      "url": "https://news.tvbs.com.tw/politics/414825",
+      "publicationDate": "2005-12-20",
+      "locator": "原當選人楊玉川於2005-12-19、未就任新屆前去世。報道泛稱補選，與縣選委會法定分類分開。"
+    }
+  ],
+  "candidateLeads": [
+    {
+      "name": "張春長",
+      "source": "control",
+      "proven": "政治獻金報表所列擬參選人",
+      "officialBallotStatus": null,
+      "elected": null,
+      "votes": null
+    },
+    {
+      "name": "楊信基",
+      "source": "town-bulletin",
+      "proven": "同屆後續在任",
+      "possibleWinnerOnly": true,
+      "officialBallotStatus": null,
+      "elected": null,
+      "votes": null
+    }
+  ],
+  "knownGaps": [
+    "實際投票日的事後明示",
+    "第193次提案附件／候選人完整名單、號次、性別、正式推薦及現任狀態",
+    "正式當選公告、逐人得票和四項投票統計"
+  ],
+  "nextLocator": "臺南縣選舉委員會2006-02-23第193次會議提案一附件（大內鄉第15屆鄉長重行選舉選舉結果等相關資料）；另查2月18或19日地方報紙與縣府紙本公報。"
+}

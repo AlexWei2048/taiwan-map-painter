@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "kind": "original research archive only, no import or closure",
+  "researchPR": 452,
+  "researchHead": "492f2a6f2c02b45769018c696b494d896c426a93",
+  "base": "d339e86c34c3dfa0233713f3961598fc279e42a7",
+  "previousPublicBase": "68ccf293c85399d26f86fe688fec19b01b0f5f13",
+  "tree": "1ca69417ab345c1bbb5613fe60f3d094c4260908",
+  "proofScope": "2006 大內鄉第15屆鄉長重行選舉：原研究明确仅发生/法律分类/预定与审定日期；原研究两件照录，不新增补选或正式结果",
+  "archive": [
+    {
+      "path": "reports/research-handoffs/20261208-danei2006-re-election-minutes.md",
+      "blob": "ea5df72a029ab5a4d910eb28acacb5edafd140cd"
+    },
+    {
+      "path": "sources/history-expansion/research/2006-danei-township-re-election/evidence.json",
+      "blob": "50a5a81cfb63af8c83d7aadf8dc05dbb0981a462"
+    }
+  ],
+  "actualOriginals": [
+    {
+      "id": "minutes191",
+      "bytes": 166192,
+      "sha256": "372055d05fe9d7b6b0e3176d0f23ae1519c4b03c68ea964c23bce4a8ab85b697",
+      "page": 3,
+      "observed": "原定2006-02-18投票日，事前时程"
+    },
+    {
+      "id": "minutes192",
+      "bytes": 95497,
+      "sha256": "50eda4462bdb0540b02a02ac30f896230ade45dc438428dea2edfb830544ec36",
+      "page": 2,
+      "observed": "大內鄉第15屆鄉長重行選舉候選人資格審查照案通過，無候選名單"
+    },
+    {
+      "id": "minutes193",
+      "bytes": 88292,
+      "sha256": "6e95bbb54d2a1dc155f9c962d63050e5ee4df619eccc55d1cccb38579887a1a3",
+      "page": 2,
+      "observed": "2006-02-23 提案一重行選舉結果相關資料審議照案通過，公開紀要未附清冊、未明印實際投票日"
+    },
+    {
+      "id": "town-bulletin",
+      "bytes": 12231134,
+      "sha256": "6ef550ea40ff23b9d53dc5097dbe195a3b89e6e8fb8d58da4e2e6fd885c5c71e",
+      "page": 2,
+      "observed": "實際獨立渲染並高清裁圖下右新聞：97年度春安工作指揮中心成立，大內鄉長楊信基（跨行楊/信基）；2008當時在任旁證，不為2006當選公告"
+    },
+    {
+      "id": "initial-vacancy",
+      "bytes": 200963,
+      "sha256": "484d3b190943be911be1ece8feebc185b9f3eabcbeb08687a097204676ce5661",
+      "observed": "2005-12-20 TVBS報道楊玉川前日未及就任死亡，張春長宣佈再參選，報道泛稱補選；依法以三會議正式分類為重行選舉"
+    },
+    {
+      "id": "control",
+      "status": "HTTP403 current direct, prior indexed lead only; no current original fingerprint",
+      "observed": "原研究政治獻金兩人不作正式名冊或候選人數，原轉錄保留"
+    }
+  ],
+  "publicVerification": [
+    {
+      "path": "assets/history-by-elections.json",
+      "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+      "http": 200,
+      "bytes": 1113408,
+      "basis": "actual published prior main, fixed identical bytes in current main"
+    },
+    {
+      "path": "sources/history-by-election-gazette-returns.json",
+      "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d",
+      "http": 200,
+      "bytes": 882708,
+      "basis": "actual published prior main, fixed identical bytes in current main"
+    },
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58",
+      "http": 200,
+      "bytes": 256167,
+      "basis": "actual published prior main, fixed identical bytes in current main"
+    },
+    {
+      "path": "reports/by-election-completeness.json",
+      "blob": "b932ffc9d910c287d9ad8f3837e64b18943cccc6",
+      "http": 200,
+      "bytes": 214634,
+      "basis": "actual published prior main, fixed identical bytes in current main"
+    },
+    {
+      "path": "assets/history-local-2005.json",
+      "blob": "4c86be7e87201f5334503a177874580bc9040bc5",
+      "http": 200,
+      "bytes": 2339467,
+      "basis": "actual published prior main, fixed identical bytes in current main"
+    }
+  ],
+  "fixedDependencies": [
+    {
+      "path": "assets/history-by-elections.json",
+      "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+    },
+    {
+      "path": "sources/history-by-election-gazette-returns.json",
+      "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d"
+    },
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58"
+    },
+    {
+      "path": "reports/by-election-completeness.json",
+      "blob": "b932ffc9d910c287d9ad8f3837e64b18943cccc6"
+    },
+    {
+      "path": "assets/history-local-2005.json",
+      "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+    },
+    {
+      "path": "reports/by-election-official-index-local-check-20261203.json",
+      "blob": "598cd12e051e65c8935acca2ca981bc24fb166d0"
+    },
+    {
+      "path": "reports/by-election-official-live-audit-20261203.json",
+      "blob": "8a203e61c415233d5624af0ca4214bd18f3f143c"
+    },
+    {
+      "path": "sources/history-by-election-independent-audit-20261203.json",
+      "blob": "20ff81571a8e4c731ec24c8e2d3b4ed0bd451878"
+    },
+    {
+      "path": "AGENTS.md",
+      "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+    },
+    {
+      "path": "docs/election-data-standard.md",
+      "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+    },
+    {
+      "path": "config/election-data-requirements.json",
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+    },
+    {
+      "path": "docs/collaboration-v2.md",
+      "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+    },
+    {
+      "path": "docs/release-process.md",
+      "blob": "5c25a32088775c46af8451c880e0115337442b66"
+    },
+    {
+      "path": "scripts/pr_review_cache.py",
+      "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+    }
+  ],
+  "catalogCheck": {
+    "knownByElectionContests": 167,
+    "activeQueueTasks": 101,
+    "electionCatalogMatches": 0,
+    "gazetteMatches": 0,
+    "queueMatches": 0,
+    "completenessMatches": 0,
+    "independentAuditMatches": 0,
+    "regular2005": {
+      "candidateVotes": [
+        {
+          "name": "張春長",
+          "votes": 3326,
+          "elected": false
+        },
+        {
+          "name": "楊玉川",
+          "votes": 3486,
+          "elected": true
+        }
+      ],
+      "notTransferredTo2006": true
+    }
+  },
+  "retainedGaps": [
+    "2006實際投票日事後明示",
+    "193次會議提案一附件、完整候選人名冊、號次、性別、推薦、現任身份",
+    "正式當選公告、逐人票數及四項投票統計",
+    "監察院原件直接重取"
+  ],
+  "releasePrevious": {
+    "releasePR": 1385,
+    "releaseHead": "bbafc311d81ecd06568b679c36c005b6298efc02",
+    "mergeSha": "68ccf293c85399d26f86fe688fec19b01b0f5f13",
+    "regressionRun": 51908153385,
+    "visualRun": 51908153400,
+    "pagesRun": 51909834864,
+    "verifyLiveRun": 51909836541,
+    "status": "success"
+  },
+  "closureApproved": false,
+  "scope": "research_archive",
+  "formalValues": 0,
+  "mapChanges": 0,
+  "taskDelta": 0,
+  "byElectionDenominatorDelta": 0,
+  "limits": [
+    "不當作已收錄正式場次或完整度提升；正式研究歸檔若需新PR結案须按受控scope规则重新核定，不绕过保護",
+    "本候選不改cache、生產、四隊列或任何既有審計值。"
+  ]
+}
