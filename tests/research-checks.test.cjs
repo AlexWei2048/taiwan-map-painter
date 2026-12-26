@@ -49,11 +49,13 @@ test('Reconcile each keyed vote and profile against the pinned production inputs
 });
 
 test('Expanded comparisons keep field boundaries, accounting and unique rows',()=>{
- const counts={得票:0,性别:0,席次:0,投票统计:0};
+ const counts={得票:0,性别:0,席次:0,投票统计:0,选举人数:0,对应关系:0,当选记录:0};
  for(const [n,groups]of Object.entries(batches)){
   assert(!tables[n]);
   for(const g of groups){
    assert(g.files.length&&g.source&&g.rows.length);
+   for(const file of [g.source,...g.files])assert.match(file,/^(?:sources|assets|reports)\/[A-Za-z0-9_./-]+$/);
+   assert.equal(groups.filter(x=>x.title===g.title&&x.source===g.source).length,1);
    const seen=new Set();
    for(const [name,v,s]of g.rows){
     assert(!seen.has(name));seen.add(name);
@@ -65,7 +67,7 @@ test('Expanded comparisons keep field boundaries, accounting and unique rows',()
    }
   }
  }
- assert.deepEqual(counts,{得票:7101,性别:451,席次:1190,投票统计:3532});
+ assert.deepEqual(counts,{得票:12669,性别:481,席次:1498,投票统计:6872,选举人数:332,对应关系:808,当选记录:79});
  assert.match(items[200].note,/1,106.*1,776/);assert.match(items[340].note,/25,352.*24,352/);
  assert.equal(batches[200].length,1);assert(batches[340][0].rows.every(x=>!x[2].length));
  const units=[329,330,332].flatMap(n=>batches[n]).flatMap(g=>g.rows);
@@ -96,4 +98,37 @@ test('Research viewer supports a direct PR link, lazy tables, search and paging'
  nodes.query.value='林口';nodes.query.oninput();
  assert(nodes.list.children.some(x=>x.children[0].textContent.includes('#340')));
  nodes.query.value='';nodes.query.oninput();nodes.next.onclick();assert.equal(nodes.page.textContent,'2 / 24');
+});
+
+test('Check both 2026 Miaoli returns by candidate ID, historic allocation and official number',()=>{
+ for(const [office,source] of [['council','council-village-rollup.json'],['township','township-village-rollup.json']]){
+  const data=JSON.parse(read('assets/village-elections/2026-'+office+'-regional/10005.json'));
+  const keys=new Map(data.units.map(u=>[u.townOfficial+' · '+u.nameOfficial,u]));
+  const candidates=new Map(data.candidates.map(x=>[x.number+' '+x.name,x.id]));
+  const seen=new Set();
+  for(const g of batches[746].filter(g=>g.source.endsWith('/'+source))){
+   for(const [name,v,s] of g.rows){
+    assert(!seen.has(name));seen.add(name);
+    const target=keys.get(name),stats=target.statistics,votes=new Map(target.votes);
+    assert.deepEqual(s,[stats.registered_voters,stats.ballots_cast,stats.valid_votes,stats.invalid_votes]);
+    assert.deepEqual(v,g.labels.map(label=>votes.get(candidates.get(label))));
+    assert.equal(v.reduce((a,b)=>a+b,0),s[2]);
+   }
+  }
+  assert.equal(seen.size,277);
+ }
+});
+test('Mappings are limited to mayoral precinct IDs and reference geography',()=>{
+ for(const [n,code,size,stations]of [[701,'10009',392,638],[702,'10014',139,236]]){
+  const units=JSON.parse(read('assets/village-elections/2026-mayor-regional/'+code+'.json')).units;
+  const keyed=new Map(units.map(x=>[x.townOfficial+' · '+x.nameOfficial,x.stationIds.slice().sort().join('、')]));
+  const refs=batches[n][0].rows;
+  assert.equal(refs.length,size);
+  for(const [k,ids]of refs)assert.equal(ids[0],keyed.get(k));
+  assert.equal(new Set(refs.flatMap(x=>x[1][0].split('、'))).size,stations);
+ }
+ assert.match(items[755].note,/参考图/);
+ assert.equal(batches[183].find(t=>t.field==='当选记录').rows.length,79);
+ assert.equal(batches[708].flatMap(t=>t.rows).length,80);
+ assert.equal(batches[583][0].rows.length,29);
 });
