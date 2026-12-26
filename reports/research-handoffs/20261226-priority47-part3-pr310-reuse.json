@@ -1,0 +1,1964 @@
+{
+  "schemaVersion": 1,
+  "number": 310,
+  "head": "115c5ef404a8ef16ecca2f3d22f56d49947747b5",
+  "githubState": "closed-merged",
+  "reviewBase": "b7c1d74f9769456efeae8b064ebb0d7475b80353",
+  "liveProofMain": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+  "referenceRelease": {
+    "releasePR": 1388,
+    "releaseHead": "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+    "mergeSha": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+    "regressionRun": 51919095982,
+    "visualRun": 51919095905,
+    "pagesRun": 51920747585,
+    "verifyLiveRun": 51920749488,
+    "status": "success"
+  },
+  "classification": "existing formal values reused and independently reverified; no new fields",
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/2005-taitung-council-bulletin.md",
+      "original": "454e99346458f9d0e13bfa3d50c58eb453e6885f",
+      "current": "9b2621c1691256b21c54b6928349c3c09f9be426"
+    },
+    {
+      "path": "sources/history-expansion/research/2005-taitung-council-bulletin/bulletin-roster.csv",
+      "original": "125a84c25d18c3b7e46950a116a2a43f29d68c9d",
+      "current": "125a84c25d18c3b7e46950a116a2a43f29d68c9d"
+    },
+    {
+      "path": "sources/history-expansion/research/2005-taitung-council-bulletin/findings.json",
+      "original": "4afcd42af29fd5f74b86e3156314bbfd8421695b",
+      "current": "4afcd42af29fd5f74b86e3156314bbfd8421695b"
+    },
+    {
+      "path": "sources/history-expansion/research/2005-taitung-council-bulletin/nccu-town-votes.csv",
+      "original": "6dd24c2724db2b7c7556a48ae677ab072611bb68",
+      "current": "6dd24c2724db2b7c7556a48ae677ab072611bb68"
+    },
+    {
+      "path": "sources/history-expansion/research/2005-taitung-council-bulletin/sources.json",
+      "original": "e3bf70ebb2853f1af261dd54fa4b8bbd8a09a464",
+      "current": "e3bf70ebb2853f1af261dd54fa4b8bbd8a09a464"
+    },
+    {
+      "path": "sources/history-expansion/research/2005-taitung-council-bulletin/verify.py",
+      "original": "bf8a41309333d9736bdc660206420d74cc14cea8",
+      "current": "bf8a41309333d9736bdc660206420d74cc14cea8"
+    }
+  ],
+  "freshOfficialBulletinDownloads": [
+    {
+      "file": "tt1.pdf",
+      "status": 200,
+      "bytes": 9461350,
+      "sha256": "a299a883a0064d99ca982d67af4146b662baf8f7ca7d4382017bb2f10e72850c",
+      "matchesPriorFingerprint": true
+    },
+    {
+      "file": "tt2.pdf",
+      "status": 200,
+      "bytes": 8210403,
+      "sha256": "bc64ea80ac46d4e7abf4df3f585952126371ad679020b9eed498536abd4a4fe5",
+      "matchesPriorFingerprint": true
+    },
+    {
+      "file": "tt3.pdf",
+      "status": 200,
+      "bytes": 7295907,
+      "sha256": "e098066edb9b1dc44b891c24f0c3ab2829dc2713ff6d06b412e59713f984641d",
+      "matchesPriorFingerprint": true
+    },
+    {
+      "file": "tt4.pdf",
+      "status": 200,
+      "bytes": 7321422,
+      "sha256": "eaa5b80820f59cf36358a22e270f611d42fbe1bf0d3481559310f91405565ebf",
+      "matchesPriorFingerprint": true
+    },
+    {
+      "file": "tt5.pdf",
+      "status": 200,
+      "bytes": 8472907,
+      "sha256": "d5c036077932da928d2ac7e07854530812039555e34b7f30ea99a19dd677e890",
+      "matchesPriorFingerprint": true
+    },
+    {
+      "file": "tt6.pdf",
+      "status": 200,
+      "bytes": 6474965,
+      "sha256": "eabe4b21a6a12a038f13cf0bec287c2877a4cf88362973197456d176f951d84f",
+      "matchesPriorFingerprint": true
+    }
+  ],
+  "candidateReview": {
+    "printedEntries": 71,
+    "deduplicated": 61,
+    "genderVerified": 61,
+    "reportedOccupationIncumbencyPositiveVerified": 13,
+    "nonblankAffiliationLabelsMatched": 40,
+    "formalRecommendationNotAsserted": true,
+    "entries": [
+      {
+        "k": "1|1",
+        "printed": "饒慶鈴",
+        "actual": "饒慶鈴",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|2",
+        "printed": "呂源明",
+        "actual": "呂源明",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|3",
+        "printed": "田石雄",
+        "actual": "田石雄",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|4",
+        "printed": "劉文等",
+        "actual": "劉文等",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|5",
+        "printed": "謝明珠",
+        "actual": "謝明珠",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|6",
+        "printed": "鄭安定",
+        "actual": "鄭安定",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|7",
+        "printed": "施向青",
+        "actual": "施向青",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|8",
+        "printed": "李建智",
+        "actual": "李建智",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|9",
+        "printed": "林參天",
+        "actual": "林參天",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|10",
+        "printed": "吳穎政",
+        "actual": "吳穎政",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|11",
+        "printed": "朱建銘",
+        "actual": "朱建銘",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|12",
+        "printed": "張國洲",
+        "actual": "張國洲",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|13",
+        "printed": "徐秋蓉",
+        "actual": "徐秋蓉",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|14",
+        "printed": "黃秋",
+        "actual": "黃秋",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|15",
+        "printed": "王飛龍",
+        "actual": "王飛龍",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|16",
+        "printed": "莊正宏",
+        "actual": "莊正宏",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|17",
+        "printed": "賴嘉祥",
+        "actual": "賴嘉祥",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "1|18",
+        "printed": "陳顯興",
+        "actual": "陳顯興",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "2|1",
+        "printed": "曾宏賢",
+        "actual": "曾宏賢",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "2|2",
+        "printed": "張卓然",
+        "actual": "張卓然",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "7|1",
+        "printed": "余明德",
+        "actual": "余明德",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "7|2",
+        "printed": "林光義",
+        "actual": "林光義",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "7|3",
+        "printed": "許秋清",
+        "actual": "許秋清",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "7|4",
+        "printed": "林秀芳",
+        "actual": "林秀芳",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "7|5",
+        "printed": "蔡義勇",
+        "actual": "蔡義勇",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "7|6",
+        "printed": "江堅壽",
+        "actual": "江堅壽",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "8|1",
+        "printed": "林錦章",
+        "actual": "林錦章",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "8|2",
+        "printed": "林光雄",
+        "actual": "林光雄",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "10|1",
+        "printed": "蔡清德",
+        "actual": "蔡清德",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "10|2",
+        "printed": "胡秋金",
+        "actual": "胡秋金",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "3|1",
+        "printed": "許進榮",
+        "actual": "許進榮",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "3|2",
+        "printed": "邱一郎",
+        "actual": "邱一郎",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "3|3",
+        "printed": "張順貴",
+        "actual": "張順貴",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "9|1",
+        "printed": "陳幸民",
+        "actual": "陳幸民",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "9|2",
+        "printed": "曾金福",
+        "actual": "曾金福",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "9|3",
+        "printed": "劉純歌",
+        "actual": "劉純歌",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "9|4",
+        "printed": "嚴亞美",
+        "actual": "嚴亞美",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "9|5",
+        "printed": "林富雄",
+        "actual": "林富雄",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "9|6",
+        "printed": "余文博",
+        "actual": "余文博",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "4|1",
+        "printed": "張茂益",
+        "actual": "張茂益",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "4|2",
+        "printed": "李振源",
+        "actual": "李振源",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "4|3",
+        "printed": "徐良坤",
+        "actual": "徐良坤",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "4|4",
+        "printed": "林惠就",
+        "actual": "林惠就",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "4|5",
+        "printed": "羅憲宏",
+        "actual": "羅憲宏",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "11|1",
+        "printed": "余秀芳",
+        "actual": "余秀芳",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "11|2",
+        "printed": "邱強永",
+        "actual": "邱強永",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "11|3",
+        "printed": "余忠義",
+        "actual": "余忠義",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "11|4",
+        "printed": "胡文仁",
+        "actual": "胡文仁",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "5|1",
+        "printed": "李錦慧",
+        "actual": "李錦慧",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "5|2",
+        "printed": "黃茂祥",
+        "actual": "黃茂祥",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "12|1",
+        "printed": "宋賢一",
+        "actual": "宋賢一",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "13|1",
+        "printed": "林文川",
+        "actual": "林文川",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "13|2",
+        "printed": "張正雄",
+        "actual": "張正雄",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "13|3",
+        "printed": "朱連濟",
+        "actual": "朱連濟",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "6|1",
+        "printed": "陳·藍姆洛",
+        "actual": "陳‧藍姆洛",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "6|2",
+        "printed": "洪玫璉",
+        "actual": "洪玫璉",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "6|3",
+        "printed": "王清堅",
+        "actual": "王清堅",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "6|4",
+        "printed": "陳來福",
+        "actual": "陳來福",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "6|5",
+        "printed": "田賢生",
+        "actual": "田賢生",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "14|1",
+        "printed": "江多利",
+        "actual": "江多利",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      },
+      {
+        "k": "14|2",
+        "printed": "鍾趖波",
+        "actual": "鍾趖波",
+        "nameEqual": true,
+        "genderEqual": true,
+        "affiliationEqual": true,
+        "roleEqual": true
+      }
+    ]
+  },
+  "runtimeReview": {
+    "townCandidateVoteCells": 102,
+    "printedRates": 102,
+    "matchedRows": [
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "1",
+        273,
+        273,
+        "1.48%",
+        "1.48%"
+      ],
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "2",
+        953,
+        953,
+        "5.15%",
+        "5.15%"
+      ],
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "3",
+        6051,
+        6051,
+        "32.73%",
+        "32.73%"
+      ],
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "4",
+        1009,
+        1009,
+        "5.46%",
+        "5.46%"
+      ],
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "5",
+        365,
+        365,
+        "1.97%",
+        "1.97%"
+      ],
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "6",
+        116,
+        116,
+        "0.63%",
+        "0.63%"
+      ],
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "7",
+        1469,
+        1469,
+        "7.95%",
+        "7.95%"
+      ],
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "8",
+        660,
+        660,
+        "3.57%",
+        "3.57%"
+      ],
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "9",
+        5746,
+        5746,
+        "31.08%",
+        "31.08%"
+      ],
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "10",
+        1114,
+        1114,
+        "6.03%",
+        "6.03%"
+      ],
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "11",
+        46,
+        46,
+        "0.25%",
+        "0.25%"
+      ],
+      [
+        "云林县",
+        "5",
+        "麥寮鄉",
+        "12",
+        685,
+        685,
+        "3.71%",
+        "3.71%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "1",
+        328,
+        328,
+        "3.47%",
+        "3.47%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "2",
+        933,
+        933,
+        "9.86%",
+        "9.86%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "3",
+        813,
+        813,
+        "8.59%",
+        "8.59%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "4",
+        123,
+        123,
+        "1.3%",
+        "1.3%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "5",
+        586,
+        586,
+        "6.19%",
+        "6.19%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "6",
+        72,
+        72,
+        "0.76%",
+        "0.76%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "7",
+        3133,
+        3133,
+        "33.1%",
+        "33.1%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "8",
+        719,
+        719,
+        "7.6%",
+        "7.6%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "9",
+        488,
+        488,
+        "5.16%",
+        "5.16%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "10",
+        714,
+        714,
+        "7.54%",
+        "7.54%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "11",
+        51,
+        51,
+        "0.54%",
+        "0.54%"
+      ],
+      [
+        "云林县",
+        "5",
+        "東勢鄉",
+        "12",
+        1506,
+        1506,
+        "15.91%",
+        "15.91%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "1",
+        334,
+        334,
+        "2.27%",
+        "2.27%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "2",
+        1430,
+        1430,
+        "9.71%",
+        "9.71%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "3",
+        1038,
+        1038,
+        "7.05%",
+        "7.05%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "4",
+        182,
+        182,
+        "1.24%",
+        "1.24%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "5",
+        2244,
+        2244,
+        "15.24%",
+        "15.24%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "6",
+        83,
+        83,
+        "0.56%",
+        "0.56%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "7",
+        824,
+        824,
+        "5.6%",
+        "5.6%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "8",
+        3966,
+        3966,
+        "26.94%",
+        "26.94%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "9",
+        311,
+        311,
+        "2.11%",
+        "2.11%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "10",
+        2627,
+        2627,
+        "17.84%",
+        "17.84%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "11",
+        580,
+        580,
+        "3.94%",
+        "3.94%"
+      ],
+      [
+        "云林县",
+        "5",
+        "臺西鄉",
+        "12",
+        1104,
+        1104,
+        "7.5%",
+        "7.5%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "1",
+        2367,
+        2367,
+        "16.81%",
+        "16.81%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "2",
+        4652,
+        4652,
+        "33.04%",
+        "33.04%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "3",
+        378,
+        378,
+        "2.68%",
+        "2.68%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "4",
+        156,
+        156,
+        "1.11%",
+        "1.11%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "5",
+        622,
+        622,
+        "4.42%",
+        "4.42%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "6",
+        581,
+        581,
+        "4.13%",
+        "4.13%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "7",
+        734,
+        734,
+        "5.21%",
+        "5.21%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "8",
+        569,
+        569,
+        "4.04%",
+        "4.04%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "9",
+        204,
+        204,
+        "1.45%",
+        "1.45%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "10",
+        609,
+        609,
+        "4.32%",
+        "4.32%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "11",
+        73,
+        73,
+        "0.52%",
+        "0.52%"
+      ],
+      [
+        "云林县",
+        "5",
+        "四湖鄉",
+        "12",
+        3136,
+        3136,
+        "22.27%",
+        "22.27%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "1",
+        2970,
+        2970,
+        "6.91%",
+        "6.91%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "2",
+        350,
+        350,
+        "0.81%",
+        "0.81%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "3",
+        2622,
+        2622,
+        "6.1%",
+        "6.1%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "4",
+        1014,
+        1014,
+        "2.36%",
+        "2.36%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "5",
+        3339,
+        3339,
+        "7.77%",
+        "7.77%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "6",
+        2413,
+        2413,
+        "5.62%",
+        "5.62%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "7",
+        2966,
+        2966,
+        "6.9%",
+        "6.9%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "8",
+        3884,
+        3884,
+        "9.04%",
+        "9.04%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "9",
+        2084,
+        2084,
+        "4.85%",
+        "4.85%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "10",
+        647,
+        647,
+        "1.51%",
+        "1.51%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "11",
+        2128,
+        2128,
+        "4.95%",
+        "4.95%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "12",
+        4480,
+        4480,
+        "10.43%",
+        "10.43%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "13",
+        2569,
+        2569,
+        "5.98%",
+        "5.98%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "14",
+        3236,
+        3236,
+        "7.53%",
+        "7.53%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "15",
+        2651,
+        2651,
+        "6.17%",
+        "6.17%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "16",
+        445,
+        445,
+        "1.04%",
+        "1.04%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "17",
+        2527,
+        2527,
+        "5.88%",
+        "5.88%"
+      ],
+      [
+        "台东县",
+        "1",
+        "臺東市",
+        "18",
+        2647,
+        2647,
+        "6.16%",
+        "6.16%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "1",
+        54,
+        54,
+        "3.9%",
+        "3.9%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "2",
+        13,
+        13,
+        "0.94%",
+        "0.94%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "3",
+        353,
+        353,
+        "25.52%",
+        "25.52%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "4",
+        5,
+        5,
+        "0.36%",
+        "0.36%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "5",
+        153,
+        153,
+        "11.06%",
+        "11.06%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "6",
+        139,
+        139,
+        "10.05%",
+        "10.05%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "7",
+        58,
+        58,
+        "4.19%",
+        "4.19%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "8",
+        86,
+        86,
+        "6.22%",
+        "6.22%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "9",
+        60,
+        60,
+        "4.34%",
+        "4.34%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "10",
+        7,
+        7,
+        "0.51%",
+        "0.51%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "11",
+        23,
+        23,
+        "1.66%",
+        "1.66%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "12",
+        192,
+        192,
+        "13.88%",
+        "13.88%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "13",
+        21,
+        21,
+        "1.52%",
+        "1.52%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "14",
+        64,
+        64,
+        "4.63%",
+        "4.63%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "15",
+        30,
+        30,
+        "2.17%",
+        "2.17%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "16",
+        8,
+        8,
+        "0.58%",
+        "0.58%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "17",
+        61,
+        61,
+        "4.41%",
+        "4.41%"
+      ],
+      [
+        "台东县",
+        "1",
+        "綠島鄉",
+        "18",
+        56,
+        56,
+        "4.05%",
+        "4.05%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "1",
+        20,
+        20,
+        "12.35%",
+        "12.35%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "2",
+        0,
+        0,
+        "0%",
+        "0%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "3",
+        4,
+        4,
+        "2.47%",
+        "2.47%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "4",
+        5,
+        5,
+        "3.09%",
+        "3.09%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "5",
+        11,
+        11,
+        "6.79%",
+        "6.79%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "6",
+        7,
+        7,
+        "4.32%",
+        "4.32%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "7",
+        24,
+        24,
+        "14.81%",
+        "14.81%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "8",
+        15,
+        15,
+        "9.26%",
+        "9.26%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "9",
+        8,
+        8,
+        "4.94%",
+        "4.94%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "10",
+        4,
+        4,
+        "2.47%",
+        "2.47%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "11",
+        0,
+        0,
+        "0%",
+        "0%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "12",
+        6,
+        6,
+        "3.7%",
+        "3.7%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "13",
+        7,
+        7,
+        "4.32%",
+        "4.32%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "14",
+        15,
+        15,
+        "9.26%",
+        "9.26%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "15",
+        6,
+        6,
+        "3.7%",
+        "3.7%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "16",
+        2,
+        2,
+        "1.23%",
+        "1.23%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "17",
+        14,
+        14,
+        "8.64%",
+        "8.64%"
+      ],
+      [
+        "台东县",
+        "1",
+        "蘭嶼鄉",
+        "18",
+        14,
+        14,
+        "8.64%",
+        "8.64%"
+      ]
+    ],
+    "scopeCorrectionExistingProfiles": [
+      {
+        "county": "台东县",
+        "district": "regional-D1",
+        "town": "台东市",
+        "values": [
+          67223,
+          43747,
+          42972,
+          775
+        ]
+      },
+      {
+        "county": "云林县",
+        "district": "regional-D5",
+        "town": "台西乡",
+        "values": [
+          22122,
+          15047,
+          14723,
+          324
+        ]
+      },
+      {
+        "county": "台东县",
+        "district": "mountain-D12",
+        "town": "太麻里乡",
+        "values": [
+          286,
+          136,
+          126,
+          10
+        ]
+      },
+      {
+        "county": "台东县",
+        "district": "mountain-D14",
+        "town": "台东市",
+        "values": [
+          725,
+          402,
+          385,
+          17
+        ]
+      }
+    ],
+    "metricOrder": [
+      "electorate",
+      "ballots_cast",
+      "valid_votes",
+      "invalid_votes"
+    ],
+    "aLayerNotDuplicateDLayer": true,
+    "actualPublicFiles5of5": [
+      {
+        "path": "assets/history-local-council-supplement.json",
+        "blob": "2439fe951552750a1f8863257eb906e431c8e630",
+        "status": 200,
+        "exactGitBlob": true,
+        "verifiedByRoot": "2026-12-26T09:06Z"
+      },
+      {
+        "path": "assets/history-local-2005.json",
+        "blob": "4c86be7e87201f5334503a177874580bc9040bc5",
+        "status": 200,
+        "exactGitBlob": true,
+        "verifiedByRoot": "2026-12-26T09:06Z"
+      },
+      {
+        "path": "assets/history-council-town-2005.json",
+        "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123",
+        "status": 200,
+        "exactGitBlob": true,
+        "verifiedByRoot": "2026-12-26T09:06Z"
+      },
+      {
+        "path": "sources/history-council-town-profiles-2005.json",
+        "blob": "f31e8cff0686aebc3724416451def04e97ea7468",
+        "status": 200,
+        "exactGitBlob": true,
+        "verifiedByRoot": "2026-12-26T09:06Z"
+      },
+      {
+        "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+        "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118",
+        "status": 200,
+        "exactGitBlob": true,
+        "verifiedByRoot": "2026-12-26T09:06Z"
+      }
+    ]
+  },
+  "retainedTaskKeys": [
+    "bf4412446a54f4f657b18dde",
+    "d8dcbc321218c9885116ae65"
+  ],
+  "retainedTasks": [
+    {
+      "taskId": "bf4412446a54f4f657b18dde",
+      "year": 2006,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          310
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/310",
+            "locator": "reports/research-handoffs/20261207-taitung-310-311-acceptance.md",
+            "access": "研究原始转录与当前仓库逐键复算；2012原PDF正文可读，截图失败；2005原件未重新取得。"
+          }
+        ],
+        "decision": "云林第5区48个分乡票格和比率一致；台西乡错层的4个核心统计为已有值，保留原A/D层证据。",
+        "acceptance": "继续补齐整县独立核源及当届法定范围，未关闭任务。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "d8dcbc321218c9885116ae65",
+      "year": 2006,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          310
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/310",
+            "locator": "reports/research-handoffs/20261207-taitung-310-311-acceptance.md",
+            "access": "研究原始转录与当前仓库逐键复算；2012原PDF正文可读，截图失败；2005原件未重新取得。"
+          }
+        ],
+        "decision": "61候选姓名、号次、性别及13项正向现任一致，50男11女；54个台东分乡票格和比率一致，3处错层统计已有，不重复。党籍非推荐；未核正式当选、全部现任、妇保或几何。",
+        "acceptance": "继续补齐整县独立核源及当届法定范围，未关闭任务。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    }
+  ],
+  "retainedTaskComparison": "exact both main b5e1f4f7 and candidate; task year source 2006 preserved, underlying election data 2005",
+  "dependencies": [
+    {
+      "path": "reports/research-handoffs/2005-taitung-council-bulletin.md",
+      "kind": "audit",
+      "blob": "9b2621c1691256b21c54b6928349c3c09f9be426",
+      "liveMainBlob": "9b2621c1691256b21c54b6928349c3c09f9be426"
+    },
+    {
+      "path": "sources/history-expansion/research/2005-taitung-council-bulletin/bulletin-roster.csv",
+      "kind": "evidence",
+      "blob": "125a84c25d18c3b7e46950a116a2a43f29d68c9d",
+      "liveMainBlob": "125a84c25d18c3b7e46950a116a2a43f29d68c9d"
+    },
+    {
+      "path": "sources/history-expansion/research/2005-taitung-council-bulletin/findings.json",
+      "kind": "evidence",
+      "blob": "4afcd42af29fd5f74b86e3156314bbfd8421695b",
+      "liveMainBlob": "4afcd42af29fd5f74b86e3156314bbfd8421695b"
+    },
+    {
+      "path": "sources/history-expansion/research/2005-taitung-council-bulletin/nccu-town-votes.csv",
+      "kind": "evidence",
+      "blob": "6dd24c2724db2b7c7556a48ae677ab072611bb68",
+      "liveMainBlob": "6dd24c2724db2b7c7556a48ae677ab072611bb68"
+    },
+    {
+      "path": "sources/history-expansion/research/2005-taitung-council-bulletin/sources.json",
+      "kind": "evidence",
+      "blob": "e3bf70ebb2853f1af261dd54fa4b8bbd8a09a464",
+      "liveMainBlob": "e3bf70ebb2853f1af261dd54fa4b8bbd8a09a464"
+    },
+    {
+      "path": "sources/history-expansion/research/2005-taitung-council-bulletin/verify.py",
+      "kind": "evidence",
+      "blob": "bf8a41309333d9736bdc660206420d74cc14cea8",
+      "liveMainBlob": "bf8a41309333d9736bdc660206420d74cc14cea8"
+    },
+    {
+      "path": "assets/history-local-council-supplement.json",
+      "kind": "production",
+      "blob": "2439fe951552750a1f8863257eb906e431c8e630",
+      "liveMainBlob": "2439fe951552750a1f8863257eb906e431c8e630"
+    },
+    {
+      "path": "assets/history-local-2005.json",
+      "kind": "production",
+      "blob": "4c86be7e87201f5334503a177874580bc9040bc5",
+      "liveMainBlob": "4c86be7e87201f5334503a177874580bc9040bc5"
+    },
+    {
+      "path": "assets/history-council-town-2005.json",
+      "kind": "production",
+      "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123",
+      "liveMainBlob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+    },
+    {
+      "path": "sources/history-council-town-profiles-2005.json",
+      "kind": "evidence",
+      "blob": "f31e8cff0686aebc3724416451def04e97ea7468",
+      "liveMainBlob": "f31e8cff0686aebc3724416451def04e97ea7468"
+    },
+    {
+      "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+      "kind": "evidence",
+      "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118",
+      "liveMainBlob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+    },
+    {
+      "path": "history-local.js",
+      "kind": "runtime",
+      "blob": "e19d92090d2d88e2d6affb0731770a937f700dad",
+      "liveMainBlob": "e19d92090d2d88e2d6affb0731770a937f700dad"
+    },
+    {
+      "path": "history-query-cache.js",
+      "kind": "runtime",
+      "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "liveMainBlob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+    },
+    {
+      "path": "assets/opencc.js",
+      "kind": "runtime",
+      "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "liveMainBlob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "kind": "audit",
+      "blob": "550728523a093c9c8c675f3287109a797784c624",
+      "liveMainBlob": "f3e50407352f54f6baa0a1b2f132df269e79f123"
+    },
+    {
+      "path": "reports/research-handoffs/20261207-taitung-310-311-acceptance.md",
+      "kind": "audit",
+      "blob": "407a2f4a6388e94844e6301c289c125498354551",
+      "liveMainBlob": "407a2f4a6388e94844e6301c289c125498354551"
+    }
+  ],
+  "addedFields": 0,
+  "addedMaps": 0,
+  "closedPRs": 0,
+  "closureApproved": false,
+  "freezeApproved": false,
+  "limitations": [
+    "Same previously transcribed official registration bulletins fresh bytes exact; do not claim all pages newly transcribed during this run.",
+    "Party affiliation as printed is not election-day formal nomination.",
+    "Four A-level named subtotals already correctly loaded; no duplication or new data.",
+    "No whole-county source verification or boundary verification claim."
+  ]
+}

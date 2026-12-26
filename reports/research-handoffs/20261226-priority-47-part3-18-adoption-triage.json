@@ -1,0 +1,2107 @@
+{
+  "schemaVersion": 1,
+  "scope": "18 previously closed priority difference PRs: fixed-head source and consumption triage, not release authorization",
+  "baseCandidate": "53b1127251b371068a8a0ab2a823153e00901fc7",
+  "baseTree": "9d09b0aad84963c4562f08e0414127929b2e90ce",
+  "releaseGate": "No independent live verification asserted. #51 current candidate corrections reserved for #1389 release; never duplicate. Other rows prior existing use, archive-only or hold.",
+  "queuePins": [
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "550728523a093c9c8c675f3287109a797784c624"
+    },
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "blob": "3f904373d8baf4d530d9d0278c13d9f13410be6a"
+    }
+  ],
+  "rows": [
+    {
+      "number": 51,
+      "fixedHead": "f6c234a3b312351921b925ba1fa8169da964cc9d",
+      "classification": "candidate_correction_pending_release",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
+          "originalBlob": "c3fbbeb2d6266c5771897f1a93b30910b9b60ea3",
+          "currentBlob": "f96c3f15bcc14c9b5ef968ee165cba81ed352ee8",
+          "exact": false,
+          "head": "f6c234a3b312351921b925ba1fa8169da964cc9d"
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-coverage.js",
+          "blob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        },
+        {
+          "path": "history-early-local-archive.js",
+          "blob": "0798e6059a1d78f3ee2fbeb74b18f76a899e882c"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
+          "blob": "f96c3f15bcc14c9b5ef968ee165cba81ed352ee8"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/30380a92-18bc-492b-84a3-3a96919574b8.pdf",
+          "sha256": "5fcdd4f9eed7caa56d94c0cdea1bf3a552b90ddc25eed604161aee80900e7c35"
+        },
+        {
+          "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221665/9a228c4c-f403-49a6-b47d-33f9df4ef394.pdf#page=34",
+          "sha256": "771dc98997fed730f9d76b9b35312a8efaf2766a89bdeeb3d3c68165d0f864f4"
+        }
+      ],
+      "actual": "94 historical original rows, 43 independently matched winners, 6 districts; official initial announcement 43 winners: 41 votes unchanged, D2#7 賈先德 11636→11836 and D5#4 陳田錨 19623→19622 are in #1389 candidate only. This receipt adds no fields.",
+      "details": {
+        "candidateRelease": 1389,
+        "changes": [
+          [
+            2,
+            7,
+            "賈先德",
+            11636,
+            11836
+          ],
+          [
+            5,
+            4,
+            "陳田錨",
+            19623,
+            19622
+          ]
+        ],
+        "otherWinnerVotesExact": 41,
+        "sourceReview": "Prior round actually inspected NCL official initial announcement pages 7–8, printed pages 12–13; no fresh PDF fetch in this receipt."
+      },
+      "limitations": [
+        "Both prior local transcript values preserved; two name variants, formal nominations, independent eligible/invalid votes, district statistics, exact boundary and other unproven fields remain; no release or online claim."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "2b5f6347953a65d1bd4340e6",
+          "field": "geography_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "61719866e087ac1003594b9f",
+          "field": "source_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "61933ca8ac558641d9beda21",
+          "field": "boundary_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "8a8e450e6677fd4bf0d1bea2",
+          "field": "independent_roster",
+          "state": "unverified"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 53,
+      "fixedHead": "4da4a0326b63561fd0e7b7e4f4bc8c019cf0c414",
+      "classification": "existing_partial_formal_and_secondary",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+          "originalBlob": "678693e3b74012e4e136923d9d402946f632d8a1",
+          "currentBlob": "4c352746dcd4aabe2553eb766c726ae4c6d74985",
+          "exact": false,
+          "head": "4da4a0326b63561fd0e7b7e4f4bc8c019cf0c414"
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-coverage.js",
+          "blob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        },
+        {
+          "path": "history-early-local-archive.js",
+          "blob": "0798e6059a1d78f3ee2fbeb74b18f76a899e882c"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+          "blob": "4c352746dcd4aabe2553eb766c726ae4c6d74985"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=cb65840f-95c6-42b5-858a-04e52e006c5a#page=292",
+          "sha256": "10105b641d31b33fd0a7fd3bcbbd22a06eacaf013317f19293c80bb5f12317b8"
+        },
+        {
+          "url": "https://www-ws.gov.taipei/001/Upload/331/relfile/15166/3701/968dc2bc-0aa3-4c59-99bc-4d32d842cdc3.pdf#page=127",
+          "sha256": "590dd70a38a29ee6d393cfcf17350d47ec03ae087ba16111e708f2bd04b7b6ef"
+        }
+      ],
+      "actual": "Taipei five district source and 51 winners; original city and district materials and 100 secondary lines consumed in council1989Coverage and later actual turnout supplement. Secondary candidates are not original independent individual returns.",
+      "details": {
+        "districtCount": 5,
+        "officialWinners": 51,
+        "secondaryRows": 100
+      },
+      "limitations": [
+        "Preserve 38 difference/definitions and Beitou's separately evidenced 2 issued-not-cast; no extrapolation. Candidate nomination/independent roster and full geography/boundary not adjudicated by this receipt."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "2e0b1ccbd14f0315ee3c6a01",
+          "field": "independent_roster",
+          "state": "unverified"
+        },
+        {
+          "taskId": "312bd07217a3b870ca93ceab",
+          "field": "source_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "7b3eb75d50468cc9c2b713dc",
+          "field": "boundary_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "e48240f2ce4acb9d1e759ce1",
+          "field": "geography_verification",
+          "state": "unverified"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 54,
+      "fixedHead": "2f26cc57c90deaf41faabecbedfa5321efa6d63a",
+      "classification": "existing_partial_formal_and_secondary",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+          "originalBlob": "fd2802fb127c00ca40052ad88537c2d16274ce65",
+          "currentBlob": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f",
+          "exact": false,
+          "head": "2f26cc57c90deaf41faabecbedfa5321efa6d63a"
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-coverage.js",
+          "blob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json",
+          "blob": "869e37296aa0d5344b020dc7b3d6ead424e1dd7c"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+          "blob": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://ws.tycg.gov.tw/Download.ashx?n=MDAzLTk25bm06KGM5pS%2F57WE57mULnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTUyL1JlbEZpbGUvMTg1NjEvMTI0MDI0Mi8wMDMtOTblubTooYzmlL%2FntYTnuZQucGRm",
+          "sha256": "1de801b109f6a0518742470e9c75e6a474bad7ea9f289af42f8ab458709fd6d3"
+        },
+        {
+          "url": "https://www.hakka.gov.tw/File/Attach/42328/File_79012.pdf",
+          "sha256": "11e39ec392ddca20a9ebbdb1d8352fcc3173a08b815969949441bd7bbe788369"
+        }
+      ],
+      "actual": "appendTaoyuanEarly pins yearbook and thesis, 13 profiles, 132 printed percentages archive, only 66 absolute vote cells already present in six towns. No reverse inference.",
+      "details": {
+        "yearbookProfiles": 13,
+        "archivePrintedPercentages": 132,
+        "formalPartialAbsoluteVotes": 66
+      },
+      "limitations": [
+        "Partial six-town absolute votes remain secondary; no reconstructed votes, no independent original official provincial vote/whole county certification; Fuxing not forced zero; party recommendation conflict remains."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "71cf68a8b9ae62f72dd69be5",
+          "field": "source_conflict",
+          "state": "conflict"
+        },
+        {
+          "taskId": "2ba2433b10b5a8c52482705b",
+          "field": "turnout",
+          "state": "unverified"
+        },
+        {
+          "taskId": "df2d003be06bc4fa1ad0ede6",
+          "field": "town_returns",
+          "state": "unverified"
+        },
+        {
+          "taskId": "f7ac936771c939cdd1286d4f",
+          "field": "town_returns",
+          "state": "unverified"
+        },
+        {
+          "taskId": "17d4ab40f7a7b4e62a36c0f8",
+          "field": "boundary_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "27e3d41c9d6216520300b004",
+          "field": "elected",
+          "state": "unverified"
+        },
+        {
+          "taskId": "3e4ee2919c8a64f8c1aed8b0",
+          "field": "independent_roster",
+          "state": "unverified"
+        },
+        {
+          "taskId": "521f829f104ad898dfbfb384",
+          "field": "elected",
+          "state": "unverified"
+        },
+        {
+          "taskId": "7ef747676d4654b918945a62",
+          "field": "independent_roster",
+          "state": "unverified"
+        },
+        {
+          "taskId": "8808bbf57496dff1d6b615b6",
+          "field": "party",
+          "state": "unverified"
+        },
+        {
+          "taskId": "897cc9026d28d31fd8229f74",
+          "field": "source_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "909bedc158ad8709b6e9f479",
+          "field": "independent_roster",
+          "state": "unverified"
+        },
+        {
+          "taskId": "a1765291bb638ff1d185f9f9",
+          "field": "geography_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "aa4e8e7e55e2c6018b0c71ad",
+          "field": "county_returns",
+          "state": "unverified"
+        },
+        {
+          "taskId": "186ae12b390b5c3f71a500ac",
+          "field": "boundary_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "5c727c573651868674741b50",
+          "field": "source_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "ab263d782d5f8b48b92ddd68",
+          "field": "geography_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "bf3500f8e59021d8a2561d1a",
+          "field": "independent_roster",
+          "state": "unverified"
+        },
+        {
+          "taskId": "056c27796bc7e34a630fca7e",
+          "field": "geography_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "28c927521c6381627e854930",
+          "field": "independent_roster",
+          "state": "unverified"
+        },
+        {
+          "taskId": "63658363712d1879f6c2034c",
+          "field": "source_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "691b6b38f07a115c3987bcaa",
+          "field": "boundary_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "70e5957944e8cf9924fec0c0",
+          "field": "party",
+          "state": "unverified"
+        },
+        {
+          "taskId": "0976961a07c577fd8def39f3",
+          "field": "independent_roster",
+          "state": "unverified"
+        },
+        {
+          "taskId": "bef18ede1b18a4346177aec2",
+          "field": "geography_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "c1f7a89e8b332f985a140f6f",
+          "field": "source_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "fcbb71bc3598e3d5a5263d9c",
+          "field": "boundary_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "19f154f1a62889b7335e3185",
+          "field": "source_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "59abfe28a954dcdb3dbfec83",
+          "field": "geography_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "774158b28eeb60aab23f44a4",
+          "field": "boundary_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "9620c22175d32ff57ee04981",
+          "field": "independent_roster",
+          "state": "unverified"
+        },
+        {
+          "taskId": "dcad672a1ef8d09d9ac6b35e",
+          "field": "incumbent_at_election",
+          "state": "unverified"
+        },
+        {
+          "taskId": "ee9f08df36bba376e520813e",
+          "field": "gender",
+          "state": "unverified"
+        },
+        {
+          "taskId": "064258ec195d2768d899dd92",
+          "field": "gender",
+          "state": "unverified"
+        },
+        {
+          "taskId": "dfee7169d186362c31a2df0b",
+          "field": "incumbent_at_election",
+          "state": "unverified"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 84,
+      "fixedHead": "468a5b5651654e13c377c052003c86769ce19466",
+      "classification": "existing_split_bulletin_evidence",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1991-assembly-taipei-city-bulletins/evidence.json",
+          "originalBlob": "15266e6f5269b3996bd66fb9c166496dffdd13a6",
+          "currentBlob": null,
+          "exact": false,
+          "head": "468a5b5651654e13c377c052003c86769ce19466"
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-coverage.js",
+          "blob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        },
+        {
+          "path": "sources/history-expansion/research/1991-assembly-taipei-city-d2-bulletin/evidence.json",
+          "blob": "32973a8fef9e686b9511acef1eb31c98671eb4d7"
+        },
+        {
+          "path": "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json",
+          "blob": "c941c5f124e5c5a68efa65f0280fbc4f98d38cc7"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/01臺北市/01台北市第1選區選舉國大代表.pdf",
+          "sha256": "93834a56d9c7525edfc040675e17d414b226a99e4ef0b160b1a0e613da32f32f"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/01臺北市/02台北市第2選區選舉國大代表.pdf",
+          "sha256": "101ae51baa1743136e4b1b12b40cc1e2323083a62e4d81290049066f7766ac75"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/01臺北市/03台北市第3選區選舉國大代表.pdf",
+          "sha256": "94acc51e747611be148bd42b55265e5597a61c22b456946709b490736824394d"
+        }
+      ],
+      "actual": "Current D2 and D1+D3 proof split 12+21+29. Actual 62 old registrations vs 62 current records: gender, printed party, formal recommendation all exactly agree by district/number; 60 names agree, two transcription variants preserved.",
+      "details": {
+        "records": 62,
+        "nameEqual": 60,
+        "genderEqual": 62,
+        "printedRecommendationEqual": 62,
+        "recommendationEqual": 62,
+        "variants": [
+          [
+            1,
+            15,
+            "李成獄",
+            "李成嶽"
+          ],
+          [
+            3,
+            23,
+            "楊裕灝",
+            "楊裕瀨"
+          ]
+        ]
+      },
+      "limitations": [
+        "Original 53 explicit recommendations, 4 original 無 and 5 blanks remain distinct; no incumbent or exact legal-boundary claim. No fresh PDF download; name variants not recertified."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "451e26a36f97d4b004d1a12d",
+          "field": "town_returns",
+          "state": "unverified"
+        },
+        {
+          "taskId": "02d5959e1caf98d3361a2b63",
+          "field": "direct_identity_review",
+          "state": "unverified"
+        },
+        {
+          "taskId": "0867f6e02d18687f41b6ef95",
+          "field": "party",
+          "state": "unverified"
+        },
+        {
+          "taskId": "2e88ce3d6b21348003abe542",
+          "field": "boundary_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "3843fddf292a8c4ba4563136",
+          "field": "candidate_results",
+          "state": "unverified"
+        },
+        {
+          "taskId": "3f15a765518e559ba4cfb229",
+          "field": "independent_roster",
+          "state": "unverified"
+        },
+        {
+          "taskId": "4a5ca92610b0fd591ad26e77",
+          "field": "geography_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "6fbb2af25af496ca35304ba0",
+          "field": "historical_boundary",
+          "state": "unverified"
+        },
+        {
+          "taskId": "d0879a98ccaa21b1a98f7304",
+          "field": "source_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "f6ffb55e9cdd59538d7ba9a1",
+          "field": "ballot_number",
+          "state": "unverified"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 104,
+      "fixedHead": "780ca5ef6796ab9696bef8ecc13171190f228d84",
+      "classification": "existing_verification_and_conflict_retained",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1994-governor-nccu-direct-and-hsinchu/source-evidence.json",
+          "originalBlob": "b53b019c13e67b9dab8df71291d2863259daa10a",
+          "currentBlob": "61561f36538d486ba13cb43e2cd4240f1fbf7114",
+          "exact": false,
+          "head": "780ca5ef6796ab9696bef8ecc13171190f228d84"
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-coverage.js",
+          "blob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        },
+        {
+          "path": "reports/history-expansion-governor-1994-nccu-direct-integration.json",
+          "blob": "a1d30629df6c4b8af6becb9ac01e06974b5b0a1b"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-governor-nccu-direct-and-hsinchu/source-evidence.json",
+          "blob": "61561f36538d486ba13cb43e2cd4240f1fbf7114"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/f226cbef-f259-49d6-a32f-9123b05e5e3f/5819bfc6-7f1b-4343-baff-31a1d9ddf730.jpg",
+          "sha256": "b46042ce35ce93da5eae34ee6fdbe062f0f682613b4ce76a4fedb8a18b889c11"
+        },
+        {
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/989a3c5b-aa97-4c68-acf3-e31acf49a001/a6f70d1e-9602-4ffa-8cd8-664cfe949f76.jpg",
+          "sha256": "feb264eacaf8d010cd0d2bef709c126cd4b96e522e40a762fa7ce36659e54aa8"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/ceclist.asp?t=DP",
+          "sha256": "c0852142643c5bc7ffd1de1791482c03dae283c631be33b62212d2376e2a4634"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=L9AA%3CI%3E%3A88888888iii%28%28",
+          "sha256": "4e2e6db32f0281672f23ec4f2cbba249155f00115eba97204d570e0b5e2c85b6"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=L9AA%3CI%3E%3A8888888888",
+          "sha256": "c25200177fc5e8ecdd6ac52621f022c9bfe23417b9d200ab22e738d8cf14e1fe"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote32.asp?pass1=L9AA%3CI%3E%3A9%3E888%3A9%3E8%3B8888",
+          "sha256": "97ad74cc28406ad40025a7d5357047ebe492ca02efd9f61c06ddff2f72a53da3"
+        }
+      ],
+      "actual": "1994 governor direct NCCU 5 candidates, 21 counties, 336 towns, 1677 printed cells match, 3 unprinted zeros kept from existing official source; Hsinchu local chronicle separate proof.",
+      "details": {
+        "printedVoteCells": 1677,
+        "unprintedZeros": 3,
+        "counties": 21,
+        "towns": 336,
+        "baisha": [
+          68,
+          65
+        ],
+        "existingHsinchuVoteCells": 20,
+        "existingHsinchuStatistics": 16
+      },
+      "limitations": [
+        "Baisha 68 in NCCU and same-source village rollup vs local print 65 remains unresolved; no village rows or all turnout certification. 1994 historic town labels not modernized."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "5cd89b617240a9ef52c2ad70",
+          "field": "independent_roster",
+          "state": "unverified"
+        },
+        {
+          "taskId": "a37d97c5fd86c3230aa308f8",
+          "field": "boundary_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "e1851ab146f5931fd599cb63",
+          "field": "geography_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "e49d8679ebfc64a34fe60b91",
+          "field": "source_verification",
+          "state": "unverified"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 107,
+      "fixedHead": "d5ba85fca71737af4b2d23d27be5d2406b802925",
+      "classification": "existing_partial_and_missing_original_notice",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "originalBlob": "3a8b2e31c39d777af00029e31c88b602ece57c10",
+          "currentBlob": "5c1e7aaf3f1649bc1d022b38fd67cf8275d6e16b",
+          "exact": false,
+          "head": "d5ba85fca71737af4b2d23d27be5d2406b802925"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json",
+          "originalBlob": "c11daa6c6aa8ff9b88e1d5c8df8142db2e799e0f",
+          "currentBlob": "d4912fe6ec21601abd14e56ee67800a117eef6e7",
+          "exact": false,
+          "head": "d5ba85fca71737af4b2d23d27be5d2406b802925"
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-coverage.js",
+          "blob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "blob": "5c1e7aaf3f1649bc1d022b38fd67cf8275d6e16b"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json",
+          "blob": "d4912fe6ec21601abd14e56ee67800a117eef6e7"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/5ff75b48-7bee-4906-a179-c45319cd7d51.pdf",
+          "sha256": "b94f92cd621315e16eee860d7a86681dce534d444a90eea43c2611031be585cd"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+          "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=M9AA%3CI%3E%3A88888888iii%28%28",
+          "sha256": "3e0b60caca8c4be6c7b6c3126441170b7b6ae064302f3631e4f0102bb131a0a1"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=M9AA%3CJ%3E%3A88888888iii%28%28",
+          "sha256": "4f92adc3eba9f90d1a79867f0f5241cf7671d4c2c45c5b3a1c71d90e9b866089"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=M9AA%3CK%3E%3A88888888iii%28%28",
+          "sha256": "a6aaabfcdd3e4352db26515ed689a9b7f3818030f59e7398b595191da3548727"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CJ%3E%3A8889898888",
+          "sha256": "57906b6001f58884ce854feafb322e2515a1bd155ff0f700d5ef139652e2fd07"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CJ%3E%3A88898%3A8888",
+          "sha256": "57906b6001f58884ce854feafb322e2515a1bd155ff0f700d5ef139652e2fd07"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CJ%3E%3A888%3A898888",
+          "sha256": "57906b6001f58884ce854feafb322e2515a1bd155ff0f700d5ef139652e2fd07"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CJ%3E%3A888%3A8%3A8888",
+          "sha256": "57906b6001f58884ce854feafb322e2515a1bd155ff0f700d5ef139652e2fd07"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CJ%3E%3A888%3A8%3B8888",
+          "sha256": "57906b6001f58884ce854feafb322e2515a1bd155ff0f700d5ef139652e2fd07"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CK%3E%3A8888898888",
+          "sha256": "7a4416777f7697ba78ca90f287d39c2bf3da602120c098d8cbeb8f07b2bc181b"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CK%3E%3A88888%3A8888",
+          "sha256": "7a4416777f7697ba78ca90f287d39c2bf3da602120c098d8cbeb8f07b2bc181b"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CK%3E%3A88888%3B8888",
+          "sha256": "7a4416777f7697ba78ca90f287d39c2bf3da602120c098d8cbeb8f07b2bc181b"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CK%3E%3A88888%3C8888",
+          "sha256": "7a4416777f7697ba78ca90f287d39c2bf3da602120c098d8cbeb8f07b2bc181b"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CK%3E%3A88888%3D8888",
+          "sha256": "7a4416777f7697ba78ca90f287d39c2bf3da602120c098d8cbeb8f07b2bc181b"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote212.asp?pass1=M9AA%3CJ%3E%3A88888888",
+          "sha256": "cf31560677fd5610629d62b339c6e9a6eae897458f040bd44b1a74507cc69a8b"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote212.asp?pass1=M9AA%3CK%3E%3A88888888",
+          "sha256": "215fcd656482e9492bc133f594e3deeec8ce96d991abcf388c7511265b352330"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote421.asp?pass1=M9AA%3CI%3E%3A88888888",
+          "sha256": "9e6a9a55ae244651aa840728ec40921271b9ca09ff91b1dae0478eb25bb2634c"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8988888888",
+          "sha256": "42c3c3e9a4f4210c0c2afff1d2b72db078e08914e2cc47fb8275e84907c514ed"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A89888888",
+          "sha256": "ba064070bc049260533d33c37bcb7da2fe1892c9d2bf7138bf94b11316e85a8a"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3A88888888",
+          "sha256": "2b1ba7e715dcb32d293f62b67e99c373ead06ea73f7781b93acaef05a2edfd84"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3A888888",
+          "sha256": "f472a685d8e5e84943562de57c0528ebf743b1287a969798533424a2afd0e1af"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3B88888888",
+          "sha256": "a1194a1a002ff5dfafbbca35a8b6e36a31be7ed12f3ae8866101151d0b4544b1"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3B888888",
+          "sha256": "94df9dbdf47cb848eb9379bf96ad8660096d5bc3802dfdd912428ce5ae8f060b"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3C88888888",
+          "sha256": "80bbfab6f8d2831bc92d4629986b3c5d4c9e23c6ce865a9e59fb70cb7b4833c9"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3C888888",
+          "sha256": "29e32782198e4d60607d3b024f716006a19b30bb2b75dd46649eb167d20fa9f8"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3D88888888",
+          "sha256": "bade4daeca2f366fc23eb427ba840ed584b6f58886b309fd1b89079f139b41b5"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3D888888",
+          "sha256": "48120298100c68bf5188e540dd66110b3d164a1c900aa9ffd1186f711e771be7"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3E88888888",
+          "sha256": "87eb8b0831e35e525978f240e60d3a4a1d617262a6182808adbb78c1668a516f"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3E888888",
+          "sha256": "b2e1022d6bb44351e6e0cba3e8916abd74e7fdc015280d62728eeaec4bbeaa90"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3F88888888",
+          "sha256": "1c8e81b94fbc16b7a16614104896305bb02a68fa6106654dfdab378522054a10"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3F888888",
+          "sha256": "f75ca8b92e3ae6910950a98a6c785806f8d735dd26181663db7fc41adf86adb2"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%4088888888",
+          "sha256": "bf01e30d1cf0aba1a5546c33bd13bca847cfad2a275e53816744e62fc473daed"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%40888888",
+          "sha256": "a89305f0bd5286812122a3b87940bdd3ca36bae47fb06459b284409ade03653a"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8A88888888",
+          "sha256": "0bcd01b07cbb0c8f57980de787e2a573542515f398231e2530d636760f335599"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8A888888",
+          "sha256": "e5b6d7c445922ccbd7e0efa1d170e770ef9d1a392285184ba3c489d8fa7bb91e"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9888888888",
+          "sha256": "a79b29fb5f10ee0b66794e874cabf26aaec9e8d441eda89f386f71582f9596c8"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A98888888",
+          "sha256": "d57a8082873a1a894bf46864ad357ba600443a7d1560f1a1e159cae39b86cdcb"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9988888888",
+          "sha256": "adbccdc2149c531ce64fef90ae5a0adcde3dfb38e1e9a78cda514d72da92a103"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A99888888",
+          "sha256": "404c6759fd94668d4fbad8958a2144136a4187c0d254b8788d44389674f09ed7"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3A88888888",
+          "sha256": "17b509193a6f075e351c694dc0df14ccc63bdbc086181d07e881de9467a68455"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3A888888",
+          "sha256": "8b174b7dbcebfb85e22d95eb081f724439c55caaf87f8856bb806d68ccfad157"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3B88888888",
+          "sha256": "df44b776ad8196587817092d6f9619f6a013d84d1174de5d56d923272eb480b6"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3B888888",
+          "sha256": "42ed6952ef1774e354f01dbf5553542f10dcac1adde8a02db5d731560d5c5bfe"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3C88888888",
+          "sha256": "579186d0100ac7a66ce6435699cc43ca7f33049f1a2d88d52bc36152f3e8444c"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3C888888",
+          "sha256": "6d3f5e65604d0df8bf111d6252d6bcfc0d6943909e98d56119fdb7e284f4d2d1"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3D88888888",
+          "sha256": "ca134c9b7d00b39fe87806f60b35502b565c4678e3777a5100af51d94af4783a"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3D888888",
+          "sha256": "ee983327728ea39d14826c381e1dca0786a20bcf10695b31e22053812753f1f6"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3E88888888",
+          "sha256": "b4f4e20a065262a2791d620318f0f73ef5db54fb1f44b6686be667fec6b06068"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3E888888",
+          "sha256": "aadd3e1b5b092b170fc176a87cec3115759ac5024350f04cdcdec22c545e22e5"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3F88888888",
+          "sha256": "ee0beb148e047296dcf26785acc81310bdd2a981cf754d9377bd641d16b0f350"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3F888888",
+          "sha256": "b5421a6237189045151947ad5e44a658844692bf7daf5d60dedc7e386b2faa46"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%4088888888",
+          "sha256": "648ebf5022247e5fcb10fa06f98b47bbeadc53ab9af84f19dae10c68e52230db"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%40888888",
+          "sha256": "4de00de72ab1a47dd421a797bb4b60f5cb76ae60fc4eb9d2333c35d4599d1ff4"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9A88888888",
+          "sha256": "2303fd75f0f7ed259cde49e5f9ecca59704931fccabeca68e3eb8c75ca991caf"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9A888888",
+          "sha256": "74fdefa383251999622db27699c01895ddfc0b32d14148a2959936462b88fa64"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A%3A888888888",
+          "sha256": "eff0438068e1e3a6cb56484fed249f312a2437aac09a1c48c19de707b3d8ff56"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A%3A8888888",
+          "sha256": "b9bb4f681c857eb7c7fe68f00e3a0ff32146f1d0807e6108c98b25bfd8b8632d"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A%3A988888888",
+          "sha256": "f1b8963a435df018c9055ee563a58272a4034840513ac8ca6c038024009c3e83"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A%3A9888888",
+          "sha256": "a75bb471b56621375cf163de7d453360b470bea8b5950e53c99434053d7cb411"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote411.asp?pass1=M9AA%3C8%3E%3A88888888iii%28%28",
+          "sha256": "2cd6c62e4083b39a94c5d58d511bfe1c40efa665cad0dee6595eed0ba0a2835d"
+        }
+      ],
+      "actual": "1994 direct NCCU original 176 candidates/3156 printed town votes/1342 statistics already integrated through verification path. 1996 plains south by-election two candidates and one winner, 44337 electors/16507 cast from meeting minutes; no actual vote returns.",
+      "details": {
+        "existing1994Candidates": 176,
+        "printedVotes": 3156,
+        "printedStatistics": 1342,
+        "byElectionDate": "1996-05-12",
+        "electors": 44337,
+        "cast": 16507,
+        "winner": "林正二",
+        "loser": "鄭玉昌"
+      },
+      "limitations": [
+        "No newly retrieved court or signed announcement; candidate votes, numbers, formal recommendations, gender, incumbent status, legal district/women seat and local statistics remain unknown."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "e2c0d686e4ad0871a222b533",
+          "field": "source_conflict",
+          "state": "conflict"
+        },
+        {
+          "taskId": "ec487d706d5de44d0b877445",
+          "field": "source_conflict",
+          "state": "conflict"
+        },
+        {
+          "taskId": "1b7f088174df7eeb429751ee",
+          "field": "source_conflict",
+          "state": "conflict"
+        },
+        {
+          "taskId": "27c52a066c1423619a82318a",
+          "field": "source_conflict",
+          "state": "conflict"
+        },
+        {
+          "taskId": "3035d6f832f6738a04ef0f03",
+          "field": "source_conflict",
+          "state": "conflict"
+        },
+        {
+          "taskId": "90a4d00efa49b16b6ba25190",
+          "field": "source_conflict",
+          "state": "conflict"
+        },
+        {
+          "taskId": "d7ce214641f72d6693190446",
+          "field": "source_conflict",
+          "state": "conflict"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 110,
+      "fixedHead": "02a01878a237c25abf8a6782e14dbbe4ca85170e",
+      "classification": "existing_legal_quota_partial",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json",
+          "originalBlob": "1b31cf15e46352eeed5eb48f8427651e4b2943a1",
+          "currentBlob": "eb4976847a5e0636a792f60053cd5c9be8b56d08",
+          "exact": false,
+          "head": "02a01878a237c25abf8a6782e14dbbe4ca85170e"
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-coverage.js",
+          "blob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        },
+        {
+          "path": "sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json",
+          "blob": "eb4976847a5e0636a792f60053cd5c9be8b56d08"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://www.president.gov.tw/Page/294/40726",
+          "sha256": "15ff30c5348cc670f611c981714da30dd972322ce5473a4a408871bc09306bda"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/db042f64-fcd2-46ec-901d-effb4ac21ebf.pdf",
+          "sha256": "c6895e74e23bf28c061a5679cb45dce87a6f2d5aded74aae451866637c0f6a75"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/4bd560da-e3d2-4a5b-b3fa-29e3f598b1c8.pdf",
+          "sha256": "f66cb196fef6f416350af47f3c2b5af842510280c2bf90187766aa781bd71314"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/01臺中縣第1選區選舉國大代表.pdf",
+          "sha256": "6fc5ea39c16dc60d0c5ebe5691df08bd5a92a1ac720711486c156060d2189fb9"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/02臺中縣第2選區選舉國大代表.pdf",
+          "sha256": "820a5317f53dae1aa31be141d00a2ecea9570bc1f1c16e369844f8cce1188bf2"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/03臺中縣第3選區選舉國大代表.pdf",
+          "sha256": "800b4c2f7cf695b4a4f4933eae171f6e068fbe1a501cd599bc8d1c401cbbf3f3"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/04臺中縣第4選區選舉國大代表.pdf",
+          "sha256": "7859438fb60a88fa09eb514206cd5df75f5b9df9bfd73375cd33f19caac38783"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/2c3ef538-812f-40ff-a99b-f54218a7146b.pdf",
+          "sha256": "2820e0893a9d9d592733c6dd292abde390c0bfca5aaf2a2e3d8d573df5d67203"
+        }
+      ],
+      "actual": "Current assembly quota loader consumes original evidence: old 4 county groups 17 districts 6 shared legally derived seats; 21 groups 39 districts 13 provisional, total old 19 is mixed evidence (not observed elected women).",
+      "details": {
+        "oldOfficialGroups": 4,
+        "oldOfficialDistricts": 17,
+        "oldOfficialDerivedQuota": 6,
+        "oldSecondaryGroups": 21,
+        "oldSecondaryDistricts": 39,
+        "oldSecondaryDerivedQuota": 13
+      },
+      "limitations": [
+        "Not per-district quotas; original later proof can supersede but this receipt only certifies old scope; retain unsupported input and separate list/minority structures."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "07ca4e699c845b5fc0f0cf96",
+          "field": "reserved_seats_list_original",
+          "state": "unverified"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 148,
+      "fixedHead": "2fc675b61d940800446d684c5fc4b1d21e6d58e6",
+      "classification": "existing_formal_staging_not_public_promoted",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1999-assembly-by-election-official-yilan/evidence.json",
+          "originalBlob": "b61abb2aca3a1aa05294974f951348a0f8bfde60",
+          "currentBlob": "f882f27f63679c5d2a33813f11a1be710b5b06ae",
+          "exact": false,
+          "head": "2fc675b61d940800446d684c5fc4b1d21e6d58e6"
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-coverage.js",
+          "blob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+          "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc"
+        },
+        {
+          "path": "sources/history-expansion/research/1999-assembly-by-election-official-yilan/evidence.json",
+          "blob": "f882f27f63679c5d2a33813f11a1be710b5b06ae"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/a477c7a4-6af1-4fbb-93bd-da7a6a0577d7.pdf#page=1",
+          "sha256": "471cff82df796effa15e2e9527d6e049cf978e59bd65b13081831ac3532184b7"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/3ee46810-8aed-4efd-b842-0a7a36b4cce2.pdf#page=3",
+          "sha256": "33723b4f431bbde65aebfff8997887492c5c2b6f173e8167d62f4d344a25e0a7"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=2",
+          "sha256": "5b709184258e9f05e2b380dc5c907eb2da04e9878525a110242ce03a45000f64"
+        }
+      ],
+      "actual": "Actual 1999-03-27 Yilan district one staging record has 6 town rows, 12 candidate votes and 2 genders tied to official PDF, totals 21924/17697/39621; original provenance explicitly says staging only, public coverage not promoted.",
+      "details": {
+        "votes": [
+          21924,
+          17697
+        ],
+        "effective": 39621,
+        "existingTownRows": 6,
+        "existingVoteCells": 12,
+        "existingGenders": 2,
+        "onlinePromoted": false
+      },
+      "limitations": [
+        "Turnout secondary, incumbent null, maps and public promotion unproved; other by-election scopes not inferred."
+      ],
+      "relatedRemainingTasks": [],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 203,
+      "fixedHead": "17ea02ee32389ab040035c76470328252411f3a8",
+      "classification": "archive_only_superseded",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/2001-legislative-cec-metadata/archive-only-receipt.json",
+          "head": "17ea02ee32389ab040035c76470328252411f3a8",
+          "originalBlob": null,
+          "currentBlob": "d63af7f514ddaa6cb51c4da0dab1eee65bbf0bda",
+          "exact": false
+        },
+        {
+          "path": "sources/history-expansion/research/2001-legislative-cec-metadata/contest-validation.csv",
+          "head": "17ea02ee32389ab040035c76470328252411f3a8",
+          "originalBlob": "9de05f09a6b26fc355bb8403bb27ca1c41e90f99",
+          "currentBlob": "9de05f09a6b26fc355bb8403bb27ca1c41e90f99",
+          "exact": true
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+        },
+        {
+          "path": "assets/history-legislative-candidates.js",
+          "blob": "f6815c1834737a36dd535781680af6d9c54bf596"
+        },
+        {
+          "path": "sources/history-expansion/research/2001-legislative-cec-metadata/archive-only-receipt.json",
+          "blob": "d63af7f514ddaa6cb51c4da0dab1eee65bbf0bda"
+        },
+        {
+          "path": "sources/history-expansion/research/2001-legislative-cec-metadata/contest-validation.csv",
+          "blob": "9de05f09a6b26fc355bb8403bb27ca1c41e90f99"
+        }
+      ],
+      "originalSourceFingerprints": [],
+      "actual": "PR explicitly withdrew bulk import. Current archive-only receipt records nine archival artifacts, do not import. Successor #205/#209 resolved 39 underlying candidate vote discrepancies; 434 regional actual votes match CEC, current enrichCandidates metadata covers 8 positive incumbent supplements. Five historical conflict values already present; no additional adjudication.",
+      "details": {
+        "successorPRs": [
+          205,
+          209
+        ],
+        "matchingRegionalVotes": 434,
+        "existingMetadataIncumbentTrue": 8,
+        "oldConflictValues": [
+          [
+            "1995",
+            "葉耀鵬",
+            false
+          ],
+          [
+            "1995",
+            "蔡式淵",
+            true
+          ],
+          [
+            "1995",
+            "蕭金蘭",
+            true
+          ],
+          [
+            "2001",
+            "郭素春",
+            true
+          ],
+          [
+            "2001",
+            "趙良燕",
+            false
+          ]
+        ]
+      },
+      "limitations": [
+        "Archive evidence only; no duplicate vote or metadata import; no new official proof of historical tenure. Remaining 2001 geography/boundary/source tasks retained."
+      ],
+      "relatedRemainingTasks": [],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 274,
+      "fixedHead": "16b67c32a11c3dd97e52d48f2bc015857d8dc9c7",
+      "classification": "existing_formal_reconciled",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1997-2001-pingtung-mayor-original-returns/source.json",
+          "head": "16b67c32a11c3dd97e52d48f2bc015857d8dc9c7",
+          "originalBlob": "e3010582202182f468f1470fff22c943161f85e7",
+          "currentBlob": null,
+          "exact": false
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-coverage.js",
+          "blob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-pingtung-five-returns-acceptance.json",
+          "blob": "d7569595183b3e40afa2439ba57477e7387061d4"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/9cb8e39f-85ff-486f-a41e-f5b88c3ab3f3.pdf",
+          "sha256": "592fcc966c72e9fcaa20e1271ec0afcff4ea3dacbfc2a7cde44688ec1a4eff56"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/13d8dbf6-4006-4c95-9932-b3fb4273bd37.pdf",
+          "sha256": "f45e0d9c924e2900f3fb4c5ff11ee63b973160f7d708e28009396c7cfe4841dc"
+        }
+      ],
+      "actual": "Existing five-return accepted proof embeds exact original PR head. 1997 and 2001 Pingtung mayor, 33 towns each ×3 candidates=198 vote cells, 264 four-stat cells, county parent totals match; 2001 608 station rows only internal.",
+      "details": {
+        "dates": [
+          "1997-11-29",
+          "2001-12-01"
+        ],
+        "existingTownVoteCells": 198,
+        "existingTownStatistics": 264
+      },
+      "limitations": [
+        "No legal election-day geometry or signed final winner notice from this source; do not count #275 registration and same vote rows twice."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "81c15394ce39b73f484d9247",
+          "field": "boundary_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "76091b3d4faf3f5dfd676938",
+          "field": "boundary_verification",
+          "state": "unverified"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 275,
+      "fixedHead": "64171d248013bdb7300573ff2c0bba3718240115",
+      "classification": "existing_formal_reconciled",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1993-2001-pingtung-mayor-original-evidence/source.json",
+          "head": "64171d248013bdb7300573ff2c0bba3718240115",
+          "originalBlob": "c4cdcef65415f26a46474170b7a01f9000034f57",
+          "currentBlob": null,
+          "exact": false
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-coverage.js",
+          "blob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-pingtung-five-returns-acceptance.json",
+          "blob": "d7569595183b3e40afa2439ba57477e7387061d4"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/16%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+          "sha256": "082047bd75d6ba39340b765df11b23d9ef23a7fc55148d4524a3b9c993b35b5e"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/086%E5%B9%B4/23%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+          "sha256": "1e8d1aa3e20fb56f5b53baab1ce54140ae79d26bc7a9f023a09bdfb1aa020af1"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/090%E5%B9%B4/23%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+          "sha256": "9ccf70cb99626ccdac7d920a426c61c902600852a50b4f3effd7ade2485c68f0"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/4a41d037-273a-431a-bb18-6e4fdf461279.pdf",
+          "sha256": "b8ff435e9c99ed29f32401e528ad53e93a69344cc774093f990eb34e366fa725"
+        }
+      ],
+      "actual": "Existing five-return acceptance 1993 mayor 33×4=132 vote cells, 132 four-stat cells; 1993,1997,2001 registration ten rows independently linked; no duplicate #274 vote scope.",
+      "details": {
+        "date": "1993-11-27",
+        "existingTownVoteCells": 132,
+        "existingTownStatistics": 132,
+        "existingRegistrationRows": 10
+      },
+      "limitations": [
+        "Registration original party membership not formal nomination; four blank membership cells retained; no exact election-day boundary or signed winner notice."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "93264583cc45b5aed2c19e92",
+          "field": "boundary_verification",
+          "state": "unverified"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 277,
+      "fixedHead": "b6e2eca235103fc4c716ee912b54855aa7e50ead",
+      "classification": "existing_formal_reconciled",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1998-2002-pingtung-township-nccu-returns/source.json",
+          "head": "b6e2eca235103fc4c716ee912b54855aa7e50ead",
+          "originalBlob": "e63cd427c3225d90fa2c450ec3adf465dff7cf3e",
+          "currentBlob": null,
+          "exact": false
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-coverage.js",
+          "blob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-pingtung-five-returns-acceptance.json",
+          "blob": "d7569595183b3e40afa2439ba57477e7387061d4"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote421.asp?pass1=P9AA%4088888888888iii%28%28",
+          "sha256": "fe9d3055a40b128f6a7bbf887ec8d49d40c627a6227787e77dca11c37911b1e6"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote4211.asp?pass1=P9AA%408%3E%3A9%3B88888",
+          "sha256": "04908c765fc876ae728f1cebe9c8a5e05a8e5d890e5a96db33cd91b462902a79"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote413.asp?pass1=P9AA%4088888888888iii%28%28",
+          "sha256": "c483c75e29d7bb04fe10aace68ee56991bbaa2d2edc3df36dd67f1fa2bcdc672"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P9AA%408%3E%3A9%3B888888iii%28%28",
+          "sha256": "739eab96d7340ff195a275cd0ebf33721bd381b3c331434bfcdd58a0f85f5910"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote421.asp?pass1=P%3A88%3A88888888888iii%28%28",
+          "sha256": "404e9a99e93268b5d5a2c6d9f80daa4176b1593d7f76bb34bb3dfccca358755d"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote4211.asp?pass1=P%3A88%3A8%3E%3A9%3B%3B%3B8888",
+          "sha256": "29c3ed6e555fb996a09fda26168067673af9fcada9fc63dc8145fe24bf26fc98"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote413.asp?pass1=P%3A88%3A88888888888iii%28%28",
+          "sha256": "1d53dad880f2790db8a9e55c1fdf6c70e40ea3193b5f873ae0820a5ebeb0ab7e"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P%3A88%3A8%3E%3A9%3B888888iii%28%28",
+          "sha256": "d1436d7e84746f0352ab8b1f2a72be45fc3f3d37fb93a97223d2e99996a844c3"
+        }
+      ],
+      "actual": "Existing five-return acceptance 1998 and 2002 Pingtung township: 33 contests each, 83+88 candidates, 264 four-stat cells; candidate fields and parent totals crosschecked.",
+      "details": {
+        "dates": [
+          "1998-01-24",
+          "2002-01-26"
+        ],
+        "existingContests": 66,
+        "existingCandidates": 171,
+        "existingStatistics": 264
+      },
+      "limitations": [
+        "No official signed winner notices or exact historical geographic boundary certified by NCCU data."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "f3a4800b31d06d11b14c1726",
+          "field": "boundary_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "f3fe0b6f070561af830e2665",
+          "field": "geography_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "21fc5a7699670e72aeeebba6",
+          "field": "geography_verification",
+          "state": "unverified"
+        },
+        {
+          "taskId": "a6702b877c3cb243d66dc8ee",
+          "field": "boundary_verification",
+          "state": "unverified"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 278,
+      "fixedHead": "33361591f0415732992dac2b7edbe5322caa6533",
+      "classification": "catalog_only_original_notice_missing",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1997-pingtung-d16-by-election-announcement/evidence.json",
+          "originalBlob": "19a6c77a4d2bab747c975eb40acf0aeac05a9e95",
+          "currentBlob": null,
+          "exact": false,
+          "head": "33361591f0415732992dac2b7edbe5322caa6533"
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "5cefc561424a3bd531925b3090bd701d7446ee80"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "8709eb379001c144d5fc9341167847d69f1c2ec7"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/36b35b04-49ac-47cb-80ca-f7fb1b5330fd.pdf#page=2",
+          "sha256": "cacdde6c2f726905b3af58602ea8782237cb1b608511d07ada57e808c9b904a5"
+        }
+      ],
+      "actual": "Current Pingtung D16 1997-01-19 row catalog-only, CEC meeting confirms polling and announcement timing; partial candidate 沙本賞 male, reportedElected true but actual elected null, no votes. Later #447 archive cannot presently be independently reopened.",
+      "details": {
+        "contestId": "by:council:1997-01-19:屏东县:16",
+        "candidate": "沙本賞",
+        "reportedElected": true,
+        "elected": null,
+        "votes": null
+      },
+      "limitations": [
+        "Council archive HTTP503 prior round; official winner attachment, roster, votes, number, recommendation, incumbent, seats, turnout, geometry remain null. No promotion from reportedElected."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "by:council:1997-01-19:屏东县:16#tickets",
+          "field": "tickets",
+          "state": "pending"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 280,
+      "fixedHead": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "classification": "existing_formal_incumbency_adjudication",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1996-assembly-miaoli-nantou-yunlin-incumbency/evidence.json",
+          "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+          "originalBlob": "0c8fcff68eb5b0b83572b85b614a51932012b3d6",
+          "currentBlob": null,
+          "exact": false
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-assembly-1996.js",
+          "blob": "a52b70d75c0d6b2c0919f023906e323f00f6f6b9"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+          "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/12%E8%8B%97%E6%A0%97%E7%B8%A3/01%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "1d22fa5acbe8617c505b46b4c0484e3ad6556b7b900e88d598c23fec2d5cc37e"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/16%E5%8D%97%E6%8A%95%E7%B8%A3/01%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "278d993b60ffa7ec820b6877d9e455526c6c74c2cccd964fafbff0cc0068dee2"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/16%E5%8D%97%E6%8A%95%E7%B8%A3/02%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "05b18b451a49b13f517e62d51b8d9897f26e06899925245c9dbc10ce79056405"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/17%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "96b48319847cb0a9c710c6df800700d55e1b71df1e00838b49ee9cc5d93e8c54"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+          "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1"
+        }
+      ],
+      "actual": "Existing exact 1996 incumbentAdjudications source includes 4 adopted positive candidate fields from this original PR.",
+      "details": {
+        "records": [
+          {
+            "key": "03|005|01|1",
+            "name": "陳運棟",
+            "sourceSha256": "1d22fa5acbe8617c505b46b4c0484e3ad6556b7b900e88d598c23fec2d5cc37e",
+            "decision": true
+          },
+          {
+            "key": "03|005|01|5",
+            "name": "羅鍾澄枝",
+            "sourceSha256": "1d22fa5acbe8617c505b46b4c0484e3ad6556b7b900e88d598c23fec2d5cc37e",
+            "decision": true
+          },
+          {
+            "key": "03|008|02|5",
+            "name": "李宏裕",
+            "sourceSha256": "05b18b451a49b13f517e62d51b8d9897f26e06899925245c9dbc10ce79056405",
+            "decision": true
+          },
+          {
+            "key": "03|009|02|2",
+            "name": "黃德鴻",
+            "sourceSha256": "96b48319847cb0a9c710c6df800700d55e1b71df1e00838b49ee9cc5d93e8c54",
+            "decision": true
+          }
+        ],
+        "pending": [
+          {
+            "key": "03|008|01|1",
+            "name": "吳國重",
+            "sourceSha256": "278d993b60ffa7ec820b6877d9e455526c6c74c2cccd964fafbff0cc0068dee2",
+            "decision": null
+          }
+        ]
+      },
+      "limitations": [
+        "吳國重 03|008|01 no dated serving-at-election proof, raw false vs NCCU true, effective unknown; not adjudicated. Other unresolved candidates unchanged."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "833b10d06954187f952d88d9",
+          "field": "source_conflict",
+          "state": "conflict"
+        },
+        {
+          "taskId": "3994bda15b3100fd2b2be9c4",
+          "field": "incumbent_at_election",
+          "state": "unverified"
+        },
+        {
+          "taskId": "6d81f94f144d35b0dd28b592",
+          "field": "incumbent_at_election",
+          "state": "unverified"
+        },
+        {
+          "taskId": "da8d9f96f6fa0081330ebc61",
+          "field": "incumbent_at_election",
+          "state": "conflict"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 281,
+      "fixedHead": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "classification": "existing_formal_incumbency_adjudication",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1996-assembly-chiayi-kaohsiung-county-incumbency/evidence.json",
+          "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+          "originalBlob": "b334cc7ee39ec4646fb3c51dc85b7e27aedea4ff",
+          "currentBlob": null,
+          "exact": false
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-assembly-1996.js",
+          "blob": "a52b70d75c0d6b2c0919f023906e323f00f6f6b9"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+          "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+          "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/19%E5%98%89%E7%BE%A9%E7%B8%A3/01%E5%98%89%E7%BE%A9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "9d8beec16024dfd2a1e857ca7cb119b44f3269f54103114abedc939f345e9ad2"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/01%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "ba00d839c08d8f3dfeb2d3ecfc996faff208e972147f1ac6b0867bab3d283888"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/02%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AC%AC3%E3%80%814%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "84f358ba38f017ebca97cec0194de76d14a9f34dd9682c772e1536dff6694f6e"
+        }
+      ],
+      "actual": "Existing exact 1996 incumbentAdjudications source includes 4 adopted positive candidate fields from this original PR.",
+      "details": {
+        "records": [
+          {
+            "key": "03|010|01|3",
+            "name": "王蘭芬",
+            "sourceSha256": "9d8beec16024dfd2a1e857ca7cb119b44f3269f54103114abedc939f345e9ad2",
+            "decision": true
+          },
+          {
+            "key": "03|012|01|4",
+            "name": "陳三思",
+            "sourceSha256": "ba00d839c08d8f3dfeb2d3ecfc996faff208e972147f1ac6b0867bab3d283888",
+            "decision": true
+          },
+          {
+            "key": "03|012|02|2",
+            "name": "吳光訓",
+            "sourceSha256": "ba00d839c08d8f3dfeb2d3ecfc996faff208e972147f1ac6b0867bab3d283888",
+            "decision": true
+          },
+          {
+            "key": "03|012|03|6",
+            "name": "盧文峰",
+            "sourceSha256": "84f358ba38f017ebca97cec0194de76d14a9f34dd9682c772e1536dff6694f6e",
+            "decision": true
+          }
+        ],
+        "pending": []
+      },
+      "limitations": [
+        "The original positive fields only; other identities, vote values, exact election-day boundaries and unproven incumbents not escalated."
+      ],
+      "relatedRemainingTasks": [],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 282,
+      "fixedHead": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "classification": "existing_formal_incumbency_adjudication",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1996-assembly-six-counties-incumbency/evidence.json",
+          "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+          "originalBlob": "447eb218d9dd4a42745cd450ea8b4cd69369b478",
+          "currentBlob": null,
+          "exact": false
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-assembly-1996.js",
+          "blob": "a52b70d75c0d6b2c0919f023906e323f00f6f6b9"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+          "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+          "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "57e3bff03cefe6b9ab707464f8ef9665b67b456fdc3315b3bfd5cab7f30defbc"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/01%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "65610f0d58902fe2045567c3085ba83f3bc53c67330770072dd8c94f85d9b573"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/04%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC4%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "55e852135621eb9480b7190bd9f05ff8d93212d6f43398ba164b361554bf3cee"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/10%E6%96%B0%E7%AB%B9%E5%B8%82/01%E6%96%B0%E7%AB%B9%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "370fd2ed258ad9735d8f4487c5b219d0422439cac63f594b813760f28abeb6ed"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/11%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "91164927ed889dac08e5e8a9609331527fd9f53c2920a5a9d8848216f8411462"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/01%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "ac3d995475eda1eb1157469e401d07ce4442d629d77e96fb7d879d9c94127749"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/02%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "c64d0676035a61cf6d21f9a8bd593d58e9c6c574b80f18423c214007cb3d2e8e"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/01%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "0442d7fbe8639353ce57c126d61a0bf771b84e6590901042cec1105d918f95c9"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/02%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "b0b48437e6630b15ec76e46455951d2f5484ed779add674d9e75509c05a05437"
+        }
+      ],
+      "actual": "Existing exact 1996 incumbentAdjudications source includes 10 adopted positive candidate fields from this original PR.",
+      "details": {
+        "records": [
+          {
+            "key": "03|017|01|4",
+            "name": "陳亦文",
+            "sourceSha256": "57e3bff03cefe6b9ab707464f8ef9665b67b456fdc3315b3bfd5cab7f30defbc",
+            "decision": true
+          },
+          {
+            "key": "03|003|01|3",
+            "name": "陳宗仁",
+            "sourceSha256": "65610f0d58902fe2045567c3085ba83f3bc53c67330770072dd8c94f85d9b573",
+            "decision": true
+          },
+          {
+            "key": "03|003|04|3",
+            "name": "張建隆",
+            "sourceSha256": "55e852135621eb9480b7190bd9f05ff8d93212d6f43398ba164b361554bf3cee",
+            "decision": true
+          },
+          {
+            "key": "03|018|01|3",
+            "name": "呂學樟",
+            "sourceSha256": "370fd2ed258ad9735d8f4487c5b219d0422439cac63f594b813760f28abeb6ed",
+            "decision": true
+          },
+          {
+            "key": "03|018|01|6",
+            "name": "蔡仁堅",
+            "sourceSha256": "370fd2ed258ad9735d8f4487c5b219d0422439cac63f594b813760f28abeb6ed",
+            "decision": true
+          },
+          {
+            "key": "03|004|01|6",
+            "name": "吳俊岸",
+            "sourceSha256": "91164927ed889dac08e5e8a9609331527fd9f53c2920a5a9d8848216f8411462",
+            "decision": true
+          },
+          {
+            "key": "03|006|01|3",
+            "name": "林嫦茹",
+            "sourceSha256": "ac3d995475eda1eb1157469e401d07ce4442d629d77e96fb7d879d9c94127749",
+            "decision": true
+          },
+          {
+            "key": "03|006|02|1",
+            "name": "劉德成",
+            "sourceSha256": "c64d0676035a61cf6d21f9a8bd593d58e9c6c574b80f18423c214007cb3d2e8e",
+            "decision": true
+          },
+          {
+            "key": "03|002|01|3",
+            "name": "張川田",
+            "sourceSha256": "0442d7fbe8639353ce57c126d61a0bf771b84e6590901042cec1105d918f95c9",
+            "decision": true
+          },
+          {
+            "key": "03|002|02|2",
+            "name": "陳金德",
+            "sourceSha256": "b0b48437e6630b15ec76e46455951d2f5484ed779add674d9e75509c05a05437",
+            "decision": true
+          }
+        ],
+        "pending": []
+      },
+      "limitations": [
+        "The original positive fields only; other identities, vote values, exact election-day boundaries and unproven incumbents not escalated."
+      ],
+      "relatedRemainingTasks": [],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 283,
+      "fixedHead": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "classification": "existing_formal_incumbency_adjudication",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-incumbency/evidence.json",
+          "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+          "originalBlob": "60c5ef4f178bab227fe80d67675f3b35d0e9eb9f",
+          "currentBlob": null,
+          "exact": false
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-assembly-1996.js",
+          "blob": "a52b70d75c0d6b2c0919f023906e323f00f6f6b9"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+          "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+          "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/01%E5%8F%B0%E5%8C%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "cec823c5e4dff2bc7c80ae150e0e0ebdc8fb44cd1cbb78c76385508b82d824f1"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/02%E5%8F%B0%E5%8C%97%E7%B8%A3%E7%AC%AC3%E3%80%814%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "a8ccb086ba4edc6f29168444cdd2e8df999fe195762650a9c8bb69a547a90a14"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/03%E5%8F%B0%E5%8C%97%E7%B8%A3%E7%AC%AC5%E3%80%816%E3%80%817%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "3f2ef4e9c77e948e3f5e9394586a3cf492eb06f1b10350339c17088b20319586"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/C1996004.PDF#page=1",
+          "sha256": "a4671fd8355a19f368eb643537490a38390e1b80514854158691fa1db60620fb"
+        }
+      ],
+      "actual": "Existing exact 1996 incumbentAdjudications source includes 12 adopted positive candidate fields from this original PR.",
+      "details": {
+        "records": [
+          {
+            "key": "03|001|01|1",
+            "name": "黃明聰",
+            "sourceSha256": "cec823c5e4dff2bc7c80ae150e0e0ebdc8fb44cd1cbb78c76385508b82d824f1",
+            "decision": true
+          },
+          {
+            "key": "03|001|01|8",
+            "name": "簡德源",
+            "sourceSha256": "cec823c5e4dff2bc7c80ae150e0e0ebdc8fb44cd1cbb78c76385508b82d824f1",
+            "decision": true
+          },
+          {
+            "key": "03|001|02|2",
+            "name": "李文忠",
+            "sourceSha256": "cec823c5e4dff2bc7c80ae150e0e0ebdc8fb44cd1cbb78c76385508b82d824f1",
+            "decision": true
+          },
+          {
+            "key": "03|001|02|6",
+            "name": "江惠貞",
+            "sourceSha256": "cec823c5e4dff2bc7c80ae150e0e0ebdc8fb44cd1cbb78c76385508b82d824f1",
+            "decision": true
+          },
+          {
+            "key": "03|001|02|8",
+            "name": "廖榮清",
+            "sourceSha256": "cec823c5e4dff2bc7c80ae150e0e0ebdc8fb44cd1cbb78c76385508b82d824f1",
+            "decision": true
+          },
+          {
+            "key": "03|001|03|8",
+            "name": "朱俊曉",
+            "sourceSha256": "a8ccb086ba4edc6f29168444cdd2e8df999fe195762650a9c8bb69a547a90a14",
+            "decision": true
+          },
+          {
+            "key": "03|001|03|9",
+            "name": "李先仁",
+            "sourceSha256": "a8ccb086ba4edc6f29168444cdd2e8df999fe195762650a9c8bb69a547a90a14",
+            "decision": true
+          },
+          {
+            "key": "03|001|04|1",
+            "name": "林阿仁",
+            "sourceSha256": "a8ccb086ba4edc6f29168444cdd2e8df999fe195762650a9c8bb69a547a90a14",
+            "decision": true
+          },
+          {
+            "key": "03|001|04|6",
+            "name": "康國鋒",
+            "sourceSha256": "a8ccb086ba4edc6f29168444cdd2e8df999fe195762650a9c8bb69a547a90a14",
+            "decision": true
+          },
+          {
+            "key": "03|001|05|6",
+            "name": "賴勁麟",
+            "sourceSha256": "3f2ef4e9c77e948e3f5e9394586a3cf492eb06f1b10350339c17088b20319586",
+            "decision": true
+          },
+          {
+            "key": "03|001|07|1",
+            "name": "曾炳煌",
+            "sourceSha256": "3f2ef4e9c77e948e3f5e9394586a3cf492eb06f1b10350339c17088b20319586",
+            "decision": true
+          },
+          {
+            "key": "03|001|07|7",
+            "name": "劉一德",
+            "sourceSha256": "3f2ef4e9c77e948e3f5e9394586a3cf492eb06f1b10350339c17088b20319586",
+            "decision": true
+          }
+        ],
+        "pending": []
+      },
+      "limitations": [
+        "The original positive fields only; other identities, vote values, exact election-day boundaries and unproven incumbents not escalated."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "016cdcaf2c9acd8e91f423ed",
+          "field": "source_conflict",
+          "state": "conflict"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    },
+    {
+      "number": 284,
+      "fixedHead": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "classification": "existing_formal_incumbency_adjudication",
+      "githubState": "Closed",
+      "originalPins": [
+        {
+          "path": "sources/history-expansion/research/1996-assembly-east-and-kaohsiung-incumbency/evidence.json",
+          "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+          "originalBlob": "2322781af5252d092936167a27769240ac0db269",
+          "currentBlob": "2322781af5252d092936167a27769240ac0db269",
+          "exact": true
+        }
+      ],
+      "currentDependencies": [
+        {
+          "path": "history-assembly-1996.js",
+          "blob": "a52b70d75c0d6b2c0919f023906e323f00f6f6b9"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+          "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+        },
+        {
+          "path": "sources/history-expansion/research/1996-assembly-east-and-kaohsiung-incumbency/evidence.json",
+          "blob": "2322781af5252d092936167a27769240ac0db269"
+        }
+      ],
+      "originalSourceFingerprints": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/20%E8%8A%B1%E8%93%AE%E7%B8%A3/01%E8%8A%B1%E8%93%AE%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "df03cd2aaad38eb12ab488dd0bb5139d9068a65570bbbae6bbbebd19bdd2188f"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/24%E8%87%BA%E6%9D%B1%E7%B8%A3/01%E8%87%BA%E6%9D%B1%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "4a9ad9d8e060133654ae4207776491e540621e010bb73c49c28b0d049afc0d0a"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/01%E9%AB%98%E9%9B%84%E5%B8%82%E5%8C%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "sha256": "678276e49bacebe6984d9f0380ad78f87786b038a299e3bd1827d89b81b21f39"
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+          "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1"
+        }
+      ],
+      "actual": "Existing exact 1996 incumbentAdjudications source includes 3 adopted positive candidate fields from this original PR.",
+      "details": {
+        "records": [
+          {
+            "key": "03|014|01|4",
+            "name": "張甲長",
+            "sourceSha256": "4a9ad9d8e060133654ae4207776491e540621e010bb73c49c28b0d049afc0d0a",
+            "decision": true
+          },
+          {
+            "key": "03|015|01|7",
+            "name": "虞會璋",
+            "sourceSha256": "df03cd2aaad38eb12ab488dd0bb5139d9068a65570bbbae6bbbebd19bdd2188f",
+            "decision": true
+          },
+          {
+            "key": "02|000|01|4",
+            "name": "劉憲同",
+            "sourceSha256": "678276e49bacebe6984d9f0380ad78f87786b038a299e3bd1827d89b81b21f39",
+            "decision": true
+          }
+        ],
+        "pending": []
+      },
+      "limitations": [
+        "The original positive fields only; other identities, vote values, exact election-day boundaries and unproven incumbents not escalated."
+      ],
+      "relatedRemainingTasks": [
+        {
+          "taskId": "95071c69f6749ae75fde728a",
+          "field": "incumbent_at_election",
+          "state": "unverified"
+        }
+      ],
+      "scopeNotExhaustive": true,
+      "newDataFields": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false,
+      "freshOriginalRefetch": false,
+      "onlineVerifiedByThisReceipt": false
+    }
+  ],
+  "summary": {
+    "PRs": 18,
+    "netNewDataFields": 0,
+    "netNewMaps": 0,
+    "netTaskClosures": 0,
+    "netClosedPR": 0,
+    "existingAssemblyPositiveIncumbents": 33,
+    "existingPingtungMayorTownVoteCells": 330,
+    "existingPingtungMayorTownStatistics": 396,
+    "existingPingtungTownshipCandidates": 171,
+    "existingPingtungTownshipStatistics": 264
+  },
+  "notes": [
+    "Original source SHA/URL values are recorded from fixed archived evidence or prior completed review, not newly downloaded. Missing old-path current blob null does not mean data is absent when successor runtime proof is present.",
+    "Related queue IDs reflect exact snapshot and are not exhaustive for all future scope. No dashboard completion state, PR closure, or source verification upgraded without independent acceptance."
+  ]
+}

@@ -61,7 +61,7 @@ test('Candidate archive dates cover missing single-day snapshots, historical ros
  assert.equal(A.validPollingDate('2022'),null);
 });
 
-test('1991 initial winner overlay is limited to 122 evidence-matched records and preserves every other field',async()=>{
+test('1991 initial winner overlay is limited to 172 evidence-matched records and preserves every other field',async()=>{
  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
  const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
  const proof=read('sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json'),raw=fs.readFileSync(path.join(root,proof.rawPath));
@@ -80,10 +80,18 @@ test('1991 initial winner overlay is limited to 122 evidence-matched records and
  const key=r=>[r.county,r.district,r.number,r.name,r.votes,r.sourcePath].join('|');
  const supplement=proof.centralSupplement169;assert.equal(supplement.entries.length,74);
  const entries=new Map([...proof.entries,...supplement.entries,...supplement.variantAdjudication.entries,...proof.cityVariantAdjudication170.entries].map(x=>[[x.county,x.district===null?x.county:'第'+x.district+'选区',x.number,x.name,x.votes,x.sourcePath].join('|'),x]));
- assert.equal(entries.size,122);let changed=0;
+ const se=read("sources/history-expansion/research/1991-assembly-original-elected-south-east/runtime-adoption-review.json"),seMap=new Map(se.entries.map(x=>[[x.county,x.district,x.number,x.name,x.votes,x.sourcePath].join('|'),x]));
+ assert.equal(seMap.size,50);assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,se.source.rawPath))).digest('hex'),se.source.sha256);
+ assert.equal(entries.size,122);let changed=0,seChanged=0;
  for(const [i,r] of old.entries()){
   const n=next[i],x=entries.get(key(r));
   if(!x){
+   const z=seMap.get(key(r));
+   if(z){assert.equal(r.elected,null);assert.equal(r.reportedElected,true);assert.equal(r.ballot,z.ballot);
+    const archive=read(z.proofPath);assert.equal(archive.source.sha256,se.source.sha256);
+    const match=archive.records.filter(p=>(p.county??'')===z.county&&(p.referenceBallotNumber??p.ballotNumberInReference)===z.number&&(p.candidateName??p.referenceName??p.name)===z.name&&p.votes===z.votes&&p.elected===true&&p.printedPage===z.printedPage);
+    assert.equal(match.length,1);assert.deepEqual(n,{...r,elected:true,initialElectedEvidence:z.proofPath,initialElectedNotice:se.noticeNumber,sourceStatus:r.sourceStatus.replace('正式当选及推荐待核','首次当选公告逐人核验；正式推荐仍待核')});seChanged++;continue;
+   }
    if(r.county==='連江縣'&&r.ballot==='regional'){
     const q=read('reports/research-handoffs/20261223-lienchiang1991-original-winners.json'),v=q.records.find(k=>k.number===r.number&&k.name===r.name&&k.votes===r.votes);assert(v);
     assert.deepEqual(n,{...r,elected:v.elected,initialElectedEvidence:'reports/research-handoffs/20261223-lienchiang1991-original-winners.json',initialElectedNotice:q.noticeNumber,sourceStatus:r.sourceStatus+'；当届登记全名册与首次当选公告印54页逐人核验'});continue
@@ -102,7 +110,7 @@ test('1991 initial winner overlay is limited to 122 evidence-matched records and
   assert.deepEqual(n,{...r,elected:x.elected,initialElectedEvidence:x.proofPath,initialElectedNotice:proof.noticeNumber,sourceStatus:r.sourceStatus.replace('正式当选及推荐待核','首次当选公告逐人核验；正式推荐仍待核')});
   changed++;
  }
- assert.equal(changed,122);
+ assert.equal(changed,122);assert.equal(seChanged,50);
  for(const h of proof.held){const match=next.filter(x=>x.county===h.county&&x.district==='第'+h.district+'选区'&&x.number===h.number&&x.name===h.name&&x.votes===h.votes);assert.equal(match.length,1);assert.equal(match[0].elected,['楊嘉猷','曾憲棨'].includes(h.name)?true:null);}
  const variantBad=structuredClone(proof);variantBad.centralSupplement169.variantAdjudication.entries[0].votes++;
  await assert.rejects(A.load1991(async p=>({ok:true,json:async()=>p==='sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json'?variantBad:read(p)})),/异文补件键错误/);
@@ -110,5 +118,9 @@ test('1991 initial winner overlay is limited to 122 evidence-matched records and
  await assert.rejects(A.load1991(async p=>({ok:true,json:async()=>p==='sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json'?cityBad:read(p)})),/台北首次当选异文核验键错误/);
  const bad=structuredClone(proof);bad.entries[0].votes++;
  await assert.rejects(A.load1991(async p=>({ok:true,json:async()=>p==='sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json'?bad:read(p)})),/核验不符/);
- console.log('Exact runtime delta: 122 elected fields (121 true, 1 false); 343 other records unchanged plus 3 Lienchiang exact results; raw SHA-256 verified; four central and one Taipei variants adjudicated');
+ const seBad=structuredClone(se);seBad.entries[0].votes++;
+ await assert.rejects(A.load1991(async p=>({ok:true,json:async()=>p==="sources/history-expansion/research/1991-assembly-original-elected-south-east/runtime-adoption-review.json"?seBad:read(p)})),/东南首次当选补件键错误/);
+ const dup=structuredClone(se);dup.entries[1]=dup.entries[0];
+ await assert.rejects(A.load1991(async p=>({ok:true,json:async()=>p==="sources/history-expansion/research/1991-assembly-original-elected-south-east/runtime-adoption-review.json"?dup:read(p)})),/东南首次当选补件键错误/);
+ console.log('Exact runtime delta: 172 elected fields (171 true, 1 false), 293 other records unchanged plus 3 Lienchiang exact results; raw SHA-256 verified; 50 southeast records exact');
 });

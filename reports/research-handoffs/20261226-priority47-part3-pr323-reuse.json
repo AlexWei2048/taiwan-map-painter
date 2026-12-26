@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 1,
+  "number": 323,
+  "head": "1f5e88383b549d0120a8f66e1eea6471b3fcf5b2",
+  "scope": "Original delivery adoption of 2009 Da'an station-to-village exact evidence and four sex statistics archive, not whole map or new candidate data",
+  "classification": "partial adopted formally; all original research archive retained",
+  "reviewBase": "2e250e33f0620a406203acb56ae42cec34ae4106",
+  "liveProofMain": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+  "release": {
+    "releasePR": 1388,
+    "releaseHead": "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+    "mergeSha": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+    "regressionRun": 51919095982,
+    "visualRun": 51919095905,
+    "pagesRun": 51920747585,
+    "verifyLiveRun": 51920749488,
+    "status": "success"
+  },
+  "sourceStatus": "Current original four official PDFs not newly fetched; previous research hashes retained, 2009 formal Form9 independently archived and direct formal asset exact. No current original-byte claim.",
+  "originalArchiveFiles": [
+    {
+      "path": "reports/research-handoffs/20261207-2009-2011-byelection-323-acceptance.md",
+      "blob": "405352cfd8feb1a63aebaa4bd83d42ca8a3c33cc"
+    },
+    {
+      "path": "reports/research-handoffs/20261207-2009-daan-precincts-2009-2011-sex-turnout.md",
+      "blob": "bc70686ba16e707a7ca3b50bfce4ad5836ccd65d"
+    },
+    {
+      "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/daan-stations.json",
+      "blob": "144f346e0e87e3de8d9f3d67ff0d0793db317add"
+    },
+    {
+      "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/daan-villages.json",
+      "blob": "8b6893a8e82e1215506ef016874e30a6ed0a8c5c"
+    },
+    {
+      "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/extract.py",
+      "blob": "a602586f39f67d764db090c6b829a3212a3c763c"
+    },
+    {
+      "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/research.json",
+      "blob": "16357d2de5efca340a0917934a43540b6fd50136"
+    }
+  ],
+  "formalVillageReview": {
+    "precincts": 163,
+    "villages": 53,
+    "votes": 371,
+    "stats": 212,
+    "refs": 163,
+    "mismatch": [],
+    "sex": [
+      {
+        "id": "by:legislative:2009-03-14:苗栗县:1",
+        "area": "總計",
+        "registered": true,
+        "voted": true,
+        "rates": [
+          true,
+          true
+        ],
+        "delta": 0
+      },
+      {
+        "id": "by:legislative:2009-03-28:台北市:6",
+        "area": "總計",
+        "registered": true,
+        "voted": true,
+        "rates": [
+          true,
+          true
+        ],
+        "delta": 3
+      },
+      {
+        "id": "by:legislative:2011-03-05:高雄市:4",
+        "area": "總計",
+        "registered": true,
+        "voted": true,
+        "rates": [
+          true,
+          true
+        ],
+        "delta": 1
+      },
+      {
+        "id": "by:legislative:2011-03-05:台南市:4",
+        "area": "安平區",
+        "registered": true,
+        "voted": true,
+        "rates": [
+          true,
+          true
+        ],
+        "delta": 0
+      },
+      {
+        "id": "by:legislative:2011-03-05:台南市:4",
+        "area": "東區",
+        "registered": true,
+        "voted": true,
+        "rates": [
+          true,
+          true
+        ],
+        "delta": 0
+      },
+      {
+        "id": "by:legislative:2011-03-05:台南市:4",
+        "area": "南區",
+        "registered": true,
+        "voted": true,
+        "rates": [
+          true,
+          true
+        ],
+        "delta": 0
+      },
+      {
+        "id": "by:legislative:2011-03-05:台南市:4",
+        "area": "總計",
+        "registered": true,
+        "voted": true,
+        "rates": [
+          true,
+          true
+        ],
+        "delta": 0
+      }
+    ]
+  },
+  "formalVillageAsset": {
+    "path": "assets/historical-by-election-returns/2009-03-28-taipei-d6-village-results.json",
+    "blob": "d76430125a4ebb40937b30ec6fbe634f32d80732",
+    "mapRenderable": false,
+    "actualHTTP200Exact": true,
+    "bytes": 38480
+  },
+  "formalContestAsset": {
+    "path": "assets/history-by-elections.json",
+    "blob": "5cefc561424a3bd531925b3090bd701d7446ee80",
+    "actualHTTP200Exact": true,
+    "bytes": 1129172
+  },
+  "retainedTasks": [
+    {
+      "id": "village:by:legislative:2011-03-05:高雄市:4",
+      "office": "legislative",
+      "year": 2011,
+      "date": "2011-03-05",
+      "county": "高雄市",
+      "district": "第4选区",
+      "ballot": "regional",
+      "state": "partial",
+      "expectedVillages": null,
+      "verifiedVillageReturns": {
+        "file": "assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json",
+        "units": 72,
+        "voteCells": 144,
+        "statisticsFields": 288,
+        "fields": [
+          "original_returns",
+          "statistics"
+        ],
+        "grain": "official_cec_database_village",
+        "mapRenderable": false
+      },
+      "verifiedActualScope": {
+        "file": "reports/research-handoffs/20261220-2011-march-legal-scope/manifest.json",
+        "fields": [
+          "actual_scope"
+        ],
+        "administrativeUnits": 72,
+        "scope": "dated_cec_whole_town_legal_coverage",
+        "mapRenderable": false
+      },
+      "fields": [
+        "election_date_roster",
+        "boundary",
+        "mapping"
+      ]
+    },
+    {
+      "id": "village:by:legislative:2011-03-05:台南市:4",
+      "office": "legislative",
+      "year": 2011,
+      "date": "2011-03-05",
+      "county": "台南市",
+      "district": "第4选区",
+      "ballot": "regional",
+      "state": "partial",
+      "expectedVillages": null,
+      "verifiedVillageReturns": {
+        "file": "assets/historical-by-election-returns/2011-tainan-d4-village-results.json",
+        "units": 99,
+        "voteCells": 297,
+        "statisticsFields": 396,
+        "fields": [
+          "original_returns",
+          "statistics"
+        ],
+        "grain": "official_cec_database_village",
+        "mapRenderable": false
+      },
+      "verifiedActualScope": {
+        "file": "reports/research-handoffs/20261220-2011-march-legal-scope/manifest.json",
+        "fields": [
+          "actual_scope"
+        ],
+        "administrativeUnits": 99,
+        "scope": "dated_cec_whole_town_legal_coverage",
+        "mapRenderable": false
+      },
+      "verifiedElectionRoster": {
+        "file": "reports/research-handoffs/20261220-tainan-2011-crosswalk/crosswalk.json",
+        "fields": [
+          "election_date_roster"
+        ],
+        "administrativeUnits": 99,
+        "scope": "matched_post_merger_official_codes",
+        "mapRenderable": false
+      },
+      "fields": [
+        "boundary",
+        "mapping"
+      ]
+    },
+    {
+      "id": "village:by:legislative:2009-03-28:台北市:6",
+      "office": "legislative",
+      "year": 2009,
+      "date": "2009-03-28",
+      "county": "台北市",
+      "district": "第6选区",
+      "ballot": "regional",
+      "state": "partial",
+      "expectedVillages": null,
+      "verifiedVillageReturns": {
+        "file": "assets/historical-by-election-returns/2009-03-28-taipei-d6-village-results.json",
+        "units": 53,
+        "voteCells": 371,
+        "statisticsFields": 212,
+        "fields": [
+          "original_returns",
+          "statistics"
+        ],
+        "grain": "cec_direct_village_form9",
+        "mapRenderable": false
+      },
+      "verifiedElectionRoster": {
+        "file": "reports/research-handoffs/20261220-2009-taipei-d6-form9/manifest.json",
+        "fields": [
+          "election_date_roster"
+        ],
+        "administrativeUnits": 53,
+        "scope": "two_dated_official_codebooks",
+        "mapRenderable": false
+      },
+      "verifiedActualScope": {
+        "file": "reports/research-handoffs/20261220-2009-taipei-d6-form9/manifest.json",
+        "fields": [
+          "actual_scope"
+        ],
+        "administrativeUnits": 53,
+        "scope": "official_whole_daan_and_form9_coverage",
+        "mapRenderable": false
+      },
+      "fields": [
+        "boundary",
+        "mapping"
+      ]
+    },
+    {
+      "id": "village:by:legislative:2009-03-14:苗栗县:1",
+      "office": "legislative",
+      "year": 2009,
+      "date": "2009-03-14",
+      "county": "苗栗县",
+      "district": "第1选区",
+      "ballot": "regional",
+      "state": "partial",
+      "expectedVillages": null,
+      "verifiedVillageReturns": {
+        "file": "assets/historical-by-election-returns/2009-miaoli-d1-village-results.json",
+        "units": 130,
+        "voteCells": 260,
+        "statisticsFields": 520,
+        "fields": [
+          "original_returns",
+          "statistics"
+        ],
+        "grain": "official_cec_database_village",
+        "mapRenderable": false
+      },
+      "fields": [
+        "actual_scope",
+        "election_date_roster",
+        "boundary",
+        "mapping"
+      ]
+    }
+  ],
+  "retainedTaskKeys": [
+    "village:by:legislative:2011-03-05:高雄市:4",
+    "village:by:legislative:2011-03-05:台南市:4",
+    "village:by:legislative:2009-03-28:台北市:6",
+    "village:by:legislative:2009-03-14:苗栗县:1"
+  ],
+  "dependencies": [
+    {
+      "path": "reports/research-handoffs/20261220-2009-taipei-d6-form9/archived-323-crosscheck.json",
+      "kind": "audit",
+      "blob": "34612cdfb9c024e81d4a602a2840e7347bdf056e",
+      "priorMainBlob": "34612cdfb9c024e81d4a602a2840e7347bdf056e"
+    },
+    {
+      "path": "reports/research-handoffs/20261207-2009-2011-byelection-323-acceptance.md",
+      "kind": "audit",
+      "blob": "405352cfd8feb1a63aebaa4bd83d42ca8a3c33cc",
+      "priorMainBlob": "405352cfd8feb1a63aebaa4bd83d42ca8a3c33cc"
+    },
+    {
+      "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/research.json",
+      "kind": "evidence",
+      "blob": "16357d2de5efca340a0917934a43540b6fd50136",
+      "priorMainBlob": "16357d2de5efca340a0917934a43540b6fd50136"
+    },
+    {
+      "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/daan-stations.json",
+      "kind": "evidence",
+      "blob": "144f346e0e87e3de8d9f3d67ff0d0793db317add",
+      "priorMainBlob": "144f346e0e87e3de8d9f3d67ff0d0793db317add"
+    },
+    {
+      "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/daan-villages.json",
+      "kind": "evidence",
+      "blob": "8b6893a8e82e1215506ef016874e30a6ed0a8c5c",
+      "priorMainBlob": "8b6893a8e82e1215506ef016874e30a6ed0a8c5c"
+    },
+    {
+      "path": "assets/historical-by-election-returns/2009-03-28-taipei-d6-village-results.json",
+      "kind": "production",
+      "blob": "d76430125a4ebb40937b30ec6fbe634f32d80732",
+      "priorMainBlob": "d76430125a4ebb40937b30ec6fbe634f32d80732"
+    },
+    {
+      "path": "reports/research-handoffs/20261220-2009-taipei-d6-form9/formal.json",
+      "kind": "audit",
+      "blob": "f6347576421d29b4a13fda3672f7138b6dfad654",
+      "priorMainBlob": "f6347576421d29b4a13fda3672f7138b6dfad654"
+    },
+    {
+      "path": "assets/history-by-elections.json",
+      "kind": "production",
+      "blob": "5cefc561424a3bd531925b3090bd701d7446ee80",
+      "priorMainBlob": "5cefc561424a3bd531925b3090bd701d7446ee80"
+    },
+    {
+      "path": "history-by-election-core.js",
+      "kind": "runtime",
+      "blob": "8709eb379001c144d5fc9341167847d69f1c2ec7",
+      "priorMainBlob": "8709eb379001c144d5fc9341167847d69f1c2ec7"
+    },
+    {
+      "path": "reports/village-by-election-queue.json",
+      "kind": "audit",
+      "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "priorMainBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+    },
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "kind": "audit",
+      "blob": "3f904373d8baf4d530d9d0278c13d9f13410be6a",
+      "priorMainBlob": "3f904373d8baf4d530d9d0278c13d9f13410be6a"
+    },
+    {
+      "path": "reports/research-handoffs/20261220-2009-taipei-d6-form9/manifest.json",
+      "kind": "audit",
+      "blob": "9208922d5881526f7af92d12dc31c090efbb6d76",
+      "priorMainBlob": "9208922d5881526f7af92d12dc31c090efbb6d76"
+    },
+    {
+      "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/extract.py",
+      "kind": "evidence",
+      "blob": "a602586f39f67d764db090c6b829a3212a3c763c",
+      "priorMainBlob": "a602586f39f67d764db090c6b829a3212a3c763c"
+    }
+  ],
+  "remainingResearch": [
+    "7 gender turnout rows remain archived source evidence rather than formal candidate or turnout field updates",
+    "Taipei +3 is issued ballots, not actual cast; Kaohsiung +1 unresolved, never prorated or assigned",
+    "All remaining election-day roster, actual scope, boundaries/mapping as retained tasks; no map render claim"
+  ],
+  "addedFields": 0,
+  "addedMaps": 0,
+  "closedPRs": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}

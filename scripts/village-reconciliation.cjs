@@ -761,7 +761,15 @@ function taoyuan2012ReferenceScopeProof(s,proof,read){
  }
  return out;
 }
+function checkedChiayi2009Reference(s){
+ const a=s.chiayi2009HistoricalReferenceSupplement,eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+ if(s.year!==2009||s.electionDate!=='2009-12-05'||s.countyCode!=='10020'||s.county!=='嘉义市'||s.nature!=='regular'||s.ballot!=='regional'||!['mayor','council'].includes(s.office)||s.mapRenderable!==false||s.boundaryVersion!==null||a.version!=='chiayi-pre201002-2009-stable-roster'||a.date!=='2006-03-11'||a.proofSHA256!=='924149112033a28062bc842e9a8d065a15cac77ae55175bf9ab8715923b5ef73'||Object.keys(a.unitCodes||{}).length!==106)return false;
+ const cp=read('reports/research-handoffs/20261226-2009-chiayi-pre2010-vector-reference/proof.json',p=>{const b=fs.readFileSync(p);if(require('node:crypto').createHash('sha256').update(b).digest('hex')!==a.proofSHA256)throw Error('Chiayi 2009 historical vector proof checksum mismatch');return JSON.parse(b)}),q=cp.shards[s.office+'-'+s.ballot],rows=new Map(s.units.map(u=>[u.id,u]));
+ const matches=(u,v)=>u&&u.unitType==='village'&&u.sourceCode===null&&u.boundaryStatus==='missing'&&u.originalReportingKey===v.originalReportingKey&&u.archiveReportingKey===v.archiveReportingKey&&u.districtCode===v.districtCode&&u.contestId===v.contestId&&u.townCode===v.townCode&&u.townOfficial===v.townOfficial&&u.nameOfficial===v.nameOfficial&&eq(u.votes,v.votes)&&eq(u.statistics,v.statistics);
+ return cp.exactElectionDayBoundary===false&&q?.electionDate===s.electionDate&&q.originalUnits===108&&s.units.length===108&&q.rows.length===106&&q.held.length===2&&rows.size===108&&eq(s.provenance.filter(x=>x.url.includes('db.cec.gov.tw/static')).slice(0,3),q.sources)&&q.rows.every(v=>matches(rows.get(v.id),v)&&a.unitCodes[v.id]===v.mapId)&&q.held.every(v=>matches(rows.get(v.id),v)&&!Object.hasOwn(a.unitCodes,v.id));
+}
 function reconcile(s){
+ if(s?.chiayi2009HistoricalReferenceSupplement&&!checkedChiayi2009Reference(s))return {checks:0,issues:[{scope:s.county,field:'chiayi_2009_historical_reference_scope',state:'conflict'}]};
  if(s?.taoyuan2009LongtanReference&&!checkedTaoyuan2009LongtanReference(s))return {checks:0,issues:[{scope:s.county,field:'taoyuan2009_longtan_reference',state:'conflict'}]};
  if(s?.taoyuan2009RuralReference&&!checkedTaoyuan2009RuralReference(s))return {checks:0,issues:[{scope:s.county,field:'taoyuan2009_rural_reference',state:'conflict'}]};
  if(s?.miaoli2009ToufenReference&&!checkedMiaoli2009ToufenReference(s))return {checks:0,issues:[{scope:s.county,field:'miaoli2009_toufen_reference',state:'conflict'}]};
