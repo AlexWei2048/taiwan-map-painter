@@ -1,0 +1,46 @@
+{
+  "electionDate": "1996-03-23",
+  "office": "national-assembly",
+  "electorate": "regional",
+  "historicalCounty": "宜蘭縣",
+  "districtCode": "03|002|01",
+  "ballot": 1,
+  "name": "張慶文",
+  "party": "新黨",
+  "votes": 4768,
+  "elected": false,
+  "target": "history-assembly-1996.js / effective workspaceSnapshot.gender, district 03|002|01 ballot 1",
+  "expectedEffective": "男",
+  "candidateEffective": "女",
+  "field": "gender",
+  "mainChatArbitrationRequired": true,
+  "evidence": [
+    {
+      "id": "bulletin",
+      "file": "26-1.pdf",
+      "archivedInPackage": false,
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/01%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "locator": "PDF物理1，右上台灣省宜蘭縣第一選舉區，1號姓名与性別欄",
+      "sha256": "0442d7fbe8639353ce57c126d61a0bf771b84e6590901042cec1105d918f95c9",
+      "printed": "女"
+    },
+    {
+      "id": "county-roster",
+      "file": "yilan-result-original.pdf",
+      "archivedInPackage": true,
+      "url": "https://web.cec.gov.tw/api/file/72188b9e-7eac-4e18-bc46-c499271fae92.pdf",
+      "locator": "PDF物理1，上半頁第一選舉區第1號",
+      "sha256": "f8c039c915c671739a28c2cf40b404799cc1c95a64bc636fde75c94f6ca0657e",
+      "printed": "男"
+    },
+    {
+      "id": "nccu",
+      "file": "nccu.html",
+      "archivedInPackage": false,
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+      "locator": "逐人表，宜蘭縣第一選區01號",
+      "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1",
+      "printed": "F"
+    }
+  ]
+}

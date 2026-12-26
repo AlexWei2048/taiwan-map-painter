@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 2,
+  "batchId": "pr289-yilan-first-district-gender-conflict",
+  "baseSha": "91fa2cd7102d66abe245eeebdd306761d2ed6e15",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "8d851991ec3857138c2e426a",
+      "scope": "1996-03-23 宜蘭縣第一選區1號張慶文，仅性别候选与原值双存",
+      "state": "needs_revision"
+    }
+  ],
+  "files": [
+    {
+      "path": "yilan-result-original.pdf",
+      "role": "raw",
+      "sha256": "f8c039c915c671739a28c2cf40b404799cc1c95a64bc636fde75c94f6ca0657e"
+    },
+    {
+      "path": "roster.csv",
+      "role": "structured",
+      "sha256": "3ee09738d16ea4001e89188c95aa5ba277af419dfc871985be48e462a106da14"
+    },
+    {
+      "path": "gender-review.json",
+      "role": "candidate",
+      "sha256": "41414fa5d839a23c0f43fd2f891c772a5f1c503a23a1fd0f618a895d2569bab9"
+    },
+    {
+      "path": "evidence.json",
+      "role": "evidence",
+      "sha256": "d5a002e6003089b8a50efd4aa1c101aec3f1bf918a48ec2fb9417c09eb2a1c58"
+    },
+    {
+      "path": "verify.py",
+      "role": "replay",
+      "sha256": "890e29e193b2ebe88f5a319323833fb94277d4a4d544bf5663ff4d93a341f811"
+    },
+    {
+      "path": "replay-gender-review.py",
+      "role": "replay",
+      "sha256": "854af84f59e833a8acf8b22b60efd7a57980103a7cb91fc2c9617cc698078795"
+    },
+    {
+      "path": "gender-review-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "dded6c74fddb256b1268c6da245004ca6475297448ba8c21a2be7358a87e8911"
+    },
+    {
+      "path": "gender-review-remaining.md",
+      "role": "remaining",
+      "sha256": "eb04ffe54ec0028a1d171dc45fddc81de64ec99f1034771c2c9cf5ef23bf91e8"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "county-roster",
+      "url": "https://web.cec.gov.tw/api/file/72188b9e-7eac-4e18-bc46-c499271fae92.pdf",
+      "locator": "PDF物理1，上半頁第一選舉區第1號",
+      "rawPath": "yilan-result-original.pdf",
+      "primary": {
+        "nccu": "record",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "district-candidates",
+      "kind": "sum",
+      "parts": [
+        4768,
+        33157,
+        40037,
+        31168
+      ],
+      "total": 109130
+    },
+    {
+      "id": "district-turnout",
+      "kind": "turnout",
+      "electorate": 150080,
+      "cast": 111560,
+      "valid": 109130,
+      "invalid": 2430
+    }
+  ],
+  "candidates": [],
+  "remaining": [
+    "主 Chat 重裁适配器输出；旧裁定保持。两份当届官方原件不一致，登记公报及政大文件外取，参见 gender-review.json。"
+  ]
+}
