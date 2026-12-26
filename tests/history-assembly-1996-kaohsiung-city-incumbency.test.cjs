@@ -34,7 +34,8 @@ test('#88: the official current-term evidence changes only three effective field
 });
 test('#88: stale vote or wrong candidate identity is rejected instead of applied',async()=>{
  const b=await load(); const proof=b.incumbentEvidence;
- assert.equal(proof.length,5);
+ assert.equal(proof.length,6);
+ assert.equal(A.incumbentEvidencePaths[5],'reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json');
  for(const [field,value] of [['votes',0],['name','同名异人']]){
   const bad=structuredClone(proof);bad[3].candidateChanges[0][field]=value;
   assert.throws(()=>A.incumbentAdjudications(b.regional,bad),/高雄市现任逐人裁定不符/);
