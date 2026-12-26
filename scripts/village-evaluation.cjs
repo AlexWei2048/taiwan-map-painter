@@ -47,6 +47,31 @@ function evaluate(s,total,tasks,errors,review){
  let state=validation||conflict?'conflict':!n?'missing':combined||unresolved||missingCodes?'partial':'partial_verified';
  const status=all('unknown');
  const source=Object.fromEntries(['nccu','taiwanvotes','cec'].map(k=>[k,s.verification?.[k]?.status||'unchecked']));
+ // These legacy shards store archive members in provenance and the derived
+ // comparison in a separate ledger. Expose only source access, never upgrade
+ // coverage, independence, geometry or task state.
+ if(s.year===2022&&s.electionDate==='2022-11-26'&&s.office==='council'&&s.nature==='regular'&&
+    s.verification?.status==='source_and_official_town_and_district_reconciled'){
+  const family={regional:'T1',plains:'T2',mountain:'T3'}[s.ballot];
+  const branch=['63000','64000','65000','66000','67000','68000'].includes(s.countyCode)?'prv':'city';
+  const prefix='votedata/votedata/voteData/2022-111年地方公職人員選舉/'+family+'/'+branch+'/';
+  const hash=x=>/^[a-f0-9]{64}$/.test(x||'');
+  const archiveMemberPins={"T1/prv":{"elbase":"8320dd2af356191191e3eff5c27bceb7219b8432ef439d33e8215ec01f1b56ec","elcand":"af38d1e0ca691d9e353fcfb3e154f0cbe1f178d6e796ce7441ef7cb52d02f1b9","elprof":"e6e22a1aa435b4ee6f31b0704693da6e97177e655a74fd2b7f7f6f6227ce6f64","elctks":"134e4feb6da9d66dab56c3cec2c6b810352f56a65c46bb2aceb06c5d86b1ac94"},"T1/city":{"elbase":"59c702f5384e839a5665c15eaf029efd660ade19924d09f9d4d57b7d917c1eef","elcand":"424fe34e9450796a3a2235ea75f0ff245104a6fa2f586a6bdd269c0e14ba6104","elprof":"47b8eb6371c9c31ecc5a5160482a2a68d57336264e75d9da0b708a96cad04fb4","elctks":"50029fa565af70f40cacd0f7b26ef6e08520c97f50749670d83a84f7f6d4c9a1"},"T2/prv":{"elbase":"23ff2c352fcdfd7024f0c3eeda56d6da2c98cb3027fba460ca547c8ac37254e1","elcand":"d5dc7b0ad7c5bb2b9457e1169c8afbf9c04383bbd7dd3eb771cb73062165c93e","elprof":"bd77dda81fdd9ff0b084c56a4032c26a69156ab8059ba03e9800f5d0bdd70123","elctks":"983f66681e48f30e1d44278f322f674ba0d39d3a47b72b6e160469eba4a1943c"},"T2/city":{"elbase":"fd87beb45b9406deab03446e7b4b2a079c1dc31ee310f384272faefa9a2674f0","elcand":"42cedd03d0943b4340eb69f85747c988be042eeb0321418a932c2d92d6340517","elprof":"887917f6167a20147f8e5fcb05ba8dcdbaad28592dd96951edc92e74fc5a1728","elctks":"d8c508efa808ecb2f79529ea0b34612f11919a1d65f0a0eb11eb5061967ea11c"},"T3/prv":{"elbase":"ca4d0b75424876a61dee226cf94d3d2277e5af22cdde20390369d0fc7e1de4b1","elcand":"231579c3e82e80876f97ca48c9dba024f83691dd0e93f48c06cdc7875fe68a3e","elprof":"7fe6c25428130c1359844b11e326870594eb303d3a1df3fb11e231f7f27b1ba5","elctks":"f24a85e8808a23a4ea2836613b52e6794dafb74d5f428b6d980e1b99932660cb"},"T3/city":{"elbase":"163487ae4d04748de0d00ebe6e5b79f982852d8312f13447a8d2a13724b037bb","elcand":"b323d6713df428b57161e3b1b6799ebf25d679ef9948e8fe4fbb3fa0d7cfbc73","elprof":"d1c45a7ca76da213aa174b33524dc8f789e896dabc22bd1f2333eeb8a608313a","elctks":"a892e9394857c9f8616299da58125b9c3a19a9374971449dbda70323202b0727"}};
+  if(family&&!s.verification.cec&&s.provenance?.some(p=>p.delivery==='official_structured_village_as_published'&&
+     p.access==='record'&&p.sha256==='84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a'&&
+     p.url==='https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip'&&
+     ['elbase','elcand','elprof','elctks'].every(k=>p.members?.some(m=>m.path===prefix+k+'.csv'&&m.sha256===archiveMemberPins[family+'/'+branch]?.[k]))))source.cec='record';
+  if(s.verification.nccu==='independent_village_original_unavailable_in_this_run')source.nccu='unavailable';
+  if(s.verification.taiwanvotes==='same_cec_derivative_crosscheck'&&
+     s.verification.taiwanvotesEvidence==='reports/research-handoffs/20261222-2022-council-aliases-next/council22-taiwanvotes-evidence.json'){
+   const evidence=require('../reports/research-handoffs/20261222-2022-council-aliases-next/council22-taiwanvotes-evidence.json');
+   const row=evidence.files[s.ballot+'-'+s.countyCode];
+   if(row&&hash(row.sha256)&&row.url?.startsWith('https://www.taiwanvotes.tw/data/csv/')&&evidence.numericDifferences===0&&
+      row.literal+row.matchesAfterVillageGlyphTranscription===s.units.reduce((n,u)=>n+u.votes.length,0))
+    source.taiwanvotes='same_cec_derivative_crosscheck';
+  }
+ }
+
  const hasEvidence=s.provenance?.some(f=>f.url&&(f.sha256||f.file));
  status.votes=status.statistics=validation?'conflict':!n?'missing':combined||unresolved?'partial':'partial_verified';
  const partialStatistics=s.units.filter(u=>u.statisticsCoverage==='partial_original');

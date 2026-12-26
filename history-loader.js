@@ -183,6 +183,9 @@
  Object.assign(versions,{'history-assembly-1996.js':'20261225-assembly96-changhua-occupation-v1'});
  Object.assign(versions,{'history-assembly-1996.js':'20261225-assembly96-changhua-occupation-v1-assembly96-tainan-first-candidacy-v1','history-coverage.js':'20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1'});
  Object.assign(versions,{'history-assembly-1996.js':'20261225-assembly96-changhua-occupation-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1','history-coverage.js':'20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1'});
+ for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-chiayi2024-rows1';
+ versions['history-villages.js']+='-sanhe2024-tv63-v1';
+ versions['history-villages.js']+='-town13-source1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

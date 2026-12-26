@@ -55,3 +55,16 @@ for(const [ballot,leader] of [['plains',24],['mountain',950]])test('Sanhe refere
  assert.equal(await p.locator('#villageMap [data-unit='+JSON.stringify(key)+']').count(),0);
  assert.equal(await p.evaluate(k=>HistoryVillages.getData().matches.has(k),key),false);
 });
+
+for(const width of [1280,390])for(const [office,ballot,votes] of [['president','regional',957],['legislative','regional',26],['legislative','party',1052],['legislative','plains',9],['legislative','mountain',900]])test('Sanhe 2024 official reference '+office+' '+ballot+' '+width,{timeout:45000},async t=>{
+ const p=await browser.newPage({viewport:{width,height:900},acceptDownloads:true});t.after(()=>p.close());
+ await p.goto(base+'#/history/'+office+'/2024/'+county+'?level=village&villageBallot='+ballot);
+ await p.waitForFunction(b=>globalThis.HistoryVillages?.getData()?.shards?.[0]?.countyCode==='10013'&&HistoryVillages.getData().shards[0].ballot===b,ballot);
+ await p.locator('#villageTownFilter').selectOption('10013280');const key='10:013:01:280:0006';await p.locator('#villageFilter').selectOption(key);
+ const c=p.locator('#villageSanhe2024Reference');await c.waitFor({timeout:5000});const txt=await c.textContent();
+ assert.match(txt,/2023-03-17/);assert.match(txt.replaceAll(',',''),new RegExp('领先：'+votes+' 票'));assert.doesNotMatch(txt,/2026-11/);
+ assert.equal(await p.locator('#villageSanheReference').count(),0);assert.equal(await p.evaluate(k=>HistoryVillages.getData().features.has(k)||HistoryVillages.getData().matches.has(k),key),false);
+ assert.equal(await c.getByRole('img').locator('path').count(),1);assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ const event=p.waitForEvent('download');await c.getByRole('button',{name:'导出三和村参考图 SVG'}).click();const d=await event;assert.ok(d.suggestedFilename().includes(ballot));const out=await readFile(await d.path(),'utf8');assert.match(out,/2023-03-17/);assert.match(out,/不代表当届法定界线/);
+ await c.getByRole('button',{name:'查看三和村票表'}).click();assert.match(await p.getByRole('dialog').textContent(),/三和村/);
+});

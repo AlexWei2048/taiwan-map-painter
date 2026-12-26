@@ -25996,7 +25996,9 @@
         "mergeSha": "af54da813f83d67560f69881431e08d6dc5510b6",
         "pagesRun": 51880792005,
         "verifyLiveRun": 51880793006,
-        "status": "success"
+        "status": "success",
+        "regressionRun": 51793821754,
+        "visualRun": 51793821830
       },
       "number": 199,
       "head": "9b05e221a2392d17cb6bb0b855c08685804cb299",
@@ -26167,7 +26169,8 @@
           "f79f1c5618433ee3390deaec"
         ],
         "netNew": 0,
-        "taskDelta": 0
+        "taskDelta": 0,
+        "receiptCorrection": "2026-12-26: actual dispatcher 51888724495 blocked because regressionRun and visualRun were missing. Re-read #1378 merged af54da81, same protected head f75906e5, 51793821754 and 51793821830 success, Pages/verify-live both same merge success. No other receipt or dependency changed; controlled dispatcher only."
       }
     }
   ],
