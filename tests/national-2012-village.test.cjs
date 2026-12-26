@@ -12,7 +12,7 @@ test('2012 original 5-ballot counts, same-day scope and reconciled historical re
    }
    n+=s.units.length;v+=s.units.reduce((n,u)=>n+u.votes.length,0);m+=ref.size;co+=s.units.filter(u=>u.unitType==='combined').length;u0+=s.units.filter(u=>u.unitType==='unresolved').length;checks+=q.checks;zeros+=s.units.filter(u=>u.statistics.valid_votes===0).length;
   }
-  a.deepEqual([v,co,u0,checks,zeros],expected[d.id]);a.equal(n,7807);a.equal(m,7659);
+  a.deepEqual([v,co,u0,checks,zeros],expected[d.id]);a.equal(n,7807);a.equal(m,7728);
  }
 });
 test('2012 post-recount votes and Taoyuan nomination do not revert to older NCCU print errors',()=>{
