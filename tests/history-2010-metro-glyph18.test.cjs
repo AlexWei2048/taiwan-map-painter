@@ -14,7 +14,7 @@ test('2010 four independent ballots: exact original glyph and RIS code pins reco
  A.equal(n,72);A.equal(total,405);
 });
 test('2010 map and shard caches are scoped to actual changed paths',()=>{
- const fs=require('node:fs'),u=fs.readFileSync('history-villages.js','utf8'),entry=['index.html','map-v60.html'].map(f=>fs.readFileSync(f,'utf8').match(/history-loader[.]js[?]v=([^"']+)/)?.[1]);A.equal(entry[0],entry[1]);A.ok(entry[0].endsWith('-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1'));
+ const fs=require('node:fs'),u=fs.readFileSync('history-villages.js','utf8'),entry=['index.html','map-v60.html'].map(f=>fs.readFileSync(f,'utf8').match(/history-loader[.]js[?]v=([^"']+)/)?.[1]);A.equal(entry[0],entry[1]);A.ok(entry[0].endsWith('-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1'));
  for(const k of Object.keys(proof.shards)){const [code,office,ballot]=k.split('-');A.ok(u.includes('assets/village-elections/2010-'+office+'-'+ballot+'/'+code+'.json'));}
  A.ok(u.includes("includes(path)?'?v=20261225-metro2010-glyph18-v1'"));
 });

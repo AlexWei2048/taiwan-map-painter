@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "year": 1996,
+  "office": "national-assembly",
+  "electionDate": "1996-03-23",
+  "electorate": "regional",
+  "historicalCounty": "臺南縣",
+  "priorEvidencePath": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+  "document": {
+    "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/21%E8%87%BA%E5%8D%97%E7%B8%A3/01%E8%87%BA%E5%8D%97%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+    "sha256": "78201a053cdcfd41f030cadfc84dfe32f626f61fa052b2f1abd69e4a289f86d6",
+    "locator": "PDF p.1 區域候選人",
+    "bytes": 6866538,
+    "page": 1
+  },
+  "nccu": {
+    "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+    "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1",
+    "locator": "臺南市縣第一、第二選區",
+    "bytes": 224567
+  },
+  "interviewA": {
+    "url": "https://www.fountmedia.io/article/414390",
+    "bytes": 63083,
+    "sha256": "d09d3ef2925aaf2613811865d14b2529bcb7007c3ce41e722e4130afa3bca79c",
+    "observed": "翁章梁本人回憶31歲首次參選國民大會代表落敗；選區當時的台南縣，同場黃偉哲當選。",
+    "access": "HTTP 200, article text and indexed independent replay"
+  },
+  "interviewB": {
+    "url": "https://www.businesstoday.com.tw/article/category/231734/post/202211030037/",
+    "bytes": 179285,
+    "sha256": "b942e4dcaab8cf7bbc7f5c8eb082537b136fee0b218db8e4f81961eb3cfbfb52",
+    "observed": "31歲第一次參選，選的是國大代表，可惜失利落選。",
+    "access": "HTTP 200, separate 2022 interview"
+  },
+  "contemporaneous": {
+    "url": "https://groups.google.com/g/tw.bbs.soc.politics.dpp/c/7-p35m7c23I",
+    "bytes": 1059986,
+    "sha256": "bc89908e2d60b40d54ea3f2ada62642da197904312b2ef1b3bd9159cdbdfdb21",
+    "observed": "1996-01-31中央社同期報導轉載：臺南縣第一選區翁章梁登記，民主進步黨推薦，31歲。",
+    "access": "HTTP 200, contemporaneous CNA republication, not original registration record"
+  },
+  "records": [
+    {
+      "districtCode": "03|011|01",
+      "number": 1,
+      "name": "翁章梁",
+      "gender": "男",
+      "party": "民主進步黨",
+      "votes": 27747,
+      "elected": false,
+      "rawIncumbent": false,
+      "priorEffectiveIncumbent": null,
+      "nccuRaw": "N",
+      "proposedIncumbent": false,
+      "originalOccupation": "自由業",
+      "locator": "PDF p.1 臺南縣第一選區候選人 #1 職業欄"
+    }
+  ],
+  "hold": {
+    "name": "黃偉哲",
+    "number": 8,
+    "reason": "同一位文宣設計者兩篇文章，尚未取得獨立首次參選確證。不能由當屆職業或未見前屆名單推定。"
+  },
+  "independentRootReplay": {
+    "status": "verified_independent_2026-12-26",
+    "cecExactSHA256": "78201a053cdcfd41f030cadfc84dfe32f626f61fa052b2f1abd69e4a289f86d6",
+    "nccuExactSHA256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1",
+    "cecPage1Observed": "Taiwan province, Tainan county first district, number 1 翁章梁, age 31, male, 民主進步黨, occupation 自由業; also number 8 黃偉哲 but no first-candidacy inference.",
+    "dynamicHTML": [
+      {
+        "source": "interviewA",
+        "http": 200,
+        "bytes": 63083,
+        "sha256": "d59bf952cbfb14503ccf0e5c90cb9f0c7ff9be8393bebecafa2ded35c6da5982",
+        "textVerified": "31歲第一次參選國民大會代表落敗"
+      },
+      {
+        "source": "interviewB",
+        "http": 200,
+        "bytes": 179416,
+        "sha256": "eeb879eb04db5f48cb6e06247869596f1624328be0b8cbfa6b49a0bf25bc2a",
+        "textVerified": "31歲第一次參選，選的是國大代表，可惜失利落選"
+      },
+      {
+        "source": "contemporaneous",
+        "http": 200,
+        "bytes": 1058618,
+        "sha256": "09a779eb2ee47b0bdb4930b9dfc3dbe0968db68d6fd42d58702832cfd4b7170a",
+        "textVerified": "台南縣第一選區翁章梁（民主進步黨提），三十一歲"
+      }
+    ],
+    "note": "HTML hashes differ due dynamic content; exact original evidence statements independently read and agree; earlier agent hash snapshots retained, not treated as immutable."
+  }
+}
