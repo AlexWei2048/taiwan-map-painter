@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "558f5927d7dded5f17fb8b84ad70754642e975ea",
+  "generatedHead": "4b19ab5cd385e92034b824ec032f6fc15a882825",
+  "generatedTree": "273cffa0c8640c19cdde19a8cb2ab524e47ff08c",
+  "beforeArtifact": {
+    "id": 17912137219,
+    "sha256": "5a3c32116b595eeb5f68e5180e45251ce2ddb60f95a72ffb8ae5b380cd3e1d31"
+  },
+  "afterArtifact": {
+    "id": 17913534062,
+    "sha256": "a71b6a55db78afe304e279a64a2f9863a25e3321c51821ac23d6a9749fae4342",
+    "gitExact": 116,
+    "total": 116
+  },
+  "queues": {
+    "core": {
+      "before": 5468,
+      "after": 5466,
+      "removed": [
+        "3aca6d8528fd0648b748bd06",
+        "ddeaa581dd7fe214b040d44f"
+      ],
+      "reason": "Two new Keelung 1994 incumbent_at_election false fields proven by official biographies and contemporaneous full roster",
+      "othersExact": 5466
+    },
+    "by": {
+      "before": 101,
+      "after": 101,
+      "allExact": true
+    },
+    "village": {
+      "before": 26641,
+      "after": 26641,
+      "changedObjects": 28,
+      "otherExact": 26613,
+      "onlyChangedField": "unitGaps",
+      "resolvedFields": {
+        "reference_geometry_match": 72
+      },
+      "addedFields": 0
+    },
+    "vby": {
+      "before": 175,
+      "after": 175,
+      "allExact": true
+    }
+  },
+  "scopeRetention": {
+    "actualUniqueTaskKeys": 790,
+    "allExact": true,
+    "receiptPinChanges": [
+      {
+        "pr": 310,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 551,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 552,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 553,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 620,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 641,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 642,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 814,
+        "path": "reports/village-backfill-queue.json",
+        "from": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c",
+        "to": "0680e858071dc1627f8dceba72485a0e8d17826e"
+      },
+      {
+        "pr": 815,
+        "path": "reports/village-backfill-queue.json",
+        "from": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c",
+        "to": "0680e858071dc1627f8dceba72485a0e8d17826e"
+      },
+      {
+        "pr": 816,
+        "path": "reports/village-backfill-queue.json",
+        "from": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c",
+        "to": "0680e858071dc1627f8dceba72485a0e8d17826e"
+      },
+      {
+        "pr": 817,
+        "path": "reports/village-backfill-queue.json",
+        "from": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c",
+        "to": "0680e858071dc1627f8dceba72485a0e8d17826e"
+      },
+      {
+        "pr": 843,
+        "path": "reports/village-backfill-queue.json",
+        "from": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c",
+        "to": "0680e858071dc1627f8dceba72485a0e8d17826e"
+      },
+      {
+        "pr": 844,
+        "path": "reports/village-backfill-queue.json",
+        "from": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c",
+        "to": "0680e858071dc1627f8dceba72485a0e8d17826e"
+      },
+      {
+        "pr": 845,
+        "path": "reports/village-backfill-queue.json",
+        "from": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c",
+        "to": "0680e858071dc1627f8dceba72485a0e8d17826e"
+      },
+      {
+        "pr": 303,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 306,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 346,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 350,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 352,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 168,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 518,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 522,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 530,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 568,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 73,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 74,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 75,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 77,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 79,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 81,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 82,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 181,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 285,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 287,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 288,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 290,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 106,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 185,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 279,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 217,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 218,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 219,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 220,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 222,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 223,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 224,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 226,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 227,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 228,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 229,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 230,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 233,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 234,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 235,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 51,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 53,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 54,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 84,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 104,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 107,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 110,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 148,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 203,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 274,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 275,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 277,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 278,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 280,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 281,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 282,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 283,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 284,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 291,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 292,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 582,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 134,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 136,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 138,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 140,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 141,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 143,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 145,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 146,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 150,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 151,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 152,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 240,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 241,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 244,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 245,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 246,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 268,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 270,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 271,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 272,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 273,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      },
+      {
+        "pr": 153,
+        "path": "reports/backfill-task-library.json",
+        "from": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+        "to": "0f193615dbac884ad4360ab5bdc09e770343d183"
+      }
+    ]
+  },
+  "limitations": "No whole village task removed; only two real core incumbent tasks removed. No new votes or statistics from old verification-only scopes. Only prior actual exact queue pins updated; previously stale unrelated pins retained. PR887 prospective proof remains separate, not approval."
+}
