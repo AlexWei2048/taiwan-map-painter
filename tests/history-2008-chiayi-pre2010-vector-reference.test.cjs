@@ -29,9 +29,9 @@ test('2008 Chiayi plains and mountain keep original two whole-district colors ea
  for(const v of q.formalDistrictGroups){const u=s.units.find(x=>x.id===v.id),f=m.combined.get(v.id);A.deepEqual(u.votes,v.votes);A.deepEqual(u.statistics,v.statistics);A.ok(f?.memberIds.length>0);A.equal(f.reportingLevel,'town');}
  }
 });
-test('2008 Chiayi dates and cached shards are exact; old 2006 vector and 2009 raster remain unchanged',()=>{
+test('2008 Chiayi dates and cached shards are exact; old 2006 vector and the historical 2009 raster evidence remain unchanged',()=>{
  const ui=fs.readFileSync(path.join(__dirname,'../history-villages.js'),'utf8'),loader=fs.readFileSync(path.join(__dirname,'../history-loader.js'),'utf8');
- A.ok(ui.includes('assets/village-elections/2008-president-regional/10020.json'));A.ok(ui.includes("'?v=20261226-chiayi2008-old106-v1'"));A.ok(loader.includes('-kaohsiung2008-office164-v1-chiayi2008-old106-v1'));
- for(const h of ['index.html','map-v60.html'])A.ok(fs.readFileSync(path.join(__dirname,'..',h),'utf8').includes('-kaohsiung2008-office164-v1-chiayi2008-old106-v1'));
- for(const k of ['2009-mayor-regional','2009-council-regional']){const s=require('../assets/village-elections/'+k+'/10020.json');A.equal(C.shardGeometrySelection(reg,s).status,'boundary_pending');A.equal(C.reconstructedReferences(s,raster).single.size,52);}
+ A.ok(ui.includes('assets/village-elections/2008-president-regional/10020.json'));A.ok(ui.includes("'?v=20261226-chiayi2008-old106-v1'"));A.ok(loader.includes('-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1'));
+ for(const h of ['index.html','map-v60.html'])A.ok(fs.readFileSync(path.join(__dirname,'..',h),'utf8').includes('-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1'));
+ for(const k of ['2009-mayor-regional','2009-council-regional']){const s=require('../assets/village-elections/'+k+'/10020.json');A.equal(C.shardGeometrySelection(reg,s).version,'chiayi-pre201002-2009-stable-roster');A.equal(C.shardGeometrySelection({...reg,chiayi2009HistoricalReferenceSupplement:undefined},s).status,'boundary_pending');A.equal(C.reconstructedReferences(s,raster).single.size,52);}
 });

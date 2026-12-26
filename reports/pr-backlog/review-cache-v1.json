@@ -6674,6 +6674,175 @@
       ]
     },
     {
+      "number": 310,
+      "head": "115c5ef404a8ef16ecca2f3d22f56d49947747b5",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（已关闭PR原范围复用审核）",
+      "reviewId": "20261226-priority47-part3-310",
+      "reviewedAtMain": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "githubStateAtReview": "Merged",
+      "classification": "existing_formal_candidate_and_town_values_reverified_no_new_fields",
+      "taskKeys": [
+        "closed-research:310:original-delivery"
+      ],
+      "remaining": [
+        "bf4412446a54f4f657b18dde",
+        "d8dcbc321218c9885116ae65"
+      ],
+      "retainedTaskKeys": [
+        "bf4412446a54f4f657b18dde",
+        "d8dcbc321218c9885116ae65"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/2005-taitung-council-bulletin.md",
+          "kind": "audit",
+          "blob": "9b2621c1691256b21c54b6928349c3c09f9be426"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-taitung-council-bulletin/bulletin-roster.csv",
+          "kind": "evidence",
+          "blob": "125a84c25d18c3b7e46950a116a2a43f29d68c9d"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-taitung-council-bulletin/findings.json",
+          "kind": "evidence",
+          "blob": "4afcd42af29fd5f74b86e3156314bbfd8421695b"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-taitung-council-bulletin/nccu-town-votes.csv",
+          "kind": "evidence",
+          "blob": "6dd24c2724db2b7c7556a48ae677ab072611bb68"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-taitung-council-bulletin/sources.json",
+          "kind": "evidence",
+          "blob": "e3bf70ebb2853f1af261dd54fa4b8bbd8a09a464"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-taitung-council-bulletin/verify.py",
+          "kind": "evidence",
+          "blob": "bf8a41309333d9736bdc660206420d74cc14cea8"
+        },
+        {
+          "path": "assets/history-local-council-supplement.json",
+          "kind": "production",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "path": "assets/history-local-2005.json",
+          "kind": "production",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "path": "assets/history-council-town-2005.json",
+          "kind": "production",
+          "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        },
+        {
+          "path": "sources/history-council-town-profiles-2005.json",
+          "kind": "evidence",
+          "blob": "f31e8cff0686aebc3724416451def04e97ea7468"
+        },
+        {
+          "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "kind": "evidence",
+          "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "e19d92090d2d88e2d6affb0731770a937f700dad"
+        },
+        {
+          "path": "history-query-cache.js",
+          "kind": "runtime",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "path": "assets/opencc.js",
+          "kind": "runtime",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "kind": "audit",
+          "blob": "20cfe59c10ef7147a720a0f748815d987682895e"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-taitung-310-311-acceptance.md",
+          "kind": "audit",
+          "blob": "407a2f4a6388e94844e6301c289c125498354551"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-priority47-part3-pr310-reuse.json",
+          "kind": "audit",
+          "blob": "609318623d61e463556f36280833051571702270"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
+        }
+      ],
+      "release": {
+        "releasePR": 1388,
+        "releaseHead": "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+        "mergeSha": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+        "regressionRun": 51919095982,
+        "visualRun": 51919095905,
+        "pagesRun": 51920747585,
+        "verifyLiveRun": 51920749488,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-priority47-part3-pr310-reuse.json",
+      "exclusions": [
+        "Same previously transcribed official registration bulletins fresh bytes exact; do not claim all pages newly transcribed during this run.",
+        "Party affiliation as printed is not election-day formal nomination.",
+        "Four A-level named subtotals already correctly loaded; no duplication or new data.",
+        "No whole-county source verification or boundary verification claim."
+      ]
+    },
+    {
       "number": 314,
       "head": "9fbd0adfba5c6a5c70ceaeeb9a01b014ba34a0ad",
       "reviewActor": "main-chat",
@@ -6832,6 +7001,158 @@
       },
       "exclusions": [
         "原表里名与中壢、大里范围证据不等于已知当届村里代码、精确边界或额外投开票所映射；既有底层补选村里任务不关闭。"
+      ]
+    },
+    {
+      "number": 323,
+      "head": "1f5e88383b549d0120a8f66e1eea6471b3fcf5b2",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（已关闭PR原范围复用审核）",
+      "reviewId": "20261226-priority47-part3-323",
+      "reviewedAtMain": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "githubStateAtReview": "Merged",
+      "classification": "partially_adopted_formal_village_returns_sex_turnout_archive_only",
+      "taskKeys": [
+        "closed-research:323:original-delivery"
+      ],
+      "remaining": [
+        "village:by:legislative:2011-03-05:高雄市:4",
+        "village:by:legislative:2011-03-05:台南市:4",
+        "village:by:legislative:2009-03-28:台北市:6",
+        "village:by:legislative:2009-03-14:苗栗县:1"
+      ],
+      "retainedTaskKeys": [
+        "village:by:legislative:2011-03-05:高雄市:4",
+        "village:by:legislative:2011-03-05:台南市:4",
+        "village:by:legislative:2009-03-28:台北市:6",
+        "village:by:legislative:2009-03-14:苗栗县:1"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261220-2009-taipei-d6-form9/archived-323-crosscheck.json",
+          "kind": "audit",
+          "blob": "34612cdfb9c024e81d4a602a2840e7347bdf056e"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-2009-2011-byelection-323-acceptance.md",
+          "kind": "audit",
+          "blob": "405352cfd8feb1a63aebaa4bd83d42ca8a3c33cc"
+        },
+        {
+          "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/research.json",
+          "kind": "evidence",
+          "blob": "16357d2de5efca340a0917934a43540b6fd50136"
+        },
+        {
+          "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/daan-stations.json",
+          "kind": "evidence",
+          "blob": "144f346e0e87e3de8d9f3d67ff0d0793db317add"
+        },
+        {
+          "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/daan-villages.json",
+          "kind": "evidence",
+          "blob": "8b6893a8e82e1215506ef016874e30a6ed0a8c5c"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2009-03-28-taipei-d6-village-results.json",
+          "kind": "production",
+          "blob": "d76430125a4ebb40937b30ec6fbe634f32d80732"
+        },
+        {
+          "path": "reports/research-handoffs/20261220-2009-taipei-d6-form9/formal.json",
+          "kind": "audit",
+          "blob": "f6347576421d29b4a13fda3672f7138b6dfad654"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "kind": "production",
+          "blob": "5cefc561424a3bd531925b3090bd701d7446ee80"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "kind": "runtime",
+          "blob": "8709eb379001c144d5fc9341167847d69f1c2ec7"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "kind": "audit",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "kind": "audit",
+          "blob": "3f904373d8baf4d530d9d0278c13d9f13410be6a"
+        },
+        {
+          "path": "reports/research-handoffs/20261220-2009-taipei-d6-form9/manifest.json",
+          "kind": "audit",
+          "blob": "9208922d5881526f7af92d12dc31c090efbb6d76"
+        },
+        {
+          "path": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/extract.py",
+          "kind": "evidence",
+          "blob": "a602586f39f67d764db090c6b829a3212a3c763c"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-priority47-part3-pr323-reuse.json",
+          "kind": "audit",
+          "blob": "b4b9fd32ffb0f87417ddbfc9a3c1557143e55f89"
+        }
+      ],
+      "release": {
+        "releasePR": 1388,
+        "releaseHead": "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+        "mergeSha": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+        "regressionRun": 51919095982,
+        "visualRun": 51919095905,
+        "pagesRun": 51920747585,
+        "verifyLiveRun": 51920749488,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-priority47-part3-pr323-reuse.json",
+      "exclusions": [
+        "7 gender turnout rows remain archived source evidence rather than formal candidate or turnout field updates",
+        "Taipei +3 is issued ballots, not actual cast; Kaohsiung +1 unresolved, never prorated or assigned",
+        "All remaining election-day roster, actual scope, boundaries/mapping as retained tasks; no map render claim"
       ]
     },
     {
@@ -14015,7 +14336,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "550728523a093c9c8c675f3287109a797784c624"
+          "blob": "20cfe59c10ef7147a720a0f748815d987682895e"
         },
         {
           "path": "reports/research-handoffs/20261226-priority-47-part2-1994-township-1996-provincial-reuse.json",
@@ -14026,6 +14347,11 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
         }
       ],
       "release": {
@@ -14170,7 +14496,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "550728523a093c9c8c675f3287109a797784c624"
+          "blob": "20cfe59c10ef7147a720a0f748815d987682895e"
         },
         {
           "path": "reports/research-handoffs/20261226-priority-47-part2-1994-township-1996-provincial-reuse.json",
@@ -14181,6 +14507,11 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
         }
       ],
       "release": {
@@ -14325,7 +14656,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "550728523a093c9c8c675f3287109a797784c624"
+          "blob": "20cfe59c10ef7147a720a0f748815d987682895e"
         },
         {
           "path": "reports/research-handoffs/20261226-priority-47-part2-1994-township-1996-provincial-reuse.json",
@@ -14336,6 +14667,11 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
         }
       ],
       "release": {
@@ -16309,7 +16645,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "550728523a093c9c8c675f3287109a797784c624"
+          "blob": "20cfe59c10ef7147a720a0f748815d987682895e"
         },
         {
           "kind": "audit",
@@ -16320,6 +16656,11 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
         }
       ],
       "release": {
@@ -17433,7 +17774,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "550728523a093c9c8c675f3287109a797784c624"
+          "blob": "20cfe59c10ef7147a720a0f748815d987682895e"
         },
         {
           "kind": "audit",
@@ -17444,6 +17785,11 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
         }
       ],
       "release": {
@@ -17552,7 +17898,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "550728523a093c9c8c675f3287109a797784c624"
+          "blob": "20cfe59c10ef7147a720a0f748815d987682895e"
         },
         {
           "kind": "evidence",
@@ -17698,6 +18044,11 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
         }
       ],
       "release": {
@@ -19940,7 +20291,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "07912648c48e00647505ae3e14feb72d632852a2",
+          "blob": "dce3bfe1c025ceafadf79088ca1485b19eb2a4d4",
           "kind": "runtime"
         },
         {
@@ -19950,12 +20301,12 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "9f76e80706396cf3d2f62e5734dfdee0fbb68edc",
+          "blob": "26627f21d633b382aca7aed9be245270e6465517",
           "kind": "audit"
         },
         {
           "path": "history-village-core.js",
-          "blob": "a86050520a20c74327272e1598fb00cb19b774d4",
+          "blob": "a596521560ac6d66cc9449134564ef2c22cd0f91",
           "kind": "runtime"
         },
         {
@@ -19992,6 +20343,16 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6"
         }
       ],
       "release": {
@@ -20287,7 +20648,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "07912648c48e00647505ae3e14feb72d632852a2",
+          "blob": "dce3bfe1c025ceafadf79088ca1485b19eb2a4d4",
           "kind": "runtime"
         },
         {
@@ -20297,12 +20658,12 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "9f76e80706396cf3d2f62e5734dfdee0fbb68edc",
+          "blob": "26627f21d633b382aca7aed9be245270e6465517",
           "kind": "audit"
         },
         {
           "path": "history-village-core.js",
-          "blob": "a86050520a20c74327272e1598fb00cb19b774d4",
+          "blob": "a596521560ac6d66cc9449134564ef2c22cd0f91",
           "kind": "runtime"
         },
         {
@@ -20339,6 +20700,16 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6"
         }
       ],
       "release": {
@@ -20636,7 +21007,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "07912648c48e00647505ae3e14feb72d632852a2",
+          "blob": "dce3bfe1c025ceafadf79088ca1485b19eb2a4d4",
           "kind": "runtime"
         },
         {
@@ -20646,12 +21017,12 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "9f76e80706396cf3d2f62e5734dfdee0fbb68edc",
+          "blob": "26627f21d633b382aca7aed9be245270e6465517",
           "kind": "audit"
         },
         {
           "path": "history-village-core.js",
-          "blob": "a86050520a20c74327272e1598fb00cb19b774d4",
+          "blob": "a596521560ac6d66cc9449134564ef2c22cd0f91",
           "kind": "runtime"
         },
         {
@@ -20688,6 +21059,16 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6"
         }
       ],
       "release": {
@@ -21014,7 +21395,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "07912648c48e00647505ae3e14feb72d632852a2",
+          "blob": "dce3bfe1c025ceafadf79088ca1485b19eb2a4d4",
           "kind": "runtime"
         },
         {
@@ -21024,12 +21405,12 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "9f76e80706396cf3d2f62e5734dfdee0fbb68edc",
+          "blob": "26627f21d633b382aca7aed9be245270e6465517",
           "kind": "audit"
         },
         {
           "path": "history-village-core.js",
-          "blob": "a86050520a20c74327272e1598fb00cb19b774d4",
+          "blob": "a596521560ac6d66cc9449134564ef2c22cd0f91",
           "kind": "runtime"
         },
         {
@@ -21066,6 +21447,16 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6"
         }
       ],
       "release": {
@@ -25731,7 +26122,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "9f76e80706396cf3d2f62e5734dfdee0fbb68edc",
+          "blob": "26627f21d633b382aca7aed9be245270e6465517",
           "kind": "audit"
         },
         {
@@ -25742,7 +26133,7 @@
         {
           "path": "assets/village-geography.json",
           "kind": "production",
-          "blob": "5e9d960260a5d8e806e6a1705bb69a2784756e0c"
+          "blob": "d52670e7db821305fbf1994258f11bf85727e5d4"
         },
         {
           "path": "reports/research-handoffs/20261226-closed-pr-reuse-16-shared-runtime-compatibility-f08f1022.json",
@@ -25753,6 +26144,16 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6"
         }
       ],
       "release": {
@@ -25883,7 +26284,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "9f76e80706396cf3d2f62e5734dfdee0fbb68edc",
+          "blob": "26627f21d633b382aca7aed9be245270e6465517",
           "kind": "audit"
         },
         {
@@ -25894,7 +26295,7 @@
         {
           "path": "assets/village-geography.json",
           "kind": "production",
-          "blob": "5e9d960260a5d8e806e6a1705bb69a2784756e0c"
+          "blob": "d52670e7db821305fbf1994258f11bf85727e5d4"
         },
         {
           "path": "reports/research-handoffs/20261226-closed-pr-reuse-16-shared-runtime-compatibility-f08f1022.json",
@@ -25905,6 +26306,16 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6"
         }
       ],
       "release": {
@@ -26035,7 +26446,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "9f76e80706396cf3d2f62e5734dfdee0fbb68edc",
+          "blob": "26627f21d633b382aca7aed9be245270e6465517",
           "kind": "audit"
         },
         {
@@ -26046,7 +26457,7 @@
         {
           "path": "assets/village-geography.json",
           "kind": "production",
-          "blob": "5e9d960260a5d8e806e6a1705bb69a2784756e0c"
+          "blob": "d52670e7db821305fbf1994258f11bf85727e5d4"
         },
         {
           "path": "reports/research-handoffs/20261226-closed-pr-reuse-16-shared-runtime-compatibility-f08f1022.json",
@@ -26057,6 +26468,16 @@
           "kind": "evidence",
           "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
           "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6"
         }
       ],
       "release": {

@@ -10,7 +10,7 @@ for(const [o,ballet,city,code,units,n,match,id,town,village,number,vote,name,gro
 test('2009 Chiayi City table-only retained under 2009/10 cycle', {timeout:90000},async t=>{
  const p=await b.newPage({viewport:{width:1200,height:840}});t.after(()=>p.close());
  await p.goto(base+'#/history/mayor/2010/'+encodeURIComponent('嘉义市')+'?level=village&villageBallot=regional');await p.waitForFunction(()=>window.HistoryVillages?.getData()?.shards[0]?.countyCode==='10020');
- const got=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('10020');return [d.units.length,d.matches.size,d.shards[0].year,g.status]});assert.deepEqual(got,[108,0,2009,'boundary_pending']);await p.click('#villageView-results');assert.ok(await p.locator('#villageResultsSection tbody tr').count()>0);
+ const got=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('10020');return [d.units.length,d.matches.size,d.shards[0].year,g.status]});assert.deepEqual(got,[108,106,2009,'historical_reference']);await p.click('#villageView-results');assert.ok(await p.locator('#villageResultsSection tbody tr').count()>0);
 });
 test('2009/10 all-county village cycle retains 22 actual county shards with both election dates',{timeout:120000},async t=>{
  const p=await b.newPage({viewport:{width:1200,height:840}});t.after(()=>p.close());

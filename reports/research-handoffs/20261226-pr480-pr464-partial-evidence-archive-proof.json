@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "baseline": "94ca198a66403a40a74e827c4c98de625b585985",
+  "scope": "Original research archive and actual current usage only; no closure approval, no formal data increase",
+  "checkedAt": "2026-12-26",
+  "items": [
+    {
+      "number": 480,
+      "head": "19541db2dd168be9ce71388fd9a6c297ed01ce5d",
+      "originalScope": "两份同期台视公开编目摘要首次单独交接：明确吳國棟为国民党当届提名人、張偉违纪参选后当选；不把同期报道当正式清册。中选会确认公告日及投票日，县选委会索引第14号定位正式实录。四份原文件哈希与内容核对通过。本批为证据增量，新增票数为零；正式票表、分乡统计及黃欽群性别仍缺。仅研究文件，不修改或部署生产。",
+      "formalAsset": {
+        "path": "assets/history-by-elections.json",
+        "blob": "5cefc561424a3bd531925b3090bd701d7446ee80",
+        "contestId": "by:legislative:1995-03-12:花莲县:all",
+        "unchangedCandidateFields": {
+          "吳國棟": {
+            "party": "中國國民黨"
+          },
+          "張偉": {
+            "party": "無黨籍",
+            "elected": true
+          }
+        },
+        "noticeDate": "1995-01-20",
+        "sourceStatus": "secondary-primary-pending"
+      },
+      "source": {
+        "evidenceBlob": "d4750031d397a916b9877d39f3d5f1b298adb9d1",
+        "priorNoticeReplayBlob": "2853ded4756a34871d874d30ccbe2cc329c98ae0",
+        "freshTTVArchiveAccess": "HTTP503 in previous round; not verified anew",
+        "officialChronology": "Previously independently fetched exact SHA; current browser-readable official PDF confirms notice and vote date.",
+        "officialVolumeIndex": "Previous independently downloaded exact SHA; index not actual returns."
+      },
+      "remainingTasks": [
+        "by:legislative:1995-03-12:花莲县:all#primary-source",
+        "by:legislative:1995-03-12:花莲县:all#town",
+        "by:legislative:1995-03-12:花莲县:all#gender"
+      ],
+      "addedDataFields": 0,
+      "closureApproved": false
+    },
+    {
+      "number": 464,
+      "head": "4164e7da6e8996e080af9db3a808891c368d225a",
+      "originalScope": "中选会大事记核实1990-06-16实际投票和05-01选举公告；台湾文献馆《臺灣文獻》42卷1期第292页原扫描载陈濬全当选及当时报道的党别。正式推荐、当选文书、席次、候选明细和票数保留空白。去重检查排除1998年新竹市已处理内容（#114/#172、待验收#120）。两原件指纹和去重脚本已验证，仅提交研究与交接。",
+      "formalArchive": {
+        "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+        "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+        "id": "1990-06-16|新竹縣|新竹縣選舉區",
+        "candidateRows": 0,
+        "seatCount": null,
+        "reportedWinner": "陳濬全",
+        "partyReported": "中國國民黨",
+        "electedReported": true,
+        "electedOfficial": null,
+        "statistics": null,
+        "townVotes": null,
+        "rosterComplete": false,
+        "archiveOnly": true,
+        "sourceReview": "pending",
+        "tickets": "pending",
+        "town": "pending"
+      },
+      "proof": {
+        "evidenceBlob": "e2df0d31aba9208a35d8a3d0b993d1816a9b9dc2",
+        "coverageBlob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e",
+        "oldStagingAuditBlob": "a9ded315e8b1497f18741471b81219dd83adee9d",
+        "officialChronology": "Current official CEC PDF online text: 79.05.01 announcement and 79.06.16 second item actual vote; printed pp4–5. Journal source original unavailable, current byte retrieval environment disconnected; secondary website does not replace primary evidence."
+      },
+      "remaining": [
+        "Actual official winner notice and party recommendation",
+        "Seat count, full candidate roster, ballot numbers,票数, all four statistics",
+        "Town and lower scope returns",
+        "Independent original journal p292 replay"
+      ],
+      "addedDataFields": 0,
+      "closureApproved": false
+    }
+  ],
+  "unchangedQueueBlob": "3f904373d8baf4d530d9d0278c13d9f13410be6a",
+  "freezeApproved": false
+}
