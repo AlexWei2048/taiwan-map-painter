@@ -12,7 +12,17 @@ test('2018 island mayor villages preserve original subtotals and reconcile to co
   assert.deepEqual(R.reconcile(s),{checks,issues:[]});
   const summary=C.summary(s.units.map(u=>C.result(u,s.candidates)));
   assert.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>summary[k]),targets);
-  const plan=C.shardGeometrySelection(registry,s);assert.equal(plan.status,'historical_reference');assert.equal(plan.exactElectionDayBoundary,false);assert.equal(C.shardReferenceMatches(s,plan.files.flatMap(p=>require('../'+p))).size,code==='10016'?84:37);
+  const plan=C.shardGeometrySelection(registry,s);assert.equal(plan.status,'historical_reference');assert.equal(plan.exactElectionDayBoundary,false);const m=C.shardReferenceMatches(s,plan.files.flatMap(p=>require('../'+p)));assert.equal(m.size,code==='10016'?93:37);
+  if(code==='10016'){
+   const prior={...s,penghu2018XiyuScopedReference:undefined},previous=C.shardReferenceMatches(prior,require('../assets/village-history/2018-11-30/10016.json'));
+   assert.equal(previous.size,84);
+   for(const [id,f] of previous)assert.deepEqual(m.get(id),f);
+   const proof=require('../reports/research-handoffs/20261226-2018-penghu-xiyu-unlisted-scope-reference/proof.json');
+   const rows=proof.shards['mayor-regional'].rows;assert.equal(rows.length,9);
+   assert.deepEqual([...m.keys()].filter(id=>!previous.has(id)).sort(),rows.map(x=>x.id).sort());
+   for(const row of rows){const u=s.units.find(x=>x.id===row.id);assert.deepEqual(u.votes,row.votes);assert.deepEqual(u.statistics,row.statistics);assert.equal(m.get(row.id).id,row.geoId);assert.equal(m.get(row.id).exactElectionDayBoundary,false);}
+   for(const [code,name] of proof.held){const u=s.units.find(x=>x.sourceCode.slice(0,8)+x.sourceCode.slice(-3)===code);assert.equal(u.nameOfficial,name);assert.ok(!m.has(u.id));}
+  }
   assert.ok(s.units.every(u=>u.boundaryStatus==='missing'&&u.comparability==='unverified'));
  }
 });
