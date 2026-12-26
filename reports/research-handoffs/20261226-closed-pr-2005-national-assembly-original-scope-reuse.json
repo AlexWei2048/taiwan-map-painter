@@ -1,0 +1,820 @@
+{
+  "schemaVersion": 1,
+  "scope": "11 already-closed 2005 National Assembly research PR original narrow uptake; no new data, maps, closure, no original full completion claim",
+  "publishedMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+  "publishedTree": "48c42f7a08dddcc9eefb55de515b34df6669cade",
+  "candidateBase": "860455fdfe732adf2daf85a2f766449140c7c17f",
+  "sourceFiles": [
+    {
+      "n": 134,
+      "path": "reports/research-handoffs/2005-assembly-official-gazette-registrations.md",
+      "oldSha": "de675c6b9517bd0c32f4d85f5315228ce7e8dff7",
+      "newSha": "de675c6b9517bd0c32f4d85f5315228ce7e8dff7",
+      "exact": true
+    },
+    {
+      "n": 134,
+      "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/cec-final-verified-three-lists.tsv",
+      "oldSha": "be65e242983d60951976da0613d246500d849121",
+      "newSha": "be65e242983d60951976da0613d246500d849121",
+      "exact": true
+    },
+    {
+      "n": 134,
+      "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/miaoli-april29.tsv",
+      "oldSha": "33d65d1a54af9a4ce02a6fac3c78beac468dbdd3",
+      "newSha": "33d65d1a54af9a4ce02a6fac3c78beac468dbdd3",
+      "exact": true
+    },
+    {
+      "n": 134,
+      "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/parse_county_minutes.py",
+      "oldSha": "1306b607f102e5f5fdc13a91e1797faeae48882c",
+      "newSha": "1306b607f102e5f5fdc13a91e1797faeae48882c",
+      "exact": true
+    },
+    {
+      "n": 134,
+      "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/verify.py",
+      "oldSha": "789c7870eeb1be6b491ba39addc98ccc692eda39",
+      "newSha": "789c7870eeb1be6b491ba39addc98ccc692eda39",
+      "exact": true
+    },
+    {
+      "n": 136,
+      "path": "reports/research-handoffs/2005-assembly-registration-and-certified-replacements.md",
+      "oldSha": "50877c71fe90e54863b5b88cf3c6f94d43a43a9b",
+      "newSha": "50877c71fe90e54863b5b88cf3c6f94d43a43a9b",
+      "exact": true
+    },
+    {
+      "n": 136,
+      "path": "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/cecbulletin-final-3-4-12.tsv",
+      "oldSha": "68c5caec70e4cd4de2220de783ca5b92d4870731",
+      "newSha": "68c5caec70e4cd4de2220de783ca5b92d4870731",
+      "exact": true
+    },
+    {
+      "n": 136,
+      "path": "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/evidence.json",
+      "oldSha": "d9e48f46182584218e865679217f25e9e1ea9055",
+      "newSha": "d9e48f46182584218e865679217f25e9e1ea9055",
+      "exact": true
+    },
+    {
+      "n": 136,
+      "path": "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/verify.py",
+      "oldSha": "0f6390a4f92edaa4b9a450d139f39dad217e28b9",
+      "newSha": "0f6390a4f92edaa4b9a450d139f39dad217e28b9",
+      "exact": true
+    },
+    {
+      "n": 138,
+      "path": "reports/research-handoffs/2005-assembly-gazette-lists-1-2-9.md",
+      "oldSha": "47cfc20dc1727b789a4de266ecae9dacdfb07fae",
+      "newSha": "47cfc20dc1727b789a4de266ecae9dacdfb07fae",
+      "exact": true
+    },
+    {
+      "n": 138,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/cecbulletin-final-1-2-9.tsv",
+      "oldSha": "4cdc1b8126949346ce12fd234c0257f2b1aa8b92",
+      "newSha": "4cdc1b8126949346ce12fd234c0257f2b1aa8b92",
+      "exact": true
+    },
+    {
+      "n": 138,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/evidence.json",
+      "oldSha": "bce342be2e19ee13b2b3f35022ef58023bc3069a",
+      "newSha": "bce342be2e19ee13b2b3f35022ef58023bc3069a",
+      "exact": true
+    },
+    {
+      "n": 138,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/verify.py",
+      "oldSha": "9eb27525597df1f25e29c5b904a5717390a2b070",
+      "newSha": "9eb27525597df1f25e29c5b904a5717390a2b070",
+      "exact": true
+    },
+    {
+      "n": 140,
+      "path": "reports/research-handoffs/2005-assembly-gazette-list-11.md",
+      "oldSha": "563f5484a2f615283c4b7066e9233dfaab4f0846",
+      "newSha": "563f5484a2f615283c4b7066e9233dfaab4f0846",
+      "exact": true
+    },
+    {
+      "n": 140,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-list-11/cec-final-11.tsv",
+      "oldSha": "554e5ea77da41ca5353c9e8943c5fd2ef03d1c12",
+      "newSha": "554e5ea77da41ca5353c9e8943c5fd2ef03d1c12",
+      "exact": true
+    },
+    {
+      "n": 140,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-list-11/evidence.json",
+      "oldSha": "b6a14f75c7074364faefbda897a7db5690eb19f4",
+      "newSha": "b6a14f75c7074364faefbda897a7db5690eb19f4",
+      "exact": true
+    },
+    {
+      "n": 140,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-list-11/verify.py",
+      "oldSha": "491b1f0db5c2f05c5752031b7548db96c54489aa",
+      "newSha": "491b1f0db5c2f05c5752031b7548db96c54489aa",
+      "exact": true
+    },
+    {
+      "n": 141,
+      "path": "reports/research-handoffs/2005-assembly-gazette-list-8.md",
+      "oldSha": "c045898a2f8b2b82707c9ca840d71dd21b6055e2",
+      "newSha": "c045898a2f8b2b82707c9ca840d71dd21b6055e2",
+      "exact": true
+    },
+    {
+      "n": 141,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-list-8/cec-gazette-list8.tsv",
+      "oldSha": "19ce66d0b83c2251e133398e2ab45ad7e6c29dd9",
+      "newSha": "19ce66d0b83c2251e133398e2ab45ad7e6c29dd9",
+      "exact": true
+    },
+    {
+      "n": 141,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-list-8/evidence.json",
+      "oldSha": "289074ff9d2438122bd4daeadaa45d043e349eee",
+      "newSha": "289074ff9d2438122bd4daeadaa45d043e349eee",
+      "exact": true
+    },
+    {
+      "n": 141,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-list-8/verify.py",
+      "oldSha": "1adc45d180704bb30cd8a601422732bb41d2f0f6",
+      "newSha": "1adc45d180704bb30cd8a601422732bb41d2f0f6",
+      "exact": true
+    },
+    {
+      "n": 143,
+      "path": "reports/research-handoffs/2005-assembly-gazette-list-10.md",
+      "oldSha": "6834a8ce6e7779a82d44a2fc0f3412dcb4d0c681",
+      "newSha": "6834a8ce6e7779a82d44a2fc0f3412dcb4d0c681",
+      "exact": true
+    },
+    {
+      "n": 143,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-list-10/cec-gazette-list10.tsv",
+      "oldSha": "015c97cff74ae168f6eec51657dcada76391709a",
+      "newSha": "015c97cff74ae168f6eec51657dcada76391709a",
+      "exact": true
+    },
+    {
+      "n": 143,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-list-10/evidence.json",
+      "oldSha": "26e6ce161f8172f6fe4afa6064071f1814756e60",
+      "newSha": "26e6ce161f8172f6fe4afa6064071f1814756e60",
+      "exact": true
+    },
+    {
+      "n": 143,
+      "path": "sources/history-expansion/research/2005-assembly-gazette-list-10/verify.py",
+      "oldSha": "4a9faa255caff51deb38edbbbe7c877956bf92ae",
+      "newSha": "4a9faa255caff51deb38edbbbe7c877956bf92ae",
+      "exact": true
+    },
+    {
+      "n": 145,
+      "path": "reports/research-handoffs/2005-assembly-list-legal-quotas.md",
+      "oldSha": "b43876f8dd99636f3c4f8eacc34bf8d73279b35e",
+      "newSha": "b43876f8dd99636f3c4f8eacc34bf8d73279b35e",
+      "exact": true
+    },
+    {
+      "n": 145,
+      "path": "sources/history-expansion/research/2005-assembly-list-legal-quotas/evidence.json",
+      "oldSha": "338c38cfbbfcbea4285c25cdcc2c2ca1beb43571",
+      "newSha": "338c38cfbbfcbea4285c25cdcc2c2ca1beb43571",
+      "exact": true
+    },
+    {
+      "n": 145,
+      "path": "sources/history-expansion/research/2005-assembly-list-legal-quotas/legal-list-quotas.tsv",
+      "oldSha": "51d8be6736a1f2724b080ff16cecce6cd5e13e3b",
+      "newSha": "51d8be6736a1f2724b080ff16cecce6cd5e13e3b",
+      "exact": true
+    },
+    {
+      "n": 145,
+      "path": "sources/history-expansion/research/2005-assembly-list-legal-quotas/verify.py",
+      "oldSha": "97b855d7d15c0524f5986ffce1f276e289a6e4be",
+      "newSha": "97b855d7d15c0524f5986ffce1f276e289a6e4be",
+      "exact": true
+    },
+    {
+      "n": 146,
+      "path": "reports/research-handoffs/2005-assembly-kaohsiung-original-returns.md",
+      "oldSha": "3ede51e395e6acf1e40170b07749db785502cfc8",
+      "newSha": "3ede51e395e6acf1e40170b07749db785502cfc8",
+      "exact": true
+    },
+    {
+      "n": 146,
+      "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/evidence.json",
+      "oldSha": "3867f310a5d18f732c9c57a114d8682ebfd9d878",
+      "newSha": "3867f310a5d18f732c9c57a114d8682ebfd9d878",
+      "exact": true
+    },
+    {
+      "n": 146,
+      "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/kaohsiung-county.tsv",
+      "oldSha": "140cf7ed4257a9e726d0dda31c419f61aa85f54b",
+      "newSha": "140cf7ed4257a9e726d0dda31c419f61aa85f54b",
+      "exact": true
+    },
+    {
+      "n": 146,
+      "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/verify.py",
+      "oldSha": "f30783884e195b1c910bab474670ba3440bfd502",
+      "newSha": "f30783884e195b1c910bab474670ba3440bfd502",
+      "exact": true
+    },
+    {
+      "n": 150,
+      "path": "reports/research-handoffs/2005-assembly-taipei-miaoli-certified-returns.md",
+      "oldSha": "b301cb509267a33555115bc1d0b0c3b8404d3f93",
+      "newSha": "b301cb509267a33555115bc1d0b0c3b8404d3f93",
+      "exact": true
+    },
+    {
+      "n": 150,
+      "path": "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/evidence.json",
+      "oldSha": "d28f031541cdbe03e63cf4f82bc238fc3ae5ffa4",
+      "newSha": "d28f031541cdbe03e63cf4f82bc238fc3ae5ffa4",
+      "exact": true
+    },
+    {
+      "n": 150,
+      "path": "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/list-votes.tsv",
+      "oldSha": "25bbf506c07450ca197293e601844e890b19cb1d",
+      "newSha": "25bbf506c07450ca197293e601844e890b19cb1d",
+      "exact": true
+    },
+    {
+      "n": 150,
+      "path": "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/verify.py",
+      "oldSha": "fb3ce3d09137d316d139c1343bb2c157df05a357",
+      "newSha": "fb3ce3d09137d316d139c1343bb2c157df05a357",
+      "exact": true
+    },
+    {
+      "n": 151,
+      "path": "reports/research-handoffs/2005-assembly-chiayi-keelung-official.md",
+      "oldSha": "e71756a7396c8471311258308c12504bc1001179",
+      "newSha": "e71756a7396c8471311258308c12504bc1001179",
+      "exact": true
+    },
+    {
+      "n": 151,
+      "path": "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/chiayi-town-official.tsv",
+      "oldSha": "e3ae0d7c3937ca30c1a5d3ac1f7652d6c9796ca1",
+      "newSha": "e3ae0d7c3937ca30c1a5d3ac1f7652d6c9796ca1",
+      "exact": true
+    },
+    {
+      "n": 151,
+      "path": "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/evidence.json",
+      "oldSha": "534ca2c57009107fc77b509fa99fc8080de0cd0d",
+      "newSha": "534ca2c57009107fc77b509fa99fc8080de0cd0d",
+      "exact": true
+    },
+    {
+      "n": 151,
+      "path": "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/verify.py",
+      "oldSha": "eada811bbd8b9ec5ddf8befde79ed82f885b598b",
+      "newSha": "eada811bbd8b9ec5ddf8befde79ed82f885b598b",
+      "exact": true
+    },
+    {
+      "n": 152,
+      "path": "reports/research-handoffs/2005-assembly-chiayi-precinct-reconciliation.md",
+      "oldSha": "0b77e3024ee8ebceef038ddebf556c461653faff",
+      "newSha": "0b77e3024ee8ebceef038ddebf556c461653faff",
+      "exact": true
+    },
+    {
+      "n": 152,
+      "path": "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/chiayi-aggregation.tsv",
+      "oldSha": "69449741eacc303122a5ec73a317f567c30af416",
+      "newSha": "69449741eacc303122a5ec73a317f567c30af416",
+      "exact": true
+    },
+    {
+      "n": 152,
+      "path": "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/evidence.json",
+      "oldSha": "1909a0cf97f036d1311bfddf72fb7f8785e89da4",
+      "newSha": "1909a0cf97f036d1311bfddf72fb7f8785e89da4",
+      "exact": true
+    },
+    {
+      "n": 152,
+      "path": "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/reconcile.py",
+      "oldSha": "95af1af26e1d78ae9b67a70b606a0cf5d3023925",
+      "newSha": "95af1af26e1d78ae9b67a70b606a0cf5d3023925",
+      "exact": true
+    }
+  ],
+  "fixedOriginalHeads": [
+    {
+      "number": 134,
+      "head": "c543797ce1fc02faa6cf407b9cf54cb29bb30ca0"
+    },
+    {
+      "number": 136,
+      "head": "ce1f742126a015e94e4fc14574bebb685e75e23a"
+    },
+    {
+      "number": 138,
+      "head": "2cd26fe59aa82b553a0517e59cf3fdb5893a0e0f"
+    },
+    {
+      "number": 140,
+      "head": "b84c230d4f965c9fa229e04a37b35c11d5047be5"
+    },
+    {
+      "number": 141,
+      "head": "dd659e7a06937db5b9e6f633c9c7be227d46356e"
+    },
+    {
+      "number": 143,
+      "head": "6ef99432997954fc8f3326bd0f062c26f092fc23"
+    },
+    {
+      "number": 145,
+      "head": "ee91727324d2fba726a9639d80f5cde6e444ca77"
+    },
+    {
+      "number": 146,
+      "head": "379b9fc9e7376837307cce5684bd4036ce095878"
+    },
+    {
+      "number": 150,
+      "head": "ac6382cc1cb5d4de19b1e26f8d3d0291438423a5"
+    },
+    {
+      "number": 151,
+      "head": "48bf5d0679f7f8fd5c634fbbf0b70d0946bd4bd9"
+    },
+    {
+      "number": 152,
+      "head": "07c8df6b290b634a7f0458c407f4b40ce1df5d77"
+    }
+  ],
+  "freshPdfOriginals": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/72500233-eb30-47c6-a013-72cf3802b520.pdf",
+      "status": 200,
+      "bytes": 61960061,
+      "sha256": "22290956a88f166dbe15149cd7422d9eda279a4eddc2aa6fd2c31ce11bc11776",
+      "exactPriorOriginal": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/9fa90602-f646-406f-b114-03ffb9a32784.pdf",
+      "status": 200,
+      "bytes": 454436,
+      "sha256": "2145da763ed7fd8dcc2e764df06ee3642d1681ba930db6cc3350ad5221881c9e",
+      "exactPriorOriginal": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/edbab336-1b4f-4093-8ea2-dcc2d72ad313.pdf",
+      "status": 200,
+      "bytes": 197414,
+      "sha256": "4b9bf683d74d6bdfc763a6ffc61e0228d5f14ee10c0e094db81f9ee27ba6350b",
+      "exactPriorOriginal": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/377a0523-8ff0-41bd-b63c-a77fa05d3b0f.pdf",
+      "status": 200,
+      "bytes": 241167,
+      "sha256": "8368e9bc197dd8ef8e3ce96e6df26f39f1c3aa3669be50594cf7c4bd41247763",
+      "exactPriorOriginal": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/71c2e6e6-9b52-495b-aa11-4d8347718f81.pdf",
+      "status": 200,
+      "bytes": 93762,
+      "sha256": "a95baa562927c9cbddcae6479ff9b10e34486d4ee3231b1c27dd4298b6614349",
+      "exactPriorOriginal": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/b9c6d165-ac02-42bd-8447-d99ae6b013c6.pdf",
+      "status": 200,
+      "bytes": 1032669,
+      "sha256": "742debbe00677a4585ebf9ac9282fa6f5281c1ae3af908fbce7afa70f3e4c870",
+      "exactPriorOriginal": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/51c81eac-92f5-4ab6-8bd5-e76102724eb3.pdf",
+      "status": 200,
+      "bytes": 570711,
+      "sha256": "3b9340c0293f9df6d65ba621b27bcffb1201dbacef4e9b29cfa04f998427c346",
+      "exactPriorOriginal": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/b663c32f-7fa5-40aa-9f48-1e76e5a012b4.pdf",
+      "status": 200,
+      "bytes": 90437,
+      "sha256": "c3200fded6fd7097ed462df304651640263c4722beb831828a85355cbf148f84",
+      "exactPriorOriginal": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/376f3bed-0af3-4ddd-b524-647f30a42275.pdf",
+      "status": 200,
+      "bytes": 84467,
+      "sha256": "5d4284be1fe29439823ec01bb36f8290e8cc160c80d58b2e706ca7b367c846bf",
+      "exactPriorOriginal": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/f7ec3c08-5df4-43bd-a806-5113d003f9e2.pdf",
+      "status": 200,
+      "bytes": 140510,
+      "sha256": "751315ddc411f73ef098265a3a13d9d4e2fdf1cafd39184c42db20d1e9e69178",
+      "exactPriorOriginal": true
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/1e553ba1-98cf-47fc-839d-9ca726f8f1c2.pdf",
+      "status": 200,
+      "bytes": 137112,
+      "sha256": "d172da23f3fc87cc21eee96f2ffd38c63693859109ce125a9e8352f9413163fd",
+      "exactPriorOriginal": true
+    }
+  ],
+  "freshLaw": {
+    "url": "https://www.president.gov.tw/Page/294/36434",
+    "status": 200,
+    "bytes": 45380,
+    "sha256": "11cbc9ac1a714e6a85cad63863ba79115140c77ca5779b0542f9da0df8e6d8b2",
+    "actualArticle25": "每滿四人1婦女、每滿三十人1原住民；兼具以原住民計算。 Article 26 separates pre-assumption loss/death replacement."
+  },
+  "actualOldNewRuntime": {
+    "providerDeepEqual": true,
+    "workspaceDeepEqual": true,
+    "coverageDeepEqual": true,
+    "errors": [
+      [],
+      []
+    ],
+    "directCanonicalSHA256": "377f80c9b32dceaa42da44739619411e3dbe36cb8d04a35e087d1d252657de29",
+    "actualVerifiedCounties": [
+      {
+        "county": "台北市",
+        "status": "verified",
+        "fields": 208
+      },
+      {
+        "county": "原高雄市",
+        "status": "verified",
+        "fields": 192
+      },
+      {
+        "county": "新北市／台北县",
+        "status": "verified",
+        "fields": 480
+      },
+      {
+        "county": "宜蘭县",
+        "status": "verified",
+        "fields": 208
+      },
+      {
+        "county": "桃园市／桃园县",
+        "status": "verified",
+        "fields": 224
+      },
+      {
+        "county": "新竹县",
+        "status": "verified",
+        "fields": 224
+      },
+      {
+        "county": "苗栗县",
+        "status": "verified",
+        "fields": 304
+      },
+      {
+        "county": "原台中县",
+        "status": "verified",
+        "fields": 352
+      },
+      {
+        "county": "彰化县",
+        "status": "verified",
+        "fields": 432
+      },
+      {
+        "county": "南投县",
+        "status": "verified",
+        "fields": 224
+      },
+      {
+        "county": "云林县",
+        "status": "verified",
+        "fields": 336
+      },
+      {
+        "county": "嘉義县",
+        "status": "verified",
+        "fields": 304
+      },
+      {
+        "county": "原台南县",
+        "status": "verified",
+        "fields": 512
+      },
+      {
+        "county": "原高雄县",
+        "status": "verified",
+        "fields": 448
+      },
+      {
+        "county": "屏东县",
+        "status": "verified",
+        "fields": 544
+      },
+      {
+        "county": "台东县",
+        "status": "verified",
+        "fields": 272
+      },
+      {
+        "county": "花莲县",
+        "status": "verified",
+        "fields": 224
+      },
+      {
+        "county": "澎湖县",
+        "status": "verified",
+        "fields": 112
+      },
+      {
+        "county": "基隆市",
+        "status": "verified",
+        "fields": 128
+      },
+      {
+        "county": "新竹市",
+        "status": "verified",
+        "fields": 64
+      },
+      {
+        "county": "原台中市",
+        "status": "verified",
+        "fields": 144
+      },
+      {
+        "county": "嘉義市",
+        "status": "verified",
+        "fields": 48
+      },
+      {
+        "county": "原台南市",
+        "status": "verified",
+        "fields": 112
+      },
+      {
+        "county": "金门县",
+        "status": "verified",
+        "fields": 112
+      },
+      {
+        "county": "连江县",
+        "status": "verified",
+        "fields": 80
+      }
+    ],
+    "rosterCount": 686,
+    "electedCount": 300,
+    "actualNominationAndQuotaAuditStates": [
+      {
+        "key": "nominee_gender",
+        "label": "正式提名者性别",
+        "complete": 686,
+        "total": 686,
+        "group": "identity",
+        "auditField": "nominee_gender",
+        "auditState": "unverified"
+      },
+      {
+        "key": "nomination_rank",
+        "label": "最终提名顺序核验",
+        "complete": 686,
+        "total": 686,
+        "group": "identity",
+        "auditField": "nomination_rank",
+        "auditState": "unverified"
+      },
+      {
+        "key": "reserved_seats_list",
+        "label": "名单妇女保障制度及法定名额",
+        "complete": 12,
+        "total": 12,
+        "group": "statistics",
+        "auditField": "reserved_seats_list",
+        "auditState": "unverified"
+      }
+    ],
+    "comparison": {
+      "r": [
+        {
+          "n": 134,
+          "rows": 110,
+          "elected": 22,
+          "diff": []
+        },
+        {
+          "n": 136,
+          "rows": 54,
+          "elected": 6,
+          "diff": []
+        },
+        {
+          "n": 138,
+          "rows": 75,
+          "elected": 23,
+          "diff": []
+        },
+        {
+          "n": 140,
+          "rows": 150,
+          "elected": 5,
+          "diff": []
+        },
+        {
+          "n": 141,
+          "rows": 150,
+          "elected": 127,
+          "diff": []
+        },
+        {
+          "n": 143,
+          "rows": 147,
+          "elected": 117,
+          "diff": []
+        }
+      ],
+      "qdiff": [],
+      "vote": [
+        {
+          "n": 146,
+          "rows": 28,
+          "differences": []
+        },
+        {
+          "n": 151,
+          "rows": 19,
+          "differences": []
+        },
+        {
+          "n": 152,
+          "rows": 18,
+          "differences": []
+        }
+      ],
+      "diff150": [],
+      "countyStats": [
+        [
+          "臺北市",
+          1992765,
+          540184
+        ],
+        [
+          "高雄市",
+          1132353,
+          302000
+        ],
+        [
+          "基隆市",
+          293107,
+          60347
+        ]
+      ],
+      "oldListCount": 686
+    },
+    "quotaLegalTotals": {
+      "women": 70,
+      "indigenous": 7,
+      "womenElected": 90,
+      "indigenousElected": 13,
+      "dualElected": 1
+    },
+    "noNewData": "Exact original data/fields already formal."
+  },
+  "liveProof": [
+    {
+      "path": "assets/history-national-assembly-2005.json",
+      "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045",
+      "bytes": 323210,
+      "httpStatus": 200,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+      "blob": "fd929cb94ca372a164549579455e73962f091680",
+      "bytes": 45009,
+      "httpStatus": 200,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+      "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185",
+      "bytes": 291157,
+      "httpStatus": 200,
+      "exact": true
+    },
+    {
+      "path": "reports/assembly2005-final-nominations-integration.md",
+      "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913",
+      "bytes": 820,
+      "httpStatus": 200,
+      "exact": true
+    },
+    {
+      "path": "reports/history-expansion-national-assembly-2005-audit.json",
+      "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651",
+      "bytes": 13137,
+      "httpStatus": 200,
+      "exact": true
+    }
+  ],
+  "stillOpen": {
+    "all55ActualCoreTaskIds": [
+      "05adafc921d7c0ce0bf57fbd",
+      "0bb5da38b18435e0049d422a",
+      "195148f407270d2705b6f0c8",
+      "1a2bc41a22075b07e2f7bf82",
+      "1f005726f69b0979597dc7a3",
+      "216facf284a03c129a80dc19",
+      "221a4d93690935c702759620",
+      "237b71115fdc1f5aea1dfe47",
+      "2435e286c9e8dbd1c0f85f71",
+      "25b4f9c2661fd82dc2ec9ce9",
+      "27b2294a2baf7de6db32c70b",
+      "2b8cf366d6ce3e06555826f7",
+      "3892c29e3132d38f7a23dd58",
+      "41c7e476b0fb3b06199e2e71",
+      "42bf43f3d9d28890031eeb29",
+      "462e94dd541d345b2a5114c2",
+      "47f3c03a8b2249e696dd141e",
+      "4a176df478cd9491bae2862a",
+      "4db446982f7207aa13c3c0a9",
+      "51b29ecac8bcde752bae25be",
+      "5a7e8bbf3aa897e2e63d08ce",
+      "5b1d453ae24d4b92dd4e3a5d",
+      "6646deb1a0d4385144fb303a",
+      "6e433473e6c56382e28f5ec2",
+      "7166bf51954cf3c7bb6a46ef",
+      "71edbb0c253b01bbd2afc573",
+      "7903ed9508d764c6efa185e6",
+      "859f368cc1d3ab991fa970b1",
+      "8a1ed79c74b6bd8a292cff8e",
+      "8a6ab77c9c79c7c3ea1b2a4d",
+      "8bfb7478d945c3b8d73c2e4d",
+      "8ecdf78b22851b81f4a593b7",
+      "923583be3c4f3684bd689f3f",
+      "93698ad88f5c8ca14f4dcaeb",
+      "967c0cd01f24aa5c2c1b9149",
+      "a837b2c2e159252aed9f6593",
+      "a883119e71fe3ec7367e4558",
+      "ab5ffaa70b44a4d29e45f48d",
+      "ade6ee7d4378e886f9bda74b",
+      "aeabf52be9431d44ec1cbcbf",
+      "b13261ad94f6d16c7c5a428c",
+      "b13d507f0373c3e2ad7cd92e",
+      "b920dfaaae1ec7e7b6722d1e",
+      "b94aa60560cedd96599fc767",
+      "bb65ec1aefbe8bc3e16a18b4",
+      "befd3e0169a827f9d2d51f21",
+      "c12df66ac862a5bba8130806",
+      "c330537ce99f606dd8004ba6",
+      "c8c030711728521da76ced97",
+      "deef8553c3909ffd4c2f3dbb",
+      "e3d296f83f6b1038a36c14d1",
+      "e53ab62e9f7e78217fd0a1ea",
+      "e9504975ee4623a45e121348",
+      "e9a4a16ba8208ff7581fb91d",
+      "ffcf84e3607ed88b30f3e203"
+    ],
+    "fields": {
+      "independent_roster": 26,
+      "boundary_verification": 26,
+      "geography_verification": 1,
+      "historical_boundary": 1,
+      "source_verification": 1
+    },
+    "byElection1995TaitungD13": {
+      "taskId": "by:council:1995-09-23:台东县:13#tickets",
+      "field": "tickets",
+      "notPartOfNationalAssembly": true
+    },
+    "limitations": [
+      "Fresh PDF byte identity 11/11 and prior original visual transcriptions replayed against production; no claim fresh 686 individual page reread or fresh precinct 466 station reading. Root and independent agent actual live 4/4 exact plus agent fifth audit file exact. Geographic historical legal boundary and independent candidate roster tasks preserved. Partial city yearbook PDFs not newly fetched in this batch; initial and final Keelung electorate differences preserved. No duplicate data."
+    ]
+  }
+}

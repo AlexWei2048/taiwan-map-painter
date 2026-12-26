@@ -1,0 +1,1868 @@
+{
+  "schemaVersion": 1,
+  "operation": "append-only-10",
+  "base": "ea50ed2a03163178eff4cc5e57f4a374a1c0e41c",
+  "receipts": [
+    {
+      "number": 240,
+      "head": "a58608ad34a45a09ebec26f7d2a4395a93bbe20d",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（固定原件实际复取与正式原范围核验）",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-240",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:240:original-delivery"
+      ],
+      "remaining": [
+        "804ef67c23a0b9a6d81dec50"
+      ],
+      "retainedTaskKeys": [
+        "804ef67c23a0b9a6d81dec50"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-chiayi-county-township-official.md",
+          "blob": "d81efaca930e96622894ff324fdfb6af297653c7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-township-official/candidates.tsv",
+          "blob": "e1a0e12e9d2ca5ca146fbf1a4de48af4775324ac"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-township-official/profiles.tsv",
+          "blob": "c229e9d592a082506bd98312957680911ddf8b95"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-township-official/source.json",
+          "blob": "5afa1399fda1d87204633b8d648013c277463f0e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-township-official/verify.py",
+          "blob": "c6049691bde6ed642109b7f2f025e30f18e50dc0"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-2005.json",
+          "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-2005.json",
+          "blob": "f31e8cff0686aebc3724416451def04e97ea7468"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cc1d9079a0912407615771566b85a07afd8c8961"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-chiayi-verification.json",
+          "blob": "26a0aa02733b4ed2f94065faced8f0f4140b6578"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json",
+          "blob": "c60709f06b1f9a0e6a9283b026ff913623cb95e2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+          "blob": "22beb1bca6f0020251d4d6f5fe0eaa78cbb7e307"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+      "exclusions": [
+        "34 original township candidates and18 signed winners,18 township four stats and county aggregate exact; existing 20 explicit recommendations and 1 statutory seat each; aggregate8 incumbent/26 other does not prove any identity.",
+        "No new data, map, PR or task closure. Fresh original PDF byte match does not constitute full new visual transcription; actual formal runtime acceptance and raw archived fields are narrow and independently replayed. Keep genuine source limitations, historical/legal boundary and geographic tasks."
+      ]
+    },
+    {
+      "number": 241,
+      "head": "d41d9eed7b4599f75c9768a5f6c0002869577990",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（固定原件实际复取与正式原范围核验）",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-241",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:241:original-delivery"
+      ],
+      "remaining": [
+        "c2b24e23635f7584c3e9295a"
+      ],
+      "retainedTaskKeys": [
+        "c2b24e23635f7584c3e9295a"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-chiayi-county-council-official.md",
+          "blob": "d6f9fa63be600477edb4e31c0fa7279e48370f1d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-council-official/candidates.csv",
+          "blob": "110846d84ef6a50d2bdcc9d427054f8a9646335c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-council-official/check.py",
+          "blob": "a563c4d7ccda21f5204d78379e11afd8cced0b48"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-council-official/districts.csv",
+          "blob": "ac851fc561604a2c1a6a418e8bd201ace4755836"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-council-official/evidence.json",
+          "blob": "d2b8e75eaf61d4951e41f8c2ca4db5295087c527"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-2005.json",
+          "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-2005.json",
+          "blob": "f31e8cff0686aebc3724416451def04e97ea7468"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cc1d9079a0912407615771566b85a07afd8c8961"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-chiayi-verification.json",
+          "blob": "26a0aa02733b4ed2f94065faced8f0f4140b6578"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json",
+          "blob": "c60709f06b1f9a0e6a9283b026ff913623cb95e2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+          "blob": "22beb1bca6f0020251d4d6f5fe0eaa78cbb7e307"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+      "exclusions": [
+        "56 original candidates and37 initial winners, seven district statutory seats and statistics, six printed regional women quotas exact; mountain7 original blank remains derived statutory0, not printed zero. No actual boundary geometry.",
+        "No new data, map, PR or task closure. Fresh original PDF byte match does not constitute full new visual transcription; actual formal runtime acceptance and raw archived fields are narrow and independently replayed. Keep genuine source limitations, historical/legal boundary and geographic tasks."
+      ]
+    },
+    {
+      "number": 244,
+      "head": "10e24fddaf508a63cf572bf479fc1bfc42f18b7e",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（固定原件实际复取与正式原范围核验）",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-244",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:244:original-delivery"
+      ],
+      "remaining": [
+        "c2b24e23635f7584c3e9295a"
+      ],
+      "retainedTaskKeys": [
+        "c2b24e23635f7584c3e9295a"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-chiayi-county-council-regional-town-returns.md",
+          "blob": "32e60c742b84947bf8cfdd40d4149c92a2b6d261"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-council-regional-town-returns/source.json",
+          "blob": "8b73b380264f76fe3ef962ae02170d6e8b950237"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-council-regional-town-returns/town-returns.csv",
+          "blob": "514446435c566117eeab1a9b99ee3a8b943a49f4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-council-regional-town-returns/verify.py",
+          "blob": "a95ed757f565a9bb48b84ccb788f8c81e2dbd705"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-2005.json",
+          "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-2005.json",
+          "blob": "f31e8cff0686aebc3724416451def04e97ea7468"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cc1d9079a0912407615771566b85a07afd8c8961"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-chiayi-verification.json",
+          "blob": "26a0aa02733b4ed2f94065faced8f0f4140b6578"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json",
+          "blob": "c60709f06b1f9a0e6a9283b026ff913623cb95e2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+          "blob": "22beb1bca6f0020251d4d6f5fe0eaa78cbb7e307"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+      "exclusions": [
+        "18 physical town groups162 regional candidate vote cells72 stats exact; 54 internal ticket-control fields not visitor figures. No mountain mix.",
+        "No new data, map, PR or task closure. Fresh original PDF byte match does not constitute full new visual transcription; actual formal runtime acceptance and raw archived fields are narrow and independently replayed. Keep genuine source limitations, historical/legal boundary and geographic tasks."
+      ]
+    },
+    {
+      "number": 245,
+      "head": "cc78ac2ed76e6f3c28c9ea28025595566175d034",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（固定原件实际复取与正式原范围核验）",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-245",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:245:original-delivery"
+      ],
+      "remaining": [
+        "c2b24e23635f7584c3e9295a"
+      ],
+      "retainedTaskKeys": [
+        "c2b24e23635f7584c3e9295a"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-chiayi-county-council-mountain-town-returns.md",
+          "blob": "df7407d54a58b71845db6b015a780c29cb025af3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-council-mountain-town-returns/precinct-transcription.csv",
+          "blob": "2e1f110c25430f637bdd2654d0b413e819660676"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-council-mountain-town-returns/source.json",
+          "blob": "4b4c29deb5168763f58038ea6d070218038037b5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-council-mountain-town-returns/town-returns.csv",
+          "blob": "880b81beb91c424f26094923fb01d5a8f24dba19"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-council-mountain-town-returns/verify.py",
+          "blob": "a2bd3b9853fe3aa8ef29b48330dd95d1a3cf3548"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-2005.json",
+          "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-2005.json",
+          "blob": "f31e8cff0686aebc3724416451def04e97ea7468"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cc1d9079a0912407615771566b85a07afd8c8961"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-chiayi-verification.json",
+          "blob": "26a0aa02733b4ed2f94065faced8f0f4140b6578"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json",
+          "blob": "c60709f06b1f9a0e6a9283b026ff913623cb95e2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+          "blob": "22beb1bca6f0020251d4d6f5fe0eaa78cbb7e307"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+      "exclusions": [
+        "175 original precinct transcription grouped18 towns, 54 mountain candidate votes and72 statistics exact; 37 pre-correction electronic mis-mapped votes retained in audit; no station final layer or estimation.",
+        "No new data, map, PR or task closure. Fresh original PDF byte match does not constitute full new visual transcription; actual formal runtime acceptance and raw archived fields are narrow and independently replayed. Keep genuine source limitations, historical/legal boundary and geographic tasks."
+      ]
+    },
+    {
+      "number": 246,
+      "head": "5602ed9e225e7b2fbc52b876f773b5659df943ed",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（固定原件实际复取与正式原范围核验）",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-246",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:246:original-delivery"
+      ],
+      "remaining": [
+        "7e475d63c72267d882fa5588"
+      ],
+      "retainedTaskKeys": [
+        "7e475d63c72267d882fa5588"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-chiayi-county-mayor-official.md",
+          "blob": "e76cc1b8df3c1dbe191c159d5140cd92e28fd041"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-mayor-official/source.json",
+          "blob": "0e5ce451bd5c55e261833026c00cb023eb97309b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-mayor-official/town-returns.csv",
+          "blob": "4d9fcb56752d8838713bc4a0a5bd5de8dc13594a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-chiayi-county-mayor-official/verify.py",
+          "blob": "e16328789d4f2d40428ff8e9e24baeaa765cc988"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-2005.json",
+          "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-2005.json",
+          "blob": "f31e8cff0686aebc3724416451def04e97ea7468"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cc1d9079a0912407615771566b85a07afd8c8961"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-chiayi-verification.json",
+          "blob": "26a0aa02733b4ed2f94065faced8f0f4140b6578"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json",
+          "blob": "c60709f06b1f9a0e6a9283b026ff913623cb95e2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+          "blob": "22beb1bca6f0020251d4d6f5fe0eaa78cbb7e307"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+      "exclusions": [
+        "18 towns36 candidate votes72 statistics exact,2 candidate official six values exact; original precinct467 aggregation prior accepted and PDF fresh same hash but no new independent station reading. Legal county one seat only.",
+        "No new data, map, PR or task closure. Fresh original PDF byte match does not constitute full new visual transcription; actual formal runtime acceptance and raw archived fields are narrow and independently replayed. Keep genuine source limitations, historical/legal boundary and geographic tasks."
+      ]
+    },
+    {
+      "number": 268,
+      "head": "bff8ec53f03ce9e924a97f30fe6e2c11e424d09b",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（固定原件实际复取与正式原范围核验）",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-268",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:268:original-delivery"
+      ],
+      "remaining": [
+        "5f1d83415c406345111045af",
+        "f9767115c79c541530e8846f",
+        "90ba228241f2d59047a6283f"
+      ],
+      "retainedTaskKeys": [
+        "5f1d83415c406345111045af",
+        "f9767115c79c541530e8846f",
+        "90ba228241f2d59047a6283f"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-pingtung-council-registration-bulletins.md",
+          "blob": "967293a586c072177baffe6c2db0db3d823b3794"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-council-registration-bulletins/comparison-differences.csv",
+          "blob": "f418a4a9ee1f8bcb00ac4ed9e0e9b1176f0ce743"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-council-registration-bulletins/printed-registration.tsv",
+          "blob": "0c22ec9bac3fcc4e25e9430552cc2cff976f2866"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-council-registration-bulletins/registration.csv",
+          "blob": "78e1488c237f0cdb74265af4be47b694f94740c8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-council-registration-bulletins/source.json",
+          "blob": "98ad22c6de5b53265d9fc69863b85da621a9fe53"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-council-registration-bulletins/verify.py",
+          "blob": "aa3470d5c816217d589beb54b611270ecdccd201"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-2005.json",
+          "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-2005.json",
+          "blob": "f31e8cff0686aebc3724416451def04e97ea7468"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cc1d9079a0912407615771566b85a07afd8c8961"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-chiayi-verification.json",
+          "blob": "26a0aa02733b4ed2f94065faced8f0f4140b6578"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json",
+          "blob": "c60709f06b1f9a0e6a9283b026ff913623cb95e2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+          "blob": "22beb1bca6f0020251d4d6f5fe0eaa78cbb7e307"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+      "exclusions": [
+        "93 council registration rows and2 Liuqiu township registration rows; all95 gender and number exact; two old spelling variants preserved. D16 #1 杜春生 explicit printed incumbent actual true. Printed membership not formal nomination.",
+        "No new data, map, PR or task closure. Fresh original PDF byte match does not constitute full new visual transcription; actual formal runtime acceptance and raw archived fields are narrow and independently replayed. Keep genuine source limitations, historical/legal boundary and geographic tasks."
+      ]
+    },
+    {
+      "number": 270,
+      "head": "aae7a9cf1eff26d291628bf4791630b31dbbb34e",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（固定原件实际复取与正式原范围核验）",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-270",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:270:original-delivery"
+      ],
+      "remaining": [
+        "90ba228241f2d59047a6283f"
+      ],
+      "retainedTaskKeys": [
+        "90ba228241f2d59047a6283f"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-pingtung-nccu-returns.md",
+          "blob": "cbe12c937022517a35dbde20ed43e29993cae148"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-nccu-returns/candidates.csv",
+          "blob": "cd1d06e12bbf99e26a95c2eb89048954f9d1c1a5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-nccu-returns/differences.csv",
+          "blob": "d47df3ff815ee06081506cc91b331dee8be6d370"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-nccu-returns/districts.csv",
+          "blob": "75c23dbd52d4f57a0ba9e810b98407f755a20a12"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-nccu-returns/source.json",
+          "blob": "94c6f195133edd0d2886545d8e755f2def91dafe"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-nccu-returns/town-sum-delta.csv",
+          "blob": "005121488cc7dcdfd82b600c0dfca6fc2563497f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-nccu-returns/towns.csv",
+          "blob": "cdb1e1f3449dc6dcacc6b3d9064f72dfbf6e4052"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-nccu-returns/verify.py",
+          "blob": "ab636d454c1a9393bb9f8d647a14d3436e48e7ab"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-2005.json",
+          "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-2005.json",
+          "blob": "f31e8cff0686aebc3724416451def04e97ea7468"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cc1d9079a0912407615771566b85a07afd8c8961"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-chiayi-verification.json",
+          "blob": "26a0aa02733b4ed2f94065faced8f0f4140b6578"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json",
+          "blob": "c60709f06b1f9a0e6a9283b026ff913623cb95e2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+          "blob": "22beb1bca6f0020251d4d6f5fe0eaa78cbb7e307"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+      "exclusions": [
+        "93 original NCCU candidate gender/ballot/votes/official party/elected/incumbent fields exact after 46 no party equivalent and4 documented spelling variants;16 district64 stats and99 town396 stats exact. Fresh NCCU8/20 exact,12 direct503. Archived official/source proof stands narrow.",
+        "No new data, map, PR or task closure. Fresh original PDF byte match does not constitute full new visual transcription; actual formal runtime acceptance and raw archived fields are narrow and independently replayed. Keep genuine source limitations, historical/legal boundary and geographic tasks."
+      ]
+    },
+    {
+      "number": 271,
+      "head": "72b266292ca2d505a009fd45d2fb2277671a5cef",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（固定原件实际复取与正式原范围核验）",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-271",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:271:original-delivery"
+      ],
+      "remaining": [
+        "90ba228241f2d59047a6283f"
+      ],
+      "retainedTaskKeys": [
+        "90ba228241f2d59047a6283f"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-pingtung-council-town-ballots.md",
+          "blob": "a29430c72cb1161253541ee1bcdb24f42011d2c0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-council-town-ballots/candidate-rollups.csv",
+          "blob": "8bead2db1281b530998a75e3e5dec48314605044"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-council-town-ballots/candidate-town-votes.csv",
+          "blob": "0598a0aba3eb3731f46350f58bcb466978bb15ec"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-council-town-ballots/differences.csv",
+          "blob": "a95e049b41d3dd8efc79d363a16664375ad3e56d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-council-town-ballots/source.json",
+          "blob": "3fd6232256bc761f677a23e22adb4e68aa976b3f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-council-town-ballots/town-rollups.csv",
+          "blob": "934c58c141525289340b04b0d4f0ea1f8f6c13c9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-council-town-ballots/verify.py",
+          "blob": "4fdbc8e81da0555ccfa26d9cb41b8058ea4e60af"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-2005.json",
+          "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-2005.json",
+          "blob": "f31e8cff0686aebc3724416451def04e97ea7468"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cc1d9079a0912407615771566b85a07afd8c8961"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-chiayi-verification.json",
+          "blob": "26a0aa02733b4ed2f94065faced8f0f4140b6578"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json",
+          "blob": "c60709f06b1f9a0e6a9283b026ff913623cb95e2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+          "blob": "22beb1bca6f0020251d4d6f5fe0eaa78cbb7e307"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+      "exclusions": [
+        "480 candidate town vote cells including15 originals zeros,99 reporting groups; actual all existing exact. Fresh NCCU5/16 exact,11 direct503; current evidence is partial refetch with archive replay, no new voting or geographic scope.",
+        "No new data, map, PR or task closure. Fresh original PDF byte match does not constitute full new visual transcription; actual formal runtime acceptance and raw archived fields are narrow and independently replayed. Keep genuine source limitations, historical/legal boundary and geographic tasks."
+      ]
+    },
+    {
+      "number": 272,
+      "head": "176c9fd8c66bcb7a5902fb594620416f9ae03924",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（固定原件实际复取与正式原范围核验）",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-272",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:272:original-delivery"
+      ],
+      "remaining": [
+        "5f1d83415c406345111045af",
+        "f9767115c79c541530e8846f"
+      ],
+      "retainedTaskKeys": [
+        "5f1d83415c406345111045af",
+        "f9767115c79c541530e8846f"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-pingtung-township-original-returns.md",
+          "blob": "8dd26a85e40b45b91407f80cc6798d72c7b74e9b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-township-original-returns/accounting-anomalies.csv",
+          "blob": "6206add8d088112c564bfe82001883e09de3e65c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-township-original-returns/candidate-roster.csv",
+          "blob": "8b1a0fc1bd4f1bdd914e3f432fd00aba8c614471"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-township-original-returns/differences.csv",
+          "blob": "a655501c031c8998bc406533bc34bc6b7da1d7c4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-township-original-returns/precinct-rollups.csv",
+          "blob": "bb72fd768a5946ea0e4657833c9237a47fedde38"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-township-original-returns/source.json",
+          "blob": "77e6b3c1df64a988299625fcbf60feb72fa0e9b0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-township-original-returns/town-statistics.csv",
+          "blob": "42e5bde0f5fe62b5ae59ea5c2cb2611bf2239417"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-township-original-returns/verify.py",
+          "blob": "15763ae164be2c16203ab99ec42bb3d0df8cd05c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-2005.json",
+          "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-2005.json",
+          "blob": "f31e8cff0686aebc3724416451def04e97ea7468"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cc1d9079a0912407615771566b85a07afd8c8961"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-chiayi-verification.json",
+          "blob": "26a0aa02733b4ed2f94065faced8f0f4140b6578"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json",
+          "blob": "c60709f06b1f9a0e6a9283b026ff913623cb95e2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+          "blob": "22beb1bca6f0020251d4d6f5fe0eaa78cbb7e307"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+      "exclusions": [
+        "92 original candidates33 winners,33 township132 stats exact; one 玛家古/胡 variant preserved from NCCU and other table. Existing seven precinct-rollup differences retained, including Pingtung issued inconsistency; 620 stations not final layer.",
+        "No new data, map, PR or task closure. Fresh original PDF byte match does not constitute full new visual transcription; actual formal runtime acceptance and raw archived fields are narrow and independently replayed. Keep genuine source limitations, historical/legal boundary and geographic tasks."
+      ]
+    },
+    {
+      "number": 273,
+      "head": "a46bebbde27f9b39b9c9be439ed2ea801983c0e1",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（固定原件实际复取与正式原范围核验）",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-273",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:273:original-delivery"
+      ],
+      "remaining": [
+        "f0ff7d3636a7488a8b54dee6"
+      ],
+      "retainedTaskKeys": [
+        "f0ff7d3636a7488a8b54dee6"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-pingtung-mayor-original-returns.md",
+          "blob": "18b6624feaadb4f275864ab9145c090b93a42991"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-mayor-original-returns/accounting-flags.csv",
+          "blob": "039fb9b33dd7611934b3941acc03cc0df5180b72"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-mayor-original-returns/candidate-crosscheck.csv",
+          "blob": "9d16bb28abca952e40045c9ab687a53fa381d221"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-mayor-original-returns/county-results.csv",
+          "blob": "b264d635cce9689fbf7a30e0fe847ac4a09621ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-mayor-original-returns/precinct-rollups.csv",
+          "blob": "e82190c993cedecf7bfba35a011e42aac483ee17"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-mayor-original-returns/source-differences.csv",
+          "blob": "d17dbdca3e0e3ce3467881140567387859dcbcf3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-mayor-original-returns/source.json",
+          "blob": "e34d0a77b623f9d25b1005df943561bd5bf317d3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-mayor-original-returns/town-results.csv",
+          "blob": "914e3a54a3300c0c4cccc65a868464a698a5007c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-pingtung-mayor-original-returns/verify.py",
+          "blob": "d1141676b2d50e65392430f63127d17aa81be61f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-2005.json",
+          "blob": "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-2005.json",
+          "blob": "f31e8cff0686aebc3724416451def04e97ea7468"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "blob": "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cc1d9079a0912407615771566b85a07afd8c8961"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-chiayi-verification.json",
+          "blob": "26a0aa02733b4ed2f94065faced8f0f4140b6578"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json",
+          "blob": "c60709f06b1f9a0e6a9283b026ff913623cb95e2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+          "blob": "22beb1bca6f0020251d4d6f5fe0eaa78cbb7e307"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-chiayi-pingtung-original-scope-reuse.json",
+      "exclusions": [
+        "33 township132 candidate votes and132 stats exact, county totals and4 candidate identity/status exact; 620 old precinct aggregation363 rows no nonzero delta. Decimal original unused .77 preserved internal; not public new value.",
+        "No new data, map, PR or task closure. Fresh original PDF byte match does not constitute full new visual transcription; actual formal runtime acceptance and raw archived fields are narrow and independently replayed. Keep genuine source limitations, historical/legal boundary and geographic tasks."
+      ]
+    }
+  ]
+}

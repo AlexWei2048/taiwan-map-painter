@@ -1,0 +1,2379 @@
+{
+  "schemaVersion": 1,
+  "operation": "append-only-11",
+  "base": "860455fdfe732adf2daf85a2f766449140c7c17f",
+  "receipts": [
+    {
+      "number": 134,
+      "head": "c543797ce1fc02faa6cf407b9cf54cb29bb30ca0",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（原件实际复取与正式运行时核验）",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-134",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:134:original-delivery"
+      ],
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "retainedTaskKeys": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-official-gazette-registrations.md",
+          "blob": "de675c6b9517bd0c32f4d85f5315228ce7e8dff7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/cec-final-verified-three-lists.tsv",
+          "blob": "be65e242983d60951976da0613d246500d849121"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/miaoli-april29.tsv",
+          "blob": "33d65d1a54af9a4ce02a6fac3c78beac468dbdd3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/parse_county_minutes.py",
+          "blob": "1306b607f102e5f5fdc13a91e1797faeae48882c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/verify.py",
+          "blob": "789c7870eeb1be6b491ba39addc98ccc692eda39"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+          "blob": "fd929cb94ca372a164549579455e73962f091680"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+          "blob": "6e6f797a9e8932a40cb2bc5ca63b46afa876e1fd"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+      "exclusions": [
+        "110 registered nominees and22 certified elected exact from original final gazette, three lists; archived earlier 686-row April registration text is provisional only, stands separate.",
+        "No new data, map, PR or task closure. Prior original archive transcriptions replayed and independently actual PDF bytes matched, not newly visually transcribed full source. All genuine source/independent roster/geographic/historical boundary tasks retain their original scope."
+      ]
+    },
+    {
+      "number": 136,
+      "head": "ce1f742126a015e94e4fc14574bebb685e75e23a",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（原件实际复取与正式运行时核验）",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-136",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:136:original-delivery"
+      ],
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "retainedTaskKeys": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-registration-and-certified-replacements.md",
+          "blob": "50877c71fe90e54863b5b88cf3c6f94d43a43a9b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/cecbulletin-final-3-4-12.tsv",
+          "blob": "68c5caec70e4cd4de2220de783ca5b92d4870731"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/evidence.json",
+          "blob": "d9e48f46182584218e865679217f25e9e1ea9055"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/verify.py",
+          "blob": "0f6390a4f92edaa4b9a450d139f39dad217e28b9"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+          "blob": "fd929cb94ca372a164549579455e73962f091680"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+          "blob": "6e6f797a9e8932a40cb2bc5ca63b46afa876e1fd"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+      "exclusions": [
+        "54 original final registered nominees and6 initial certified elected exact; separate 31→30 exclusion and 149→150 omitted rank71 plus pre-assumption two certified replacements; original variants unchanged.",
+        "No new data, map, PR or task closure. Prior original archive transcriptions replayed and independently actual PDF bytes matched, not newly visually transcribed full source. All genuine source/independent roster/geographic/historical boundary tasks retain their original scope."
+      ]
+    },
+    {
+      "number": 138,
+      "head": "2cd26fe59aa82b553a0517e59cf3fdb5893a0e0f",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（原件实际复取与正式运行时核验）",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-138",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:138:original-delivery"
+      ],
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "retainedTaskKeys": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-gazette-lists-1-2-9.md",
+          "blob": "47cfc20dc1727b789a4de266ecae9dacdfb07fae"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/cecbulletin-final-1-2-9.tsv",
+          "blob": "4cdc1b8126949346ce12fd234c0257f2b1aa8b92"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/evidence.json",
+          "blob": "bce342be2e19ee13b2b3f35022ef58023bc3069a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/verify.py",
+          "blob": "9eb27525597df1f25e29c5b904a5717390a2b070"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+          "blob": "fd929cb94ca372a164549579455e73962f091680"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+          "blob": "6e6f797a9e8932a40cb2bc5ca63b46afa876e1fd"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+      "exclusions": [
+        "75 final nominees and23 certified elected exact three lists; original variant identifiers retained.",
+        "No new data, map, PR or task closure. Prior original archive transcriptions replayed and independently actual PDF bytes matched, not newly visually transcribed full source. All genuine source/independent roster/geographic/historical boundary tasks retain their original scope."
+      ]
+    },
+    {
+      "number": 140,
+      "head": "b84c230d4f965c9fa229e04a37b35c11d5047be5",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（原件实际复取与正式运行时核验）",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-140",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:140:original-delivery"
+      ],
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "retainedTaskKeys": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-gazette-list-11.md",
+          "blob": "563f5484a2f615283c4b7066e9233dfaab4f0846"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-11/cec-final-11.tsv",
+          "blob": "554e5ea77da41ca5353c9e8943c5fd2ef03d1c12"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-11/evidence.json",
+          "blob": "b6a14f75c7074364faefbda897a7db5690eb19f4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-11/verify.py",
+          "blob": "491b1f0db5c2f05c5752031b7548db96c54489aa"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+          "blob": "fd929cb94ca372a164549579455e73962f091680"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+          "blob": "6e6f797a9e8932a40cb2bc5ca63b46afa876e1fd"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+      "exclusions": [
+        "150 final list11 nominees and5 certified elected exact; rank71 陳福誠 already adopted, do not duplicate #136 early count.",
+        "No new data, map, PR or task closure. Prior original archive transcriptions replayed and independently actual PDF bytes matched, not newly visually transcribed full source. All genuine source/independent roster/geographic/historical boundary tasks retain their original scope."
+      ]
+    },
+    {
+      "number": 141,
+      "head": "dd659e7a06937db5b9e6f633c9c7be227d46356e",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（原件实际复取与正式运行时核验）",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-141",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:141:original-delivery"
+      ],
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "retainedTaskKeys": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-gazette-list-8.md",
+          "blob": "c045898a2f8b2b82707c9ca840d71dd21b6055e2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-8/cec-gazette-list8.tsv",
+          "blob": "19ce66d0b83c2251e133398e2ab45ad7e6c29dd9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-8/evidence.json",
+          "blob": "289074ff9d2438122bd4daeadaa45d043e349eee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-8/verify.py",
+          "blob": "1adc45d180704bb30cd8a601422732bb41d2f0f6"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+          "blob": "fd929cb94ca372a164549579455e73962f091680"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+          "blob": "6e6f797a9e8932a40cb2bc5ca63b46afa876e1fd"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+      "exclusions": [
+        "150 DPP final nominees and127 initial certified elected exact; three source spelling variants retained; rank76 林翠芸 not local seat.",
+        "No new data, map, PR or task closure. Prior original archive transcriptions replayed and independently actual PDF bytes matched, not newly visually transcribed full source. All genuine source/independent roster/geographic/historical boundary tasks retain their original scope."
+      ]
+    },
+    {
+      "number": 143,
+      "head": "6ef99432997954fc8f3326bd0f062c26f092fc23",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（原件实际复取与正式运行时核验）",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-143",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:143:original-delivery"
+      ],
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "retainedTaskKeys": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-gazette-list-10.md",
+          "blob": "6834a8ce6e7779a82d44a2fc0f3412dcb4d0c681"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-10/cec-gazette-list10.tsv",
+          "blob": "015c97cff74ae168f6eec51657dcada76391709a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-10/evidence.json",
+          "blob": "26e6ce161f8172f6fe4afa6064071f1814756e60"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-10/verify.py",
+          "blob": "4a9faa255caff51deb38edbbbe7c877956bf92ae"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+          "blob": "fd929cb94ca372a164549579455e73962f091680"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+          "blob": "6e6f797a9e8932a40cb2bc5ca63b46afa876e1fd"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+      "exclusions": [
+        "147 KMT final nominees and117 initial certified elected exact; rank80 female and rank120 identifier exact, early application rank not official nomination.",
+        "No new data, map, PR or task closure. Prior original archive transcriptions replayed and independently actual PDF bytes matched, not newly visually transcribed full source. All genuine source/independent roster/geographic/historical boundary tasks retain their original scope."
+      ]
+    },
+    {
+      "number": 145,
+      "head": "ee91727324d2fba726a9639d80f5cde6e444ca77",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（原件实际复取与正式运行时核验）",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-145",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:145:original-delivery"
+      ],
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "retainedTaskKeys": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-list-legal-quotas.md",
+          "blob": "b43876f8dd99636f3c4f8eacc34bf8d73279b35e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-list-legal-quotas/evidence.json",
+          "blob": "338c38cfbbfcbea4285c25cdcc2c2ca1beb43571"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-list-legal-quotas/legal-list-quotas.tsv",
+          "blob": "51d8be6736a1f2724b080ff16cecce6cd5e13e3b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-list-legal-quotas/verify.py",
+          "blob": "97b855d7d15c0524f5986ffce1f276e289a6e4be"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+          "blob": "fd929cb94ca372a164549579455e73962f091680"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+          "blob": "6e6f797a9e8932a40cb2bc5ca63b46afa876e1fd"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+      "exclusions": [
+        "All12 statutory allocation table entries exact: women70, indigenous7, actual female90, minority13, dual1. Current Article25 actually read; no local seats or later tenure claim.",
+        "No new data, map, PR or task closure. Prior original archive transcriptions replayed and independently actual PDF bytes matched, not newly visually transcribed full source. All genuine source/independent roster/geographic/historical boundary tasks retain their original scope."
+      ]
+    },
+    {
+      "number": 146,
+      "head": "379b9fc9e7376837307cce5684bd4036ce095878",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（原件实际复取与正式运行时核验）",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-146",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:146:original-delivery"
+      ],
+      "remaining": [
+        "1f005726f69b0979597dc7a3",
+        "2435e286c9e8dbd1c0f85f71",
+        "2b8cf366d6ce3e06555826f7",
+        "41c7e476b0fb3b06199e2e71",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "6646deb1a0d4385144fb303a",
+        "8bfb7478d945c3b8d73c2e4d",
+        "a883119e71fe3ec7367e4558",
+        "ade6ee7d4378e886f9bda74b",
+        "b13261ad94f6d16c7c5a428c",
+        "c12df66ac862a5bba8130806"
+      ],
+      "retainedTaskKeys": [
+        "1f005726f69b0979597dc7a3",
+        "2435e286c9e8dbd1c0f85f71",
+        "2b8cf366d6ce3e06555826f7",
+        "41c7e476b0fb3b06199e2e71",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "6646deb1a0d4385144fb303a",
+        "8bfb7478d945c3b8d73c2e4d",
+        "a883119e71fe3ec7367e4558",
+        "ade6ee7d4378e886f9bda74b",
+        "b13261ad94f6d16c7c5a428c",
+        "c12df66ac862a5bba8130806"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-kaohsiung-original-returns.md",
+          "blob": "3ede51e395e6acf1e40170b07749db785502cfc8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/evidence.json",
+          "blob": "3867f310a5d18f732c9c57a114d8682ebfd9d878"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/kaohsiung-county.tsv",
+          "blob": "140cf7ed4257a9e726d0dda31c419f61aa85f54b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/verify.py",
+          "blob": "f30783884e195b1c910bab474670ba3440bfd502"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+          "blob": "fd929cb94ca372a164549579455e73962f091680"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+          "blob": "6e6f797a9e8932a40cb2bc5ca63b46afa876e1fd"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+      "exclusions": [
+        "28 original county/town profiles 336 party-ballot cells112 four statistics exact; old Kaohsiung original PDF fresh byte match. Two supplemental city electorate/cast pairs compare actual existing values; those city PDFs not freshly downloaded. No geodesy or split.",
+        "No new data, map, PR or task closure. Prior original archive transcriptions replayed and independently actual PDF bytes matched, not newly visually transcribed full source. All genuine source/independent roster/geographic/historical boundary tasks retain their original scope."
+      ]
+    },
+    {
+      "number": 150,
+      "head": "ac6382cc1cb5d4de19b1e26f8d3d0291438423a5",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（原件实际复取与正式运行时核验）",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-150",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:150:original-delivery"
+      ],
+      "remaining": [
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "2435e286c9e8dbd1c0f85f71",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "47f3c03a8b2249e696dd141e",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "b13261ad94f6d16c7c5a428c",
+        "by:council:1995-09-23:台东县:13#tickets"
+      ],
+      "retainedTaskKeys": [
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "2435e286c9e8dbd1c0f85f71",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "47f3c03a8b2249e696dd141e",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "b13261ad94f6d16c7c5a428c",
+        "by:council:1995-09-23:台东县:13#tickets"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-taipei-miaoli-certified-returns.md",
+          "blob": "b301cb509267a33555115bc1d0b0c3b8404d3f93"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/evidence.json",
+          "blob": "d28f031541cdbe03e63cf4f82bc238fc3ae5ffa4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/list-votes.tsv",
+          "blob": "25bbf506c07450ca197293e601844e890b19cb1d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/verify.py",
+          "blob": "fb3ce3d09137d316d139c1343bb2c157df05a357"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+          "blob": "fd929cb94ca372a164549579455e73962f091680"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+          "blob": "6e6f797a9e8932a40cb2bc5ca63b46afa876e1fd"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+      "exclusions": [
+        "24 original county ballot cells match two CEC and local minutes sources fresh; 1995 Taitung council D13 unrelated ticket task remains. Derived valid totals and rounding do not prove turnout/invalid independently.",
+        "No new data, map, PR or task closure. Prior original archive transcriptions replayed and independently actual PDF bytes matched, not newly visually transcribed full source. All genuine source/independent roster/geographic/historical boundary tasks retain their original scope."
+      ]
+    },
+    {
+      "number": 151,
+      "head": "48bf5d0679f7f8fd5c634fbbf0b70d0946bd4bd9",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（原件实际复取与正式运行时核验）",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-151",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:151:original-delivery"
+      ],
+      "remaining": [
+        "1f005726f69b0979597dc7a3",
+        "221a4d93690935c702759620",
+        "2435e286c9e8dbd1c0f85f71",
+        "2b8cf366d6ce3e06555826f7",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "923583be3c4f3684bd689f3f",
+        "b13261ad94f6d16c7c5a428c",
+        "b920dfaaae1ec7e7b6722d1e"
+      ],
+      "retainedTaskKeys": [
+        "1f005726f69b0979597dc7a3",
+        "221a4d93690935c702759620",
+        "2435e286c9e8dbd1c0f85f71",
+        "2b8cf366d6ce3e06555826f7",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "923583be3c4f3684bd689f3f",
+        "b13261ad94f6d16c7c5a428c",
+        "b920dfaaae1ec7e7b6722d1e"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-chiayi-keelung-official.md",
+          "blob": "e71756a7396c8471311258308c12504bc1001179"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/chiayi-town-official.tsv",
+          "blob": "e3ae0d7c3937ca30c1a5d3ac1f7652d6c9796ca1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/evidence.json",
+          "blob": "534ca2c57009107fc77b509fa99fc8080de0cd0d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/verify.py",
+          "blob": "eada811bbd8b9ec5ddf8befde79ed82f885b598b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+          "blob": "fd929cb94ca372a164549579455e73962f091680"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+          "blob": "6e6f797a9e8932a40cb2bc5ca63b46afa876e1fd"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+      "exclusions": [
+        "19 county/town rows228 original party cells76 four statistics all equal; Keelung final 293107 vs preliminary293195 archived, independently fresh same minutes; 3 issued-not-cast kept hidden.",
+        "No new data, map, PR or task closure. Prior original archive transcriptions replayed and independently actual PDF bytes matched, not newly visually transcribed full source. All genuine source/independent roster/geographic/historical boundary tasks retain their original scope."
+      ]
+    },
+    {
+      "number": 152,
+      "head": "07c8df6b290b634a7f0458c407f4b40ce1df5d77",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（原件实际复取与正式运行时核验）",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-152",
+      "reviewedAtMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:152:original-delivery"
+      ],
+      "remaining": [
+        "1f005726f69b0979597dc7a3",
+        "221a4d93690935c702759620",
+        "2435e286c9e8dbd1c0f85f71",
+        "2b8cf366d6ce3e06555826f7",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "b13261ad94f6d16c7c5a428c"
+      ],
+      "retainedTaskKeys": [
+        "1f005726f69b0979597dc7a3",
+        "221a4d93690935c702759620",
+        "2435e286c9e8dbd1c0f85f71",
+        "2b8cf366d6ce3e06555826f7",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "b13261ad94f6d16c7c5a428c"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-chiayi-precinct-reconciliation.md",
+          "blob": "0b77e3024ee8ebceef038ddebf556c461653faff"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/chiayi-aggregation.tsv",
+          "blob": "69449741eacc303122a5ec73a317f567c30af416"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/evidence.json",
+          "blob": "1909a0cf97f036d1311bfddf72fb7f8785e89da4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/reconcile.py",
+          "blob": "95af1af26e1d78ae9b67a70b606a0cf5d3023925"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-direct-returns.json",
+          "blob": "fd929cb94ca372a164549579455e73962f091680"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "02be3bfa1d83c47dadf45748ef1d107bb35aa475"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+          "blob": "6e6f797a9e8932a40cb2bc5ca63b46afa876e1fd"
+        }
+      ],
+      "release": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-2005-national-assembly-original-scope-reuse.json",
+      "exclusions": [
+        "Previously verified 466 station aggregate replayed 18 town profiles216 votes72 stats exact plus county totals via #151; fresh original identical hash, not freshly transcribed 466 stations, no independent station layer.",
+        "No new data, map, PR or task closure. Prior original archive transcriptions replayed and independently actual PDF bytes matched, not newly visually transcribed full source. All genuine source/independent roster/geographic/historical boundary tasks retain their original scope."
+      ]
+    }
+  ]
+}

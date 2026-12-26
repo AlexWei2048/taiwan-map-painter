@@ -6,7 +6,7 @@ let b;
 before(async()=>b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}));
 after(async()=>b?.close());
 const url=process.env.MAP_TEST_URL||'http://127.0.0.1:8817/';
-for(const [county,code,units,maps] of [['新竹县','10004',192,189],['苗栗县','10005',276,270],['彰化县','10007',589,589],['南投县','10008',263,237],['云林县','10009',391,387]])for(const [ballot,n] of [['plains',10],['mountain',11]])test(county+' '+ballot+' preserves zero-valid-ballot status and uses matched dated villages only',{timeout:35000},async t=>{
+for(const [county,code,units,maps] of [['新竹县','10004',192,189],['苗栗县','10005',276,270],['彰化县','10007',589,589],['南投县','10008',263,255],['云林县','10009',391,387]])for(const [ballot,n] of [['plains',10],['mountain',11]])test(county+' '+ballot+' preserves zero-valid-ballot status and uses matched dated villages only',{timeout:35000},async t=>{
  const p=await b.newPage({acceptDownloads:true,viewport:{width:1160,height:860}});t.after(()=>p.close());const errors=[];p.on('pageerror',e=>errors.push(e.message));
  const route=url+'#/history/legislative/2020/'+encodeURIComponent(county)+'?level=village&villageBallot='+ballot;
  await p.goto(route);

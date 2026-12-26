@@ -1,7 +1,7 @@
 'use strict';
 const test=require('node:test'),A=require('node:assert/strict'),C=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs');
 const G=require('../assets/village-geography.json'),M=require('../assets/village-elections/manifest.json');
-for(const [code,count,votes,parentChecks,matchCount] of [['10005',276,1656,204,270],['10008',263,952,118,237]]){
+for(const [code,count,votes,parentChecks,matchCount] of [['10005',276,1656,204,270],['10008',263,952,118,255]]){
  const e=M.datasets.find(x=>x.id==='2020-legislative-regional').counties.find(x=>x.code===code);
  const s=require('../'+e.file),shape=require('../'+C.shardGeometrySelection(G,s).files[0]);
  test(s.county+' official village, township, district and county votes and turnout match',()=>{

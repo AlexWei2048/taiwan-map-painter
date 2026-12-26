@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "860455fdfe732adf2daf85a2f766449140c7c17f",
+  "revision": "9cb6bc0703e288f02aad52dd119891af72895209",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5468,
+  "taskCount": 5466,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 195,
     "P3": 3719,
-    "P4": 756
+    "P4": 754
   },
   "byYear": {
     "1989": 637,
     "1990": 250,
     "1991": 259,
     "1992": 115,
-    "1994": 1660,
+    "1994": 1658,
     "1995": 78,
     "1996": 170,
     "1998": 285,
@@ -44,7 +44,7 @@
   "byOffice": {
     "legislative": 1128,
     "provincial-council": 298,
-    "council": 1732,
+    "council": 1730,
     "township": 835,
     "national-assembly": 458,
     "mayor": 688,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 50,
-    "missing": 1041,
+    "missing": 1039,
     "unverified": 4137,
     "partial": 240
   },
@@ -125545,28 +125545,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "3aca6d8528fd0648b748bd06",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "基隆市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:基隆市:regional:第1选举区:7",
-      "name": "谢守男",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "3c0efc04a3c488b76e68e807",
       "year": 1994,
       "office": "council",
@@ -134223,28 +134201,6 @@
       "recordId": "1994-council-counties:彰化县:regional:第4选举区:18",
       "name": "张俊杰",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ddeaa581dd7fe214b040d44f",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "基隆市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:基隆市:regional:第1选举区:12",
-      "name": "詹春阳",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
