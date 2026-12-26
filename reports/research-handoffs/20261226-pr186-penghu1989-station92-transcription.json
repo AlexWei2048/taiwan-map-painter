@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "baseline": "d155ff8b2d78618a21d2b7f51673424a2233cd00",
+  "sourcePR": 186,
+  "sourceHead": "ed3f3512d4810cce45f2492393b0d65e430c9217",
+  "status": "partial_formal_transcription_correction",
+  "closureApproved": false,
+  "originalFiles": [
+    [
+      "reports/research-handoffs/1989-penghu-three-ballots-period.md",
+      "912dfef0ac6c2c621f11ff6cd1ecc82f26ded5f9"
+    ],
+    [
+      "sources/history-expansion/research/1989-penghu-three-ballots-period/evidence.json",
+      "87cf5fa539b34014ac13eaec7b4d35547f868c52"
+    ],
+    [
+      "sources/history-expansion/research/1989-penghu-three-ballots-period/precinct-evidence.csv",
+      "8c1fb05b58d9c0ca431580e946a68dbe233a2809"
+    ],
+    [
+      "sources/history-expansion/research/1989-penghu-three-ballots-period/town-aggregates.csv",
+      "d6a290a8eec24962c9ccddde5e9a014a5f3a902d"
+    ],
+    [
+      "sources/history-expansion/research/1989-penghu-three-ballots-period/verify.py",
+      "eab8b3f806f77cd35636bda8a853a8ccd2692954"
+    ]
+  ],
+  "sources": [
+    {
+      "name": "results_magazine",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891225_89/rb19891225_20.jpg",
+      "sha256": "37172ad535e4ddeca1419bbadda441893a885eaa8c0b1448b58944b81255bb6f",
+      "httpStatus": 200,
+      "hashMatched": true
+    },
+    {
+      "name": "results_press",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+      "sha256": "1a5e21539c97b4c28b3cb90ab602c4dbc5c0c313aeaa83175629cdfc52332c81",
+      "httpStatus": 200,
+      "hashMatched": true
+    },
+    {
+      "name": "results_press_news",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_02.jpg",
+      "sha256": "b9ba09dc9c715f622a933b714b7c27c63c23b42ef8061390d08616087e5e9d0b",
+      "httpStatus": 200,
+      "hashMatched": true
+    },
+    {
+      "name": "provincial_profiles",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891125_88/rb19891125_12.jpg",
+      "sha256": "6367c1ef6cecb1df4e6915731115bd15534b9144b534dd86fdae2d47c4d508df",
+      "httpStatus": 200,
+      "hashMatched": true
+    },
+    {
+      "name": "mayor_profile",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891125_88/rb19891125_13.jpg",
+      "sha256": "6cc64c0b5edead65f231ec015a1205196cfcca8ad86ee11a8950853da48cb561",
+      "httpStatus": 200,
+      "hashMatched": true
+    },
+    {
+      "name": "provincial_candidate_roster",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891125_88/rb19891125_11.jpg",
+      "sha256": "d3627b5d1dcd2783dbb5c7967b94ef9d7faeb9a9a3b5bf02644b2c1ab8451fbd",
+      "httpStatus": 200,
+      "hashMatched": true
+    },
+    {
+      "name": "editorial_gender",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891125_88/rb19891125_15.jpg",
+      "sha256": "4f3e0fee902a72ad15e716f149ed31da74e35f465cf5e13f4bc5a69a78df38c4",
+      "httpStatus": 200,
+      "hashMatched": true
+    },
+    {
+      "name": "winner_profile_conflict",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891225_89/rb19891225_15.jpg",
+      "sha256": "b3f330186d8e91a31fedffd1e6eb02f4bd578ffe81942725774b863920400d35",
+      "httpStatus": 200,
+      "hashMatched": true
+    }
+  ],
+  "scope": {
+    "date": "1989-12-02",
+    "county": "澎湖縣",
+    "town": "望安鄉",
+    "station": 92,
+    "candidate": "陳癸淼",
+    "office": "legislative",
+    "ballot": "regional",
+    "candidateNumber": 1,
+    "sourceAsPrinted": 116,
+    "oldFormalTranscription": 126,
+    "correctedTranscription": 116,
+    "oldTownTotal": 808,
+    "correctedTownTotal": 798,
+    "oldFiveTownCandidateSum": 10058,
+    "correctedFiveTownCandidateSum": 10048,
+    "countyVotes": 19516,
+    "countyVotesChanged": false
+  },
+  "method": "Fresh downloads of both same typeset table scans (magazine 89 p20, newspaper Dec3 p7) and 6 ancillary period scans, all 8 exact pinned SHA-256; original #186 candidate compared to main 108 cells: 101 same, seven different. Actual enlarged original column 92 (西安村), rows mayor/legislative/provincial separated, candidate 陳癸淼 is 一一六: two single horizontal strokes before 六, not 一二六. Both physical scans same table and not independent vote sources. Formal table error 126->116; no county official tally modification. Scope is printed polling-place evidence only, not village or formal official electorate.",
+  "otherDifferences": [
+    {
+      "station": "81",
+      "field": "provincial_2",
+      "pr186": 226,
+      "main": 216,
+      "decision": "retain current formal; alternative original #186 reading not adopted; no change without independent evidence. Both scans same typesetting."
+    },
+    {
+      "station": "83",
+      "field": "provincial_1",
+      "pr186": 233,
+      "main": 223,
+      "decision": "retain current formal; alternative original #186 reading not adopted; no change without independent evidence. Both scans same typesetting."
+    },
+    {
+      "station": "85",
+      "field": "provincial_1",
+      "pr186": 220,
+      "main": 210,
+      "decision": "retain current formal; alternative original #186 reading not adopted; no change without independent evidence. Both scans same typesetting."
+    },
+    {
+      "station": "87",
+      "field": "provincial_2",
+      "pr186": 132,
+      "main": 131,
+      "decision": "retain current formal; alternative original #186 reading not adopted; no change without independent evidence. Both scans same typesetting."
+    },
+    {
+      "station": "102",
+      "field": "legislative_2",
+      "pr186": 22,
+      "main": 12,
+      "decision": "retain current formal; alternative original #186 reading not adopted; no change without independent evidence. Both scans same typesetting."
+    },
+    {
+      "station": "103",
+      "field": "legislative_2",
+      "pr186": 23,
+      "main": 22,
+      "decision": "retain current formal; alternative original #186 reading not adopted; no change without independent evidence. Both scans same typesetting."
+    }
+  ],
+  "rawFileBeforeSHA256": "a74752a312b4f4ac3bf1a38228d3929b16e0c2668789fd4a1fe4760c166a2502",
+  "rawFileAfterSHA256": "21aeeb7b08833bb2e3760f5064721d8abcaa919994423ff57050dc0082921e27",
+  "verification": "9/9 targeted native tests passed (press precincts, early town map, local returns), exact 64 stations and county votes; only one original printed cell corrected and its two derived aggregate values. Source record preserved as original archive; old reports are historical snapshots.",
+  "remaining": [
+    "Official county/town/precinct election-report and all four statistics still pending; Magong 1–41 retained missing rather than inferred.",
+    "Six alternative #186 transcription values retained for later corroboration; not classified as newly completed fields or task reduction.",
+    "Provincial county 25,647 vs official/staged 25,657 unresolved; no distributions inferred. Candidate identity/nomination and election-day boundaries still treated independently."
+  ],
+  "netNewVotes": 0,
+  "correctedExistingVoteCells": 1,
+  "taskDelta": 0
+}
