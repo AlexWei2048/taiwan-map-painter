@@ -23,7 +23,7 @@ test('2012 two counties strict map-only expansion retains old evidence geometrie
  A.deepEqual([maps,votes,positive],[345,2208,306]);A.equal(P.exactElectionDayBoundary,false);
 });
 test('2012 two-county cache revision does not modify original 2012 evidence paths',()=>{
- const u=fs.readFileSync('history-villages.js','utf8'),loader=fs.readFileSync('history-loader.js','utf8'),entries=['index.html','map-v60.html'].map(p=>fs.readFileSync(p,'utf8').match(/history-loader[.]js[?]v=([^"']+)/)[1]);A.equal(entries[0],entries[1]);A.ok(entries[0].includes('-miaoli-changhua2012-stable69-v1-'));
+ const u=fs.readFileSync('history-villages.js','utf8'),loader=fs.readFileSync('history-loader.js','utf8'),entries=['index.html','map-v60.html'].map(p=>fs.readFileSync(p,'utf8').match(/history-loader[.]js[?]v=([^"']+)/)[1]);A.equal(entries[0],entries[1]);A.ok(entries[0].includes('-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-'));
  for(const [cc,q] of Object.entries(P.counties)){A.ok(u.includes(q.geometry.newPath));for(const b of Object.keys(q.shards))A.ok(u.includes('assets/village-elections/2012-'+b+'/'+cc+'.json'));}
- A.ok(loader.includes('taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1'));A.ok(u.includes("?v=20261225-miaoli-changhua2012-stable69-v1"));
+ A.ok(loader.includes('taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1'));A.ok(u.includes("?v=20261225-miaoli-changhua2012-stable69-v1"));
 });

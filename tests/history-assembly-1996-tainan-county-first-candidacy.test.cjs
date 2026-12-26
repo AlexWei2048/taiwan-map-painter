@@ -1,0 +1,28 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),A=require('../history-assembly-1996.js');
+const read=p=>require('../'+p),load=async()=>{A.clearPending();return A.load(async p=>({ok:true,json:async()=>read(p)}));};
+const id='national-assembly:1996:regional:03|011|01:1';
+test('1996 Tainan County first candidacy changes exactly one unknown incumbent to false; old positive evidence retained',async()=>{
+ const b=await load(),source=JSON.stringify(b.regional),base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,6)}),after=A.workspaceSnapshot(b);
+ assert.equal(A.incumbentAdjudications(b.regional,b.incumbentEvidence).size,42);
+ assert.deepEqual(A.incumbentAdjudications(b.regional,b.incumbentEvidence),A.incumbentAdjudications(b.regional,b.incumbentEvidence.slice(0,6)));
+ assert.equal(A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence).size,2);
+ const be=base.candidacies.find(x=>x.candidacy_id===id),ae=after.candidacies.find(x=>x.candidacy_id===id);
+ assert.deepEqual([ae.candidate_name_official,ae.votes,ae.elected_official,ae.gender,ae.party_name_official],['翁章梁',27747,false,'男','民主進步黨']);
+ assert.equal(be.incumbent_at_election,null);assert.equal(ae.incumbent_at_election,false);assert.equal(ae.incumbent_source_variant,false);
+ assert.ok(after.rows.filter(x=>x.candidacy_id===id).every(x=>x.incumbent===false));
+ const restore=(row,field)=>{if(row.candidacy_id!==id)return row;const o={...row,[field]:null,incumbent_verification:'source-conflict'};for(const k of ['incumbent_source','incumbent_evidence','incumbent_evidence_path','incumbent_additional_source'])delete o[k];return o;};
+ assert.deepEqual(after.candidacies.map(x=>restore(x,'incumbent_at_election')),base.candidacies);assert.deepEqual(after.rows.map(x=>restore(x,'incumbent')),base.rows);
+ for(const k of ['contests','elections','townProfiles','listGroups','regionalNational','geography'])assert.deepEqual(after[k],base[k]);
+ assert.equal(JSON.stringify(b.regional),source);
+});
+test('1996 Tainan County negative evidence rejects altered identity, vote, occupation, official bio, interview or affirmative determination',async()=>{
+ const b=await load();for(const [field,value] of [['votes',27746],['name','翁章良'],['number',2],['originalOccupation','國大代表'],['proposedIncumbent',true]]){const bad=structuredClone(b.incumbentEvidence);bad[6].records[0][field]=value;assert.throws(()=>A.nonIncumbentAdjudications(b.regional,bad),/台南县首次参选逐人裁定不符/);}
+ for(const [obj,field,value] of [['document','sha256','0'.repeat(64)],['nccu','sha256','0'.repeat(64)],['interviewA','observed','再次參選'],['interviewB','observed','再次參選'],['contemporaneous','observed','另屆登記']]){const bad=structuredClone(b.incumbentEvidence);bad[6][obj][field]=value;assert.throws(()=>A.nonIncumbentAdjudications(b.regional,bad),/台南县首次参选逐人裁定不符/);}
+});
+test('1996 Tainan County public coverage reflects one non-incumbent while unresolved aggregate remains unresolved',async()=>{
+ const C=require('../history-coverage.js'),norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
+ const result=await C.loadExpansionCoverage('national-assembly',1996,norm,async p=>({ok:true,json:async()=>read(p)}));
+ const county=result.counties.find(x=>x.county==='原台南县'),m=county.metrics.find(x=>x.key==='incumbent_at_election');
+ assert.deepEqual([m.complete,m.total],[3,18]);assert.equal(county.incumbencyAggregateReview.status,'unresolved');assert.equal(county.incumbencyAggregateReview.afterAdjudication,1);
+});
