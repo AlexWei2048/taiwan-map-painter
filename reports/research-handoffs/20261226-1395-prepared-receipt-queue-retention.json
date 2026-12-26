@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "scope": "Pre-release proof for receipt scope carryforward, not a #1395 deployment",
+  "oldMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+  "candidate1394": "be824a2b411018e63a860c9704094ed8573940f6",
+  "artifactBefore": 17910875544,
+  "artifactAfter": 17912137219,
+  "beforeSHA256": "6e16233e58e4a3c84852f2c8ec7e7439febb01217232c0b0abc821956b5b0764",
+  "afterSHA256": "5a3c32116b595eeb5f68e5180e45251ce2ddb60f95a72ffb8ae5b380cd3e1d31",
+  "newHistorical21KeysExact": 63,
+  "pr153KeysExact": 10,
+  "allComparedTrueRecordsUnchanged": true,
+  "oldCoreQueueBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+  "newCoreQueueBlob": "289c40dc642dd7a44866b6fbccca2a0a946e6b50",
+  "note": "63 unique exact task keys of new 21 historical receipts and 10 #153 task objects reproduced in both fixed generated artifacts, all true remaining preserved; do not count previously used data as new; after next generation independently verify once more."
+}

@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "scope": "1998/2002 Pingtung original town ballots and four-stat profiles, plus exact compatibility extension of prior 90 scope replay; no new data/closure credit",
+  "priorCandidate": "38aeeac5d756cec5eb21b019730eacdc6abf8119",
+  "priorProof": {
+    "path": "reports/research-handoffs/20261226-1395-90-existing-and-new-receipt-scope-compatibility-ba6b3352.json",
+    "blob": "dbc2e9bc6a78eb5ca7f83684a3db27803f1f9b14"
+  },
+  "sourceCandidate": "43933df479dee87ee8e239bee6b60053c97ca5f0",
+  "sourceProof": {
+    "path": "reports/research-handoffs/20261226-pingtung-1998-2002-council-original-town-replay.json",
+    "blob": "826005d17739b22b1aa1db3837efd19f8aef4e43"
+  },
+  "coverage": {
+    "previous": "d9a7a7287f1069a73363b40c65c47c0725e64f26",
+    "new": "cf1c10ac7e8344faef92fe7bcd8a57c6ef1a1530",
+    "changedExports": [
+      "prepareOptions"
+    ],
+    "newExports": [
+      "appendPingtung1998and2002Council"
+    ],
+    "allOtherExportedFunctionsUnchanged": true,
+    "guard": "office==='council' && [1998,2002].includes(Number(snapshot.year)) && options.councilTown && services.fetcher && options.evidence; only after actual archive load"
+  },
+  "actual": {
+    "out": [
+      {
+        "year": 1998,
+        "checks": 30,
+        "ballots": 16,
+        "voteCells": 691,
+        "townProfiles": 61,
+        "hold": [
+          8,
+          9
+        ],
+        "defaultStatus": [
+          "conflict",
+          "conflict"
+        ],
+        "openCCStatus": [
+          "partial",
+          "partial"
+        ],
+        "negative": 6,
+        "idempotent": true,
+        "duplicateRejected": true,
+        "wrongOfficeRejected": true,
+        "missingArchiveRejected": true,
+        "onlyPingtungCountyDiff": true,
+        "archiveExact": true,
+        "rawEntriesExact": true,
+        "oldNewCounts": [
+          691,
+          33,
+          691,
+          33
+        ],
+        "dimensionsExact": true,
+        "allNewChecksPassOpenCC": true,
+        "oldChecksExact": true
+      },
+      {
+        "year": 2002,
+        "checks": 31,
+        "ballots": 16,
+        "voteCells": 614,
+        "townProfiles": 98,
+        "hold": [
+          1
+        ],
+        "defaultStatus": [
+          "partial",
+          "partial"
+        ],
+        "openCCStatus": [
+          "partial",
+          "partial"
+        ],
+        "negative": 6,
+        "idempotent": true,
+        "duplicateRejected": true,
+        "wrongOfficeRejected": true,
+        "missingArchiveRejected": true,
+        "onlyPingtungCountyDiff": true,
+        "archiveExact": true,
+        "rawEntriesExact": true,
+        "oldNewCounts": [
+          614,
+          33,
+          614,
+          33
+        ],
+        "dimensionsExact": true,
+        "allNewChecksPassOpenCC": true,
+        "oldChecksExact": true
+      }
+    ],
+    "pins": {
+      "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+      "assets/history-local-1997.json": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372",
+      "assets/history-local-council-supplement.json": "2439fe951552750a1f8863257eb906e431c8e630",
+      "assets/history-local-1998.json": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json": "3621715ebbed7d4424103799a895dc16310acff4",
+      "assets/history-council-town-1998.json": "a3b21d276e2574204735859073d311f038b341d1",
+      "sources/history-council-town-profiles-1998.json": "55974305b1df7085364e3f521c2147f1f2402f80",
+      "sources/history-council-nccu-town-verification-20261201.json": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba",
+      "sources/history-expansion/research/20261211-1998-chiayi-city-council-source-geography/formal-acceptance.json": "2e70dc9e3da19b7ecd1422dfa8ada30a0a2d81df",
+      "assets/history-local-2002.json": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "assets/history-local-2001.json": "c42ef0f94e72303b3f5e6da4b0017247441ba2e8",
+      "assets/history-council-town-2002.json": "e7df8e6fe9c476e81372873e79c38806c480d8a7",
+      "sources/history-council-town-profiles-2002.json": "39bef3d7b2bef53b09be11fd6b4932b767a02bd1",
+      "sources/history-2002-taipei-nccu-adjudication-20261201.json": "8c110103ee9ff7cad68b2dff014317ebfe1ef828"
+    },
+    "missing": []
+  },
+  "compatibility": {
+    "prior90AllOtherYearOfficeScopesUnaffectedByExactGuard": true,
+    "actual1998And2002OtherCountyScopesDeepEqual": true,
+    "previousMetro1998AndTainan2002Receipts": [
+      352,
+      303,
+      306
+    ],
+    "oldPingtungMayorTownshipReceipts": [
+      274,
+      275,
+      277
+    ],
+    "oldPingtungOtherReceiptScopeNoCredit": true,
+    "modernCoreAndUIUnchanged": true,
+    "pr153": {
+      "receipt": "02bf68b732cae09485223df148fd6bf33449c732",
+      "existing75": "already adopted original archive fields; no new data credit",
+      "retainedRealTasks": 10,
+      "closureApproved": false
+    }
+  },
+  "keelungIndependentRawReplay": {
+    "rawSHA": "1851e506156246e3378605ea2524cb2736165f3e",
+    "exactAfterRemovingTwoNewKeys": true,
+    "negativeRejected": 3,
+    "decisions": [
+      {
+        "number": 12,
+        "name": "詹春陽",
+        "votes": 3126,
+        "terms": [
+          13,
+          15,
+          16
+        ]
+      },
+      {
+        "number": 7,
+        "name": "謝守男",
+        "votes": 3544,
+        "terms": [
+          8,
+          13,
+          14
+        ]
+      }
+    ],
+    "attendanceRoster": 27,
+    "unknown": 41
+  },
+  "limitations": [
+    "1998 default normalization conflict→conflict; OpenCC partial→partial. All 30 new checks pass under both normalization modes; not conflated. 2002 partial→partial, all 31 pass.",
+    "Do not close or credit original disputed Pingtung source research PRs until actual formal protected release and generated task retention checks; no raw data or geometry certification added.",
+    "Do not blindly restore stale old pins; prior 90 proof exact scope only after actual release/queue retention."
+  ]
+}

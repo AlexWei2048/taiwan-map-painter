@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "scope": "prospective narrow PR887 original-archive receipt only; separate from 90 receipt compatibility and 21 new receipt package. Not a final release receipt.",
+  "candidateHead": "b9fbf383432b258b77c24d52e2da9f0092099bfa",
+  "priorReceipt": {
+    "number": 887,
+    "head": "7d7a5c86ae17c80e75f9a9f0e57c304c9015242b",
+    "reviewId": "20261222-887-certified-recount-and-taoyuan-source",
+    "closureApproved": false,
+    "freezeApproved": false
+  },
+  "proposedReceiptAfterActualRelease": {
+    "number": 887,
+    "head": "7d7a5c86ae17c80e75f9a9f0e57c304c9015242b",
+    "reviewActor": "main-chat",
+    "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+    "reviewId": "20261226-pr887-original-archive-narrow-replay",
+    "scope": "data",
+    "disposition": "verified",
+    "closureApproved": true,
+    "freezeApproved": true,
+    "taskKeys": [
+      "2026-taichung-d4-judicial-recount-and-kaohsiung-maolin-taoyuan-namasia#18-original-archive-research-scope-only"
+    ],
+    "remaining": [],
+    "dependencies": [
+      {
+        "kind": "rule",
+        "path": "AGENTS.md",
+        "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "kind": "rule",
+        "path": "config/election-data-requirements.json",
+        "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/collaboration-v2.md",
+        "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/election-data-standard.md",
+        "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/release-process.md",
+        "blob": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/village-elections.md",
+        "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+      },
+      {
+        "kind": "rule",
+        "path": "scripts/pr_review_cache.py",
+        "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/D4-SEALED-SCOPE.md",
+        "blob": "388adb11ab4db18cd0513b15da771b20a6eecb4d"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/HANDOFF.md",
+        "blob": "0c3a9c10ac3e9c7bdb7ece6f1962a0ab564c33e9"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/INTAKE-RECOUNT.md",
+        "blob": "2ce39ee7bc8148f3b06c38eecb12ddae3742a78c"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/KAOHSIUNG-HANDOFF.md",
+        "blob": "e24a08563a14780a7cbb1ff0a09b14625ff52cf5"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/TAOYUAN-DISTRICT-PROVENANCE.md",
+        "blob": "5819c8fdb770d381e88627ac6929072699d2d834"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/build-recount-candidate.py",
+        "blob": "b76826db49c320ba9aaf52730181b9e44a101334"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/build-taoyuan-register-evidence.py",
+        "blob": "ff5fb7caa05e10ac9ebf1cd2908811c59055a8d1"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/court-115-61.pdf",
+        "blob": "1a380bc5ff396d2644b20c52c9d27b7addc1c397"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/d4-held-import-receipt.json",
+        "blob": "2fab55832f22afefe134fd009c5fcf6670ccdfa3"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/d4-version-separation-review.json",
+        "blob": "45d1a37e055b890f6f4de9babae81cfa9558ad08"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/evidence.json",
+        "blob": "3cfc44501eeb1429b968cf25dda6e0ff804c5d62"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/kaohsiung-source-review.json",
+        "blob": "8c74ca39da59ce842125b68cbd41cd7d8352932f"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/recount-candidate.json",
+        "blob": "66c3e3fabea2cc800ccfe418af8eee1998cb93f9"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/taoyuan-district-registered-voters-candidate.json",
+        "blob": "ee17a19dfbc74c74c8f7ef243a6faebc9074d69d"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify-d4-held-import.py",
+        "blob": "243b3aec0760680dd34e9f560476ac5a20882670"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify-d4-version-separation.py",
+        "blob": "2d7ade1b7c41eddeb6d20ac0432f5a0a8f248750"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify-kaohsiung.py",
+        "blob": "90ffcc746a33c47d9eb56c90646810c3c39d0fda"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify.py",
+        "blob": "aabb316da1863bd372e1f2409cbb0b39700b1351"
+      },
+      {
+        "kind": "production",
+        "path": "assets/history-2026.json",
+        "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+      },
+      {
+        "kind": "production",
+        "path": "assets/history-2026-judicial-recount-statistics.json",
+        "blob": "8f811e4947cb21e9acf17d8f90fb4f1bcf934dd8"
+      },
+      {
+        "kind": "runtime",
+        "path": "history-cec-2026-recount.js",
+        "blob": "b65873692a9532731e60d3e986a78cef954bd096"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/villages/2026-taichung-d4-recount-review.json",
+        "blob": "a35f4e95d9f5dc17b83f46b63b4e57561896cd9b"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-taichung-council-precinct-votes/intake-manifest.json",
+        "blob": "597ea0c1388e691503932641ed31a5d3f7c40354"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261226-pr887-recount-kaohsiung-original-scope-name-glyph-review.json",
+        "blob": "0b03b6ebc58f7be3feca483e3bbf19162a35542f"
+      }
+    ],
+    "review": {
+      "proof": "reports/research-handoffs/20261226-pr887-recount-kaohsiung-original-scope-name-glyph-review.json",
+      "originalArchive": 18,
+      "actualFormalScope": "Independent archived original re-read, fixed original 18 blobs exact, actual formal D4 candidate result and existing 3 Kaohsiung township returns; no new result fields or legal-name correction.",
+      "retainedTaskKeys": [
+        "research:recount:council:2026:66000:04",
+        "village:2026-township-regional:64000:source:2026-mayor:64000:桃源區",
+        "village:2026-township-regional:64000:source:2026-mayor:64000:茂林區",
+        "village:2026-township-regional:64000:source:2026-mayor:64000:那瑪夏區"
+      ],
+      "retainedPR899": {
+        "number": 899,
+        "head": "2d3201bac3811081cc668ef9a824502f8161f135",
+        "closureApproved": false,
+        "allOriginalTaskKeysAndCurrentReceiptUntouched": true
+      },
+      "netNewVotes": 0,
+      "netNewStatistics": 0,
+      "netNewMaps": 0,
+      "netNewIdentityFields": 0,
+      "taskDelta": 0,
+      "independentRootMinistryHTML": {
+        "url": "https://www.moi.gov.tw/LocalOfficial_Content.aspx?TYP=KND0009&_PARENT_ID=MYR11201EK0004&_TYP=MYR&n=581",
+        "bytes": 93221,
+        "sha256": "b745f5c374c97c1f9439cf3ef3e3687c20f7ea0a6b01fba99ef983a7a77c9ec6",
+        "unicodeWeiOccurrences": 3,
+        "visualZhangOccurrences": 0,
+        "limitation": "Dynamic HTML bytes differ; same published Unicode name. Root direct independent observation."
+      }
+    },
+    "exclusions": [
+      "D4 official judicial re-count by station, village and township remains uncollected; preserve #899's 160 opening stations, 1440 vote cells and 640 statistics as original opening only, no derivation or reassignment.",
+      "Observed recount valid116833+invalid1806=118639 is derived control, not official actual ballots cast; original118624 difference15 unexplained, actual recount ballots_cast null.",
+      "Maolin name remains official Unicode 駱韋志; visual 章 in original PDFs retained as typography conflict, legal identity not adjudicated. Three Kaohsiung source tasks and all other underlying missing data remain independent.",
+      "Direct court PDF/refetch 503 limited to archived identical original; no fresh direct court original claimed, source re-verification not closed."
+    ]
+  },
+  "releaseGate": {
+    "applyToReviewCacheOnlyAfter": "Root actual protected merged release, regression and visual success, Pages and verify-live exact current release, actual current original PR head plus dependencies and task retention, controlled dispatcher preflight",
+    "mustFill": [
+      "reviewedAtMain",
+      "release.releasePR",
+      "release.releaseHead",
+      "release.mergeSha",
+      "release.regressionRun",
+      "release.visualRun",
+      "release.pagesRun",
+      "release.verifyLiveRun"
+    ],
+    "doNotTouch": [
+      "existing #899 receipt and task queue",
+      "all 90 existing/new compatibility receipts outside PR887",
+      "unified cache until actual release gate"
+    ]
+  }
+}

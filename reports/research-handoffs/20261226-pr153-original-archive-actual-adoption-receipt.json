@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "reviewPR": 153,
+  "fixedHead": "25e6dde6494195642583d67293cb6000a7562a4e",
+  "checkedCandidateBase": "c1568e5b1cf520aa78a7a082b9a6307018e81650",
+  "disposition": "partial_actual_adoption_original_archive_restored",
+  "closureApproved": false,
+  "originalPaths": [
+    {
+      "path": "reports/research-handoffs/1989-mayor-nccu-candidate-table.md",
+      "sha": "f90bef8613392db5f473db955869ab24970919b7"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-mayor-nccu-candidate-table/reconcile.py",
+      "sha": "8dc8f7a19eff07c2ea95386733d11bc3848a4771"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-mayor-nccu-candidate-table/reconciliation.json",
+      "sha": "08112a9e10087184f054ab1c8f93cf51bc6c7835"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-mayor-nccu-candidate-table/table-1.tsv",
+      "sha": "fadcb36cce19fe6e29a70305000da6693634dcc5"
+    }
+  ],
+  "source": {
+    "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/1994%20%E4%BD%95%E9%87%91%E9%8A%98%E3%80%88%E5%80%99%E9%81%B8%E4%BA%BA%E5%8B%9D%E9%81%B8%E5%9B%A0%E7%B4%A0%E5%88%86%E6%9E%90%E6%A8%A1%E5%9E%8B%E5%88%9D%E6%8E%A2%EF%BC%9A%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%B8%A3%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E7%9A%84%E5%80%8B%E6%A1%88%E7%A0%94%E7%A9%B6%E3%80%89.pdf",
+    "sha256": "26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f",
+    "bytes": 1715324,
+    "httpStatus": 200,
+    "verification": "fresh HTTP binary SHA256 matches historical original; 36-page original indexed, prior transcription PDF p8–12 and methodology p13; not signed election original, no new visual read asserted"
+  },
+  "actualAdoption": {
+    "sourceReport": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json",
+    "sha": "24d1808e5fe7d49544393012441ed3f023a14be1",
+    "runtime": "history-coverage.js::appendMayor1989StudyFields, loadExpansionCoverage",
+    "exactAdoptionRows": 75,
+    "gender": 37,
+    "electedFalse": 31,
+    "ballotNumber": 7,
+    "proof": "all 75 loader-pinned expected rows match original TSV by county, original name, votes, printed number, field value and PDF page; existing runtime provenance retained, no data fields modified in this receipt"
+  },
+  "archiveReconciliation": {
+    "regularCount": 68,
+    "regularCounties": 20,
+    "byElectionCount": 2,
+    "distinctOccasions": [
+      "1989-12-02 regular",
+      "1993-02-27 by-election"
+    ],
+    "allVotesMatchExistingSource": true,
+    "byElectionExistingCandidates": [
+      {
+        "number": 1,
+        "name": "鄭永發",
+        "votes": 16954,
+        "elected": false
+      },
+      {
+        "number": 2,
+        "name": "高植澎",
+        "votes": 23430,
+        "elected": true
+      }
+    ],
+    "penghuElectorateConflict": {
+      "countyAsPrinted": 63902,
+      "townSum": 64172
+    },
+    "byElectionFormalElectorate": null
+  },
+  "laterAdoptedEvidence": [
+    {
+      "path": "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json",
+      "sha": "5705ffb6750169eac0f4fa831b6a920dc116c77d",
+      "scope": "南投陳啟吉、台南李宗藩；独立身份与实际任期，非重计75"
+    },
+    {
+      "path": "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json",
+      "sha": "a64e7fa7e6750745dd2e2effad72f26dd780ce2d",
+      "scope": "桃园全部4男性候选官方全集残差；未解决曾榮振／曾宗振姓名"
+    }
+  ],
+  "retainedNomination": [
+    {
+      "county": "苗栗縣",
+      "name": "張秋華",
+      "votes": 147760,
+      "asPrintedBallotNumber": 2,
+      "field": "party",
+      "value": "中國國民黨",
+      "pdfPage": 9,
+      "printedPage": 119,
+      "sourceStatus": "published-study exact table transcription, not official original"
+    },
+    {
+      "county": "臺南縣",
+      "name": "蔡四結",
+      "votes": 16954,
+      "asPrintedBallotNumber": 1,
+      "field": "party",
+      "value": "中國自強黨",
+      "pdfPage": 10,
+      "printedPage": 120,
+      "sourceStatus": "published-study exact table transcription, not official original"
+    },
+    {
+      "county": "臺南縣",
+      "name": "李雅樵",
+      "votes": 243766,
+      "asPrintedBallotNumber": 3,
+      "field": "party",
+      "value": "中國國民黨",
+      "pdfPage": 10,
+      "printedPage": 120,
+      "sourceStatus": "published-study exact table transcription, not official original"
+    }
+  ],
+  "retainedIssues": [
+    "嘉义市张荣藏研究民提 versus formal registration unknown, no inferred party",
+    "桃园曾榮振／曾宗振、云林呂耀毓／呂耀旒及另列原异文不得借此裁定",
+    "1993澎湖63902 vs 64172 county versus town electorate conflict, 270 difference; no denominator adoption",
+    "original signed registration/results and independent source verification remain"
+  ],
+  "retainedTaskKeys": [
+    {
+      "taskId": "4d1aee7a06c8a75f8c26a350",
+      "county": "原台南县",
+      "field": "independent_roster",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "5c727c573651868674741b50",
+      "county": "桃园市／桃园县",
+      "field": "source_verification",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "6df5317702ff40c61dc5495c",
+      "county": "苗栗县",
+      "field": "source_verification",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "8ee915a7bea3f195ead5ce3e",
+      "county": "嘉义市",
+      "field": "source_verification",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "95d2bd087e52a646deb5623e",
+      "county": "云林县",
+      "field": "source_verification",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "a4fd529c815399596b057d87",
+      "county": "嘉义市",
+      "field": "independent_roster",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "a8a0e15a7fb86b320620058d",
+      "county": "云林县",
+      "field": "independent_roster",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "bf3500f8e59021d8a2561d1a",
+      "county": "桃园市／桃园县",
+      "field": "independent_roster",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "c9ba504fdc80c45847a9bc08",
+      "county": "苗栗县",
+      "field": "independent_roster",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "d446d2b80d4684df8684341a",
+      "county": "原台南县",
+      "field": "source_verification",
+      "auditStatus": "unverified"
+    }
+  ],
+  "netNewFormalFields": 0,
+  "netNewMaps": 0,
+  "archiveOriginalFiles": 4,
+  "releaseVerification": "candidate only; root to run standard protection and online checks; not claimed live"
+}

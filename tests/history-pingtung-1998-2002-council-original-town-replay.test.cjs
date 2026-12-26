@@ -1,0 +1,34 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const L=require('../history-local.js'),C=require('../history-coverage.js');
+const root=path.resolve(__dirname,'..'),proofPath='reports/research-handoffs/20261226-pingtung-1998-2002-council-original-town-replay.json';
+const read=p=>JSON.parse(fs.readFileSync(path.join(root,String(p).split('?')[0]),'utf8'));
+const fetcher=async p=>{try{const content=read(p);return {ok:true,json:async()=>content}}catch{return {ok:false,status:404}}};
+const packet=read(proofPath),evidence=read('reports/coverage-evidence-v2.json');
+const specs={1998:{checks:30,votes:691,profiles:61,hold:[8,9],status:'conflict'},2002:{checks:31,votes:614,profiles:98,hold:[1],status:'partial'}};
+for(const year of [1998,2002])test(year+' Pingtung official council town ballot and four-stat checks preserve original holds',async()=>{
+ const spec=specs[year],snapshot=await L.loadCycle(year,'council',fetcher);
+ const opts=await C.prepareOptions(snapshot,'council',{evidence,fetcher,local:L});
+ const found=opts.evidence.verifiedChecks.filter(c=>c.report===proofPath&&c.year===year);
+ assert.equal(found.length,spec.checks);
+ const ballots=found.filter(c=>c.kind==='council_town_ballot_votes'),profiles=found.filter(c=>c.kind==='council_town_profiles');
+ assert.equal(ballots.length,16);assert.equal(ballots.reduce((n,c)=>n+c.expected.length,0),spec.votes);
+ assert.equal(profiles.reduce((n,c)=>n+c.expected.length,0),spec.profiles);
+ assert.deepEqual(profiles.map(c=>Number(c.contest_id.match(/第(\d+)选举区$/)[1])).sort((a,b)=>a-b),Array.from({length:16},(_,i)=>i+1).filter(i=>!spec.hold.includes(i)));
+ const county=C.analyze(snapshot,'council',undefined,opts).counties.find(c=>c.county==='屏东县'),checked=county.verificationChecks.filter(c=>c.report===proofPath);
+ assert.equal(checked.length,spec.checks);assert.ok(checked.every(c=>c.passed===true));assert.deepEqual(county.evidenceDimensions,{roster:true,source:false,geography:false,boundary:false});
+ assert.equal(county.verificationStatus,spec.status);
+ const prior=evidence.entries.filter(e=>Number(e.year)===year&&e.office==='council'&&e.county==='屏东县');
+ assert.deepEqual(opts.evidence.entries.filter(e=>Number(e.year)===year&&e.office==='council'&&e.county==='屏东县'),prior);
+ const base={entries:prior,verifiedChecks:evidence.verifiedChecks},archive=opts.councilTown;
+ const good=C.appendPingtung1998and2002Council(snapshot,'council',base,archive,packet);
+ assert.equal(good.verifiedChecks.length-base.verifiedChecks.length,spec.checks);assert.equal(good.entries,base.entries);
+ const clone=()=>structuredClone(packet);
+ const negatives=[p=>p.years[year].districts[0].votes[0][3]++,p=>p.years[year].districts[0].profiles[0][3]++,p=>p.years[year].districts[0].votes[0][0]='台北市',p=>p.years[year].districts[0].votes[0]=p.years[year].districts[0].votes[1],p=>p.sources[year].sha256='0'.repeat(64),p=>p.years[year].districts.find(d=>d.district===spec.hold[0]).printedDistrict[0]++];
+ for(const mutate of negatives){const p=clone();mutate(p);assert.equal(C.appendPingtung1998and2002Council(snapshot,'council',base,archive,p),base)}
+ assert.equal(C.appendPingtung1998and2002Council(snapshot,'council',good,archive,packet),good);
+ const duplicate={...good,verifiedChecks:[...good.verifiedChecks,good.verifiedChecks.find(c=>c.report===proofPath&&c.year===year)]};
+ assert.equal(C.appendPingtung1998and2002Council(snapshot,'council',duplicate,archive,packet),duplicate);
+ assert.equal(C.appendPingtung1998and2002Council(snapshot,'mayor',base,archive,packet),base);
+ assert.equal(C.appendPingtung1998and2002Council(snapshot,'council',base,null,packet),base);
+});

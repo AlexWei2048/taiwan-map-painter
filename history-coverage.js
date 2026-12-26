@@ -2941,6 +2941,20 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
  }
  return {office:'national-assembly',year:2005,all:entry('全部地区',snapshot.counties,true),counties:snapshot.counties.map(p=>entry(countyKey(normalize(p.county),2005),[p]))};
 }
+ // Council township records may be stored outside snapshot.rows. Count the
+ // exact candidate-town cells of a reconciled archive, not its number of
+ // contests, statistics or verification checks. Snapshot rows take precedence
+ // for a matching cell (notably 2022 and 2026), including recorded zero votes.
+ function addCouncilArchiveTownCounts(snapshot,norm,year,archive,contestById,members,get,all,townSets){
+  const alias=e=>({plainsIndigenous:'plains',mountainIndigenous:'mountain'}[e]||e||'regional'),text=v=>norm(v),key=(...v)=>JSON.stringify(v),rawIds=new Set(),rawNames=new Set();
+  const scope=(county,el,town)=>[countyKey(norm(county),year),alias(el),canonicalTown(norm(town))];
+  for(const r of snapshot.rows||[]){if(r.type!=='council'||r.level!=='town'||!r.county||!r.town)continue;const k=scope(r.county,r.electorate,r.town);for(const id of [r.candidateId,r.candidacy_id].filter(Boolean))rawIds.add(key(...k,id));const name=r.name||r.candidate,number=r.number??r.ballot_number;if(r.district&&name&&number!=null)rawNames.add(key(...k,text(r.district),String(number).trim(),text(name)));}
+  for(const [id,d] of contestById){const a=archive?.[id],cs=members.get(id)||[];if(!Array.isArray(a?.rows)||!a.rows.length||!cs.length||a.contest_id!=null&&a.contest_id!==id||a.county!=null&&countyKey(norm(a.county),year)!==countyKey(norm(d.county_name),year)||a.electorate!=null&&alias(a.electorate)!==alias(d.electorate))continue;const byId=new Map(cs.map(c=>[c.candidacy_id,c])),cells=new Map(),sums=new Map(),townsById=new Map();let ok=byId.size===cs.length;
+   for(const r of a.rows){const c=byId.get(r.candidacy_id),town=canonicalTown(norm(r.town));if(!c||!town||String(c.ballot_number)!==String(r.ballot_number)||!valid(r.votes)){ok=false;break}const k=key(c.candidacy_id,town);if(cells.has(k)){ok=false;break}cells.set(k,{c,town});sums.set(c.candidacy_id,(sums.get(c.candidacy_id)||0)+r.votes);const ts=townsById.get(c.candidacy_id)||new Set();ts.add(town);townsById.set(c.candidacy_id,ts);}
+   if(!ok||new Set([...townsById.values()].map(ts=>key(...[...ts].sort()))).size!==1||cs.some(c=>!sums.has(c.candidacy_id)||sums.get(c.candidacy_id)!==c.votes)||!valid(d.valid_votes)||[...sums.values()].reduce((n,v)=>n+v,0)!==d.valid_votes)continue;
+   const b=get(d.county_name);if(!b)continue;for(const {c,town} of cells.values()){const k=scope(d.county_name,d.electorate,town),existing=rawIds.has(key(...k,c.candidacy_id))||[d.district_name,d.district_name_official].filter(Boolean).some(dn=>[c.candidate_name,c.candidate_name_official].filter(Boolean).some(name=>rawNames.has(key(...k,text(dn),String(c.ballot_number).trim(),text(name)))));for(const x of [all,b]){if(!existing)x.townRows++;if(!townSets.has(x))townSets.set(x,new Set());townSets.get(x).add(b.county+'|'+town);}}
+  }
+ }
  function analyze(snapshot,office,normalize=defaultNorm,options={}){
   if(office==='township'&&snapshot?.judicialJianshi?.proofPath==='sources/history-1998-jianshi-township-final-partial-20261226.json'&&Array.isArray(options.evidence?.entries)){
    const note='1998年新竹县尖石乡：主表采用司法终审确定的1号曾效忠1422票、3号江瑞乾1423票，曾原当选无效。2号谢应隆931属旧一审及推导版本，终审未独立取得，不混计；新当选公告、完整终审第三人票与全乡有效／无效票待核。初次开票与选举人、实投、投票率另保留。';
@@ -3016,8 +3030,9 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    }
   }
   for(const r of snapshot.rows||[]){if((r.type!==office&&!(legislative&&r.electorate))||!['county','town'].includes(r.level))continue;const b=get(r.county);if(!b)continue;
-   for(const x of [all,b]){if(r.level==='county')x.countyRows++;else{x.townRows++;if(r.town){if(!townSets.has(x))townSets.set(x,new Set());townSets.get(x).add(norm(r.county)+'|'+norm(r.town))}}}
+   for(const x of [all,b]){if(r.level==='county')x.countyRows++;else{x.townRows++;if(r.town){if(!townSets.has(x))townSets.set(x,new Set());townSets.get(x).add(office==='council'?b.county+'|'+canonicalTown(norm(r.town)):norm(r.county)+'|'+norm(r.town))}}}
   }
+  if(office==='council'&&options.councilTown)addCouncilArchiveTownCounts(snapshot,norm,Number(snapshot.year),options.councilTown,contestById,members,get,all,townSets);
   const fragments=office==='township'?snapshot.partialTownshipReturns:office==='council'?snapshot.partialCouncilReturns:[];
   for(const p of Array.isArray(fragments)?fragments:[]){const b=get(p.county||p.county_name);if(!b)continue;b.partialArchives++;all.partialArchives++}
   if(office==='township'&&Number(snapshot.year)===1994)for(const f of fragments||[]){const p=f.reported_partial_profile;if(!p)continue;const b=get(f.county);if(!b||p.town!=='達仁鄉'||p.status!=='yearbook-row-conflict-registered-voters-provisional'||p.registered_voters_as_printed!==2937||p.candidate_count!==5||p.male_candidates!==5||p.female_candidates!==0||p.ballots_cast!==null||p.valid_votes!==null||p.invalid_votes!==null||p.source_report!==eastDaren1990Path||!f.winners?.some(w=>w.town===p.town&&w.name===p.winner_name))throw Error('1994达仁乡部分年报证据不符');const note='达仁乡年报原印选举人数2,937（待核）、5名男性候选人；票数及投票率疑似串用1998年，未采纳。完整逐人票表仍缺。';b.coverageNotes.push(note);all.coverageNotes.push('台东县：'+note);}
@@ -3946,6 +3961,34 @@ function verifyPenghu2020(snapshot,office,turnout,p){
  const yunlin2022CandidatePath='sources/history-expansion/research/2022-yunlin-council-candidate-source-replay/evidence.json';
  const yunlin2022DirectReplayPath='sources/history-expansion/research/2022-yunlin-council-candidate-source-replay/root-direct-crosscheck.json';
  const lienchiang2022CouncilTownPath='reports/research-handoffs/20261226-lienchiang-2022-council-town-source-replay.json';
+ const penghu2022CouncilTownPath='reports/research-handoffs/20261226-penghu-2022-council-town-source-replay.json';
+ function appendPenghu2022CouncilTown(snapshot,office,evidence,archive,p){
+  const base=evidence||{},same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sum=a=>a.reduce((x,y)=>x+y,0),src=p?.sources,rows=p?.taiwanVotesRows,original=p?.officialRows,stats=p?.officialStats;
+  if(Number(snapshot.year)!==2022||office!=='council'||p?.schemaVersion!==1||p.year!==2022||p.office!==office||p.county!=='澎湖县'||p.electionDate!=='2022-11-26'||!same(p.extent,{districts:6,towns:6,candidates:29,winners:19,rawVillageCells:755,validVotes:50762,statFields:24})||rows?.length!==29||original?.length!==29||stats?.length!==6)return base;
+  const pin=(x,url,bytes,sha256)=>x?.url===url&&x.bytes===bytes&&x.sha256===sha256;
+  if(!pin(src?.cec,"https://web.cec.gov.tw/api/file/5c3f6506-0712-4562-9edc-b25d97a615b9.pdf",458586,"99e3a01b3d414e926efe3bf1fb3bcca023fd4e1b78f10528205232f4ed0a1e19")||!pin(src?.taiwanVotes,"https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2022_%E6%BE%8E%E6%B9%96%E7%B8%A3.csv?v=20261222132123",96137,"3e82b8c2f636c66465b2cbba83d30fdf10aa2052ac31238c79993075f0362e1a")||src?.nccu?.url!=="https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O:8::8>:9>888888iii(("||src.nccu.sha256!=="35cff497a18df64f76345e3d65bf542aa8c137a0b1a8517a811932fe3689bc41"||src.nccu.archivedReport!=='reports/nccu-candidate-roster-verification-20261201.json')return base;
+  const towns={'馬公市':'马公市','湖西鄉':'湖西乡','白沙鄉':'白沙乡','西嶼鄉':'西屿乡','望安鄉':'望安乡','七美鄉':'七美乡'},districts=Object.keys(towns),counts=[18,4,2,2,1,2],districtValid=[29936,7604,4735,3784,2697,2006],districtCells=[33,22,15,11,9,6],fs=['registered_voters','ballots_cast','valid_votes','invalid_votes'],num=d=>Number(String(d).match(/第0*([1-6])選舉區$/)?.[1]||0),key=(d,n)=>d+'|'+Number(n);
+  const ds=(snapshot.contests||[]).filter(d=>d.election_id==='2022-council'&&d.county_name==='澎湖县'&&d.electorate==='regional'),di=new Map(ds.map(d=>[d.contest_id,num(d.district_name_official)])),cs=(snapshot.candidacies||[]).filter(c=>di.has(c.contest_id)),ci=new Map(cs.map(c=>[key(di.get(c.contest_id),c.ballot_number),c])),actual=(snapshot.rows||[]).filter(x=>x.type==='council'&&x.electorate==='regional'&&x.level==='town'&&x.county==='澎湖縣'),ai=new Map(actual.map(r=>[key(num(r.district),r.number),r])),roster=(base.entries||[]).filter(x=>x.year===2022&&x.office==='council'&&x.county==='澎湖县');
+  if(ds.length!==6||new Set(di.values()).size!==6||cs.length!==29||ci.size!==29||actual.length!==29||ai.size!==29||roster.length!==1||roster[0].rosterVerified!==true||roster[0].sourceConflict||!exactIds(roster[0].contestIds,new Set(di.keys()))||!exactIds(roster[0].candidateIds,new Set(cs.map(c=>c.candidacy_id))))return base;
+  const seen=new Set(),checks=[],dc=Array(6).fill(0),dv=Array(6).fill(0),om=new Map(original.map(x=>[key(x.district,x.number),x])),sm=new Map(stats.map(x=>[x.district,x]));let winners=0,cells=0;
+  for(const row of rows){
+   if(!Array.isArray(row)||row.length!==8)return base;
+   const [district,town,n,name,party,mark,votes,count]=row,d=num(district),k=key(d,n),c=ci.get(k),a=ai.get(k),o=om.get(k),ar=archive?.[c?.contest_id],rr=ar?.rows?.filter(x=>Number(x.ballot_number)===Number(n));
+   if(seen.has(k)||!d||!c||!a||!o||town!==districts[d-1]||o.town!==town||a.town!==town||a.name!==name||c.candidate_name_official!==name||o.name.normalize('NFKC')!==name||party!==a.party||party!==c.party_name_official||mark!==a.electedMark||['*','!'].includes(mark)!==c.elected_official||votes!==c.votes||votes!==a.votes||o.votes!==votes||o.page!==(d===1?(Number(n)<=13?2:3):d+2)||count!==districtCells[d-1]||rr?.length!==1||rr[0].town!==towns[town]||rr[0].votes!==votes||rr[0].candidacy_id!==c.candidacy_id)return base;
+   seen.add(k);dc[d-1]++;dv[d-1]+=votes;cells+=count;if(c.elected_official)winners++;checks.push([towns[town],Number(n),c.candidate_name,votes]);
+  }
+  checks.sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]);
+  if(om.size!==29||seen.size!==29||!same(dc,counts)||!same(dv,districtValid)||ds.some(x=>x.valid_votes!==districtValid[di.get(x.contest_id)-1])||winners!==19||cells!==755||!same(checks,p.townExpected)||sm.size!==6)return base;
+  const meta={year:2022,office:'council',county:'澎湖县',electorate:'regional',report:penghu2022CouncilTownPath};
+  const add=[{...meta,kind:'town_candidate_votes',label:'29项六乡镇候选人得票与县表2-2逐键核对',source:[src.cec.url,src.taiwanVotes.url,src.nccu.url].join('；'),expected:checks,note:'县选委会原表p2–8；755村票格聚合29乡票与实际乡票、6区总票闭合。台湾Votes同CEC来源家族复算，既有政大29人不重复计。'}];
+  for(const d of ds){
+   const i=di.get(d.contest_id),st=sm.get(i),ar=archive?.[d.contest_id],t=ar?.town_profiles?.[0],v=st?.values,r=st?.printed;
+   if(!st||st.town!==districts[i-1]||st.page!==i+2||!Array.isArray(v)||v.length!==4||!Array.isArray(r)||r.length!==8||!same(v,[r[6],r[2],r[0],r[1]])||r[3]!==0||r[4]!==r[2]||r[5]+r[4]!==r[6]||v[1]>v[0]||v[1]!==v[2]+v[3]||v[2]!==districtValid[i-1]||!t||ar.town_profiles.length!==1||t.town!==towns[st.town]||fs.some((f,j)=>!Number.isSafeInteger(v[j])||v[j]<0||d[f]!==v[j]||t[f]!==v[j]))return base;
+   add.push({...meta,contest_id:d.contest_id,kind:'council_town_profiles',label:towns[st.town]+'县表2-2原表四项投票统计',source:src.cec.url+'#page='+st.page,expected:[[towns[st.town],...v]],note:'原表实投、有效、无效及选举人数与现存乡镇统计和选区总数逐值核对；无新增原值、无边界或整县来源认证。'});
+  }
+  const previous=base.verifiedChecks||[],seenKeys=new Set(previous.map(x=>JSON.stringify([x.year,x.office,x.county,x.kind,x.contest_id||null])));
+  return {...base,verifiedChecks:[...previous,...add.filter(x=>!seenKeys.has(JSON.stringify([x.year,x.office,x.county,x.kind,x.contest_id||null])))]};
+ }
  function appendLienchiang2022CouncilTown(snapshot,office,evidence,p){
   const base=evidence||{},same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sum=a=>a.reduce((x,y)=>x+y,0),src=p?.sources,rows=p?.taiwanVotesRows,original=p?.officialRows;
   if(Number(snapshot.year)!==2022||office!=='council'||p?.schemaVersion!==1||p.year!==2022||p.office!==office||p.county!=='连江县'||p.electionDate!=='2022-11-26'||p.extent?.towns!==4||p.extent.districts!==4||p.extent.candidates!==15||p.extent.winners!==9||p.extent.rawVillageCells!==44||p.extent.validVotes!==8459||rows?.length!==15||original?.length!==15||p.rootIndependentReplay?.sameFourSourceHashes!==true||p.rootIndependentReplay.exactTownCandidateRows!==15||p.rootIndependentReplay.total!==8459||p.rootIndependentReplay.exactWinners!==9)return base;
@@ -4005,6 +4048,49 @@ function verifyPenghu2020(snapshot,office,turnout,p){
   return {...base,verifiedChecks:[...previous,...add.filter(x=>!keys.has(JSON.stringify([x.year,x.office,x.county,x.kind])))]};
  }
 
+ const pingtung1998and2002CouncilProofPath='reports/research-handoffs/20261226-pingtung-1998-2002-council-original-town-replay.json';
+ function appendPingtung1998and2002Council(snapshot,office,evidence,archive,packet){
+  const year=Number(snapshot?.year),county='屏东县',eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),keys=['registered_voters','ballots_cast','valid_votes','invalid_votes'],values=p=>keys.map(k=>p?.[k]),safe=x=>Number.isSafeInteger(x)&&x>=0,sort=(a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:(a[1]||0)-(b[1]||0);
+  const specs={1998:{date:'1998-01-24',url:'https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf',sha:'b30d31febd12476cf290c9aaa6bb2d691f386073d7b5f61765a8d20d1382fdab',bytes:3136800,heads:['6de26acdad78afeb8ad4b289e73ac39dccf2035a','da849fbe0bbcd011375f0187bd5e920b22795b88'],candidates:133,rows:691,conflicts:[[8,'万丹乡',9,10,1636,1637],[9,'高树乡',33,27,4643,4637]]},2002:{date:'2002-01-26',url:'https://web.cec.gov.tw/api/file/944f16bf-e1ba-46ee-9f99-46b21540a5a5.pdf',sha:'97e50e866f22d9f1466ad94c54fd21a3802cf34b8edd74becb01248eae0631a3',bytes:3114934,heads:['9adbfd57e90bd86de353d7481acd101cd88824a2'],candidates:119,rows:614,conflicts:[[1,'屏东市',151254,151532,151254,151532]]}};
+  const spec=specs[year],p=packet?.years?.[year],src=packet?.sources?.[year],old=evidence?.entries?.filter(e=>Number(e.year)===year&&e.office==='council'&&e.county===county);
+  if(!spec||office!=='council'||!archive||packet?.schemaVersion!==1||packet.county!==county||packet.office!==office||!eq([src?.date,src?.url,src?.sha256,src?.bytes,src?.heads],[spec.date,spec.url,spec.sha,spec.bytes,spec.heads])||p?.districts?.length!==16||new Set(p.districts.map(x=>x.district)).size!==16||
+   p.districts.reduce((n,x)=>n+(x.votes?.length||0),0)!==spec.rows||p.districts.reduce((n,x)=>n+(x.profiles?.length||0),0)!==99||old?.length!==1||old[0].rosterVerified!==true||old[0].referenceOnly||old[0].sourceConflict)return evidence;
+  const ds=(snapshot.contests||[]).filter(d=>d.election_id===year+'-council'&&d.county_name===county),ids=new Set(ds.map(d=>d.contest_id)),cs=(snapshot.candidacies||[]).filter(c=>ids.has(c.contest_id));
+  if(ds.length!==16||cs.length!==spec.candidates||!exactIds(old[0].contestIds,ids)||!exactIds(old[0].candidateIds,new Set(cs.map(c=>c.candidacy_id))))return evidence;
+  const checks=[],actualConflicts=[],normName=x=>String(x??'').replaceAll('臺','台');
+  const rawNameMatches=(name,normalized,official)=>typeof name==='string'&&(name===normalized||normName(name)===normName(official));
+  for(const pd of p.districts){
+   const d=ds.find(d=>Number(d.district_number)===pd.district),ar=archive[pd.id],members=cs.filter(c=>c.contest_id===pd.id);
+   if(!d||pd.id!==d.contest_id||pd.electorate!==d.electorate||d.election_date!==spec.date||!ar||ar.contest_id!==d.contest_id||ar.county!==county||ar.electorate!==pd.electorate||!Array.isArray(pd.votes)||!Array.isArray(pd.profiles)||ar.rows?.length!==pd.votes.length||ar.town_profiles?.length!==pd.profiles.length||!Array.isArray(pd.printedDistrict)||pd.printedDistrict.length!==4||!pd.printedDistrict.every(safe))return evidence;
+   const candidateVoteSums=new Map(),townVoteSums=new Map(),seenVote=new Set(),seenProfiles=new Set(),vchecks=[],schecks=[],rawSum=[0,0,0,0],actualSum=[0,0,0,0],conflict=spec.conflicts.find(x=>x[0]===pd.district);
+   for(const x of pd.votes){
+    if(!Array.isArray(x)||x.length!==4)return evidence;
+    const [rawName,town,ballot,votes]=x,k=town+'|'+ballot,r=ar.rows.filter(r=>r.town===town&&Number(r.ballot_number)===ballot),c=members.filter(c=>Number(c.ballot_number)===ballot);
+    if(seenVote.has(k)||!safe(ballot)||ballot<1||!safe(votes)||r.length!==1||c.length!==1||r[0].candidacy_id!==c[0].candidacy_id||r[0].votes!==votes||!rawNameMatches(rawName,r[0].town,r[0].town_official))return evidence;
+    seenVote.add(k);candidateVoteSums.set(ballot,(candidateVoteSums.get(ballot)||0)+votes);townVoteSums.set(town,(townVoteSums.get(town)||0)+votes);vchecks.push([canonicalTown(defaultNorm(town)),ballot,votes]);
+   }
+   if(seenVote.size!==ar.rows.length||candidateVoteSums.size!==members.length||members.some(c=>candidateVoteSums.get(Number(c.ballot_number))!==c.votes)||[...townVoteSums.values()].reduce((n,v)=>n+v,0)!==d.valid_votes)return evidence;
+   for(const x of pd.profiles){
+    if(!Array.isArray(x)||x.length!==6)return evidence;
+    const [rawName,town,...stats]=x,r=ar.town_profiles.filter(r=>r.town===town),hit=r[0],actual=values(hit);
+    if(seenProfiles.has(town)||r.length!==1||!rawNameMatches(rawName,town,hit.official_town)||!stats.every(safe)||!actual.every(safe)||stats[1]!==stats[2]+stats[3]||actual[1]!==actual[2]+actual[3]||townVoteSums.get(town)!==stats[2])return evidence;
+    seenProfiles.add(town);
+    if(!eq(stats,actual)){
+     if(!conflict||town!==conflict[1]||stats[0]!==conflict[2]||actual[0]!==conflict[3]||!eq(stats.slice(1),actual.slice(1)))return evidence;
+     actualConflicts.push([pd.district,town,stats[0],actual[0],pd.printedDistrict[0],d.registered_voters]);
+    }
+    stats.forEach((v,i)=>{rawSum[i]+=v;actualSum[i]+=actual[i]});schecks.push([canonicalTown(defaultNorm(town)),...stats]);
+   }
+   if(seenProfiles.size!==ar.town_profiles.length||townVoteSums.size!==seenProfiles.size||!eq(rawSum,pd.printedDistrict)||!eq(actualSum,values(d))||(!conflict&&!eq(rawSum,actualSum))||conflict&&(!eq(rawSum.slice(1),actualSum.slice(1))||pd.printedDistrict[0]!==conflict[4]||d.registered_voters!==conflict[5]))return evidence;
+   const common={year,office,county,contest_id:d.contest_id,source:src.url,report:pingtung1998and2002CouncilProofPath};
+   checks.push({...common,kind:'council_town_ballot_votes',label:'乡镇候选人得票原表逐键核对',expected:vchecks.sort(sort),note:'仅此选区原始乡镇候选人票格核实，注册选民差异及历史边界不在此项。'});
+   if(!conflict)checks.push({...common,kind:'council_town_profiles',label:'乡镇四项投票统计原表核对',expected:schecks.sort(sort),note:'仅此选区四项统计对账，不认证其他选区或完整法定地界。'});
+  }
+  if(!eq(actualConflicts.sort((a,b)=>a[0]-b[0]),spec.conflicts)||checks.length!==32-spec.conflicts.length)return evidence;
+  const previous=evidence.verifiedChecks||[],key=c=>JSON.stringify([Number(c.year),c.office,c.county,c.kind,c.contest_id||null]),existing=new Map();
+  for(const c of previous){const k=key(c);if(checks.some(x=>key(x)===k)){if(existing.has(k)||!eq(c.expected,checks.find(x=>key(x)===k).expected))return evidence;existing.set(k,c)}}
+  const add=checks.filter(c=>!existing.has(key(c)));return add.length?{...evidence,verifiedChecks:[...previous,...add]}:evidence;
+ }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
   if(services.fetcher&&Number(snapshot.year)===2022&&office==='council'&&options.evidence){try{const p=await services.fetcher(lienchiang2022CouncilTownPath,{cache:'no-cache'});if(p.ok)options.evidence=appendLienchiang2022CouncilTown(snapshot,office,options.evidence,await p.json());}catch{/* preserve prior scope */}}
@@ -4143,6 +4229,8 @@ function verifyPenghu2020(snapshot,office,turnout,p){
    options.evidence=appendHualien1994WinnerEvidence(snapshot,options.evidence,await response.json());
   }
   if(office==='council'&&services.local?.loadCouncilTownArchive){try{options.councilTown=await services.local.loadCouncilTownArchive(snapshot,services.fetcher)}catch(e){options.archiveError='待补齐或读取失败'}}
+  if(office==='council'&&[1998,2002].includes(Number(snapshot.year))&&options.councilTown&&services.fetcher&&options.evidence){try{const response=await services.fetcher(pingtung1998and2002CouncilProofPath,{cache:'no-cache'});if(response.ok)options.evidence=appendPingtung1998and2002Council(snapshot,office,options.evidence,options.councilTown,await response.json());}catch{/* missing, conflicting or mismatched original scope cannot promote */}}
+  if(services.fetcher&&Number(snapshot.year)===2022&&office==='council'&&options.evidence&&options.councilTown){try{const p=await services.fetcher(penghu2022CouncilTownPath,{cache:'no-cache'});if(p.ok)options.evidence=appendPenghu2022CouncilTown(snapshot,office,options.evidence,options.councilTown,await p.json());}catch{/* preserve prior scope */}}
   if(office==='council'&&Number(snapshot.year)===2018&&options.councilTown&&services.fetcher){try{const [p,q]=await Promise.all([kinmen2018ReplayPath,kinmen2018DirectReplayPath].map(path=>services.fetcher(path,{cache:'no-cache'})));if(p.ok&&q.ok)options.evidence=appendKinmen2018Replay(snapshot,office,options.evidence,options.councilTown,await p.json(),await q.json());}catch{/* missing or contradictory evidence never promotes */}}
   if(office==='council'&&Number(snapshot.year)===1998&&options.councilTown&&services.fetcher){try{const response=await services.fetcher(chiayi1998ProofPath,{cache:'no-cache'});if(response.ok)options.evidence=appendChiayi1998CouncilVerification(snapshot,options.evidence,options.councilTown,await response.json());}catch{/* unavailable, conflicting or out-of-scope evidence does not promote checks */}}
   if(office==='council'&&Number(snapshot.year)===2026&&services.fetcher){
@@ -5060,7 +5148,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   return {...entry,status,metrics,scopeOnly:true,dataStatus:conflict?'conflict':gap?'partial':paired?'complete':'unknown',
    verificationStatus:status==='recorded'?'verified':status==='partial_verified'?'partial':conflict?'conflict':'unverified'};
  }
- const api={appendKinmen2018Replay,levelRows,publicCoverageNote,verifyTaichung2020,verifyPenghu2020,append2020LocalOriginals,minorityVotingSummary,townCoverage,appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989InitialWinners,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,appendYunlin2022CandidateReplay,appendLienchiang2022CouncilTown,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={appendPingtung1998and2002Council,appendKinmen2018Replay,levelRows,publicCoverageNote,verifyTaichung2020,verifyPenghu2020,append2020LocalOriginals,minorityVotingSummary,townCoverage,appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989InitialWinners,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,appendYunlin2022CandidateReplay,appendLienchiang2022CouncilTown,appendPenghu2022CouncilTown,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
