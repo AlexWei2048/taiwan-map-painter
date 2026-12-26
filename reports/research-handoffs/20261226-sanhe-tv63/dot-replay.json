@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "baseline": "d376fe85dcb1b7b93112e393af1c46feff7b5170",
+  "handoffs": [
+    "e5e923f3406c3ecb22c2df8c396ca4b0ca097bf9",
+    "063cf33179282d9c95f6b4a48d512a4b24df6538"
+  ],
+  "replayedInOrder": true,
+  "sourceArchive": {
+    "path": "reports/research-handoffs/20261226-sanhe-tv63/tv.tar.gz",
+    "sha256": "0b399e026f6b623850381bd640972de50de6ac5d80a0fff1ab42f29ec0d4beac",
+    "regularCSVFiles": 63,
+    "eachSHA256MatchedPins": true,
+    "directTaiwanVotesSample": "HTTP 403; archive replay only; independent distribution not assumed"
+  },
+  "party": {
+    "counties": 22,
+    "towns": 368,
+    "reportingUnits": 7738,
+    "voteCells": 123808,
+    "nationalValid": 13776736,
+    "nationalInvalid": 267316,
+    "nationalCast": 14044052,
+    "nationalElectorate": 19566007,
+    "cecNccuFourStatistics": true,
+    "taiwanVotesCandidateVotes": true,
+    "allParentControlsClosed": true
+  },
+  "otherLegislative": {
+    "countyBallots": 63,
+    "units": 23076,
+    "combinedUnits": 242,
+    "voteCells": 178946,
+    "cecFourStatistics": true,
+    "taiwanVotesCandidateNameNumberVotes": true,
+    "nccu": "unchecked"
+  },
+  "metadataOnly": {
+    "changedShards": 85,
+    "otherFieldsDeepEqual": true,
+    "cecProofUnchanged": true
+  },
+  "chiayi": {
+    "plains": [
+      180,
+      4,
+      184,
+      310
+    ],
+    "mountain": [
+      322,
+      3,
+      325,
+      554
+    ],
+    "plainsCombinedVotes": [
+      84,
+      96
+    ],
+    "mountainCombinedVotes": [
+      200,
+      122
+    ],
+    "partyCombinedVotes": [
+      283,
+      220
+    ],
+    "runtimeScopesChecked": 88,
+    "zeroPlaceholderTamperRejected": true
+  },
+  "sanhe": {
+    "referenceSHA256": "2e7c9d11463fe98c99dd64007617ae022248ba691af87f692972b53e7c0791a9",
+    "epsg3826AreaSquareMetres": 5332862.53120133,
+    "ogrValid": true,
+    "overlayOnly": true,
+    "exactElectionDayBoundary": false,
+    "mainMapIncrement": 0,
+    "unitId": "10:013:01:280:0006",
+    "villageCode": "100132800006",
+    "leaderVotes": {
+      "president": 957,
+      "regional": 26,
+      "party": 1052,
+      "plains": 9,
+      "mountain": 900
+    }
+  },
+  "native": {
+    "crossSourceScriptPass": true,
+    "metadataOnlyDeepComparePass": true,
+    "chiayiUnitTests": "6/6",
+    "cachePreload": "1/1",
+    "syntaxCheck": true,
+    "browser": "added ten actual browser scenarios; full run pending protected CI"
+  },
+  "publication": "candidate only, not a release"
+}

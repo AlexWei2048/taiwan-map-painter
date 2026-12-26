@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "parent": "75ddf7aa0ec0791d293404f40acf65bbbccdcba0",
+  "handoff": "cd2c1238a522690202c775dfca53b042691dc7e4",
+  "officialCouncilArchive": {
+    "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+    "bytes": 110316470,
+    "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+    "actualDirectFetch": true,
+    "memberSHA256ExactMatches": 24,
+    "scopes": 52,
+    "units": 20742,
+    "combined": 8,
+    "candidateVoteCells": 133081,
+    "statistics": 82968,
+    "allChildKeysExact": true
+  },
+  "township": {
+    "archiveSHA256": "855be510bb7c1c67674218f9a2df7ce4d60b3c83b4721cf74bc41f74931d4c08",
+    "counties": 13,
+    "towns": 198,
+    "units": 3204,
+    "voteCells": 8302,
+    "metadataOnly": true,
+    "explicitCECSourceD1": true,
+    "sameSourceFamilyAsCEC": true,
+    "aliasApplications": [
+      15,
+      11
+    ]
+  },
+  "councilSourceAccessCorrection": "Only restores existing CEC original and prior TaiwanVotes derivative statuses. NCCU remains unavailable; no new independent source assertion or change to coverage/geometry/votes.",
+  "publication": "candidate only"
+}
