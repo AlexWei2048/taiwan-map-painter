@@ -1,0 +1,99 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const {items,tables,batches}=require('../assets/research-checks.json');
+const read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8');
+test('Research entries retain review boundaries and keyed records',()=>{
+ assert.equal(Object.keys(items).length,185);
+ for(const [n,r]of Object.entries(items)){
+  assert.match(r.h,/^[0-9a-f]{40}$/);assert.ok(r.count>0);
+  assert.ok(['held','archive','linked','compared'].includes(r.kind));
+  assert.equal(r.kind==='compared',!!(tables[n]||batches[n]));
+  if(r.kind==='linked')assert.ok(r.evidence);
+  for(const p of [r.file,r.source,r.proof,r.evidence,r.loader].filter(Boolean))assert.match(p,/^(?:sources\/|reports\/|assets\/|history-)[a-zA-Z0-9_.\/-]+$/);
+ }
+});
+test('Reconcile each keyed vote and profile against the pinned production inputs',()=>{
+ const ids=new Set(),data=new Map(),totals=new Map(),townVotes=new Map();
+ for(const y of [1997,1998,2001,2002,2005]){
+  const a=JSON.parse(read('assets/history-local-'+y+'.json'));
+  for(const c of a.candidacies){
+   const [office,county,,district]=c.contest_id.split(':');
+   const k=[office,county,district,String(+c.ballot_number)].join('|');
+   if(['宜兰县','嘉义县','屏东县'].includes(county)){assert(!data.has(k));data.set(k,c)}
+  }
+  for(const x of a.contests)totals.set([x.election_id,x.county_name,x.district_name].join('|'),x);
+ }
+ const cross=JSON.parse(read('sources/history-2005-indigenous-town-code-reconciliation.json')).contests.find(x=>x.contest_id==='2005-council:嘉义县:mountain:第7选举区').mappings;
+ for(const y of [1998,2002,2005])for(const c of JSON.parse(read('assets/history-council-town-'+y+'.json')).contests){
+  for(const r of c.rows){
+   const m=c.contest_id==='2005-council:嘉义县:mountain:第7选举区'?cross.find(x=>x.original_town===r.town):null;
+   for(const town of m?[m.town]:[r.town,r.town_official])townVotes.set(r.candidacy_id+'|'+town,{town:m?.town||r.town,votes:r.votes})
+  }
+ }
+ let votes=0,stats=0;
+ for(const [n,t] of Object.entries(tables)){
+  const seen=new Set();
+  for(const row of t.votes){
+   const c=data.get(row.slice(0,4).join('|'));assert(c);
+   const trow=row.length===8?townVotes.get(c.candidacy_id+'|'+row[4]):c;
+   assert.deepEqual(row.slice(-3),[c.candidate_name_official,trow.votes,trow.votes]);
+   const id=c.candidacy_id+'|'+(trow.town||'');assert(!seen.has(id));seen.add(id);ids.add(id);votes++;
+  }
+  for(const [place,...vals]of t.stats||[]){
+   const row=t.votes[0];
+   const d=n==='245'?cross.find(x=>x.town===place).profile:totals.get([row[0],row[1],place].join('|'));
+   assert.deepEqual(vals,[d.registered_voters,d.ballots_cast,d.valid_votes,d.invalid_votes]);assert.equal(vals[1],vals[2]+vals[3]);stats+=4
+  }
+ }
+ assert.deepEqual([votes,ids.size,stats],[2711,2609,304])
+});
+
+test('Expanded comparisons keep field boundaries, accounting and unique rows',()=>{
+ const counts={得票:0,性别:0,席次:0,投票统计:0};
+ for(const [n,groups]of Object.entries(batches)){
+  assert(!tables[n]);
+  for(const g of groups){
+   assert(g.files.length&&g.source&&g.rows.length);
+   const seen=new Set();
+   for(const [name,v,s]of g.rows){
+    assert(!seen.has(name));seen.add(name);
+    assert.equal(v.length,g.labels.length);counts[g.field]+=v.length;
+    if(s.length){
+     assert.equal(s.length,4);assert.equal(s[1],s[2]+s[3]);assert(s[0]>=s[1]);
+     counts.投票统计+=s.length;
+    }
+   }
+  }
+ }
+ assert.deepEqual(counts,{得票:7101,性别:451,席次:1190,投票统计:3532});
+ assert.match(items[200].note,/1,106.*1,776/);assert.match(items[340].note,/25,352.*24,352/);
+ assert.equal(batches[200].length,1);assert(batches[340][0].rows.every(x=>!x[2].length));
+ const units=[329,330,332].flatMap(n=>batches[n]).flatMap(g=>g.rows);
+ assert.equal(units.length,734);
+ for(const [,votes,stats]of units)assert.equal(votes.reduce((s,v)=>s+v,0),stats[2]);
+});
+test('Research viewer supports a direct PR link, lazy tables, search and paging',async()=>{
+ class Element{
+  constructor(tag){this.tag=tag;this.children=[]}
+  append(...xs){this.children.push(...xs)}
+  replaceChildren(...xs){this.children=xs}
+  setAttribute(k,v){this[k]=v}
+  add(tag){const x=new Element(tag);this.append(x);return x}
+  createTBody(){return this.add('tbody')}
+  createTHead(){return this.add('thead')}
+  insertRow(){return this.add('tr')}
+  scrollIntoView(){}
+ }
+ const nodes={};
+ const document={getElementById:id=>nodes[id]??=new Element('div'),createElement:tag=>new Element(tag)};
+ await require('node:vm').runInNewContext(read('research-check.js'),{document,location:{search:'?pr=329'},URLSearchParams,fetch:async()=>({ok:true,json:async()=>({base:require('../assets/research-checks.json').base,items,tables,batches})})});
+ assert.equal(nodes.total.textContent,'1 个 PR');
+ const groups=nodes.list.children[0].children.filter(x=>x.tag==='details');
+ assert.equal(groups.length,4);
+ const table=groups[0].children[1].children[0];
+ assert.equal(table.children.length,0);groups[0].open=true;groups[0].ontoggle();
+ assert.equal(table.children[1].children.length,119);
+ nodes.query.value='林口';nodes.query.oninput();
+ assert(nodes.list.children.some(x=>x.children[0].textContent.includes('#340')));
+ nodes.query.value='';nodes.query.oninput();nodes.next.onclick();assert.equal(nodes.page.textContent,'2 / 24');
+});

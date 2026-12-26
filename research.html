@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>研究原表核对 · 岛屿调色盘</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f5;color:#123b39;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:#0b3d3d;color:white;padding:18px 0}main,header div{width:min(1080px,94%);margin:auto}header div,nav,.filters{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header a{color:#aceaD9}a{color:#006e61;text-underline-offset:3px}h1{font-size:22px;margin:0}h2{font-size:18px;margin:0 0 8px}p{margin:6px 0 12px}small,.hint{font-size:14px;color:#496664}section,article{padding:18px;margin:14px 0;background:white;border:1px solid #dce7e4;border-radius:12px}button,select,input{font:inherit;padding:7px 12px;border:1px solid #c5d8d4;border-radius:7px;color:inherit;background:white;max-width:100%}input{flex:1;min-width:190px}button{cursor:pointer}button:hover,button[aria-pressed=true]{background:#006e61;color:white;border-color:#006e61}button:disabled{opacity:.45;cursor:default}strong{color:#007365}#groups{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.scroll{overflow:auto;max-height:400px}table{border-collapse:separate;border-spacing:0;min-width:100%;font-size:14px}th,td{padding:6px 12px;text-align:right;white-space:nowrap;border-bottom:1px solid #e2eae8}th{position:sticky;top:0;background:#e8f4f1}th:first-child,td:first-child{text-align:left}details{margin-top:12px}summary{cursor:pointer;color:#006e61;font-weight:600}.links{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px}#pager{margin:16px 0 42px}label{display:block}article{overflow-wrap:anywhere}article p{font-size:14px}input[type=search]{width:100%}summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #db9511}@media(max-width:570px){section,article{padding:12px}h1{font-size:19px}h2{font-size:16px}button{font-size:14px;padding:7px 9px}.filters>*{width:100%}th,td{padding:6px}}
+</style>
+<header><div><h1>岛屿调色盘 · 研究原表核对</h1><a href="./">返回首页</a></div></header>
+<main><section><h2>已结案研究的采用情况</h2>
+<p id="intro" role="status">正在读取核对记录…</p>
+<div id="groups"></div>
+<div class="filters"><input id="query" type="search" placeholder="输入 PR 编号、年份、地区或候选人姓名" aria-label="搜索原表"><span id="total" aria-live="polite"></span></div>
+<p class="hint">仅列本批复查的研究。不同原表可能核到同一笔得票。核对数不计为新增数据，资料引用不代表整份成果已采用。</p>
+</section><div id="list"></div><nav id="pager" hidden><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></nav></main>
+<script src="./research-check.js?v=2" defer></script></html>
