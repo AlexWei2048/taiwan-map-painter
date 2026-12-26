@@ -1,0 +1,747 @@
+{
+  "electionDate": "1991-12-21",
+  "office": "national-assembly",
+  "source": {
+    "title": "建國日報",
+    "issueDate": "1991-12-22",
+    "page": 7,
+    "locator": "版面左下表；不含当时台北市、高雄市及金门连江；区域21县市与两类少数民族另列",
+    "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199112/pb19911222_07.jpg",
+    "sha256": "86e7035a9085fd2dd6cdbf54f486475fa90f405f2faad150de9e1b12da99f8d8"
+  },
+  "disposition": "archive_only_no_production_patch",
+  "archiveFieldsAdded": [
+    "printedTurnoutPercent"
+  ],
+  "scopeNote": "台灣省區域21縣市；總計另含全轄兩類少數民族票，不當作全台。舊轉錄留空不等於原表無印；兩類分列的選舉人數本次保留未定。",
+  "rows": [
+    {
+      "sourceRow": 1,
+      "printedLabel": "總計",
+      "scope": "province_plus_minority",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "69.30",
+      "paperStatistics": {
+        "registered_voters": 10391933,
+        "ballots_cast": 7202126,
+        "valid_votes": 7055799,
+        "invalid_votes": 146327
+      },
+      "existingBaseline": {
+        "registered_voters": 10391934,
+        "ballots_cast": 7202126,
+        "valid_votes": 7055799,
+        "invalid_votes": 146327
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": -1,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "69.30",
+      "samePaperInputsRounded2": "69.30",
+      "roundedDiffersFromPrint": false
+    },
+    {
+      "sourceRow": 2,
+      "printedLabel": "臺灣省",
+      "scope": "regional_rollup",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "69.73",
+      "paperStatistics": {
+        "registered_voters": 10183907,
+        "ballots_cast": 7101319,
+        "valid_votes": 6957757,
+        "invalid_votes": 143562
+      },
+      "existingBaseline": {
+        "registered_voters": 10183907,
+        "ballots_cast": 7101319,
+        "valid_votes": 6957757,
+        "invalid_votes": 143562
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "69.73",
+      "samePaperInputsRounded2": "69.73",
+      "roundedDiffersFromPrint": false
+    },
+    {
+      "sourceRow": 3,
+      "printedLabel": "臺北縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "68.66",
+      "paperStatistics": {
+        "registered_voters": 1883958,
+        "ballots_cast": 1293625,
+        "valid_votes": 1262475,
+        "invalid_votes": 31150
+      },
+      "existingBaseline": {
+        "registered_voters": 1883958,
+        "ballots_cast": 1293625,
+        "valid_votes": 1262475,
+        "invalid_votes": 31150
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "68.66",
+      "samePaperInputsRounded2": "68.67",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 4,
+      "printedLabel": "宜蘭縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "65.87",
+      "paperStatistics": {
+        "registered_voters": 289162,
+        "ballots_cast": 190466,
+        "valid_votes": 188094,
+        "invalid_votes": 2372
+      },
+      "existingBaseline": {
+        "registered_voters": 289152,
+        "ballots_cast": 190466,
+        "valid_votes": 188094,
+        "invalid_votes": 2372
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 10,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "65.86",
+      "samePaperInputsRounded2": "65.87",
+      "roundedDiffersFromPrint": false
+    },
+    {
+      "sourceRow": 5,
+      "printedLabel": "桃園縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "70.47",
+      "paperStatistics": {
+        "registered_voters": 833717,
+        "ballots_cast": 587548,
+        "valid_votes": 573769,
+        "invalid_votes": 13779
+      },
+      "existingBaseline": {
+        "registered_voters": 833717,
+        "ballots_cast": 587548,
+        "valid_votes": 573769,
+        "invalid_votes": 13779
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "70.47",
+      "samePaperInputsRounded2": "70.47",
+      "roundedDiffersFromPrint": false
+    },
+    {
+      "sourceRow": 6,
+      "printedLabel": "新竹縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "76.16",
+      "paperStatistics": {
+        "registered_voters": 233834,
+        "ballots_cast": 178105,
+        "valid_votes": 174059,
+        "invalid_votes": 4046
+      },
+      "existingBaseline": {
+        "registered_voters": 233834,
+        "ballots_cast": 178105,
+        "valid_votes": 174059,
+        "invalid_votes": 4046
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "76.16",
+      "samePaperInputsRounded2": "76.17",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 7,
+      "printedLabel": "苗栗縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "72.26",
+      "paperStatistics": {
+        "registered_voters": 351723,
+        "ballots_cast": 254172,
+        "valid_votes": 249247,
+        "invalid_votes": 4925
+      },
+      "existingBaseline": {
+        "registered_voters": 351723,
+        "ballots_cast": 254172,
+        "valid_votes": 249247,
+        "invalid_votes": 4925
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "72.26",
+      "samePaperInputsRounded2": "72.26",
+      "roundedDiffersFromPrint": false
+    },
+    {
+      "sourceRow": 8,
+      "printedLabel": "臺中縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "77.72",
+      "paperStatistics": {
+        "registered_voters": 773765,
+        "ballots_cast": 601439,
+        "valid_votes": 587692,
+        "invalid_votes": 13747
+      },
+      "existingBaseline": {
+        "registered_voters": 773765,
+        "ballots_cast": 601439,
+        "valid_votes": 587692,
+        "invalid_votes": 13747
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "77.72",
+      "samePaperInputsRounded2": "77.73",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 9,
+      "printedLabel": "彰化縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "70.28",
+      "paperStatistics": {
+        "registered_voters": 781843,
+        "ballots_cast": 549513,
+        "valid_votes": 537561,
+        "invalid_votes": 11952
+      },
+      "existingBaseline": {
+        "registered_voters": 781843,
+        "ballots_cast": 549513,
+        "valid_votes": 537561,
+        "invalid_votes": 11952
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "70.28",
+      "samePaperInputsRounded2": "70.28",
+      "roundedDiffersFromPrint": false
+    },
+    {
+      "sourceRow": 10,
+      "printedLabel": "南投縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "68.15",
+      "paperStatistics": {
+        "registered_voters": 338096,
+        "ballots_cast": 230439,
+        "valid_votes": 226349,
+        "invalid_votes": 4090
+      },
+      "existingBaseline": {
+        "registered_voters": 338096,
+        "ballots_cast": 230439,
+        "valid_votes": 226349,
+        "invalid_votes": 4090
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "68.15",
+      "samePaperInputsRounded2": "68.16",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 11,
+      "printedLabel": "雲林縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "62.04",
+      "paperStatistics": {
+        "registered_voters": 496738,
+        "ballots_cast": 308208,
+        "valid_votes": 302573,
+        "invalid_votes": 5635
+      },
+      "existingBaseline": {
+        "registered_voters": 496738,
+        "ballots_cast": 308208,
+        "valid_votes": 302573,
+        "invalid_votes": 5635
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "62.04",
+      "samePaperInputsRounded2": "62.05",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 12,
+      "printedLabel": "嘉義縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "65.17",
+      "paperStatistics": {
+        "registered_voters": 372698,
+        "ballots_cast": 242914,
+        "valid_votes": 238526,
+        "invalid_votes": 4388
+      },
+      "existingBaseline": {
+        "registered_voters": 372698,
+        "ballots_cast": 242914,
+        "valid_votes": 238526,
+        "invalid_votes": 4388
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "65.17",
+      "samePaperInputsRounded2": "65.18",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 13,
+      "printedLabel": "臺南縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "71.33",
+      "paperStatistics": {
+        "registered_voters": 681755,
+        "ballots_cast": 486345,
+        "valid_votes": 478082,
+        "invalid_votes": 8263
+      },
+      "existingBaseline": {
+        "registered_voters": 681755,
+        "ballots_cast": 486345,
+        "valid_votes": 478082,
+        "invalid_votes": 8263
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "71.33",
+      "samePaperInputsRounded2": "71.34",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 14,
+      "printedLabel": "高雄縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "73.08",
+      "paperStatistics": {
+        "registered_voters": 713756,
+        "ballots_cast": 521617,
+        "valid_votes": 512774,
+        "invalid_votes": 8843
+      },
+      "existingBaseline": {
+        "registered_voters": 713756,
+        "ballots_cast": 521617,
+        "valid_votes": 512774,
+        "invalid_votes": 8843
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "73.08",
+      "samePaperInputsRounded2": "73.08",
+      "roundedDiffersFromPrint": false
+    },
+    {
+      "sourceRow": 15,
+      "printedLabel": "屏東縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "72.59",
+      "paperStatistics": {
+        "registered_voters": 559377,
+        "ballots_cast": 406063,
+        "valid_votes": 399862,
+        "invalid_votes": 6201
+      },
+      "existingBaseline": {
+        "registered_voters": 559377,
+        "ballots_cast": 406063,
+        "valid_votes": 399862,
+        "invalid_votes": 6201
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "72.59",
+      "samePaperInputsRounded2": "72.59",
+      "roundedDiffersFromPrint": false
+    },
+    {
+      "sourceRow": 16,
+      "printedLabel": "臺東縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "57.11",
+      "paperStatistics": {
+        "registered_voters": 119776,
+        "ballots_cast": 68408,
+        "valid_votes": 66179,
+        "invalid_votes": 2229
+      },
+      "existingBaseline": {
+        "registered_voters": 119776,
+        "ballots_cast": 68408,
+        "valid_votes": 66179,
+        "invalid_votes": 2229
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "57.11",
+      "samePaperInputsRounded2": "57.11",
+      "roundedDiffersFromPrint": false
+    },
+    {
+      "sourceRow": 17,
+      "printedLabel": "花蓮縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "65.58",
+      "paperStatistics": {
+        "registered_voters": 181874,
+        "ballots_cast": 119275,
+        "valid_votes": 116901,
+        "invalid_votes": 2374
+      },
+      "existingBaseline": {
+        "registered_voters": 181874,
+        "ballots_cast": 119275,
+        "valid_votes": 116901,
+        "invalid_votes": 2374
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "65.58",
+      "samePaperInputsRounded2": "65.58",
+      "roundedDiffersFromPrint": false
+    },
+    {
+      "sourceRow": 18,
+      "printedLabel": "澎湖縣",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "64.85",
+      "paperStatistics": {
+        "registered_voters": 63191,
+        "ballots_cast": 40983,
+        "valid_votes": 40202,
+        "invalid_votes": 781
+      },
+      "existingBaseline": {
+        "registered_voters": 63191,
+        "ballots_cast": 40983,
+        "valid_votes": 40202,
+        "invalid_votes": 781
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "64.85",
+      "samePaperInputsRounded2": "64.86",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 19,
+      "printedLabel": "基隆市",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "66.28",
+      "paperStatistics": {
+        "registered_voters": 230440,
+        "ballots_cast": 152746,
+        "valid_votes": 150406,
+        "invalid_votes": 2340
+      },
+      "existingBaseline": {
+        "registered_voters": 230440,
+        "ballots_cast": 152746,
+        "valid_votes": 150406,
+        "invalid_votes": 2340
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "66.28",
+      "samePaperInputsRounded2": "66.28",
+      "roundedDiffersFromPrint": false
+    },
+    {
+      "sourceRow": 20,
+      "printedLabel": "新竹市",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "66.39",
+      "paperStatistics": {
+        "registered_voters": 207786,
+        "ballots_cast": 137964,
+        "valid_votes": 135493,
+        "invalid_votes": 2471
+      },
+      "existingBaseline": {
+        "registered_voters": 207786,
+        "ballots_cast": 137964,
+        "valid_votes": 135493,
+        "invalid_votes": 2471
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "66.39",
+      "samePaperInputsRounded2": "66.40",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 21,
+      "printedLabel": "臺中市",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "69.34",
+      "paperStatistics": {
+        "registered_voters": 473866,
+        "ballots_cast": 328620,
+        "valid_votes": null,
+        "invalid_votes": 6931
+      },
+      "existingBaseline": {
+        "registered_voters": 473866,
+        "ballots_cast": 328620,
+        "valid_votes": 321689,
+        "invalid_votes": 6931
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": null,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "69.34",
+      "samePaperInputsRounded2": "69.35",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 22,
+      "printedLabel": "嘉義市",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "56.38",
+      "paperStatistics": {
+        "registered_voters": 164487,
+        "ballots_cast": 92746,
+        "valid_votes": 91414,
+        "invalid_votes": 1332
+      },
+      "existingBaseline": {
+        "registered_voters": 164487,
+        "ballots_cast": 92746,
+        "valid_votes": 91414,
+        "invalid_votes": 1332
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "56.38",
+      "samePaperInputsRounded2": "56.39",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 23,
+      "printedLabel": "臺南市",
+      "scope": "county_regional",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "71.77",
+      "paperStatistics": {
+        "registered_voters": 432075,
+        "ballots_cast": 310123,
+        "valid_votes": 304410,
+        "invalid_votes": 5713
+      },
+      "existingBaseline": {
+        "registered_voters": 432075,
+        "ballots_cast": 310123,
+        "valid_votes": 304410,
+        "invalid_votes": 5713
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "71.77",
+      "samePaperInputsRounded2": "71.78",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 24,
+      "printedLabel": "山胞選舉",
+      "scope": "minority_rollup",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "48.45",
+      "paperStatistics": {
+        "registered_voters": 208026,
+        "ballots_cast": 100807,
+        "valid_votes": 98042,
+        "invalid_votes": 2765
+      },
+      "existingBaseline": {
+        "registered_voters": 208027,
+        "ballots_cast": 100807,
+        "valid_votes": 98042,
+        "invalid_votes": 2765
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": -1,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": "48.45",
+      "samePaperInputsRounded2": "48.46",
+      "roundedDiffersFromPrint": true
+    },
+    {
+      "sourceRow": 25,
+      "printedLabel": "平地山胞",
+      "scope": "minority_plains",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "42.42",
+      "paperStatistics": {
+        "registered_voters": null,
+        "ballots_cast": 42158,
+        "valid_votes": 40744,
+        "invalid_votes": 1414
+      },
+      "existingBaseline": {
+        "registered_voters": 99378,
+        "ballots_cast": 42158,
+        "valid_votes": 40744,
+        "invalid_votes": 1414
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": null,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": null,
+      "samePaperInputsRounded2": null,
+      "roundedDiffersFromPrint": null
+    },
+    {
+      "sourceRow": 26,
+      "printedLabel": "山地山胞",
+      "scope": "minority_mountain",
+      "evidenceId": "p7-table",
+      "printedTurnoutPercent": "53.97",
+      "paperStatistics": {
+        "registered_voters": null,
+        "ballots_cast": 58649,
+        "valid_votes": 57298,
+        "invalid_votes": 1351
+      },
+      "existingBaseline": {
+        "registered_voters": 108649,
+        "ballots_cast": 58649,
+        "valid_votes": 57298,
+        "invalid_votes": 1351
+      },
+      "differencePaperMinusBaseline": {
+        "registered_voters": null,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "samePaperInputsTrunc2": null,
+      "samePaperInputsRounded2": null,
+      "roundedDiffersFromPrint": null
+    }
+  ]
+}

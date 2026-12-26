@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+  "batchId": "1991-assembly-province-press",
+  "owner": "eggroll",
+  "status": "needs_revision",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "39bd57002e19725a9ecaf72f",
+      "scope": "仅核1991-12-21 省21县市区域与两类少数民族同期印表；非全域",
+      "state": "reviewing"
+    },
+    {
+      "queue": "regular",
+      "taskId": "e110acb68ea7b50bcbc7bf76",
+      "scope": "宜兰区域县级汇总差异保留",
+      "state": "reviewing"
+    },
+    {
+      "queue": "regular",
+      "taskId": "9e2c750fa2d2ebb8ef3c08be",
+      "scope": "原台中市原印缺损与算术区分",
+      "state": "reviewing"
+    },
+    {
+      "queue": "regular",
+      "taskId": "97c402236827729e8b4ce5be",
+      "scope": "台东仅核报印候选人数口径",
+      "state": "reviewing"
+    }
+  ],
+  "files": [
+    {
+      "path": "table-page7.png",
+      "role": "raw",
+      "sha256": "5f4f6569598625bd8f97d1c79b584922341d8baee5ce6add9ea01a7d1d27405c"
+    },
+    {
+      "path": "press-summary.csv",
+      "role": "structured",
+      "sha256": "aa6d1cdbdd90daf4424cf5713f8942d67a0e7feace3368cbfc4520c66a144772"
+    },
+    {
+      "path": "archive-intake.json",
+      "role": "candidate",
+      "sha256": "fabf803b4e5cec6fd39470569552fdb7c280c86069054734719cf2e98b83ed3a"
+    },
+    {
+      "path": "source-index.json",
+      "role": "evidence",
+      "sha256": "1361f41175e8673d0ca6d67e7b9f9d0e15881bd8c1da04207d916133eefb0bbb"
+    },
+    {
+      "path": "reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "f308a30610e45a4a75be86d0985eb36605b101800b60ce38878e9450825d1eb4"
+    },
+    {
+      "path": "replay-archive.py",
+      "role": "replay",
+      "sha256": "3d9c2d567f00d031ea8321db7d563fb76878207b60528e1c983c531ef30524e9"
+    },
+    {
+      "path": "compare.py",
+      "role": "replay",
+      "sha256": "21d4dc5a1d4f8ec33fcdaab60ae043d82d4d3f02bed2ded15d6e1361de8ed144"
+    },
+    {
+      "path": "remaining.json",
+      "role": "remaining",
+      "sha256": "e480366ef9977db7f1da46b78c6a4f8437fe6a0f0a8fe8864294edbd8fa5a55c"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "p7-table",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199112/pb19911222_07.jpg",
+      "locator": "1991-12-22 第7版左下数字表；原件整版与裁切分别核指纹。",
+      "rawPath": "table-page7.png",
+      "primary": {
+        "cec": "unchecked",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "originalExternallyHeld": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "provincial-regional-tally",
+      "kind": "turnout",
+      "electorate": 10183907,
+      "cast": 7101319,
+      "valid": 6957757,
+      "invalid": 143562
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": {
+    "path": "archive-intake.json",
+    "role": "archive_only",
+    "manualReviewRequired": true
+  },
+  "remaining": [
+    "宜兰区域登记人数，报纸289162 vs 两区暂存和289152；两项均不得仅凭报印改正式数据。",
+    "两类少数民族合计及地区总计选民数同差1；分列数字未可靠辨认，不分配差额。",
+    "原台中市有效票末位污损；321689只作实投减无效的算术控制。",
+    "台东4人报载与5条登记不是同口径，不确认个人撤销或法律状态。",
+    "13条印刷投票率与四舍五入值不同；宜兰报印65.87与按报载选民数截尾65.86也相异。所有比例为同期报表原印，不能覆盖正式率。",
+    "尚未达到三源独立核验；整版保留馆方公开原件，仓内仅裁切。"
+  ]
+}
