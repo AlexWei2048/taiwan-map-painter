@@ -26,10 +26,17 @@ test('secondary by-election totals remain provisional and are never treated as c
  const ya=B.completeness({...asset,contests:[y]}).records[0];assert.equal(ya.turnout,'pending');assert.equal(ya.sourceReview,'pending');assert.notEqual(ya.status,'core');
  const k=asset.contests.find(c=>c.id==='by:township:2003-06-28:金门县:金湖鎮');assert.equal(k.partial_turnout.valid,null);assert.equal(k.partial_turnout.invalid,null);
 });
-test('Pingtung later service sources do not certify the initial by-election result',()=>{
+test('Pingtung later service sources alone do not certify the initial by-election result',()=>{
+ const B=require('../history-by-election-core.js'),proof=require('../reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json');
  for(const [district,name] of [[5,'楊嘉慶'],[8,'潘裕隆'],[9,'包金蓮']]){
-  const c=asset.contests.find(c=>c.id==='by:council:1999-09-26:屏东县:'+district);
+  const id='by:council:1999-09-26:屏东县:'+district,c=asset.contests.find(c=>c.id===id),e=proof.contests.find(z=>z.id===id);
   const x=c.partial_candidate_returns.rows.find(x=>x.name===name);assert.equal(x.laterServiceCorroboration.researchPR,561);
-  for(const key of ['elected','votes','number','party','incumbent'])assert.equal(x[key],null);
+  assert.equal(x.laterServiceCorroboration.scope,'later service only; not initial election result');
+  assert.equal(x.elected,true);assert.ok(e.rows.some(r=>r[0]===name));assert.equal(x.winnerSource,proof.sources.council14.url);assert.notEqual(x.winnerSource,x.laterServiceCorroboration.source);
+  assert.equal(x.winnerAdjudicationEvidenceReport,'reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json');
+  assert.equal(x.winnerSourceStatus,'official-council-supplemental-announcement-crosschecked');
+  assert.equal(c.partial_candidate_returns.winnerAdjudication.officialAnnouncementAttachmentLocated,false);
+  for(const key of ['votes','number','party','incumbent'])assert.equal(x[key],null);
+  const bad=structuredClone(c);delete bad.partial_candidate_returns.winnerAdjudication;assert.ok(B.validate({...asset,contests:[bad]}).some(v=>v.includes('屏东补选当届当选人证据无法对账')));
  }
 });
