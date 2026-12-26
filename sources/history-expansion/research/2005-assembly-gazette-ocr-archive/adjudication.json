@@ -1,0 +1,139 @@
+{
+  "kind": "archive-only-disposition",
+  "electionDate": "2005-05-14",
+  "office": "national-assembly",
+  "scope": "全域名单号及名次；只核原印登记，不重作正式当选",
+  "baselineMain": "3da8deacab881f4e97785583dd24d6fb378853a8",
+  "researchHeads": {
+    "390": "3daaa3a0af2d5f5589284dfd027f1535b5efe0dc",
+    "391": "f4aa19864bf0cff179dd433b2fda88b245fdfab9"
+  },
+  "publishedIntegration": "reports/assembly2005-final-nominations-integration.md",
+  "asset": {
+    "file": "assets/history-national-assembly-2005.json",
+    "sha256": "6b7ee49cb17d39e991d466f3e98f6b339ea2ae8b261f75a476bf38299076475b"
+  },
+  "gazette": {
+    "url": "https://web.cec.gov.tw/api/file/72500233-eb30-47c6-a013-72cf3802b520.pdf",
+    "mirror": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/094年/國大第4屆.pdf",
+    "sha256": "22290956a88f166dbe15149cd7422d9eda279a4eddc2aa6fd2c31ce11bc11776",
+    "bytes": 61960061,
+    "pages": 7,
+    "status": {
+      "nccu": "unchecked",
+      "taiwanvotes": "unchecked",
+      "cec": "record"
+    },
+    "note": "两站原件字节一致，台北市选委会印发的同一文书。原图含不转录的个人资料，全件以来源链接及SHA定位。"
+  },
+  "partyRelease": {
+    "url": "https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=805",
+    "date": "2005-03-25",
+    "sha256": "6e72c09bac60f65d60b7b42bc66da0011bc04e3db689faeec9c52fb946e873c1",
+    "locator": "页面标题与排序1–83",
+    "tier": "same-election-preliminary-party-nomination-not-final-registration",
+    "verifiedRows": 83,
+    "exactMatches": 82,
+    "variants": [
+      {
+        "rank": 34,
+        "party": "時龍棣",
+        "finalGazette": "時龍棟",
+        "gazettePdfPage": 2,
+        "locator": "右栏34",
+        "decision": "保留正式登记字形及初步提名异文，不覆写"
+      }
+    ]
+  },
+  "imageGenderRulings": [
+    {
+      "pr": 390,
+      "list": 1,
+      "rank": 3,
+      "pdfPage": 1,
+      "locator": "中栏第3行",
+      "currentName": "廖輝英",
+      "ocrName": "廖輝英",
+      "ocrGender": "男",
+      "printedGender": "女",
+      "decision": "retain-formal-asset"
+    },
+    {
+      "pr": 390,
+      "list": 1,
+      "rank": 7,
+      "pdfPage": 1,
+      "locator": "中栏第7行",
+      "currentName": "錢林慧君",
+      "ocrName": "錢林基君",
+      "ocrGender": "男",
+      "printedGender": "女",
+      "decision": "retain-formal-asset"
+    },
+    {
+      "pr": 391,
+      "list": 5,
+      "rank": 77,
+      "pdfPage": 3,
+      "locator": "左栏第77行",
+      "currentName": "唐瓔庭",
+      "ocrName": "唐瓊庭",
+      "ocrGender": "女",
+      "printedGender": "男",
+      "decision": "retain-formal-asset"
+    },
+    {
+      "pr": 391,
+      "list": 6,
+      "rank": 20,
+      "pdfPage": 3,
+      "locator": "中栏第20行",
+      "currentName": "張樹榮",
+      "ocrName": "張樹榮",
+      "ocrGender": "男",
+      "printedGender": "女",
+      "decision": "retain-formal-asset"
+    },
+    {
+      "pr": 391,
+      "list": 10,
+      "rank": 46,
+      "pdfPage": 5,
+      "locator": "中栏第46行",
+      "currentName": "馬賴‧古麥",
+      "ocrName": "馬賴・古麥",
+      "ocrGender": "女",
+      "printedGender": "男",
+      "decision": "retain-formal-asset"
+    },
+    {
+      "pr": 391,
+      "list": 10,
+      "rank": 61,
+      "pdfPage": 5,
+      "locator": "中栏第61行",
+      "currentName": "何慶紋",
+      "ocrName": "何慶紋",
+      "ocrGender": "女",
+      "printedGender": "男",
+      "decision": "retain-formal-asset"
+    },
+    {
+      "pr": 391,
+      "list": 10,
+      "rank": 63,
+      "pdfPage": 5,
+      "locator": "中栏第63行",
+      "currentName": "何語",
+      "ocrName": "何語",
+      "ocrGender": "女",
+      "printedGender": "男",
+      "decision": "retain-formal-asset"
+    }
+  ],
+  "productionCandidates": [],
+  "remaining": [
+    "其他姓名字形异文只与最新正式名录作筛查，不把文本差异当真错；正式名单接线、当选、替补、票数不动。",
+    "#390 原高雄县汇总不在此回执裁定。"
+  ]
+}

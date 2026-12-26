@@ -26788,7 +26788,7 @@
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
-        "notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。",
+        "notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 2026-12-26独立复取：第14届议会同届纪事明确日期、公告当选名录及第5/7/8/9选区名录；中选会264会议确认公告备查。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。",
         "rows": [
           {
             "number": null,
@@ -26796,7 +26796,7 @@
             "gender": "女",
             "party": null,
             "votes": null,
-            "elected": null,
+            "elected": true,
             "incumbent": null,
             "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
             "identitySources": [
@@ -26805,7 +26805,7 @@
             ],
             "genderSource": "assets/history-local-1998.json",
             "reportedElected": true,
-            "winnerSource": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+            "winnerSource": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
             "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json",
             "laterServiceCorroboration": {
               "researchPR": 561,
@@ -26814,11 +26814,33 @@
               "reportedTerms": "14、15",
               "scope": "later service only; not initial election result",
               "mainReview": "research transcription; original unavailable"
-            }
+            },
+            "winnerSourceStatus": "official-council-supplemental-announcement-crosschecked",
+            "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json",
+            "winnerSourceReplayed": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+            "winnerSourcePrior": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865"
           }
-        ]
+        ],
+        "winnerAdjudication": {
+          "method": "official-council-supplemental-announcement-crosschecked",
+          "historicalTerm": 14,
+          "pollingDate": "1999-09-26",
+          "districtNumber": 9,
+          "officialAnnouncementAttachmentLocated": false,
+          "winnerNoticeDate": "1999-10-03",
+          "swornInDate": "1999-10-07",
+          "swearingWindow": null,
+          "councilSource": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+          "councilSHA256": "b86b86954136eff5f0c7493fd63dc65863516128b1ca1451bbb89ad574a4182b",
+          "chronologySource": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+          "chronologySHA256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+          "chronologyPage": 11,
+          "commissionSource": "https://web.cec.gov.tw/api/file/9f07a6fd-5435-42a6-84b1-12010718c3fc.pdf",
+          "commissionSHA256": "004a3860eebd98f3d06de4f6543873accda7005e1016a8d8f50077d166bfe43b",
+          "evidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json"
+        }
       },
-      "source_notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 中选会选举大事纪记载：1999-08-20发布选举公告；这不是当选公告，公告原张尚待查。",
+      "source_notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 中选会选举大事纪记载：1999-08-20发布选举公告；这不是当选公告，公告原张尚待查。 2026-12-26独立复取：第14届议会同届纪事明确日期、公告当选名录及第5/7/8/9选区名录；中选会264会议确认公告备查。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。",
       "catalogVerification": {
         "electionNotice": {
           "date": "1999-08-20",
@@ -26906,7 +26928,7 @@
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
-        "notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。",
+        "notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 2026-12-26独立复取：第14届议会同届纪事明确日期、公告当选名录及第5/7/8/9选区名录；中选会264会议确认公告备查。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。",
         "rows": [
           {
             "number": null,
@@ -26914,7 +26936,7 @@
             "gender": "男",
             "party": null,
             "votes": null,
-            "elected": null,
+            "elected": true,
             "incumbent": null,
             "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
             "identitySources": [
@@ -26923,7 +26945,7 @@
             ],
             "genderSource": "assets/history-local-2002.json",
             "reportedElected": true,
-            "winnerSource": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+            "winnerSource": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
             "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json",
             "laterServiceCorroboration": {
               "researchPR": 561,
@@ -26932,11 +26954,33 @@
               "reportedTerms": "14、15、16、17",
               "scope": "later service only; not initial election result",
               "mainReview": "PDF text and page image"
-            }
+            },
+            "winnerSourceStatus": "official-council-supplemental-announcement-crosschecked",
+            "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json",
+            "winnerSourceReplayed": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+            "winnerSourcePrior": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865"
           }
-        ]
+        ],
+        "winnerAdjudication": {
+          "method": "official-council-supplemental-announcement-crosschecked",
+          "historicalTerm": 14,
+          "pollingDate": "1999-09-26",
+          "districtNumber": 8,
+          "officialAnnouncementAttachmentLocated": false,
+          "winnerNoticeDate": "1999-10-03",
+          "swornInDate": "1999-10-07",
+          "swearingWindow": null,
+          "councilSource": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+          "councilSHA256": "b86b86954136eff5f0c7493fd63dc65863516128b1ca1451bbb89ad574a4182b",
+          "chronologySource": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+          "chronologySHA256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+          "chronologyPage": 11,
+          "commissionSource": "https://web.cec.gov.tw/api/file/9f07a6fd-5435-42a6-84b1-12010718c3fc.pdf",
+          "commissionSHA256": "004a3860eebd98f3d06de4f6543873accda7005e1016a8d8f50077d166bfe43b",
+          "evidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json"
+        }
       },
-      "source_notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 中选会选举大事纪记载：1999-08-20发布选举公告；这不是当选公告，公告原张尚待查。",
+      "source_notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 中选会选举大事纪记载：1999-08-20发布选举公告；这不是当选公告，公告原张尚待查。 2026-12-26独立复取：第14届议会同届纪事明确日期、公告当选名录及第5/7/8/9选区名录；中选会264会议确认公告备查。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。",
       "catalogVerification": {
         "electionNotice": {
           "date": "1999-08-20",
@@ -26992,7 +27036,7 @@
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
-        "notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。",
+        "notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 2026-12-26独立复取：第14届议会同届纪事明确日期、公告当选名录及第5/7/8/9选区名录；中选会264会议确认公告备查。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。",
         "rows": [
           {
             "number": null,
@@ -27000,7 +27044,7 @@
             "gender": "女",
             "party": null,
             "votes": null,
-            "elected": null,
+            "elected": true,
             "incumbent": null,
             "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
             "identitySources": [
@@ -27009,12 +27053,34 @@
             ],
             "genderSource": "assets/history-local-2002.json",
             "reportedElected": true,
-            "winnerSource": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
-            "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json"
+            "winnerSource": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+            "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json",
+            "winnerSourceStatus": "official-council-supplemental-announcement-crosschecked",
+            "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json",
+            "winnerSourceReplayed": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+            "winnerSourcePrior": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865"
           }
-        ]
+        ],
+        "winnerAdjudication": {
+          "method": "official-council-supplemental-announcement-crosschecked",
+          "historicalTerm": 14,
+          "pollingDate": "1999-09-26",
+          "districtNumber": 7,
+          "officialAnnouncementAttachmentLocated": false,
+          "winnerNoticeDate": "1999-10-03",
+          "swornInDate": "1999-10-07",
+          "swearingWindow": null,
+          "councilSource": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+          "councilSHA256": "b86b86954136eff5f0c7493fd63dc65863516128b1ca1451bbb89ad574a4182b",
+          "chronologySource": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+          "chronologySHA256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+          "chronologyPage": 11,
+          "commissionSource": "https://web.cec.gov.tw/api/file/9f07a6fd-5435-42a6-84b1-12010718c3fc.pdf",
+          "commissionSHA256": "004a3860eebd98f3d06de4f6543873accda7005e1016a8d8f50077d166bfe43b",
+          "evidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json"
+        }
       },
-      "source_notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 中选会选举大事纪记载：1999-08-20发布选举公告；这不是当选公告，公告原张尚待查。",
+      "source_notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 中选会选举大事纪记载：1999-08-20发布选举公告；这不是当选公告，公告原张尚待查。 2026-12-26独立复取：第14届议会同届纪事明确日期、公告当选名录及第5/7/8/9选区名录；中选会264会议确认公告备查。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。",
       "catalogVerification": {
         "electionNotice": {
           "date": "1999-08-20",
@@ -27073,7 +27139,7 @@
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
-        "notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。",
+        "notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 2026-12-26独立复取：第14届议会同届纪事明确日期、公告当选名录及第5/7/8/9选区名录；中选会264会议确认公告备查。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。",
         "rows": [
           {
             "number": null,
@@ -27081,7 +27147,7 @@
             "gender": "男",
             "party": null,
             "votes": null,
-            "elected": null,
+            "elected": true,
             "incumbent": null,
             "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
             "identitySources": [
@@ -27090,8 +27156,12 @@
             ],
             "genderSource": "assets/history-local-2002.json",
             "reportedElected": true,
-            "winnerSource": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
-            "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json"
+            "winnerSource": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+            "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json",
+            "winnerSourceStatus": "official-council-supplemental-announcement-crosschecked",
+            "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json",
+            "winnerSourceReplayed": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+            "winnerSourcePrior": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865"
           },
           {
             "number": null,
@@ -27099,7 +27169,7 @@
             "gender": "男",
             "party": null,
             "votes": null,
-            "elected": null,
+            "elected": true,
             "incumbent": null,
             "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
             "identitySources": [
@@ -27108,7 +27178,7 @@
             ],
             "genderSource": "assets/history-local-2002.json",
             "reportedElected": true,
-            "winnerSource": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+            "winnerSource": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
             "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json",
             "laterServiceCorroboration": {
               "researchPR": 561,
@@ -27117,11 +27187,33 @@
               "reportedTerms": "14、16、17",
               "scope": "later service only; not initial election result",
               "mainReview": "PDF text; screenshot failed"
-            }
+            },
+            "winnerSourceStatus": "official-council-supplemental-announcement-crosschecked",
+            "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json",
+            "winnerSourceReplayed": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+            "winnerSourcePrior": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865"
           }
-        ]
+        ],
+        "winnerAdjudication": {
+          "method": "official-council-supplemental-announcement-crosschecked",
+          "historicalTerm": 14,
+          "pollingDate": "1999-09-26",
+          "districtNumber": 5,
+          "officialAnnouncementAttachmentLocated": false,
+          "winnerNoticeDate": "1999-10-03",
+          "swornInDate": "1999-10-07",
+          "swearingWindow": null,
+          "councilSource": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+          "councilSHA256": "b86b86954136eff5f0c7493fd63dc65863516128b1ca1451bbb89ad574a4182b",
+          "chronologySource": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+          "chronologySHA256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+          "chronologyPage": 11,
+          "commissionSource": "https://web.cec.gov.tw/api/file/9f07a6fd-5435-42a6-84b1-12010718c3fc.pdf",
+          "commissionSHA256": "004a3860eebd98f3d06de4f6543873accda7005e1016a8d8f50077d166bfe43b",
+          "evidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json"
+        }
       },
-      "source_notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 中选会选举大事纪记载：1999-08-20发布选举公告；这不是当选公告，公告原张尚待查。",
+      "source_notes": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 中选会选举大事纪记载：1999-08-20发布选举公告；这不是当选公告，公告原张尚待查。 2026-12-26独立复取：第14届议会同届纪事明确日期、公告当选名录及第5/7/8/9选区名录；中选会264会议确认公告备查。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。",
       "catalogVerification": {
         "electionNotice": {
           "date": "1999-08-20",
@@ -29432,7 +29524,7 @@
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
-        "notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第14次临时会明称补选议员柯炳炎宣誓；同一网页的第13区名录作柯柄炎；采用宣誓段原字，并用1994年同区候选人原名及性别核对，不输入精确宣誓日期。",
+        "notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第14次临时会明称补选议员柯炳炎宣誓；同一网页的第13区名录作柯柄炎；采用宣誓段原字，并用1994年同区候选人原名及性别核对，不输入精确宣誓日期。 2026-12-26独立复取：第11届议会同届补选宣誓就职纪事与第5/13选区正式名录，以及中选会场次目录独立复核；仅确认已报道姓名对应当届当选。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。",
         "rows": [
           {
             "number": null,
@@ -29440,7 +29532,7 @@
             "gender": "男",
             "party": null,
             "votes": null,
-            "elected": null,
+            "elected": true,
             "incumbent": null,
             "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=4",
             "identitySources": [
@@ -29449,13 +29541,36 @@
             ],
             "genderSource": "assets/history-local-1994-council.json",
             "reportedElected": true,
-            "winnerSource": "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+            "winnerSource": "https://web.archive.org/web/20220621024806/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
             "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json",
-            "sourceVariant": "柯柄炎"
+            "sourceVariant": "柯柄炎",
+            "winnerSourceStatus": "official-council-supplemental-induction-crosschecked",
+            "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json",
+            "winnerSourceReplayed": "https://web.archive.org/web/20220621024806/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+            "winnerSourcePrior": "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5"
           }
-        ]
+        ],
+        "winnerAdjudication": {
+          "method": "official-council-supplemental-induction-crosschecked",
+          "historicalTerm": 11,
+          "pollingDate": "1988-08-06",
+          "districtNumber": 13,
+          "officialAnnouncementAttachmentLocated": false,
+          "winnerNoticeDate": null,
+          "swornInDate": null,
+          "swearingWindow": [
+            "1988-08-27",
+            "1988-09-02"
+          ],
+          "councilSource": "https://web.archive.org/web/20220621024806/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+          "councilSHA256": "919e3424a8cbbd470aaadbc3bc4677a8541109c9d7aae954c394e6ea2e7deb78",
+          "chronologySource": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+          "chronologySHA256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+          "chronologyPage": 4,
+          "evidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json"
+        }
       },
-      "source_notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第14次临时会明称补选议员柯炳炎宣誓；同一网页的第13区名录作柯柄炎；采用宣誓段原字，并用1994年同区候选人原名及性别核对，不输入精确宣誓日期。"
+      "source_notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第14次临时会明称补选议员柯炳炎宣誓；同一网页的第13区名录作柯柄炎；采用宣誓段原字，并用1994年同区候选人原名及性别核对，不输入精确宣誓日期。 2026-12-26独立复取：第11届议会同届补选宣誓就职纪事与第5/13选区正式名录，以及中选会场次目录独立复核；仅确认已报道姓名对应当届当选。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。"
     },
     {
       "id": "by:council:1987-08-15:屏东县:5",
@@ -29477,7 +29592,7 @@
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
-        "notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第11届第5区名录同列两人；第7次临时会之后的纪事明确标为补选议员并记宣誓。相邻的第2区陈淑玲离任不作为第5区出缺。两人性别对照2005同选区正式资料。",
+        "notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第11届第5区名录同列两人；第7次临时会之后的纪事明确标为补选议员并记宣誓。相邻的第2区陈淑玲离任不作为第5区出缺。两人性别对照2005同选区正式资料。 2026-12-26独立复取：第11届议会同届补选宣誓就职纪事与第5/13选区正式名录，以及中选会场次目录独立复核；仅确认已报道姓名对应当届当选。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。",
         "rows": [
           {
             "number": null,
@@ -29485,7 +29600,7 @@
             "gender": "男",
             "party": null,
             "votes": null,
-            "elected": null,
+            "elected": true,
             "incumbent": null,
             "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=4",
             "identitySources": [
@@ -29494,8 +29609,12 @@
             ],
             "genderSource": "assets/history-local-2005.json",
             "reportedElected": true,
-            "winnerSource": "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
-            "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json"
+            "winnerSource": "https://web.archive.org/web/20220621024806/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+            "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json",
+            "winnerSourceStatus": "official-council-supplemental-induction-crosschecked",
+            "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json",
+            "winnerSourceReplayed": "https://web.archive.org/web/20220621024806/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+            "winnerSourcePrior": "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5"
           },
           {
             "number": null,
@@ -29503,7 +29622,7 @@
             "gender": "男",
             "party": null,
             "votes": null,
-            "elected": null,
+            "elected": true,
             "incumbent": null,
             "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=4",
             "identitySources": [
@@ -29512,12 +29631,32 @@
             ],
             "genderSource": "assets/history-local-2005.json",
             "reportedElected": true,
-            "winnerSource": "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
-            "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json"
+            "winnerSource": "https://web.archive.org/web/20220621024806/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+            "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json",
+            "winnerSourceStatus": "official-council-supplemental-induction-crosschecked",
+            "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json",
+            "winnerSourceReplayed": "https://web.archive.org/web/20220621024806/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+            "winnerSourcePrior": "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5"
           }
-        ]
+        ],
+        "winnerAdjudication": {
+          "method": "official-council-supplemental-induction-crosschecked",
+          "historicalTerm": 11,
+          "pollingDate": "1987-08-15",
+          "districtNumber": 5,
+          "officialAnnouncementAttachmentLocated": false,
+          "winnerNoticeDate": null,
+          "swornInDate": "1987-09-01",
+          "swearingWindow": null,
+          "councilSource": "https://web.archive.org/web/20220621024806/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+          "councilSHA256": "919e3424a8cbbd470aaadbc3bc4677a8541109c9d7aae954c394e6ea2e7deb78",
+          "chronologySource": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+          "chronologySHA256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+          "chronologyPage": 4,
+          "evidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json"
+        }
       },
-      "source_notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第11届第5区名录同列两人；第7次临时会之后的纪事明确标为补选议员并记宣誓。相邻的第2区陈淑玲离任不作为第5区出缺。两人性别对照2005同选区正式资料。"
+      "source_notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第11届第5区名录同列两人；第7次临时会之后的纪事明确标为补选议员并记宣誓。相邻的第2区陈淑玲离任不作为第5区出缺。两人性别对照2005同选区正式资料。 2026-12-26独立复取：第11届议会同届补选宣誓就职纪事与第5/13选区正式名录，以及中选会场次目录独立复核；仅确认已报道姓名对应当届当选。 只裁定当选标记；未取得正式当选公告附件、完整候选票表或法定应补名额，号次、得票、党籍、现任、统计及历史边界仍按原缺项，保留旧研究过程。"
     },
     {
       "id": "by:mayor:1984-06-23:新竹市:all",

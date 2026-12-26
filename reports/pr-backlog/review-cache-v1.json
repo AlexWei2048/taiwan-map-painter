@@ -26615,6 +26615,473 @@
           "queuePinRetained": true
         }
       }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "d339e86c34c3dfa0233713f3961598fc279e42a7",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1386,
+        "releaseHead": "ce171cf800450d6378da266d206c7ea86a675eb0",
+        "mergeSha": "d339e86c34c3dfa0233713f3961598fc279e42a7",
+        "regressionRun": 51911347522,
+        "visualRun": 51911347461,
+        "pagesRun": 51913509581,
+        "verifyLiveRun": 51913510826,
+        "status": "success"
+      },
+      "number": 390,
+      "head": "3daaa3a0af2d5f5589284dfd027f1535b5efe0dc",
+      "reviewId": "20261226-pr390-assembly2005-original-ocr-scope-narrow",
+      "taskKeys": [
+        "2005-national-assembly#old-106-ocr-original-research-delivery",
+        "2005-national-assembly:原高雄县#12-votes-four-statistics-original-research-delivery"
+      ],
+      "dependencies": [
+        {
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045",
+          "kind": "production"
+        },
+        {
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-2005-official-roster.json",
+          "blob": "3c9f7bf84a53dceeae05ae114cee0504948bb6fe",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-2005-supplementary-rank-evidence.json",
+          "blob": "55750d2ab695811d18a8867e47ae8a7d277e25eb",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/evidence.json",
+          "blob": "3867f310a5d18f732c9c57a114d8682ebfd9d878",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/kaohsiung-county.tsv",
+          "blob": "140cf7ed4257a9e726d0dda31c419f61aa85f54b",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "e617a35edaa5d4fe6cf324c5c69e5aec4c5dce9f",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-10/cec-gazette-list10.tsv",
+          "blob": "015c97cff74ae168f6eec51657dcada76391709a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-8/cec-gazette-list8.tsv",
+          "blob": "19ce66d0b83c2251e133398e2ab45ad7e6c29dd9",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/cecbulletin-final-1-2-9.tsv",
+          "blob": "4cdc1b8126949346ce12fd234c0257f2b1aa8b92",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/cec-final-verified-three-lists.tsv",
+          "blob": "be65e242983d60951976da0613d246500d849121",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/cecbulletin-final-3-4-12.tsv",
+          "blob": "68c5caec70e4cd4de2220de783ca5b92d4870731",
+          "kind": "evidence"
+        },
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-assembly2005-gazette-kaohsiung.json",
+          "blob": "f6aef9fa70bbd9b9962c3c8379f09ece41213442",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-pr390-assembly2005-narrow-original-ocr-scope-proof.json",
+          "blob": "c9d559c554ee49d7e271ce0acf4f35de9153dea4",
+          "kind": "audit"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        }
+      ],
+      "exclusions": [
+        "Only original OCR research result; OCR and staged source variants archived, not imported as new candidates or overriding certified formal names, genders, seats, votes.",
+        "55 genuine 2005 national-assembly regular task records remain byte-equivalent at scoped object level between actual public queue and fixed candidate; no task or boundary/independent-roster status removed.",
+        "No new data/geometry; 686 current formal nomination rows/300 elected, nationwide sole legal allocation unchanged.",
+        "2011集集补选当届票表/蔡鋒河性别 and 2008溪州补选同届正式推荐/名册 remain pending, no occurrence or winner inference; actual two task keys retained. County issued-not-cast 4 internal only, not cast or public metric."
+      ],
+      "review": {
+        "proof": "reports/research-handoffs/20261226-pr390-assembly2005-narrow-original-ocr-scope-proof.json",
+        "originalArchive": 1,
+        "formalScope": "106/106 old rank keys exact current image-transcribed source and formal name/gender/page/elected; targeted original visual differences fixed by prior formal stronger source; no new values.",
+        "actualPublic": "15/15 HTTP200 Git exact actual main; candidate report queue changed only outside 55 complete 2005 scoped tasks; direct original official gazette both same bytes; original Kaohsiung PDF 241167 bytes and 12/4 exact.",
+        "retainedTaskKeys": [
+          "05adafc921d7c0ce0bf57fbd",
+          "0bb5da38b18435e0049d422a",
+          "195148f407270d2705b6f0c8",
+          "1a2bc41a22075b07e2f7bf82",
+          "1f005726f69b0979597dc7a3",
+          "216facf284a03c129a80dc19",
+          "221a4d93690935c702759620",
+          "237b71115fdc1f5aea1dfe47",
+          "2435e286c9e8dbd1c0f85f71",
+          "25b4f9c2661fd82dc2ec9ce9",
+          "27b2294a2baf7de6db32c70b",
+          "2b8cf366d6ce3e06555826f7",
+          "3892c29e3132d38f7a23dd58",
+          "41c7e476b0fb3b06199e2e71",
+          "42bf43f3d9d28890031eeb29",
+          "462e94dd541d345b2a5114c2",
+          "47f3c03a8b2249e696dd141e",
+          "4a176df478cd9491bae2862a",
+          "4db446982f7207aa13c3c0a9",
+          "51b29ecac8bcde752bae25be",
+          "5a7e8bbf3aa897e2e63d08ce",
+          "5b1d453ae24d4b92dd4e3a5d",
+          "6646deb1a0d4385144fb303a",
+          "6e433473e6c56382e28f5ec2",
+          "7166bf51954cf3c7bb6a46ef",
+          "71edbb0c253b01bbd2afc573",
+          "7903ed9508d764c6efa185e6",
+          "859f368cc1d3ab991fa970b1",
+          "8a1ed79c74b6bd8a292cff8e",
+          "8a6ab77c9c79c7c3ea1b2a4d",
+          "8bfb7478d945c3b8d73c2e4d",
+          "8ecdf78b22851b81f4a593b7",
+          "923583be3c4f3684bd689f3f",
+          "93698ad88f5c8ca14f4dcaeb",
+          "967c0cd01f24aa5c2c1b9149",
+          "a837b2c2e159252aed9f6593",
+          "a883119e71fe3ec7367e4558",
+          "ab5ffaa70b44a4d29e45f48d",
+          "ade6ee7d4378e886f9bda74b",
+          "aeabf52be9431d44ec1cbcbf",
+          "b13261ad94f6d16c7c5a428c",
+          "b13d507f0373c3e2ad7cd92e",
+          "b920dfaaae1ec7e7b6722d1e",
+          "b94aa60560cedd96599fc767",
+          "bb65ec1aefbe8bc3e16a18b4",
+          "befd3e0169a827f9d2d51f21",
+          "c12df66ac862a5bba8130806",
+          "c330537ce99f606dd8004ba6",
+          "c8c030711728521da76ced97",
+          "deef8553c3909ffd4c2f3dbb",
+          "e3d296f83f6b1038a36c14d1",
+          "e53ab62e9f7e78217fd0a1ea",
+          "e9504975ee4623a45e121348",
+          "e9a4a16ba8208ff7581fb91d",
+          "ffcf84e3607ed88b30f3e203",
+          "by:township:2008-01-19:彰化县:溪州鄉#tickets",
+          "by:township:2011-09-17:南投县:集集鎮#primary-source"
+        ],
+        "netNew": 0,
+        "taskDelta": 0
+      }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "d339e86c34c3dfa0233713f3961598fc279e42a7",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1386,
+        "releaseHead": "ce171cf800450d6378da266d206c7ea86a675eb0",
+        "mergeSha": "d339e86c34c3dfa0233713f3961598fc279e42a7",
+        "regressionRun": 51911347522,
+        "visualRun": 51911347461,
+        "pagesRun": 51913509581,
+        "verifyLiveRun": 51913510826,
+        "status": "success"
+      },
+      "number": 391,
+      "head": "5bc04f1f8a9ca11de2609964ad64677d18677dab",
+      "reviewId": "20261226-pr391-assembly2005-original-ocr-scope-narrow",
+      "taskKeys": [
+        "2005-national-assembly#old-299-ocr-original-research-delivery",
+        "2005-national-assembly#7-ranks-two-replacements-original-research-delivery"
+      ],
+      "dependencies": [
+        {
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045",
+          "kind": "production"
+        },
+        {
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-2005-nomination-text-staging.json",
+          "blob": "186ef1d1cd102d7cb85ee327f5ec173c4b1b6185",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-2005-official-roster.json",
+          "blob": "3c9f7bf84a53dceeae05ae114cee0504948bb6fe",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-2005-supplementary-rank-evidence.json",
+          "blob": "55750d2ab695811d18a8867e47ae8a7d277e25eb",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/evidence.json",
+          "blob": "3867f310a5d18f732c9c57a114d8682ebfd9d878",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/kaohsiung-county.tsv",
+          "blob": "140cf7ed4257a9e726d0dda31c419f61aa85f54b",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "e617a35edaa5d4fe6cf324c5c69e5aec4c5dce9f",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-10/cec-gazette-list10.tsv",
+          "blob": "015c97cff74ae168f6eec51657dcada76391709a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-8/cec-gazette-list8.tsv",
+          "blob": "19ce66d0b83c2251e133398e2ab45ad7e6c29dd9",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/cecbulletin-final-1-2-9.tsv",
+          "blob": "4cdc1b8126949346ce12fd234c0257f2b1aa8b92",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/cec-final-verified-three-lists.tsv",
+          "blob": "be65e242983d60951976da0613d246500d849121",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/cecbulletin-final-3-4-12.tsv",
+          "blob": "68c5caec70e4cd4de2220de783ca5b92d4870731",
+          "kind": "evidence"
+        },
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/assembly2005-final-nominations-integration.md",
+          "blob": "3bce79ea311d9f8389a9a29fbbada0eaa1c2a913",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-assembly2005-gazette-second-batch.json",
+          "blob": "818434b0324d147c67ea174ab7106ca128f6e71a",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-ocr-archive/README.md",
+          "blob": "5ed0ee45d38896d5871615f81fb19dcd463e7218",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-ocr-archive/adjudication.json",
+          "blob": "f9bd62d9581a6e3c309112d155c03c50b36b772b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-ocr-archive/replay.py",
+          "blob": "9b1943194c786e5628f11e8ce5bf9bb37dc1f904",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-pr391-assembly2005-narrow-original-ocr-scope-proof.json",
+          "blob": "578f22a981f8c91cb2ca11de6cb48cc908547ffc",
+          "kind": "audit"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        }
+      ],
+      "exclusions": [
+        "Only original OCR research result; OCR and staged source variants archived, not imported as new candidates or overriding certified formal names, genders, seats, votes.",
+        "55 genuine 2005 national-assembly regular task records remain byte-equivalent at scoped object level between actual public queue and fixed candidate; no task or boundary/independent-roster status removed.",
+        "No new data/geometry; 686 current formal nomination rows/300 elected, nationwide sole legal allocation unchanged.",
+        "Original 83 preliminary party nomination records (82 exact, 1 printed preliminary variant 時龍棣 vs finalized 時龍棟) remain distinguishable, dynamic web hash changed but actual semantic reread succeeds; no initial party nomination used as final result or sex inference."
+      ],
+      "review": {
+        "proof": "reports/research-handoffs/20261226-pr391-assembly2005-narrow-original-ocr-scope-proof.json",
+        "originalArchive": 4,
+        "formalScope": "299/299 old rank keys exact current image-transcribed source and formal name/gender/page/elected; targeted original visual differences fixed by prior formal stronger source; no new values.",
+        "actualPublic": "15/15 HTTP200 Git exact actual main; candidate report queue changed only outside 55 complete 2005 scoped tasks; direct original official gazette both same bytes; official 5/20 news direct, exact seven ranks/two replacements, party source semantic 83 ranks re-read.",
+        "retainedTaskKeys": [
+          "05adafc921d7c0ce0bf57fbd",
+          "0bb5da38b18435e0049d422a",
+          "195148f407270d2705b6f0c8",
+          "1a2bc41a22075b07e2f7bf82",
+          "1f005726f69b0979597dc7a3",
+          "216facf284a03c129a80dc19",
+          "221a4d93690935c702759620",
+          "237b71115fdc1f5aea1dfe47",
+          "2435e286c9e8dbd1c0f85f71",
+          "25b4f9c2661fd82dc2ec9ce9",
+          "27b2294a2baf7de6db32c70b",
+          "2b8cf366d6ce3e06555826f7",
+          "3892c29e3132d38f7a23dd58",
+          "41c7e476b0fb3b06199e2e71",
+          "42bf43f3d9d28890031eeb29",
+          "462e94dd541d345b2a5114c2",
+          "47f3c03a8b2249e696dd141e",
+          "4a176df478cd9491bae2862a",
+          "4db446982f7207aa13c3c0a9",
+          "51b29ecac8bcde752bae25be",
+          "5a7e8bbf3aa897e2e63d08ce",
+          "5b1d453ae24d4b92dd4e3a5d",
+          "6646deb1a0d4385144fb303a",
+          "6e433473e6c56382e28f5ec2",
+          "7166bf51954cf3c7bb6a46ef",
+          "71edbb0c253b01bbd2afc573",
+          "7903ed9508d764c6efa185e6",
+          "859f368cc1d3ab991fa970b1",
+          "8a1ed79c74b6bd8a292cff8e",
+          "8a6ab77c9c79c7c3ea1b2a4d",
+          "8bfb7478d945c3b8d73c2e4d",
+          "8ecdf78b22851b81f4a593b7",
+          "923583be3c4f3684bd689f3f",
+          "93698ad88f5c8ca14f4dcaeb",
+          "967c0cd01f24aa5c2c1b9149",
+          "a837b2c2e159252aed9f6593",
+          "a883119e71fe3ec7367e4558",
+          "ab5ffaa70b44a4d29e45f48d",
+          "ade6ee7d4378e886f9bda74b",
+          "aeabf52be9431d44ec1cbcbf",
+          "b13261ad94f6d16c7c5a428c",
+          "b13d507f0373c3e2ad7cd92e",
+          "b920dfaaae1ec7e7b6722d1e",
+          "b94aa60560cedd96599fc767",
+          "bb65ec1aefbe8bc3e16a18b4",
+          "befd3e0169a827f9d2d51f21",
+          "c12df66ac862a5bba8130806",
+          "c330537ce99f606dd8004ba6",
+          "c8c030711728521da76ced97",
+          "deef8553c3909ffd4c2f3dbb",
+          "e3d296f83f6b1038a36c14d1",
+          "e53ab62e9f7e78217fd0a1ea",
+          "e9504975ee4623a45e121348",
+          "e9a4a16ba8208ff7581fb91d",
+          "ffcf84e3607ed88b30f3e203"
+        ],
+        "netNew": 0,
+        "taskDelta": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"

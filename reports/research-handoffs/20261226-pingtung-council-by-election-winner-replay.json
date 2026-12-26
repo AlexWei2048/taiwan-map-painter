@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "checkedDate": "2026-12-26",
+  "fixedParent": "a28f9f5de42e8b1b3355bd8e10268e1dd8844f98",
+  "office": "council",
+  "nature": "by-election",
+  "historicalCounty": "屏東縣",
+  "sources": {
+    "council11": {
+      "url": "https://web.archive.org/web/20220621024806/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+      "bytes": 61232,
+      "sha256": "919e3424a8cbbd470aaadbc3bc4677a8541109c9d7aae954c394e6ea2e7deb78",
+      "locator": "第11屆議會概況表；第5、13選區名錄，第7、14次臨時會纪事",
+      "observed": [
+        "76.09.01：補選議員王啟敏、陳長源宣誓就職典禮。",
+        "第14次臨時會：77.08.27～77.09.02：補選議員柯炳炎宣誓就職。",
+        "第五選區：林炎樹、王鈺榮、廖文貴、柯清水、王啟敏、陳長源",
+        "第十三選區：翁玉華、柯柄炎"
+      ]
+    },
+    "council14": {
+      "url": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+      "bytes": 65963,
+      "sha256": "b86b86954136eff5f0c7493fd63dc65863516128b1ca1451bbb89ad574a4182b",
+      "locator": "第14屆議會概況表，第5、7、8、9選區名錄，第11、12次臨時會纪事",
+      "observed": [
+        "88.09.26補選五、八、九、七選區議員，林蓮祥、楊嘉慶、潘裕隆、包金蓮、陳惠琴於88.10.03公告當選（四十八位）。",
+        "88.10.07第十四屆補選議員宣誓就職。",
+        "第五選區：蔡侑展、王啟敏、柯清水、張賢珍、林蓮祥、楊嘉慶",
+        "第七選區：王新展/陳惠琴",
+        "第八選區：潘健一/潘裕隆",
+        "第九選區：許阿桃/包金蓮"
+      ]
+    },
+    "cec264": {
+      "url": "https://web.cec.gov.tw/api/file/9f07a6fd-5435-42a6-84b1-12010718c3fc.pdf",
+      "bytes": 370983,
+      "sha256": "004a3860eebd98f3d06de4f6543873accda7005e1016a8d8f50077d166bfe43b",
+      "locator": "第264次會議，報告案3",
+      "observed": "台灣省選舉委員會函報屏東縣議會第十四屆議員第五、第七、第八、第九選舉區缺額補選當選人名單公告；未見姓名附件。"
+    },
+    "chronology": {
+      "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+      "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+      "locator": "PDF第4、11页，1987、1988、1999补选场次目录（不列名单）",
+      "bytes": 1656557,
+      "observed": [
+        "76.08.15 屏東縣議會第11屆議員第5選舉區補選投票",
+        "77.08.06 屏東縣議會第11屆議員第13選舉區補選投票",
+        "88.09.26 屏東縣議會第14屆議員第5、7、8、9選舉區補選投票"
+      ]
+    }
+  },
+  "contests": [
+    {
+      "id": "by:council:1987-08-15:屏东县:5",
+      "date": "1987-08-15",
+      "term": 11,
+      "district": 5,
+      "source": "council11",
+      "chronologyPage": 4,
+      "winnerNoticeDate": null,
+      "swornInDate": "1987-09-01",
+      "swearingWindow": null,
+      "rows": [
+        [
+          "王啟敏",
+          "男"
+        ],
+        [
+          "陳長源",
+          "男"
+        ]
+      ]
+    },
+    {
+      "id": "by:council:1988-08-06:屏东县:13",
+      "date": "1988-08-06",
+      "term": 11,
+      "district": 13,
+      "source": "council11",
+      "chronologyPage": 4,
+      "winnerNoticeDate": null,
+      "swornInDate": null,
+      "swearingWindow": [
+        "1988-08-27",
+        "1988-09-02"
+      ],
+      "rows": [
+        [
+          "柯炳炎",
+          "男",
+          "柯柄炎"
+        ]
+      ]
+    },
+    {
+      "id": "by:council:1999-09-26:屏东县:5",
+      "date": "1999-09-26",
+      "term": 14,
+      "district": 5,
+      "source": "council14",
+      "chronologyPage": 11,
+      "winnerNoticeDate": "1999-10-03",
+      "swornInDate": "1999-10-07",
+      "swearingWindow": null,
+      "rows": [
+        [
+          "林蓮祥",
+          "男"
+        ],
+        [
+          "楊嘉慶",
+          "男"
+        ]
+      ]
+    },
+    {
+      "id": "by:council:1999-09-26:屏东县:7",
+      "date": "1999-09-26",
+      "term": 14,
+      "district": 7,
+      "source": "council14",
+      "chronologyPage": 11,
+      "winnerNoticeDate": "1999-10-03",
+      "swornInDate": "1999-10-07",
+      "swearingWindow": null,
+      "rows": [
+        [
+          "陳惠琴",
+          "女"
+        ]
+      ]
+    },
+    {
+      "id": "by:council:1999-09-26:屏东县:8",
+      "date": "1999-09-26",
+      "term": 14,
+      "district": 8,
+      "source": "council14",
+      "chronologyPage": 11,
+      "winnerNoticeDate": "1999-10-03",
+      "swornInDate": "1999-10-07",
+      "swearingWindow": null,
+      "rows": [
+        [
+          "潘裕隆",
+          "男"
+        ]
+      ]
+    },
+    {
+      "id": "by:council:1999-09-26:屏东县:9",
+      "date": "1999-09-26",
+      "term": 14,
+      "district": 9,
+      "source": "council14",
+      "chronologyPage": 11,
+      "winnerNoticeDate": "1999-10-03",
+      "swornInDate": "1999-10-07",
+      "swearingWindow": null,
+      "rows": [
+        [
+          "包金蓮",
+          "女"
+        ]
+      ]
+    }
+  ],
+  "decision": "旧研究部分名单已有8名，现复取县议会当届明确补选纪事及CEC场次或公告备查，逐人当选由null升为true；第11届明确补选宣誓日期/窗口不作投票或公告日，第14届记载公告当选但未见公告原附件；不认定完整候选名单、法定应补席次或票表完备。姓名、已有性别、党、号次、得票、现任及原统计全不动。原印柯柄炎与宣誓柯炳炎并存。1997年第16区仍未见独立有名直接原件，保留未知。"
+}
