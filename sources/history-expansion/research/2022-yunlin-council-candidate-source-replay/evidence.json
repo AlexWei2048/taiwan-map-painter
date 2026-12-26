@@ -1,0 +1,778 @@
+{
+  "schemaVersion": 1,
+  "year": 2022,
+  "office": "council",
+  "county": "云林县",
+  "electionDate": "2022-11-26",
+  "directReplay": {
+    "path": "sources/history-expansion/research/2022-yunlin-council-candidate-source-replay/root-direct-crosscheck.json",
+    "gitBlob": "d75bedfecf88835d452f3d9dea687da0e8fe4bf9"
+  },
+  "extent": {
+    "districts": 6,
+    "candidates": 69,
+    "validVotes": 365299,
+    "winners": 43,
+    "townships": 20,
+    "townCandidateGroups": 232,
+    "taiwanVotesOriginalRows": 4519
+  },
+  "nccu": {
+    "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O:8::8>:8A888888iii((",
+    "archivedReport": "reports/nccu-candidate-roster-verification-20261201.json",
+    "archivedSHA256": "4fde3cd663c281a08c1c681c522efbdbfa85e64fbe9a549f3973ddb785c4e1a8",
+    "access": "2026-12-26 current indexed full table 69 rows; direct HTTP503/timeout, no fresh byte SHA"
+  },
+  "court": {
+    "url": "https://www.judicial.gov.tw/tw/cp-144-191177-8962e-1.html",
+    "document": "109年度法登他字第20號",
+    "registered": "2020-03-27",
+    "published": "2020-03-30",
+    "access": "official court search index full textual announcement; direct HTTP503; no fresh bytes; supplementary explanation, not required to establish actual 2022 recommendation"
+  },
+  "cecFinal": {
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=009&dataLevel=A&dataType=tickets&deptCode=000&legisId=T1&liCode=0000&prvCode=10&subjectId=T2&themeId=72976331a1ea6b85cfb1ed3380ae5f35&typeId=ELC",
+    "access": "root HTTP200 Nuxt shell 268669 bytes without full result; indexed displayed data only, not claimed direct whole table"
+  },
+  "adjudication": {
+    "candidateId": "cand-47498d9202e4c1608215",
+    "district": 5,
+    "number": 6,
+    "name": "丁慶錡",
+    "originalNCCUParty": "皇君人民政黨",
+    "actualRecommendation": "台灣君民黨",
+    "votes": 563,
+    "elected": false,
+    "taiwanVotesCells": 61,
+    "decision": "保留正式库 2022 党名，不改原NCCU历史原印。2020已更名；2022登记原件与该届正式公报一致，TaiwanVotes同名同区号票值复核。不把2018历史用名回改。"
+  },
+  "districts": [
+    {
+      "number": 1,
+      "candidates": 18,
+      "valid": 80513
+    },
+    {
+      "number": 2,
+      "candidates": 12,
+      "valid": 52383
+    },
+    {
+      "number": 3,
+      "candidates": 14,
+      "valid": 72987
+    },
+    {
+      "number": 4,
+      "candidates": 7,
+      "valid": 50358
+    },
+    {
+      "number": 5,
+      "candidates": 11,
+      "valid": 59406
+    },
+    {
+      "number": 6,
+      "candidates": 7,
+      "valid": 49652
+    }
+  ],
+  "rows": [
+    {
+      "district": 1,
+      "name": "王又民",
+      "number": 1,
+      "gender": "男",
+      "party": "中國國民黨",
+      "votes": 5757,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 1,
+      "name": "陳永修",
+      "number": 2,
+      "gender": "男",
+      "party": "中國國民黨",
+      "votes": 6346,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 1,
+      "name": "林靖冠",
+      "number": 3,
+      "gender": "男",
+      "party": "台灣民眾黨",
+      "votes": 4305,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 1,
+      "name": "江文登",
+      "number": 4,
+      "gender": "男",
+      "party": "民主進步黨",
+      "votes": 5535,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 1,
+      "name": "林聖智",
+      "number": 5,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 1910,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 1,
+      "name": "張光儀",
+      "number": 6,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 1479,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 1,
+      "name": "林岳璋",
+      "number": 7,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 5430,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 1,
+      "name": "周秀月",
+      "number": 8,
+      "gender": "女",
+      "party": "民主進步黨",
+      "votes": 5106,
+      "elected": false,
+      "incumbent": true
+    },
+    {
+      "district": 1,
+      "name": "廖郁賢",
+      "number": 9,
+      "gender": "女",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 3249,
+      "elected": false,
+      "incumbent": true
+    },
+    {
+      "district": 1,
+      "name": "賴淑娞",
+      "number": 10,
+      "gender": "女",
+      "party": "中國國民黨",
+      "votes": 5805,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 1,
+      "name": "鄭自勤",
+      "number": 11,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 1222,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 1,
+      "name": "張維崢",
+      "number": 12,
+      "gender": "男",
+      "party": "民主進步黨",
+      "votes": 7938,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 1,
+      "name": "陳芳盈",
+      "number": 13,
+      "gender": "女",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 5221,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 1,
+      "name": "黃勝志",
+      "number": 14,
+      "gender": "男",
+      "party": "中國國民黨",
+      "votes": 6090,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 1,
+      "name": "黃英學",
+      "number": 15,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 1115,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 1,
+      "name": "呂宜臻",
+      "number": 16,
+      "gender": "女",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 716,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 1,
+      "name": "鍾明馨",
+      "number": 17,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 7145,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 1,
+      "name": "曾博鴻",
+      "number": 18,
+      "gender": "男",
+      "party": "民主進步黨",
+      "votes": 6144,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 2,
+      "name": "彭新銘",
+      "number": 1,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 1640,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 2,
+      "name": "顏忠義",
+      "number": 2,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 6816,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 2,
+      "name": "陳世彬",
+      "number": 3,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 2677,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 2,
+      "name": "張庭綺",
+      "number": 4,
+      "gender": "女",
+      "party": "民主進步黨",
+      "votes": 6215,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 2,
+      "name": "吳錦凉",
+      "number": 5,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 4565,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 2,
+      "name": "蔡東富",
+      "number": 6,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 5990,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 2,
+      "name": "陳志榮",
+      "number": 7,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 741,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 2,
+      "name": "沈銘恭",
+      "number": 8,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 1139,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 2,
+      "name": "簡慈坊",
+      "number": 9,
+      "gender": "女",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 6424,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 2,
+      "name": "王秋足",
+      "number": 10,
+      "gender": "女",
+      "party": "中國國民黨",
+      "votes": 4622,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 2,
+      "name": "賴明源",
+      "number": 11,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 7262,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 2,
+      "name": "吳滄得",
+      "number": 12,
+      "gender": "男",
+      "party": "民主進步黨",
+      "votes": 4292,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 3,
+      "name": "陳乙辰",
+      "number": 1,
+      "gender": "男",
+      "party": "台灣民眾黨",
+      "votes": 5550,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 3,
+      "name": "王鈺齊",
+      "number": 2,
+      "gender": "女",
+      "party": "台灣團結聯盟",
+      "votes": 9036,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 3,
+      "name": "蔡秋敏",
+      "number": 3,
+      "gender": "女",
+      "party": "民主進步黨",
+      "votes": 4132,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 3,
+      "name": "林文彬",
+      "number": 4,
+      "gender": "男",
+      "party": "民主進步黨",
+      "votes": 4739,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 3,
+      "name": "蔡明水",
+      "number": 5,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 5403,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 3,
+      "name": "沈宗隆",
+      "number": 6,
+      "gender": "男",
+      "party": "中國國民黨",
+      "votes": 10883,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 3,
+      "name": "黃美瑤",
+      "number": 7,
+      "gender": "女",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 8618,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 3,
+      "name": "李政峯",
+      "number": 8,
+      "gender": "男",
+      "party": "民主進步黨",
+      "votes": 3372,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 3,
+      "name": "魏順興",
+      "number": 9,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 89,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 3,
+      "name": "張維心",
+      "number": 10,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 6145,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 3,
+      "name": "黃凱",
+      "number": 11,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 6222,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 3,
+      "name": "陳俊龍",
+      "number": 12,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 4995,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 3,
+      "name": "林武正",
+      "number": 13,
+      "gender": "男",
+      "party": "民主進步黨",
+      "votes": 3155,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 3,
+      "name": "林明進",
+      "number": 14,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 648,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 4,
+      "name": "楊國寬",
+      "number": 1,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 6757,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 4,
+      "name": "鄭玲惠",
+      "number": 2,
+      "gender": "女",
+      "party": "民主進步黨",
+      "votes": 6022,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 4,
+      "name": "游淑雲",
+      "number": 3,
+      "gender": "女",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 6557,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 4,
+      "name": "洪如萍",
+      "number": 4,
+      "gender": "女",
+      "party": "民主進步黨",
+      "votes": 6756,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 4,
+      "name": "梁銘忠",
+      "number": 5,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 5147,
+      "elected": false,
+      "incumbent": true
+    },
+    {
+      "district": 4,
+      "name": "廖偉晴",
+      "number": 6,
+      "gender": "男",
+      "party": "中國國民黨",
+      "votes": 8543,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 4,
+      "name": "李明哲",
+      "number": 7,
+      "gender": "男",
+      "party": "中國國民黨",
+      "votes": 10576,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 5,
+      "name": "陳清圳",
+      "number": 1,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 5019,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 5,
+      "name": "張揚科",
+      "number": 2,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 672,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 5,
+      "name": "蔡永富",
+      "number": 3,
+      "gender": "男",
+      "party": "民主進步黨",
+      "votes": 6873,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 5,
+      "name": "顏嘉葦",
+      "number": 4,
+      "gender": "女",
+      "party": "民主進步黨",
+      "votes": 7544,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 5,
+      "name": "吳蕙蘭",
+      "number": 5,
+      "gender": "女",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 9721,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 5,
+      "name": "丁慶錡",
+      "number": 6,
+      "gender": "男",
+      "party": "皇君人民政黨",
+      "votes": 563,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 5,
+      "name": "林深",
+      "number": 7,
+      "gender": "男",
+      "party": "中國國民黨",
+      "votes": 5246,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 5,
+      "name": "王英文",
+      "number": 8,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 1284,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 5,
+      "name": "蘇俊豪",
+      "number": 9,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 7845,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 5,
+      "name": "許留賓",
+      "number": 10,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 5745,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 5,
+      "name": "蘇國瓏",
+      "number": 11,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 8894,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 6,
+      "name": "王新堯",
+      "number": 1,
+      "gender": "男",
+      "party": "台灣民眾黨",
+      "votes": 4908,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 6,
+      "name": "林哲凌",
+      "number": 2,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 5214,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "district": 6,
+      "name": "蕭慧敏",
+      "number": 3,
+      "gender": "女",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 6697,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 6,
+      "name": "蔡咏鍀",
+      "number": 4,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 7008,
+      "elected": true,
+      "incumbent": false
+    },
+    {
+      "district": 6,
+      "name": "黃文祥",
+      "number": 5,
+      "gender": "男",
+      "party": "無黨籍及未經政黨推薦",
+      "votes": 9135,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 6,
+      "name": "蔡孟真",
+      "number": 6,
+      "gender": "女",
+      "party": "民主進步黨",
+      "votes": 7929,
+      "elected": true,
+      "incumbent": true
+    },
+    {
+      "district": 6,
+      "name": "蔡岳儒",
+      "number": 7,
+      "gender": "男",
+      "party": "民主進步黨",
+      "votes": 8761,
+      "elected": true,
+      "incumbent": true
+    }
+  ],
+  "limitations": [
+    "当前原库和选区票表零修改；新增仅候选人逐项核验和232乡镇候选票的附加对账检查。",
+    "台湾Votes聚合与现行数据对账是同CEC来源家族，不独立认证乡镇地理或边界，不新增任何得票、统计、地图范围。",
+    "旧政大原报告和历史不一致情况保留。独立原件2022选区/县乡四项统计、边界与完整source_verification任务仍未通过；不得通过本证据自动取消。"
+  ]
+}

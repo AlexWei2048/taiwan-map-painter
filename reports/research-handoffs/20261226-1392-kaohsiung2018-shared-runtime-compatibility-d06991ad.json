@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "scope": "Candidate only, no formal publication or release action. Shared runtime compatibility and exact new map join.",
+  "base": "c6cc4ce4f7967d8bfd1fec702ec09e6978646cab",
+  "head": "d06991ad70ec41affdcbc727eea1ac423daf4f62",
+  "priorCompatibilityProof": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+  "actualV8": {
+    "fiveMayor2026": {
+      "rows": 3153,
+      "votes": 12734,
+      "statistics": 12612,
+      "sourceLinks": 3153,
+      "maps": 3153,
+      "metricRows": 18918,
+      "perCounty": [
+        {
+          "code": "63000",
+          "sha": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "rows": 456,
+          "votes": 2736,
+          "stats": 1824,
+          "mapped": 456,
+          "combined": 0,
+          "locations": 0,
+          "sourceLinks": 456,
+          "actualMetricRows": 2736,
+          "metricsEqual": true,
+          "allEqual": true,
+          "validation": []
+        },
+        {
+          "code": "64000",
+          "sha": "62752ab9e9422121ede337a69136b93d58145505",
+          "rows": 893,
+          "votes": 4465,
+          "stats": 3572,
+          "mapped": 893,
+          "combined": 0,
+          "locations": 0,
+          "sourceLinks": 893,
+          "actualMetricRows": 5358,
+          "metricsEqual": true,
+          "allEqual": true,
+          "validation": []
+        },
+        {
+          "code": "66000",
+          "sha": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "rows": 625,
+          "votes": 1875,
+          "stats": 2500,
+          "mapped": 625,
+          "combined": 0,
+          "locations": 0,
+          "sourceLinks": 625,
+          "actualMetricRows": 3750,
+          "metricsEqual": true,
+          "allEqual": true,
+          "validation": []
+        },
+        {
+          "code": "67000",
+          "sha": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "rows": 650,
+          "votes": 2600,
+          "stats": 2600,
+          "mapped": 650,
+          "combined": 0,
+          "locations": 0,
+          "sourceLinks": 650,
+          "actualMetricRows": 3900,
+          "metricsEqual": true,
+          "allEqual": true,
+          "validation": []
+        },
+        {
+          "code": "68000",
+          "sha": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "rows": 529,
+          "votes": 1058,
+          "stats": 2116,
+          "mapped": 529,
+          "combined": 0,
+          "locations": 0,
+          "sourceLinks": 529,
+          "actualMetricRows": 3174,
+          "metricsEqual": true,
+          "allEqual": true,
+          "validation": []
+        }
+      ],
+      "allDeepEqual": true,
+      "actualPins": [
+        {
+          "path": "assets/village-elections/2026-mayor-regional/63000.json",
+          "sha": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/64000.json",
+          "sha": "62752ab9e9422121ede337a69136b93d58145505",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/66000.json",
+          "sha": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/67000.json",
+          "sha": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/68000.json",
+          "sha": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/map-villages-current-1.json",
+          "sha": "085057159172a52deaf5da7cda71a16e8c3897b4",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/map-villages-current-2.json",
+          "sha": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/map-villages-current-4.json",
+          "sha": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/map-villages-current-5.json",
+          "sha": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "village-geometry-repair.js",
+          "sha": "d63f0782abcfb4038db20997022854b9823fc9bd",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/village-dated-geometry-repairs.json",
+          "sha": "fb3d62bfda79310c3e0bc9b2e653b5c76152348e",
+          "unchangedInExactDiff": true
+        }
+      ]
+    },
+    "kaohsiung2018": {
+      "mapsAdded": 600,
+      "positive": 520,
+      "zero": 80,
+      "relatedVoteCells": 3120,
+      "relatedStatistics": 2400,
+      "newVotes": 0,
+      "newStatistics": 0,
+      "perBallot": [
+        {
+          "k": "mayor-regional",
+          "old": 735,
+          "new": 885,
+          "oldAllExact": true,
+          "oldFeatureExact": true,
+          "rawEqual": true,
+          "rawMergedEquals": true,
+          "candidatesEqual": true,
+          "combinedEqual": true,
+          "displayOnlyEqual": true,
+          "newPositive": 150,
+          "newZero": 0,
+          "newVoteCells": 600,
+          "newStats": 600,
+          "proofExact": true,
+          "held": [
+            {
+              "code": "64000050069",
+              "name": "港新里",
+              "matched": false
+            },
+            {
+              "code": "64000050073",
+              "name": "博惠里",
+              "matched": false
+            },
+            {
+              "code": "64000080037",
+              "name": "安祥里",
+              "matched": false
+            },
+            {
+              "code": "64000080041",
+              "name": "五權里",
+              "matched": false
+            },
+            {
+              "code": "64000080042",
+              "name": "民主里",
+              "matched": false
+            }
+          ],
+          "oldErrors": [],
+          "newErrors": []
+        },
+        {
+          "k": "council-regional",
+          "old": 735,
+          "new": 885,
+          "oldAllExact": true,
+          "oldFeatureExact": true,
+          "rawEqual": true,
+          "rawMergedEquals": true,
+          "candidatesEqual": true,
+          "combinedEqual": true,
+          "displayOnlyEqual": true,
+          "newPositive": 150,
+          "newZero": 0,
+          "newVoteCells": 1602,
+          "newStats": 600,
+          "proofExact": true,
+          "held": [
+            {
+              "code": "64000050069",
+              "name": "港新里",
+              "matched": false
+            },
+            {
+              "code": "64000050073",
+              "name": "博惠里",
+              "matched": false
+            },
+            {
+              "code": "64000080037",
+              "name": "安祥里",
+              "matched": false
+            },
+            {
+              "code": "64000080041",
+              "name": "五權里",
+              "matched": false
+            },
+            {
+              "code": "64000080042",
+              "name": "民主里",
+              "matched": false
+            }
+          ],
+          "oldErrors": [],
+          "newErrors": []
+        },
+        {
+          "k": "council-plains",
+          "old": 735,
+          "new": 885,
+          "oldAllExact": true,
+          "oldFeatureExact": true,
+          "rawEqual": true,
+          "rawMergedEquals": true,
+          "candidatesEqual": true,
+          "combinedEqual": true,
+          "displayOnlyEqual": true,
+          "newPositive": 111,
+          "newZero": 39,
+          "newVoteCells": 450,
+          "newStats": 600,
+          "proofExact": true,
+          "held": [
+            {
+              "code": "64000050069",
+              "name": "港新里",
+              "matched": false
+            },
+            {
+              "code": "64000050073",
+              "name": "博惠里",
+              "matched": false
+            },
+            {
+              "code": "64000080037",
+              "name": "安祥里",
+              "matched": false
+            },
+            {
+              "code": "64000080041",
+              "name": "五權里",
+              "matched": false
+            },
+            {
+              "code": "64000080042",
+              "name": "民主里",
+              "matched": false
+            }
+          ],
+          "oldErrors": [],
+          "newErrors": []
+        },
+        {
+          "k": "council-mountain",
+          "old": 735,
+          "new": 885,
+          "oldAllExact": true,
+          "oldFeatureExact": true,
+          "rawEqual": true,
+          "rawMergedEquals": true,
+          "candidatesEqual": true,
+          "combinedEqual": true,
+          "displayOnlyEqual": true,
+          "newPositive": 109,
+          "newZero": 41,
+          "newVoteCells": 468,
+          "newStats": 600,
+          "proofExact": true,
+          "held": [
+            {
+              "code": "64000050069",
+              "name": "港新里",
+              "matched": false
+            },
+            {
+              "code": "64000050073",
+              "name": "博惠里",
+              "matched": false
+            },
+            {
+              "code": "64000080037",
+              "name": "安祥里",
+              "matched": false
+            },
+            {
+              "code": "64000080041",
+              "name": "五權里",
+              "matched": false
+            },
+            {
+              "code": "64000080042",
+              "name": "民主里",
+              "matched": false
+            }
+          ],
+          "oldErrors": [],
+          "newErrors": []
+        }
+      ],
+      "geometryPins": [
+        [
+          "assets/village-history/2018-11-30/64000-reference-precision.json",
+          "b3d3cdc0b091b196d59045215386ec133ae2bbd8"
+        ],
+        [
+          "assets/village-history/2018-11-30/64000-unlisted-scope-reference.json",
+          "2c0ae8834f6e1a1b9f447b134ebd1ffc0d352473"
+        ]
+      ],
+      "proof": {
+        "path": "reports/research-handoffs/20261226-2018-kaohsiung-unlisted-scope-reference/proof.json",
+        "sha": "f802b2bf50c35eb33194c2e5129a0472235b37b7"
+      },
+      "historicalReferenceDate": "2018-11-30",
+      "electionDate": "2018-11-24",
+      "exactElectionDayBoundary": false
+    }
+  },
+  "geographyRelationCompatibility": {
+    "allEightAdministrativeEventsDeepEqual": true,
+    "sourcePathsUnchanged": true,
+    "originalRows": [
+      {
+        "number": 843,
+        "count": 17,
+        "exact": true,
+        "allNoTransfer": true
+      },
+      {
+        "number": 844,
+        "count": 10,
+        "exact": true,
+        "allNoTransfer": true
+      },
+      {
+        "number": 845,
+        "count": 4,
+        "exact": true,
+        "allNoTransfer": true
+      }
+    ],
+    "originalAndReplayPins": [
+      [
+        "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/observed-neighborhood-crosswalk.json",
+        "60be7451238f71cba2009953770c54b415c59e10"
+      ],
+      [
+        "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/crosswalk.json",
+        "e179204b5062edc793c90f1a1efd71f03d724fc3"
+      ],
+      [
+        "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/crosswalk.json",
+        "b986a196aad7172bad3cecddeaf3aecf12f0f7dc"
+      ],
+      [
+        "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+        "7063452376cb67fdaa7418c1f8a90a1b893b44ce"
+      ],
+      [
+        "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+        "733320e9ed73412e9a3fbf4e5e78960da66bc946"
+      ],
+      [
+        "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+        "8eed9ecdff80eed2bf825b3026f7ff58aa02352a"
+      ]
+    ],
+    "relationValues": [
+      {
+        "field": "fongshanChenggongNeighborhoodTransferEvidence",
+        "equal": true,
+        "value": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "鳳山區",
+          "researchPR": 889,
+          "observedRelationCount": 17,
+          "originalPageCount": 19,
+          "originalLocator": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        }
+      },
+      {
+        "field": "nanzihHongyiNeighborhoodTransferEvidence",
+        "equal": true,
+        "value": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "楠梓區",
+          "researchPR": 889,
+          "observedRelationCount": 10,
+          "originalPageCount": 17,
+          "originalLocator": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        }
+      },
+      {
+        "field": "nanzihQingfengRetainedNeighborhoodEvidence",
+        "equal": true,
+        "value": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "楠梓區",
+          "researchPRs": [
+            855,
+            889
+          ],
+          "duplicateArchivePR": 845,
+          "observedRelationCount": 12,
+          "originalPageCount": 168,
+          "detailedRecordPageCount": 168,
+          "originalLocator": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        }
+      }
+    ],
+    "scope": "31 original narrow relations, #845 4 only, no vote transfer, no legal precinct or legal boundary."
+  },
+  "receiptDependencies": [
+    {
+      "number": 814,
+      "receiptEqual": true,
+      "changedPins": [
+        [
+          "history-villages.js",
+          "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde",
+          "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde",
+          "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7"
+        ],
+        [
+          "history-village-core.js",
+          "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d",
+          "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d",
+          "4d76a2b3469d7686ce4e6137dcd704224f66c4db"
+        ]
+      ],
+      "otherChanged": []
+    },
+    {
+      "number": 815,
+      "receiptEqual": true,
+      "changedPins": [
+        [
+          "history-villages.js",
+          "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde",
+          "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde",
+          "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7"
+        ],
+        [
+          "history-village-core.js",
+          "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d",
+          "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d",
+          "4d76a2b3469d7686ce4e6137dcd704224f66c4db"
+        ]
+      ],
+      "otherChanged": []
+    },
+    {
+      "number": 816,
+      "receiptEqual": true,
+      "changedPins": [
+        [
+          "history-villages.js",
+          "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde",
+          "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde",
+          "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7"
+        ],
+        [
+          "history-village-core.js",
+          "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d",
+          "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d",
+          "4d76a2b3469d7686ce4e6137dcd704224f66c4db"
+        ]
+      ],
+      "otherChanged": []
+    },
+    {
+      "number": 817,
+      "receiptEqual": true,
+      "changedPins": [
+        [
+          "history-villages.js",
+          "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde",
+          "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde",
+          "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7"
+        ],
+        [
+          "history-village-core.js",
+          "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d",
+          "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d",
+          "4d76a2b3469d7686ce4e6137dcd704224f66c4db"
+        ]
+      ],
+      "otherChanged": []
+    },
+    {
+      "number": 843,
+      "receiptEqual": true,
+      "changedPins": [
+        [
+          "assets/village-geography.json",
+          "30eb975b568e25ff93263c241b28349f85247062",
+          "30eb975b568e25ff93263c241b28349f85247062",
+          "3d8b0d630ad35d0f281a72a67f4d2bca67a88076"
+        ]
+      ],
+      "otherChanged": []
+    },
+    {
+      "number": 844,
+      "receiptEqual": true,
+      "changedPins": [
+        [
+          "assets/village-geography.json",
+          "30eb975b568e25ff93263c241b28349f85247062",
+          "30eb975b568e25ff93263c241b28349f85247062",
+          "3d8b0d630ad35d0f281a72a67f4d2bca67a88076"
+        ]
+      ],
+      "otherChanged": []
+    },
+    {
+      "number": 845,
+      "receiptEqual": true,
+      "changedPins": [
+        [
+          "assets/village-geography.json",
+          "30eb975b568e25ff93263c241b28349f85247062",
+          "30eb975b568e25ff93263c241b28349f85247062",
+          "3d8b0d630ad35d0f281a72a67f4d2bca67a88076"
+        ]
+      ],
+      "otherChanged": []
+    }
+  ],
+  "limits": "Only actual scope equality; no unrelated stale pin replacement. Raw 2018 official external source and geometrical GIS are documented in pinned upstream proof; this replay does not claim fresh independent downloading or browser verification."
+}

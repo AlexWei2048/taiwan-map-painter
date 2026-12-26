@@ -1,0 +1,24 @@
+'use strict';
+const {test}=require('node:test'),A=require('node:assert/strict'),V=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),g=require('../assets/village-geography.json'),P=require('../reports/research-handoffs/20261226-2008-taidong-taixi-glyph-scope/proof.json'),fs=require('node:fs'),crypto=require('node:crypto');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+test('2008 two original CEC county-only RIS parent aliases and one exact Taixi village glyph restore 65 historical references independently',()=>{
+ let links=0,cells=0,stats=0,positive=0,zero=0;
+ for(const [cc,q] of Object.entries(P.shards)){
+  const geom=P.geometry[cc],old=read(geom.file);A.equal(hash(geom.file),geom.sha256);A.equal(old.length,geom.oldFeatureCount);A.equal(geom.zeroSymmetricDifference,geom.targetValid);A.equal(geom.positiveOverlap,0);
+  let f=old;if(cc==='10009'){const x=geom.extra,extra=read(x.file),prior=read(x.referenceFile).find(g=>g.id===x.code);A.equal(hash(x.file),x.sha256);A.equal(hash(x.referenceFile),x.referenceSHA256);A.equal(extra.length,1);A.equal(extra[0].d,prior.d);A.equal(extra[0].nameOfficial,'台西村');A.equal(extra[0].geoOriginalId,'10009160001');A.equal(x.positiveOverlap,0);f=[...old,...extra];}
+  for(const [b,p] of Object.entries(q)){
+   const s=read(p.path),wanted=p.rows.filter(x=>x.newLink);if(!wanted.length){A.ok(!s.taidongTaixi2008Reference);continue;}
+   const before={...s,taidongTaixi2008Reference:undefined},m0=V.shardReferenceMatches(before,old),m=V.shardReferenceMatches(s,f),plan=V.shardGeometrySelection(g,s),plan0=V.shardGeometrySelection(g,before);
+   A.equal(plan.date,'2011-01-01');A.equal(plan.exactElectionDayBoundary,false);A.equal(plan.sha256,plan0.sha256);A.deepEqual(plan.files,cc==='10009'?[geom.file,geom.extra.file]:[geom.file]);A.deepEqual(plan0.files,[geom.file]);A.equal(m.size,m0.size+wanted.length);A.deepEqual([...m].slice(0,m0.size),[...m0]);A.deepEqual(V.shardCombinedReferences(s,f),V.shardCombinedReferences(before,old));A.deepEqual(V.validate(s),[]);A.deepEqual(R.reconcile(s),R.reconcile(before));A.equal(hash(s.taidongTaixi2008Reference.proofFile),s.taidongTaixi2008Reference.proofSHA256);
+   for(const r of wanted){const u=s.units.find(x=>x.id===r.id),x=m.get(u.id);A.ok(!m0.has(u.id));A.equal(x.id,r.geoId);A.equal(x.townId,cc==='10014'?'10014010':'10009160');A.equal(u.townCode,r.townCode);A.equal(u.nameOfficial,r.nameOfficial);A.equal(x.nameOfficial,r.geoNameOfficial);A.equal(u.sourceCode,null);A.equal(u.unitType,'village');A.deepEqual(u.memberSourceCodes,[]);A.deepEqual(u.votes,r.votes);A.deepEqual(u.statistics,r.statistics);links++;cells+=u.votes.length;stats+=Object.keys(u.statistics).length;if(u.statistics.valid_votes===0){zero++;A.equal(V.result(u,s.candidates).leaders.length,0)}else positive++;}
+   const bad=structuredClone(s);bad.units.find(u=>u.id===wanted[0].id).townOfficial='not original';A.deepEqual(V.shardReferenceMatches(bad,f),m0);A.ok(R.reconcile(bad).issues.length>0);
+   const wrong=structuredClone(s);wrong.taidongTaixi2008Reference.unitCodes[wanted[0].id]='00000000000';A.deepEqual(V.shardReferenceMatches(wrong,f),m0);A.ok(R.reconcile(wrong).issues.length>0);
+   A.deepEqual(V.shardReferenceMatches(s,f.filter(x=>x.id!==wanted[0].geoId)),m0);
+   if(cc==='10009'){const r={...g,taidongTaixi2008Reference:{...g.taidongTaixi2008Reference,extraSHA256:'wrong'}};A.deepEqual(V.shardGeometrySelection(r,s),plan0);}
+  }
+ }
+ A.deepEqual([links,cells,stats,positive,zero],[65,150,260,63,2]);A.equal(P.rosterExactPeriods,12);A.equal(P.rosterEntries,61);
+});
+test('dedicated map revisions preserve old graph bytes and unrelated ballots',()=>{
+ const u=fs.readFileSync('history-villages.js','utf8'),l=fs.readFileSync('history-loader.js','utf8'),e=['index.html','map-v60.html'].map(p=>fs.readFileSync(p,'utf8').match(/history-loader[.]js[?]v=([^"']+)/)[1]);A.equal(e[0],e[1]);A.ok(e[0].includes('-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1'));A.ok(l.includes('-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1'));const exact=["assets/village-elections/2008-president-regional/10014.json","assets/village-elections/2008-president-regional/10009.json","assets/village-elections/2008-legislative-regional/10009.json","assets/village-elections/2008-legislative-party/10009.json","assets/village-elections/2008-legislative-plains/10009.json","assets/village-elections/2008-legislative-mountain/10009.json"];A.ok(u.includes(JSON.stringify(exact)+".includes(entry.file)?'?v=20261226-taidong-taixi2008-glyph-v1'"));A.ok(u.includes("path==='assets/village-history/2011-01-01/10009-2008-taixi-glyph-one-reference.json'?'?v=20261226-taidong-taixi2008-glyph-v1'"));
+});

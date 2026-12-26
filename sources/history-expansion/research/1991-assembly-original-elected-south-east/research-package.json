@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "b6f85a200602748bc543e336b237ea15d20b8684",
+  "batchId": "pr168-1991-first-winner-southeast-minority-runtime",
+  "owner": "蛋卷",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "119a05a58c766e9fcc79b1e9",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "227efe57fdbe4dc163ecd4fd",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "35fdcc57bfb311ac7f1ba69b",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "43d1e3a3d5af7f8c1a72376a",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "4aa8912e4b7cce7dc7cc4c33",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "553769408a632ae3934fb278",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "5b23ad53d03faadc261a30e8",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "8befdf79881ba2b151e40c76",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "af94f660ac1949eee5554d5f",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "b1db0558549e0b7b5b6f9e1d",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "de3d6b98c691904af497c20b",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "fd01285c781a63f1c07d9ad3",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "supplemental:1991-12-21:national-assembly:plains-mountain:initial-winner-runtime",
+      "scope": "全国平地及山地少数民族首次当选范围，队列无独立同名旧任务"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "CEC-38157-SOUTHEAST",
+      "rawPath": "raw/cec-38157.pdf",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+      "locator": "八十中選一字第三八一五七號，1991-12-28。公報第34卷第1期印52–55，物理6下半、7–8、9上段；号次为名录索引，原公告不印号次。",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "specializedCandidate": "southeast-runtime-candidates.json",
+  "candidates": [],
+  "checks": [
+    {
+      "id": "pr168-original-winner-scope",
+      "kind": "sum",
+      "parts": [
+        55,
+        10,
+        6
+      ],
+      "total": 71
+    },
+    {
+      "id": "merged-516-overlap-not-additive",
+      "kind": "sum",
+      "parts": [
+        3,
+        23
+      ],
+      "total": 26
+    }
+  ],
+  "remaining": [
+    "非本PR首次公告的71条其他已筛范围，不在本PR提交",
+    "不认证完整落选名录、票数、性别、推荐、疆界或后来递补",
+    "合并 #516 的26项既有证据只核采纳状态，不新增候选人票数或再次转录"
+  ],
+  "files": [
+    {
+      "path": "raw/cec-38157.pdf",
+      "role": "raw",
+      "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb"
+    },
+    {
+      "path": "notice-structured.json",
+      "role": "structured",
+      "sha256": "5735349cf9b4bb921691c65ddaa3d20148d76c2dd242263d786511f15d1f969c"
+    },
+    {
+      "path": "merged-516-crosscheck-source.json",
+      "role": "evidence",
+      "sha256": "25d1c0e098d034012f5c52dc49ff9a981dde6cbea8be7e1a366ca39efc49a97f"
+    },
+    {
+      "path": "intake-evidence.json",
+      "role": "evidence",
+      "sha256": "1d37b85505374cd2e49e76d76749351e6647a11c1891327e3c388eb0fb0a4a8c"
+    },
+    {
+      "path": "southeast-runtime-candidates.json",
+      "role": "candidate",
+      "sha256": "426c8b252b6545ea20cd007b5b19190ee903faf8538889de1573ce116e4974d3"
+    },
+    {
+      "path": "intake-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "ac5e5e1c571fddd7d849935ee7728db41d70d564c94c3494434db6edc38c9a71"
+    },
+    {
+      "path": "audit-southeast.cjs",
+      "role": "replay",
+      "sha256": "9af0506249a73ae003bfab88cba8da9c8eb32fd2711a546d1d2c37a14a2333a2"
+    },
+    {
+      "path": "intake-remaining.json",
+      "role": "remaining",
+      "sha256": "845917654a2d0a8912cf4bee7bd1f2c0f4261de39017db8f36bc1ff4c45f7168"
+    }
+  ]
+}
