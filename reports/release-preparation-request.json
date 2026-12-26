@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261226-lanyu1994-township-council-villages-v1",
+  "reviewRevision": "20261226-lanyu1994-township-council-villages-v2-manifest-count-contract",
   "release": "release/20261226-lanyu1994-township-council-villages",
   "base": "a10678b59864133f8c3186c65ada247f3a07b8a4",
   "acceptedCandidates": [
@@ -13,6 +13,7 @@
   "remaining": [
     "#1383 独立线上main a10678b tree ed7f15ab，与下一候选父固定f1a09769完全一致；Pages51901258836/verify-live51901260399/preflight51901423449 success，20/20公开文件，头份29竹南21员林40实测、澎湖望安798/87.60%、县19516不变；450地图+1旧票纠正；#108/#297 dispatcher51901522571 acceptance/freeze/reconcile全success且#108与#297真实closed，45原任务原样留，dashboard75开放/67研究。",
     "1994-01-29 兰屿乡长原四村8票16统计，母乡官方年鉴及正式源文件姓名号次谢朱明507落选、廖班佳676当选、1796/1245/1183/62精确。四村椰油、紅頭、東清、朗島直接原报印，不从父总额反推。D14山地议员兰屿四村8票16统计，643/460、1652/1158/1103/55，母D14 683/533、1900/1281/1216/65，台东市/绿岛残差248/123/113/10及40/73仅证据留存，绝不分配、不宣称全选区。两票种独立、部分县/选区范围，原父表未改，实际新增8原统计单元16票32统计，档案原图历史SHA7a1e…；本轮视觉实际复阅，直链403未声称字节重取。",
-    "单例四个2011参考图准确码名，13期RIS真实归档SHA、原TopoJSON再渲染4路径逐字一致、6对0重叠，另建立两个独立Jan29 scope专属版本，两票8图，不挪用Dec两个scope；历史参考非投票日法律界线。原registry/manifest其它对象深等、前450图与澎湖cache、以前33receipt证据保持。重基专项21/21+两生产审计25/27无issues实际通过；待正式生成、全保护、Pages及实际浏览器。绝不把部分县当整县或整票种已完整。"
+    "单例四个2011参考图准确码名，13期RIS真实归档SHA、原TopoJSON再渲染4路径逐字一致、6对0重叠，另建立两个独立Jan29 scope专属版本，两票8图，不挪用Dec两个scope；历史参考非投票日法律界线。原registry/manifest其它对象深等、前450图与澎湖cache、以前33receipt证据保持。重基专项21/21+两生产审计25/27无issues实际通过；待正式生成、全保护、Pages及实际浏览器。绝不把部分县当整县或整票种已完整。",
+    "First generation51902285035 and migration51902285038 failed required manifest global counts (unitCount/candidateVoteCells not provided). Fixed actual per-dataset counts 4/8, explicit partial metadata and expectedVillageCount:null, 97 original datasets retained exact objects, no test weakening; re-run generation/preflight. Source proof/values/geometry not changed."
   ]
 }
