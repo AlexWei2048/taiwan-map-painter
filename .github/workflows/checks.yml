@@ -35,7 +35,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        pattern: ['^[2I]', '^H', '^[CF]', '^[MN]', '^[ATP]', '^O', '^[BDEGJKLQRSUVWXYZ]']
+        pattern: ['^[12I]', '^H', '^[CF]', '^[MN]', '^[ATP]', '^O', '^[BDEGJKLQRSUVWXYZ]']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
