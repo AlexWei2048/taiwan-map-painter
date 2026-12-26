@@ -1,0 +1,118 @@
+{
+  "state": "research_preprocessed_pending_independent_acceptance",
+  "baseMain": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "sourceResearchHead": "e367e00970e3582f851699b5a848346eb3abc349",
+  "taskKeys": [
+    "village:2026-council-regional:64000:source:2026-mayor:64000:仁武區",
+    "village:2026-council-regional:64000:source:2026-mayor:64000:左營區",
+    "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+    "village:2026-council-regional:64000:source:2026-mayor:64000:那瑪夏區",
+    "village:2026-council-regional:64000:source:2026-mayor:64000:鳳山區",
+    "village:2026-council-regional:64000:source:2026-mayor:64000:鹽埕區",
+    "village:2026-council-regional:64000:source:2026-mayor:64000:鼓山區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:仁武區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:左營區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:那瑪夏區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:鹽埕區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:鼓山區",
+    "village:2026-township-regional:64000:source:2026-mayor:64000:那瑪夏區"
+  ],
+  "candidateOutput": {
+    "path": "geography-intake.json.gz",
+    "sha256": "325287c3b84947e44db337957d1eb47bf2b1568b1ac70c19298d03da39fe4f4b",
+    "uncompressedSha256": "6d68ea838d4a191b60acdc9ebdc9a21b602d773a490613fff17beac4d61e4e7d"
+  },
+  "coarseGeographyAlreadyOnMainAndLive": 8,
+  "fullSuggestedEventAddendumOnly": {
+    "candidateChange": [
+      "左营区",
+      [
+        "福山里"
+      ],
+      [
+        "福山里",
+        "福荣里",
+        "福华里",
+        "福爱里"
+      ]
+    ],
+    "expectedAbsentSourceVillage": "福山里",
+    "sourceDocumentIds": [
+      "pdf-a204388fa62eb061",
+      "pdf-796a5509bf163bd2"
+    ],
+    "supersededBeforeEffectiveDate": "福檳里",
+    "treatRetainedNameAsBoundaryContinuity": false,
+    "verification": "official_correcting_notice_and_election_day_directory"
+  },
+  "normalizedExistingRelationCount": 479,
+  "scopeCounts": {
+    "explicit_neighbor": 236,
+    "not_checked_in_crosswalk": 211,
+    "ordinary_whole_village_scope": 14,
+    "vacant_neighborhood": 1,
+    "village_label_only": 17
+  },
+  "fullV2Ready": false,
+  "blockedFromV2Ready": "Full address-level primary archives are not re-published in research branch; independent raw-file replay remains required.",
+  "rawEvidenceReplay": {
+    "fushan_legal": {
+      "matchedSourceFiles": 2,
+      "reconciledCurrentOrHistoricalRows": 9,
+      "officialVillageCodes": 4,
+      "status": "passed"
+    },
+    "nanzih_fongshan_files": [
+      {
+        "file": "qf.pdf",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/225/RelFile/80503/521176/0fa2bd94-0b6c-4322-a241-ecebe3207242.pdf",
+        "expectedSha256": "479d0ec6d646c1cd24837a97ef6d46ef873873f92027c209274ef4c7276b1bd8",
+        "state": "bytes_matched"
+      },
+      {
+        "file": "hn.pdf",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/225/RelFile/80503/521176/14051a74-e08c-41aa-8b0f-331e2919a118.pdf",
+        "expectedSha256": "71117c41eb09098e582385311ebc829c3f9684d69467161c60927fd43789ea9b",
+        "state": "bytes_matched"
+      },
+      {
+        "file": "fs.pdf",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/236/RelFile/15471/528718/28d07b0e-5fe5-4a39-8801-cea5dc1085bf.pdf",
+        "expectedSha256": "fe4634cc3f404fc1c88041af66d82632820bef74f2855feee9631a80f8212af6",
+        "state": "bytes_matched"
+      },
+      {
+        "file": "nz1.pdf",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/225/RelFile/80503/528854/a1a77ced-b0f9-44a9-86a6-68c373f03fac.pdf",
+        "expectedSha256": "2c71ae7b2fc4dace4b1574810c3794e8c2fff47bfb2c3ba7688925f33c0372f3",
+        "state": "bytes_matched"
+      },
+      {
+        "file": "nz2.pdf",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/225/RelFile/80503/528854/a86ee4cb-4d35-4106-9414-f027569c755d.pdf",
+        "expectedSha256": "6dfcc708877028ac5a2ed33957971d16d53c86719692cf1c5b9ea165e4c5791b",
+        "state": "bytes_matched"
+      },
+      {
+        "file": "nz3.pdf",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/225/RelFile/80503/528854/dcde9e2d-c411-4263-b116-4442c53bb7b3.pdf",
+        "expectedSha256": "d2fe3a725d009179d940a8429f0b3a9f8a3b66c0f29dbc3f9ffff7acba4db61f",
+        "state": "not_revalidated_this_run"
+      },
+      {
+        "file": "nz4.pdf",
+        "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/225/RelFile/80503/528854/4b868de5-3ff2-4ec5-9d6f-8cb759e6ac4d.pdf",
+        "expectedSha256": "cc12e3516c9d96eb552a8a551dce5c39d31ec55114da362b89d3d35494685b1f",
+        "state": "not_revalidated_this_run"
+      }
+    ]
+  },
+  "liveGeographySha256": "4d515e5ab690b18e04393f0ba3eda658bdc35e25ba786d58df2c76a20f5090fc",
+  "productionWrite": false,
+  "separatelyDeliverable": [
+    "fushan_legal_name_correction_review",
+    "crosswalk_research_format_conversion"
+  ]
+}
