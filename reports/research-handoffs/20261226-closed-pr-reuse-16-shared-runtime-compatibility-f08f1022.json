@@ -1,0 +1,1040 @@
+{
+  "schemaVersion": 1,
+  "scope": "Compatibility revalidation of twelve already closed reuse scopes and four priority part2, no PR-state or data task change",
+  "actualPublishedBaseline": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+  "candidateHead": "f08f1022300f88a695962206122fbb636f9a524b",
+  "candidateTree": "8385ee1b7339cb2ffa5bfdb2d32eb5ba4458481c",
+  "actualV8": {
+    "douliu1990": {
+      "wholeCoverageEqual": true,
+      "sourcePins": [
+        [
+          "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+          "0c005678d4dfa1be3b0403855b2e239ba24c9e34"
+        ],
+        [
+          "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+          "b5c9ab5d46ba6cda801961d428d9751b44f035bb"
+        ],
+        [
+          "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+          "ac4308897df1560d70650604a29fcfefa10aeac6"
+        ],
+        [
+          "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+          "eb94b7692c88b7ba9499c217e0764db6978f8728"
+        ],
+        [
+          "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+          "b1421febb786eda8135147eebfa6479a5ae93f09"
+        ],
+        [
+          "sources/history-expansion/penghu-1990-review.json",
+          "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+        ],
+        [
+          "sources/history-expansion/taitung-1990-local-winners-review.json",
+          "e0222f0b3aafbf5628d19082ef995bea720db684"
+        ],
+        [
+          "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+          "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+        ],
+        [
+          "sources/history-expansion/township-taipei-1990-official.json",
+          "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162"
+        ],
+        [
+          "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+          "f48b94ed3b71c9c9e20a0b08f4e305e192c70125"
+        ],
+        [
+          "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+          "efa1893414f769a6213baaba93a601eef0cfef93"
+        ],
+        [
+          "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+          "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05"
+        ],
+        [
+          "sources/history-expansion/township-yilan-1990-official.json",
+          "f794d1173417f6f9deac6a176e9995be3e9a7b3f"
+        ],
+        [
+          "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json",
+          "013e5a16b2f8f112bca47b85f5532a418228f367"
+        ],
+        [
+          "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+          "73f297c97e14a1e8b9dee4dba8a2fb518b378149"
+        ],
+        [
+          "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+          "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+        ],
+        [
+          "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+          "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+        ],
+        [
+          "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+          "24d1f51c08754b2b5ac695c6cbee26a17ff8b311"
+        ],
+        [
+          "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+          "2d26ae0d0ed13999b65565e697588fc79eb370e1"
+        ],
+        [
+          "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+          "2862f913195b4f42350ae283700e25b0fc81d249"
+        ],
+        [
+          "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+          "16b800516be9bd1fbb429dde3cbb0a2039bd694c"
+        ],
+        [
+          "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+          "a542605d24bd1197e7799709bcb0deb4d83742ac"
+        ],
+        [
+          "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+        ],
+        [
+          "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+          "f526b8f6029d58a867e49bc88f0d178e3c529fe8"
+        ],
+        [
+          "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+          "f13a96977b9ee25a603451049e121806ada6aa61"
+        ],
+        [
+          "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json",
+          "1a15e07fcfa3ec42bac7a9feb9df240ac809a1de"
+        ],
+        [
+          "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json",
+          "a8255163c9a30d985b542ca50c4a79c6bbb38482"
+        ]
+      ],
+      "actualInputs": [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+        "sources/history-expansion/township-taipei-1990-official.json",
+        "sources/history-expansion/township-yilan-1990-official.json",
+        "sources/history-expansion/penghu-1990-review.json",
+        "sources/history-expansion/taitung-1990-local-winners-review.json",
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+        "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+        "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json",
+        "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+        "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+        "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+        "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+        "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+        "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json",
+        "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json"
+      ],
+      "countyCount": 13,
+      "section": {
+        "title": "1990斗六市长选举概况",
+        "headers": [
+          "乡镇市",
+          "年报所载当选人",
+          "参选人数",
+          "选举人数",
+          "投票人数",
+          "有效票",
+          "无效票",
+          "投票率"
+        ],
+        "rows": [
+          [
+            "斗六市",
+            "李延敬",
+            3,
+            56384,
+            42805,
+            41850,
+            955,
+            "75.92%"
+          ]
+        ],
+        "links": [
+          [
+            "斗六市公所统计年报表3-6",
+            "https://drive.google.com/file/d/1YP9UZXPcHOEifmQukLx5yVPSqrfzD-bm/view"
+          ]
+        ]
+      },
+      "metric": [
+        {
+          "group": "statistics",
+          "label": "斗六市四项投票统计",
+          "complete": 4,
+          "total": 4
+        },
+        {
+          "group": "identity",
+          "label": "斗六市年报当选姓名",
+          "complete": 1,
+          "total": 1
+        }
+      ],
+      "status": "partial_verified"
+    },
+    "provincialByElection1996": {
+      "wholeCoverageEqual": true,
+      "sourcePins": [
+        [
+          "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+          "a0ed8d607a9767039b3070c470cdcc8e2be0cb7e"
+        ],
+        [
+          "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "5c1e7aaf3f1649bc1d022b38fd67cf8275d6e16b"
+        ],
+        [
+          "reports/provincial-council-by-election-completeness.json",
+          "ea2ef732ef32caaf339c3fdb6fcecfb8a3437fe1"
+        ]
+      ],
+      "records": 2,
+      "record": {
+        "id": "by:provincial-council:1996-05-12:plains-south",
+        "date": "1996-05-12",
+        "nature": "by-election",
+        "term": 10,
+        "ballotType": "plains",
+        "districtCode": "plains-south",
+        "district": "平地少数民族南区",
+        "districtOfficial": "臺灣省平地原住民南區",
+        "county": null,
+        "seats": 1,
+        "statistics": {
+          "registered_voters": 44337,
+          "ballots_cast": 16507,
+          "valid_votes": null,
+          "invalid_votes": null,
+          "turnout_printed_percent": 37.23
+        },
+        "candidates": [
+          {
+            "name": "林正二",
+            "number": null,
+            "party": null,
+            "gender": "男",
+            "incumbent": null,
+            "votes": null,
+            "vote_share": null,
+            "elected": true,
+            "sourcePages": {
+              "cec223": [
+                3
+              ],
+              "cec225": [
+                2
+              ]
+            },
+            "genderEvidence": {
+              "method": "cross-election official bulletin; same candidate corroborated",
+              "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/24%E8%87%BA%E6%9D%B1%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf#page=1",
+              "page": 1,
+              "sha256": "b86f5e577608632b4be39658e86ada8fd457ebf42dc6f564c28611da1d9b74e9",
+              "report": "sources/history-expansion/research/1996-provincial-plains-south-candidate-evidence/evidence.json"
+            }
+          },
+          {
+            "name": "鄭玉昌",
+            "number": null,
+            "party": null,
+            "gender": "男",
+            "incumbent": null,
+            "votes": null,
+            "vote_share": null,
+            "elected": false,
+            "sourcePages": {
+              "cec223": [
+                2,
+                3
+              ],
+              "cec225": [
+                2
+              ]
+            },
+            "genderEvidence": {
+              "method": "cross-election official bulletin; same candidate corroborated",
+              "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/091%E5%B9%B4/02%E9%AB%98%E9%9B%84%E5%B8%82/%E9%AB%98%E9%9B%84%E5%B8%82%E5%8E%9F%E4%BD%8F%E6%B0%91%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+              "page": 1,
+              "sha256": "bff9db55c2c3cfeb71d12662ee43c14540c8b7175b046c9efebc6e4491999697",
+              "report": "sources/history-expansion/research/1996-provincial-plains-south-candidate-evidence/evidence.json"
+            }
+          }
+        ],
+        "towns": [],
+        "countyStatistics": [],
+        "countiesNotifiedInDecision": [
+          "雲林縣",
+          "嘉義縣",
+          "台南縣",
+          "高雄縣",
+          "屏東縣",
+          "台東縣",
+          "澎湖縣",
+          "嘉義市",
+          "台南市"
+        ],
+        "scopeEvidenceStatus": "1996 official decision notice list corroborates geographic reach but is not a full legal boundary proclamation.",
+        "sourceStatus": "official minutes confirm poll, turnout, winner and both candidate names; not original candidate vote return",
+        "remaining": [
+          "正式當選公告原件及其得票、推荐栏",
+          "完整結果清冊及候选人号次",
+          "县市及乡镇投票统计",
+          "妇保条款及法定选区范围原件",
+          "投票日现任身份"
+        ],
+        "sources": [
+          "https://web.cec.gov.tw/api/file/5ff75b48-7bee-4906-a179-c45319cd7d51.pdf",
+          "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+          "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/24%E8%87%BA%E6%9D%B1%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf#page=1",
+          "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/091%E5%B9%B4/02%E9%AB%98%E9%9B%84%E5%B8%82/%E9%AB%98%E9%9B%84%E5%B8%82%E5%8E%9F%E4%BD%8F%E6%B0%91%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1"
+        ],
+        "dedupeNotes": [
+          "1994-12-03 平地南区是定期场次，既有得票不可沿用至 1996。",
+          "宜兰 1998-01-24 原票表已经在来源档与专项审计，不重复。",
+          "补选目录未穷尽，不对覆盖率给出百分比。"
+        ],
+        "office": "provincial-council",
+        "year": 1996,
+        "tickets": "pending",
+        "town": "pending",
+        "partialRoster": true,
+        "partialTurnout": true,
+        "archiveOnly": true,
+        "townVotes": [],
+        "sourceEvidence": {
+          "cec223": {
+            "url": "https://web.cec.gov.tw/api/file/5ff75b48-7bee-4906-a179-c45319cd7d51.pdf",
+            "sha256": "b94f92cd621315e16eee860d7a86681dce534d444a90eea43c2611031be585cd",
+            "pdfPages": [
+              2,
+              3,
+              4
+            ],
+            "notes": "1996-05-18 会議：p2 报告日期、1名当选、2名候选、选民、实投、投票率；p3 决议审定唯一当选人；p4 公告稿通过并列通函对象。"
+          },
+          "cec225": {
+            "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+            "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+            "pdfPages": [
+              2
+            ],
+            "printedPages": [
+              12
+            ],
+            "notes": "竞选经费查核案明确两名候选人姓名；结合 223 次只有两名候选且唯一当选人，不以漏名推落选。"
+          }
+        },
+        "verification": "official-minutes-poll-winner-and-roster",
+        "sourceReview": "pending"
+      },
+      "retainedTasks": [
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:candidate_results",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "candidate_results",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "正式候选票及得票率"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:ballot_number",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "ballot_number",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "两人号次"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:party",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "party",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "正式推荐"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:district_scope",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "district_scope",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "南区法定范围公告"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:reserved_seats",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "reserved_seats",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "当届补选适用妇保制度"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:official_elected_notice",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "official_elected_notice",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "正式当选公告原件"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:county_returns",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "county_returns",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "县市地方票及四项统计"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:town_returns",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "town_returns",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "乡镇地方票及四项统计"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:incumbent_at_election",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "incumbent_at_election",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "投票日现任身份待核"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:turnout",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "turnout",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "未收录的投票统计字段待核"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:source_verification",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "source_verification",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "独立原件核验及来源复核"
+        }
+      ]
+    },
+    "fiveMayor2026": {
+      "wholeScopeEqual": true,
+      "productionAsset": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+      "unchangedShards": [
+        [
+          "assets/village-elections/2026-mayor-regional/63000.json",
+          "db7fb5884664eca9767fc2313ac05f6f28a320f6"
+        ],
+        [
+          "assets/village-elections/2026-mayor-regional/64000.json",
+          "62752ab9e9422121ede337a69136b93d58145505"
+        ],
+        [
+          "assets/village-elections/2026-mayor-regional/66000.json",
+          "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4"
+        ],
+        [
+          "assets/village-elections/2026-mayor-regional/67000.json",
+          "5d93adbdf1437e97e2fcacff0fc2ddf05007166a"
+        ],
+        [
+          "assets/village-elections/2026-mayor-regional/68000.json",
+          "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e"
+        ]
+      ],
+      "summary": {
+        "63000": {
+          "rows": 456,
+          "stations": 1790,
+          "votes": 2736,
+          "stats": 1824
+        },
+        "64000": {
+          "rows": 893,
+          "stations": 2089,
+          "votes": 4465,
+          "stats": 3572
+        },
+        "66000": {
+          "rows": 625,
+          "stations": 1980,
+          "votes": 1875,
+          "stats": 2500
+        },
+        "67000": {
+          "rows": 650,
+          "stations": 1563,
+          "votes": 2600,
+          "stats": 2600
+        },
+        "68000": {
+          "rows": 529,
+          "stations": 1479,
+          "votes": 1058,
+          "stats": 2116
+        }
+      }
+    }
+  },
+  "geographyRelationCompatibility": {
+    "allFieldsDeepEqual": true,
+    "scope": {
+      "nanzihQingfengRetainedNeighborhoodEvidence": {
+        "scope": "listed_parts_of_neighborhoods_only",
+        "town": "楠梓區",
+        "researchPRs": [
+          855,
+          889
+        ],
+        "duplicateArchivePR": 845,
+        "observedRelationCount": 12,
+        "originalPageCount": 168,
+        "detailedRecordPageCount": 168,
+        "originalLocator": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+        "acceptanceReport": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+        "exactGeometry": false,
+        "legalPrecinctMapping": false,
+        "transferVotes": false
+      },
+      "fongshanChenggongNeighborhoodTransferEvidence": {
+        "scope": "listed_parts_of_neighborhoods_only",
+        "town": "鳳山區",
+        "researchPR": 889,
+        "observedRelationCount": 17,
+        "originalPageCount": 19,
+        "originalLocator": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+        "acceptanceReport": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+        "exactGeometry": false,
+        "legalPrecinctMapping": false,
+        "transferVotes": false
+      },
+      "nanzihHongyiNeighborhoodTransferEvidence": {
+        "scope": "listed_parts_of_neighborhoods_only",
+        "town": "楠梓區",
+        "researchPR": 889,
+        "observedRelationCount": 10,
+        "originalPageCount": 17,
+        "originalLocator": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+        "acceptanceReport": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+        "exactGeometry": false,
+        "legalPrecinctMapping": false,
+        "transferVotes": false
+      }
+    },
+    "replayReports": [
+      [
+        "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+        "7063452376cb67fdaa7418c1f8a90a1b893b44ce"
+      ],
+      [
+        "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+        "733320e9ed73412e9a3fbf4e5e78960da66bc946"
+      ],
+      [
+        "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+        "8eed9ecdff80eed2bf825b3026f7ff58aa02352a"
+      ]
+    ],
+    "originalRowsMatch": [
+      [
+        843,
+        17,
+        17,
+        17,
+        true
+      ],
+      [
+        844,
+        10,
+        10,
+        10,
+        true
+      ],
+      [
+        845,
+        4,
+        4,
+        4,
+        true
+      ]
+    ]
+  },
+  "dependencyChecks": [
+    {
+      "number": 551,
+      "changed": [],
+      "unchanged": 18,
+      "remaining": [
+        "9c84e702ac17507b9ac6b44d",
+        "be16e446ca0f07e408cf6201"
+      ],
+      "retainedTaskKeys": [
+        "9c84e702ac17507b9ac6b44d",
+        "be16e446ca0f07e408cf6201"
+      ]
+    },
+    {
+      "number": 552,
+      "changed": [],
+      "unchanged": 19,
+      "remaining": [],
+      "retainedTaskKeys": [
+        "0026b7bda4aae685d934b927",
+        "13622ea4cec0a1fe1bec2576",
+        "1af1844eb0e11b9f2e690fdc",
+        "1ecf1bce6ac2c4c2319aa6d3",
+        "1edbb938791c2e304d39eeda",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "87748e0b3a434beaba5c87c0",
+        "891624417ea6791198ee75c4",
+        "94c44b727f8c5600500e9200",
+        "a416db8e3863812205cc82b5",
+        "b06f028db7de667491937e58",
+        "bf7d8d7cff47dc0ff239ffd9",
+        "c0f697fa0c6c580b22e15159",
+        "e4f214976018b58fe216d2c7",
+        "f800a7a2451dff61509f56cb",
+        "f8e86336e4c79d17f71592dc",
+        "fa31fce86e31227382c10343"
+      ]
+    },
+    {
+      "number": 553,
+      "changed": [],
+      "unchanged": 19,
+      "remaining": [],
+      "retainedTaskKeys": [
+        "0026b7bda4aae685d934b927",
+        "13622ea4cec0a1fe1bec2576",
+        "1af1844eb0e11b9f2e690fdc",
+        "1ecf1bce6ac2c4c2319aa6d3",
+        "1edbb938791c2e304d39eeda",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "87748e0b3a434beaba5c87c0",
+        "891624417ea6791198ee75c4",
+        "94c44b727f8c5600500e9200",
+        "a416db8e3863812205cc82b5",
+        "b06f028db7de667491937e58",
+        "bf7d8d7cff47dc0ff239ffd9",
+        "c0f697fa0c6c580b22e15159",
+        "e4f214976018b58fe216d2c7",
+        "f800a7a2451dff61509f56cb",
+        "f8e86336e4c79d17f71592dc",
+        "fa31fce86e31227382c10343"
+      ]
+    },
+    {
+      "number": 564,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "kind": "runtime",
+          "old": "3f27c1111044fa139db3f4ba8a7328b0502d99f1",
+          "new": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        }
+      ],
+      "unchanged": 14,
+      "remaining": [
+        "by:provincial-council:1996-05-12:plains-south:candidate_results",
+        "by:provincial-council:1996-05-12:plains-south:ballot_number",
+        "by:provincial-council:1996-05-12:plains-south:party",
+        "by:provincial-council:1996-05-12:plains-south:district_scope",
+        "by:provincial-council:1996-05-12:plains-south:reserved_seats",
+        "by:provincial-council:1996-05-12:plains-south:official_elected_notice",
+        "by:provincial-council:1996-05-12:plains-south:county_returns",
+        "by:provincial-council:1996-05-12:plains-south:town_returns",
+        "by:provincial-council:1996-05-12:plains-south:incumbent_at_election",
+        "by:provincial-council:1996-05-12:plains-south:turnout",
+        "by:provincial-council:1996-05-12:plains-south:source_verification"
+      ],
+      "retainedTaskKeys": [
+        "by:provincial-council:1996-05-12:plains-south:candidate_results",
+        "by:provincial-council:1996-05-12:plains-south:ballot_number",
+        "by:provincial-council:1996-05-12:plains-south:party",
+        "by:provincial-council:1996-05-12:plains-south:district_scope",
+        "by:provincial-council:1996-05-12:plains-south:reserved_seats",
+        "by:provincial-council:1996-05-12:plains-south:official_elected_notice",
+        "by:provincial-council:1996-05-12:plains-south:county_returns",
+        "by:provincial-council:1996-05-12:plains-south:town_returns",
+        "by:provincial-council:1996-05-12:plains-south:incumbent_at_election",
+        "by:provincial-council:1996-05-12:plains-south:turnout",
+        "by:provincial-council:1996-05-12:plains-south:source_verification"
+      ]
+    },
+    {
+      "number": 620,
+      "changed": [],
+      "unchanged": 23,
+      "remaining": [
+        "44941d877766d4c102256035"
+      ],
+      "retainedTaskKeys": []
+    },
+    {
+      "number": 624,
+      "changed": [],
+      "unchanged": 16,
+      "remaining": [
+        "by:council:2004-07-17:高雄市:5#tickets"
+      ],
+      "retainedTaskKeys": []
+    },
+    {
+      "number": 627,
+      "changed": [],
+      "unchanged": 16,
+      "remaining": [
+        "by:township:1992-10-03:南投县:鹿谷鄉#tickets"
+      ],
+      "retainedTaskKeys": []
+    },
+    {
+      "number": 641,
+      "changed": [],
+      "unchanged": 16,
+      "remaining": [
+        "4df324f6a10fb55d95bd252a",
+        "1994-township:云林县:regional:斗六市"
+      ],
+      "retainedTaskKeys": []
+    },
+    {
+      "number": 642,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "kind": "runtime",
+          "old": "3f27c1111044fa139db3f4ba8a7328b0502d99f1",
+          "new": "ad59c0b74a158b812cef9b2effd6e36b5d86178e"
+        }
+      ],
+      "unchanged": 38,
+      "remaining": [
+        "c6f7b7cd81d6db9167c88da5",
+        "e74737a34ef0603cd780599a"
+      ],
+      "retainedTaskKeys": []
+    },
+    {
+      "number": 814,
+      "changed": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "old": "4397fd95312e9ae91b42db4d0239d89ea36136f4",
+          "new": "07912648c48e00647505ae3e14feb72d632852a2"
+        },
+        {
+          "path": "history-village-core.js",
+          "kind": "runtime",
+          "old": "515ee1be9c5ce9be26ff60a681186d1bd2ee2db0",
+          "new": "a86050520a20c74327272e1598fb00cb19b774d4"
+        }
+      ],
+      "unchanged": 22,
+      "remaining": [],
+      "retainedTaskKeys": [
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:松山區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:信義區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:大安區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:中正區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:大同區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:萬華區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:文山區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:南港區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:內湖區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:士林區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:北投區"
+      ]
+    },
+    {
+      "number": 815,
+      "changed": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "old": "4397fd95312e9ae91b42db4d0239d89ea36136f4",
+          "new": "07912648c48e00647505ae3e14feb72d632852a2"
+        },
+        {
+          "path": "history-village-core.js",
+          "kind": "runtime",
+          "old": "515ee1be9c5ce9be26ff60a681186d1bd2ee2db0",
+          "new": "a86050520a20c74327272e1598fb00cb19b774d4"
+        }
+      ],
+      "unchanged": 22,
+      "remaining": [],
+      "retainedTaskKeys": [
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:桃園區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:中壢區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:大溪區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:楊梅區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:蘆竹區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:大園區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:龜山區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:八德區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:龍潭區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:平鎮區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:新屋區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:觀音區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:復興區"
+      ]
+    },
+    {
+      "number": 816,
+      "changed": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "old": "4397fd95312e9ae91b42db4d0239d89ea36136f4",
+          "new": "07912648c48e00647505ae3e14feb72d632852a2"
+        },
+        {
+          "path": "history-village-core.js",
+          "kind": "runtime",
+          "old": "515ee1be9c5ce9be26ff60a681186d1bd2ee2db0",
+          "new": "a86050520a20c74327272e1598fb00cb19b774d4"
+        }
+      ],
+      "unchanged": 22,
+      "remaining": [],
+      "retainedTaskKeys": [
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鼓山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:左營區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:三民區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:新興區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前金區"
+      ]
+    },
+    {
+      "number": 817,
+      "changed": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "old": "4397fd95312e9ae91b42db4d0239d89ea36136f4",
+          "new": "07912648c48e00647505ae3e14feb72d632852a2"
+        },
+        {
+          "path": "history-village-core.js",
+          "kind": "runtime",
+          "old": "515ee1be9c5ce9be26ff60a681186d1bd2ee2db0",
+          "new": "a86050520a20c74327272e1598fb00cb19b774d4"
+        }
+      ],
+      "unchanged": 29,
+      "remaining": [],
+      "retainedTaskKeys": [
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:苓雅區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前鎮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗津區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:小港區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:林園區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大樹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大社區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:仁武區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳥松區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:岡山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:橋頭區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:燕巢區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:田寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:阿蓮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:路竹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:湖內區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茄萣區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:永安區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:彌陀區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:梓官區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:美濃區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:六龜區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:甲仙區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:杉林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:內門區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茂林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:桃源區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:那瑪夏區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:中區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:東區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:南區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:西區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:北區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:西屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:南屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:北屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:豐原區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:東勢區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大甲區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:清水區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:沙鹿區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:梧棲區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:后里區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:神岡區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:潭子區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大雅區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:新社區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:石岡區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:外埔區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大安區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:烏日區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大肚區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:龍井區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:霧峰區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:太平區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大里區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:和平區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:鹽水區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:白河區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:柳營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:後壁區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:東山區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:麻豆區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:下營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:六甲區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:官田區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:大內區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:佳里區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:學甲區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:西港區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:七股區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:將軍區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:北門區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:善化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新市區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安定區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:山上區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:玉井區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:楠西區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:南化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:左鎮區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:仁德區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:歸仁區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:關廟區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:龍崎區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:永康區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:東區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:南區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:北區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安南區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安平區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:中西區"
+      ]
+    },
+    {
+      "number": 843,
+      "changed": [
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "old": "c7484d06d8520a43dfb09cd67dae555933623ab8",
+          "new": "5e9d960260a5d8e806e6a1705bb69a2784756e0c"
+        }
+      ],
+      "unchanged": 12,
+      "remaining": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區"
+      ],
+      "retainedTaskKeys": []
+    },
+    {
+      "number": 844,
+      "changed": [
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "old": "c7484d06d8520a43dfb09cd67dae555933623ab8",
+          "new": "5e9d960260a5d8e806e6a1705bb69a2784756e0c"
+        }
+      ],
+      "unchanged": 12,
+      "remaining": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區"
+      ],
+      "retainedTaskKeys": []
+    },
+    {
+      "number": 845,
+      "changed": [
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "old": "c7484d06d8520a43dfb09cd67dae555933623ab8",
+          "new": "5e9d960260a5d8e806e6a1705bb69a2784756e0c"
+        }
+      ],
+      "unchanged": 12,
+      "remaining": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區"
+      ],
+      "retainedTaskKeys": []
+    }
+  ],
+  "notes": [
+    "Only nine receipts have changed input pins. Seven other receipts unchanged. All original remaining and retained tasks retained verbatim in candidate.",
+    "Current candidate not yet actual public deployment; root must validate generated queue changes and current Pages after protected merge. Prior receipt and actual release proof preserved; no new closure authorization.",
+    "Name and data fields for all covered original scopes remain identical. This proof does not assert changed generation queues are complete."
+  ]
+}

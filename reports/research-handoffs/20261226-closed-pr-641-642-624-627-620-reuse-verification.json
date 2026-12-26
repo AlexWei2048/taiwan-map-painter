@@ -1,0 +1,785 @@
+{
+  "schemaVersion": 1,
+  "scope": "Closed-unmerged research PR actual adoption and independent source re-verification, not closure eligibility",
+  "githubState": "Closed",
+  "allAlreadyClosed": true,
+  "newDataFields": 0,
+  "newMaps": 0,
+  "newTaskClosures": 0,
+  "release": {
+    "releasePR": 1387,
+    "releaseHead": "a28f9f5de42e8b1b3355bd8e10268e1dd8844f98",
+    "mergeSha": "0da6222ced0df92d963267b2295507ec3530df86",
+    "regressionRun": 51914956000,
+    "visualRun": 51914955972,
+    "pagesRun": 51917485472,
+    "verifyLiveRun": 51917486619,
+    "status": "success"
+  },
+  "candidateBase": "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+  "originalFiles": [
+    {
+      "number": 642,
+      "path": "reports/research-handoffs/20261211-1990-douliu-mayor-turnout.md",
+      "headBlob": "14e5ded50656907a0612fe6bb085d3c47fc208af",
+      "candidateBlob": "14e5ded50656907a0612fe6bb085d3c47fc208af",
+      "exact": true
+    },
+    {
+      "number": 642,
+      "path": "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json",
+      "headBlob": "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+      "candidateBlob": "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+      "exact": true
+    },
+    {
+      "number": 642,
+      "path": "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/verify.py",
+      "headBlob": "df04d00018f1ad17e665c9c704008788e58bae35",
+      "candidateBlob": "df04d00018f1ad17e665c9c704008788e58bae35",
+      "exact": true
+    },
+    {
+      "number": 641,
+      "path": "reports/research-handoffs/20261211-1994-douliu-mayor-turnout.md",
+      "headBlob": "d6a6d3ad31fb3d8c896e400c4d8ace75c40d28d3",
+      "candidateBlob": "d6a6d3ad31fb3d8c896e400c4d8ace75c40d28d3",
+      "exact": true
+    },
+    {
+      "number": 641,
+      "path": "sources/history-expansion/research/20261211-1994-douliu-mayor-turnout/evidence.json",
+      "headBlob": "7e8ddddde50475f3be0076891a53000a0eeb0663",
+      "candidateBlob": "7e8ddddde50475f3be0076891a53000a0eeb0663",
+      "exact": true
+    },
+    {
+      "number": 641,
+      "path": "sources/history-expansion/research/20261211-1994-douliu-mayor-turnout/verify.py",
+      "headBlob": "0ff8ec5ca49f831dd13212e77151a068765ff62d",
+      "candidateBlob": "0ff8ec5ca49f831dd13212e77151a068765ff62d",
+      "exact": true
+    },
+    {
+      "number": 627,
+      "path": "reports/research-handoffs/20261211-1992-lugu-lin-gender.md",
+      "headBlob": "7d9eaa525a196d69e64ee30d101c6e094efc0802",
+      "candidateBlob": "7d9eaa525a196d69e64ee30d101c6e094efc0802",
+      "exact": true
+    },
+    {
+      "number": 627,
+      "path": "sources/history-expansion/research/1992-lugu-lin-gender/evidence.json",
+      "headBlob": "7e5dc0d12457f569defa7b3fbd6f8289debef07a",
+      "candidateBlob": "7e5dc0d12457f569defa7b3fbd6f8289debef07a",
+      "exact": true
+    },
+    {
+      "number": 627,
+      "path": "sources/history-expansion/research/1992-lugu-lin-gender/verify.py",
+      "headBlob": "3b1aabcbc4c253cbf846a95d7ece69fa84ed1643",
+      "candidateBlob": "3b1aabcbc4c253cbf846a95d7ece69fa84ed1643",
+      "exact": true
+    },
+    {
+      "number": 624,
+      "path": "reports/research-handoffs/20261211-2004-kaohsiung-d5-su-name-facsimile.md",
+      "headBlob": "5baf578aa5be9e185319bb040bdc4193e464c411",
+      "candidateBlob": "5baf578aa5be9e185319bb040bdc4193e464c411",
+      "exact": true
+    },
+    {
+      "number": 624,
+      "path": "sources/history-expansion/research/2004-kaohsiung-d5-su-name-facsimile/evidence.json",
+      "headBlob": "b610266392f06324fc5d3ee91330fdea75a6cce9",
+      "candidateBlob": "b610266392f06324fc5d3ee91330fdea75a6cce9",
+      "exact": true
+    },
+    {
+      "number": 624,
+      "path": "sources/history-expansion/research/2004-kaohsiung-d5-su-name-facsimile/verify.py",
+      "headBlob": "974ac44af21b55d324f923e93ffca249226357bc",
+      "candidateBlob": "974ac44af21b55d324f923e93ffca249226357bc",
+      "exact": true
+    },
+    {
+      "number": 620,
+      "path": "reports/research-handoffs/20261211-1992-lienchiang-beigan-erratum.md",
+      "headBlob": "3f44483c7c84f252030fad3416de4e24c1af99ec",
+      "candidateBlob": "3f44483c7c84f252030fad3416de4e24c1af99ec",
+      "exact": true
+    },
+    {
+      "number": 620,
+      "path": "sources/history-expansion/research/1992-lienchiang-beigan-press-erratum/evidence.json",
+      "headBlob": "820b9455b33a2ac60fbeeda3d6b7010074f91740",
+      "candidateBlob": "820b9455b33a2ac60fbeeda3d6b7010074f91740",
+      "exact": true
+    },
+    {
+      "number": 620,
+      "path": "sources/history-expansion/research/1992-lienchiang-beigan-press-erratum/verify.py",
+      "headBlob": "835ce07d5ae60eeb08cccb6727225e024624962c",
+      "candidateBlob": "835ce07d5ae60eeb08cccb6727225e024624962c",
+      "exact": true
+    }
+  ],
+  "directOriginals": [
+    {
+      "number": 642,
+      "file": "xls",
+      "httpStatus": 200,
+      "bytes": 475136,
+      "sha256": "5cf7c3d46dc1b8f77ab60d87e0dfc6aee81c5ace4ba509f372dcb22f64650abc",
+      "match": true,
+      "rows": [
+        [
+          "第十一屆 The 11th Term",
+          "79/1/20",
+          56384,
+          3,
+          3,
+          "-",
+          42805,
+          41850,
+          955,
+          "李 延 敬",
+          75.92,
+          33.33
+        ],
+        [
+          "第十二屆 The 12th Term",
+          "83/1/29",
+          59888,
+          3,
+          3,
+          "-",
+          47737,
+          46483,
+          1254,
+          "楊  鎮  文",
+          79.71,
+          33.33
+        ],
+        [
+          "第十三屆 The 13th Term",
+          "87/1/24",
+          64676,
+          2,
+          2,
+          "-",
+          47913,
+          46566,
+          1347,
+          "楊  鎮  文",
+          74.08,
+          50
+        ]
+      ]
+    },
+    {
+      "number": 627,
+      "file": "county2005.pdf",
+      "httpStatus": 200,
+      "bytes": 4924160,
+      "sha256": "6d21710214b21c1661e9c92d312695f28be739f0085d8ab22047014544c6593e",
+      "match": true
+    },
+    {
+      "number": 627,
+      "file": "leg2004.pdf",
+      "httpStatus": 200,
+      "bytes": 370864,
+      "sha256": "79925bf3329bc52f794f6bef49c8175e230d4e5492c5b563cfd4f629318f1377",
+      "match": true
+    },
+    {
+      "number": 624,
+      "file": "cec333.pdf",
+      "httpStatus": 200,
+      "bytes": 1111661,
+      "sha256": "0e253518e18b055264188fddfdc4ad5fd60d80ec2b1f6dc81c238b843a538afe",
+      "match": true
+    },
+    {
+      "number": 624,
+      "file": "reg2014.pdf",
+      "httpStatus": 200,
+      "bytes": 1292943,
+      "sha256": "b8a6523be4e7f7f34c453a91815a043b8a844bd096223cbd66bde460b720e8c6",
+      "match": true
+    },
+    {
+      "number": 620,
+      "file": "pdf",
+      "httpStatus": 200,
+      "bytes": 55821641,
+      "sha256": "6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb",
+      "match": true
+    }
+  ],
+  "onlineByteProof": [
+    {
+      "path": "assets/history-by-elections.json",
+      "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+      "bytes": 1113408,
+      "exactCandidate": false
+    },
+    {
+      "path": "history-by-election-core.js",
+      "blob": "36f3b51efef0a6547f5a69438defbc2411664896",
+      "bytes": 112003,
+      "exactCandidate": false
+    },
+    {
+      "path": "sources/history-1994-township.json",
+      "blob": "9f530a2c6587c795b92d719395bd1442d862d8e1",
+      "bytes": 759065,
+      "exactCandidate": true
+    },
+    {
+      "path": "assets/history-local-1994.json",
+      "blob": "bd4088e4552171ab8b60851fe72b0dbb66c47ca5",
+      "bytes": 1412211,
+      "exactCandidate": true
+    },
+    {
+      "path": "reports/1994-township-backfill-queue.json",
+      "blob": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff",
+      "bytes": 210929,
+      "exactCandidate": true
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "e617a35edaa5d4fe6cf324c5c69e5aec4c5dce9f",
+      "bytes": 5251562,
+      "exactCandidate": false
+    },
+    {
+      "path": "assets/history-legislative-1992-local.json",
+      "blob": "8213099b14b8381f8547a75319a14a5ad727775d",
+      "bytes": 113149,
+      "exactCandidate": true
+    },
+    {
+      "path": "sources/history-1992-matsu-newspaper.json",
+      "blob": "15635bea4ab1785435d34d494530328997988761",
+      "bytes": 16184,
+      "exactCandidate": true
+    },
+    {
+      "path": "assets/history-legislative-1992.json",
+      "blob": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e",
+      "bytes": 403192,
+      "exactCandidate": true
+    },
+    {
+      "path": "history-legislative.js",
+      "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e",
+      "bytes": 78086,
+      "exactCandidate": true
+    },
+    {
+      "path": "history-legislative-data.js",
+      "blob": "1ebd63226fb7f70f2bc1532f790f0ae62320ef35",
+      "bytes": 17164,
+      "exactCandidate": true
+    },
+    {
+      "path": "history-core.js",
+      "blob": "6824266beaf11809980e7a1bf161f3a95c156f29",
+      "bytes": 67283,
+      "exactCandidate": true
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "3f27c1111044fa139db3f4ba8a7328b0502d99f1",
+      "bytes": 839932,
+      "exactCandidate": true
+    },
+    {
+      "path": "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json",
+      "blob": "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+      "bytes": 2391,
+      "exactCandidate": true
+    },
+    {
+      "path": "sources/history-expansion/research/20261211-1994-douliu-mayor-turnout/evidence.json",
+      "blob": "7e8ddddde50475f3be0076891a53000a0eeb0663",
+      "bytes": 2601,
+      "exactCandidate": true
+    },
+    {
+      "path": "sources/history-expansion/research/1992-lugu-lin-gender/evidence.json",
+      "blob": "7e5dc0d12457f569defa7b3fbd6f8289debef07a",
+      "bytes": 2252,
+      "exactCandidate": true
+    },
+    {
+      "path": "sources/history-expansion/research/2004-kaohsiung-d5-su-name-facsimile/evidence.json",
+      "blob": "b610266392f06324fc5d3ee91330fdea75a6cce9",
+      "bytes": 2669,
+      "exactCandidate": true
+    },
+    {
+      "path": "sources/history-expansion/research/1992-lienchiang-beigan-press-erratum/evidence.json",
+      "blob": "820b9455b33a2ac60fbeeda3d6b7010074f91740",
+      "bytes": 2363,
+      "exactCandidate": true
+    },
+    {
+      "path": "sources/history-by-election-gazette-returns.json",
+      "bytes": 882708,
+      "blob": "f8937e2ac8171a00cb3d663d3d253bbdb5fa9b4d",
+      "sha256": "6c8e3480f55b17283a526145c675c49cfeaae115a46966e5562eace61ba7aa2d",
+      "exactCandidate": false
+    },
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "bytes": 256167,
+      "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58",
+      "sha256": "31f8131b7f8ebb2ca241e33633b24dcff85b2d5fde476ae4c64886b1646a0b9a",
+      "exactCandidate": false
+    }
+  ],
+  "actualRuntime1990": {
+    "fetches": [
+      [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+        "0c005678d4dfa1be3b0403855b2e239ba24c9e34"
+      ],
+      [
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+        "b5c9ab5d46ba6cda801961d428d9751b44f035bb"
+      ],
+      [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+        "ac4308897df1560d70650604a29fcfefa10aeac6"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+        "eb94b7692c88b7ba9499c217e0764db6978f8728"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+        "b1421febb786eda8135147eebfa6479a5ae93f09"
+      ],
+      [
+        "sources/history-expansion/penghu-1990-review.json",
+        "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+      ],
+      [
+        "sources/history-expansion/taitung-1990-local-winners-review.json",
+        "e0222f0b3aafbf5628d19082ef995bea720db684"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+        "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+      ],
+      [
+        "sources/history-expansion/township-taipei-1990-official.json",
+        "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162"
+      ],
+      [
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+        "f48b94ed3b71c9c9e20a0b08f4e305e192c70125"
+      ],
+      [
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+        "efa1893414f769a6213baaba93a601eef0cfef93"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+        "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05"
+      ],
+      [
+        "sources/history-expansion/township-yilan-1990-official.json",
+        "f794d1173417f6f9deac6a176e9995be3e9a7b3f"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json",
+        "013e5a16b2f8f112bca47b85f5532a418228f367"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+        "73f297c97e14a1e8b9dee4dba8a2fb518b378149"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+        "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+        "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+        "24d1f51c08754b2b5ac695c6cbee26a17ff8b311"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+        "2d26ae0d0ed13999b65565e697588fc79eb370e1"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+        "2862f913195b4f42350ae283700e25b0fc81d249"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+        "16b800516be9bd1fbb429dde3cbb0a2039bd694c"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+        "a542605d24bd1197e7799709bcb0deb4d83742ac"
+      ],
+      [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+        "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+        "f526b8f6029d58a867e49bc88f0d178e3c529fe8"
+      ],
+      [
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+        "f13a96977b9ee25a603451049e121806ada6aa61"
+      ],
+      [
+        "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json",
+        "1a15e07fcfa3ec42bac7a9feb9df240ac809a1de"
+      ],
+      [
+        "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json",
+        "a8255163c9a30d985b542ca50c4a79c6bbb38482"
+      ]
+    ],
+    "section": {
+      "title": "1990斗六市长选举概况",
+      "headers": [
+        "乡镇市",
+        "年报所载当选人",
+        "参选人数",
+        "选举人数",
+        "投票人数",
+        "有效票",
+        "无效票",
+        "投票率"
+      ],
+      "rows": [
+        [
+          "斗六市",
+          "李延敬",
+          3,
+          56384,
+          42805,
+          41850,
+          955,
+          "75.92%"
+        ]
+      ],
+      "links": [
+        [
+          "斗六市公所统计年报表3-6",
+          "https://drive.google.com/file/d/1YP9UZXPcHOEifmQukLx5yVPSqrfzD-bm/view"
+        ]
+      ]
+    },
+    "metric": [
+      {
+        "group": "statistics",
+        "label": "斗六市四项投票统计",
+        "complete": 4,
+        "total": 4
+      },
+      {
+        "group": "identity",
+        "label": "斗六市年报当选姓名",
+        "complete": 1,
+        "total": 1
+      }
+    ],
+    "status": "partial_verified"
+  },
+  "originalVisualReview": [
+    "#627 official 2005 Nantou D4 #8 林民政男, career 11th/12th Lugu township mayor; 2004 official candidate list p6 林民政 M.",
+    "#624 CEC333 PDF p10 fifth district 18 listed qualified candidates, 蘇峯照 original glyph; 2014 registration p41 same glyph, never migrated other information.",
+    "#620 direct PDF p43 newspaper rendered, correct issue date and original correction region visually localized; existing recorded transcription is same-source corroborated; formal primary polling return is still unverified."
+  ],
+  "scopes": [
+    {
+      "number": 642,
+      "head": "ffa9b254f112ff39d663c45d3fc024ea31738484",
+      "classification": "partial_adopted_verified_original_scope",
+      "actualExisting": {
+        "year": 1990,
+        "town": "斗六市",
+        "winner": "李延敬",
+        "candidateCount": 3,
+        "maleCount": 3,
+        "votes": [
+          56384,
+          42805,
+          41850,
+          955
+        ],
+        "rate": 75.92,
+        "status": "partial_verified"
+      },
+      "remain": [
+        "c6f7b7cd81d6db9167c88da5",
+        "e74737a34ef0603cd780599a"
+      ],
+      "limits": "Complete candidate returns, ballot numbers, formal recommendation and election-day identities unresolved; city yearbook is not certified winner notice.",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "currentCandidateRuntimeCompatible": true,
+      "dataFieldIncrement": 0,
+      "mapIncrement": 0
+    },
+    {
+      "number": 641,
+      "head": "3b1ef5996474e1ff30f2baf897538122db015358",
+      "classification": "partial_adopted_verified_original_scope",
+      "actualExisting": {
+        "year": 1994,
+        "town": "斗六市",
+        "winner": "楊鎮文",
+        "candidateCount": 3,
+        "maleCount": 3,
+        "votes": [
+          59888,
+          47737,
+          46483,
+          1254
+        ],
+        "rate": 79.71
+      },
+      "remain": [
+        "4df324f6a10fb55d95bd252a",
+        "1994-township:云林县:regional:斗六市"
+      ],
+      "limits": "Candidate roster and individual votes remain missing; not a complete contest. Full individual gender/ballot numbers/recommendation/official winner announcement unknown.",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "currentCandidateRuntimeCompatible": true,
+      "dataFieldIncrement": 0,
+      "mapIncrement": 0
+    },
+    {
+      "number": 627,
+      "head": "9d48823ad28078846b4ed87bf320701b767b2b94",
+      "classification": "existing_value_verified_previous_public_release_pending_current_candidate_replay",
+      "actualExisting": {
+        "case": "by:township:1992-10-03:南投县:鹿谷鄉",
+        "name": "林民政",
+        "gender": "男",
+        "number": null,
+        "party": null,
+        "votes": null,
+        "elected": null,
+        "incumbent": null,
+        "reportedElected": true
+      },
+      "remain": [
+        "by:township:1992-10-03:南投县:鹿谷鄉#tickets"
+      ],
+      "limits": "Two later official sources corroborate identity/gender only; no 1992 election-day individual values from later contest.",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "currentCandidateRuntimeCompatible": true,
+      "dataFieldIncrement": 0,
+      "mapIncrement": 0
+    },
+    {
+      "number": 624,
+      "head": "9fb25d2c8c9ff7e784e7cbcf1c876b0c1cecab1e",
+      "classification": "existing_value_verified_previous_public_release_pending_current_candidate_replay",
+      "actualExisting": {
+        "case": "by:council:2004-07-17:高雄市:5",
+        "name": "蘇峯照",
+        "oldOCR": "蘇峻照",
+        "roster": 18,
+        "number": null,
+        "party": null,
+        "votes": null
+      },
+      "remain": [
+        "by:council:2004-07-17:高雄市:5#tickets"
+      ],
+      "limits": "2014 sheet corroborates name only, never migrates 2014 ballot number or other fields; incomplete 2004 formal results.",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "currentCandidateRuntimeCompatible": true,
+      "dataFieldIncrement": 0,
+      "mapIncrement": 0
+    },
+    {
+      "number": 620,
+      "head": "4e5de6b5770451a29ea0246aa4679258c3351148",
+      "classification": "existing_correction_corroborated_original_poll_table_unverified",
+      "actualExisting": {
+        "year": 1992,
+        "county": [
+          1159,
+          1648
+        ],
+        "precinct": "塘岐、后沃村",
+        "names": [
+          "曹原彰",
+          "曹爾忠"
+        ],
+        "original": [
+          171,
+          138
+        ],
+        "corrected": [
+          138,
+          171
+        ],
+        "beigan": [
+          249,
+          278
+        ],
+        "status": "inferred_pending_independent_poll_table"
+      },
+      "remain": [
+        "44941d877766d4c102256035"
+      ],
+      "limits": "Same-paper erratum only; 1992 CEC precinct original, NCCU/TV direct content, per-town split electorates and mountain difference remain unverified.",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "currentCandidateRuntimeCompatible": true,
+      "dataFieldIncrement": 0,
+      "mapIncrement": 0
+    }
+  ],
+  "notes": [
+    "Previous public release actual byte proof not a claim that in-flight #1388 is online; three paths have changed and their current pins require scope replay.",
+    "No review closure approval; no record changes and no task removal. Closed status never implies full adoption.",
+    "Candidate compatibility checked by actual Node independently of previous published release. All six concrete remaining task IDs still exist; four main tasks and two by-election ticket tasks. The prior release proof is intentionally historical, and candidate current pins are conditional pending Pages.",
+    "Actual #1388 independent online comparison complete for all changed current paths, no old-scope value or task change."
+  ],
+  "actualV8PreviousPublicRelease": {
+    "baseline": "0da6222ced0df92d963267b2295507ec3530df86",
+    "output": "paths ['history-by-election-core.js', 'assets/history-by-elections.json', 'sources/history-by-election-gazette-returns.json', 'reports/by-election-backfill-queue.json', 'history-legislative.js', 'history-legislative-data.js', 'history-core.js', 'assets/history-legislative-1992-local.json', 'sources/history-1992-matsu-newspaper.json', 'assets/history-legislative-1992.json', 'tests/history-by-election-lugu1992.test.cjs', 'tests/history-1992-matsu-reconciliation.test.cjs', 'reports/backfill-task-library.json', 'assets/history-legislative-candidates.js', 'history-legislative-turnout.js', 'history-query-cache.js', 'news-wording.js', 'history-legislative-party.js']\nSUPPLEMENT {\"case\":\"by:council:2004-07-17:高雄市:5\",\"roster\":18,\"corrected\":\"蘇峯照\",\"remaining\":[\"by:council:2004-07-17:高雄市:5#tickets\",\"by:township:1992-10-03:南投县:鹿谷鄉#tickets\"]}\n✔ 1992 Lugu official aggregate is visible without claiming complete candidate returns (20.223279ms)\n✔ 1992 Lugu evidence-backed gender keeps all other candidate fields unknown (0.266525ms)\n✔ Matsu original newspaper resolves the two mountain votes and preserves regional transposition evidence (63.539194ms)\n✔ Matsu same-paper erratum transcription corroborates but does not replace historical raw returns (0.204093ms)\nℹ tests 4\nℹ suites 0\nℹ pass 4\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 163.097855\n  0\n",
+    "testsPassed": 4,
+    "supplementalAssert": "Kaohsiung 18 rows and exact source asset, corrected name and null fields; both tickets retained."
+  },
+  "candidateCompatibility": {
+    "head": "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+    "tree": "ace59b2b64ea6e2b58a0490ab9c1c6f5a46e5480",
+    "testsPassed": 4,
+    "output": "pins {\"history-by-election-core.js\": \"8709eb379001c144d5fc9341167847d69f1c2ec7\", \"assets/history-by-elections.json\": \"5cefc561424a3bd531925b3090bd701d7446ee80\", \"sources/history-by-election-gazette-returns.json\": \"6dfb8ea3d981c2af837bd20b8b795b98448310e1\", \"reports/by-election-backfill-queue.json\": \"3f904373d8baf4d530d9d0278c13d9f13410be6a\", \"history-legislative.js\": \"2e2eb711326d6ec838484e567c5ef3246d58c87e\", \"history-legislative-data.js\": \"1ebd63226fb7f70f2bc1532f790f0ae62320ef35\", \"history-core.js\": \"6824266beaf11809980e7a1bf161f3a95c156f29\", \"assets/history-legislative-1992-local.json\": \"8213099b14b8381f8547a75319a14a5ad727775d\", \"sources/history-1992-matsu-newspaper.json\": \"15635bea4ab1785435d34d494530328997988761\", \"assets/history-legislative-1992.json\": \"83cbc90eff04e94c4f2e2938c045db3dfcc2175e\", \"tests/history-by-election-lugu1992.test.cjs\": \"6e107635944ddfc5e1007c1b32cbd00477e43858\", \"tests/history-1992-matsu-reconciliation.test.cjs\": \"220a6a1fbe9f8479369b3232c08acb88597da17c\", \"reports/backfill-task-library.json\": \"f3e50407352f54f6baa0a1b2f132df269e79f123\", \"history-legislative-turnout.js\": \"ec2bcd773e673d67ca9caae2e23ef1ba893e3239\", \"news-wording.js\": \"37523e4b0acd90b9f59fa2e9d87bb4d5dbee1c12\", \"assets/history-legislative-candidates.js\": \"f6815c1834737a36dd535781680af6d9c54bf596\", \"history-legislative-party.js\": \"62e727573147ba0e35c2ebd408a20595a0ae263c\", \"history-query-cache.js\": \"80c55c10c5d16823ceaca25f9c8a6280d8e5e912\"}\nSTRUCT [\n  'schemaVersion',\n  'revision',\n  'sourceVerification',\n  'taskCount',\n  'byPriority',\n  'byYear',\n  'byOffice',\n  'byAuditStatus',\n  'conflictBreakdown',\n  'records',\n  'inactiveLedger',\n  'limitations'\n]\nSUPPLEMENT {\"case\":\"by:council:2004-07-17:高雄市:5\",\"roster\":18,\"corrected\":\"蘇峯照\",\"remaining\":[\"by:council:2004-07-17:高雄市:5#tickets\",\"by:township:1992-10-03:南投县:鹿谷鄉#tickets\"],\"mainTaskKeys\":[\"44941d877766d4c102256035\",\"4df324f6a10fb55d95bd252a\",\"c6f7b7cd81d6db9167c88da5\",\"e74737a34ef0603cd780599a\"]}\n✔ 1992 Lugu official aggregate is visible without claiming complete candidate returns (33.707765ms)\n✔ 1992 Lugu evidence-backed gender keeps all other candidate fields unknown (1.345562ms)\n✔ Matsu original newspaper resolves the two mountain votes and preserves regional transposition evidence (54.640816ms)\n✔ Matsu same-paper erratum transcription corroborates but does not replace historical raw returns (0.159228ms)\nℹ tests 4\nℹ suites 0\nℹ pass 4\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 174.425687\n  0\n",
+    "releaseStatus": "Actual Pages and Verify published map labels succeeded; independently fetched all changed current paths and checked exact Git bytes."
+  },
+  "currentActualPublicRelease": {
+    "releasePR": 1388,
+    "releaseHead": "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+    "mergeSha": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+    "regressionRun": 51919095982,
+    "visualRun": 51919095905,
+    "pagesRun": 51920747585,
+    "verifyLiveRun": 51920749488,
+    "status": "success"
+  },
+  "currentActualOnlineByteProof": [
+    [
+      "assets/history-by-elections.json",
+      200,
+      1129172,
+      "5cefc561424a3bd531925b3090bd701d7446ee80",
+      "52ae2e7ab4740a06f54118e8e21c7c5e8e3ceae85edf6d4c8223499138b407a3"
+    ],
+    [
+      "sources/history-by-election-gazette-returns.json",
+      200,
+      898472,
+      "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+      "b6dc1f2dbacccba6f188de494ec9bbcaeee739e0d9472403d37d6043fd5ef620"
+    ],
+    [
+      "history-by-election-core.js",
+      200,
+      119554,
+      "8709eb379001c144d5fc9341167847d69f1c2ec7",
+      "f7ab011718bcf6da69591324da2afa7d6c39579fee241a0b89d32c454e0bb6e5"
+    ],
+    [
+      "reports/by-election-backfill-queue.json",
+      200,
+      256167,
+      "3f904373d8baf4d530d9d0278c13d9f13410be6a",
+      "37774d80c32128f74ad0278a6b612f8d245db4b97412e733eae2d112898bea84"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      200,
+      5251562,
+      "f3e50407352f54f6baa0a1b2f132df269e79f123",
+      "285e7eac782aa5dd02cebac75922c588dbd7e790e64bfdd7a85f53072eb7dc62"
+    ],
+    [
+      "history-villages.js",
+      200,
+      181599,
+      "4397fd95312e9ae91b42db4d0239d89ea36136f4",
+      "da95cd340062f5e0236c0ad286022e8f1fdc52317864c1244c8e385221b29968"
+    ],
+    [
+      "history-village-core.js",
+      200,
+      2892805,
+      "515ee1be9c5ce9be26ff60a681186d1bd2ee2db0",
+      "beb4e088df70b639adf19909ffc568648854060ce6a94cd1492a8f2ba507261b"
+    ],
+    [
+      "assets/village-geography.json",
+      200,
+      351141,
+      "c7484d06d8520a43dfb09cd67dae555933623ab8",
+      "a2e27ea2b8082aef79b5379b362b1aa74eb882ffc245f4ef8880ca3f7792d77a"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      200,
+      43022473,
+      "f66182a96be74b210225a2428bd71b4d1330a1a7",
+      "b3a896b7af2dc1e3fea376b75e048cf30659453e086512466fe58dc576cb78b4"
+    ],
+    [
+      "sources/history-1994-township.json",
+      200,
+      759065,
+      "9f530a2c6587c795b92d719395bd1442d862d8e1",
+      "257f013dc021ab4441a8650f1d3fb49fe95524a7ea2c3dc3790578a47d156945"
+    ],
+    [
+      "assets/history-local-1994.json",
+      200,
+      1412211,
+      "bd4088e4552171ab8b60851fe72b0dbb66c47ca5",
+      "4b36193ef5d5333eb6c0385c5e65a2a459562b726052e528dfbd4fb1dad2fb5e"
+    ],
+    [
+      "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      200,
+      4837,
+      "5c1e7aaf3f1649bc1d022b38fd67cf8275d6e16b",
+      "31d13dab348ac0774fdaa03404e18e99a1aa92a5a342551400d3c83f6b94d3c3"
+    ],
+    [
+      "history-coverage.js",
+      200,
+      839932,
+      "3f27c1111044fa139db3f4ba8a7328b0502d99f1",
+      "ae7892e56865fc41be9736142dc56b642e60ed3ecee86ad2ff43dece1cc872de"
+    ],
+    [
+      "reports/provincial-council-by-election-completeness.json",
+      200,
+      7833,
+      "ea2ef732ef32caaf339c3fdb6fcecfb8a3437fe1",
+      "1370da49676e5f9c24f8b5eff7931f70a591fc91e6d8a36849c6fc9ad645757d"
+    ]
+  ]
+}

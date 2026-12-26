@@ -2159,5 +2159,554 @@
     ],
     "limits": "回顧性官方實際任職名冊與交接日期，不是1985年當選名單。僅完整姓名、區號、號次與1989原表唯一對應者標正現任；63人未命中不推非現任。未找到逐日簽到或當日公報，保留局限；兩票異文未裁。",
     "stableSectionMethod": "UTF-8 decode; Python html.parser.HTMLParser(convert_charrefs=True), handle_data each nonblank fragment.strip(), join '\\n'; slice from exact start marker to exact end marker, including only specified end prefix; strip all Unicode whitespace re.sub(r'\\s+','',s); SHA256 UTF-8 bytes. Raw HTML checksums record retrieved response only; stable excerpt checksums ignore dynamic markup."
+  },
+  "initialWinnerVoteReview": {
+    "schemaVersion": 1,
+    "researchPR": 51,
+    "office": "council",
+    "pollingDate": "1989-12-02",
+    "jurisdiction": "原高雄市（合併前直轄市）",
+    "noticeDate": "1989-12-09",
+    "noticeNumber": "七十八中選一字第二七八二九號",
+    "source": {
+      "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/merge_pdf.hpg&type=g&dtd_id=12&sysid=D8904193",
+      "catalogId": "D8904193",
+      "issue": 5180,
+      "pdfPages": 8,
+      "reviewedPages": [
+        7,
+        8
+      ],
+      "printedPages": [
+        12,
+        13
+      ],
+      "downloads": [
+        {
+          "http": 200,
+          "bytes": 297932,
+          "sha256": "ba8d81252be1e01e2d749752df81399260786a02db308e019ac4858a64846087"
+        },
+        {
+          "http": 200,
+          "bytes": 297932,
+          "sha256": "26f1b8b336f2dd8327628d5e43c425a5b540f626ec8802082ec5477569d90211"
+        },
+        {
+          "http": 200,
+          "bytes": 297932,
+          "sha256": "755e5409142283920f328e7d702e78d78a5ee8a8203316424d1e66934958326d"
+        }
+      ],
+      "dynamicPdfMetadata": true,
+      "originalImageReviewed": true,
+      "pageRenderDpi": 200,
+      "pageRenderFormat": "png",
+      "pageRenderSha256": [
+        "6b9f38586cd5b4f6727be65644f71b771d1c7ce9106a5a28d5050453e59028a4",
+        "160a3ff645cbdcaa697d8ed0d54f8491ebaa8bef7123c1dd9066cddb32c9eeb6"
+      ],
+      "noticeHeaderSource": "same catalog and notice as independently verified 1989 Taipei municipal winner notice; page 1 printed continuation from gazette 5179"
+    },
+    "rows": [
+      {
+        "district": 1,
+        "number": 11,
+        "recordName": "朱星羽",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 15200,
+        "localVotes": 15200
+      },
+      {
+        "district": 1,
+        "number": 10,
+        "recordName": "陳漢昇",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 14657,
+        "localVotes": 14657
+      },
+      {
+        "district": 1,
+        "number": 8,
+        "recordName": "蔡松雄",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 12607,
+        "localVotes": 12607
+      },
+      {
+        "district": 1,
+        "number": 5,
+        "recordName": "張益郎",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 10590,
+        "localVotes": 10590
+      },
+      {
+        "district": 1,
+        "number": 6,
+        "recordName": "李致毅",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 9612,
+        "localVotes": 9612
+      },
+      {
+        "district": 1,
+        "number": 7,
+        "recordName": "鄭黃素美",
+        "gender": "女",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 5368,
+        "localVotes": 5368
+      },
+      {
+        "district": 2,
+        "number": 2,
+        "recordName": "周鍾㴴",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 15561,
+        "localVotes": 15561
+      },
+      {
+        "district": 2,
+        "number": 5,
+        "recordName": "黃昭順",
+        "gender": "女",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 14927,
+        "localVotes": 14927
+      },
+      {
+        "district": 2,
+        "number": 9,
+        "recordName": "汪修慎",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 13951,
+        "localVotes": 13951
+      },
+      {
+        "district": 2,
+        "number": 7,
+        "recordName": "賈先德",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 11836,
+        "localVotes": 11636
+      },
+      {
+        "district": 2,
+        "number": 12,
+        "recordName": "陳萬達",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 10911,
+        "localVotes": 10911
+      },
+      {
+        "district": 2,
+        "number": 3,
+        "recordName": "藍振源",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 8336,
+        "localVotes": 8336
+      },
+      {
+        "district": 2,
+        "number": 8,
+        "recordName": "吳昱輝",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 8058,
+        "localVotes": 8058
+      },
+      {
+        "district": 3,
+        "number": 1,
+        "recordName": "張榮顯",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 16776,
+        "localVotes": 16776
+      },
+      {
+        "district": 3,
+        "number": 3,
+        "recordName": "黃啟川",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 15259,
+        "localVotes": 15259
+      },
+      {
+        "district": 3,
+        "number": 19,
+        "recordName": "余聲欽",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 12981,
+        "localVotes": 12981
+      },
+      {
+        "district": 3,
+        "number": 2,
+        "recordName": "顏火山",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 11996,
+        "localVotes": 11996
+      },
+      {
+        "district": 3,
+        "number": 16,
+        "recordName": "曾長發",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 11911,
+        "localVotes": 11911
+      },
+      {
+        "district": 3,
+        "number": 8,
+        "recordName": "黃昭星",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 11679,
+        "localVotes": 11679
+      },
+      {
+        "district": 3,
+        "number": 7,
+        "recordName": "蔡見興",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 10414,
+        "localVotes": 10414
+      },
+      {
+        "district": 3,
+        "number": 9,
+        "recordName": "吳林淑敏",
+        "gender": "女",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 9403,
+        "localVotes": 9403
+      },
+      {
+        "district": 3,
+        "number": 13,
+        "recordName": "郭國志",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 8865,
+        "localVotes": 8865
+      },
+      {
+        "district": 3,
+        "number": 12,
+        "recordName": "陳武勳",
+        "gender": "男",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "announcementVotes": 8399,
+        "localVotes": 8399
+      },
+      {
+        "district": 4,
+        "number": 1,
+        "recordName": "陳村雄",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 10979,
+        "localVotes": 10979
+      },
+      {
+        "district": 4,
+        "number": 7,
+        "recordName": "吳登樹",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 9667,
+        "localVotes": 9667
+      },
+      {
+        "district": 4,
+        "number": 5,
+        "recordName": "郭金生",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 8723,
+        "localVotes": 8723
+      },
+      {
+        "district": 5,
+        "number": 4,
+        "recordName": "陳田錨",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 19622,
+        "localVotes": 19623
+      },
+      {
+        "district": 5,
+        "number": 10,
+        "recordName": "陳光復",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 15800,
+        "localVotes": 15800
+      },
+      {
+        "district": 5,
+        "number": 5,
+        "recordName": "洪茂俊",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 11845,
+        "localVotes": 11845
+      },
+      {
+        "district": 5,
+        "number": 6,
+        "recordName": "黃芳仁",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 11792,
+        "localVotes": 11792
+      },
+      {
+        "district": 5,
+        "number": 8,
+        "recordName": "郭獎吉",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 10945,
+        "localVotes": 10945
+      },
+      {
+        "district": 5,
+        "number": 7,
+        "recordName": "翁萬基",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 9375,
+        "localVotes": 9375
+      },
+      {
+        "district": 5,
+        "number": 12,
+        "recordName": "林黎琤",
+        "gender": "女",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 8580,
+        "localVotes": 8580
+      },
+      {
+        "district": 6,
+        "number": 3,
+        "recordName": "顏寶琴",
+        "gender": "女",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 12959,
+        "localVotes": 12959
+      },
+      {
+        "district": 6,
+        "number": 14,
+        "recordName": "楊振添",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 10849,
+        "localVotes": 10849
+      },
+      {
+        "district": 6,
+        "number": 11,
+        "recordName": "蔡慶源",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 10768,
+        "localVotes": 10768
+      },
+      {
+        "district": 6,
+        "number": 9,
+        "recordName": "蘇守成",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 9970,
+        "localVotes": 9970
+      },
+      {
+        "district": 6,
+        "number": 19,
+        "recordName": "蔡媽福",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 9955,
+        "localVotes": 9955
+      },
+      {
+        "district": 6,
+        "number": 8,
+        "recordName": "郭玟成",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 9895,
+        "localVotes": 9895
+      },
+      {
+        "district": 6,
+        "number": 12,
+        "recordName": "王青",
+        "gender": "女",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 9597,
+        "localVotes": 9597
+      },
+      {
+        "district": 6,
+        "number": 18,
+        "recordName": "李復興",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 9487,
+        "localVotes": 9487
+      },
+      {
+        "district": 6,
+        "number": 21,
+        "recordName": "許文忠",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 8910,
+        "localVotes": 8910
+      },
+      {
+        "district": 6,
+        "number": 5,
+        "recordName": "林崎",
+        "gender": "男",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "announcementVotes": 7819,
+        "localVotes": 7819
+      }
+    ],
+    "adoptions": [
+      {
+        "district": 2,
+        "number": 7,
+        "recordName": "賈先德",
+        "gender": "男",
+        "originalPrintedName": "賈先德",
+        "originalPrintedVotes": "一一、八三六",
+        "pdfPage": 7,
+        "printedPage": 12,
+        "localVotes": 11636,
+        "secondaryVotes": 11836,
+        "adoptedVotes": 11836,
+        "localPrintedPage": 584
+      },
+      {
+        "district": 5,
+        "number": 4,
+        "recordName": "陳田錨",
+        "gender": "男",
+        "originalPrintedName": "陳田錨",
+        "originalPrintedVotes": "一九、六二二",
+        "pdfPage": 8,
+        "printedPage": 13,
+        "localVotes": 19623,
+        "secondaryVotes": 19622,
+        "adoptedVotes": 19622,
+        "localPrintedPage": 588
+      }
+    ],
+    "candidateTotals": {
+      "beforeByDistrict": [
+        90637,
+        110227,
+        139635,
+        56933,
+        102691,
+        150661
+      ],
+      "afterByDistrict": [
+        90637,
+        110427,
+        139635,
+        56933,
+        102690,
+        150661
+      ],
+      "beforeCity": 650784,
+      "afterCity": 650983,
+      "localVsSecondaryBefore": [
+        0,
+        -200,
+        0,
+        0,
+        1,
+        0
+      ],
+      "localVsSecondaryAfter": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cityStatisticsAdopted": false
+    },
+    "reviewLimits": "43 winner numeric position/zone compare; 41 other existing vote values unchanged; candidate number supplied only by existing local roster, not original notice. The rare glyph of D2#2 is not adjudicated; all names, nomination, incumbent, statutory seats and independently verified actual/valid/invalid vote statistics unchanged. Two values from original formal winner announcement override later election history's transcription; retain all original values. No new candidates or vote rows."
   }
 }

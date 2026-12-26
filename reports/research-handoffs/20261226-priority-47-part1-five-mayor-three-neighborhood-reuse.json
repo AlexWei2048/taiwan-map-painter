@@ -1,0 +1,4723 @@
+{
+  "schemaVersion": 1,
+  "scope": "Alex 47 priority PR actual adoption audit part 1. Seven closed-unmerged PRs, no status changes.",
+  "reviewedAtMain": "0da6222ced0df92d963267b2295507ec3530df86",
+  "candidateHead": "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+  "candidateTree": "ace59b2b64ea6e2b58a0490ab9c1c6f5a46e5480",
+  "sourceRelease": {
+    "releasePR": 907,
+    "verifyLiveRun": 49208949290,
+    "source": "PUBLISHED-SCOPE.md original release proof"
+  },
+  "lastActualPublicRelease": {
+    "releasePR": 1387,
+    "releaseHead": "a28f9f5de42e8b1b3355bd8e10268e1dd8844f98",
+    "mergeSha": "0da6222ced0df92d963267b2295507ec3530df86",
+    "regressionRun": 51914956000,
+    "visualRun": 51914955972,
+    "pagesRun": 51917485472,
+    "verifyLiveRun": 51917486619,
+    "status": "success"
+  },
+  "freshOfficialSourceReplay": {
+    "summary": {
+      "63000": {
+        "stations": 1790,
+        "candidateCells": 10740,
+        "statisticsFields": 7160
+      },
+      "64000": {
+        "stations": 2089,
+        "candidateCells": 10445,
+        "statisticsFields": 8356
+      },
+      "66000": {
+        "stations": 1980,
+        "candidateCells": 5940,
+        "statisticsFields": 7920
+      },
+      "67000": {
+        "stations": 1563,
+        "candidateCells": 6252,
+        "statisticsFields": 6252
+      },
+      "68000": {
+        "stations": 1479,
+        "candidateCells": 2958,
+        "statisticsFields": 5916
+      }
+    },
+    "zipSha": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "pageSha": "ed79d6097f93a72e6a41160a0e66a8769b3fcc560a6b457b69efec848f8f59ee",
+    "exception": {
+      "adjudicatedVotes": {
+        "1": 1,
+        "2": 0,
+        "3": 325,
+        "4": 0,
+        "5": 353,
+        "6": 0
+      },
+      "officialPage": {
+        "archive": "bundle-01.tar.gz",
+        "member": "raw/TC_63000000400000929.html",
+        "sha256": "ed79d6097f93a72e6a41160a0e66a8769b3fcc560a6b457b69efec848f8f59ee",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000400000929.html"
+      },
+      "originalRow": 941,
+      "originalVotes": {
+        "1": 1,
+        "2": 0,
+        "3": 325,
+        "4": 353,
+        "5": 0,
+        "6": 0
+      },
+      "station": "0929"
+    }
+  },
+  "liveByteProof": [
+    [
+      "assets/village-geography.json",
+      200,
+      351143,
+      "940676c155816766b288f2265b695463aec9feff",
+      "a50282c7cf1035a91fabed4352f727dff703f40c5d49998f5ad409e15d9feb7c"
+    ],
+    [
+      "assets/village-precincts/2026-mayor-five-city-regional.json",
+      200,
+      4558152,
+      "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+      "d93f29ff69f828bc57cce60a6acdebfee278345ac2ea8de922b360052649e263"
+    ],
+    [
+      "assets/village-precincts/2026-mayor-five-city-intake.json",
+      200,
+      7248,
+      "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+      "381e03053a9619d17c0fdfce134642dea906b1673228374bd3c2547144cc645c"
+    ],
+    [
+      "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+      200,
+      10499,
+      "7063452376cb67fdaa7418c1f8a90a1b893b44ce",
+      "9c947808fefe64827aac7b00e673e4fa587e5fef75f97cc7e31fbe48f5ca10ff"
+    ],
+    [
+      "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+      200,
+      8069,
+      "733320e9ed73412e9a3fbf4e5e78960da66bc946",
+      "46264ace66f4aa13226dcc1267b3f56d5d1f126bd9a862ee290c183584ad5fe8"
+    ],
+    [
+      "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+      200,
+      12809,
+      "8eed9ecdff80eed2bf825b3026f7ff58aa02352a",
+      "3dcd20e4caa20f31de913f2ec42ffb8f7103aaf55320e320b959624876ba36c3"
+    ]
+  ],
+  "formalGeographyCompatibility": [
+    [
+      "0da6222ced0df92d963267b2295507ec3530df86",
+      351143,
+      "940676c155816766b288f2265b695463aec9feff",
+      {
+        "nanzihQingfengRetainedNeighborhoodEvidence": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "楠梓區",
+          "researchPRs": [
+            855,
+            889
+          ],
+          "duplicateArchivePR": 845,
+          "observedRelationCount": 12,
+          "originalPageCount": 168,
+          "detailedRecordPageCount": 168,
+          "originalLocator": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        },
+        "fongshanChenggongNeighborhoodTransferEvidence": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "鳳山區",
+          "researchPR": 889,
+          "observedRelationCount": 17,
+          "originalPageCount": 19,
+          "originalLocator": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        },
+        "nanzihHongyiNeighborhoodTransferEvidence": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "楠梓區",
+          "researchPR": 889,
+          "observedRelationCount": 10,
+          "originalPageCount": 17,
+          "originalLocator": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        }
+      }
+    ],
+    [
+      "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+      351141,
+      "c7484d06d8520a43dfb09cd67dae555933623ab8",
+      {
+        "nanzihQingfengRetainedNeighborhoodEvidence": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "楠梓區",
+          "researchPRs": [
+            855,
+            889
+          ],
+          "duplicateArchivePR": 845,
+          "observedRelationCount": 12,
+          "originalPageCount": 168,
+          "detailedRecordPageCount": 168,
+          "originalLocator": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        },
+        "fongshanChenggongNeighborhoodTransferEvidence": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "鳳山區",
+          "researchPR": 889,
+          "observedRelationCount": 17,
+          "originalPageCount": 19,
+          "originalLocator": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        },
+        "nanzihHongyiNeighborhoodTransferEvidence": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "楠梓區",
+          "researchPR": 889,
+          "observedRelationCount": 10,
+          "originalPageCount": 17,
+          "originalLocator": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        }
+      }
+    ]
+  ],
+  "geographyDirectOriginalFetch": [
+    [
+      "fongshan",
+      "HTTP Error 503: Service Unavailable"
+    ],
+    [
+      "hongyi-summary",
+      "HTTP Error 503: Service Unavailable"
+    ],
+    [
+      "hongyi-detail",
+      "HTTP Error 503: Service Unavailable"
+    ],
+    [
+      "qingfeng",
+      "HTTP Error 503: Service Unavailable"
+    ]
+  ],
+  "remainingQueue": {
+    "path": "reports/village-backfill-queue.json",
+    "blob": "f66182a96be74b210225a2428bd71b4d1330a1a7",
+    "fiveMayorTownScopeCount": 129,
+    "kaohsiungCrosswalkSpecificTaskCount": 8
+  },
+  "summary": {
+    "existingPrSpecificStations": 8743,
+    "existingPrSpecificVoteCells": 35387,
+    "existingPrSpecificStatFields": 34972,
+    "existingCombinedStations": 8901,
+    "existingCombinedVoteCells": 36335,
+    "existingCombinedStatFields": 35604,
+    "existingCrosswalkRelations": 31,
+    "newDataFields": 0,
+    "newMaps": 0,
+    "closedTasks": 0,
+    "closedPRs": 0
+  },
+  "rows": [
+    {
+      "number": 814,
+      "githubState": "Closed",
+      "merged": false,
+      "fixedHead": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "branch": "research/2026-taipei-mayor-remaining-precinct-candidate-returns",
+      "title": "研究：补齐2026台北市长剩余1,632所候选人原票",
+      "classification": "existing_formal_data_adopted_and_independently_reverified",
+      "originalFiles": [
+        {
+          "path": "reports/research-handoffs/2026-taipei-mayor-remaining-precinct-candidate-returns.md",
+          "originalBlob": "6f3f1e523472558f0209fc67ba836fad06bebf70",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/TAIPEI-INTAKE.md",
+          "originalBlob": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+          "status": "added",
+          "currentSamePathBlob": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/build-taipei-intake.py",
+          "originalBlob": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+          "status": "added",
+          "currentSamePathBlob": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-00.tar.gz",
+          "originalBlob": "add70f4a80adea46670f1ceebf3ec35bd8ce639d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-01.tar.gz",
+          "originalBlob": "69764a603cd773771b73366b92be816ba92962d7",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-02.tar.gz",
+          "originalBlob": "61eaf009920d6e7b1d3163cedd31c0da65784ca1",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-03.tar.gz",
+          "originalBlob": "0bc5629bad8550d80b24c1353c9b710c7b2f0f75",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-04.tar.gz",
+          "originalBlob": "e9c9056d6a4b4ad170fb93247af042d094a44770",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-05.tar.gz",
+          "originalBlob": "a17c4266757801447e2ed9f44e9730513aea26fb",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-06.tar.gz",
+          "originalBlob": "158409d49f4e46c3b82cf8d9ea01e3b98cd02383",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-07.tar.gz",
+          "originalBlob": "d9da1db06f97e14867f6cc0789d98233abc80dd8",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-08.tar.gz",
+          "originalBlob": "af6c99bac69655ba1f3ec8cd4ba573cc8a03fc02",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-09.tar.gz",
+          "originalBlob": "b97415b5ab47e190b4b6f565d53db571ef4ec8fa",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-10.tar.gz",
+          "originalBlob": "ba76aa4faf585ebab78574e3244374f747581f1d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-11.tar.gz",
+          "originalBlob": "f76991c393399bbff90f564727727c2e281cc976",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-12.tar.gz",
+          "originalBlob": "179b2679f0c4a0b96eefb905ffdc7aa5f4e5359f",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-13.tar.gz",
+          "originalBlob": "d19dbafa905da3fbd740730a11c13014842956f2",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-14.tar.gz",
+          "originalBlob": "6df2b60b616b9abe1e98336d89b538b0cf464f3f",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/bundle-15.tar.gz",
+          "originalBlob": "c115f5d2b5207927244d4b8bcdb4a778d7aa5c0c",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/coverage.json",
+          "originalBlob": "acf9822ad625608e5670bca9062920b2231208e2",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/metrics.json",
+          "originalBlob": "6e936fb5ea2b33d0d7ed1695abd2fa429387b049",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/official-page-index-01.json.gz",
+          "originalBlob": "7f7d4514a5b8710617fb3afcfda054a5c5b22cea",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/official-page-index-02.json.gz",
+          "originalBlob": "69c92a38ed64cd0da58399a65f3c163d27055a1f",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/official-page-index-03.json.gz",
+          "originalBlob": "8a71b07dbe233ec387d23351d13df1c052b93cb6",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/official-page-index-04.json.gz",
+          "originalBlob": "3260e3b0bd976d21a38bc8b99e89e28d34bbf73a",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/official-page-index-05.json.gz",
+          "originalBlob": "421b94c892951bc3809b2b9d316cf4e3f8bad87a",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/official-page-index-06.json.gz",
+          "originalBlob": "dce51affe1f7d43ef05f7adc57c06ff4c958a499",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/official-page-index-07.json.gz",
+          "originalBlob": "261d6ad411a76fbcc03cd4327d730afbc9271fb6",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/official-page-index-08.json.gz",
+          "originalBlob": "1120b9c7f225b40f06744f0dc6aa4d3b55ea3e51",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/official-page-index-09.json.gz",
+          "originalBlob": "8852a962e9e00145247e2bac05c78c42cd9762c5",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/official-page-index-10.json.gz",
+          "originalBlob": "9a6ef60a0a5165970fdb79812fbf9f3da95f05e7",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/official-page-index-11.json.gz",
+          "originalBlob": "057e5287ab23277aabf06d2c1b4c94a638274bbd",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/precinct-votes-01.json.gz",
+          "originalBlob": "5c682c68471ad0df97ec5fe4c7cb0e0ee1b33789",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/precinct-votes-02.json.gz",
+          "originalBlob": "2e7a56756a587721d9d492245fe7774fdf7dcad3",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/precinct-votes-03.json.gz",
+          "originalBlob": "f31a700c747fbfcadf5d3c339c2fdf67c865834f",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/precinct-votes-04.json.gz",
+          "originalBlob": "a2bf6672d9167bb69b1f03d0d88d0ef81690a7f2",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/precinct-votes-05.json.gz",
+          "originalBlob": "c72a607c36b06b1f99a926e37dbd22a0eac65051",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/precinct-votes-06.json.gz",
+          "originalBlob": "f6adb66084e083a4564a1a96865dd8c88382c590",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/precinct-votes-07.json.gz",
+          "originalBlob": "1c4f5d0148003cd0ac6eae41c52b98d6c47d20d5",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/precinct-votes-08.json.gz",
+          "originalBlob": "3b4f7b3dfdefac3801579c3f857edd710ecac751",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/precinct-votes-09.json.gz",
+          "originalBlob": "957176211f48a9bb89b16ecf6b9e775fbcf2c88e",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/precinct-votes-10.json.gz",
+          "originalBlob": "1722024538ef47104f85bc069cabbc565d62cf9f",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/precinct-votes-11.json.gz",
+          "originalBlob": "3be7c5917a294ded1cf82cca77ad28dbf76a9d5b",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/research-record.json",
+          "originalBlob": "40ad1428cc4f8a386db877c4b261e034ace12c01",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/sources.json",
+          "originalBlob": "9abef70617432d6944891bd4045817a34aa5b464",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-candidate-votes.csv.gz",
+          "originalBlob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+          "status": "added",
+          "currentSamePathBlob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-intake-manifest.json",
+          "originalBlob": "414cea94151dfdc2f8b27429b1f06921dc839088",
+          "status": "added",
+          "currentSamePathBlob": "414cea94151dfdc2f8b27429b1f06921dc839088",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-station-controls.csv.gz",
+          "originalBlob": "79622e68236a4bff64921eb867c813c37353f3bc",
+          "status": "added",
+          "currentSamePathBlob": "79622e68236a4bff64921eb867c813c37353f3bc",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/verify.py",
+          "originalBlob": "1ba563fbc5223716743fd6c66cd74f60454dfaea",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/village-candidate-differences.json",
+          "originalBlob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/village-candidate-rollup.json.gz",
+          "originalBlob": "dde5160b976718d8cba499f7c52490de63592739",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        }
+      ],
+      "actualAdopted": {
+        "stations": 1632,
+        "votes": 9792,
+        "stats": 6528,
+        "formalProduction": [
+          "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "assets/village-precincts/2026-mayor-five-city-intake.json"
+        ],
+        "originalExactCsvPaths": [
+          {
+            "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-candidate-votes.csv.gz",
+            "bytes": 42096,
+            "blob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+            "sha256": "9558deea1fa98ffd1fa7946779093468325eb40ec1921822fbe2895676105e73"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-station-controls.csv.gz",
+            "bytes": 100861,
+            "blob": "79622e68236a4bff64921eb867c813c37353f3bc",
+            "sha256": "bc3b7e163cfaea6c35d0dd530ada9edcf62f411eb9f042e39ab0130a4fe5efb2"
+          }
+        ],
+        "migration": "Combined five-city formal #907, current fixed source CSV and official workbook exact. Original raw archives are not all copied; remaining non-adopted legal scope does not follow from statistical equality."
+      },
+      "remainingTasks": [
+        {
+          "id": "village:2026-mayor-regional:63000:source:2026-mayor:63000:松山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:63000:source:2026-mayor:63000:信義區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:63000:source:2026-mayor:63000:大安區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:63000:source:2026-mayor:63000:中正區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:63000:source:2026-mayor:63000:大同區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:63000:source:2026-mayor:63000:萬華區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:63000:source:2026-mayor:63000:文山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:63000:source:2026-mayor:63000:南港區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:63000:source:2026-mayor:63000:內湖區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:63000:source:2026-mayor:63000:士林區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:63000:source:2026-mayor:63000:北投區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        }
+      ],
+      "limits": "No current new candidate votes/statistics; source same CEC (not three independent sources); legal village/station assignment, cross-year, official geography and other pending tasks retained.",
+      "newCandidateVotes": 0,
+      "newStatistics": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false
+    },
+    {
+      "number": 815,
+      "githubState": "Closed",
+      "merged": false,
+      "fixedHead": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "branch": "research/2026-taoyuan-mayor-precinct-candidate-returns",
+      "title": "研究：2026 桃园市长全市1,479所候选人原票",
+      "classification": "existing_formal_data_adopted_and_independently_reverified",
+      "originalFiles": [
+        {
+          "path": "reports/research-handoffs/2026-taoyuan-mayor-precinct-candidate-returns.md",
+          "originalBlob": "5aec123690906b483dbd4b3d878c05629d74f520",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/TAOYUAN-INTAKE.md",
+          "originalBlob": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+          "status": "added",
+          "currentSamePathBlob": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/build-taoyuan-intake.py",
+          "originalBlob": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+          "status": "added",
+          "currentSamePathBlob": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-00.tar.gz",
+          "originalBlob": "8c273df5a92da9edf83049b06ca406c02311659d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-01.tar.gz",
+          "originalBlob": "7c0da7da474d58e1330dbbe2ef6171354b95d41a",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-02.tar.gz",
+          "originalBlob": "372d293d0215dd576a52b1597a46a24447ac7f47",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-03.tar.gz",
+          "originalBlob": "7c1e0d86420d49c1fc444ff5586b5902f3fefebb",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-04.tar.gz",
+          "originalBlob": "cfe88b7ef550fdd1b22b129483e546ced1f38389",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-05.tar.gz",
+          "originalBlob": "ed6921620df973e53a66960bab093425e306c877",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-06.tar.gz",
+          "originalBlob": "83e70899634cc04aa9386885bf51de858a952512",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-07.tar.gz",
+          "originalBlob": "cfeae151f59d3d018aa129e2dae58e3f3d8c7194",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-08.tar.gz",
+          "originalBlob": "6ed26efdc0dc3ba783826b9a4df7b0e63c2e3642",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-09.tar.gz",
+          "originalBlob": "f75f226d34de193519a34a73aca4568606a110e3",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-10.tar.gz",
+          "originalBlob": "df64cb224e758972c618e4b7a5c8bf2dbd76ac98",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-11.tar.gz",
+          "originalBlob": "33c0180981f8e801bb23a23263bc2d20f0886f9d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-12.tar.gz",
+          "originalBlob": "6995506091f0bef3d7eda2c4ed53fa0777f20145",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-13.tar.gz",
+          "originalBlob": "37839682f8ce68ea29f476c34c97ef67179d0944",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/bundle-14.tar.gz",
+          "originalBlob": "1e8b67bbd44f37faa868a70da0eea00f688947b1",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/coverage.json",
+          "originalBlob": "1053769f44c51fad0a84e8ff879f5b4d01ccd9c3",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/metrics.json",
+          "originalBlob": "d80e1d543cbb53f81198a2192dab31f968d7cb40",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-01.json.gz",
+          "originalBlob": "831b3468de7d8109e9b275c97fd3c5d73e6d7a09",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-02.json.gz",
+          "originalBlob": "d3640fab17646ae5c0b568a4366bdfd33b1bb402",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-03.json.gz",
+          "originalBlob": "379cbb6cbe7eac6d65a464cd899267046310778b",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-04.json.gz",
+          "originalBlob": "45c59853bfccb0779ec43b0442bac3ae2e1487eb",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-05.json.gz",
+          "originalBlob": "a8fe9fd74b915ef6f0407984b92119161907d084",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-06.json.gz",
+          "originalBlob": "ace0bae8eee4a3ea693413b7526bd133118ea54b",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-07.json.gz",
+          "originalBlob": "add08dbc61bb3283e8d93a23e6b21b3d0af237f7",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-08.json.gz",
+          "originalBlob": "e3afe90a5cdc8c31532e84d6485abedcb9e68c7e",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-09.json.gz",
+          "originalBlob": "c86397ae1a79b90549e13d3bb30d8a97a8bcc4bb",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-10.json.gz",
+          "originalBlob": "13cb6f0c3bec14ac96194918e3a9dd3c9e59a07b",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-11.json.gz",
+          "originalBlob": "dc3b78d68eb7bfc058979523e40296761021f5f8",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-12.json.gz",
+          "originalBlob": "aac33595ef7c5ca3c0dd43b51d55dd7720b99b79",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/official-page-index-13.json.gz",
+          "originalBlob": "902165864bd5892dbf07bdbdc5ead2c14df1820d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-01.json.gz",
+          "originalBlob": "065f8541595fd42f917a789a06867236a57674c6",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-02.json.gz",
+          "originalBlob": "33a0896a96b2443307a11ce872beb132e8f5abb6",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-03.json.gz",
+          "originalBlob": "cd34b99ca2a3e1858a28c273d59996d94bfd34a5",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-04.json.gz",
+          "originalBlob": "43b89008d97018a4c7871dd6af89a8bcbeae6a75",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-05.json.gz",
+          "originalBlob": "b55b35ae49d4499777e2562c98e641cb19a13e65",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-06.json.gz",
+          "originalBlob": "407bdbfa8d379321219513f04e0d5c73a924a49e",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-07.json.gz",
+          "originalBlob": "25d98ec05a1b4125c9e3d3b3377a17fe4f3115a1",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-08.json.gz",
+          "originalBlob": "199bf481a94abfc02a5ddb405772ee7483437fcf",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-09.json.gz",
+          "originalBlob": "943ca8002d9e1363c652cc234a9073f3ced11454",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-10.json.gz",
+          "originalBlob": "ef8693154a446aa02e4b3c0d4b5faa41c4d51d82",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-11.json.gz",
+          "originalBlob": "25b59d2efddee0854740253df6294a993c66436b",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-12.json.gz",
+          "originalBlob": "693b1b0ba2111f594f2a7911119043f4b181232f",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/precinct-votes-13.json.gz",
+          "originalBlob": "88f3a888e707f6dc378fd6aa87245b68ccdf7fe2",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/research-record.json",
+          "originalBlob": "e28d51e0f246144af02f6573df31889a745e575e",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/sources.json",
+          "originalBlob": "c3bc900edcae8d7532d96471b135bf4be59794fd",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-candidate-votes.csv.gz",
+          "originalBlob": "2a9598d7f03ed695648da0937766a393ad54a60a",
+          "status": "added",
+          "currentSamePathBlob": "2a9598d7f03ed695648da0937766a393ad54a60a",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-intake-manifest.json",
+          "originalBlob": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+          "status": "added",
+          "currentSamePathBlob": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-station-controls.csv.gz",
+          "originalBlob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+          "status": "added",
+          "currentSamePathBlob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/verify.py",
+          "originalBlob": "6d675ad057677c065810cae5ab9d1d4efd0c1d23",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/village-candidate-differences.json",
+          "originalBlob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/village-candidate-rollup.json.gz",
+          "originalBlob": "637983cb6c632d0500e38553491fbc867d0240e9",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        }
+      ],
+      "actualAdopted": {
+        "stations": 1479,
+        "votes": 2958,
+        "stats": 5916,
+        "formalProduction": [
+          "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "assets/village-precincts/2026-mayor-five-city-intake.json"
+        ],
+        "originalExactCsvPaths": [
+          {
+            "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-candidate-votes.csv.gz",
+            "bytes": 18622,
+            "blob": "2a9598d7f03ed695648da0937766a393ad54a60a",
+            "sha256": "6d8b3b28321d1b0eaadfc410609bf8db9572289d28b541e28fdb88121283e2e4"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-station-controls.csv.gz",
+            "bytes": 92879,
+            "blob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+            "sha256": "b90c967d018771352c7ef54b24dc60cb132b0c4783b1a8426fb40f51600d6350"
+          }
+        ],
+        "migration": "Combined five-city formal #907, current fixed source CSV and official workbook exact. Original raw archives are not all copied; remaining non-adopted legal scope does not follow from statistical equality."
+      },
+      "remainingTasks": [
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:桃園區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:中壢區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:大溪區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:楊梅區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:蘆竹區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:大園區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:龜山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:八德區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:龍潭區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:平鎮區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:新屋區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:觀音區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:復興區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        }
+      ],
+      "limits": "No current new candidate votes/statistics; source same CEC (not three independent sources); legal village/station assignment, cross-year, official geography and other pending tasks retained.",
+      "newCandidateVotes": 0,
+      "newStatistics": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false
+    },
+    {
+      "number": 816,
+      "githubState": "Closed",
+      "merged": false,
+      "fixedHead": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "branch": "research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts",
+      "title": "研究：2026 高雄市长七区682所候选人原票",
+      "classification": "existing_formal_data_adopted_and_independently_reverified",
+      "originalFiles": [
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts.md",
+          "originalBlob": "2e10771eb118bdc5f4ce8759d6166c25b030e6f4",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/SEVEN-DISTRICT-INTAKE.md",
+          "originalBlob": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+          "status": "added",
+          "currentSamePathBlob": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/build-seven-district-intake.py",
+          "originalBlob": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+          "status": "added",
+          "currentSamePathBlob": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/bundle-00.tar.gz",
+          "originalBlob": "92a0a2a1f40a71b83d8d2963fba1ca99906f4582",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/bundle-01.tar.gz",
+          "originalBlob": "dfa5874fc362aa490969fd88d0708fd3de0dfaba",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/bundle-02.tar.gz",
+          "originalBlob": "ce106074983f9203d2cfce3f476022dfa332328a",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/bundle-03.tar.gz",
+          "originalBlob": "3afd25462106505396f3f178f297a503f4d0c0d5",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/bundle-04.tar.gz",
+          "originalBlob": "5c487c2bbcad72e472b492a293321a9cbb2812d6",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/bundle-05.tar.gz",
+          "originalBlob": "ec6600a2aef3600411c58abe2cc9e81cd66c6efe",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/bundle-06.tar.gz",
+          "originalBlob": "69b4aae1ea01d301836c45958291b19153cb244a",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/coverage.json",
+          "originalBlob": "9f998963c14f219b600517aaaa5db2f0c98c536d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/metrics.json",
+          "originalBlob": "38a6cd4e4a2473a1268fb39d71f7dabfe6230b35",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/official-page-index-01.json.gz",
+          "originalBlob": "50dd734e98c7b0ead2feb8a5038d9b255b65db30",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/official-page-index-02.json.gz",
+          "originalBlob": "de87a9302438cada467ca151e156fd3278469460",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/official-page-index-03.json.gz",
+          "originalBlob": "94f5dd712f9a5fd9687cc1b58d7c4f55200a4147",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/official-page-index-04.json.gz",
+          "originalBlob": "662ae3966e5bdda8e393e4d3e806313765e4cccb",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/precinct-votes-01.json.gz",
+          "originalBlob": "6d9f29ceb3c997825ace79015636a877acf625c3",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/precinct-votes-02.json.gz",
+          "originalBlob": "37c5b5976d6f2de8e53fa809c509154be2166ebd",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/precinct-votes-03.json.gz",
+          "originalBlob": "e10d7b315e63d2e6919b88edec0ff1c01a1ee62d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/precinct-votes-04.json.gz",
+          "originalBlob": "8640a56e841fa33d124e308e4f3ecb9761b8d546",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/research-record.json",
+          "originalBlob": "adfd80191802e6f9020c92557e23ff8165983ffe",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-candidate-votes.csv.gz",
+          "originalBlob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+          "status": "added",
+          "currentSamePathBlob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-intake.json",
+          "originalBlob": "8991e1d601682fa9af92c942707586dc4a997b53",
+          "status": "added",
+          "currentSamePathBlob": "8991e1d601682fa9af92c942707586dc4a997b53",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-station-controls.csv.gz",
+          "originalBlob": "8162f286af702b7ced3d67815633074a85009d9d",
+          "status": "added",
+          "currentSamePathBlob": "8162f286af702b7ced3d67815633074a85009d9d",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/sources.json",
+          "originalBlob": "aaa5492cca9774450ae7b0275cfa1256f3d8cdb4",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/staged-01-unvalidated.tar.gz",
+          "originalBlob": "830982b4620922c82452038c4d555a4818913993",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/staged-02-unvalidated.tar.gz",
+          "originalBlob": "c74a2c606559074de628a7cb53e87548902eaa4d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/staged-original-pages-index.json",
+          "originalBlob": "dc4a92aae5ceb178d42578f7793516d6a9ff3e77",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/verify.py",
+          "originalBlob": "b5cdc41307bcea1214b4f747fb3b1b9187117893",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/village-candidate-differences.json",
+          "originalBlob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/village-candidate-rollup.json.gz",
+          "originalBlob": "d1f4a1c4675ce1da680fceb2e6af2d723e85c3da",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        }
+      ],
+      "actualAdopted": {
+        "stations": 682,
+        "votes": 3410,
+        "stats": 2728,
+        "formalProduction": [
+          "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "assets/village-precincts/2026-mayor-five-city-intake.json"
+        ],
+        "originalExactCsvPaths": [
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-candidate-votes.csv.gz",
+            "bytes": 48240,
+            "blob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+            "sha256": "12e18768309f0d63b16f15e7215d42ac33e3288f16f6e30d59f016f32f58aee6"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-station-controls.csv.gz",
+            "bytes": 12077,
+            "blob": "8162f286af702b7ced3d67815633074a85009d9d",
+            "sha256": "63bbd40260588c68826e7fd427c2654d444a14e4d7feca2da7b81646577aae18"
+          }
+        ],
+        "migration": "Combined five-city formal #907, current fixed source CSV and official workbook exact. Original raw archives are not all copied; remaining non-adopted legal scope does not follow from statistical equality."
+      },
+      "remainingTasks": [
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:鹽埕區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:鼓山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:左營區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:三民區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:新興區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:前金區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        }
+      ],
+      "limits": "No current new candidate votes/statistics; source same CEC (not three independent sources); legal village/station assignment, cross-year, official geography and other pending tasks retained.",
+      "newCandidateVotes": 0,
+      "newStatistics": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false
+    },
+    {
+      "number": 817,
+      "githubState": "Closed",
+      "merged": false,
+      "fixedHead": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "branch": "research/2026-three-municipal-mayor-official-precinct-workbooks",
+      "title": "研究：2026高雄、台中、台南市长4,950所补原始候选票",
+      "classification": "existing_formal_data_adopted_and_independently_reverified",
+      "originalFiles": [
+        {
+          "path": "reports/research-handoffs/2026-three-municipal-mayor-official-precinct-workbooks.md",
+          "originalBlob": "b226cecefefae12e7e1411a93b9f814689439c5a",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-candidate-votes.csv.gz",
+          "originalBlob": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+          "status": "added",
+          "currentSamePathBlob": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-precinct-01.json.gz",
+          "originalBlob": "6828ae235d15662f790a650275ba9365c48c271d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-precinct-02.json.gz",
+          "originalBlob": "a809ff41a81c3519b6f37da811f60bacd4fee0ec",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-precinct-03.json.gz",
+          "originalBlob": "8dc583f1138ed514bc533ac28fdafee740b5568f",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-station-controls.csv.gz",
+          "originalBlob": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+          "status": "added",
+          "currentSamePathBlob": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-village-label-variants.json",
+          "originalBlob": "790e2c93248d110b69ff37a9897464d1ccabcd30",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-candidate-votes.csv.gz",
+          "originalBlob": "5e682f053bbbaa9738cabbc6f33585672352facd",
+          "status": "added",
+          "currentSamePathBlob": "5e682f053bbbaa9738cabbc6f33585672352facd",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-precinct-01.json.gz",
+          "originalBlob": "6461e1b088671b87ed08acc5a9a2e69f2809ff38",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-precinct-02.json.gz",
+          "originalBlob": "28ca74f35f3c5bc32d4cda7a10999e14a23d4e01",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-precinct-03.json.gz",
+          "originalBlob": "f27b0e1c96c67e263b83a2b732573363416dd69c",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-precinct-04.json.gz",
+          "originalBlob": "c1527c5f4eb5335d10ba3b54daf360e092a00519",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-station-controls.csv.gz",
+          "originalBlob": "beb2ac478b9750bee5036648b61cd799bad6603b",
+          "status": "added",
+          "currentSamePathBlob": "beb2ac478b9750bee5036648b61cd799bad6603b",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-village-label-variants.json",
+          "originalBlob": "722e414ad7d350e360e79c3a982e480623342199",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-candidate-votes.csv.gz",
+          "originalBlob": "7d414423ea66b376d6736cd38066bcb930e368fa",
+          "status": "added",
+          "currentSamePathBlob": "7d414423ea66b376d6736cd38066bcb930e368fa",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-precinct-01.json.gz",
+          "originalBlob": "734b76b1bb903a9b7e747af3be56c94eb6270233",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-precinct-02.json.gz",
+          "originalBlob": "73a57800fdc5e64ce8108e9f16fb750535f90e03",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-precinct-03.json.gz",
+          "originalBlob": "4666208b37b22d9313c9ab90faf9faabdf2bf1f5",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-station-controls.csv.gz",
+          "originalBlob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+          "status": "added",
+          "currentSamePathBlob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-village-label-variants.json",
+          "originalBlob": "f40d47bb51a75c8191141c539ddc792d5aaefe0b",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/FIVE-MAYOR-INTAKE.md",
+          "originalBlob": "a7f44cfb8a11249e8bc85eafb2d9b176881243f3",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/MAYOR-INTAKE.md",
+          "originalBlob": "7247e520062262223cbb1a282ecd98793b84ebc3",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/PUBLISHED-SCOPE.md",
+          "originalBlob": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+          "status": "added",
+          "currentSamePathBlob": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/build-mayor-intake.py",
+          "originalBlob": "fc10c54e643d556587485d86705608e85f85564a",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/current-uptake.json",
+          "originalBlob": "706ace2e9786eb645aec230293b51ad2d48949c9",
+          "status": "added",
+          "currentSamePathBlob": "706ace2e9786eb645aec230293b51ad2d48949c9",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/excluded-64000.json",
+          "originalBlob": "9f998963c14f219b600517aaaa5db2f0c98c536d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/fetch-five-mayor.py",
+          "originalBlob": "c3fa07c59049aa7da4f0b0726b41f1421622b079",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/fetch-inputs.sh",
+          "originalBlob": "04fc8ce1eb778388dd566bce0814b299bdf31e3a",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/five-mayor-replay.json",
+          "originalBlob": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+          "status": "added",
+          "currentSamePathBlob": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/mayor-intake-manifest.json",
+          "originalBlob": "124a8e40876031731befdfd0234ff466a091a14c",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/metrics.json",
+          "originalBlob": "692f75ce2f9217cc95ad87af32ff3c74753bdb33",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/replay-five-mayor.py",
+          "originalBlob": "711c198e49baf667efb8c0d4bd5a120342e6e0c8",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/sources.json",
+          "originalBlob": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+          "status": "added",
+          "currentSamePathBlob": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/taipei-zhongshan-canonical.csv.gz",
+          "originalBlob": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+          "status": "added",
+          "currentSamePathBlob": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/verify-published.py",
+          "originalBlob": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+          "status": "added",
+          "currentSamePathBlob": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+          "exactAtOriginalPath": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/verify.py",
+          "originalBlob": "ba4cc1d90e2417355abd68b09af582b293b7d601",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        }
+      ],
+      "actualAdopted": {
+        "64000": {
+          "stations": 1407,
+          "votes": 7035,
+          "stats": 5628
+        },
+        "66000": {
+          "stations": 1980,
+          "votes": 5940,
+          "stats": 7920
+        },
+        "67000": {
+          "stations": 1563,
+          "votes": 6252,
+          "stats": 6252
+        },
+        "formalProduction": [
+          "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "assets/village-precincts/2026-mayor-five-city-intake.json"
+        ],
+        "originalExactCsvPaths": [
+          {
+            "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-candidate-votes.csv.gz",
+            "bytes": 33059,
+            "blob": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+            "sha256": "baed6ab658c1703179c5dc4f6c25aaacad70486d3a38a6b294ff21a3e73d0e5d"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-station-controls.csv.gz",
+            "bytes": 25491,
+            "blob": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+            "sha256": "774c57d1beee9855cf30cc94abdef02617f8f3acbd94512d3c7eea003cb367b8"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-candidate-votes.csv.gz",
+            "bytes": 32728,
+            "blob": "5e682f053bbbaa9738cabbc6f33585672352facd",
+            "sha256": "c9ca5ac50e41013ae9d74d51fab3d619b2a06246ea81ac8907c4d492169aab6a"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-station-controls.csv.gz",
+            "bytes": 33268,
+            "blob": "beb2ac478b9750bee5036648b61cd799bad6603b",
+            "sha256": "102446121d411f6055937478f209655f6f755a28f6953747928006ff9aedff22"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-candidate-votes.csv.gz",
+            "bytes": 31762,
+            "blob": "7d414423ea66b376d6736cd38066bcb930e368fa",
+            "sha256": "85b3744b5d9c3212e685e8f91e23737833f1071356a2b30a9da7683db7aa5ee9"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-station-controls.csv.gz",
+            "bytes": 28121,
+            "blob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+            "sha256": "945bb26477b7b24bcb7552cf5cd654b77b43b8ef9d8303f73facbb45fb756c8a"
+          }
+        ],
+        "migration": "Combined five-city formal #907, current fixed source CSV and official workbook exact. Original raw archives are not all copied; remaining non-adopted legal scope does not follow from statistical equality."
+      },
+      "remainingTasks": [
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:苓雅區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:前鎮區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗津區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:小港區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:林園區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:大寮區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:大樹區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:大社區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:仁武區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳥松區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:岡山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:橋頭區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:燕巢區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:田寮區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:阿蓮區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:路竹區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:湖內區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:茄萣區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:永安區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:彌陀區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:梓官區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:美濃區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:六龜區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:甲仙區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:杉林區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:內門區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:茂林區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:桃源區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:那瑪夏區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:中區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:東區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:南區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:西區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:北區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:西屯區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:南屯區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:北屯區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:豐原區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:東勢區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:大甲區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:清水區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:沙鹿區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:梧棲區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:后里區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:神岡區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:潭子區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:大雅區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:新社區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:石岡區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:外埔區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:大安區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:烏日區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:大肚區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:龍井區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:霧峰區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:太平區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:大里區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:66000:source:2026-mayor:66000:和平區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:新營區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:鹽水區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:白河區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:柳營區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:後壁區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:東山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:麻豆區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:下營區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:六甲區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:官田區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:大內區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:佳里區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:學甲區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:西港區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:七股區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:將軍區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:北門區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:新化區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:善化區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:新市區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:安定區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:山上區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:玉井區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:楠西區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:南化區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:左鎮區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:仁德區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:歸仁區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:關廟區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:龍崎區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:永康區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:東區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:南區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:北區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:安南區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:安平區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:67000:source:2026-mayor:67000:中西區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        }
+      ],
+      "limits": "No current new candidate votes/statistics; source same CEC (not three independent sources); legal village/station assignment, cross-year, official geography and other pending tasks retained.",
+      "newCandidateVotes": 0,
+      "newStatistics": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false
+    },
+    {
+      "number": 843,
+      "githubState": "Closed",
+      "merged": false,
+      "fixedHead": "e542493ddc64512bf60b0492a3ccbffad0f8b198",
+      "branch": "research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk",
+      "title": "研究：高雄凤山2026年17条正式邻级对照",
+      "classification": "already_adopted_via_migrated_formal_evidence_not_full_geometry",
+      "originalFiles": [
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-fongshan-official-neighborhood-crosswalk.md",
+          "originalBlob": "a7d7b9f0edafbddb5d8f3049963e02cc62eb77c9",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/fetch-inputs.sh",
+          "originalBlob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/metrics.json",
+          "originalBlob": "c9d67eeee8097f85afdb7f704ae9217aa3d5f8e6",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/observed-neighborhood-crosswalk.json",
+          "originalBlob": "60be7451238f71cba2009953770c54b415c59e10",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/reference-inputs.tsv",
+          "originalBlob": "6c95f552df013c9e02d8657ab9d1d85ec9fdf231",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/verify-kh.py",
+          "originalBlob": "2d04743d41d271c466c08218b9a8f75ac208c793",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/village-comparability-evidence.json",
+          "originalBlob": "aeb144242201a3c95cc63c5084bb2ad8f1beb903",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        }
+      ],
+      "actualAdopted": {
+        "relations": 17,
+        "physicalPages": 19,
+        "formalFile": "assets/village-geography.json",
+        "formalField": "fongshanChenggongNeighborhoodTransferEvidence",
+        "actualFormalProof": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+        "originalSourceBlob": "60be7451238f71cba2009953770c54b415c59e10",
+        "matchedRelationRows": [
+          [
+            "成功里",
+            7,
+            "成功里",
+            6,
+            [
+              12
+            ]
+          ],
+          [
+            "成功里",
+            9,
+            "成功里",
+            7,
+            [
+              13
+            ]
+          ],
+          [
+            "成功里",
+            13,
+            "成功里",
+            12,
+            [
+              14
+            ]
+          ],
+          [
+            "成功里",
+            14,
+            "成功里",
+            13,
+            [
+              15,
+              16
+            ]
+          ],
+          [
+            "成功里",
+            15,
+            "成功里",
+            10,
+            [
+              17
+            ]
+          ],
+          [
+            "成功里",
+            16,
+            "成功里",
+            8,
+            [
+              18
+            ]
+          ],
+          [
+            "成功里",
+            17,
+            "成功里",
+            9,
+            [
+              19
+            ]
+          ],
+          [
+            "縣口里",
+            1,
+            "成功里",
+            14,
+            [
+              1
+            ]
+          ],
+          [
+            "縣口里",
+            2,
+            "成功里",
+            19,
+            [
+              2
+            ]
+          ],
+          [
+            "縣口里",
+            3,
+            "成功里",
+            15,
+            [
+              3
+            ]
+          ],
+          [
+            "縣口里",
+            4,
+            "成功里",
+            16,
+            [
+              4
+            ]
+          ],
+          [
+            "縣口里",
+            5,
+            "成功里",
+            17,
+            [
+              5
+            ]
+          ],
+          [
+            "縣口里",
+            6,
+            "成功里",
+            20,
+            [
+              6
+            ]
+          ],
+          [
+            "縣口里",
+            8,
+            "成功里",
+            18,
+            [
+              7
+            ]
+          ],
+          [
+            "縣口里",
+            11,
+            "成功里",
+            22,
+            [
+              8
+            ]
+          ],
+          [
+            "縣口里",
+            12,
+            "成功里",
+            21,
+            [
+              9,
+              10
+            ]
+          ],
+          [
+            "縣口里",
+            15,
+            "成功里",
+            23,
+            [
+              11
+            ]
+          ]
+        ],
+        "migration": "Original research data scope absorbed in #889 (plus #855 for separate book1); old raw package paths not all retained."
+      },
+      "remainingTasks": [
+        {
+          "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-council-regional:64000:source:2026-mayor:64000:鳳山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        }
+      ],
+      "limits": "Official original PDF direct refetch HTTP503, previous independently replayed formal source evidence remains valid for narrow relation only; no new election day boundaries, polling station/voter mappings, ballot split or transfer.",
+      "newCandidateVotes": 0,
+      "newStatistics": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false
+    },
+    {
+      "number": 844,
+      "githubState": "Closed",
+      "merged": false,
+      "fixedHead": "942712e27ec85253aafef9b138cbc25c2e762aff",
+      "branch": "research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk",
+      "title": "研究：高雄楠梓宏南并入宏毅10条邻级原证",
+      "classification": "already_adopted_via_migrated_formal_evidence_not_full_geometry",
+      "originalFiles": [
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk.md",
+          "originalBlob": "22631d1329e44c613cfa880ab4ae1eeb1a8fb6c0",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/crosswalk.json",
+          "originalBlob": "e179204b5062edc793c90f1a1efd71f03d724fc3",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/fetch-inputs.sh",
+          "originalBlob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/metrics.json",
+          "originalBlob": "5c2567d06fda34c37f65e5688bd31ae1046e6191",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/reference-inputs.tsv",
+          "originalBlob": "76e38763049a90ccbdb1668c3e9a469cbee320ec",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/transcribed-neighborhoods.tsv",
+          "originalBlob": "29502d2fabe0399b34ba8af4fa1a9ab256daccea",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/verify.py",
+          "originalBlob": "31aee9027d66462057a0543792b578eee58e01e2",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        }
+      ],
+      "actualAdopted": {
+        "relations": 10,
+        "physicalPages": 17,
+        "formalFile": "assets/village-geography.json",
+        "formalField": "nanzihHongyiNeighborhoodTransferEvidence",
+        "actualFormalProof": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+        "originalSourceBlob": "e179204b5062edc793c90f1a1efd71f03d724fc3",
+        "matchedRelationRows": [
+          [
+            "宏南里",
+            3,
+            "宏毅里",
+            34,
+            [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          ],
+          [
+            "宏南里",
+            16,
+            "宏毅里",
+            33,
+            [
+              1
+            ]
+          ],
+          [
+            "宏南里",
+            17,
+            "宏毅里",
+            34,
+            [
+              10
+            ]
+          ],
+          [
+            "宏南里",
+            18,
+            "宏毅里",
+            35,
+            [
+              12
+            ]
+          ],
+          [
+            "宏南里",
+            19,
+            "宏毅里",
+            36,
+            [
+              13
+            ]
+          ],
+          [
+            "宏南里",
+            20,
+            "宏毅里",
+            37,
+            [
+              14
+            ]
+          ],
+          [
+            "宏南里",
+            21,
+            "宏毅里",
+            38,
+            [
+              15
+            ]
+          ],
+          [
+            "宏南里",
+            22,
+            "宏毅里",
+            39,
+            [
+              16
+            ]
+          ],
+          [
+            "宏南里",
+            23,
+            "宏毅里",
+            34,
+            [
+              11
+            ]
+          ],
+          [
+            "宏南里",
+            23,
+            "宏毅里",
+            40,
+            [
+              17
+            ]
+          ]
+        ],
+        "migration": "Original research data scope absorbed in #889 (plus #855 for separate book1); old raw package paths not all retained."
+      },
+      "remainingTasks": [
+        {
+          "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        }
+      ],
+      "limits": "Official original PDF direct refetch HTTP503, previous independently replayed formal source evidence remains valid for narrow relation only; no new election day boundaries, polling station/voter mappings, ballot split or transfer.",
+      "newCandidateVotes": 0,
+      "newStatistics": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false
+    },
+    {
+      "number": 845,
+      "githubState": "Closed",
+      "merged": false,
+      "fixedHead": "db90c46886422d31f43b706ed4ad33d3a5c8a0a7",
+      "branch": "research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk",
+      "title": "研究：高雄楠梓清丰里第二册92页邻级对照",
+      "classification": "already_adopted_via_migrated_formal_evidence_not_full_geometry",
+      "originalFiles": [
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk.md",
+          "originalBlob": "befa0299486e3146c5392f06b597fcc8eb6ca0d9",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/crosswalk.json",
+          "originalBlob": "b986a196aad7172bad3cecddeaf3aecf12f0f7dc",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/fetch-inputs.sh",
+          "originalBlob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/metrics.json",
+          "originalBlob": "c5f6c8d616822ef62f57582fc1fd255beb56095d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/reference-inputs.tsv",
+          "originalBlob": "c2014c5be42c7dd19fc6a79d3e86e568cdaf7c5d",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/verify.py",
+          "originalBlob": "8bc211f020f48369464280c5d9f9896d2be7ee3b",
+          "status": "added",
+          "currentSamePathBlob": null,
+          "exactAtOriginalPath": false
+        }
+      ],
+      "actualAdopted": {
+        "relations": 4,
+        "physicalPages": 92,
+        "formalFile": "assets/village-geography.json",
+        "formalField": "nanzihQingfengRetainedNeighborhoodEvidence",
+        "actualFormalProof": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+        "originalSourceBlob": "b986a196aad7172bad3cecddeaf3aecf12f0f7dc",
+        "matchedRelationRows": [
+          [
+            "清豐里",
+            17,
+            "清豐里",
+            25,
+            [
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56
+            ]
+          ],
+          [
+            "清豐里",
+            40,
+            "清豐里",
+            23,
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ]
+          ],
+          [
+            "清豐里",
+            48,
+            "清豐里",
+            26,
+            [
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92
+            ]
+          ],
+          [
+            "清豐里",
+            49,
+            "清豐里",
+            24,
+            [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44
+            ]
+          ]
+        ],
+        "migration": "Original research data scope absorbed in #889 (plus #855 for separate book1); old raw package paths not all retained."
+      },
+      "remainingTasks": [
+        {
+          "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        },
+        {
+          "id": "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "state": "pending"
+        }
+      ],
+      "limits": "Official original PDF direct refetch HTTP503, previous independently replayed formal source evidence remains valid for narrow relation only; no new election day boundaries, polling station/voter mappings, ballot split or transfer.",
+      "newCandidateVotes": 0,
+      "newStatistics": 0,
+      "newMaps": 0,
+      "taskClosures": 0,
+      "closureApproved": false
+    }
+  ],
+  "remainingPriorityPRs": [
+    51,
+    53,
+    54,
+    84,
+    104,
+    107,
+    110,
+    148,
+    203,
+    274,
+    275,
+    277,
+    278,
+    280,
+    281,
+    282,
+    283,
+    284,
+    291,
+    292,
+    303,
+    306,
+    310,
+    323,
+    346,
+    350,
+    352,
+    456,
+    515,
+    518,
+    522,
+    530,
+    551,
+    552,
+    553,
+    563,
+    564,
+    568,
+    582,
+    600
+  ],
+  "notes": [
+    "Scope proof remains stable across current candidate; geography file byte differs but all three evidence fields deep identical.",
+    "Same source CEC official workbook and webpage, not independent source families; 0929 original print values preserved alongside adjudicated webpage values.",
+    "Four legal source PDFs direct fresh retrieval failed HTTP503, no fresh original-image verification claimed; prior formal independent replay reports with fixed origin remain directly available on Pages and normalized original PR rows match 31/31.",
+    "Actual #1388 Pages and verification success, independently downloaded changed current files 14/14 exact. Original strong closure receipt retained; no closure authorization added."
+  ],
+  "currentActualPublicRelease": {
+    "releasePR": 1388,
+    "releaseHead": "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+    "mergeSha": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+    "regressionRun": 51919095982,
+    "visualRun": 51919095905,
+    "pagesRun": 51920747585,
+    "verifyLiveRun": 51920749488,
+    "status": "success"
+  },
+  "currentActualOnlineByteProof": [
+    [
+      "assets/history-by-elections.json",
+      200,
+      1129172,
+      "5cefc561424a3bd531925b3090bd701d7446ee80",
+      "52ae2e7ab4740a06f54118e8e21c7c5e8e3ceae85edf6d4c8223499138b407a3"
+    ],
+    [
+      "sources/history-by-election-gazette-returns.json",
+      200,
+      898472,
+      "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+      "b6dc1f2dbacccba6f188de494ec9bbcaeee739e0d9472403d37d6043fd5ef620"
+    ],
+    [
+      "history-by-election-core.js",
+      200,
+      119554,
+      "8709eb379001c144d5fc9341167847d69f1c2ec7",
+      "f7ab011718bcf6da69591324da2afa7d6c39579fee241a0b89d32c454e0bb6e5"
+    ],
+    [
+      "reports/by-election-backfill-queue.json",
+      200,
+      256167,
+      "3f904373d8baf4d530d9d0278c13d9f13410be6a",
+      "37774d80c32128f74ad0278a6b612f8d245db4b97412e733eae2d112898bea84"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      200,
+      5251562,
+      "f3e50407352f54f6baa0a1b2f132df269e79f123",
+      "285e7eac782aa5dd02cebac75922c588dbd7e790e64bfdd7a85f53072eb7dc62"
+    ],
+    [
+      "history-villages.js",
+      200,
+      181599,
+      "4397fd95312e9ae91b42db4d0239d89ea36136f4",
+      "da95cd340062f5e0236c0ad286022e8f1fdc52317864c1244c8e385221b29968"
+    ],
+    [
+      "history-village-core.js",
+      200,
+      2892805,
+      "515ee1be9c5ce9be26ff60a681186d1bd2ee2db0",
+      "beb4e088df70b639adf19909ffc568648854060ce6a94cd1492a8f2ba507261b"
+    ],
+    [
+      "assets/village-geography.json",
+      200,
+      351141,
+      "c7484d06d8520a43dfb09cd67dae555933623ab8",
+      "a2e27ea2b8082aef79b5379b362b1aa74eb882ffc245f4ef8880ca3f7792d77a"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      200,
+      43022473,
+      "f66182a96be74b210225a2428bd71b4d1330a1a7",
+      "b3a896b7af2dc1e3fea376b75e048cf30659453e086512466fe58dc576cb78b4"
+    ],
+    [
+      "sources/history-1994-township.json",
+      200,
+      759065,
+      "9f530a2c6587c795b92d719395bd1442d862d8e1",
+      "257f013dc021ab4441a8650f1d3fb49fe95524a7ea2c3dc3790578a47d156945"
+    ],
+    [
+      "assets/history-local-1994.json",
+      200,
+      1412211,
+      "bd4088e4552171ab8b60851fe72b0dbb66c47ca5",
+      "4b36193ef5d5333eb6c0385c5e65a2a459562b726052e528dfbd4fb1dad2fb5e"
+    ],
+    [
+      "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      200,
+      4837,
+      "5c1e7aaf3f1649bc1d022b38fd67cf8275d6e16b",
+      "31d13dab348ac0774fdaa03404e18e99a1aa92a5a342551400d3c83f6b94d3c3"
+    ],
+    [
+      "history-coverage.js",
+      200,
+      839932,
+      "3f27c1111044fa139db3f4ba8a7328b0502d99f1",
+      "ae7892e56865fc41be9736142dc56b642e60ed3ecee86ad2ff43dece1cc872de"
+    ],
+    [
+      "reports/provincial-council-by-election-completeness.json",
+      200,
+      7833,
+      "ea2ef732ef32caaf339c3fdb6fcecfb8a3437fe1",
+      "1370da49676e5f9c24f8b5eff7931f70a591fc91e6d8a36849c6fc9ad645757d"
+    ]
+  ],
+  "actualRuntimeCrossVersion": {
+    "heads": [
+      "0da6222ced0df92d963267b2295507ec3530df86",
+      "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf"
+    ],
+    "wholeScopeEqual": true,
+    "pins": [
+      [
+        "0da6222ced0df92d963267b2295507ec3530df86",
+        "history-village-core.js",
+        "3673298e6536d5e5bc8b4e561528af752fce9c06"
+      ],
+      [
+        "0da6222ced0df92d963267b2295507ec3530df86",
+        "history-villages.js",
+        "11a04f3618f7abe46f422246cccd2298c574dba9"
+      ],
+      [
+        "0da6222ced0df92d963267b2295507ec3530df86",
+        "assets/village-elections/2026-mayor-regional/63000.json",
+        "db7fb5884664eca9767fc2313ac05f6f28a320f6"
+      ],
+      [
+        "0da6222ced0df92d963267b2295507ec3530df86",
+        "assets/village-elections/2026-mayor-regional/64000.json",
+        "62752ab9e9422121ede337a69136b93d58145505"
+      ],
+      [
+        "0da6222ced0df92d963267b2295507ec3530df86",
+        "assets/village-elections/2026-mayor-regional/66000.json",
+        "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4"
+      ],
+      [
+        "0da6222ced0df92d963267b2295507ec3530df86",
+        "assets/village-elections/2026-mayor-regional/67000.json",
+        "5d93adbdf1437e97e2fcacff0fc2ddf05007166a"
+      ],
+      [
+        "0da6222ced0df92d963267b2295507ec3530df86",
+        "assets/village-elections/2026-mayor-regional/68000.json",
+        "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e"
+      ],
+      [
+        "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+        "history-village-core.js",
+        "515ee1be9c5ce9be26ff60a681186d1bd2ee2db0"
+      ],
+      [
+        "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+        "history-villages.js",
+        "4397fd95312e9ae91b42db4d0239d89ea36136f4"
+      ],
+      [
+        "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+        "assets/village-elections/2026-mayor-regional/63000.json",
+        "db7fb5884664eca9767fc2313ac05f6f28a320f6"
+      ],
+      [
+        "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+        "assets/village-elections/2026-mayor-regional/64000.json",
+        "62752ab9e9422121ede337a69136b93d58145505"
+      ],
+      [
+        "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+        "assets/village-elections/2026-mayor-regional/66000.json",
+        "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4"
+      ],
+      [
+        "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+        "assets/village-elections/2026-mayor-regional/67000.json",
+        "5d93adbdf1437e97e2fcacff0fc2ddf05007166a"
+      ],
+      [
+        "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+        "assets/village-elections/2026-mayor-regional/68000.json",
+        "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e"
+      ]
+    ],
+    "summary": {
+      "63000": {
+        "rows": 456,
+        "stations": 1790,
+        "votes": 2736,
+        "stats": 1824
+      },
+      "64000": {
+        "rows": 893,
+        "stations": 2089,
+        "votes": 4465,
+        "stats": 3572
+      },
+      "66000": {
+        "rows": 625,
+        "stations": 1980,
+        "votes": 1875,
+        "stats": 2500
+      },
+      "67000": {
+        "rows": 650,
+        "stations": 1563,
+        "votes": 2600,
+        "stats": 2600
+      },
+      "68000": {
+        "rows": 529,
+        "stations": 1479,
+        "votes": 1058,
+        "stats": 2116
+      }
+    }
+  },
+  "currentRuleComparison": {
+    "old": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67",
+    "current": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+    "semanticChange": false,
+    "scope": "audit issues split into shards; unknown denominator and no false completion unchanged"
+  },
+  "archivedOriginalEvidence": [
+    [
+      "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/observed-neighborhood-crosswalk.json",
+      "60be7451238f71cba2009953770c54b415c59e10"
+    ],
+    [
+      "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/reference-inputs.tsv",
+      "6c95f552df013c9e02d8657ab9d1d85ec9fdf231"
+    ],
+    [
+      "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/crosswalk.json",
+      "e179204b5062edc793c90f1a1efd71f03d724fc3"
+    ],
+    [
+      "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/reference-inputs.tsv",
+      "76e38763049a90ccbdb1668c3e9a469cbee320ec"
+    ],
+    [
+      "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/crosswalk.json",
+      "b986a196aad7172bad3cecddeaf3aecf12f0f7dc"
+    ],
+    [
+      "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/reference-inputs.tsv",
+      "c2014c5be42c7dd19fc6a79d3e86e568cdaf7c5d"
+    ]
+  ],
+  "pythonPreflight": {
+    "checks": [
+      [
+        642,
+        null
+      ],
+      [
+        641,
+        null
+      ],
+      [
+        627,
+        null
+      ],
+      [
+        624,
+        null
+      ],
+      [
+        620,
+        null
+      ],
+      [
+        814,
+        null
+      ],
+      [
+        815,
+        null
+      ],
+      [
+        816,
+        null
+      ],
+      [
+        817,
+        null
+      ],
+      [
+        843,
+        null
+      ],
+      [
+        844,
+        null
+      ],
+      [
+        845,
+        null
+      ]
+    ],
+    "plan": {
+      "schemaVersion": 1,
+      "baselineMain": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+      "reuseReview": [
+        814,
+        815,
+        816,
+        817
+      ],
+      "reusePartialReview": [
+        620,
+        624,
+        627,
+        641,
+        642,
+        843,
+        844,
+        845
+      ],
+      "needsReview": [
+        620,
+        624,
+        627,
+        641,
+        642,
+        843,
+        844,
+        845
+      ],
+      "closurePreflight": [],
+      "missingFromScan": [],
+      "orphanReceipts": [],
+      "reasons": [
+        {
+          "number": 620,
+          "reason": "partial_scope_remaining",
+          "remaining": [
+            "44941d877766d4c102256035"
+          ],
+          "reusableTaskKeys": [
+            "closed-research:620:original-delivery"
+          ]
+        },
+        {
+          "number": 624,
+          "reason": "partial_scope_remaining",
+          "remaining": [
+            "by:council:2004-07-17:高雄市:5#tickets"
+          ],
+          "reusableTaskKeys": [
+            "closed-research:624:original-delivery"
+          ]
+        },
+        {
+          "number": 627,
+          "reason": "partial_scope_remaining",
+          "remaining": [
+            "by:township:1992-10-03:南投县:鹿谷鄉#tickets"
+          ],
+          "reusableTaskKeys": [
+            "closed-research:627:original-delivery"
+          ]
+        },
+        {
+          "number": 641,
+          "reason": "partial_scope_remaining",
+          "remaining": [
+            "4df324f6a10fb55d95bd252a",
+            "1994-township:云林县:regional:斗六市"
+          ],
+          "reusableTaskKeys": [
+            "closed-research:641:original-delivery"
+          ]
+        },
+        {
+          "number": 642,
+          "reason": "partial_scope_remaining",
+          "remaining": [
+            "c6f7b7cd81d6db9167c88da5",
+            "e74737a34ef0603cd780599a"
+          ],
+          "reusableTaskKeys": [
+            "closed-research:642:original-delivery"
+          ]
+        },
+        {
+          "number": 843,
+          "reason": "partial_scope_remaining",
+          "remaining": [
+            "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+            "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區",
+            "village:2026-council-regional:64000:source:2026-mayor:64000:鳳山區",
+            "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區"
+          ],
+          "reusableTaskKeys": [
+            "closed-research:843:listed-neighborhood-source-relations"
+          ]
+        },
+        {
+          "number": 844,
+          "reason": "partial_scope_remaining",
+          "remaining": [
+            "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+            "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+            "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+            "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區"
+          ],
+          "reusableTaskKeys": [
+            "closed-research:844:listed-neighborhood-source-relations"
+          ]
+        },
+        {
+          "number": 845,
+          "reason": "partial_scope_remaining",
+          "remaining": [
+            "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+            "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+            "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+            "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區"
+          ],
+          "reusableTaskKeys": [
+            "closed-research:845:listed-neighborhood-source-relations"
+          ]
+        }
+      ],
+      "safeForMutation": false,
+      "limitations": [
+        "Dependency completeness requires independent main-chat approval.",
+        "Closure preflight still requires actual release ancestry, CI, live proof, current PR head and task-scope verification.",
+        "No closure, acceptance, deployment or data increments inferred."
+      ]
+    }
+  }
+}
