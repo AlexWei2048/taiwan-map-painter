@@ -1,0 +1,1233 @@
+{
+  "schemaVersion": 1,
+  "operation": "kind-only; no scope, approval, or hash changes",
+  "base": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+  "prospective": "d0cc3e93059641e70024121f57576d7f7c5800f6",
+  "reportClassification": [
+    {
+      "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+      "pinned": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+      "actual": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+      "keys": [
+        "schemaVersion",
+        "scope",
+        "oldArtifact",
+        "newArtifact",
+        "queues",
+        "regularNonRecordOnlyChange",
+        "maps",
+        "scopeProof",
+        "limits"
+      ],
+      "summary": "\"Generated reports and prior closed adoption queue retention; no closure authorization\""
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+      "pinned": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+      "actual": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+      "keys": [
+        "schemaVersion",
+        "scope",
+        "actualPublishedBaseline",
+        "candidateHead",
+        "previousCompatibilityProof",
+        "actualV8",
+        "geographyRelationCompatibility",
+        "dependencyChecks",
+        "notes"
+      ],
+      "summary": "\"No-reference compatibility of exact previous generated baseline and candidate; only listed narrow scopes, no new field/map/task/PR closure or online claim.\""
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+      "pinned": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+      "actual": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+      "keys": [
+        "schemaVersion",
+        "scope",
+        "previous",
+        "current",
+        "queues",
+        "retainedScopeResult",
+        "retainedScopeIds",
+        "maps",
+        "partialByElectionWinners",
+        "limits"
+      ],
+      "summary": "\"Exact actual generated reports and narrow adoption scope retention; no closure authorization\""
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1391-by-election-three-winners-scope-compatibility-5cc9a0fe.json",
+      "pinned": "f8316c249abd4892bd9df81b836353b29bf41793",
+      "actual": "f8316c249abd4892bd9df81b836353b29bf41793",
+      "keys": [
+        "schemaVersion",
+        "scope",
+        "base",
+        "head",
+        "changedFiles",
+        "runtimePins",
+        "actualV8",
+        "changedCountActual",
+        "lugu",
+        "narrowScopeCompatibility",
+        "limitations"
+      ],
+      "summary": "\"Exact old/new candidate compatibility for narrow by-election scopes, not release or closure.\""
+    },
+    {
+      "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+      "pinned": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+      "actual": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+      "keys": [
+        "schemaVersion",
+        "scope",
+        "oldArtifact",
+        "newArtifact",
+        "queues",
+        "expectedChange"
+      ],
+      "summary": "\"Generated report retention check for 16 previously closed PR adoption receipts; no new closure authorization\""
+    },
+    {
+      "path": "reports/research-handoffs/20261226-taitung-lugu-independent-root-replay.json",
+      "pinned": "1e1acf7eb7405a273f1b62b820f65d21320f29dd",
+      "actual": "1e1acf7eb7405a273f1b62b820f65d21320f29dd",
+      "keys": [
+        "schemaVersion",
+        "scope",
+        "candidate",
+        "checks",
+        "limitations"
+      ],
+      "summary": "\"Independent root direct source replay, retrospective results only, not signed winner proclamation\""
+    },
+    {
+      "path": "reports/research-handoffs/20261226-taitung-lugu-historical-pr-adoption-trace.json",
+      "pinned": "35501c5aac812ac6e24f03616f78308149c35207",
+      "actual": "35501c5aac812ac6e24f03616f78308149c35207",
+      "keys": [
+        "schemaVersion",
+        "scope",
+        "candidate",
+        "original",
+        "retainedFiles",
+        "restoreOnlyOriginalD2Source",
+        "rows",
+        "rootIndependentReplay",
+        "scopeCompatibility",
+        "actualCandidateRuntime",
+        "retainedTaskIds",
+        "limits"
+      ],
+      "summary": "\"Historical PR adoption trace, candidate pending formal deployment and independent website verification\""
+    },
+    {
+      "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+      "pinned": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+      "actual": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+      "keys": [
+        "schemaVersion",
+        "scope",
+        "actualPublishedBaseline",
+        "candidateHead",
+        "candidateTree",
+        "scopeReplay",
+        "changedSharedPins",
+        "receiptScope",
+        "generatedQueue",
+        "newDataFields",
+        "newMaps",
+        "closedTasks",
+        "closedPRs",
+        "closureApproved",
+        "freezeApproved",
+        "notes"
+      ],
+      "summary": "\"Narrow compatibility revalidation of already closed #814–817 and #843–845, not new intake, no PR/task change\""
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+      "pinned": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+      "actual": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+      "keys": [
+        "schemaVersion",
+        "scope",
+        "baseline",
+        "candidateHead",
+        "candidateTree",
+        "actualV8",
+        "geographyRelationCompatibility",
+        "receiptDependencies",
+        "limitations",
+        "newChangesNotCountedHere"
+      ],
+      "summary": "\"Independent V8 exact prospective shared-core compatibility only; no new fields/maps/task closure or live publication claim.\""
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+      "pinned": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+      "actual": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+      "keys": [
+        "schemaVersion",
+        "scope",
+        "base",
+        "head",
+        "priorCompatibilityProof",
+        "actualV8",
+        "geographyRelationCompatibility",
+        "receiptDependencies",
+        "limits"
+      ],
+      "summary": "\"Candidate only, no formal publication or release action. Shared runtime compatibility and exact new map join.\""
+    },
+    {
+      "path": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json",
+      "pinned": "24d1808e5fe7d49544393012441ed3f023a14be1",
+      "actual": "24d1808e5fe7d49544393012441ed3f023a14be1",
+      "keys": [
+        "schemaVersion",
+        "office",
+        "nature",
+        "date",
+        "reviewPR",
+        "fixedHead",
+        "source",
+        "adoption",
+        "holdNomination",
+        "remaining"
+      ],
+      "summary": "\"\""
+    }
+  ],
+  "crosswalk346": {
+    "path": "sources/history-expansion/national-assembly-1991-1996-regional-scope-crosswalk.json",
+    "blob": "e8d78daabbcb700b85f8e2daf4835d0218dfb97b",
+    "actualRuntime": "HistoryCoverage.loadExpansionCoverage('national-assembly',1991) fetches crosswalk and assembly1991InventoryCoverage consumes full 56 original scopes; actual dual V8 output all stagedInventory verified exact: 56 districts,459 rows,1 cancelled,13 official districts/100 rows,43 secondary/359 rows,369 referenceTownRows,30 same/3 different/23 not compared. Actual source 56 original official text scopes, exact1991Geometry nonnull count0. Kind production because actual formal public coverage uses these accepted structured legal records, not solely by path. Remaining26 unchanged."
+  },
+  "changes": [
+    {
+      "number": 310,
+      "head": "115c5ef404a8ef16ecca2f3d22f56d49947747b5",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 2,
+      "counts": {
+        "rule": 7,
+        "audit": 9,
+        "evidence": 7,
+        "production": 3,
+        "runtime": 3
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 323,
+      "head": "1f5e88383b549d0120a8f66e1eea6471b3fcf5b2",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-1391-by-election-three-winners-scope-compatibility-5cc9a0fe.json",
+          "blob": "f8316c249abd4892bd9df81b836353b29bf41793",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 4,
+      "counts": {
+        "rule": 7,
+        "audit": 9,
+        "evidence": 4,
+        "production": 2,
+        "runtime": 1
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 551,
+      "head": "98613c04706e0934e53cb7dcfa88a1e78165f119",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 2,
+      "counts": {
+        "rule": 7,
+        "audit": 10,
+        "evidence": 2,
+        "production": 2,
+        "runtime": 3
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 552,
+      "head": "e80080e8fb98d83ba50490bcf95623a34699caaa",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 0,
+      "counts": {
+        "rule": 7,
+        "audit": 10,
+        "evidence": 3,
+        "production": 2,
+        "runtime": 3
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 553,
+      "head": "61fef02533befe582e3b06903d9d280139338d49",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 0,
+      "counts": {
+        "rule": 7,
+        "audit": 10,
+        "evidence": 3,
+        "production": 2,
+        "runtime": 3
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 564,
+      "head": "d2360d809b6e86d2f05c45d89e44256bf28e7525",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "research_archive",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 11,
+      "counts": {
+        "rule": 7,
+        "audit": 8,
+        "evidence": 3,
+        "production": 1,
+        "runtime": 1
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 620,
+      "head": "4e5de6b5770451a29ea0246aa4679258c3351148",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 1,
+      "counts": {
+        "rule": 7,
+        "audit": 8,
+        "evidence": 3,
+        "production": 2,
+        "runtime": 8
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 624,
+      "head": "9fb25d2c8c9ff7e784e7cbcf1c876b0c1cecab1e",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-1391-by-election-three-winners-scope-compatibility-5cc9a0fe.json",
+          "blob": "f8316c249abd4892bd9df81b836353b29bf41793",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 1,
+      "counts": {
+        "rule": 7,
+        "audit": 5,
+        "evidence": 3,
+        "production": 1,
+        "runtime": 2
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 627,
+      "head": "9d48823ad28078846b4ed87bf320701b767b2b94",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-1391-by-election-three-winners-scope-compatibility-5cc9a0fe.json",
+          "blob": "f8316c249abd4892bd9df81b836353b29bf41793",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-taitung-lugu-independent-root-replay.json",
+          "blob": "1e1acf7eb7405a273f1b62b820f65d21320f29dd",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-taitung-lugu-historical-pr-adoption-trace.json",
+          "blob": "35501c5aac812ac6e24f03616f78308149c35207",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 1,
+      "counts": {
+        "rule": 7,
+        "audit": 7,
+        "evidence": 3,
+        "production": 1,
+        "runtime": 2
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 641,
+      "head": "3b1ef5996474e1ff30f2baf897538122db015358",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 2,
+      "counts": {
+        "rule": 7,
+        "audit": 10,
+        "evidence": 3,
+        "production": 1,
+        "runtime": 1
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 642,
+      "head": "ffa9b254f112ff39d663c45d3fc024ea31738484",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 2,
+      "counts": {
+        "rule": 7,
+        "audit": 13,
+        "production": 1,
+        "evidence": 27,
+        "runtime": 1
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+          "blob": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+          "blob": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remainingUnchanged": 0,
+      "counts": {
+        "rule": 7,
+        "evidence": 5,
+        "production": 7,
+        "audit": 15,
+        "runtime": 2
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+          "blob": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+          "blob": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remainingUnchanged": 0,
+      "counts": {
+        "rule": 7,
+        "evidence": 5,
+        "production": 7,
+        "audit": 15,
+        "runtime": 2
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+          "blob": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+          "blob": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remainingUnchanged": 0,
+      "counts": {
+        "rule": 7,
+        "evidence": 5,
+        "production": 7,
+        "audit": 15,
+        "runtime": 2
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+          "blob": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+          "blob": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remainingUnchanged": 0,
+      "counts": {
+        "rule": 7,
+        "evidence": 12,
+        "production": 7,
+        "audit": 15,
+        "runtime": 2
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 843,
+      "head": "e542493ddc64512bf60b0492a3ccbffad0f8b198",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+          "blob": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+          "blob": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "research_archive",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 4,
+      "counts": {
+        "rule": 7,
+        "evidence": 2,
+        "audit": 15,
+        "production": 1
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 844,
+      "head": "942712e27ec85253aafef9b138cbc25c2e762aff",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+          "blob": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+          "blob": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "research_archive",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 4,
+      "counts": {
+        "rule": 7,
+        "evidence": 2,
+        "audit": 15,
+        "production": 1
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 845,
+      "head": "db90c46886422d31f43b706ed4ad33d3a5c8a0a7",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+          "blob": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+          "blob": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "research_archive",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 4,
+      "counts": {
+        "rule": 7,
+        "evidence": 2,
+        "audit": 15,
+        "production": 1
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 303,
+      "head": "b0f86dee8a9d13d4f9fadc9cc8c60912aaadded3",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 4,
+      "counts": {
+        "rule": 7,
+        "production": 3,
+        "evidence": 10,
+        "runtime": 3,
+        "audit": 9
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 306,
+      "head": "893528ce50ac5847ee230d4f011aa3528de36981",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 21,
+      "counts": {
+        "rule": 7,
+        "production": 3,
+        "evidence": 10,
+        "runtime": 3,
+        "audit": 9
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 346,
+      "head": "055078b39865e7137268eb913affff30144c7862",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-1991-1996-regional-scope-crosswalk.json",
+          "blob": "e8d78daabbcb700b85f8e2daf4835d0218dfb97b",
+          "from": "evidence",
+          "to": "production"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 26,
+      "counts": {
+        "rule": 7,
+        "evidence": 11,
+        "audit": 11,
+        "production": 1,
+        "runtime": 2
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 350,
+      "head": "f5c92b3330317898e8c5afbd2d651236b9bf7fda",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 26,
+      "counts": {
+        "rule": 7,
+        "production": 1,
+        "runtime": 2,
+        "evidence": 2,
+        "audit": 6
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 352,
+      "head": "da46319d2d69a19e98de3fca324ad0a2f1391966",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 6,
+      "counts": {
+        "rule": 7,
+        "evidence": 2,
+        "runtime": 4,
+        "production": 2,
+        "audit": 6
+      },
+      "invalid": 0,
+      "duplicate": 0
+    },
+    {
+      "number": 568,
+      "head": "e03cb1d1f8587ed4838a98e0016a039150a81bd6",
+      "changes": [
+        {
+          "path": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json",
+          "blob": "24d1808e5fe7d49544393012441ed3f023a14be1",
+          "from": "evidence",
+          "to": "audit"
+        }
+      ],
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remainingUnchanged": 4,
+      "counts": {
+        "rule": 7,
+        "evidence": 29,
+        "production": 2,
+        "audit": 9,
+        "runtime": 1
+      },
+      "invalid": 0,
+      "duplicate": 0
+    }
+  ]
+}

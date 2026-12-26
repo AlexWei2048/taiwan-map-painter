@@ -6,13 +6,13 @@ test('2012 original 5-ballot counts, same-day scope and reconciled historical re
   for(const e of d.counties){const s=require('../'+e.file),p=V.shardGeometrySelection(g,s),f=p.files.flatMap(file=>require('../'+file)),ref=V.shardReferenceMatches(s,f),q=R.reconcile(s);
    a.deepEqual(V.validate(s),[]);a.deepEqual(q.issues,[]);a.equal(p.date,'2011-01-01');a.equal(p.status,'historical_reference');a.equal(p.exactElectionDayBoundary,false);
    a.equal(V.shardGeometrySelection(g,{...s,electionDate:'2012-01-15'}).status,'boundary_pending');a.equal(V.shardCombinedReferences(s,f).size,s.coverageScope==='matsu2004_2012_verified_whole_group_reference'?7:s.countyCode==='10013'?12:0);
-   for(const u of s.units){a.equal(u.sourceCode,null);a.equal(u.boundaryStatus,'missing');const x=ref.get(u.id);if(x){a.equal(x.sourceReportingKey,u.referenceReportingKey);const r=require('../reports/research-handoffs/20261225-2012-same-source-retrace/proof.json').cases[s.office+'-'+s.ballot+'-'+s.countyCode]?.rows.find(r=>r.unit.id===u.id);if(r){a.equal(x.id,r.geoId);a.ok(!Object.hasOwn(s.historicalReferenceScope.unitCodes,u.id));a.deepEqual(u.votes,r.unit.votes);a.deepEqual(u.statistics,r.unit.statistics);}else a.equal(x.id,s.historicalReferenceScope.unitCodes[u.id]);a.equal(x.nameOfficial,u.nameOfficial);a.notEqual(x.id,'10013280006');a.equal(u.unitType,'village')}
+   for(const u of s.units){a.equal(u.sourceCode,null);a.equal(u.boundaryStatus,'missing');const x=ref.get(u.id);if(x){a.equal(x.sourceReportingKey,u.referenceReportingKey);const r=require('../reports/research-handoffs/20261225-2012-same-source-retrace/proof.json').cases[s.office+'-'+s.ballot+'-'+s.countyCode]?.rows.find(r=>r.unit.id===u.id);if(r){a.equal(x.id,r.geoId);a.ok(!Object.hasOwn(s.historicalReferenceScope.unitCodes,u.id));a.deepEqual(u.votes,r.unit.votes);a.deepEqual(u.statistics,r.unit.statistics);}else if(s.namasia2012Reference?.unitCodes?.[u.id]){a.equal(x.id,s.namasia2012Reference.unitCodes[u.id]);a.equal(x.townId,'64000380');a.equal(u.townCode,x.townId);}else a.equal(x.id,s.historicalReferenceScope.unitCodes[u.id]);a.equal(x.nameOfficial,u.nameOfficial);a.notEqual(x.id,'10013280006');a.equal(u.unitType,'village')}
     else if(u.unitType!=='village')a.ok(!Object.hasOwn(s.historicalReferenceScope.unitCodes,u.id));
     if(s.office==='legislative'&&s.ballot==='regional')a.ok(u.votes.every(([id])=>s.candidates.find(c=>c.id===id).districtCode===u.districtCode));
    }
    n+=s.units.length;v+=s.units.reduce((n,u)=>n+u.votes.length,0);m+=ref.size;co+=s.units.filter(u=>u.unitType==='combined').length;u0+=s.units.filter(u=>u.unitType==='unresolved').length;checks+=q.checks;zeros+=s.units.filter(u=>u.statistics.valid_votes===0).length;
   }
-  a.deepEqual([v,co,u0,checks,zeros],expected[d.id]);a.equal(n,7807);a.equal(m,7728);
+  a.deepEqual([v,co,u0,checks,zeros],expected[d.id]);a.equal(n,7807);a.equal(m,7731);
  }
 });
 test('2012 post-recount votes and Taoyuan nomination do not revert to older NCCU print errors',()=>{

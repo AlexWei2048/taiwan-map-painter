@@ -2988,6 +2988,152 @@
           "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance."
         }
       ]
+    },
+    "followupOfficeHistories2": {
+      "schemaVersion": 1,
+      "method": "既有29位前後同屆目錄交集，三人再與正式任職履歷原件精確對照。康水木另專核1989交保、初審無罪及4月19質詢與8月29會議相關議員記錄；並非簽到、正式復職令，未找到相反停職或離任證據，僅採同屆實任正現任，不推其他人。",
+      "rows": [
+        {
+          "district": 1,
+          "number": 4,
+          "name": "陳勝宏",
+          "partyAsReported": "民主進步黨",
+          "votesAsReported": 14366,
+          "gender": "男",
+          "sourceId": "ly-1221",
+          "terms": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "printedPages": [],
+          "incumbent": true
+        },
+        {
+          "district": 5,
+          "number": 10,
+          "name": "林榮剛",
+          "partyAsReported": "中國國民黨",
+          "votesAsReported": 15372,
+          "gender": "男",
+          "sourceId": "wanhua",
+          "terms": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "printedPages": [
+            190,
+            191
+          ],
+          "incumbent": true
+        },
+        {
+          "district": 5,
+          "number": 12,
+          "name": "康水木",
+          "partyAsReported": "民主進步黨",
+          "votesAsReported": 16780,
+          "gender": "男",
+          "sourceId": "wanhua",
+          "terms": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "printedPages": [
+            191
+          ],
+          "incumbent": true
+        }
+      ],
+      "sources": [
+        {
+          "id": "ly-1221",
+          "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1221",
+          "bytes": 160849,
+          "sha256": "2589d9ce54e3711a36498694e947fc931de09f8d48a9ae2b3f7cf790a3976b90",
+          "independentResponseSha256": "843e50d38a912a02fd37348a71930da6f32d33493f453f7962b950efa337a617",
+          "note": "立法院第5屆委員履歷實取；動態HTML雙取原始雜湊不同但姓名和任職屆數文字相同"
+        },
+        {
+          "id": "bank2013",
+          "url": "https://www.sunnybank.com.tw/public/pdf/%E9%99%BD%E4%BF%A1%E9%8A%80%E8%A1%8C102%E5%B9%B4%E5%B9%B4%E5%A0%B1.pdf",
+          "bytes": 9114911,
+          "sha256": "a1322365dd7728bbc89c75a6b48ff24b7f317144f3c56a1b7c2f52b2653c1bfa",
+          "pdfPages": [
+            8
+          ],
+          "note": "陳勝宏董事實際任職第三至七屆市議員，與立院經歷一致"
+        },
+        {
+          "id": "wanhua",
+          "url": "https://www-ws.gov.taipei/001/Upload/319/relfile/0/95187/a8ed86e8-11d2-420e-a378-5f8ac2c01e71.pdf",
+          "bytes": 38105220,
+          "sha256": "aa1cb49be007bdb1c9b21e960a7cbec997d860cb43810de2c1000a98c9756d88",
+          "pdfPages": [
+            191,
+            192
+          ],
+          "printedPages": [
+            190,
+            191
+          ],
+          "pageImageSha256": [
+            "c6d7bff00ead4ce9d33ce1f9db1e9d090afb67f2868c33e43ee5a8aec231c7e0",
+            "934ee0d9bc354907cc7a429b050c6aa466d2a9a1a662ec4585c6d87896018dea"
+          ],
+          "note": "《萬華區志》原PDF目視林榮剛正字，印190末名、印191首曾任1、2、4、5、6；康水木印191曾任直轄市第3–7屆。非OCR異文林業剛。"
+        },
+        {
+          "id": "kang-query0419",
+          "url": "https://catalog.digitalarchives.tw/item/00/47/f7/fb.html",
+          "archiveId": "00009175",
+          "date": "1989-04-19",
+          "printedPages": [
+            2301,
+            2336
+          ],
+          "names": [
+            "謝長廷",
+            "張德銘",
+            "徐明德",
+            "陳勝宏",
+            "王昆和",
+            "林文郎",
+            "顏錦福",
+            "藍美津",
+            "周伯倫",
+            "康水木"
+          ],
+          "note": "警政衛生部門第五組業務質詢及答覆特定相關議員名單10人，非簽到原頁",
+          "retrieval": "Indexed institutional source opened and text read; independent raw HTTP retried timed out; not claimed as original PDF or signed attendance."
+        },
+        {
+          "id": "kang-meeting0829",
+          "url": "https://catalog.digitalarchives.tw/item/00/47/f8/86.html",
+          "archiveId": "00009314",
+          "date": "1989-08-29",
+          "printedPages": [
+            913,
+            918
+          ],
+          "note": "同屆大會相關議員欄康水木，非簽到",
+          "retrieval": "Indexed institutional source opened and text read; independent raw HTTP retried timed out; not claimed as original PDF or signed attendance."
+        },
+        {
+          "id": "sinica",
+          "url": "https://twstudy.iis.sinica.edu.tw/Twht/General/MPeopleTwht.php?People=%E5%91%A8%E4%BC%AF%E5%80%AB",
+          "note": "中研院戰後臺灣歷史年表：1989-04-12康水木交保，1989-07-06初審僅周伯倫、陳俊源、周陳阿春判刑，其餘無罪；不把羈押當成辭職/停職，也不宣稱找到正式復職令。",
+          "retrieval": "Indexed institutional source opened and text read; independent raw HTTP retried timed out; not claimed as original PDF or signed attendance."
+        }
+      ]
     }
   }
 }

@@ -61,6 +61,26 @@
         "rootPublicExactBytes": 106139387,
         "rootReceipt": "#901 issuecomment-8092264081"
       }
+    },
+    {
+      "ref": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+      "tree": "48c42f7a08dddcc9eefb55de515b34df6669cade",
+      "reviewCacheBlob": "dcce180e3960486fe745cfbc0f09820b03abd374",
+      "state": "published #1393, actual public byte and interaction verified",
+      "publication": {
+        "releasePR": 1393,
+        "releaseHead": "d31da9cbc0470b82949707c82f457cb6f69e3103",
+        "mergeSha": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+        "regressionRun": 51945055748,
+        "visualRun": 51945055798,
+        "pagesRun": 51947458273,
+        "verifyLiveRun": 51947459435,
+        "dispatcherRun": 51947739300,
+        "status": "success",
+        "rootPublicExactFiles": 56,
+        "rootPublicExactBytes": 91175284,
+        "rootReceipt": "#901 issuecomment-8093063455"
+      }
     }
   ],
   "queuePins": [
@@ -206,7 +226,13 @@
       291,
       582
     ],
-    "snapshotVerifiedMain": "195ead0f12aa670599cfbced625daf51e3a3d9ae"
+    "snapshotVerifiedMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+    "awaitingReceipt1394": 21,
+    "nextCandidateScopedFormalOrEvidenceReverified": 18,
+    "nextCandidateArchiveOnly": 3,
+    "nextCandidateOriginalArchivesRestored": 53,
+    "nextCandidateRealTaskKeysPreserved": 260,
+    "pendingNewFormalScopeCount": 0
   },
   "rows": [
     {
@@ -219,11 +245,35 @@
       "currentFormalOrEvidenceScope": "现网实际coverage采用賈先德11836、陳田錨19622（原转录11636/19623保留），另41名当选票一致；6区94人不等于完整原表。#1389已发布，不再称候选。",
       "proofLevel": "current_fixed_main_runtime_replayed",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-51",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "2b5f6347953a65d1bd4340e6",
+            "61719866e087ac1003594b9f",
+            "61933ca8ac558641d9beda21",
+            "8a8e450e6677fd4bf0d1bea2"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -352,11 +402,35 @@
       "currentFormalOrEvidenceScope": "Taipei five district source and 51 winners; original city and district materials and 100 secondary lines consumed in council1989Coverage and later actual turnout supplement. Secondary candidates are not original independent individual returns.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-53",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "2e0b1ccbd14f0315ee3c6a01",
+            "312bd07217a3b870ca93ceab",
+            "7b3eb75d50468cc9c2b713dc",
+            "e48240f2ce4acb9d1e759ce1"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -484,11 +558,66 @@
       "currentFormalOrEvidenceScope": "appendTaoyuanEarly pins yearbook and thesis, 13 profiles, 132 printed percentages archive, only 66 absolute vote cells already present in six towns. No reverse inference.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-54",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "71cf68a8b9ae62f72dd69be5",
+            "2ba2433b10b5a8c52482705b",
+            "df2d003be06bc4fa1ad0ede6",
+            "f7ac936771c939cdd1286d4f",
+            "17d4ab40f7a7b4e62a36c0f8",
+            "27e3d41c9d6216520300b004",
+            "3e4ee2919c8a64f8c1aed8b0",
+            "521f829f104ad898dfbfb384",
+            "7ef747676d4654b918945a62",
+            "8808bbf57496dff1d6b615b6",
+            "897cc9026d28d31fd8229f74",
+            "909bedc158ad8709b6e9f479",
+            "a1765291bb638ff1d185f9f9",
+            "aa4e8e7e55e2c6018b0c71ad",
+            "186ae12b390b5c3f71a500ac",
+            "5c727c573651868674741b50",
+            "ab263d782d5f8b48b92ddd68",
+            "bf3500f8e59021d8a2561d1a",
+            "056c27796bc7e34a630fca7e",
+            "28c927521c6381627e854930",
+            "63658363712d1879f6c2034c",
+            "691b6b38f07a115c3987bcaa",
+            "70e5957944e8cf9924fec0c0",
+            "0976961a07c577fd8def39f3",
+            "bef18ede1b18a4346177aec2",
+            "c1f7a89e8b332f985a140f6f",
+            "fcbb71bc3598e3d5a5263d9c",
+            "19f154f1a62889b7335e3185",
+            "59abfe28a954dcdb3dbfec83",
+            "774158b28eeb60aab23f44a4",
+            "9620c22175d32ff57ee04981",
+            "dcad672a1ef8d09d9ac6b35e",
+            "ee9f08df36bba376e520813e",
+            "064258ec195d2768d899dd92",
+            "dfee7169d186362c31a2df0b"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -892,11 +1021,41 @@
       "currentFormalOrEvidenceScope": "Current D2 and D1+D3 proof split 12+21+29. Actual 62 old registrations vs 62 current records: gender, printed party, formal recommendation all exactly agree by district/number; 60 names agree, two transcription variants preserved.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-84",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "451e26a36f97d4b004d1a12d",
+            "02d5959e1caf98d3361a2b63",
+            "0867f6e02d18687f41b6ef95",
+            "2e88ce3d6b21348003abe542",
+            "3843fddf292a8c4ba4563136",
+            "3f15a765518e559ba4cfb229",
+            "4a5ca92610b0fd591ad26e77",
+            "6fbb2af25af496ca35304ba0",
+            "d0879a98ccaa21b1a98f7304",
+            "f6ffb55e9cdd59538d7ba9a1"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -1067,11 +1226,35 @@
       "currentFormalOrEvidenceScope": "1994 governor direct NCCU 5 candidates, 21 counties, 336 towns, 1677 printed cells match, 3 unprinted zeros kept from existing official source; Hsinchu local chronicle separate proof.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-104",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "5cd89b617240a9ef52c2ad70",
+            "a37d97c5fd86c3230aa308f8",
+            "e1851ab146f5931fd599cb63",
+            "e49d8679ebfc64a34fe60b91"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -1192,11 +1375,38 @@
       "currentFormalOrEvidenceScope": "1994 direct NCCU original 176 candidates/3156 printed town votes/1342 statistics already integrated through verification path. 1996 plains south by-election two candidates and one winner, 44337 electors/16507 cast from meeting minutes; no actual vote returns.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-107",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "e2c0d686e4ad0871a222b533",
+            "ec487d706d5de44d0b877445",
+            "1b7f088174df7eeb429751ee",
+            "27c52a066c1423619a82318a",
+            "3035d6f832f6738a04ef0f03",
+            "90a4d00efa49b16b6ba25190",
+            "d7ce214641f72d6693190446"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -1341,11 +1551,32 @@
       "currentFormalOrEvidenceScope": "Current assembly quota loader consumes original evidence: old 4 county groups 17 districts 6 shared legally derived seats; 21 groups 39 districts 13 provisional, total old 19 is mixed evidence (not observed elected women).",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-110",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "07ca4e699c845b5fc0f0cf96"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -1420,11 +1651,30 @@
       "currentFormalOrEvidenceScope": "Actual 1999-03-27 Yilan district one staging record has 6 town rows, 12 candidate votes and 2 genders tied to official PDF, totals 21924/17697/39621; original provenance explicitly says staging only, public coverage not promoted.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-148",
+          "scope": "research_archive",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "archive_or_catalog_only_no_formal_adoption_credit",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": []
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -1508,11 +1758,109 @@
       "currentFormalOrEvidenceScope": "PR explicitly withdrew bulk import. Current archive-only receipt records nine archival artifacts, do not import. Successor #205/#209 resolved 39 underlying candidate vote discrepancies; 434 regional actual votes match CEC, current enrichCandidates metadata covers 8 positive incumbent supplements. Five historical conflict values already present; no additional adjudication.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-203",
+          "scope": "research_archive",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "archive_or_catalog_only_no_formal_adoption_credit",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "015d14b23a0665d77e6bd584",
+            "03b030814e64c60dd91becd1",
+            "084eac8dd09ee743d83ce54b",
+            "09d169af785e25c173bfb8fa",
+            "12154cae1dd80f7b542d4c68",
+            "144cf491ac75e3cff02bc28b",
+            "1511144da49e38c2edf19e39",
+            "171060a44d4b172d4e3cdaee",
+            "1a68ae1e3a57dc6c2f4f19c9",
+            "1dd757e7936c8d1ae862eb1a",
+            "20eada742320bfb3049863f3",
+            "2d5392b8acdc1ad75b7639fc",
+            "2dd85abbe10b49d960dbd368",
+            "2eaf764d7a0a6c0c46d43ce4",
+            "32150b14ce3ba1c5be21cc1f",
+            "38306fc678175c5022f54534",
+            "3b0434a46d0a0390bf9255c0",
+            "3b9d3d25d23f08609291eb5e",
+            "3ba0847538d93d94978ef9f6",
+            "3fd051f63131f65215f47401",
+            "424c0503291cb708ae7fa0d5",
+            "459e82ce3539adadae102598",
+            "4b000d64a1dc3456e96651f2",
+            "4eb35d2c313ff985337d401d",
+            "4eb3737bf0b9871a2654ee79",
+            "51d96b4ae56b8b10d90c778c",
+            "57eaf2006a93bd1e66e157b2",
+            "57fef3bae48408043bcfd182",
+            "5e2e46fa86a1432240b99041",
+            "62b52be453c72ed6b8960da9",
+            "6842daa3e9b16ed544bd9162",
+            "693cf5e69f68ed14cf9918b0",
+            "6bb22c85fba5a5e44df04bae",
+            "75d625e50728814d2942b226",
+            "815b4cff0c5e1c10ca063809",
+            "82c6ae456feb5b606405a451",
+            "8606ddc315c5b04495e31503",
+            "87f9e7ed8312f375427a9359",
+            "8b031edd5ca8bdf94cbe9cc3",
+            "8f5c3dee1f8306d9a8090bd3",
+            "9044b1e77d4e74cdafb09de2",
+            "9774210cb6e924d58e243890",
+            "9951e1dca41e2029da230b84",
+            "99e5af4eb9d1846cf8766118",
+            "9d249c9d0eab3bf34f7009c7",
+            "a07c19fb9c1d280f95daba88",
+            "a0a2f5547f51b38b26b301f9",
+            "a613d0daa8630f3111dd5b9d",
+            "a7e236abe1c69bc5e359142b",
+            "a99473e9684ae126ee0d5528",
+            "abad904b0cb19d29c84f2e6f",
+            "acc5e44d4e0c46c425fc4fc0",
+            "ae3118cec9d6d3ca31a685d3",
+            "b1b84e532ee8631099fa77f1",
+            "bc48b0eac5c78c84866776b2",
+            "bc8fcd2ad3d2c3696f869baf",
+            "c2105709d2aca087dd1cc79b",
+            "c5b5d10f7589cf478bd5e2a1",
+            "c5e1673c21604d71f138e6ad",
+            "c668a313194d3175885e8bf9",
+            "c6cab00639e38c044ba5588d",
+            "cca570ed712e7b4b71589179",
+            "ccd73e3cbca0a2609852a5bf",
+            "ce467a5d6009980059d72258",
+            "d10b86ce48706aa1473a2254",
+            "d2fdd2655b8aaa282b47609b",
+            "d49b6c4a9b41af1aeff1db15",
+            "d5f65c1ac4ded03089355f3d",
+            "d72ecd8acf7bcb4af53ebb19",
+            "da585bfd8d73452371a81ddc",
+            "dc5c2d8514a857fd2d424507",
+            "e08d5bc97481a4442a1c4b93",
+            "e092f970d872438686271ed2",
+            "e211b872abb9182e1f99f772",
+            "e67bd5b221712d1e960fee29",
+            "eb167d2b93323cd55c30ab5c",
+            "f79f1c5618433ee3390deaec",
+            "ffe18677da72870bd1c98a86"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -1638,11 +1986,33 @@
       "currentFormalOrEvidenceScope": "Existing five-return accepted proof embeds exact original PR head. 1997 and 2001 Pingtung mayor, 33 towns each ×3 candidates=198 vote cells, 264 four-stat cells, county parent totals match; 2001 608 station rows only internal.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-274",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "81c15394ce39b73f484d9247",
+            "76091b3d4faf3f5dfd676938"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -1742,11 +2112,32 @@
       "currentFormalOrEvidenceScope": "Existing five-return acceptance 1993 mayor 33×4=132 vote cells, 132 four-stat cells; 1993,1997,2001 registration ten rows independently linked; no duplicate #274 vote scope.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-275",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "93264583cc45b5aed2c19e92"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -1838,11 +2229,35 @@
       "currentFormalOrEvidenceScope": "Existing five-return acceptance 1998 and 2002 Pingtung township: 33 contests each, 83+88 candidates, 264 four-stat cells; candidate fields and parent totals crosschecked.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-277",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "f3a4800b31d06d11b14c1726",
+            "f3fe0b6f070561af830e2665",
+            "21fc5a7699670e72aeeebba6",
+            "a6702b877c3cb243d66dc8ee"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -1961,11 +2376,32 @@
       "currentFormalOrEvidenceScope": "Current Pingtung D16 1997-01-19 row catalog-only, CEC meeting confirms polling and announcement timing; partial candidate 沙本賞 male, reportedElected true but actual elected null, no votes. Later #447 archive cannot presently be independently reopened.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-278",
+          "scope": "research_archive",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "archive_or_catalog_only_no_formal_adoption_credit",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "by:council:1997-01-19:屏东县:16#tickets"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -2040,11 +2476,47 @@
       "currentFormalOrEvidenceScope": "Existing exact 1996 incumbentAdjudications source includes 4 adopted positive candidate fields from this original PR.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-280",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "833b10d06954187f952d88d9",
+            "3994bda15b3100fd2b2be9c4",
+            "6d81f94f144d35b0dd28b592",
+            "da8d9f96f6fa0081330ebc61",
+            "1903465f51f1f50c0c870537",
+            "1c4a954dd6f79d4ffcc65bac",
+            "4af57d5d888aa3a5b812c06f",
+            "57099cda56e25fac35382cd2",
+            "72d6375213dbc80bfa81f747",
+            "77c4a0bac4e7570f40fd0324",
+            "b209bb955fc9fd405b06f977",
+            "b60f3fdad9b61d168b33b400",
+            "ba4ba57b45ec573e63d5abed",
+            "bfbecf851db3aa48047eb14b",
+            "c9aec0fdf75167cc897b9a08",
+            "f3072c0ad9c7288ae849ad91"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -2150,11 +2622,41 @@
       "currentFormalOrEvidenceScope": "Existing exact 1996 incumbentAdjudications source includes 4 adopted positive candidate fields from this original PR.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-281",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "2621432ddd3564925ce7a94d",
+            "27de2d96e5045c35d47d8a23",
+            "7958857cd0a767acd06ca45c",
+            "9b2a9a5daa6b8785b6855f2f",
+            "a602ea1ee519eb818d7b8c0f",
+            "cd774ab8089140110719518b",
+            "df7de1d0ed44a5b43483e3f4",
+            "fc050c85b1aed5a1e60630a6",
+            "e0cebd1196c048a65b3a0614",
+            "e2d5b14f23f6ae00f44779af"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -2223,11 +2725,56 @@
       "currentFormalOrEvidenceScope": "Existing exact 1996 incumbentAdjudications source includes 10 adopted positive candidate fields from this original PR.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-282",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "0181c5a7d2bab7f5495e4dac",
+            "0a99cec2dc6d42899b24bd6c",
+            "0cc4150c1d9770fff69b4582",
+            "0edbaea62f923a101be8f451",
+            "1ba5939685174332d6111ec3",
+            "2f45a9f884ed640910d1952e",
+            "374f26700664c2484dc2432b",
+            "3d9ceb933e93b1faf1e9d5d6",
+            "3f348396c6a4b0ccf03ea662",
+            "4593af481941aeaeaa14e654",
+            "57e31be9268a1de0f7ef7498",
+            "644bc60c766daf31f667b6bb",
+            "74c896dd21bdff2a06bcf9c3",
+            "ab68cf18d985a19bd9b70540",
+            "ba6fbab6b2a4c85fa5168d60",
+            "c9a5842a74aee65b4430c0d9",
+            "c9b712757c7aed2c03033168",
+            "e2a38e05431c2bf282c623ee",
+            "f6f5cde6a7e9384ae4f0a9b1",
+            "fa7530d9ebc53a59c70b2a0d",
+            "00e798305e64a7dc76222e69",
+            "605fe8c91838988e241fcb37",
+            "95df8d77f72d8686b05ae11c",
+            "a4e7ff741a43d3615edbe991",
+            "e31936a0a4e8ec6e84d2f471"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -2296,11 +2843,38 @@
       "currentFormalOrEvidenceScope": "Existing exact 1996 incumbentAdjudications source includes 12 adopted positive candidate fields from this original PR.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-283",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "016cdcaf2c9acd8e91f423ed",
+            "1d03a88fae48b50acfc553fa",
+            "3cdadd7af4f1b3b900d78cca",
+            "3e07c72dcc96322d399ed8b3",
+            "c7aecb6fb52c60b1b493d033",
+            "e842f056f8d11d8ca598d5ea",
+            "702a8e45c208df2f8733893f"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -2384,11 +2958,57 @@
       "currentFormalOrEvidenceScope": "Existing exact 1996 incumbentAdjudications source includes 3 adopted positive candidate fields from this original PR.",
       "proofLevel": "prior_narrow_scope_proof_and_current_fixed_pins_not_new_full_live_replay",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-284",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "95071c69f6749ae75fde728a",
+            "2a65222ba787ac3010ba7344",
+            "217b88b94b51c0b69cbaf500",
+            "228c56abb239535b7875f0e0",
+            "27c8bda88942d69c9a8dd8a1",
+            "84b85c47d729231780f62426",
+            "c4af3dcfb55b4a2bbcdb7330",
+            "04ad96e409062b0fe46fb551",
+            "09bbe780b447845f19428d18",
+            "36cf493e019550138b381d4a",
+            "48cbd7de642f13909004f696",
+            "494e6b40c553f1ef9504bb8b",
+            "65526f0f5eb71b59297a8402",
+            "7525ad7364bf99aa22e6e88e",
+            "8d3cb63b9c5e88f67760bef6",
+            "9885976173b1fa23a8d0a99f",
+            "a6f9625de49d78815c2eb89a",
+            "a90d289eeeeac8cfb61788f9",
+            "aa2d041ba9c1120f44222bfb",
+            "b2f6788ea8d15adce6974916",
+            "b3e223f45b4c3a45a6a1ecb0",
+            "c10edc25133b256d3a72c137",
+            "c5c5fe7a33f110a8cc072b9d",
+            "cde16418fc76b34d8e2be27d",
+            "e266960f0298d44fbeee02c0",
+            "f0d8c6eb7f9a6fd746ee61df"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -2481,11 +3101,46 @@
       "currentFormalOrEvidenceScope": "现网33/33姓名性别及14/14原明印推荐一致；#1391正式实际线上教育团体5陈哲男现任是（原既有证据true恢复实际显示），原票9368不变。其他票、当选、未获正式推荐、名录和历史界线继续待核。",
       "proofLevel": "current_fixed_main_runtime_and_public_display_replayed",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-291",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "d1f30fa9c36ed515d5bbf71c",
+            "25ef45a45ec837dbc8e9785c",
+            "4affdfb22a1ba26da6755b1d",
+            "0795f5e07c2892d60867bbfe",
+            "0e639931e7aa432c4c76d9be",
+            "4380b73979a0ef35110587cb",
+            "4c379c7a97a8a451d44c28a1",
+            "8bd902376512d6291ec53d45",
+            "b5d52b21d1db5e8f22880bb6",
+            "b715398cf642067bd2e8944a",
+            "bd1870403b360a6435eb077d",
+            "d50a66b86e867d00fff10e36",
+            "fb00ba64a1f5c1d0675bba5d",
+            "31cbff2b5bc6c679d7e88d68",
+            "d689f76bb833e10254abf891"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -2687,11 +3342,46 @@
       "currentFormalOrEvidenceScope": "现网38/38姓名性别、10/10原明印推荐一致，陈宪博正名；商业5号郑聪课后续#176独立中国青年党推荐，非本PR新增；商业7号旧异文/全国原票、当选及完整独立公报核验仍保留。两候选无289/292增量，未声称新原PDF目读。",
       "proofLevel": "current_fixed_main_runtime_replayed",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-292",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "d1f30fa9c36ed515d5bbf71c",
+            "25ef45a45ec837dbc8e9785c",
+            "4affdfb22a1ba26da6755b1d",
+            "0795f5e07c2892d60867bbfe",
+            "0e639931e7aa432c4c76d9be",
+            "4380b73979a0ef35110587cb",
+            "4c379c7a97a8a451d44c28a1",
+            "8bd902376512d6291ec53d45",
+            "b5d52b21d1db5e8f22880bb6",
+            "b715398cf642067bd2e8944a",
+            "bd1870403b360a6435eb077d",
+            "d50a66b86e867d00fff10e36",
+            "fb00ba64a1f5c1d0675bba5d",
+            "31cbff2b5bc6c679d7e88d68",
+            "d689f76bb833e10254abf891"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -6612,11 +7302,41 @@
       "currentFormalOrEvidenceScope": "#1391线上主表江瑞乾1423、曾效忠1422原当选无效、谢应隆终审票未知、重行当选公告未知；概况精确保留初次有效3781/无效98和旧全部初次票，终审分母待核，新增6真实缺口。旧931为一审比较口径不作终审票，旧研究任职旁证不能证明当选。",
       "proofLevel": "current_fixed_main_runtime_and_public_display_replayed",
       "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": null,
+      "pendingReviewReceipt": "#1394_candidate_only",
       "receiptViews": [
         null,
         null,
-        null
+        null,
+        {
+          "ref": "f1827e5bf458fbb2d06c203da84393d5f194d25e",
+          "reviewId": "20261226-priority47-remaining-scope-582",
+          "scope": "data",
+          "release": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "status": "success"
+          },
+          "classification": "existing_formal_or_evidence_scope_reverified",
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+          "remaining": [
+            "ff2909ec57bfd147ec8d2b1e",
+            "e98ddb0296fe4b8a49aeeb19",
+            "8cca76e8e040360c8119973b",
+            "eb6e91f385e97be5d632b317",
+            "0b466e82af9789b1ced1f34d",
+            "2a5d95843af81968ea239ba6",
+            "2f34747182592cb014aba602",
+            "322f34f25b29545d7173849a",
+            "73f6ddcdfb8c2395585a795a",
+            "f40c501e816df60549518f55"
+          ]
+        }
       ],
       "pendingNewFormalScope": null,
       "evidencePaths": [
@@ -14870,6 +15590,7 @@
     "Each row separately states source/evidence use and actual formal runtime use; a prior successful published proof is not a fresh HTTP re-fetch. #1391/#1392 receipt publication and data candidates are not counted as live. A pending receipt may confirm formal values already deployed earlier.",
     "Large village task queue direct reader rejected full file; prior exact task evidence retained without reasserting current individual-row identity; queue blob and sizes pinned. No request to modify or remove any queues. For scope without explicit old task ID, retain original source limitations, not synthetic active task.",
     "All 47 scope records trace immutable GitHub heads. Historical comments may state old baseline, so newer independent runtime evidence supersedes stale candidate-only claim, never overwrite old source evidence. No new field, vote, map, PR closure, branch, cache approval or release action.",
-    "#1392 six additional scoped receipts publicly verified; 26/47 structured receipt coverage does not imply all original material or all remaining tasks complete."
+    "#1392 six additional scoped receipts publicly verified; 26/47 structured receipt coverage does not imply all original material or all remaining tasks complete.",
+    "#1394 pending 21 narrow review receipts do not count as published or new data. 18 scope-confirmations and three catalog/archive-only #148/#203/#278, no claim of all 47 formally adopted. Real task objects retained and next generated queue to be verified."
   ]
 }
