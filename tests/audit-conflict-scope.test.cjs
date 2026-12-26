@@ -34,7 +34,7 @@ test('early local archive conflicts are represented by field-level tasks without
   assert.deepEqual(rows.map(x=>x.id).sort(),expected.slice().sort());
   assert.equal(new Set(rows.map(x=>x.id)).size,expected.length);
   if(office==='mayor')assert.ok(r.all.earlyMayor1989.some(x=>x.county==='臺南縣'&&x.candidates.some(c=>c.name==='李宗藩'&&c.votes===234237)));
-  if(office==='council'&&year===1989){const e=require('../history-early-local-archive.js').records(r);for(const [name,votes] of [['賈先德',11836],['陳田錨',19622]]){const row=e.find(x=>x.county==='原高雄市'&&x.name===name);assert.ok(row);assert.equal(row.votes,votes);assert.equal(row.votesVerified,true);}}
+  if(office==='council'&&year===1989){const e=require('../history-early-local-archive.js').records(r);for(const [name,votes] of [['賈先德',11836],['陳田錨',19622]]){const row=e.find(x=>x.county==='高雄市'&&x.name===name);assert.ok(row);assert.equal(row.votes,votes);assert.equal(row.votesVerified,true);}}
   if(year===1990)assert.ok(rows.every(x=>x.field==='elected'&&x.district==='第3选区'&&classifyConflict(x)==='core'));
  }
 });
