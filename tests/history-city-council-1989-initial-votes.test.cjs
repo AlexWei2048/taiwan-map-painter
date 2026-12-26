@@ -4,7 +4,7 @@ test('1989 Taipei official initial winner votes verified without full roster inf
  const old=structuredClone(t);delete old.initialWinnerNotice;
  const a=C.council1989Coverage(k,old,p),b=C.council1989Coverage(k,t,p),ar=E.records(a),br=E.records(b);
  const stable=r=>Object.fromEntries(Object.entries(r).filter(([k])=>!['votesVerified','initialElectedNotice','initialElectedEvidence','sourceStatus'].includes(k)));
- assert.equal(ar.length,194);assert.equal(br.length,194);assert.equal(br.filter(r=>r.votesVerified).length,51);
+ assert.equal(ar.length,194);assert.equal(br.length,194);assert.equal(br.filter(r=>r.county==='台北市'&&r.votesVerified).length,51);assert.equal(br.filter(r=>r.county==='高雄市'&&r.votesVerified).length,2);
  br.forEach((r,i)=>assert.deepEqual(stable(r),stable(ar[i])));
  assert.equal(b.all.metrics.find(x=>x.label==='台北市逐人票表原件核验（已存二手100行）').complete,0);
  assert.equal(b.all.metrics.find(x=>x.label==='台北市初次当选公告票数原印核验').complete,51);

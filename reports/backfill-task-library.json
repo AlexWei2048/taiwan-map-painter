@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "00931a136561e39164a3fdcdf8b176360340ef91",
+  "revision": "e742b3005cdd12696936ce545b612b3812406043",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5470,
+  "taskCount": 5468,
   "byPriority": {
-    "P0": 486,
+    "P0": 484,
     "P1": 313,
     "P2": 193,
     "P3": 3716,
     "P4": 762
   },
   "byYear": {
-    "1989": 639,
+    "1989": 637,
     "1990": 250,
     "1991": 259,
     "1992": 115,
@@ -42,9 +42,9 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1740,
     "legislative": 1128,
     "provincial-council": 298,
+    "council": 1738,
     "township": 829,
     "national-assembly": 458,
     "mayor": 688,
@@ -52,66 +52,16 @@
     "president": 240
   },
   "byAuditStatus": {
-    "conflict": 51,
+    "conflict": 49,
     "missing": 1042,
     "unverified": 4137,
     "partial": 240
   },
   "conflictBreakdown": {
-    "core": 35,
+    "core": 33,
     "ancillary": 16
   },
   "records": [
-    {
-      "taskId": "39e30884cea920d74e054fbd",
-      "year": 1989,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄市",
-      "district": "第2选区",
-      "recordId": "1989-kaohsiung-city-council:2:7",
-      "name": "賈先德",
-      "field": "votes",
-      "auditStatus": "conflict",
-      "collectionState": "conflict",
-      "verificationState": "conflict",
-      "sources": [
-        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json"
-      ],
-      "notes": [
-        "第2区7号，原印 11636／二手 11836；原件待核，未裁定。"
-      ],
-      "conflictScope": "core",
-      "priority": "P0",
-      "research": null,
-      "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
-    },
-    {
-      "taskId": "e4214f13078ab3f0510678d5",
-      "year": 1989,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄市",
-      "district": "第5选区",
-      "recordId": "1989-kaohsiung-city-council:5:4",
-      "name": "陳田錨",
-      "field": "votes",
-      "auditStatus": "conflict",
-      "collectionState": "conflict",
-      "verificationState": "conflict",
-      "sources": [
-        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json"
-      ],
-      "notes": [
-        "第5区4号，原印 19623／二手 19622；原件待核，未裁定。"
-      ],
-      "conflictScope": "core",
-      "priority": "P0",
-      "research": null,
-      "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
-    },
     {
       "taskId": "d1f30fa9c36ed515d5bbf71c",
       "year": 1989,

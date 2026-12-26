@@ -8,7 +8,7 @@ test('1989 Taipei actual-term government biographical roster and pre/post same-t
  assert.equal(ar.filter(r=>r.incumbent===true).length,31);assert.equal(br.filter(r=>r.incumbent===true).length,37);
  assert.equal(br.filter(r=>r.incumbent===false).length,0);
  assert.equal(ar.filter(r=>r.gender!==null).length,145);assert.equal(br.filter(r=>r.gender!==null).length,146);
- assert.equal(ar.filter(r=>r.votesVerified===true).length,51);assert.equal(br.filter(r=>r.votesVerified===true).length,51);
+ assert.equal(ar.filter(r=>r.votesVerified===true).length,53);assert.equal(br.filter(r=>r.votesVerified===true).length,53);assert.equal(br.filter(r=>r.county==='台北市'&&r.votesVerified===true).length,51);assert.equal(br.filter(r=>r.county==='高雄市'&&r.votesVerified===true).length,2);
  br.forEach((r,i)=>{assert.deepEqual(stable(r),stable(ar[i]));if(r.county!=='台北市'||r.incumbent!==true)assert.deepEqual(r,ar[i]);});
  const changed=br.filter((r,i)=>JSON.stringify(r)!==JSON.stringify(ar[i]));assert.equal(changed.length,6);assert.equal(changed.find(x=>x.name==='周陳阿春').gender,'女');
  assert.equal(b.all.metrics.find(x=>x.label==='台北市投票日现任身份').complete,6);

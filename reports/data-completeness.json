@@ -1,24 +1,23 @@
 {
   "schemaVersion": 1,
-  "revision": "00931a136561e39164a3fdcdf8b176360340ef91",
+  "revision": "e742b3005cdd12696936ce545b612b3812406043",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
   "counts": {
-    "conflict": 51,
     "unverified": 805,
+    "conflict": 49,
     "partial": 239,
     "missing": 858,
     "not_applicable": 6
   },
   "conflictBreakdown": {
-    "core": 35,
+    "core": 33,
     "ancillary": 16
   },
   "fieldCounts": {
-    "votes": 2,
     "gender": 149,
     "elected": 54,
     "independent_roster": 78,
@@ -2020,36 +2019,6 @@
     "conflictScope"
   ],
   "issues": [
-    [
-      1989,
-      "council",
-      "",
-      "county",
-      "原高雄市",
-      "第2选区",
-      "1989-kaohsiung-city-council:2:7",
-      "賈先德",
-      "conflict",
-      "votes",
-      "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
-      "第2区7号，原印 11636／二手 11836；原件待核，未裁定。",
-      "core"
-    ],
-    [
-      1989,
-      "council",
-      "",
-      "county",
-      "原高雄市",
-      "第5选区",
-      "1989-kaohsiung-city-council:5:4",
-      "陳田錨",
-      "conflict",
-      "votes",
-      "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
-      "第5区4号，原印 19623／二手 19622；原件待核，未裁定。",
-      "core"
-    ],
     [
       1989,
       "legislative",
