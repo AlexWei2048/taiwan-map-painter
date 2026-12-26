@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "ce05b41c9fd753224091032fd65236642b3282a5",
+  "researchKey": "discovery:township:2007-05:南投县:仁愛鄉",
+  "taskId": null,
+  "disposition": "confirmed-contest-not-import-ready",
+  "office": "township",
+  "nature": "by-election",
+  "term": 15,
+  "county": "南投县",
+  "historicalCounty": "南投縣",
+  "district": "仁愛鄉",
+  "date": null,
+  "confirmedElectionMonth": "2007-05",
+  "officeStartDate": "2007-05-25",
+  "candidateEvidence": [
+    {
+      "name": "張子孝",
+      "number": null,
+      "oldValue": null,
+      "field": "elected_official",
+      "newValue": true,
+      "status": "corroborated-outcome-not-original-notice",
+      "votes": null,
+      "party": null,
+      "sources": [
+        "mjib",
+        "cy-term",
+        "nccu-thesis",
+        "pts"
+      ]
+    }
+  ],
+  "turnout": null,
+  "sources": [
+    {
+      "id": "cy-report",
+      "url": "https://www.cy.gov.tw/AP_Home/Op_Upload/eDoc/%E5%87%BA%E7%89%88%E5%93%81/97/0970000212008400090b.pdf#page=33",
+      "page": 33,
+      "locator": "97年1月至6月政治獻金相關業務統計，選舉類別列第15屆補選",
+      "access": "官方PDF索引中的表格；直接下载失败"
+    },
+    {
+      "id": "mjib",
+      "url": "https://www.mjib.gov.tw/FileUploads/eBooks/ff2ae3000d684aa5aefd419d21534cca/Book_file/56486d5fe7464a66a2e8760d8075e7a5.pdf#page=91",
+      "page": 91,
+      "locator": "101年起訴案例簡介，案例02；记载2007年5月补选，姓名作张○○",
+      "sha256": "61189f823bc114088232aa6ba1f252da3771a490a8df724fc1dc81816bc0d3be"
+    },
+    {
+      "id": "cy-term",
+      "url": "https://www.cy.gov.tw/public/Data/105mo/105%E5%B9%B4%E5%8A%BE%E5%AD%97%E7%AC%AC4%E8%99%9F.pdf#page=1",
+      "page": 1,
+      "locator": "105年劾字第4號第1页列张子孝第15、16届及任期起点",
+      "access": "官方PDF索引；直接下载失败"
+    },
+    {
+      "id": "nccu-thesis",
+      "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/116001/1/900401.pdf#page=165",
+      "page": 165,
+      "printedPage": 153,
+      "locator": "表4-2-1；張子孝2007.05.25就職、補選上任",
+      "access": "政大公开PDF索引；直接下载失败"
+    },
+    {
+      "id": "pts",
+      "url": "https://news.pts.org.tw/article/208104",
+      "locator": "2012-04-18 正文；明确记载张子孝于2007年第15届补选当选",
+      "access": "公开报道"
+    }
+  ],
+  "excludedCrossTerm": [
+    {
+      "date": "2016-08-06",
+      "reason": "第17届补选已有正式记录，不能混入第15届"
+    }
+  ],
+  "missing": [
+    "确切投票日",
+    "正式当选公告和完整候选人名册",
+    "逐人得票及乡级四项统计",
+    "候选号次、当届推荐及其他候选字段"
+  ],
+  "next": "优先查南投县选委会2007年5月会务、南投县政府公报、公开2007年5月地方报纸。台图《仁爱乡志》下册馆内限定，不作取证。现阶段不建立含虚构日期的正式场次ID。"
+}
