@@ -6229,3 +6229,33 @@ test('T1994 township partial source records are visible without fabricating vote
  await page.waitForFunction(()=>document.querySelector('#historyCounty').value==='台南县'&&document.querySelector('#historyTownFocus').value==='七股乡');
  assert.match(await partial.innerText(),/19,927/);
 });
+
+test('1994 township overview follows exact county totals and all-area scope without inventing votes',async t=>{
+ const page=await pageFor(t,{width:1200,height:850},false);
+ await page.goto(base+'#/history/township/1994/'+encodeURIComponent('苗栗县')+'?level=town');
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'township',year:1994})&&document.querySelector('#historyCounty')?.value==='苗栗县',{},{timeout:90000});
+ await page.locator('#historyViewOverview').click();
+ const expected={'苗栗县':['44','41','3'],'桃园县':['29','28','1'],'台中县':['53','49','4'],'彰化县':['55','53','2'],'台南县':['86','84','2']};
+ for(const [county,counts] of Object.entries(expected)){
+  if(county!=='苗栗县')await page.locator('#historyOverviewCounty').selectOption(county);
+  await page.waitForFunction(county=>document.querySelector('#historyOverviewTitle')?.textContent.includes(county)&&window.HistoryWorkspace?.selectedOverviewScope()?.county===county,county);
+  assert.equal(await page.locator('#historyCounty').inputValue(),county);
+  assert.doesNotMatch(await page.locator('#historyOverviewDescription').innerText(),/未举行|没有举行/);
+  const cards=await page.locator('#historyOverviewCards .history-overview-card').evaluateAll(xs=>Object.fromEntries(xs.map(x=>[x.querySelector('span')?.textContent,x.querySelector('strong')?.textContent])));
+  assert.deepEqual([cards.候选人数,cards.男性候选人,cards.女性候选人],counts);
+  const result=await page.evaluate(()=>HistoryWorkspace.result().contests.length);
+  assert.equal(result,county==='彰化县'?6:0);
+ }
+ await page.locator('#historyOverviewScope').selectOption('all');
+ await page.waitForFunction(()=>document.querySelector('#historyOverviewTitle')?.textContent.includes('所有县市')&&HistoryWorkspace.selectedOverviewScope().scope==='all');
+ assert.equal(await page.locator('#historyCounty').inputValue(),'');
+ assert.doesNotMatch(await page.locator('#historyOverviewDescription').innerText(),/未举行|没有举行/);
+ await page.locator('#historyViewCandidates').click();
+ await page.locator('#historyCounty').selectOption('桃园县');
+ await page.locator('#historyViewOverview').click();
+ await page.waitForFunction(()=>document.querySelector('#historyOverviewTitle')?.textContent.includes('桃园县')&&HistoryWorkspace.selectedOverviewScope().scope==='county');
+ assert.match(await page.locator('#historyOverviewCards').innerText(),/29/);
+ await page.locator('#historyOverviewCounty').selectOption('台北市');
+ await page.waitForFunction(()=>document.querySelector('#historyOverviewTitle')?.textContent.includes('台北市'));
+ assert.match(await page.locator('#historyOverviewCards').innerText(),/未举行选举/);
+});

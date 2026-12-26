@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "scope": "Keelung 2024 presidential village reference correction and source access statistic-scope verification; no novel votes, stats or maps, no receipt closure or task reduction.",
+  "oldCandidate": "e7f3957e2e91d1f8b03d4cc5debc67078bbb5cc3",
+  "newCandidate": "e6f962eb4bcec455cd2108d4969721c422758d91",
+  "oldShard": "eff86b602f7a100bc9cb5b27605f756b3b7e451f",
+  "newShard": "d8821290cb41917dc3c2d3a1777418a95492abe6",
+  "sourceProof": "95f2c1fce75316bfe851d4fc220dd154bf108826",
+  "formalCountyAsset": "18279d099db45bca21828d6d9fa2b513423abc02",
+  "actualV8": {
+    "changedTopLevel": [
+      "candidates",
+      "verification"
+    ],
+    "unitsIdentical": 157,
+    "votes": 471,
+    "statistics": 628,
+    "formalCountyCandidateRefs": [
+      "president:2024:基隆市:1:柯文哲",
+      "president:2024:基隆市:2:赖清德",
+      "president:2024:基隆市:3:侯友宜"
+    ],
+    "oldCountyVotesWrongRefs": [
+      74854,
+      103279,
+      109163
+    ],
+    "correctCountyVotes": [
+      58195,
+      76079,
+      84507
+    ],
+    "fourStatistics": {
+      "valid_votes": 218781,
+      "invalid_votes": 1584,
+      "ballots_cast": 220365,
+      "registered_voters": 312207
+    },
+    "formalParentChecks": 56,
+    "formalParentIssues": 0,
+    "sevenWardsAndCountyExact": true,
+    "geometryPlanAndAll157ReferenceObjectsDeepEqual": true,
+    "oldAndNewCoreValidation": [],
+    "combined": 0,
+    "exactBoundary": 0,
+    "sourceVerification": {
+      "old": "unchecked",
+      "new": "record",
+      "directVillageStatistics": 625,
+      "arithmeticallyCorroborated3": 3,
+      "villageCandidateVotesCrosschecked": false,
+      "countyCandidateVotesCrosschecked": true,
+      "cecAndTvUnchanged": true,
+      "allOtherEvaluationOutputsEqual": true,
+      "sourceDimension": "partial_verified",
+      "votes": "partial_verified",
+      "statistics": "partial_verified",
+      "boundary": "unknown",
+      "evaluationMethod": "Actual evaluate function in V8 with parent reconciliation independently computed against fixed formal county and seven town profiles and vote rows; not a full regenerated precinct-mapping audit."
+    },
+    "cacheRouting": {
+      "count": 1619,
+      "d": [
+        {
+          "p": "assets/village-elections/2024-president-regional/10017.json",
+          "old": "assets/village-elections/2024-president-regional/10017.json",
+          "new": "assets/village-elections/2024-president-regional/10017.json?v=20261226-keelung2024-president-source-v1"
+        }
+      ]
+    },
+    "workspace414": {
+      "choices": [
+        "台北市",
+        "台北县",
+        "桃园县",
+        "台中县",
+        "台南县",
+        "高雄市",
+        "高雄县",
+        "新竹县",
+        "苗栗县",
+        "彰化县",
+        "南投县",
+        "云林县",
+        "嘉义县",
+        "屏东县",
+        "宜兰县",
+        "花莲县",
+        "台东县",
+        "澎湖县",
+        "金门县",
+        "连江县"
+      ],
+      "vals": [
+        [
+          "桃园县",
+          29,
+          28,
+          1,
+          0,
+          891365,
+          646373,
+          612280,
+          34093
+        ],
+        [
+          "台中县",
+          53,
+          49,
+          4,
+          0,
+          827426,
+          667208,
+          644150,
+          23058
+        ],
+        [
+          "苗栗县",
+          44,
+          41,
+          3,
+          0,
+          363697,
+          295196,
+          284990,
+          10206
+        ],
+        [
+          "彰化县",
+          55,
+          53,
+          2,
+          6,
+          804094,
+          643674,
+          614539,
+          29135
+        ],
+        [
+          "台南县",
+          86,
+          84,
+          2,
+          0,
+          703292,
+          564270,
+          552266,
+          12004
+        ]
+      ],
+      "all": [
+        232,
+        105
+      ],
+      "city": true
+    }
+  },
+  "compatibility": {
+    "currentUIPins": [
+      {
+        "number": 814,
+        "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+        "taskKeys": [
+          "mayor:2026:precinct:pr814:already-published-original-returns"
+        ],
+        "remaining": [],
+        "path": "history-villages.js",
+        "old": "532297b552978269f8cb4f4a32c6b8bae7eb9b0f",
+        "new": "5021eadf58bf5668d37687d4a79205e4a119610f",
+        "reason": "Existing #1395 actual five-mayor scope proof 3153 village geometries/12734 vote cells/12612 stats/18918 display metrics unchanged; current core, registry, 2026 mayor assets and every 2026 shard cache URL unchanged, UI only one exact unrelated 2024 presidential shard branch changes."
+      },
+      {
+        "number": 815,
+        "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+        "taskKeys": [
+          "mayor:2026:precinct:pr815:already-published-original-returns"
+        ],
+        "remaining": [],
+        "path": "history-villages.js",
+        "old": "532297b552978269f8cb4f4a32c6b8bae7eb9b0f",
+        "new": "5021eadf58bf5668d37687d4a79205e4a119610f",
+        "reason": "Existing #1395 actual five-mayor scope proof 3153 village geometries/12734 vote cells/12612 stats/18918 display metrics unchanged; current core, registry, 2026 mayor assets and every 2026 shard cache URL unchanged, UI only one exact unrelated 2024 presidential shard branch changes."
+      },
+      {
+        "number": 816,
+        "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+        "taskKeys": [
+          "mayor:2026:precinct:pr816:already-published-original-returns"
+        ],
+        "remaining": [],
+        "path": "history-villages.js",
+        "old": "532297b552978269f8cb4f4a32c6b8bae7eb9b0f",
+        "new": "5021eadf58bf5668d37687d4a79205e4a119610f",
+        "reason": "Existing #1395 actual five-mayor scope proof 3153 village geometries/12734 vote cells/12612 stats/18918 display metrics unchanged; current core, registry, 2026 mayor assets and every 2026 shard cache URL unchanged, UI only one exact unrelated 2024 presidential shard branch changes."
+      },
+      {
+        "number": 817,
+        "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+        "taskKeys": [
+          "mayor:2026:precinct:pr817:already-published-original-returns"
+        ],
+        "remaining": [],
+        "path": "history-villages.js",
+        "old": "532297b552978269f8cb4f4a32c6b8bae7eb9b0f",
+        "new": "5021eadf58bf5668d37687d4a79205e4a119610f",
+        "reason": "Existing #1395 actual five-mayor scope proof 3153 village geometries/12734 vote cells/12612 stats/18918 display metrics unchanged; current core, registry, 2026 mayor assets and every 2026 shard cache URL unchanged, UI only one exact unrelated 2024 presidential shard branch changes."
+      }
+    ],
+    "staleDoNotRepin": [
+      377,
+      459,
+      761,
+      777,
+      786,
+      790,
+      798,
+      803,
+      806,
+      811,
+      826,
+      829,
+      833,
+      834,
+      835,
+      836,
+      837,
+      841,
+      842,
+      847,
+      848,
+      850,
+      851,
+      852,
+      853,
+      854,
+      855,
+      856,
+      857,
+      858,
+      859,
+      860,
+      861,
+      865,
+      868,
+      873,
+      882,
+      889
+    ],
+    "noDirectKeelungAssetReceiptPins": true,
+    "old78Proof": "reports/research-handoffs/20261226-1397-current-78-receipt-scope-compatibility.json",
+    "noChangeToCoverageOrAssemblyPins": true,
+    "formalGate": "After actual final generated protected release, root independently verifies final dependency pins and task scope, no direct cache update."
+  }
+}

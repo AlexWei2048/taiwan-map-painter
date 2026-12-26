@@ -27,7 +27,7 @@ for(const [b,n] of [['plains',10],['mountain',11]])test('2020 '+b+' retains sour
  a.equal(t.units.filter(u=>matches.has(u.id)&&u.statistics.valid_votes===0).length,b==='plains'?0:4);
  const taipei=get(d.counties.find(e=>e.code==='63000').file), taipeiPlan=C.shardGeometrySelection(g,taipei);
  const taipeiMatches=C.shardReferenceMatches(taipei,taipeiPlan.files.flatMap(get));
- a.equal(taipeiMatches.size,454);
+ a.equal(taipeiMatches.size,456);
  a.equal(taipei.units.filter(u=>taipeiMatches.has(u.id)&&u.statistics.valid_votes===0).length,b==='plains'?11:21);
  a.ok(t.units.filter(u=>u.unitType==='combined').every(u=>!matches.has(u.id)));
 });

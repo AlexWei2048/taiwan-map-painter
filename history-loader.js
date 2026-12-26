@@ -195,6 +195,12 @@
  versions['history-coverage.js']+='-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1';
  versions['history-early-local-archive.js']+='-taipei1989-tenure5-v1';
  versions['history-coverage.js']+='-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1';
+ versions['history-workspace.js']+='-township1994-overview-scope-v1';
+ versions['history-coverage.js']+='-kh96-term-v1-assembly1996-nangan-partial-v1';
+ versions['history-villages.js']+='-keelung2024-president-source-v1';
+ versions['history-village-core.js']+='-taipei-newtaipei2020-stable5-v1';
+ versions['history-villages.js']+='-taipei-newtaipei2020-stable5-v1';
+ versions['history-assembly-1996.js']+='-kh96-term-v1';
  versions['history-local.js']+='-hsinchu1994-bridged-tenure6-v1-keelung1994-nonincumbent2-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
