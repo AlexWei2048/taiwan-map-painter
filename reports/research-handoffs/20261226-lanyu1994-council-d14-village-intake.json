@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_formal_partial",
+  "fixedParent": "98140966a63bf554ebee859d5611e0619f19ab50",
+  "originalSource": {
+    "title": "蘭嶼雙週刊",
+    "issue": 145,
+    "published": "1994-01-30",
+    "page": 1,
+    "locator": "右下方縣議員各投票所統計表及附註；同版左欄報導",
+    "url": "https://catalog.digitalarchives.tw/item/00/26/11/27.html",
+    "image_url": "https://image.digitalarchives.tw/ImageCache/00/27/85/f5.jpg",
+    "prior_image_sha256": "7a1e1640d43b4fec5584fff9ce304454152a4436a267bd798592631678e8ff30",
+    "hash_status": "recorded in existing township archive; image visually re-read this round via catalogue image link, bytes not independently rehashed",
+    "evidence_type": "contemporary newspaper tabulation, not official return register",
+    "limitation": "同一版原圖先前已用於鄉長；此次只計新提取的議員表，不重計獨立來源份數或鄉長數值。"
+  },
+  "originalStaging": "sources/history-1994-lanyu-council-partial-town-returns-20261202.json",
+  "formalParent": {
+    "path": "assets/history-local-1994-council.json",
+    "contestId": "1994-council-counties:台东县:mountain:第14选举区",
+    "county": "臺東縣",
+    "district": 14,
+    "scope": [
+      "蘭嶼鄉",
+      "臺東市",
+      "綠島鄉"
+    ],
+    "electorate": "mountain",
+    "districtStats": [
+      1900,
+      1281,
+      1216,
+      65
+    ],
+    "candidates": [
+      [
+        1,
+        "郭健平",
+        683,
+        "無黨籍",
+        "男",
+        false
+      ],
+      [
+        2,
+        "周雅雯",
+        533,
+        "中國國民黨",
+        "女",
+        true
+      ]
+    ],
+    "unchanged": true
+  },
+  "printedRows": [
+    [
+      "椰油村",
+      333,
+      268,
+      259,
+      9,
+      146,
+      113
+    ],
+    [
+      "紅頭村",
+      465,
+      290,
+      270,
+      20,
+      98,
+      172
+    ],
+    [
+      "東清村",
+      546,
+      355,
+      336,
+      19,
+      187,
+      149
+    ],
+    [
+      "朗島村",
+      308,
+      245,
+      238,
+      7,
+      212,
+      26
+    ]
+  ],
+  "printedTown": {
+    "town": "蘭嶼鄉",
+    "registered_voters": 1652,
+    "ballots_cast": 1158,
+    "valid_votes": 1103,
+    "invalid_votes": 55,
+    "candidates": [
+      {
+        "ballot_number": 1,
+        "name": "郭健平",
+        "votes": 643
+      },
+      {
+        "ballot_number": 2,
+        "name": "周雅雯",
+        "votes": 460
+      }
+    ]
+  },
+  "unallocatedRemainder": {
+    "scope_names": [
+      "臺東市",
+      "綠島鄉"
+    ],
+    "registered_voters": 248,
+    "ballots_cast": 123,
+    "valid_votes": 113,
+    "invalid_votes": 10,
+    "candidate_votes": [
+      40,
+      73
+    ],
+    "method": "district total minus observed Lanyu subtotal; combined only, not a town result"
+  },
+  "remainingDistricts": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "remainingBallots": [
+    "regional",
+    "plains"
+  ],
+  "missingTowns": [
+    {
+      "town": "臺東市",
+      "registered_voters": null,
+      "ballots_cast": null,
+      "valid_votes": null,
+      "invalid_votes": null,
+      "candidate_votes": [
+        null,
+        null
+      ]
+    },
+    {
+      "town": "綠島鄉",
+      "registered_voters": null,
+      "ballots_cast": null,
+      "valid_votes": null,
+      "invalid_votes": null,
+      "candidate_votes": [
+        null,
+        null
+      ]
+    }
+  ],
+  "warning": "同期报纸明确列出兰屿四村及全选区候选票，现有县市议员档案承认D14三个乡镇之山地选民。仅四村/兰屿乡局部可用；台东市、绿岛乡残差仅合计核对，绝不分配，其他选区/票种不结案。新闻记妇女保障当选，现有预设名额/合法范围及胜负不改。",
+  "delta": {
+    "units": 4,
+    "voteCells": 8,
+    "statisticsCells": 16,
+    "mapLinks": 0
+  }
+}

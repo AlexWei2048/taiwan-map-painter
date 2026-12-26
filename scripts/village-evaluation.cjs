@@ -195,6 +195,23 @@ function publish(read,save,report,tasks,recorded,summary){
   r.state='partial';r.status.votes=r.status.statistics='partial_verified';
   for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
  }
+ for(const r of recorded.filter(r=>r.year===1994&&r.office==='township'&&r.ballot==='regional')){
+  const s=read(r.file),reviewed=reconcile(s);if(s.coverageScope!=='lanyu1994_contemporary_printed_village_returns'||s.countyCode!=='10014'||s.electionDate!=='1994-01-29'||reviewed.checks!==25||reviewed.issues.length||s.coverage?.status!=='partial'||s.coverage.remainingTowns.length!==15)throw Error('1994兰屿乡长原报范围错误');
+  r.state='partial';r.status.votes=r.status.statistics='partial_verified';
+  for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
+ }
+ for(const r of recorded.filter(r=>r.year===1994&&r.office==='council'&&r.ballot==='mountain'&&r.countyCode==='10014')){
+  const s=read(r.file),reviewed=reconcile(s);if(s.coverageScope!=='lanyu1994_council_d14_contemporary_partial_villages'||reviewed.checks!==27||reviewed.issues.length||s.coverage?.status!=='partial')throw Error('1994兰屿山地议员原报范围错误');
+  r.state='partial';r.status.votes=r.status.statistics=r.status.parents='partial_verified';
+  for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:14:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
+  for(const district of s.coverage.remainingDistricts)tasks.push({id:'village:'+r.id+':remaining-district:'+district,year:r.year,office:r.office,ballot:r.ballot,county:r.county,district:String(district),state:'pending',fields:['original_returns','village_statistics','election_date_roster','boundary','mapping'],dataFile:r.file});
+  for(const ballot of s.coverage.remainingBallots){
+   if(recorded.some(x=>x.year===1994&&x.office==='council'&&x.countyCode==='10014'&&x.ballot===ballot))continue;
+   const id='1994-council-'+ballot+':10014';
+   regular.push({id,year:r.year,date:r.date,office:r.office,county:r.county,countyCode:r.countyCode,ballot,state:'missing',expectedVillages:null,status:{...all('unknown'),votes:'missing',statistics:'missing'}});
+   tasks.push({id:'village:'+id,year:r.year,office:r.office,ballot,county:r.county,state:'pending',fields:['original_returns','village_statistics','election_date_roster','boundary','mapping']});
+  }
+ }
  for(const r of recorded.filter(r=>r.year===1998&&r.office==='township'&&r.ballot==='regional')){
   const s=read(r.file);if(s.coverageScope!=='township1998_nccu_checked_towns'){
    if(s.coverageScope!=='matsu1998_nccu_official_station_scope'||s.year!==1998||s.electionDate!=='1998-01-24'||s.office!=='township'||s.ballot!=='regional'||s.nature!=='regular'||s.countyCode!=='09007'||s.county!=='连江县')throw Error('1998乡镇市长原表范围错误');

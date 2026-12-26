@@ -6287,6 +6287,60 @@
       "notes": "1992原报13组，明确5单村和2整组合报参考着色；6组保持未匹配（3明确原组无安全独立图+3整岛/乡未拆分）；经泽对应2011福沃，历史参考，不是当届法定边界。",
       "scopeEvidence": "reports/research-handoffs/20261225-matsu1992-original-scope-map/proof.json",
       "scopeEvidenceSHA256": "fbf656e09bbc511048c2b6e2cf3ae6d0dd27e7a63e2ba922a33d19dc465a2aae"
+    },
+    {
+      "version": "atlas-segis-201101-1994-lanyu-township-corroborated",
+      "date": "2011-01-01",
+      "datePrecision": "month",
+      "displayDate": "2011-01（1994-01-29兰屿乡长原报历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "1994-01-29": {
+          "township": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10014": "assets/village-history/2011-01-01/10014-1994-lanyu-township-reference.json"
+      },
+      "sha256": "2b2315d24366460797567c1bc8a3aa663f737300b7113fdb7e0d635bb50e78fb",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10014": "0d45a7f4ff56d7a939a9de7c22b21e6fe264cba24ea133aad76bd9f9cf5323b5"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+      "attribution": "内政部 SEGIS 2011-01；Kaz9487/tw-election-atlas 简化转制；1994-01-29兰屿乡长原报四村完整范围；历史参考非当届法定界",
+      "exactElectionDayBoundary": false,
+      "notes": "1994-01-30蘭嶼雙週刊第1页明列原始4村乡长全票；同年12月3日两个独立原表及十三版户政名册同码同名。专用于1994-01-29兰屿乡长，其他15乡镇仍缺。"
+    },
+    {
+      "version": "atlas-segis-201101-1994-lanyu-council-mountain-corroborated",
+      "date": "2011-01-01",
+      "datePrecision": "month",
+      "displayDate": "2011-01（1994-01-29兰屿山地议员D14原报历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "1994-01-29": {
+          "council": [
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10014": "assets/village-history/2011-01-01/10014-1994-lanyu-township-reference.json"
+      },
+      "sha256": "2b2315d24366460797567c1bc8a3aa663f737300b7113fdb7e0d635bb50e78fb",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10014": "0d45a7f4ff56d7a939a9de7c22b21e6fe264cba24ea133aad76bd9f9cf5323b5"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+      "attribution": "内政部 SEGIS 2011-01；Kaz9487/tw-election-atlas 简化转制；1994-01-29兰屿山地议员D14原报4村；历史参考非当届法定界",
+      "exactElectionDayBoundary": false,
+      "notes": "专用于1994-01-29台东县第14选举区山地票原报兰屿四村全范围，区内另有台东市与绿岛缺票，残差不拆不估，不为全D14覆盖。"
     }
   ],
   "relations": [],
