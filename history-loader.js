@@ -191,6 +191,7 @@
  versions['history-villages.js']+='-township-unknown-candidate-v1';
  versions['history-candidate-archive.js']+='-pr291-chen-incumbent-v1';
  for(const file of ['history-2022.js','history-coverage.js','history-local.js','history-workspace.js'])versions[file]+='-jianshi1998-final-partial-v1';
+ versions['history-2022.js']+='-dialog-null-v2';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

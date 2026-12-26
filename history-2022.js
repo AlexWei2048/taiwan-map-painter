@@ -2232,11 +2232,11 @@
   if(popupWrap){popupWrap.hidden=false;popupWrap.scrollLeft=0;popupWrap.scrollTop=0;}
   if(el('historyDialogMissing'))el('historyDialogMissing').hidden=true;
   if(el('historyDialogScroll'))el('historyDialogScroll').hidden=true;
-  lastOpenedFeature=null;const contest=summary.contest,rows=summary.candidacies,body=el('historyDialogRows');el('historyDialogTitle').textContent=(contest.county_name===contest.district_name?contest.county_name:contest.county_name+' · '+contest.district_name)+' · '+contestYear(contest)+'年 '+officeTitle()+'选举结果';el('historyDialogMessage').textContent=(contest.seats!=null?'应选 '+contest.seats+' 席 · 妇保 '+(sharedWomenText(contest.reserved_seats_group)||(contest.reserved_seats==null?'暂无资料':contest.reserved_seats+' 席'))+' · ':'')+'有效票 '+summary.validVotes.toLocaleString('zh-CN')+' · '+rows.length+' 位候选人 · 按得票数排序';body.replaceChildren();
+  lastOpenedFeature=null;const contest=summary.contest,rows=summary.candidacies,body=el('historyDialogRows');el('historyDialogTitle').textContent=(contest.county_name===contest.district_name?contest.county_name:contest.county_name+' · '+contest.district_name)+' · '+contestYear(contest)+'年 '+officeTitle()+'选举结果';el('historyDialogMessage').textContent=(contest.seats!=null?'应选 '+contest.seats+' 席 · 妇保 '+(sharedWomenText(contest.reserved_seats_group)||(contest.reserved_seats==null?'暂无资料':contest.reserved_seats+' 席'))+' · ':'')+'有效票 '+(Number.isSafeInteger(summary.validVotes)?summary.validVotes.toLocaleString('zh-CN'):'待核')+' · '+rows.length+' 位候选人 · 按得票数排序';body.replaceChildren();
   if(contest.election_date)el('historyDialogMessage').append(' · 投票日期 '+contest.election_date);
   const level=contestId.startsWith('mayor:')?'county':contestId.startsWith('council:')?'district':'';
   if(window.HistoryYunlin1994Recount?.render(document,{id:'historyYunlin1994Dialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level:kind==='council'?'district':'',contestId}}))el('historyDialogMessage').append(' · 原始票表仅作初次公告对照；末席以重行公告为准。');
-  if(window.HistoryJianshiRecount?.render(document,{id:'historyJianshiDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level:kind==='township'?'town':'',contestId}}))el('historyDialogMessage').append(' · 以下原结果表为投票日初次开票；重计见独立对照。');
+  if(window.HistoryJianshiRecount?.render(document,{id:'historyJianshiDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level:kind==='township'?'town':'',contestId}}))el('historyDialogMessage').append(' · 主表采用司法终审已确定的两人票数；未公布的第三票、最终分母与当选公告待核，初次统计见对照。');
   if(window.HistoryCEC2026Recount?.render(document,{id:'historyRecountDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level,contestId}}))el('historyDialogMessage').append(contest.tally_basis==='certified_recount'?' · 主表采用中选会重行审定票数。':' · 以下原结果表为投票日初次开票；重计见独立对照。');
 
   const detailDistrict=kind==='council'?districtMetadata.find(d=>d.id===contestId||d.county===norm(contest.county_name)&&d.electorate===HistoryCore.identity(contest.electorate)&&String(d.number)===districtNumber(contest.district_name)):null;
@@ -2253,8 +2253,8 @@
   if(!legislativeMode&&!presidentialMode&&contest.election_id==='1993-mayor'){
    appendLocalPrecinctDownload({year:contestYear(contest),office:'mayor',county:norm(contest.county_name),area:norm(contest.district_name)});
   }
-  for(const r of [...rows].sort((a,b)=>b.votes-a.votes)){
-   appendDialogCandidateRow(body,{number:r.ballot_number,name:normCandidate(r.candidate_name),gender:norm(r.gender),incumbent:r.incumbent_at_election,party:normalizeParty(r.party_name),votes:r.votes,share:Number.isFinite(r.vote_share)?r.vote_share:null,officialWinner:r.elected_official===true});
+  for(const r of rows){
+   appendDialogCandidateRow(body,{number:r.ballot_number,name:normCandidate(r.candidate_name),gender:norm(r.gender),incumbent:r.incumbent_at_election,party:normalizeParty(r.party_name),votes:r.votes,share:Number.isFinite(r.vote_share)?r.vote_share:null,officialWinner:r.elected_official===true,unknownWinner:r.judicial_result_pending===true&&r.elected_official==null,invalidatedWinner:r.judicial_result_pending===true&&r.elected_official===false&&r.initial_opening_elected===true});
   }
   const overviewButton=el('historyDialogOverview');
   if(overviewButton){overviewButton.hidden=false;overviewButton.textContent='查看本选区概况';
