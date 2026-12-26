@@ -196,6 +196,7 @@
  versions['history-early-local-archive.js']+='-taipei1989-tenure5-v1';
  versions['history-coverage.js']+='-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1';
  versions['history-local.js']+='-hsinchu1994-bridged-tenure6-v1';
+ for(const file of ['history-assembly-1996.js','history-coverage.js'])versions[file]+='-kh96-term-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

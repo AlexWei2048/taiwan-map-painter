@@ -34,8 +34,8 @@ test('#88: the official current-term evidence changes only three effective field
 });
 test('#88: stale vote or wrong candidate identity is rejected instead of applied',async()=>{
  const b=await load(); const proof=b.incumbentEvidence;
- assert.equal(proof.length,9);
- assert.equal(A.incumbentEvidencePaths.length,9);
+ assert.equal(proof.length,10);
+ assert.equal(A.incumbentEvidencePaths.length,10);
  assert.equal(A.incumbentEvidencePaths[5],'reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json');
  assert.equal(A.incumbentEvidencePaths[6],'reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json');
  assert.equal(A.incumbentEvidencePaths[7],'reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json');
@@ -50,6 +50,6 @@ test('#88: the public coverage path counts 4 of 29 without treating a matched ag
  const result=await C.loadExpansionCoverage('national-assembly',1996,norm,async p=>({ok:true,json:async()=>read(p)}));
  const city=result.counties.find(x=>x.county==='原高雄市');
  const m=city.metrics.find(x=>x.key==='incumbent_at_election');
- assert.deepEqual([m.complete,m.total,m.auditState],[4,29,'unverified']);
+ assert.deepEqual([m.complete,m.total,m.auditState],[5,29,'unverified']);
  assert.deepEqual([city.incumbencyAggregateReview.reference,city.incumbencyAggregateReview.status],[4,'reconciled']);
 });

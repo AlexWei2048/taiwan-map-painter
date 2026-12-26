@@ -3,7 +3,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),A=require('
 const read=p=>require('../'+p),load=async()=>{A.clearPending();return A.load(async p=>({ok:true,json:async()=>read(p)}));};
 const id='national-assembly:1996:regional:03|013|01:4';
 test('1996 Pingtung County first candidacy changes exactly one unknown incumbent to false; prior positive and negative findings retained',async()=>{
- const b=await load(),source=JSON.stringify(b.regional),base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,8)}),after=A.workspaceSnapshot(b);
+ const b=await load();b.incumbentEvidence=b.incumbentEvidence.slice(0,9);const source=JSON.stringify(b.regional),base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,8)}),after=A.workspaceSnapshot(b);
  assert.equal(A.incumbentAdjudications(b.regional,b.incumbentEvidence).size,42);
  assert.deepEqual(A.incumbentAdjudications(b.regional,b.incumbentEvidence),A.incumbentAdjudications(b.regional,b.incumbentEvidence.slice(0,8)));
  const neg=A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence);assert.equal(neg.size,4);
