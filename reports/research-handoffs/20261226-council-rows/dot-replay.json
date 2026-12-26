@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "baseline": "8d6c7f042e14b1b3623c915a9d5861153209f3fc",
+  "handoff": "859f832a9f64aebdf578325e0cd40f6522c24f3e",
+  "officialArchive": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "bytes": 10201964,
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "actualDirectFetch": true
+  },
+  "scope": {
+    "counties": 14,
+    "countyBallots": 27,
+    "originalUnits": 6316,
+    "voteCells": 20717,
+    "statistics": 25264,
+    "workbookRows": 8681,
+    "duplicateDistrictSheetRows": 0
+  },
+  "onlyMetadataAdded": "councilWorkbook2026; removing it proves each original JSON equals baseline",
+  "sourceCategory": "official original locator, no new independent source; no new vote, statistics, station correspondence or geometry",
+  "existingLinksRetainPriority": true,
+  "memberFileShaStrict": true,
+  "publication": "candidate only"
+}
