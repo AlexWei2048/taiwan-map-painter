@@ -57,9 +57,9 @@
 | 2012-legislative-party | 7807 | 7777 | 30 | 0 | 85877 | 7728 | 0 |
 | 2012-legislative-plains | 7807 | 7777 | 30 | 0 | 78070 | 7728 | 0 |
 | 2012-legislative-mountain | 7807 | 7777 | 30 | 0 | 46842 | 7728 | 0 |
-| 2008-president-regional | 7798 | 7764 | 34 | 0 | 15596 | 7564 | 0 |
-| 2008-legislative-regional | 7807 | 7774 | 33 | 0 | 29008 | 7602 | 0 |
-| 2008-legislative-party | 7810 | 7771 | 33 | 6 | 93720 | 7598 | 0 |
+| 2008-president-regional | 7798 | 7764 | 34 | 0 | 15596 | 7618 | 0 |
+| 2008-legislative-regional | 7807 | 7774 | 33 | 0 | 29008 | 7656 | 0 |
+| 2008-legislative-party | 7810 | 7771 | 33 | 6 | 93720 | 7652 | 0 |
 | 2008-legislative-plains | 7810 | 7771 | 33 | 6 | 39050 | 7546 | 0 |
 | 2008-legislative-mountain | 7810 | 7771 | 33 | 6 | 54670 | 7546 | 0 |
 | 2004-legislative-regional | 7630 | 7599 | 23 | 8 | 117608 | 5586 | 0 |

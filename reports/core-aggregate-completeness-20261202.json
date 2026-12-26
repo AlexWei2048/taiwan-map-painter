@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "00931a136561e39164a3fdcdf8b176360340ef91",
+  "revision": "e742b3005cdd12696936ce545b612b3812406043",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -14,9 +14,9 @@
     "partial": 1
   },
   "conflictScopeCounts": {
-    "core": 11,
+    "core": 10,
     "ancillary": 1,
-    "unclassified": 1
+    "unclassified": 2
   },
   "rows": [
     {
@@ -385,9 +385,9 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
-      "conflictScope": "core",
+      "conflictScope": "unclassified",
       "conflictBreakdown": {
-        "core": 2,
+        "core": 0,
         "ancillary": 0
       },
       "rosterVerified": false,
@@ -447,7 +447,7 @@
         },
         {
           "county": "原高雄市",
-          "status": "conflict"
+          "status": "partial_verified"
         }
       ]
     },
