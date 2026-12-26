@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "scope": "2024 presidential regular, Keelung City (10017), 157 villages / seven districts",
+  "releaseBase": "d42bc3e1",
+  "gitTree": "207f336d0f3d60e2809c979c61a41a5999d588cb",
+  "formal": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/d42bc3e1/assets/village-elections/2024-president-regional/10017.json",
+    "bytes": 96286,
+    "sha256": "8eb1254db7e6f2fc50c0f91806a1b048866da3dbc6f6ebca5f3f3ea70324c830"
+  },
+  "cec": {
+    "source": {
+      "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+      "bytes": 110316470,
+      "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a"
+    },
+    "directVoteCells": 471,
+    "directStatisticCells": 628,
+    "allExact": true
+  },
+  "taiwanVotes": {
+    "source": {
+      "url": "https://taiwanvotes.tw/data/csv/%E7%B8%BD%E7%B5%B1_2024_%E5%9F%BA%E9%9A%86%E5%B8%82.csv",
+      "bytes": 60113,
+      "sha256": "d92e410522807bc194050ba5c3aa6e72cbde8f1006b9ac556feccbf225af0ab8"
+    },
+    "directVoteCells": 471,
+    "allExact": true,
+    "previouslyVerified": true
+  },
+  "nccu": {
+    "countryTable": {
+      "url": "https://vote.nccu.edu.tw/cec/vote212.asp?pass1=I%3A8%3A%3CIAA88888888",
+      "bytes": 6238,
+      "sha256": "1bc7add04e3826c88236f91a33aa26fcdcf2d1e87f5c1b964e3af4a091413025"
+    },
+    "cityTable": {
+      "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=I%3A8%3A%3CIAA9%3F888888",
+      "bytes": 2851,
+      "sha256": "3f11a20822016b9984d23046a8b43542354aca1b609c55b9277346b62988655d"
+    },
+    "cityPartyVotes": {
+      "url": "https://vote.nccu.edu.tw/cec/A2024005.PDF",
+      "bytes": 114628,
+      "sha256": "7e2d5404b9ded98e8da0e59fda0323e118281f13f700341c3dbebc6d003e2bfd"
+    },
+    "wardTables": [
+      {
+        "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3F889%3F89",
+        "bytes": 8309,
+        "sha256": "2eed75341c9d7915938639ce779497792f210d7f8d754d9a51e1d10e4bef1542"
+      },
+      {
+        "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3F889%3F8%3A",
+        "bytes": 6661,
+        "sha256": "255e8804236dc16a6f0f597bb87c24fb0e9622d42d1ac9491318fa04aa002c1d"
+      },
+      {
+        "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3F889%3F8%3B",
+        "bytes": 4701,
+        "sha256": "58b3191fb796a1dce9eb1b708e51b4ed537b7a9398d2079c533607e151196cdc"
+      },
+      {
+        "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3F889%3F8%3C",
+        "bytes": 9304,
+        "sha256": "46de2728778b6cb8934528f1f323393ee51853c0396ad15d1b0b79938891db39"
+      },
+      {
+        "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3F889%3F8%3D",
+        "bytes": 7740,
+        "sha256": "9fb706c275d38139fdad60e08e7496857d4f6262decb6614a31591cf55298b8f"
+      },
+      {
+        "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3F889%3F8%3E",
+        "bytes": 8209,
+        "sha256": "52374eddccde764a12853a75b006f096823135cb80615705f29995ccadd5e920"
+      },
+      {
+        "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3F889%3F8%3F",
+        "bytes": 6654,
+        "sha256": "4bcffc1127efc1d0b1f44d7e26ba944690968d23e0eded7b31316b2ab81a9a93"
+      }
+    ],
+    "directVillageStatisticCells": 625,
+    "statisticCellsArithmeticallyCorroborated": 3,
+    "villageCandidateVotesNotVerifiedByThisSource": true,
+    "invalidNotPrinted": [
+      "七堵區瑪南里",
+      "暖暖區八中里",
+      "中山區新建里"
+    ]
+  },
+  "countsAdded": {
+    "votes": 0,
+    "statistics": 0,
+    "newlyCrossCheckedVillageStatisticsDirect": 625,
+    "newlyCrossCheckedVillageStatisticsArithmetical": 3
+  },
+  "metadataIssue": {
+    "district": "基隆市",
+    "candidateRefs": [
+      {
+        "number": "1",
+        "original": "president:2024:南投县:1:柯文哲",
+        "correct": "president:2024:基隆市:1:柯文哲"
+      },
+      {
+        "number": "2",
+        "original": "president:2024:南投县:2:赖清德",
+        "correct": "president:2024:基隆市:2:赖清德"
+      },
+      {
+        "number": "3",
+        "original": "president:2024:南投县:3:侯友宜",
+        "correct": "president:2024:基隆市:3:侯友宜"
+      }
+    ],
+    "existingCountyCandidacies": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/d42bc3e1/assets/history-president-2024.json",
+      "bytes": 504202,
+      "sha256": "2d9e1edaafc2545835c49a0329dc7592c54ccbf1a8346af7ee1fb61ba3ce8a84"
+    }
+  },
+  "candidateAsset": {
+    "path": "assets/village-elections/2024-president-regional/10017.json",
+    "previousSHA256": "8eb1254db7e6f2fc50c0f91806a1b048866da3dbc6f6ebca5f3f3ea70324c830",
+    "countyCandidateReferenceCorrections": 3,
+    "newVoteCells": 0,
+    "newStatisticsCells": 0,
+    "newMapMatches": 0,
+    "sha256": "e0f58a55d99ce47984560116431b67d934953a5ee85764580ba6bb73ef3861b2"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "status": "table-only-candidate-not-imported",
+  "taskId": "228c56abb239535b7875f0e0",
+  "date": "1996-03-23",
+  "office": "national-assembly",
+  "ballot": "plains",
+  "county": "連江縣",
+  "town": "南竿鄉",
+  "evidence": {
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1996_03.pdf#page=47",
+    "sha256": "a8a73eade5715c6b12ebfe2d923f1c83c37cc14e3646ef95eed7db1cb5568a0f",
+    "pdfPage": 47,
+    "printedPage": 2,
+    "locator": "國大代表・平地原住民・〈1〉廖國棟：南竿投票所1、2與小計；獨立於區域、總統票",
+    "tier": "contemporary-newspaper-tally-not-signed-return"
+  },
+  "proposal": {
+    "scope": "one candidate vote cell; research archive table only",
+    "candidateId": "national-assembly:1996:plains:plains:1",
+    "number": 1,
+    "name": "廖國棟",
+    "currentTownObservation": null,
+    "printedTownSubtotal": 1,
+    "stationControls": [
+      {
+        "station": "0001",
+        "votes": 1
+      },
+      {
+        "station": "0002",
+        "votes": 0
+      }
+    ]
+  },
+  "preserve": {
+    "nationalVotes": 23108,
+    "otherTownVotes": null,
+    "countyVotes": null,
+    "townStatistics": null,
+    "countyStatistics": null,
+    "newSeat": null
+  },
+  "notes": [
+    "Do not import into regional votes or create a complete multi-candidate table.",
+    "Do not compute vote share or infer geography beyond the printed township.",
+    "Formal adapter and QA must preserve per-field nulls; no generic data patch."
+  ]
+}

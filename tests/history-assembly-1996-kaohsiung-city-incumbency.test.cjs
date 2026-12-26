@@ -34,22 +34,23 @@ test('#88: the official current-term evidence changes only three effective field
 });
 test('#88: stale vote or wrong candidate identity is rejected instead of applied',async()=>{
  const b=await load(); const proof=b.incumbentEvidence;
- assert.equal(proof.length,9);
- assert.equal(A.incumbentEvidencePaths.length,9);
+ assert.equal(proof.length,10);
+ assert.equal(A.incumbentEvidencePaths.length,10);
  assert.equal(A.incumbentEvidencePaths[5],'reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json');
  assert.equal(A.incumbentEvidencePaths[6],'reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json');
  assert.equal(A.incumbentEvidencePaths[7],'reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json');
  assert.equal(A.incumbentEvidencePaths[8],'reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json');
+ assert.equal(A.incumbentEvidencePaths[9],'reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json');
  for(const [field,value] of [['votes',0],['name','同名异人']]){
   const bad=structuredClone(proof);bad[3].candidateChanges[0][field]=value;
   assert.throws(()=>A.incumbentAdjudications(b.regional,bad),/高雄市现任逐人裁定不符/);
  }
 });
-test('#88: the public coverage path counts 4 of 29 without treating a matched aggregate as verified people',async()=>{
+test('#88: the public coverage path counts 5 of 29 without treating a matched aggregate as verified people',async()=>{
  const C=require('../history-coverage.js'), norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
  const result=await C.loadExpansionCoverage('national-assembly',1996,norm,async p=>({ok:true,json:async()=>read(p)}));
  const city=result.counties.find(x=>x.county==='原高雄市');
  const m=city.metrics.find(x=>x.key==='incumbent_at_election');
- assert.deepEqual([m.complete,m.total,m.auditState],[4,29,'unverified']);
+ assert.deepEqual([m.complete,m.total,m.auditState],[5,29,'unverified']);
  assert.deepEqual([city.incumbencyAggregateReview.reference,city.incumbencyAggregateReview.status],[4,'reconciled']);
 });

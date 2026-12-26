@@ -5,7 +5,7 @@ let b;
 before(async()=>b=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}:{})}));
 after(async()=>b?.close());
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8820/';
-for(const [ballot,n] of [['plains',10],['mountain',11]])for(const [county,units,maps,zeros] of [['台北市',456,454,ballot==='plains'?11:21],['台东县',147,140,ballot==='plains'?0:4],['嘉义市',2,0,0]])test(county+' '+ballot+' honors exact matches and original reporting units',{timeout:50000},async t=>{
+for(const [ballot,n] of [['plains',10],['mountain',11]])for(const [county,units,maps,zeros] of [['台北市',456,456,ballot==='plains'?11:21],['台东县',147,140,ballot==='plains'?0:4],['嘉义市',2,0,0]])test(county+' '+ballot+' honors exact matches and original reporting units',{timeout:50000},async t=>{
  const p=await b.newPage({viewport:{width:1220,height:920},acceptDownloads:true});
  t.after(()=>p.close());
  p.on('pageerror',err=>assert.fail(err.message));

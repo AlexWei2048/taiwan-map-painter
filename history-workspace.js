@@ -137,7 +137,8 @@
   const source=Core.filter(indexed,{year,office,electorate:office==='council'?(selection.electorate||'all'):'all'});
   const counties=[...new Set((office==='township'?
    [...source.contests,...Core.filter(indexed,{year,office:'mayor',electorate:'all'}).contests]:source.contests)
-   .map(c=>c.county_name))].sort((a,b)=>
+   .map(c=>c.county_name).concat(office==='township'&&year===1994?
+    (root.HistoryLocal||Local).availableCounties(indexed.snapshot,'township',csvSimplify):[]))].sort((a,b)=>
    Core.compareResultRows({county_name:a},{county_name:b},office));
   const county=selection.county||'';
   let areas=[];
@@ -208,6 +209,23 @@
   for(const r of rows){const k=councilTownKey(r),part=grouped.get(k),p={...councilTownProfile(data,k,part),valid_votes:part.reduce((n,x)=>n+x.votes,0)};out.push([r.election_date?.slice(0,4)||selection.year,'县市议员',r.county,r.town,r.district,labels[r.electorate],r.name,r.gender,r.incumbent===true?'现任':'',r.party,r.number,r.votes,p.valid_votes?csvPercent(r.votes/p.valid_votes*100):'',r.elected?'是':'',p.valid_votes,p.registered_voters,p.ballots_cast,p.invalid_votes,r.source_url||''])}
   return '\uFEFF'+out.map(row=>row.map(csvCell).join(',')).join('\r\n');
  }
+ // The 1994 archive contains explicit countywide statistics separately from
+ // the partial contest roster. They are display-only, never assigned to towns
+ // and never added to the known contest/candidate totals or nationwide roll.
+ function partial1994TownshipCounty(snapshot,county,normalize=csvSimplify){
+  if(snapshot?.year!==1994||!county)return null;
+  const records=(snapshot.partialTownshipReturns||[]).filter(r=>normalize(r.county)===county&&r.election_date==='1994-01-29');
+  if(!records.length)return null;
+  const countyTotals=records.filter(r=>r.summary_scope==='county'&&r.profiles?.length===1&&normalize(r.profiles[0].town)===normalize('全縣合計'));
+  if(countyTotals.length!==1)return {records};
+  const r=countyTotals[0],p=r.profiles[0],s=r.county_summary||{};
+  const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  const profile=fields.every(k=>countKnown(p[k]))&&p.ballots_cast<=p.registered_voters&&p.valid_votes+p.invalid_votes===p.ballots_cast?p:null;
+  const people=countKnown(s.candidate_count)&&countKnown(s.male_candidates)&&countKnown(s.female_candidates)&&
+   s.candidate_count===s.male_candidates+s.female_candidates&&(!countKnown(p.candidate_count)||p.candidate_count===s.candidate_count)&&
+   (s.candidate_counts_source_url||r.source_url)?s:null;
+  return {records,profile,people,source:r.source_url||s.candidate_counts_source_url||''};
+ }
  function overviewRegionData(indexed,selection={}){
   if(selection.office==='national-assembly'&&Number(selection.year)===1996)return (root.HistoryAssembly1996||(typeof module!=='undefined'&&module.exports?require('./history-assembly-1996.js'):null)).workspaceResult(indexed,selection,csvSimplify,Core);
   if(selection.office==='provincial-council')return (root.HistoryProvincialCouncil||(typeof module!=='undefined'&&module.exports?require('./history-provincial-council.js'):null)).workspaceResult(indexed,selection,csvSimplify,Core);
@@ -224,9 +242,10 @@
    (office==='township'?[...indexed.contestsById.values()].find(c=>
     c.county_name===county&&c.election_id===year+'-mayor'):null);
   let query={year,office,electorate:office==='council'?(selection.electorate||'all'):'all'};
-  const scopeStatus=office==='township'&&scope!=='all'?Core.townshipScopeStatus({snapshot:indexed.snapshot,county,normalize:csvSimplify}):'';
+  const archived=office==='township'&&year===1994&&scope!=='all'?partial1994TownshipCounty(indexed.snapshot,county):null;
+  const scopeStatus=office==='township'&&scope!=='all'?(archived?'recorded':Core.townshipScopeStatus({snapshot:indexed.snapshot,county,normalize:csvSimplify})):'';
   if(scope!=='all'){
-   if(!countyContest&&scopeStatus!=='not-held')return null;
+   if(!countyContest&&!archived&&scopeStatus!=='not-held')return null;
    query.countyId=countyContest?.county_id||'__no_local_election__';
   }
   let noElection=scopeStatus==='not-held';
@@ -240,6 +259,19 @@
   const result=Core.filter(indexed,query);
   let overview=Core.overview(result),townVotesVerified=false,tallyBasis='';
   if(office==='township'&&!result.contests.length){overview={...overview,hidePeopleMetrics:true,peopleComparison:false,notHeld:noElection,peopleNote:noElection?'当届未举行此类选举，投票统计不适用。':'当前范围没有可核实场次，不能推定为零。'};}
+  if(archived&&scope==='county'&&(archived.profile||archived.people)){
+   const p=archived.profile,s=archived.people;
+   const group=p?{electorate:'regional',registeredVoters:p.registered_voters,
+    ballotsCast:p.ballots_cast,validVotes:p.valid_votes,invalidVotes:p.invalid_votes,
+    turnout:p.registered_voters?p.ballots_cast/p.registered_voters*100:null}:null;
+   overview={...overview,...(group?{...group,turnoutGroups:[group],turnoutSource:archived.source,partial:{...overview.partial,registeredVoters:undefined,ballotsCast:undefined,validVotes:undefined,invalidVotes:undefined,turnout:undefined,validRate:undefined}}:{}),
+    ...(s?{candidateCount:s.candidate_count,gender:{男:s.male_candidates,女:s.female_candidates},
+     hidePeopleMetrics:false,peopleMetrics:[{label:'候选人数',value:s.candidate_count,detail:'全县官方统计'},
+      {label:'男性候选人',value:s.male_candidates,detail:'全县官方统计'},
+      {label:'女性候选人',value:s.female_candidates,detail:'全县官方统计'}]}:{}),
+    peopleComparison:false,notHeld:false,peopleNote:'全县官方统计；部分逐候选人票表仍待核，不与已收录场次重复加总。'};
+  }
+  if(year===1994&&office==='township'&&scope==='all')overview={...overview,peopleNote:'仅统计已收录场次；各县官方合计另见县市概况，不推算全体参选或投票总数。'};
   if(year===1994&&office==='council'&&scope==='county'){
    const profile=(indexed.snapshot.verifiedCouncilCountyProfiles||[]).find(p=>
     p.county===county||p.county===countyContest?.county_name_official);
@@ -561,7 +593,8 @@
     ['all']:['all',...(root.HistoryLegislative?.levels(state.year,state.electorate)||[]).map(([id])=>id)]):state.office==='council'?['all','county','district','town']:['all','county',level];
   if(!available.includes(overviewScope))overviewScope='all';
   const {counties}=cachedChoices({year:state.year,office:state.office,electorate:state.electorate});
-  if(overviewScope!=='all'&&!counties.includes(overviewCounty))
+  if(overviewScope==='all'){overviewCounty='';overviewArea='';}
+  else if(counties.length&&!counties.includes(overviewCounty))
    overviewCounty=counties.includes(state.county)?state.county:counties[0]||'';
   const towns=root.History2022View?.allTowns?.()||[];
   const choices=cachedChoices({year:state.year,office:state.office,electorate:state.electorate,county:overviewCounty,towns,scope:overviewScope});
@@ -585,7 +618,8 @@
    const firstText=areaBox.firstChild;
    if(firstText?.nodeType===3)firstText.textContent=level==='district'?(legislative||assembly96?'选举区':'议员选区'):'乡镇市区';
   }
-  if(!choices.areas.some(area=>area.value===overviewArea))
+  if(overviewScope!==level)overviewArea='';
+  else if(!choices.areas.some(area=>area.value===overviewArea))
    overviewArea=choices.areas[0]?.value||'';
   overviewContestId=overviewScope===level&&(state.office==='township'||state.office==='council'&&level==='district')?
    overviewArea:'';
@@ -614,7 +648,7 @@
   }
  }
  function changeOverviewMap(){
-  if(!syncOverviewMap())render();
+  syncOverviewMap();render();
  }
  function renderOverviewScope(scoped){
   const title=el('historyOverviewTitle'),description=el('historyOverviewDescription');
@@ -889,8 +923,8 @@
   const scoped=indexed&&Number(indexed.snapshot?.year)===state.year?memo(workspaceMemo,JSON.stringify(['scope',state.year,state.office,state.electorate,overviewScope,overviewCounty,overviewArea]),()=>overviewRegionData(indexed,{
    year:state.year,office:state.office,electorate:state.electorate,scope:overviewScope,county:overviewCounty,area:overviewArea})):null;
   const focused=['district','town'].includes(overviewScope),useScoped=state.view==='overview'||focused;
-  currentResult=(useScoped?scoped?.result:full?.result)||(!focused?full?.result:null)||null;
-  currentOverview=(useScoped?scoped?.overview:full?.overview)||(!focused?full?.overview:null)||null;
+  currentResult=(useScoped?scoped?.result:full?.result)||null;
+  currentOverview=(useScoped?scoped?.overview:full?.overview)||null;
   renderOverviewScope(scoped);
    const electorateBox=el('historyElectorateBox');if(electorateBox)electorateBox.hidden=!['council','legislative'].includes(state.office);
   const electorate=el('historyElectorate');if(electorate){
