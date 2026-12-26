@@ -3,10 +3,10 @@ const test=require('node:test'),assert=require('node:assert/strict'),A=require('
 const read=p=>require('../'+p),load=async()=>{A.clearPending();return A.load(async p=>({ok:true,json:async()=>read(p)}));};
 const id='national-assembly:1996:regional:03|006|03:2';
 test('1996 Taichung County first candidacy changes exactly one unknown incumbent to false; prior positive and negative findings retained',async()=>{
- const b=await load(),source=JSON.stringify(b.regional),base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,7)}),after=A.workspaceSnapshot(b);
+ const b=await load(),source=JSON.stringify(b.regional),base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,7)}),after=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,8)});
  assert.equal(A.incumbentAdjudications(b.regional,b.incumbentEvidence).size,42);
  assert.deepEqual(A.incumbentAdjudications(b.regional,b.incumbentEvidence),A.incumbentAdjudications(b.regional,b.incumbentEvidence.slice(0,7)));
- const neg=A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence);assert.equal(neg.size,3);
+ const neg=A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence.slice(0,8));assert.equal(neg.size,3);
  assert.deepEqual(new Map([...neg].filter(([k])=>k!=='03|006|03:2')),A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence.slice(0,7)));
  const be=base.candidacies.find(x=>x.candidacy_id===id),ae=after.candidacies.find(x=>x.candidacy_id===id);
  assert.deepEqual([ae.candidate_name_official,ae.votes,ae.elected_official,ae.gender,ae.party_name_official],['邱太三',37137,true,'男','民主進步黨']);

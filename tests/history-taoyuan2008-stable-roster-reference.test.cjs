@@ -16,7 +16,7 @@ test('2008 Taoyuan original five ballots link 307,307,304,304,304 historical geo
 });
 test('2008 new historical geometry is independently cache-versioned while 2004 old geometry remains pinned',()=>{
  const u=fs.readFileSync('history-villages.js','utf8'),l=fs.readFileSync('history-loader.js','utf8'),entry=['index.html','map-v60.html'].map(f=>fs.readFileSync(f,'utf8').match(/history-loader[.]js[?]v=([^"']+)/)[1]);
- A.equal(entry[0],entry[1]);A.ok(entry[0].includes('-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1'));A.ok(l.includes('-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1'));
+ A.equal(entry[0],entry[1]);A.ok(entry[0].includes('-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1'));A.ok(l.includes('-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1'));
  A.ok(u.includes(P.geometry.newPath+"'?'?v=20261226-taoyuan2008-stable307-v1"));for(const b of Object.keys(P.shards))A.ok(u.includes('assets/village-elections/2008-'+b+'/10003.json'));
  const s=read('assets/village-elections/2004-legislative-regional/10003.json'),plan=V.shardGeometrySelection(g,s);A.ok(plan.files.includes(P.geometry.oldPath));A.ok(!plan.files.includes(P.geometry.newPath));
 });

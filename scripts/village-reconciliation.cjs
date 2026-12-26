@@ -680,6 +680,18 @@ function miaoliChanghua2012ReferenceScopeProof(s,proof,read){
  }
  return out;
 }
+function metro2008ReferenceScopeProof(s,proof,read){
+ if(!['10001','10012','10021','64000'].includes(s.countyCode)||!proof)return proof;
+ const p=read('reports/research-handoffs/20261226-2008-metro-stable-roster-reference/proof.json',f=>JSON.parse(fs.readFileSync(f))),q=p.counties[s.countyCode],k=s.office+'-'+s.ballot,spec=q.shards[k],m=s.historicalReferenceScope?.unitCodes||{},out={...proof},by=new Map(s.units.map(u=>[u.id,u]));
+ const [before,added]=({10001:[902,104],10012:[314,39],10021:[182,45],64000:[329,38]})[s.countyCode];
+ if(!spec||spec.electionDate!==s.electionDate||p.referenceDate!=='2011-01-01'||p.exactElectionDayBoundary!==false||spec.rows.length!==added||spec.before!==before||spec.after!==before+added||Object.values(proof).filter(r=>r[6]!==null).length!==before||Object.keys(m).length!==before+added)return proof;
+ for(const x of spec.rows){
+  const old=out[x.id],u=by.get(x.id),ref=q.mapRows[x.geoId];
+  if(!old||old[6]!==null||!u||!ref||u.unitType!=='village'||u.sourceCode!==null||u.nameOfficial!==x.nameOfficial||u.townCode!==x.townCode||u.originalReportingKey!==x.originalReportingKey||ref.nameOfficial!==x.nameOfficial||ref.rosterName!==x.nameOfficial||ref.rosterSnapshots!==12||!({10001:['10001090','10001100','10001110'],10012:['10012080','10012260'],10021:['10021010'],64000:['64000110']})[s.countyCode].includes(x.townCode)||ref.townCode!==x.townCode||m[u.id]!==x.geoId||JSON.stringify(u.votes)!==JSON.stringify(x.votes)||JSON.stringify(u.statistics)!==JSON.stringify(x.statistics))return proof;
+  out[u.id]=old.slice();out[u.id][6]=x.geoId;
+ }
+ return out;
+}
 function hsinchu2008ReferenceScopeProof(s,proof,read){
  if(s.countyCode!=='10004'||!proof)return proof;
  const p=read('reports/research-handoffs/20261226-2008-hsinchu-stable-roster-reference/proof.json',f=>JSON.parse(fs.readFileSync(f))),q=p.counties[s.countyCode],k=s.office+'-'+s.ballot,spec=q.shards[k],m=s.historicalReferenceScope?.unitCodes||{},out={...proof},by=new Map(s.units.map(u=>[u.id,u]));
@@ -1401,7 +1413,7 @@ function reconcile(s){
   return {checks,issues};
  }
  if(s.year===2008&&s.electionDate===(s.office==='president'?'2008-03-22':'2008-01-12')&&['president','legislative'].includes(s.office)){
-  const proof=hsinchu2008ReferenceScopeProof(s,miaoliChanghua2008ReferenceScopeProof(s,taoyuan2008ReferenceScopeProof(s,read('reports/research-handoffs/20261222-2008-national/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.office+'-'+s.ballot+'-'+s.countyCode],read),read),read);
+  const proof=metro2008ReferenceScopeProof(s,hsinchu2008ReferenceScopeProof(s,miaoliChanghua2008ReferenceScopeProof(s,taoyuan2008ReferenceScopeProof(s,read('reports/research-handoffs/20261222-2008-national/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.office+'-'+s.ballot+'-'+s.countyCode],read),read),read),read);
   if(!proof||s.units.length!==Object.keys(proof).length)return {checks,issues:[...issues,{scope:s.county,field:'2008_scope',state:'conflict'}]};
   const m=s.historicalReferenceScope?.unitCodes||{},c=s.county,ds=read('assets/history-'+s.office+'-2008.json',p=>JSON.parse(fs.readFileSync(p)));
   const names=new Map(s.candidates.map(a=>[a.id,a])),nr=new Map(s.candidates.map(a=>[a.party,a.number]));
