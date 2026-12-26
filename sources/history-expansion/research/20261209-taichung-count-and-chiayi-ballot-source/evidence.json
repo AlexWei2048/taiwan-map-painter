@@ -1,0 +1,71 @@
+{
+  "baseline": "1dd620bb381c7349b231b2f0c0bc7b3fc4ceaa29",
+  "checkedAt": "2026-12-09",
+  "rows": [
+    {
+      "taskId": "by:council:2024-04-13:台中市:15#town",
+      "state": "open",
+      "presentBefore": {
+        "districtRows": 29,
+        "electorate": 10851,
+        "valid": 2300,
+        "ballots": 2312,
+        "invalid": 12,
+        "votesByBallot": [
+          62,
+          76,
+          714,
+          388,
+          1060
+        ]
+      },
+      "unresolved": {
+        "districtBallots": 29,
+        "districtInvalid": 29
+      },
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=BqF9vAST3S8&t=720s",
+          "type": "authoritative-recording",
+          "publisher": "中央選舉委員會",
+          "locator": "2024-04-13计票直播；36:17及38:39进度条预览可见计票表；视频本体在浏览器缓冲，未据低清预览抄录数据。",
+          "oembedSha256": "c349344750d1546a6c14ef3e6806d54309c9e4b14ac8ee9beeaa9baabac4ac9b"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/b56f1083-ae5a-4484-a7d4-a9d7f54f1faa.pdf#page=2",
+          "type": "city-election-commission-minutes",
+          "locator": "第149次会议，第2页第一组（二）确认五人得票和投票率；不载29区实投或无效票。",
+          "sha256": "9b543728203db70936b513e5054a20693e251176888c483fb563237313a0b183"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf#page=1",
+          "type": "official-return",
+          "locator": "概况表最后一行：69.30%是选举人／人口；21.31%才是投票人数／选举人。该表只有全选区合计。",
+          "sha256": "f71019cf2aa45c04ee5039625dabe96cfa3c4bd7cbaea45172dfe739c4e6ff28"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/list/BEL_T1.json",
+          "type": "official-catalog",
+          "locator": "d9d06f1896abfb172e8a2b716b07097e，has_data:false，统计及票数层级数组均空，仅索引。"
+        }
+      ],
+      "next": "取得清晰末段视频，优先判断是否有逐区或逐所实投、无效两列；若只有各候选人及开票完成度则不转录重复得票。若获得逐所表，先映射35所到29区，与全区四项统计对账。"
+    },
+    {
+      "taskId": "by:legislative:1997-11-29:嘉义市:all#number",
+      "state": "open",
+      "unresolved": {
+        "ballotNumbers": 2
+      },
+      "sources": [
+        {
+          "url": "https://groups.google.com/g/cna.today/c/tbwLXGYSQDk",
+          "type": "contemporary-cna-subject-index",
+          "locator": "1997-11-15 10:42第42则，标题为嘉義市長選舉立委補選候選人號次抽定；仅索引，未见正文。"
+        }
+      ],
+      "next": "优先定位中央社第42则全文、1997-11-15/16嘉义地方版，或候选人号次公告。与同期市长选举分开；不采1995、1998民代号次。"
+    }
+  ],
+  "proposedProductionChanges": []
+}
