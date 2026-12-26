@@ -1,14 +1,14 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const snapshot=require('../assets/history-local-1994.json');
-function render(county='',townFocus='',dialog=false){
+function render(county='',townFocus='',dialog=false,input=snapshot){
  const elements=new Map();
  function element(tag=''){return {tag,children:[],textContent:'',open:false,hidden:false,append(...children){this.children.push(...children)},after(child){elements.set(child.id,child)},replaceChildren(){this.children=[];this.textContent=''},createTHead(){const e=element('thead');this.append(e);return e},createTBody(){const e=element('tbody');this.append(e);return e},insertRow(){const e=element('tr');this.append(e);return e},insertCell(){const e=element('td');this.append(e);return e}}}
  elements.set('historySummary',element('div'));elements.set('historyDialogMessage',element('p'));
  const code=fs.readFileSync(require.resolve('../history-2022.js'),'utf8');
  const start=code.indexOf(' function partialTownshipScope('),end=code.indexOf(' // Reuse option DOM nodes',start);
  assert.ok(start>=0&&end>start,'extract the actual runtime helpers');
- const ctx={snapshotData:snapshot,county,townFocus,dialog,norm:x=>x,normCandidate:x=>x,partialTownship:()=>true,assembly1996Mode:()=>false,provinceMode:()=>false,el:id=>elements.get(id),document:{createElement:element}};
+ const ctx={snapshotData:input,county,townFocus,dialog,norm:x=>x,normCandidate:x=>x,partialTownship:()=>true,assembly1996Mode:()=>false,provinceMode:()=>false,el:id=>elements.get(id),document:{createElement:element}};
  const helpers=['createHistoryElement','incumbentLabel','appendIncumbentTag'].map(name=>{
   const from=code.indexOf(' function '+name+'('),to=code.indexOf('\n function ',from+1);
   assert.ok(from>=0&&to>from, name);return code.slice(from,to);
@@ -158,4 +158,31 @@ test('Yunlin now renders all eighteen pending township profiles, exact Dapi/Yuan
  assert.ok(county.rows.some(r=>r[0]==='元長鄉'&&r.includes('李文勝')&&r[6]==='—'));
  assert.ok(county.links.some(l=>l.includes('00000115.pdf')));
  const focus=render('',JSON.stringify(['雲林縣','元長鄉']),true);assert.equal(focus.rows.length,2);assert.ok(focus.rows.every(r=>r[0]==='元長鄉'));
+});
+
+test('county total rows render all five archived candidate counts and sex totals without promoting township totals',()=>{
+ const expected={
+  '桃園縣':['891,365','646,373','612,280','34,093','72.51%','29','28','1'],
+  '臺中縣':['827,426','667,208','644,150','23,058','80.64%','53','49','4'],
+  '苗栗縣':['363,697','295,196','284,990','10,206','81.17%','44','41','3'],
+  '彰化縣':['804,094','643,674','614,539','29,135','80.05%','55','53','2'],
+  '臺南縣':['703,292','564,270','552,266','12,004','80.23%','86','84','2']
+ };
+ for(const [county,values] of Object.entries(expected)){
+  const a=render(county),b=render(county,'',true);
+  assert.deepEqual(a.rows.filter(r=>r[0]==='全縣合計'),[['全縣合計',...values]],county);
+  assert.deepEqual(b.rows.filter(r=>r[0]==='全縣合計'),[['全縣合計',...values]],county);
+ }
+ const p=render('澎湖縣').rows.filter(r=>r[0]==='全縣合計');
+ assert.deepEqual(p,[['全縣合計','64,068','46,170','44,187','1,983','72.06%','14']]);
+ assert.ok(!render('臺南縣','永康市').rows.some(r=>r[0]==='全縣合計'));
+});
+test('county summary fallback never overrides explicit fields or leaks to an ordinary township',()=>{
+ const county='苗栗縣',summary={candidate_count:44,male_candidates:41,female_candidates:3};
+ const record=(scope,town,fields)=>({county,election_date:'1994-01-29',summary_scope:scope,county_summary:summary,profiles:[{town,registered_voters:100,ballots_cast:80,valid_votes:75,invalid_votes:5,...fields}]});
+ const input={partialTownshipReturns:[record('county','全縣合計',{candidate_count:45,male_candidates:42,female_candidates:3}),record('town','苗栗市',{candidate_count:2}),record('county','苗栗市',{})]};
+ const rows=render(county,'',false,input).rows;
+ assert.deepEqual(rows[0],['全縣合計','100','80','75','5','80.00%','45','42','3']);
+ assert.deepEqual(rows[1],['苗栗市','100','80','75','5','80.00%','2']);
+ assert.deepEqual(rows[2],['苗栗市','100','80','75','5','80.00%']);
 });

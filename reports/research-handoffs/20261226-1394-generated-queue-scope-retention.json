@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "fcb790ac4ee54ee561972cf7f9502c883f8dc02b",
+  "generatedHead": "6d04cc0677ef88c89d51f4ef2657534f0eb9e8ea",
+  "generatedTree": "f9ae9d42c38323898a2914cbc623c1470b8655c6",
+  "beforeArtifact": {
+    "id": 17910875544,
+    "sha256": "6e16233e58e4a3c84852f2c8ec7e7439febb01217232c0b0abc821956b5b0764"
+  },
+  "afterArtifact": {
+    "id": 17912137219,
+    "sha256": "5a3c32116b595eeb5f68e5180e45251ce2ddb60f95a72ffb8ae5b380cd3e1d31",
+    "exactGitBlobMatches": 116,
+    "total": 116
+  },
+  "queues": [
+    {
+      "path": "reports/backfill-task-library.json",
+      "before": 5474,
+      "after": 5468,
+      "removed": [
+        "18a96dcaefe24799cd96917d",
+        "4498fa782360851f64bb0b84",
+        "719c84941ffdb1ca66607f01",
+        "ba0d213b6e51c0b2026f0f40",
+        "c05a48f4bc562ac4f49d262e",
+        "ece57080fe3c9118962a016c"
+      ],
+      "removedReason": "Six newly evidenced 1994 Hsinchu candidate incumbent fields; all other 5468 complete records exact, zero additions or edits."
+    },
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "before": 101,
+      "after": 101,
+      "allExact": true
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "before": 26641,
+      "after": 26641,
+      "unchangedObjects": 26633,
+      "changedSameKey": 3,
+      "rekeys": 5,
+      "resolvedUnitGapFields": {
+        "reference_geometry_match": 42
+      },
+      "newUnitGapFields": 0,
+      "rekeyReason": "Namasia only: normalized township placeholder 64000000 becomes official 64000380; five ballot tasks preserve all remaining fields and source rows. No task deletion."
+    },
+    {
+      "path": "reports/village-by-election-queue.json",
+      "before": 175,
+      "after": 175,
+      "allExact": true
+    }
+  ],
+  "preservation": {
+    "priority21ActualKeys": 260,
+    "priority21AllExact": true,
+    "priorReceiptRealUniqueKeys": 703,
+    "priorReceiptRealKeysAllExact": true,
+    "all1991AssemblyTasks": 259,
+    "all1991AssemblyTasksExact": true,
+    "receiptPinChanges": [
+      {
+        "pr": 310,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 551,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 552,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 553,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 620,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 641,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 642,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 814,
+        "path": "reports/village-backfill-queue.json",
+        "from": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+        "to": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c"
+      },
+      {
+        "pr": 815,
+        "path": "reports/village-backfill-queue.json",
+        "from": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+        "to": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c"
+      },
+      {
+        "pr": 816,
+        "path": "reports/village-backfill-queue.json",
+        "from": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+        "to": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c"
+      },
+      {
+        "pr": 817,
+        "path": "reports/village-backfill-queue.json",
+        "from": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+        "to": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c"
+      },
+      {
+        "pr": 843,
+        "path": "reports/village-backfill-queue.json",
+        "from": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+        "to": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c"
+      },
+      {
+        "pr": 844,
+        "path": "reports/village-backfill-queue.json",
+        "from": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+        "to": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c"
+      },
+      {
+        "pr": 845,
+        "path": "reports/village-backfill-queue.json",
+        "from": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+        "to": "7e58c16c551ad23ddd63f83c1e47d41aa34f060c"
+      },
+      {
+        "pr": 303,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 306,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 346,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 350,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 352,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 168,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 518,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 522,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 530,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 568,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 73,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 74,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 75,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 77,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 79,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 81,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 82,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 181,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 285,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 287,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 288,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 290,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 106,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 185,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 279,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 217,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 218,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 219,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 220,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 222,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 223,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 224,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 226,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 227,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 228,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 229,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 230,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 233,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 234,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 235,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 51,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 53,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 54,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 84,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 104,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 107,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 110,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 148,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 203,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 274,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 275,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 277,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 278,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 280,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 281,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 282,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 283,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 284,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 291,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 292,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      },
+      {
+        "pr": 582,
+        "path": "reports/backfill-task-library.json",
+        "from": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+        "to": "289c40dc642dd7a44866b6fbccca2a0a946e6b50"
+      }
+    ]
+  },
+  "note": "Renew only exactly previous published queue pins where affected scope records, rules and remaining tasks are unchanged. Never change closure/freeze approval. The 15 normalized Namasia rows are not new original statistical units."
+}

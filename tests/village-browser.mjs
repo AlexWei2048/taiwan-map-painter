@@ -1267,10 +1267,17 @@ test('Village 2018 island mayor results show verified tables with only corrobora
  for(const [county,code,count,votes] of [['澎湖县','10016',96,672],['金门县','09020',37,222]]){
   if(county==='金门县')await p.selectOption('#historyCounty',county);
   await p.waitForFunction((code)=>HistoryVillages.getData()?.shards[0]?.countyCode===code,code);
-  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get(d.shards[0].countyCode).status]}),[count,votes,code==='09020'?37:84,'historical_reference']);
+  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get(d.shards[0].countyCode).status]}),[count,votes,code==='09020'?37:93,'historical_reference']);
   await p.click('#villageView-results');
   assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
-  assert.equal(await p.locator('#villageMap path[data-unit]').count(),code==='09020'?37:84);
+  assert.equal(await p.locator('#villageMap path[data-unit]').count(),code==='09020'?37:93);
+  if(code==='10016'){
+   const expected=['10016040001','10016040002','10016040005','10016040006','10016040007','10016040008','10016040009','10016040010','10016040011'];
+   const actual=await p.evaluate(()=>{const d=HistoryVillages.getData(),m=d.matches;return [...m].filter(([u,f])=>f.townId==='10016040').map(([u,f])=>[f.id,f.exactElectionDayBoundary]).sort((a,b)=>a[0].localeCompare(b[0]));});
+   assert.deepEqual(actual,expected.map(id=>[id,false]));
+   for(const id of expected){const source='2018-mayor:'+id.slice(0,8)+'0'+id.slice(-3);assert.equal(await p.locator('#villageMap path[data-unit="'+source+'"]').count(),1);}
+   for(const id of ['10016040003','10016040004','10016050009']){const source='2018-mayor:'+id.slice(0,8)+'0'+id.slice(-3);assert.equal(await p.locator('#villageMap path[data-unit="'+source+'"]').count(),0);}
+  }
  }
 });
 test('Village 2018 Lienchiang mayor shows one village and eight joint returns without splitting',{timeout:90000},async t=>{

@@ -1723,11 +1723,23 @@
    if(record.profiles?.length){
     const profileIntro=document.createElement('p');
     const countywide=record.summary_scope==='county';
-    const hasWinners=record.profiles.some(profile=>profile.winner_name);
-    const hasCandidateCounts=record.profiles.some(profile=>Number.isFinite(profile.candidate_count));
-    const hasCandidateNames=record.profiles.some(profile=>profile.candidate_names?.length);
-    const hasGenderCounts=record.profiles.some(p=>Number.isInteger(p.male_candidates)&&Number.isInteger(p.female_candidates));
-    const hasPreviousWinner=record.profiles.some(p=>p.previous_election_winner);
+    // Some official county totals store candidate counts separately from the
+    // four-stat profile. Join only the same explicit county-total row for
+    // display, without altering the archive or assigning county counts to towns.
+    const profiles=record.profiles.map(profile=>{
+     const summary=record.county_summary;
+     const keys=['candidate_count','male_candidates','female_candidates'];
+     if(!countywide||record.profiles.length!==1||norm(profile.town)!==norm('全縣合計')||
+        !summary||!keys.every(k=>Number.isSafeInteger(summary[k])&&summary[k]>=0)||
+        summary.candidate_count!==summary.male_candidates+summary.female_candidates||
+        keys.some(k=>profile[k]!=null&&profile[k]!==summary[k]))return profile;
+     return {...profile,...Object.fromEntries(keys.filter(k=>profile[k]==null).map(k=>[k,summary[k]]))};
+    });
+    const hasWinners=profiles.some(profile=>profile.winner_name);
+    const hasCandidateCounts=profiles.some(profile=>Number.isFinite(profile.candidate_count));
+    const hasCandidateNames=profiles.some(profile=>profile.candidate_names?.length);
+    const hasGenderCounts=profiles.some(p=>Number.isInteger(p.male_candidates)&&Number.isInteger(p.female_candidates));
+    const hasPreviousWinner=profiles.some(p=>p.previous_election_winner);
     profileIntro.textContent=norm(record.county)+' · '+record.election_date+' 投票 · '+(countywide?'全县投票统计。':'乡镇市投票统计。')+'部分候选人得票待核。';
     if(record.profile_candidate_total)profileIntro.append(' 全县 '+record.profile_candidate_total+' 人参选。');
     const wrap=document.createElement('div');wrap.className='history-table-wrap';
@@ -1743,7 +1755,7 @@
      const th=document.createElement('th');th.scope='col';th.textContent=label;head.append(th);
     }
     const body=table.createTBody();
-    for(const {town,registered_voters,ballots_cast,valid_votes,invalid_votes,candidate_count,winner_name,candidate_names,male_candidates,female_candidates,previous_election_winner} of record.profiles){
+    for(const {town,registered_voters,ballots_cast,valid_votes,invalid_votes,candidate_count,winner_name,candidate_names,male_candidates,female_candidates,previous_election_winner} of profiles){
      const row=body.insertRow();
      const values=[norm(town),registered_voters,ballots_cast,valid_votes,invalid_votes,Number.isSafeInteger(ballots_cast)&&Number.isSafeInteger(registered_voters)&&registered_voters>0?(100*ballots_cast/registered_voters).toFixed(2)+'%':'—'];
      if(hasCandidateCounts)values.push(candidate_count??'');

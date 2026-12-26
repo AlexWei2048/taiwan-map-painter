@@ -1,0 +1,699 @@
+{
+  "schemaVersion": 1,
+  "stage": "prospective-pre-generation final-map narrow compatibility; no publish",
+  "predecessorProof": "reports/research-handoffs/20261226-1394-historical-modern-receipt-scope-compatibility.json",
+  "predecessorProofBlob": "dd41df2f550f7041230ee707e84e231992558563",
+  "fromCommit": "ce5d6e267c5d79ef62f3b377fb65af3542302cc0",
+  "toCommit": "d0cc3e93059641e70024121f57576d7f7c5800f6",
+  "toTree": "e71370ffc999ecd45e7b91950223d0e7754081ff",
+  "newPins": [
+    {
+      "number": 814,
+      "changes": [
+        {
+          "path": "history-villages.js",
+          "old": "2f4b09885b08175cf9077214b503e432f30c3c0e",
+          "new": "2d0f95095d93a56bb91a1fb1533eac4ed7c31dda",
+          "intermediate": "fa76eddcd380a46337d8b33c21e6bc38a4cba8c6"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "debf07373ee24107ceb1f85d3b044568bce0dc3e",
+          "new": "8ab05939459297690d48a86cb4797f87692f66dd",
+          "intermediate": "deee5bc6245279dae6502055c6024b6d4e70aa62"
+        }
+      ]
+    },
+    {
+      "number": 815,
+      "changes": [
+        {
+          "path": "history-villages.js",
+          "old": "2f4b09885b08175cf9077214b503e432f30c3c0e",
+          "new": "2d0f95095d93a56bb91a1fb1533eac4ed7c31dda",
+          "intermediate": "fa76eddcd380a46337d8b33c21e6bc38a4cba8c6"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "debf07373ee24107ceb1f85d3b044568bce0dc3e",
+          "new": "8ab05939459297690d48a86cb4797f87692f66dd",
+          "intermediate": "deee5bc6245279dae6502055c6024b6d4e70aa62"
+        }
+      ]
+    },
+    {
+      "number": 816,
+      "changes": [
+        {
+          "path": "history-villages.js",
+          "old": "2f4b09885b08175cf9077214b503e432f30c3c0e",
+          "new": "2d0f95095d93a56bb91a1fb1533eac4ed7c31dda",
+          "intermediate": "fa76eddcd380a46337d8b33c21e6bc38a4cba8c6"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "debf07373ee24107ceb1f85d3b044568bce0dc3e",
+          "new": "8ab05939459297690d48a86cb4797f87692f66dd",
+          "intermediate": "deee5bc6245279dae6502055c6024b6d4e70aa62"
+        }
+      ]
+    },
+    {
+      "number": 817,
+      "changes": [
+        {
+          "path": "history-villages.js",
+          "old": "2f4b09885b08175cf9077214b503e432f30c3c0e",
+          "new": "2d0f95095d93a56bb91a1fb1533eac4ed7c31dda",
+          "intermediate": "fa76eddcd380a46337d8b33c21e6bc38a4cba8c6"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "debf07373ee24107ceb1f85d3b044568bce0dc3e",
+          "new": "8ab05939459297690d48a86cb4797f87692f66dd",
+          "intermediate": "deee5bc6245279dae6502055c6024b6d4e70aa62"
+        }
+      ]
+    },
+    {
+      "number": 843,
+      "changes": [
+        {
+          "path": "assets/village-geography.json",
+          "old": "ea4a4a3eb801352c7e70b8c5c15dbe4425406876",
+          "new": "369e701e46094f9ae85dc7d0dd6a9d505ad88543",
+          "intermediate": "4fa65f33b2d2622fe1857798b640965906750235"
+        }
+      ]
+    },
+    {
+      "number": 844,
+      "changes": [
+        {
+          "path": "assets/village-geography.json",
+          "old": "ea4a4a3eb801352c7e70b8c5c15dbe4425406876",
+          "new": "369e701e46094f9ae85dc7d0dd6a9d505ad88543",
+          "intermediate": "4fa65f33b2d2622fe1857798b640965906750235"
+        }
+      ]
+    },
+    {
+      "number": 845,
+      "changes": [
+        {
+          "path": "assets/village-geography.json",
+          "old": "ea4a4a3eb801352c7e70b8c5c15dbe4425406876",
+          "new": "369e701e46094f9ae85dc7d0dd6a9d505ad88543",
+          "intermediate": "4fa65f33b2d2622fe1857798b640965906750235"
+        }
+      ]
+    }
+  ],
+  "exactModernFiveCities": [
+    {
+      "code": "63000",
+      "count": 456,
+      "exact": true,
+      "errors": []
+    },
+    {
+      "code": "64000",
+      "count": 893,
+      "exact": true,
+      "errors": []
+    },
+    {
+      "code": "66000",
+      "count": 625,
+      "exact": true,
+      "errors": []
+    },
+    {
+      "code": "67000",
+      "count": 650,
+      "exact": true,
+      "errors": []
+    },
+    {
+      "code": "68000",
+      "count": 529,
+      "exact": true,
+      "errors": []
+    }
+  ],
+  "modernRegistryPriorAllKeysDeepEqual": true,
+  "addedRegistryKey": "namasia2012Reference",
+  "otherActualScopes": [
+    {
+      "path": "assets/village-elections/2012-president-regional/10003.json",
+      "oldSha": "07d1c4e152a8cb7f9b3a515a784b175afd1aa459",
+      "newSha": "07d1c4e152a8cb7f9b3a515a784b175afd1aa459",
+      "units": 483,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10003-2012-stable-roster-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-president-regional/10005.json",
+      "oldSha": "75faaf8b694273c41e04239aafa6c9d4fe29c47d",
+      "newSha": "75faaf8b694273c41e04239aafa6c9d4fe29c47d",
+      "units": 274,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10005-2012-stable-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-president-regional/10007.json",
+      "oldSha": "87ca8ccb1e4a903d9cddc14b73f3c57474d1aebb",
+      "newSha": "87ca8ccb1e4a903d9cddc14b73f3c57474d1aebb",
+      "units": 589,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10007-2012-stable-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-regional/10003.json",
+      "oldSha": "f1c32931be408f604a476c5f1051b3209e59ec34",
+      "newSha": "f1c32931be408f604a476c5f1051b3209e59ec34",
+      "units": 483,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10003-2012-stable-roster-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-regional/10005.json",
+      "oldSha": "1f768f246012f5cb208bc032b5c075d599c3bdba",
+      "newSha": "1f768f246012f5cb208bc032b5c075d599c3bdba",
+      "units": 274,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10005-2012-stable-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-regional/10007.json",
+      "oldSha": "5f32b32e9018f4c47372c119e1dabdfe40a224be",
+      "newSha": "5f32b32e9018f4c47372c119e1dabdfe40a224be",
+      "units": 589,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10007-2012-stable-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-party/10003.json",
+      "oldSha": "b329f867c67900698eacd8a7f5cb1e99c89be917",
+      "newSha": "b329f867c67900698eacd8a7f5cb1e99c89be917",
+      "units": 483,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10003-2012-stable-roster-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-party/10005.json",
+      "oldSha": "0c3547e99d1d89ca76a7d7d01ec3371ad38f28d6",
+      "newSha": "0c3547e99d1d89ca76a7d7d01ec3371ad38f28d6",
+      "units": 274,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10005-2012-stable-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-party/10007.json",
+      "oldSha": "b32a351eab5dd156c56fc2510afa61dc96d0b430",
+      "newSha": "b32a351eab5dd156c56fc2510afa61dc96d0b430",
+      "units": 589,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10007-2012-stable-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-plains/10003.json",
+      "oldSha": "c805e32b502885fe92399d7619afacf16ccec16c",
+      "newSha": "c805e32b502885fe92399d7619afacf16ccec16c",
+      "units": 483,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10003-2012-stable-roster-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-plains/10005.json",
+      "oldSha": "f4b2aaae97a016973d35861d3cf525e1fba2a050",
+      "newSha": "f4b2aaae97a016973d35861d3cf525e1fba2a050",
+      "units": 274,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10005-2012-stable-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-plains/10007.json",
+      "oldSha": "0e7cd10da3d855c83d5dec405c050a47362714a3",
+      "newSha": "0e7cd10da3d855c83d5dec405c050a47362714a3",
+      "units": 589,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10007-2012-stable-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-mountain/10003.json",
+      "oldSha": "8ab6832a133e841967851466056ba4efa0b6ffe5",
+      "newSha": "8ab6832a133e841967851466056ba4efa0b6ffe5",
+      "units": 483,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10003-2012-stable-roster-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-mountain/10005.json",
+      "oldSha": "ae7014bcf9301a7f90db67a5cabd30ec274c4889",
+      "newSha": "ae7014bcf9301a7f90db67a5cabd30ec274c4889",
+      "units": 274,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10005-2012-stable-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-mountain/10007.json",
+      "oldSha": "219e881fceceab723c56755d46cc5b92a3ba53b6",
+      "newSha": "219e881fceceab723c56755d46cc5b92a3ba53b6",
+      "units": 589,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2011-01-01/10007-2012-stable-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2018-mayor-regional/10016.json",
+      "oldSha": "ad69b9bbb8479911d2ff2daeb7b07b17c3466fcb",
+      "newSha": "ad69b9bbb8479911d2ff2daeb7b07b17c3466fcb",
+      "units": 96,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2018-11-30/10016.json",
+        "assets/village-history/2018-11-30/10016-xiyu-unlisted-scope-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2018-council-regional/10016.json",
+      "oldSha": "b1507126fb6e26b29fa6cd1d19de019b1bf57462",
+      "newSha": "b1507126fb6e26b29fa6cd1d19de019b1bf57462",
+      "units": 96,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2018-11-30/10016.json",
+        "assets/village-history/2018-11-30/10016-xiyu-unlisted-scope-reference.json"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2018-township-regional/10016.json",
+      "oldSha": "24d5816373751351fb3126285fb7290267340f25",
+      "newSha": "24d5816373751351fb3126285fb7290267340f25",
+      "units": 96,
+      "rawExact": true,
+      "planExact": true,
+      "resultExact": true,
+      "errors": [
+        [],
+        []
+      ],
+      "changedUnits": [],
+      "newPlan": [
+        "assets/village-history/2018-11-30/10016.json",
+        "assets/village-history/2018-11-30/10016-xiyu-unlisted-scope-reference.json"
+      ]
+    }
+  ],
+  "kaohsiung2012Narrow": [
+    {
+      "path": "assets/village-elections/2012-president-regional/64000.json",
+      "units": 893,
+      "oldExistingUnitFieldsExactExceptTownCode": true,
+      "rawVoteCells": 2679,
+      "rawStatistics": 3572,
+      "candidateExact": true,
+      "changedTopLevel": [
+        "units",
+        "namasia2012Reference"
+      ],
+      "townCodeDelta": [
+        [
+          "05:000:00:002:0009",
+          "達卡努瓦里",
+          "64000000",
+          "64000380"
+        ],
+        [
+          "05:000:00:002:0010",
+          "瑪雅里",
+          "64000000",
+          "64000380"
+        ],
+        [
+          "05:000:00:002:0011",
+          "南沙魯里",
+          "64000000",
+          "64000380"
+        ]
+      ],
+      "newScope": {
+        "proofFile": "reports/research-handoffs/20261226-2012-namasia-town-code-reference/proof.json",
+        "proofSHA256": "462d1c5e1619011d985e4d4e0e3391907a71894eb72ee9ece3b95012eee931aa",
+        "date": "2011-01-01",
+        "exactElectionDayBoundary": false,
+        "extraFile": "assets/village-history/2011-01-01/64000-2012-namasia-reference.json",
+        "extraSHA256": "3068f80e594559d707c36cf472612b02cdb2e8d3913f5651dbe36f5625619998",
+        "unitCodes": {
+          "05:000:00:002:0009": "64000380001",
+          "05:000:00:002:0010": "64000380002",
+          "05:000:00:002:0011": "64000380003"
+        }
+      }
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-regional/64000.json",
+      "units": 893,
+      "oldExistingUnitFieldsExactExceptTownCode": true,
+      "rawVoteCells": 3129,
+      "rawStatistics": 3572,
+      "candidateExact": true,
+      "changedTopLevel": [
+        "units",
+        "namasia2012Reference"
+      ],
+      "townCodeDelta": [
+        [
+          "05:000:01:002:0009",
+          "達卡努瓦里",
+          "64000000",
+          "64000380"
+        ],
+        [
+          "05:000:01:002:0010",
+          "瑪雅里",
+          "64000000",
+          "64000380"
+        ],
+        [
+          "05:000:01:002:0011",
+          "南沙魯里",
+          "64000000",
+          "64000380"
+        ]
+      ],
+      "newScope": {
+        "proofFile": "reports/research-handoffs/20261226-2012-namasia-town-code-reference/proof.json",
+        "proofSHA256": "462d1c5e1619011d985e4d4e0e3391907a71894eb72ee9ece3b95012eee931aa",
+        "date": "2011-01-01",
+        "exactElectionDayBoundary": false,
+        "extraFile": "assets/village-history/2011-01-01/64000-2012-namasia-reference.json",
+        "extraSHA256": "3068f80e594559d707c36cf472612b02cdb2e8d3913f5651dbe36f5625619998",
+        "unitCodes": {
+          "05:000:01:002:0009": "64000380001",
+          "05:000:01:002:0010": "64000380002",
+          "05:000:01:002:0011": "64000380003"
+        }
+      }
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-party/64000.json",
+      "units": 893,
+      "oldExistingUnitFieldsExactExceptTownCode": true,
+      "rawVoteCells": 9823,
+      "rawStatistics": 3572,
+      "candidateExact": true,
+      "changedTopLevel": [
+        "units",
+        "namasia2012Reference"
+      ],
+      "townCodeDelta": [
+        [
+          "05:000:00:002:0009",
+          "達卡努瓦里",
+          "64000000",
+          "64000380"
+        ],
+        [
+          "05:000:00:002:0010",
+          "瑪雅里",
+          "64000000",
+          "64000380"
+        ],
+        [
+          "05:000:00:002:0011",
+          "南沙魯里",
+          "64000000",
+          "64000380"
+        ]
+      ],
+      "newScope": {
+        "proofFile": "reports/research-handoffs/20261226-2012-namasia-town-code-reference/proof.json",
+        "proofSHA256": "462d1c5e1619011d985e4d4e0e3391907a71894eb72ee9ece3b95012eee931aa",
+        "date": "2011-01-01",
+        "exactElectionDayBoundary": false,
+        "extraFile": "assets/village-history/2011-01-01/64000-2012-namasia-reference.json",
+        "extraSHA256": "3068f80e594559d707c36cf472612b02cdb2e8d3913f5651dbe36f5625619998",
+        "unitCodes": {
+          "05:000:00:002:0009": "64000380001",
+          "05:000:00:002:0010": "64000380002",
+          "05:000:00:002:0011": "64000380003"
+        }
+      }
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-plains/64000.json",
+      "units": 893,
+      "oldExistingUnitFieldsExactExceptTownCode": true,
+      "rawVoteCells": 8930,
+      "rawStatistics": 3572,
+      "candidateExact": true,
+      "changedTopLevel": [
+        "units",
+        "namasia2012Reference"
+      ],
+      "townCodeDelta": [
+        [
+          "05:000:00:002:0009",
+          "達卡努瓦里",
+          "64000000",
+          "64000380"
+        ],
+        [
+          "05:000:00:002:0010",
+          "瑪雅里",
+          "64000000",
+          "64000380"
+        ],
+        [
+          "05:000:00:002:0011",
+          "南沙魯里",
+          "64000000",
+          "64000380"
+        ]
+      ],
+      "newScope": {
+        "proofFile": "reports/research-handoffs/20261226-2012-namasia-town-code-reference/proof.json",
+        "proofSHA256": "462d1c5e1619011d985e4d4e0e3391907a71894eb72ee9ece3b95012eee931aa",
+        "date": "2011-01-01",
+        "exactElectionDayBoundary": false,
+        "extraFile": "assets/village-history/2011-01-01/64000-2012-namasia-reference.json",
+        "extraSHA256": "3068f80e594559d707c36cf472612b02cdb2e8d3913f5651dbe36f5625619998",
+        "unitCodes": {
+          "05:000:00:002:0009": "64000380001",
+          "05:000:00:002:0010": "64000380002",
+          "05:000:00:002:0011": "64000380003"
+        }
+      }
+    },
+    {
+      "path": "assets/village-elections/2012-legislative-mountain/64000.json",
+      "units": 893,
+      "oldExistingUnitFieldsExactExceptTownCode": true,
+      "rawVoteCells": 5358,
+      "rawStatistics": 3572,
+      "candidateExact": true,
+      "changedTopLevel": [
+        "units",
+        "namasia2012Reference"
+      ],
+      "townCodeDelta": [
+        [
+          "05:000:00:002:0009",
+          "達卡努瓦里",
+          "64000000",
+          "64000380"
+        ],
+        [
+          "05:000:00:002:0010",
+          "瑪雅里",
+          "64000000",
+          "64000380"
+        ],
+        [
+          "05:000:00:002:0011",
+          "南沙魯里",
+          "64000000",
+          "64000380"
+        ]
+      ],
+      "newScope": {
+        "proofFile": "reports/research-handoffs/20261226-2012-namasia-town-code-reference/proof.json",
+        "proofSHA256": "462d1c5e1619011d985e4d4e0e3391907a71894eb72ee9ece3b95012eee931aa",
+        "date": "2011-01-01",
+        "exactElectionDayBoundary": false,
+        "extraFile": "assets/village-history/2011-01-01/64000-2012-namasia-reference.json",
+        "extraSHA256": "3068f80e594559d707c36cf472612b02cdb2e8d3913f5651dbe36f5625619998",
+        "unitCodes": {
+          "05:000:00:002:0009": "64000380001",
+          "05:000:00:002:0010": "64000380002",
+          "05:000:00:002:0011": "64000380003"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "otherWholeShards": 18,
+    "otherWholeUnits": 7018,
+    "kaohsiungBallots": 5,
+    "originalKaohsiungUnits": 4465,
+    "exactCandidateVoteCells": 29919,
+    "exactStatistics": 17860,
+    "townCodeCorrections": 15,
+    "addedReferenceMappings": 15,
+    "closureChanges": 0,
+    "scope": "No other existing unit fields or candidate array values change. No exact current legal or election-day boundary certification, no vote splitting."
+  },
+  "limitations": [
+    "Prior 54 existing and 18 new historical receipt compatibility carried forward since unchanged coverage and local hashes. Only 7 old receipts have final changed map pins; no new priority21 map pins. History-loader final change cache versions only and no old currently valid candidate receipt in selected54 has this dependency. No refresh of previously stale loader pins. Final generated queue objects still require independent comparison by root."
+  ]
+}
