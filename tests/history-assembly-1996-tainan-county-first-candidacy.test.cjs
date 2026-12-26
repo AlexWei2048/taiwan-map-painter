@@ -3,10 +3,10 @@ const test=require('node:test'),assert=require('node:assert/strict'),A=require('
 const read=p=>require('../'+p),load=async()=>{A.clearPending();return A.load(async p=>({ok:true,json:async()=>read(p)}));};
 const id='national-assembly:1996:regional:03|011|01:1';
 test('1996 Tainan County first candidacy changes exactly one unknown incumbent to false; old positive evidence retained',async()=>{
- const b=await load(),source=JSON.stringify(b.regional),base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,6)}),after=A.workspaceSnapshot(b);
+ const b=await load(),source=JSON.stringify(b.regional),base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,6)}),after=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,7)});
  assert.equal(A.incumbentAdjudications(b.regional,b.incumbentEvidence).size,42);
  assert.deepEqual(A.incumbentAdjudications(b.regional,b.incumbentEvidence),A.incumbentAdjudications(b.regional,b.incumbentEvidence.slice(0,6)));
- assert.equal(A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence).size,2);
+ assert.equal(A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence.slice(0,7)).size,2);
  const be=base.candidacies.find(x=>x.candidacy_id===id),ae=after.candidacies.find(x=>x.candidacy_id===id);
  assert.deepEqual([ae.candidate_name_official,ae.votes,ae.elected_official,ae.gender,ae.party_name_official],['翁章梁',27747,false,'男','民主進步黨']);
  assert.equal(be.incumbent_at_election,null);assert.equal(ae.incumbent_at_election,false);assert.equal(ae.incumbent_source_variant,false);

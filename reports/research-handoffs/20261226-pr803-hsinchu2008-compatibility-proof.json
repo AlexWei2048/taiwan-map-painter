@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "scope": "#803 compatibility replay against independently verified 2008 Hsinchu map candidate, no new votes or tasks claimed",
+  "reviewedMain": "05bab92050b2c0d7ca870110fe0d8e00de384dc1",
+  "originalReceiptCandidate": "df1b18c3bfbda8c7615133fe6f8812f598382945",
+  "mapCandidate": "44e3cccfdd3c991e00fd60347737a55b007c6216",
+  "mapWithIndependentFieldCache": "a8d0070a2666781b2d6528be0770bfa468bbeb84",
+  "fieldCandidate": "e587f5863ef7a8e4903fda6ebe609b181ac4100b",
+  "replayedPins": [
+    {
+      "path": "history-villages.js",
+      "old": "e00bfb0db2512e98036f4b52650c81c92981e2a3",
+      "new": "4aac19348362ca78b7099dc4bf5b27058e724edc"
+    },
+    {
+      "path": "history-village-core.js",
+      "old": "6ac30aa1e1dda32d6b833609328055aa8e6dba84",
+      "new": "89a1d44afe39ea0f659efd0b1cd28da9273d85c8"
+    },
+    {
+      "path": "assets/village-geography.json",
+      "old": "f9f86b7592cb8d48408172629042eb8251cce868",
+      "new": "f7b725e5bea6fd69433c22cb6c25522100df9d5c"
+    }
+  ],
+  "method": "Independent actual V8 using 893 identical Kaohsiung canonical features, old and new core/registry validation both [], complete geometrySelection deep equal and same 2026/11/26 reference not legal boundary; plains 781/747 single/34 combined and mountain 787/747/40, all map keys and entire geometry object entries deep equal. UI runtime five changed lines only 2008 Hsinchu specific cache/geometry and global cache; 2026 paths unchanged. All six production original files/map and queue/manifest unchanged at candidate. Verify final regenerated 76 task records/608 fields before closure.",
+  "scopeCounts": {
+    "stationRows": 4178,
+    "stationStatistics": 16712,
+    "originalUnits": 1628,
+    "originalVoteCells": 4276,
+    "originalStatsUnits": 1037,
+    "originalStatistics": 4148,
+    "legacyConflictsStations": 22,
+    "legacyConflictVotes": 45,
+    "subsequentlyIndependentlyMappedStations": 4,
+    "remainingHeldStations": 18,
+    "remainingHeldVotes": 44
+  },
+  "taskDelta": 0,
+  "netNew": 0
+}

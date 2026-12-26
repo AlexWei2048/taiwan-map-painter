@@ -13501,81 +13501,31 @@
     },
     {
       "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewedAtMain": "d4f93301740c4e6c19abcc1b146c086972b834ef",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "05bab92050b2c0d7ca870110fe0d8e00de384dc1",
       "scope": "data",
       "disposition": "verified",
-      "closureApproved": false,
-      "freezeApproved": false,
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1384,
+        "releaseHead": "d0c2e680f6a9a1718cce94e0c0bd43f7df3612f9",
+        "mergeSha": "05bab92050b2c0d7ca870110fe0d8e00de384dc1",
+        "pagesRun": 51906131681,
+        "verifyLiveRun": 51906132703,
+        "regressionRun": 51904265047,
+        "visualRun": 51904265029,
+        "status": "success"
+      },
       "number": 803,
       "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
-      "reviewId": "20261221-keelung-scope-equivalence-803",
+      "reviewId": "20261226-pr803-original-research-delivery-narrow",
       "taskKeys": [
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:內門區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:彌陀區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:旗山區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:梓官區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:永安區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:湖內區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:甲仙區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:茄萣區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:路竹區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:那瑪夏區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:六龜區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:前金區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:岡山區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:新興區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:桃源區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:橋頭區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:燕巢區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:美濃區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:阿蓮區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:鹽埕區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:仁武區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:前鎮區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:大寮區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:大樹區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:大社區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:小港區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:旗津區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:林園區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:苓雅區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:茂林區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:鳥松區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:仁武區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:前鎮區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:大寮區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:大樹區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:大社區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:小港區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:岡山區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:彌陀區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:旗山區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:旗津區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:杉林區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:林園區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:桃源區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:梓官區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:橋頭區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:永安區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:湖內區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:燕巢區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:甲仙區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:美濃區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:苓雅區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:茂林區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:路竹區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:那瑪夏區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:阿蓮區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:鳥松區",
-        "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區"
-      ],
-      "remaining": [
-        "旧原印档案590组仍按其原始口径保留，不能当作新正式单村；合报不拆。原研究中两来源相异22处的法律辖里范围、原单元参与跨年比较资格未全部独立核实。",
-        "未确认当届法律边界；本批只准备484个有依据的参考形状，相关地图状态需以本发布后线上验收为准。"
+        "village:2026:council:64000:12#original-research-delivery",
+        "village:2026:council:64000:13#original-research-delivery",
+        "village:2026:council:64000:14#original-research-delivery",
+        "village:2026:council:64000:15#original-research-delivery"
       ],
       "dependencies": [
         {
@@ -13606,7 +13556,7 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
         },
         {
           "kind": "rule",
@@ -13614,110 +13564,294 @@
           "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
         },
         {
-          "kind": "evidence",
-          "path": "sources/villages/kaohsiung-2026-indigenous-plains/zuoying0635-proof.json",
-          "blob": "746099316a8b37579efad3a143ee759d54b965ee"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/villages/kaohsiung-2026-indigenous-plains/witness.json",
-          "blob": "fa90b24715489fba704ed1b0e1559c45817f155e"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/villages/kaohsiung-2026-indigenous-mountain/witness.json",
-          "blob": "5c12dcb27a3ade2925f3a9ea205c5d22176c6aec"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2026-council-plains/64000.json",
-          "blob": "01faa28fe50939c8b0d722ba532dc656a78558c5"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-elections/2026-council-mountain/64000.json",
-          "blob": "7f9b5fdd26ad4e91ef3c1b4bc8d18dddf998095f"
-        },
-        {
-          "kind": "production",
           "path": "assets/village-precincts/2026-council-reporting-64000-plains.json",
-          "blob": "d673ad1adf1e4b4bee0117f29f5111bdb67922cd"
+          "blob": "d673ad1adf1e4b4bee0117f29f5111bdb67922cd",
+          "kind": "production"
         },
         {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
-          "blob": "e212191bde9480a9c5ea5ae95c37e21e98dedc76"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-village-core.js",
-          "blob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8"
-        },
-        {
-          "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "738067c093b3a61887d2982e7d39f92982737f3b"
+          "blob": "4aac19348362ca78b7099dc4bf5b27058e724edc",
+          "kind": "runtime"
         },
         {
-          "kind": "runtime",
-          "path": "scripts/council-reporting-kaohsiung-803-plains-audit.cjs",
-          "blob": "4fe870f12d1e4635b8a97e481dbc2e86123ee672"
+          "path": "assets/village-elections/manifest.json",
+          "blob": "5df8325a7496a3b60a4075caf00fea4bdb840dd9",
+          "kind": "production"
         },
         {
-          "kind": "runtime",
-          "path": "scripts/council-reporting-kaohsiung-803-mountain-audit.cjs",
-          "blob": "b96959b5ee579044672f24eb0837628ba35e6ab4"
+          "path": "assets/village-elections/2026-council-plains/64000.json",
+          "blob": "fb49d441d26ec9cb7437d331fade7cfbe911b9ef",
+          "kind": "production"
         },
         {
-          "kind": "audit",
+          "path": "history-village-core.js",
+          "blob": "89a1d44afe39ea0f659efd0b1cd28da9273d85c8",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "blob": "e212191bde9480a9c5ea5ae95c37e21e98dedc76",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-council-mountain/64000.json",
+          "blob": "b85f637b4ab968cf95425397c6e9f3b0e4721846",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-plains.json",
+          "blob": "f7af696e4f17acad8227fcef6578ca215ecb9f8f",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-mountain.json",
+          "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "c67ede42c6494d137c4278a8123479969478dadc",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-kaohsiung-829-direct/scope-03.json",
+          "blob": "72f83883ed8a791921e623ba6a7ff7013f8fe783",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-kaohsiung-829-direct/proof-plains.json",
+          "blob": "2aeaef1c236f8c5402e99a469b152e23319e5b9d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-kaohsiung-829-direct/proof-mountain.json",
+          "blob": "d8650b21390c75fd0d49e6ecec2a9bf77299a5dd",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-kaohsiung-829-direct/scope-02.json",
+          "blob": "67cc7011be4657cd019c91b14a70ac7f4a446eea",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/village-history/2026-11-26-council-canonical/64000.json",
+          "blob": "2a8357563340f9ff3efeb1b6b3881a250593116b",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "f7b725e5bea6fd69433c22cb6c25522100df9d5c",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-indigenous-council-village-returns.md",
+          "blob": "2eafa5a937cbc7fc119e17d93a948fe37e5f3d46",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/bulletin.py",
+          "blob": "d12d111515028b63ec25c896e4d1e9757c4a7d69",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/metrics.json",
+          "blob": "bd79987b5f8395d8d15a9c2c23924615a20b3b1f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/official-page-index.json.gz",
+          "blob": "889e8cc9bd12f1d90b1371345596fd855f357b61",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/original-village-units.json.gz",
+          "blob": "4502001444a3fa879f8334862c814daec682e922",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/original-votes-and-scopes.tar.gz",
+          "blob": "662619d7784c81fda1ac14ad6aeb870691ee7a83",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/reconciliation.json.gz",
+          "blob": "45e0f6035a369b234b0f1545e0205a3b13981c2e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/research-record.json",
+          "blob": "d7538f1f543d644321d8403658a7e445bca8d1ac",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/sources-special.json",
+          "blob": "c37acac29f2963efefca332e41173e7c614a8b33",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-00.tar.gz",
+          "blob": "cc6b6feb98cc7022534823ea68bfbadd70fd226b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-01.tar.gz",
+          "blob": "bfdf6e1621d7e1bcd3a71a65645307717911cee5",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-02.tar.gz",
+          "blob": "21a05a576ab80b18087ca222d2923d395fc9d1fd",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-03.tar.gz",
+          "blob": "ffa1c4ce1a70cd6d43eccab7d26e11fdae5ba207",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-04.tar.gz",
+          "blob": "5aa9e08c7abcc4dcc09df49893fac904ae59fea8",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-05.tar.gz",
+          "blob": "b75092429c975ef4da72af4cd1d52b0d22d428c5",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-areas.txt",
+          "blob": "31356d0a870bf4afe1f7f83cb4318e75e2bfdb29",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/station-ballot-statistics.json.gz",
+          "blob": "9f3bcc9302695edcc9252061f0898f91fc2dbc85",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/verify-special.py",
+          "blob": "8c4e65c6b79302e345d5212b9af2b252329ab3da",
+          "kind": "evidence"
+        },
+        {
           "path": "reports/pr-backlog/20261221-pr803-both-ballots-live-scope-0500.json",
-          "blob": "18e6831efdf7cc72730d79fbe493eb4b417b1e41"
+          "blob": "18e6831efdf7cc72730d79fbe493eb4b417b1e41",
+          "kind": "audit"
         },
         {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261221-pr803-kaohsiung-mountain-live-scope.json",
-          "blob": "802856deeb963e318546e923d44e17fe4ee777c3"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261221-798-tainan-live-and-shared-runtime-0530.json",
-          "blob": "ba613bec3e60c8c5df57445753453ec82b4e5582"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
-          "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
-        },
-        {
-          "kind": "audit",
           "path": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
-          "blob": "4387acbe92bb35dcc5a80336c5d0dffeb458c4e0"
+          "blob": "4387acbe92bb35dcc5a80336c5d0dffeb458c4e0",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-pr803-kaohsiung-full-original-delivery-narrow-proof.json",
+          "blob": "2ec954cb15c15d72a469a350c3e065fba725fb55",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-pr803-hsinchu2008-compatibility-proof.json",
+          "kind": "audit",
+          "blob": "8a1f5fea179d8ccd78a125ec6dbba6ba4ddaff8b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-pr803-generated-queue-retention-proof.json",
+          "blob": "19e25bafd7e4b2911696e99abe52391e7a8beb1e"
         }
       ],
-      "release": {
-        "releasePR": 1190,
-        "releaseHead": "47dc245f15cf4aef0c195382ce644ffde93584c7",
-        "mergeSha": "f2ef1e0a7b354851435c0f42526fb9a54f3ca7c6",
-        "regressionRun": 50679178171,
-        "visualRun": 50679178044,
-        "pagesRun": 50680236107,
-        "verifyLiveRun": 50680237781
-      },
+      "exclusions": [
+        "Original research expressly preserved 22 station×ballot scope discrepancies,45 valid votes; all original station evidence and raw no-unit mapping remain. Four now independently accepted by #829 direct proof (1295/0060 plains,0977/0260 mountain) for original whole single labels, 1 valid vote total. Remaining18/44 no member allocation, no claim both sources now agree; 0060 October variant retained.",
+        "All 99 original combined reporting groups stay whole, never split; 60 currently archive-only groups remain according to existing tests (33 plains,27 mountain). No formal row, map geometry or task changed by this receipt.",
+        "Legal election-day boundary, source independence, election-day roster, official codes, administration, station mapping and cross-year comparability remain pending; all76 current town×ballot tasks with608 fields preserved.",
+        "TaiwanVotes CSV not a third independent original; current direct request failed403, exact fixed tar re-read and original rows 4276/4276 match. No new original workbook acquisition claimed; formal worksheet references remain fixed."
+      ],
       "review": {
-        "scopeProof": "reports/pr-backlog/20261221-pr803-both-ballots-live-scope-0500.json",
-        "plainsCanonicalUnits": 518,
-        "mountainCanonicalUnits": 520,
-        "newTotalCanonicalUnits": 1038,
-        "plainsCandidateCells": 1554,
-        "mountainCandidateCells": 1182,
-        "totalCanonicalCandidateCells": 2736,
-        "plainsStatistics": 2072,
-        "mountainStatistics": 2080,
-        "totalCanonicalStatistics": 4152,
-        "plainsExistingPrintedOnly": 296,
-        "mountainExistingPrintedOnly": 294,
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
-        "netNew": 0
+        "proof": "reports/research-handoffs/20261226-pr803-kaohsiung-full-original-delivery-narrow-proof.json",
+        "priorReview": "20261221-keelung-scope-equivalence-803",
+        "originalArchive": 18,
+        "formalScope": "4,178 station×ballot rows/16,712 four statistics; 1,628 complete original member keys/4,276 candidate control cells, 1,037 groups/4,148 four stats; 99 combined original units. All exact current formal, no estimate or allocation.",
+        "actualPublic": "16/16 HTTP200 Git exact main 05bab920; actual V8 both canonical validate[], current_reference false legal boundary. Fresh five CEC source files exact; two archived CSV fixed exact and independently re-read.",
+        "retainedTaskKeys": [
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:內門區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:彌陀區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:旗山區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:梓官區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:永安區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:湖內區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:甲仙區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:茄萣區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:路竹區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:那瑪夏區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:六龜區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:前金區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:岡山區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:新興區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:桃源區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:橋頭區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:燕巢區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:美濃區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:阿蓮區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:鹽埕區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:仁武區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:前鎮區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:大寮區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:大樹區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:大社區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:小港區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:旗津區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:林園區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:苓雅區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:茂林區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:鳥松區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:左營區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:杉林區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:田寮區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:鼓山區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:仁武區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:前鎮區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:大寮區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:大樹區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:大社區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:小港區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:岡山區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:彌陀區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:旗山區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:旗津區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:杉林區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:林園區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:桃源區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:梓官區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:橋頭區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:永安區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:湖內區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:燕巢區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:甲仙區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:美濃區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:苓雅區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:茂林區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:路竹區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:那瑪夏區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:阿蓮區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:鳥松區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:三民區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:內門區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:六龜區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:前金區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:新興區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:田寮區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:茄萣區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:鹽埕區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:鼓山區"
+        ],
+        "remainingStationMappings": "18/44 raw original legal scope remains; four independently matched original whole single labels remain non-legal geometry/continuity; original22 retained",
+        "netNew": 0,
+        "taskDelta": 0
       }
     },
     {
