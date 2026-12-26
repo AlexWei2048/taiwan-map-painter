@@ -2861,7 +2861,45 @@ function finalMetro2014NameAliasMatch(s,features,b,base){
  for(const shape of g.shapes){const f=fresh.find(x=>x.id===shape.id);if(!f||Object.keys(shape).some(k=>JSON.stringify(f[k])!==JSON.stringify(shape[k])))return out;}
  for(const r of p.rows)out.set(r.unit.id,fresh.find(f=>f.id===r.geoId));return out;
 }
+const lanyu1994TownshipPin=Object.freeze({"version":"atlas-segis-201101-1994-lanyu-township-corroborated","date":"2011-01-01","file":"assets/village-history/2011-01-01/10014-1994-lanyu-township-reference.json","hash":"0d45a7f4ff56d7a939a9de7c22b21e6fe264cba24ea133aad76bd9f9cf5323b5","registryHash":"2b2315d24366460797567c1bc8a3aa663f737300b7113fdb7e0d635bb50e78fb","map":{"lanyu:1994:township:1":"10014160004","lanyu:1994:township:2":"10014160003","lanyu:1994:township:3":"10014160001","lanyu:1994:township:4":"10014160002"},"rows":[["lanyu:1994:township:1","10014160004","椰油村",1,[["1994-township:台东县:regional:兰屿乡:1",46],["1994-township:台东县:regional:兰屿乡:2",242]],{"registered_voters":387,"ballots_cast":297,"valid_votes":288,"invalid_votes":9}],["lanyu:1994:township:2","10014160003","紅頭村",2,[["1994-township:台东县:regional:兰屿乡:1",154],["1994-township:台东县:regional:兰屿乡:2",159]],{"registered_voters":531,"ballots_cast":339,"valid_votes":313,"invalid_votes":26}],["lanyu:1994:township:3","10014160001","東清村",3,[["1994-township:台东县:regional:兰屿乡:1",181],["1994-township:台东县:regional:兰屿乡:2",157]],{"registered_voters":557,"ballots_cast":357,"valid_votes":338,"invalid_votes":19}],["lanyu:1994:township:4","10014160002","朗島村",4,[["1994-township:台东县:regional:兰屿乡:1",126],["1994-township:台东县:regional:兰屿乡:2",118]],{"registered_voters":321,"ballots_cast":252,"valid_votes":244,"invalid_votes":8}]]});
+function lanyu1994TownshipTarget(s){return s?.coverageScope==='lanyu1994_contemporary_printed_village_returns'||s?.historicalReferenceScope?.version===lanyu1994TownshipPin.version;}
+function checkedLanyu1994Township(s){
+ const p=lanyu1994TownshipPin,a=s?.historicalReferenceScope,eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+ if(!s||s.year!==1994||s.electionDate!=='1994-01-29'||s.nature!=='regular'||s.office!=='township'||s.ballot!=='regional'||s.countyCode!=='10014'||s.county!=='台东县'||s.coverageScope!=='lanyu1994_contemporary_printed_village_returns'||s.mapRenderable!==false||s.boundaryVersion!==null||s.coverage?.status!=='partial'||s.coverage.remainingTowns?.length!==15||s.units?.length!==4||s.candidates?.length!==2||a?.version!==p.version||a.date!==p.date||!eq(a.unitCodes,p.map))return false;
+ return p.rows.every(([id,code,name,column,votes,stats])=>{const u=s.units.find(u=>u.id===id);return u&&u.countyCode==='10014'&&u.county===s.county&&u.townCode==='10014160'&&u.town==='兰屿乡'&&u.townOfficial==='蘭嶼鄉'&&u.nameOfficial===name&&u.originalReportingName===name&&eq(u.originalExplicitMemberNames,[name])&&u.unitType==='village'&&u.sourceCode===null&&u.historicalHouseholdVillageCode===code&&u.sourceId==='lanyu-biweekly-1994-01-30-p1'&&u.sourceColumn===column&&u.sourcePage===1&&eq(u.votes,votes)&&eq(u.statistics,stats);});
+}
+function lanyu1994TownshipPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]},p=lanyu1994TownshipPin;if(!checkedLanyu1994Township(s))return pending;
+ const v=registry.versions?.find(q=>q.version===p.version&&q.date===p.date&&q.available===true&&q.status==='historical_reference'&&q.exactElectionDayBoundary===false);
+ if(!v||v.sha256!==p.registryHash||v.countyFiles?.['10014']!==p.file||v.renderSHA256ByCounty?.['10014']!==p.hash||JSON.stringify(v.electionScope)!==JSON.stringify({'1994-01-29':{township:['regional']}}))return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[p.file],source:v.source,sha256:p.hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function lanyu1994TownshipMatches(s,features){
+ const out=new Map(),p=lanyu1994TownshipPin;if(!checkedLanyu1994Township(s)||features.length!==4)return out;
+ for(const [id,code,name] of p.rows){const f=features.filter(x=>x.id===code);if(f.length!==1||f[0].geoOriginalId!==code||f[0].townId!=='10014160'||f[0].county!==s.county||f[0].town!=='兰屿乡'||f[0].nameOfficial!==name||f[0].geoNameOfficial!==name||!f[0].d)return new Map();out.set(id,f[0]);}
+ return out;
+}
+const lanyu1994CouncilPin=Object.freeze({"version":"atlas-segis-201101-1994-lanyu-council-mountain-corroborated","date":"2011-01-01","file":"assets/village-history/2011-01-01/10014-1994-lanyu-township-reference.json","hash":"0d45a7f4ff56d7a939a9de7c22b21e6fe264cba24ea133aad76bd9f9cf5323b5","registryHash":"2b2315d24366460797567c1bc8a3aa663f737300b7113fdb7e0d635bb50e78fb","map":{"lanyu:1994:council-mountain:1":"10014160004","lanyu:1994:council-mountain:2":"10014160003","lanyu:1994:council-mountain:3":"10014160001","lanyu:1994:council-mountain:4":"10014160002"},"rows":[["lanyu:1994:council-mountain:1","10014160004","椰油村",1,[["1994-council-counties:台东县:mountain:第14选举区:1",146],["1994-council-counties:台东县:mountain:第14选举区:2",113]],{"registered_voters":333,"ballots_cast":268,"valid_votes":259,"invalid_votes":9}],["lanyu:1994:council-mountain:2","10014160003","紅頭村",2,[["1994-council-counties:台东县:mountain:第14选举区:1",98],["1994-council-counties:台东县:mountain:第14选举区:2",172]],{"registered_voters":465,"ballots_cast":290,"valid_votes":270,"invalid_votes":20}],["lanyu:1994:council-mountain:3","10014160001","東清村",3,[["1994-council-counties:台东县:mountain:第14选举区:1",187],["1994-council-counties:台东县:mountain:第14选举区:2",149]],{"registered_voters":546,"ballots_cast":355,"valid_votes":336,"invalid_votes":19}],["lanyu:1994:council-mountain:4","10014160002","朗島村",4,[["1994-council-counties:台东县:mountain:第14选举区:1",212],["1994-council-counties:台东县:mountain:第14选举区:2",26]],{"registered_voters":308,"ballots_cast":245,"valid_votes":238,"invalid_votes":7}]]});
+function lanyu1994CouncilTarget(s){return s?.coverageScope==='lanyu1994_council_d14_contemporary_partial_villages'||s?.historicalReferenceScope?.version===lanyu1994CouncilPin.version;}
+function checkedLanyu1994Council(s){
+ const p=lanyu1994CouncilPin,a=s?.historicalReferenceScope,eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+ if(!s||s.year!==1994||s.electionDate!=='1994-01-29'||s.nature!=='regular'||s.office!=='council'||s.ballot!=='mountain'||s.countyCode!=='10014'||s.county!=='台东县'||s.coverageScope!=='lanyu1994_council_d14_contemporary_partial_villages'||s.mapRenderable!==false||s.boundaryVersion!==null||s.coverage?.status!=='partial'||s.coverage.observedDistrict!==14||!eq(s.coverage.remainingTowns,['台东市','绿岛乡'])||!eq(s.coverage.remainingDistricts,[10,11,12,13])||!eq(s.coverage.remainingBallots,['regional','plains'])||s.units?.length!==4||s.candidates?.length!==2||a?.version!==p.version||a.date!==p.date||!eq(a.unitCodes,p.map))return false;
+ return p.rows.every(([id,code,name,column,votes,stats])=>{const u=s.units.find(u=>u.id===id);return u&&u.countyCode==='10014'&&u.county===s.county&&u.townCode==='10014160'&&u.town==='兰屿乡'&&u.townOfficial==='蘭嶼鄉'&&u.nameOfficial===name&&u.originalReportingName===name&&eq(u.originalExplicitMemberNames,[name])&&u.unitType==='village'&&u.districtCode==='14'&&u.contestId==='1994-council-counties:台东县:mountain:第14选举区'&&u.sourceCode===null&&u.historicalHouseholdVillageCode===code&&u.sourceId==='lanyu-biweekly-1994-01-30-p1'&&u.sourceColumn===column&&u.sourcePage===1&&eq(u.votes,votes)&&eq(u.statistics,stats);});
+}
+function lanyu1994CouncilPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]},p=lanyu1994CouncilPin;if(!checkedLanyu1994Council(s))return pending;
+ const v=registry.versions?.find(q=>q.version===p.version&&q.date===p.date&&q.available===true&&q.status==='historical_reference'&&q.exactElectionDayBoundary===false);
+ if(!v||v.sha256!==p.registryHash||v.countyFiles?.['10014']!==p.file||v.renderSHA256ByCounty?.['10014']!==p.hash||JSON.stringify(v.electionScope)!==JSON.stringify({'1994-01-29':{council:['mountain']}}))return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[p.file],source:v.source,sha256:p.hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function lanyu1994CouncilMatches(s,features){
+ const out=new Map(),p=lanyu1994CouncilPin;if(!checkedLanyu1994Council(s)||features.length!==4)return out;
+ for(const [id,code,name] of p.rows){const f=features.filter(x=>x.id===code);if(f.length!==1||f[0].geoOriginalId!==code||f[0].townId!=='10014160'||f[0].county!==s.county||f[0].town!=='兰屿乡'||f[0].nameOfficial!==name||f[0].geoNameOfficial!==name||!f[0].d)return new Map();out.set(id,f[0]);}
+ return out;
+}
 function shardGeometrySelection(registry,s){
+ if(lanyu1994TownshipTarget(s))return lanyu1994TownshipPlan(registry,s);
+ if(lanyu1994CouncilTarget(s))return lanyu1994CouncilPlan(registry,s);
  if(matsu1998CouncilTarget(s)||matsu1998TownshipTarget(s))return matsu1998CouncilPlan(registry,s);
  const plan=shardGeometrySelectionBeforeRounded2018Spur(registry,s),b=checkedRounded2018Spur(s);
  if(checkedHualien2008SharedRetrace(s))return hualien2008SharedRetracePlan(s,plan);
@@ -2913,6 +2951,7 @@ function shardGeometrySelectionBefore2018Spur(registry,s){
  return {...plan,files:[d.file],sha256:d.sha256,displayDate:plan.displayDate+'·六村整组并集',wholeGroupOnlyReference:true};
 }
 function shardCombinedReferences(s,features){
+ if(lanyu1994TownshipTarget(s)||lanyu1994CouncilTarget(s))return new Map();
  if(matsu1998CouncilTarget(s)||matsu1998TownshipTarget(s))return matsu1998CouncilMatches(s,features,true);
  if(s?.countyCode==='09007'&&Object.hasOwn(matsu2000And2005Pins,[s.year,s.office,s.ballot].join('-')))return matsu2000And2005Combined(s,features);
  if(s?.year===2016&&s.office==='legislative'&&Object.hasOwn(legislative2016ElectoralWholeCases,s.ballot+'-'+s.countyCode))return legislative2016ElectoralWholeMatches(s,features);
@@ -3429,6 +3468,8 @@ function kaohsiungPlains112Matches(s,features,base){
  return new Map([...old,...pending]);
 }
 function shardReferenceMatches(s,features){
+ if(lanyu1994TownshipTarget(s))return lanyu1994TownshipMatches(s,features);
+ if(lanyu1994CouncilTarget(s))return lanyu1994CouncilMatches(s,features);
  if(s?.plains112Reference&&s?.year===2026&&s?.countyCode==='64000'&&s?.ballot==='plains')return kaohsiungPlains112Matches(s,features,shardReferenceMatches);
  if(s?.mountain161Reference&&s?.year===2026&&s?.countyCode==='64000'&&s?.ballot==='mountain')return kaohsiungMountain161Matches(s,features,shardReferenceMatches);
  if(s?.mountain137Reference&&s?.year===2026&&s?.countyCode==='68000'&&s?.ballot==='mountain')return taoyuanMountain137Matches(s,features,shardReferenceMatches);

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "fixedParent": "d155ff8b2d78618a21d2b7f51673424a2233cd00",
+  "scope": {
+    "date": "1994-01-29",
+    "office": "township",
+    "ballot": "regional",
+    "county": "台东县",
+    "countyCode": "10014",
+    "town": "兰屿乡",
+    "townCode": "10014160"
+  },
+  "originalSource": {
+    "id": "lanyu-biweekly-1994-01-30-p1",
+    "title": "蘭嶼雙週刊",
+    "issue": 145,
+    "publicationDate": "1994-01-30",
+    "page": 1,
+    "url": "https://image.digitalarchives.tw/ImageCache/00/27/85/f5.jpg",
+    "sha256": "7a1e1640d43b4fec5584fff9ce304454152a4436a267bd798592631678e8ff30",
+    "catalogUrl": "https://catalog.digitalarchives.tw/item/00/26/11/27.html",
+    "access": "本轮网页工具实际复阅完整原扫，命令行直链HTTP403；指纹来自既有原档，未宣称本轮重新哈希。",
+    "locator": "右側上方鄉長各投票所統計表；四列明确村名，未印法定站号；不把内部列号用作官方站号。"
+  },
+  "officialStatistics": {
+    "source": "sources/history-expansion/research/1994-taitung-township-yearbook/evidence.json",
+    "pages": [
+      {
+        "path": "sources/history-expansion/research/1994-taitung-township-yearbook/118.pdf",
+        "sha256": "0bc52bcedf2c6ee714ea3b55e52a24ce56af14ec1f43c073cf58b50a0df52de9",
+        "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00239824&vol=84090000&cd=sd0999&page=00000118.pdf"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-taitung-township-yearbook/119.pdf",
+        "sha256": "ed0f1140ba99204e8cac75ef9c5b034f143dd6f154ee88c092f113e2a08765b2",
+        "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00239824&vol=84090000&cd=sd0999&page=00000119.pdf"
+      }
+    ],
+    "values": [
+      1796,
+      1245,
+      1183,
+      62
+    ]
+  },
+  "formalParent": {
+    "source": "sources/history-1994-township.json",
+    "asset": "assets/history-local-1994.json",
+    "contestId": "1994-township:台东县:regional:兰屿乡",
+    "profile": [
+      1796,
+      1245,
+      1183,
+      62
+    ],
+    "candidates": [
+      [
+        1,
+        "謝朱明",
+        null,
+        "男",
+        507,
+        false
+      ],
+      [
+        2,
+        "廖班佳",
+        null,
+        "男",
+        676,
+        true
+      ]
+    ],
+    "unchanged": true
+  },
+  "printedRows": [
+    [
+      "椰油村",
+      387,
+      297,
+      288,
+      9,
+      46,
+      242
+    ],
+    [
+      "紅頭村",
+      531,
+      339,
+      313,
+      26,
+      154,
+      159
+    ],
+    [
+      "東清村",
+      557,
+      357,
+      338,
+      19,
+      181,
+      157
+    ],
+    [
+      "朗島村",
+      321,
+      252,
+      244,
+      8,
+      126,
+      118
+    ]
+  ],
+  "remainingTowns": [
+    "台东市",
+    "成功镇",
+    "关山镇",
+    "卑南乡",
+    "鹿野乡",
+    "池上乡",
+    "东河乡",
+    "长滨乡",
+    "太麻里乡",
+    "大武乡",
+    "绿岛乡",
+    "海端乡",
+    "延平乡",
+    "金峰乡",
+    "达仁乡"
+  ],
+  "delta": {
+    "units": 4,
+    "voteCells": 8,
+    "statisticsCells": 16,
+    "mapLinks": 0
+  },
+  "limitations": "县域仅兰屿乡四原报村；其他15乡镇仍待核；历史地图、当届村码、独立村级官方原表未获，不声称当届法定边界或三源完整；不重复增加已正式父乡原票或既有研究档。县议员D14是不同票种，另案。"
+}

@@ -854,6 +854,14 @@ function reconcile(s){
   for(const t of new Set(s.units.map(u=>u.town))){const x=ds.townProfiles.find(z=>z.office==='mayor'&&z.county===s.county&&z.town===t),v=ds.rows.find(z=>z.type==='mayor'&&z.county===s.county&&z.town===t&&z.level==='town');const z=compare(s.units.filter(u=>u.town===t),ids,x,{'1':v?.votes});checks+=z.checks;if(z.issues.length)return {checks,issues:z.issues};}
   return {checks,issues:[]};
  }
+ if(s?.coverageScope==='lanyu1994_contemporary_printed_village_returns'){
+  try{return require('./lanyu-1994-township-village-audit.cjs').audit(k=>read(k,p=>JSON.parse(fs.readFileSync(p))),s);}
+  catch(e){return {checks:0,issues:[{scope:s.county,field:'lanyu1994_township_scope',state:'conflict',reason:e.message}]};}
+ }
+ if(s?.coverageScope==='lanyu1994_council_d14_contemporary_partial_villages'){
+  try{return require('./lanyu-1994-council-village-audit.cjs').audit(k=>read(k,p=>JSON.parse(fs.readFileSync(p))),s);}
+  catch(e){return {checks:0,issues:[{scope:s.county,field:'lanyu1994_council_d14_scope',state:'conflict',reason:e.message}]};}
+ }
  if(s?.coverageScope==='matsu1998_nccu_official_station_scope'){
   try{return require('./lienchiang-1998-township-audit.cjs').audit(k=>read(k,p=>JSON.parse(fs.readFileSync(p))),s,read('assets/history-local-1998.json',p=>JSON.parse(fs.readFileSync(p))));}
   catch(e){return {checks:0,issues:[{scope:s.county,field:'matsu1998_township_scope',state:'conflict',reason:e.message}]};}
