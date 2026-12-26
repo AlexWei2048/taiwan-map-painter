@@ -3,7 +3,7 @@
  const $=id=>document.getElementById(id);
  const el=(tag,text)=>{const node=document.createElement(tag);if(text!=null)node.textContent=text;return node};
  const repo='https://github.com/AlexWei2048/taiwan-map-painter/';
- const types={compared:'已核对部分或全部字段',linked:'线上引用',archive:'仅作资料',held:'采用待核'};
+ const types={compared:'原表有对照',linked:'线上引用',archive:'仅作资料',held:'采用待核'};
  const offices={township:'乡镇市区长',mayor:'县市长',council:'县市议员'};
  const link=(path,name)=>{const a=el('a',name);a.href=repo+path;a.target='_blank';a.rel='noopener noreferrer';return a};
  const fmt=n=>n.toLocaleString('zh-CN');
@@ -21,12 +21,12 @@
   };
  }
  try{
-  const res=await fetch('./assets/research-checks.json?v=2',{cache:'no-cache'});
+  const res=await fetch('./assets/research-checks.json?v=4',{cache:'no-cache'});
   if(!res.ok)throw Error('read');
   const {base,items,tables,batches}=await res.json();
   const entries=Object.entries(items),sets=Object.values(tables);
   if(!entries.length||!sets.length||!/^[a-f0-9]{40}$/.test(base))throw Error('schema');
-  const counts={得票:sets.reduce((s,v)=>s+v.votes.length,0),投票统计:sets.reduce((s,v)=>s+4*(v.stats?.length||0),0),性别:0,席次:0};
+  const counts={得票:sets.reduce((s,v)=>s+v.votes.length,0),投票统计:sets.reduce((s,v)=>s+4*(v.stats?.length||0),0),性别:0,席次:0,选举人数:0,对应关系:0,当选记录:0};
   for(const g of Object.values(batches).flat())for(const [,values,stats]of g.rows){
    counts[g.field]+=values.length;counts.投票统计+=stats.length;
   }
@@ -59,15 +59,16 @@
     if(s){
      for(const p of s.files)add(p,p.includes('reconciliation')?'代码对照表':'正式票表 '+p.match(/\d{4}/)?.[0]);
      if(s.statsFile!==s.source)add(s.statsFile,'统计原表');
-     const filtered=term?s.votes.filter(x=>fold(x.slice(0,-2).join(" ")).includes(term)):[];const ballots=filtered.length?filtered:s.votes;
+     const filtered=term&&term!==n?s.votes.filter(x=>fold(x.slice(0,-2).join(" ")).includes(term)):[];const ballots=filtered.length?filtered:s.votes;
      table(a,'逐笔得票',['选举','县市','选区或范围','乡镇市区','号次','正式姓名','原表','正式表'],ballots.map(r=>{
       const [year,office]=r[0].split('-');return [year+' '+offices[office],r[1],r[2],r.length===8?r[4]:'—',r[3],...r.slice(-3)]
      }));
      if(s.stats)table(a,'投票统计 · 两表一致',['范围','选举人数','投票人数','有效票','无效票'],s.stats);
     }
+    const used=new Set();
     for(const g of batches[n]||[]){
-     add(g.source,'研究原表 · '+g.title);
-     g.files.forEach((file,i)=>add(file,'核对依据 '+(i+1)+' · '+g.title));
+     if(!used.has(g.source)){used.add(g.source);add(g.source,'研究原表 · '+g.source.split('/').pop())}
+     g.files.forEach(file=>{if(!used.has(file)){used.add(file);add(file,'核对依据 · '+file.split('/').slice(-2).join('/'))}});
      const hits=term&&term!==n?g.rows.filter(r=>fold(r[0]).includes(term)):[];
      table(a,g.title+' · 相符字段',['地区或候选人',...g.labels,...(g.rows[0][2].length?['选举人数','投票人数','有效票','无效票']:[])],
       (hits.length?hits:g.rows).map(([k,values,stats])=>[k,...values,...stats]));
