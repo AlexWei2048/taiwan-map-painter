@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "493b9b61a6848eef0bfb92a11f7a918672cef1a6",
+  "date": "1989-12-02",
+  "office": "legislative",
+  "electorate": "regional",
+  "taichungCounty": {
+    "district": "臺灣省第六選舉區",
+    "taskIds": ["a20e84ab9143cae421124223", "35b9dc2eb5a099eebc39f09f", "922f961808c6777f3a752bac", "6c0530e85d9444ace0359c1d"],
+    "officialInstitutionRetrospective": {
+      "title": "立法院議政博物館 劉松藩傳記",
+      "url": "https://aam.ly.gov.tw/PWFILE.do/59273#page=34",
+      "sha256": "796975979f8b207cc4184f0fbb7e24cc2bad7fcff27fd764ae9d0952ce7881b3",
+      "pdfPages": [34, 177],
+      "printedPages": [25, 168],
+      "status": "official-institution-retrospective-not-original-election-announcement",
+      "electedNamesInSourceOrder": ["劉松藩", "李子駸", "吳耀寬", "田再庭"],
+      "incumbencyEvidence": {"name": "劉松藩", "status": "positive-corroboration", "basis": "传记明确记载前届连任及1989-05-12仍以增额民代身份提出法案，而非仅凭前届当选；继续寻找临近投票日院会原件，不自动写入正式现任。"}
+    },
+    "researchArticle": {
+      "title": "林繼文：地盤劃分與選舉競爭",
+      "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/1998%20%E6%9E%97%E7%B9%BC%E6%96%87%E3%80%88%E5%9C%B0%E7%9B%A4%E5%8A%83%E5%88%86%E8%88%87%E9%81%B8%E8%88%89%E7%AB%B6%E7%88%AD%EF%BC%9A%E5%B0%8D%E6%87%89%E5%88%86%E6%9E%90%E6%B3%95%E5%9C%A8%E5%A4%9A%E5%B8%AD%E6%AC%A1%E9%81%B8%E8%88%89%E7%A0%94%E7%A9%B6%E4%B8%8A%E4%B9%8B%E6%87%89%E7%94%A8%E3%80%89.pdf#page=11",
+      "sha256": "13d250bc98d24825b68a08d3d574ee61ccd56568d24a31f0b79b4a912f08e0e6",
+      "pdfPages": [10, 11],
+      "printedPages": [112, 113],
+      "registeredCandidateCountCorroborated": 12,
+      "seatCountCorroborated": 4,
+      "explicitNotElected": ["蘇瑞雲"],
+      "kmtNomineesCorroboratedNotOfficialRegistration": ["李子駸", "劉松藩", "吳耀寬"],
+      "townReportingUnitsResearchCount": 21,
+      "townVotesPresent": false
+    }
+  },
+  "lienchiangCounty": {
+    "district": "福建省選舉區",
+    "county": "連江縣",
+    "taskIds": ["631b5eab73bc14502c9a57f5", "f3dbda22e42e712b43a3cf48"],
+    "priorResearchPR": 294,
+    "source": {
+      "title": "馬祖日報 1989-11-10 第3版，增額立法委員選舉／本縣投開票所出爐",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1989_11.pdf#page=19",
+      "pdfPage": 19,
+      "sha256": "e896b979a42ffb60122fc439caa18cb6ca7f4b9d052db59bc06530fa542bd502",
+      "status": "contemporary-press-report-of-election-commission-approved-stations"
+    },
+    "stationColumns": ["number", "localityAsPrinted", "locationAsPrinted"],
+    "stations": [
+      [1, "介壽村", "馬祖高級中學"],
+      [2, "復興村", "復興村辦公處"],
+      [3, "經澤村", "商業會"],
+      [4, "清水村", "農會"],
+      [5, "仁愛村", "仁愛國小"],
+      [6, "津沙村", "津沙天后宮"],
+      [7, "馬祖、珠螺、四維", "馬祖村辦公處"],
+      [8, "塘岐村", "塘岐國小"],
+      [9, "后沃村", "楊公八使廟"],
+      [10, "橋仔村", "橋仔辦公室"],
+      [11, "芹壁村", "芹壁天后宮"],
+      [12, "坂里、白沙村", "坂里國小"],
+      [13, "西莒", "莒光鄉公所"],
+      [14, "東莒", "東莒國小"],
+      [15, "東引", "東引鄉公所"]
+    ],
+    "townStationCrosswalk": {"南竿鄉": [1, 2, 3, 4, 5, 6, 7], "北竿鄉": [8, 9, 10, 11, 12], "莒光鄉": [13, 14], "東引鄉": [15]},
+    "crosswalkCorroboration": "《連江縣志・政事志》第六節记南竿7、北竿5、东西莒各1、东引1；仅为当届报表层级辅助证据，不造投开票所得票或地理边界。"
+  }
+}
