@@ -5,7 +5,7 @@ function createAPI(root){
  const OFFICE='national-assembly',YEAR=1996,DATE='1996-03-23',fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),safe=x=>Number.isSafeInteger(x)&&x>=0,unique=a=>new Set(a).size===a.length,clone=x=>JSON.parse(JSON.stringify(x));
  const names=['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-election-evidence'];
  const incumbentConflictCounties=new Set(["臺北縣","宜蘭縣","桃園縣","新竹縣","苗栗縣","臺中縣","彰化縣","南投縣","雲林縣","嘉義縣","臺南縣","高雄縣","屏東縣","基隆市","新竹市","臺南市","高雄市"]); // C1996004 elected-profile reconciliation; preserve original flags in source.
- const incumbentEvidencePaths=['sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json','sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json','reports/research-handoffs/20261207-assembly96-incumbency-34.json','reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json','reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json'];
+ const incumbentEvidencePaths=['sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json','sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json','reports/research-handoffs/20261207-assembly96-incumbency-34.json','reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json','reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json','reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json'];
  const incumbentConflict=d=>d.electorate==='mountain'||(d.electorate==='regional'&&incumbentConflictCounties.has(d.county));
  const aliases={'03|021|02|005|0000':'西區','03|021|02|006|0000':'北區','03|010|01|011|0000':'阿里山鄉','03|013|01|010|0000':'三地門鄉','03|001|01|001|0000':'樹林鎮','03|001|03|007|0000':'蘆洲鄉','03|001|07|021|0000':'汐止鎮','03|006|04|020|0000':'太平鄉'},sourceAliases={'03|021|02|005|0000':'區西區','03|021|02|006|0000':'區北區','03|010|01|011|0000':'里山鄉','03|013|01|010|0000':'地門鄉','03|001|01|001|0000':'樹林市','03|001|03|007|0000':'蘆洲市','03|001|07|021|0000':'汐止市','03|006|04|020|0000':'太平市'},omitted=new Set(['03|013|01|011|0000:2','03|013|01|011|0000:3','03|013|02|031|0000:6']);
  const tainanSource='https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=7';
@@ -51,7 +51,7 @@ function createAPI(root){
  // historical term membership alone. Preserve all original mirror values.
  function incumbentAdjudications(regional,proofs){
   if(!proofs)return new Map();
-  if(!Array.isArray(proofs)||![2,3,4,5].includes(proofs.length))throw Error('1996现任证据范围错误');
+  if(!Array.isArray(proofs)||![2,3,4,5,6].includes(proofs.length))throw Error('1996现任证据范围错误');
   const expected=new Map([['03|007|01:2','吳綺美'],['03|007|03:5','陳麗伶'],['03|011|01:4','劉輝雄'],['03|011|01:7','翁興旺']]),out=new Map();
   for(const [i,p] of proofs.slice(0,2).entries()){
    if(p.year!==YEAR||p.polling_date!==DATE||p.candidates?.length!==[25,33][i])throw Error('1996现任证据名录范围错误');
@@ -85,17 +85,26 @@ function createAPI(root){
    }
   }
 
-  if(proofs.length===5){
+  if(proofs.length>=5){
    const p=proofs[4],key='03|007|01:7',d=regional.districts.find(d=>d.code==='03|007|01'),c=d?.candidates.find(c=>c.number===7),prior=proofs[0].candidates.find(x=>x.district_code==='03|007|01'&&x.number===7),src=proofs[0].sources.cec_1,nccu=proofs[0].sources.nccu_candidate,x=p?.records?.[0];
    if(p?.schemaVersion!==1||p.year!==YEAR||p.office!==OFFICE||p.electionDate!==DATE||p.electorate!=='regional'||p.historicalCounty!=='彰化縣'||p.records?.length!==1||p.priorEvidencePath!==incumbentEvidencePaths[0]||out.has(key)||d?.county!==p.historicalCounty||c?.name!=='邱志成'||c.gender!=='男'||c.party!=='中國國民黨'||c.votes!==20576||c.elected!==false||c.incumbent!==false||prior?.name!==c.name||prior.number!==7||prior.existing_incumbent!==false||prior.nccu_incumbent_raw!=='Y'||prior.proposed_incumbent!==null||p.document?.url!==src.url||p.document?.sha256!==src.sha256||p.document.sha256!=='c1bc44650016e3b90502ec66db8c495be8b73809fa1be4d31258b9d69694cfe0'||p.document.bytes!==8671396||p.document.page!==1||p.nccu?.url!==nccu.url||p.nccu?.sha256!==nccu.sha256||x?.districtCode!==d.code||x.number!==7||x.name!==c.name||x.gender!==c.gender||x.party!==c.party||x.votes!==c.votes||x.elected!==false||x.rawIncumbent!==false||x.priorEffectiveIncumbent!==null||x.nccuRaw!=='Y'||x.proposedIncumbent!==true||x.originalOccupation!=='國大代表'||x.locator!=='PDF p.1 上半版區域候選人 #7 職業欄')throw Error('1996彰化職業欄現任逐人裁定不符');
    out.set(key,{incumbent_source_variant:false,incumbent_verification:'original-bulletin-adjudicated',incumbent_source:src.url,incumbent_evidence:x.locator+'：'+x.originalOccupation,incumbent_evidence_path:incumbentEvidencePaths[4],incumbent_additional_source:nccu.url});
   }
   return out;
  }
+ // Separate narrowly pinned non-incumbent proof; positive adjudications remain unchanged.
+ function nonIncumbentAdjudications(regional,proofs){
+  const out=new Map();
+  if(!proofs||proofs.length<6)return out;
+  const p=proofs[5],priorProof=proofs[1],key='03|021|01:4',d=regional.districts.find(d=>d.code==='03|021|01'),c=d?.candidates.find(c=>c.number===4),prior=priorProof?.candidates?.find(x=>x.district_code===d?.code&&x.number===4),src=priorProof?.sources?.cec_city1,nccu=priorProof?.sources?.nccu_candidate,x=p?.records?.[0],b=p?.officialBiography,i=p?.participantInterview,j=p?.colleagueInterview;
+  if(p?.schemaVersion!==1||p.year!==YEAR||p.office!==OFFICE||p.electionDate!==DATE||p.electorate!=='regional'||p.historicalCounty!=='臺南市'||p.records?.length!==1||p.priorEvidencePath!==incumbentEvidencePaths[1]||d?.county!==p.historicalCounty||c?.name!=='賴清德'||c.gender!=='男'||c.party!=='民主進步黨'||c.votes!==41083||c.elected!==true||c.incumbent!==false||prior?.existing_name!==c.name||prior.bulletin_name_raw!==c.name||prior.nccu_name_raw!==c.name||prior.number!==4||prior.existing_incumbent!==false||prior.nccu_incumbent_raw!=='N'||prior.proposed_incumbent!==null||p.document?.url!==src?.url||p.document?.sha256!==src?.sha256||p.document.sha256!=='5e62b3a4f76b61c3b2333b394fe6be0f08d71a01168b067bad74b85e5d60cd3d'||p.document.bytes!==8275477||p.document.page!==1||p.nccu?.url!==nccu?.url||p.nccu?.sha256!==nccu?.sha256||p.nccu.sha256!=='58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1'||p.nccu.bytes!==224567||x?.districtCode!==d.code||x.number!==4||x.name!==c.name||x.gender!==c.gender||x.party!==c.party||x.votes!==c.votes||x.elected!==true||x.rawIncumbent!==false||x.priorEffectiveIncumbent!==null||x.nccuRaw!=='N'||x.proposedIncumbent!==false||x.originalOccupation!=='醫師'||x.locator!=='PDF p.1 臺南市第一選區候選人 #4 職業欄'||b?.url!=='https://www.president.gov.tw/Page/697'||b.sha256!=='97233069a469c181f9dc87a902b31e7c2665ef2252197241c7ca04bc30297393'||b.observed!=='1994年開始投入公共事務；1996年棄醫從政，臺南市以第一高票當選國大代表。'||i?.url!=='https://www.taisounds.com/news/content/71/92742'||i.observed!=='賴清德在37歲那一年第一次參選，就在台南市拿下了4萬1千多票，第一高票當選國大代表'||j?.url!=='https://newtalk.tw/news/view/2022-02-18/711793'||j.observed!=='賴首度踏入政壇、第一次選舉是以醫生身分選國大代表')throw Error('1996台南首次参选逐人裁定不符');
+  out.set(key,{incumbent_source_variant:false,incumbent_verification:'first-candidacy-crosschecked',incumbent_source:b.url,incumbent_evidence:'当届公报职业医师；总统府1996年弃医从政；本人及同届代表独立回述首次参选；政大N。',incumbent_evidence_path:incumbentEvidencePaths[5],incumbent_additional_source:i.url});
+  return out;
+ }
  // Preserve registration bulletin fields separately from the result party.
  function bulletinIdentityReview(regional,proofs){
   if(!proofs)return new Map();
-  if(![2,3,4,5].includes(proofs.length))throw Error('1996公报名录批次错误');
+  if(![2,3,4,5,6].includes(proofs.length))throw Error('1996公报名录批次错误');
   const result=new Map(),expected=['彰化縣','臺南市','臺南縣'];
   for(const [i,p] of proofs.slice(0,2).entries()){
    if(p.year!==YEAR||p.polling_date!==DATE||p.candidates?.length!==[25,33][i])throw Error('1996公报名录范围错误');
@@ -142,7 +151,7 @@ function createAPI(root){
   if(named!==16||seats!==83||c?.name!=='王智'||c.elected!==true||x.initial_elected!==true||x.final_amended_elected!==null)throw Error('1996名单初始当选回述不符');return {groups:p.groups.length,seats,named:named+1,path:listRetrospectivePath,proof:p};
  }
  function workspaceSnapshot(b,normalize=x=>x){
-  requireValid(b);const adjudications=incumbentAdjudications(b.regional,b.incumbentEvidence),taipei=taipeiIncumbencyReview(b.regional),retrospective=retrospectiveListReview(b.lists),bulletins=bulletinIdentityReview(b.regional,b.incumbentEvidence),n=x=>normalize(String(x??'')),party=x=>x==='無'?'无党籍':n(x),elections=[],contests=[],candidacies=[],rows=[],townProfiles=[];
+  requireValid(b);const adjudications=incumbentAdjudications(b.regional,b.incumbentEvidence),nonIncumbents=nonIncumbentAdjudications(b.regional,b.incumbentEvidence),taipei=taipeiIncumbencyReview(b.regional),retrospective=retrospectiveListReview(b.lists),bulletins=bulletinIdentityReview(b.regional,b.incumbentEvidence),n=x=>normalize(String(x??'')),party=x=>x==='無'?'无党籍':n(x),elections=[],contests=[],candidacies=[],rows=[],townProfiles=[];
   for(const electorate of ['regional','plains','mountain'])elections.push({election_id:id(electorate),office:OFFICE,year:YEAR,electorate,election_date:DATE,election_name:'“国大代表”选举',coverage:electorate==='regional'?'core':'partial',source_name:'中选会原始资料镜像；政大直接原表待核'});
   const direct=[...b.regional.districts.map(d=>({...d,electorate:'regional'})),...b.minority.ballots.map(x=>({...x.stats,code:x.ballot,county:'',district:x.ballot==='plains'?'平地少数民族':'山地少数民族',electorate:x.ballot,candidates:x.candidates,towns:[]}))];
   for(const d of direct){
@@ -150,7 +159,7 @@ function createAPI(root){
    contests.push({contest_id,election_id:id(d.electorate),county_id:county?'historical:1996:'+county:null,county_name:county,district_name:district,electorate:d.electorate,seats:d.seats,election_date:DATE,...stat(d),source_code:d.code,geography_status:d.electorate==='regional'?'historical-town-affiliation-approximate':'unverified'});
    const lookup=new Map();
    for(const c of d.candidates){
-    const candidacy_id=contest_id+':'+c.number,corrected=d.code==='03|002|01'&&c.number===1,mountainCorrected=d.electorate==='mountain'&&c.number===b.minority.genderAdjudication.number,gender=corrected?'男':mountainCorrected?b.minority.genderAdjudication.after:c.gender,conflict=incumbentConflict(d),proof=adjudications.get(d.code+':'+c.number),cityReview=taipei.get(d.code+':'+c.number),incumbent=cityReview?cityReview.value:proof?true:conflict?null:c.incumbent,incumbentMeta=cityReview?.meta||proof|| (conflict?{incumbent_source_variant:c.incumbent,incumbent_verification:'source-conflict'}:{}),bulletinMeta=bulletins.get(d.code+':'+c.number)||{};
+    const candidacy_id=contest_id+':'+c.number,corrected=d.code==='03|002|01'&&c.number===1,mountainCorrected=d.electorate==='mountain'&&c.number===b.minority.genderAdjudication.number,gender=corrected?'男':mountainCorrected?b.minority.genderAdjudication.after:c.gender,conflict=incumbentConflict(d),proof=adjudications.get(d.code+':'+c.number),cityReview=taipei.get(d.code+':'+c.number),negativeProof=nonIncumbents.get(d.code+':'+c.number),incumbent=cityReview?cityReview.value:negativeProof?false:proof?true:conflict?null:c.incumbent,incumbentMeta=cityReview?.meta||negativeProof||proof|| (conflict?{incumbent_source_variant:c.incumbent,incumbent_verification:'source-conflict'}:{}),bulletinMeta=bulletins.get(d.code+':'+c.number)||{};
     candidacies.push({candidacy_id,contest_id,candidate_name:c.name,candidate_name_official:c.name,party_name:party(c.party),party_name_official:c.party,ballot_number:String(c.number),votes:c.votes,vote_share:c.votes/d.valid_votes*100,elected_official:c.elected,official_marker:c.official_marker,gender,incumbent_at_election:incumbent,...incumbentMeta,...bulletinMeta,...(corrected?{gender_source_variant:c.gender,gender_source:b.yilan.audit1996.differences[0].appliedSource}:mountainCorrected?{gender_source_variant:c.gender,gender_source:b.minority.genderAdjudication.source,gender_verification:'original-bulletin-adjudicated'}:{})});
     const row={type:OFFICE,electorate:d.electorate,county,district,number:String(c.number),name:c.name,party:party(c.party),gender,incumbent,...incumbentMeta,...bulletinMeta,elected:c.elected,candidacy_id,contest_id,...(mountainCorrected?{gender_source_variant:c.gender,gender_source:b.minority.genderAdjudication.source}:{})};lookup.set(c.number,row);rows.push({...row,level:'district',town:'',votes:c.votes});
    }
@@ -184,7 +193,7 @@ function createAPI(root){
  }
  function townResult(s,county,town,normalize=x=>x){const p=s.townProfiles.find(p=>normalize(p.county)===normalize(county)&&normalize(p.town)===normalize(town));if(!p)return null;const c=s.contests.find(c=>c.contest_id===p.contest_id),rs=s.rows.filter(r=>r.contest_id===p.contest_id&&r.level==='town'&&r.town===p.town);if(!c||sum(rs,r=>r.votes)!==p.valid_votes)throw Error('1996乡镇票不完整');return {county:p.county,town:p.town,contestId:c.contest_id,statistics:stat(p),legalSeats:c.seats,localSeatAllocation:null,seatScope:'contest',candidates:rs.map(r=>({...r,share:p.valid_votes?r.votes/p.valid_votes*100:0})).sort((a,b)=>b.votes-a.votes||Number(a.number)-Number(b.number))};}
  let pending=null;
- async function load(fetcher=root.fetch){if(!pending)pending=Promise.all([...names.map(name=>'sources/history-expansion/'+name+'.json'),...incumbentEvidencePaths].map(async path=>{const r=await fetcher(path,{cache:'default'});if(!r.ok)throw Error('1996代表档案 HTTP '+r.status);return r.json();})).then(([regional,minority,lists,yilan,evidence,...incumbentEvidence])=>{const b={regional,minority,lists,yilan,evidence,incumbentEvidence};requireValid(b);incumbentAdjudications(regional,incumbentEvidence);bulletinIdentityReview(regional,incumbentEvidence);taipeiIncumbencyReview(regional);retrospectiveListReview(lists);return b;}).catch(e=>{pending=null;throw e;});return pending;}
+ async function load(fetcher=root.fetch){if(!pending)pending=Promise.all([...names.map(name=>'sources/history-expansion/'+name+'.json'),...incumbentEvidencePaths].map(async path=>{const r=await fetcher(path,{cache:'default'});if(!r.ok)throw Error('1996代表档案 HTTP '+r.status);return r.json();})).then(([regional,minority,lists,yilan,evidence,...incumbentEvidence])=>{const b={regional,minority,lists,yilan,evidence,incumbentEvidence};requireValid(b);incumbentAdjudications(regional,incumbentEvidence);nonIncumbentAdjudications(regional,incumbentEvidence);bulletinIdentityReview(regional,incumbentEvidence);taipeiIncumbencyReview(regional);retrospectiveListReview(lists);return b;}).catch(e=>{pending=null;throw e;});return pending;}
  function choices(s,county='',normalize=x=>x,scope='town'){
   const cs=s.contests.filter(c=>c.electorate==='regional'),counties=[...new Set(cs.map(c=>normalize(c.county_name)))];
   const areas=scope==='district'?cs.filter(c=>normalize(c.county_name)===county).map(c=>({value:c.contest_id,label:normalize(c.district_name)})):s.townProfiles.filter(p=>normalize(p.county)===county).map(p=>({value:normalize(p.town),label:normalize(p.town)}));
@@ -216,7 +225,7 @@ function createAPI(root){
   if(year!==YEAR||office!==OFFICE||ballot!=='regional'||county!=='连江县'||scope!=='county')return null;
   return {count:7,path:'assets/historical-election-returns/1996-lienchiang-national-assembly-regional.json',label:'下载连江县逐所原表数据（JSON）'};
  }
- return {OFFICE,YEAR,regionalPrecinctDownload,validate,incumbentAdjudications,taipeiIncumbencyReview,retrospectiveListReview,bulletinIdentityReview,incumbentEvidencePaths,workspaceSnapshot,geometry,townResult,choices,workspaceResult,exportSelection,load,clearPending:()=>{pending=null}};
+ return {OFFICE,YEAR,regionalPrecinctDownload,validate,incumbentAdjudications,nonIncumbentAdjudications,taipeiIncumbencyReview,retrospectiveListReview,bulletinIdentityReview,incumbentEvidencePaths,workspaceSnapshot,geometry,townResult,choices,workspaceResult,exportSelection,load,clearPending:()=>{pending=null}};
 }
  const api=createAPI(root);if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryAssembly1996=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

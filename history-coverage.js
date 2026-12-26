@@ -2345,6 +2345,7 @@ function assembly1996IncumbentEvidence(out,regional,proofs,norm=defaultNorm){
  for(const e of groups){const part=rows.filter(r=>e===out.all||r.county===e.county);
   addArchiveReview(e,[{group:'identity',label:'现任冲突逐人裁定',complete:part.length,total:part.length}],'本批逐人证据确认 '+part.length+' 名当届现任，原镜像否值留档。其他候选人仍按原冲突处理，不由汇总差额反推。',A.incumbentEvidencePaths,{title:'1996年现任身份逐人裁定',headers:['选区','号次','姓名','原值','裁定','证据'],rows:part.map(r=>[r.district,r.number,r.name,'否','是',norm(r.incumbent_evidence)]),links:[...new Map(part.flatMap(r=>[[r.incumbent_source,['当届公报',r.incumbent_source]],...(r.incumbent_additional_source?[[r.incumbent_additional_source,['任期交叉证据',r.incumbent_additional_source]]]:[])])).values()]});
  }
+ const neg=A.nonIncumbentAdjudications(regional,proofs);if(neg.size){const e=out.counties.find(v=>v.county===countyKey(norm('臺南市'),1996));if(!e||neg.size!==1)throw Error('1996台南非现任覆盖范围错误');const meta=neg.get('03|021|01:4');for(const target of [e,out.all])addArchiveReview(target,[{group:'identity',label:'首次参选逐人证据裁定',complete:1,total:1}],'当届公报、总统府履历及本人和同届国代首次参选回述确认赖清德非现任；原台南市其余现任冲突不受影响。',[A.incumbentEvidencePaths[5]],{title:'1996年原台南市非现任逐人裁定',headers:['选区','号次','姓名','原镜像','裁定','证据'],rows:[[norm('臺南市第一選區'),4,norm('賴清德'),'否','否',meta.incumbent_evidence]],links:[['总统府简介',meta.incumbent_source],['首次参选回述',meta.incumbent_additional_source]]});}
  const city=A.taipeiIncumbencyReview(regional);if(city.size){const e=out.counties.find(e=>e.county===countyKey(norm('臺北市'),1996)),count=[...city.values()].filter(x=>x.value===null).length;if(!e||count!==5)throw Error('台北市现任核验覆盖范围错误');e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';for(const target of [e,out.all]){addArchiveReview(target,[{group:'identity',label:'台北市现任身份差异逐人核验',complete:4,total:9}],'台北市两源当选现任汇总相同不代表逐人相符；三项原否裁定为是，庄胜荣原是裁定为否（公开任期履历与政大逐人项交叉核验），五项反向冲突仍待核，刘正文原是获得补证。不推定全县候选现任已核。',['sources/history-expansion/research/1996-assembly-taipei-city-incumbency/evidence.json','sources/history-expansion/research/1996-assembly-taipei-city-incumbency/followup-20261208.json']);}}
  return out;
 }
@@ -4482,12 +4483,12 @@ async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
    if(year===1989)appendInitial1989QuotaProvenance(result,await readPath(original1989QuotaPath),norm);
   }else if(office==='national-assembly'&&year===1996){
    const [r,m,l,p]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-1996-nccu-elected-profile-review'].map(archive));
-   const A=typeof module!=='undefined'&&module.exports?require('./history-assembly-1996.js'):root.HistoryAssembly1996,proofs=await Promise.all(A.incumbentEvidencePaths.map(readPath)),resolved=A.incumbentAdjudications(r,proofs),city=A.taipeiIncumbencyReview(r);
+   const A=typeof module!=='undefined'&&module.exports?require('./history-assembly-1996.js'):root.HistoryAssembly1996,proofs=await Promise.all(A.incumbentEvidencePaths.map(readPath)),resolved=A.incumbentAdjudications(r,proofs),nonIncumbents=A.nonIncumbentAdjudications(r,proofs),city=A.taipeiIncumbencyReview(r);
    for(const e of result.counties){
     const ds=r.districts.filter(d=>key(d.county)===e.county),cs=ds.flatMap(d=>d.candidates),conflict=p.counties.find(c=>key(c.county)===e.county)?.incumbentConflict;
     quota(e,ds,'regional');
     add(e,'gender','区域候选人性别（已存值）',cs.filter(c=>['男','女'].includes(c.gender)).length,cs.length);
-    const complete=ds.reduce((n,d)=>n+d.candidates.filter(c=>{const k=d.code+':'+c.number,v=city.get(k);return v?typeof v.value==='boolean':resolved.has(k)||(!conflict&&typeof c.incumbent==='boolean');}).length,0);
+    const complete=ds.reduce((n,d)=>n+d.candidates.filter(c=>{const k=d.code+':'+c.number,v=city.get(k);return v?typeof v.value==='boolean':resolved.has(k)||nonIncumbents.has(k)||(!conflict&&typeof c.incumbent==='boolean');}).length,0);
     // The historical mirror flag describes the original discrepancy, not its current adjudication state.
     // Reconcile only elected-member aggregates against individually accepted evidence; never infer
     // the remaining candidates' incumbency from a closed aggregate.

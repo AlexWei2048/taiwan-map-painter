@@ -3,7 +3,7 @@ const test=require('node:test'), assert=require('node:assert/strict'), A=require
 const read=p=>require('../'+p); const load=async()=>{A.clearPending();return A.load(async p=>({ok:true,json:async()=>read(p)}));};
 const id='national-assembly:1996:regional:03|007|01:7';
 test('1996 Changhua printed current occupation changes one incumbent field only',async()=>{
- const b=await load(), source=JSON.stringify(b.regional), base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,4)}), current=A.workspaceSnapshot(b);
+ const b=await load(), source=JSON.stringify(b.regional), base=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,4)}), current=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,5)});
  assert.equal(A.incumbentAdjudications(b.regional,b.incumbentEvidence).size,42);
  const before=base.candidacies.find(x=>x.candidacy_id===id), after=current.candidacies.find(x=>x.candidacy_id===id);
  assert.deepEqual([after.candidate_name_official,after.votes,after.elected_official,after.gender,after.party_name_official],['邱志成',20576,false,'男','中國國民黨']);
@@ -27,6 +27,6 @@ test('1996 Changhua public coverage counts newly confirmed individual',async()=>
 });
 
 test('1996 adapter is independently versioned in both entry pages and preloader',async()=>{
- const fs=require('node:fs'),loader=require('../history-loader.js'),entries=['index.html','map-v60.html'].map(p=>fs.readFileSync(p,'utf8').match(/history-loader[.]js[?]v=([^"']+)/)?.[1]);assert.equal(entries[0],entries[1]);assert.ok(entries[0].endsWith('-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1'));
- const actual=[],pre=[],doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{actual.push(n.src);n.onload()}}};loader.domScriptPreloader(doc)(['history-assembly-1996.js']);await loader.domScriptLoader(doc)('history-assembly-1996.js');assert.deepEqual(actual,['history-assembly-1996.js?v=20261225-assembly96-changhua-occupation-v1']);assert.deepEqual(pre,actual);
+ const fs=require('node:fs'),loader=require('../history-loader.js'),entries=['index.html','map-v60.html'].map(p=>fs.readFileSync(p,'utf8').match(/history-loader[.]js[?]v=([^"']+)/)?.[1]);assert.equal(entries[0],entries[1]);assert.ok(entries[0].endsWith('-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1'));
+ const actual=[],pre=[],doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{actual.push(n.src);n.onload()}}};loader.domScriptPreloader(doc)(['history-assembly-1996.js']);await loader.domScriptLoader(doc)('history-assembly-1996.js');assert.deepEqual(actual,['history-assembly-1996.js?v=20261225-assembly96-changhua-occupation-v1-assembly96-tainan-first-candidacy-v1']);assert.deepEqual(pre,actual);
 });

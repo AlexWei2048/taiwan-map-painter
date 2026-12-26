@@ -25816,6 +25816,170 @@
         "netNew": 0,
         "taskDelta": 0
       }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "31c5c9a2551cdbd0b3d03dc76839d258b7121276",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1377,
+        "releaseHead": "c18a83ac1d3fdb3f8360dcf22fd2714cc5f8fd73",
+        "mergeSha": "31c5c9a2551cdbd0b3d03dc76839d258b7121276",
+        "regressionRun": 51787722772,
+        "visualRun": 51787722702,
+        "pagesRun": 51789733379,
+        "verifyLiveRun": 51789735272,
+        "status": "success"
+      },
+      "number": 182,
+      "head": "70caf6c56b3bdcaa14686a00c4adc354830132b1",
+      "reviewId": "20261225-pr182-unique-1994-taoyuan-sec-data-narrow-crosscheck",
+      "taskKeys": [
+        "1989-legislative:桃園縣:regional#48-secondary-vote-research-overlap-with-pr298-no-double-count",
+        "1994-provincial-council:桃園縣:regional#84-existing-votes-and-168-printed-share-crosscheck-only"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "88b950ca6fdaa99033a582f6eed3468399484f1c"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "d68ec1340ed34b2f306a4a282fbb93975e10b562"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994.json",
+          "blob": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-provincial-council.js",
+          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+          "blob": "ed1a97655f69cc1827b890f63f10837a7cede509"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr298-live-thesis-research-scope-proof.json",
+          "blob": "147b4c920ca7a32c9923e5aa8b8b78dc57a5c243"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/taoyuan-1989-legislative-town-1994-crosscheck.md",
+          "blob": "f6a1c38606ef3a02fcf8456d3fa78b0f9259b2e6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/taoyuan-1989-legislative-town-1994-crosscheck/1989-town-source-cells.csv",
+          "blob": "721fc9db40bd0f143e17f31f26149608152b06c5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/taoyuan-1989-legislative-town-1994-crosscheck/1994-town-crosscheck.csv",
+          "blob": "61b8b841c3c8382670ded369a72e7b5ce864c2ba"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/taoyuan-1989-legislative-town-1994-crosscheck/extract.py",
+          "blob": "333f6ba36a23f650c885eda7e4ace59c3f2a58ad"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/taoyuan-1989-legislative-town-1994-crosscheck/verification.json",
+          "blob": "d88b15a0616e9e99f05cbb769359c29e36bd91b4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-pr182-taoyuan1994-and-1989-narrow-crosscheck-proof.json",
+          "blob": "e8e7b218640e328e955fad6e91df0edd323d43d2"
+        }
+      ],
+      "exclusions": [
+        "1989: source 48 votes already publicly preserved in research staging; no formal election-day original verification, no new vote or rate; seven remaining towns' votes/complete local stats and all original scope tasks retained. Original 96 proportions include invalid seven-person denominator (48/48 matches only excluding Huang); cannot derive missing votes or statistics.",
+        "1994: six towns 84 printed vote cells and twelve towns 168 printed shares; exact 0.2 vs computed0.22 for 郭義輝56/25908 retained. Fuxing omitted from paper not a zero/NA; no correction or new rates, seats, gender, nomination, incumbent or official stats.",
+        "Both years original election reports not obtained; no claim three independent sources, no source verification closure; 19 live actual tasks remain pending."
+      ],
+      "review": {
+        "proof": "reports/research-handoffs/20261225-pr182-taoyuan1994-and-1989-narrow-crosscheck-proof.json",
+        "originalArchive": 5,
+        "formalScope": "1989 research-only 48 and 1994 existing84 votes/168 denominator+share crosscheck, 1 printed conflict retained, actual same-source 4 pages exact",
+        "actualPublic": "6/6 HTTP200 exact latest main31c5c9 after second attempt; both actual V8 paths complete",
+        "retainedTaskKeys": [
+          "2ba2433b10b5a8c52482705b",
+          "df2d003be06bc4fa1ad0ede6",
+          "17d4ab40f7a7b4e62a36c0f8",
+          "27e3d41c9d6216520300b004",
+          "3e4ee2919c8a64f8c1aed8b0",
+          "521f829f104ad898dfbfb384",
+          "7ef747676d4654b918945a62",
+          "8808bbf57496dff1d6b615b6",
+          "897cc9026d28d31fd8229f74",
+          "909bedc158ad8709b6e9f479",
+          "a1765291bb638ff1d185f9f9",
+          "aa4e8e7e55e2c6018b0c71ad",
+          "365d1c11eae60aa35fe8f04f",
+          "45e168020a562ae1b940335f",
+          "54aa6f2e86bd7090cef935d0",
+          "81469cf0db691030a6955ba7",
+          "c802d37332bb222bdac26542",
+          "dcad672a1ef8d09d9ac6b35e",
+          "ee9f08df36bba376e520813e"
+        ],
+        "netNew": 0,
+        "taskDelta": 0,
+        "candidateDependencyRevalidation": "Exact two hunks only 1996 national assembly incumbent; 1989 and 1994 paths untouched; revalidate current candidate and public release before closure."
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"
