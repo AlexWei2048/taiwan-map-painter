@@ -124,3 +124,10 @@ test('1991 initial winner overlay is limited to 172 evidence-matched records and
  await assert.rejects(A.load1991(async p=>({ok:true,json:async()=>p==="sources/history-expansion/research/1991-assembly-original-elected-south-east/runtime-adoption-review.json"?dup:read(p)})),/东南首次当选补件键错误/);
  console.log('Exact runtime delta: 172 elected fields (171 true, 1 false), 293 other records unchanged plus 3 Lienchiang exact results; raw SHA-256 verified; 50 southeast records exact');
 });
+
+test('1989 PR291 education ballot 5 shows the already-staged incumbent only',()=>{
+ const raw=require('../sources/history-expansion/legislative-1989-secondary-staging.json'),proof=require('../reports/research-handoffs/20261226-pr291-chen-incumbent-runtime-proof.json'),prior=require('../reports/research-handoffs/20261207-legislative1989-registration-291-292.json'),meta=require('../assets/legislative-1989-bulletin-metadata-176.json');
+ const before=A.annotateLegislative1989Bulletins(A.stagedRecords(raw,'legislative',1989),meta,raw),after=A.annotateLegislative1989PR291Incumbent(before,proof,raw,prior);
+ const idx=before.findIndex(r=>r.district==='教育團體'&&r.number===5);assert(idx>=0);assert.equal(before[idx].incumbent,null);assert.equal(after[idx].elected,null);assert.deepEqual(after[idx],{...before[idx],incumbent:true,incumbentSource:proof.registration.source,sourceStatus:before[idx].sourceStatus+'；当届公报职业栏明载立法委员，同年院会质询记录佐证'});assert.deepEqual(after.filter((x,i)=>i!==idx),before.filter((x,i)=>i!==idx));
+ const bad=structuredClone(prior);bad.evidence.find(e=>e.pr===291).roster.find(r=>r.district==='教育團體'&&r.ballot==='5').printed_public_office='教師';assert.throws(()=>A.annotateLegislative1989PR291Incumbent(before,proof,raw,bad),/教育团体现任证据不符/);
+});

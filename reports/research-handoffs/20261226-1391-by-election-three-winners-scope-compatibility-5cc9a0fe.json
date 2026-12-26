@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "scope": "Exact old/new candidate compatibility for narrow by-election scopes, not release or closure.",
+  "base": "79f8d08abf1c2a863828c19fc3392ec00b23992d",
+  "head": "5cc9a0feceb125f5508405edb281ccb1462c4aa8",
+  "changedFiles": [
+    "assets/history-by-elections.json",
+    "history-by-election-core.js",
+    "history-by-election-ui.js",
+    "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json",
+    "scripts/verify-lugu-1992-original-member.py",
+    "tests/history-taitung-lugu-retrospective-winners.test.cjs"
+  ],
+  "runtimePins": [
+    {
+      "path": "assets/history-by-elections.json",
+      "old": "5cefc561424a3bd531925b3090bd701d7446ee80",
+      "new": "ac3d83886d485ff814ada3d9cd12d60a753f3846"
+    },
+    {
+      "path": "history-by-election-core.js",
+      "old": "8709eb379001c144d5fc9341167847d69f1c2ec7",
+      "new": "c2f5b22f11601dc23b7d69c8ebc41797e4725e9b"
+    },
+    {
+      "path": "history-by-election-ui.js",
+      "old": "87294972b7582c748eae11c547f16ad0db77f4e2",
+      "new": "c09835fb880a1132024d17b075d0c5652c930083"
+    }
+  ],
+  "actualV8": {
+    "validateErrors": [
+      0,
+      0
+    ],
+    "contests": [
+      173,
+      173
+    ],
+    "onlyChangedContests": [
+      "by:council:1999-06-26:台东县:2",
+      "by:council:1995-09-23:台东县:13",
+      "by:township:1992-10-03:南投县:鹿谷鄉"
+    ],
+    "knownPartialWinners": [
+      59,
+      62
+    ],
+    "taskArraysDeepEqual": true,
+    "taskCount": 108,
+    "unchanged170ContestObjects": 170,
+    "completeTicketRowsAndMapStatus": [
+      {
+        "id": "by:council:1999-06-26:台东县:2",
+        "old": null,
+        "new": null,
+        "map": "missing",
+        "officialWinnerLink": null
+      },
+      {
+        "id": "by:council:1995-09-23:台东县:13",
+        "old": null,
+        "new": null,
+        "map": "missing",
+        "officialWinnerLink": null
+      },
+      {
+        "id": "by:township:1992-10-03:南投县:鹿谷鄉",
+        "old": null,
+        "new": null,
+        "map": "missing",
+        "officialWinnerLink": null
+      }
+    ],
+    "negativeCases": [
+      {
+        "id": "by:council:1999-06-26:台东县:2",
+        "rejected": true,
+        "errors": [
+          "by:council:1999-06-26:台东县:2: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:council:1999-06-26:台东县:2: 部分候选人字段或官方来源无效"
+        ]
+      },
+      {
+        "id": "by:council:1999-06-26:台东县:2",
+        "rejected": true,
+        "errors": [
+          "by:council:1999-06-26:台东县:2: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:council:1999-06-26:台东县:2: 部分候选人字段或官方来源无效"
+        ]
+      },
+      {
+        "id": "by:council:1999-06-26:台东县:2",
+        "rejected": true,
+        "errors": [
+          "by:council:1999-06-26:台东县:2: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:council:1999-06-26:台东县:2: 部分候选人字段或官方来源无效"
+        ]
+      },
+      {
+        "id": "by:council:1999-06-26:台东县:2",
+        "rejected": true,
+        "errors": [
+          "by:council:1999-06-26:台东县:2: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:council:1999-06-26:台东县:2: 部分候选人字段或官方来源无效"
+        ]
+      },
+      {
+        "id": "by:council:1999-06-26:台东县:2",
+        "rejected": true,
+        "errors": [
+          "by:council:1999-06-26:台东县:2: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:council:1999-06-26:台东县:2: 部分候选人字段或官方来源无效",
+          "by:council:1999-06-26:台东县:2: 部分候选人字段或官方来源无效"
+        ]
+      },
+      {
+        "id": "by:council:1995-09-23:台东县:13",
+        "rejected": true,
+        "errors": [
+          "by:council:1995-09-23:台东县:13: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:council:1995-09-23:台东县:13: 部分候选人字段或官方来源无效"
+        ]
+      },
+      {
+        "id": "by:council:1995-09-23:台东县:13",
+        "rejected": true,
+        "errors": [
+          "by:council:1995-09-23:台东县:13: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:council:1995-09-23:台东县:13: 部分候选人字段或官方来源无效"
+        ]
+      },
+      {
+        "id": "by:council:1995-09-23:台东县:13",
+        "rejected": true,
+        "errors": [
+          "by:council:1995-09-23:台东县:13: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:council:1995-09-23:台东县:13: 部分候选人字段或官方来源无效"
+        ]
+      },
+      {
+        "id": "by:council:1995-09-23:台东县:13",
+        "rejected": true,
+        "errors": [
+          "by:council:1995-09-23:台东县:13: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:council:1995-09-23:台东县:13: 部分候选人字段或官方来源无效"
+        ]
+      },
+      {
+        "id": "by:council:1995-09-23:台东县:13",
+        "rejected": true,
+        "errors": [
+          "by:council:1995-09-23:台东县:13: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:council:1995-09-23:台东县:13: 部分候选人字段或官方来源无效",
+          "by:council:1995-09-23:台东县:13: 部分候选人字段或官方来源无效"
+        ]
+      },
+      {
+        "id": "by:township:1992-10-03:南投县:鹿谷鄉",
+        "rejected": true,
+        "errors": [
+          "by:township:1992-10-03:南投县:鹿谷鄉: 缺少官方来源",
+          "by:township:1992-10-03:南投县:鹿谷鄉: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:township:1992-10-03:南投县:鹿谷鄉: 仅目录场次统计证据无法对账"
+        ]
+      },
+      {
+        "id": "by:township:1992-10-03:南投县:鹿谷鄉",
+        "rejected": true,
+        "errors": [
+          "by:township:1992-10-03:南投县:鹿谷鄉: 缺少官方来源",
+          "by:township:1992-10-03:南投县:鹿谷鄉: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:township:1992-10-03:南投县:鹿谷鄉: 仅目录场次统计证据无法对账"
+        ]
+      },
+      {
+        "id": "by:township:1992-10-03:南投县:鹿谷鄉",
+        "rejected": true,
+        "errors": [
+          "by:township:1992-10-03:南投县:鹿谷鄉: 县志或统计年鉴补选当选人原件复验无法对账"
+        ]
+      },
+      {
+        "id": "by:township:1992-10-03:南投县:鹿谷鄉",
+        "rejected": true,
+        "errors": [
+          "by:township:1992-10-03:南投县:鹿谷鄉: 缺少官方来源",
+          "by:township:1992-10-03:南投县:鹿谷鄉: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:township:1992-10-03:南投县:鹿谷鄉: 仅目录场次统计证据无法对账"
+        ]
+      },
+      {
+        "id": "by:township:1992-10-03:南投县:鹿谷鄉",
+        "rejected": true,
+        "errors": [
+          "by:township:1992-10-03:南投县:鹿谷鄉: 缺少官方来源",
+          "by:township:1992-10-03:南投县:鹿谷鄉: 县志或统计年鉴补选当选人原件复验无法对账",
+          "by:township:1992-10-03:南投县:鹿谷鄉: 仅目录场次统计证据无法对账"
+        ]
+      }
+    ]
+  },
+  "changedCountActual": {
+    "newWinners": 3,
+    "newVotes": 0,
+    "newStats": 0,
+    "newMapLinks": 0
+  },
+  "lugu": {
+    "oldNewFourStatistics": [
+      15181,
+      9709,
+      9582,
+      127
+    ],
+    "gender": "男 unchanged",
+    "newWinner": true,
+    "knownOtherCandidates": 0,
+    "expectedCandidateRoster": 4,
+    "formalWinnerNoticeLocated": false,
+    "latestSourceProof": {
+      "path": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json",
+      "blob": "fa3dd1d646a38a908748a2197ad5a2a349a5138c",
+      "archiveSHA256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+      "memberSHA256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb"
+    }
+  },
+  "narrowScopeCompatibility": {
+    "pr323": {
+      "scopeIds": [
+        "by:legislative:2009-03-14:苗栗县:1",
+        "by:legislative:2009-03-28:台北市:6",
+        "by:legislative:2011-03-05:高雄市:4",
+        "by:legislative:2011-03-05:台南市:4"
+      ],
+      "unchangedFormalVillageAsset": {
+        "path": "assets/historical-by-election-returns/2009-03-28-taipei-d6-village-results.json",
+        "blob": "d76430125a4ebb40937b30ec6fbe634f32d80732"
+      },
+      "actualVillageUnits": 53,
+      "votes": 371,
+      "statistics": 212,
+      "originalRowReferences": 163,
+      "parentSum": [
+        241498,
+        94483,
+        94186,
+        297
+      ],
+      "noMapRenderClaim": true,
+      "retainedSevenGenderTurnoutEvidenceAndDeltas": "Prior archive paths unchanged; 7 gender rows archive-only, +3 issued not cast/+1 unresolved preserved."
+    },
+    "pr624": {
+      "scopeId": "by:council:2004-07-17:高雄市:5",
+      "candidateRows": 18,
+      "suName": "蘇峯照",
+      "unknownOtherFieldsPreserved": true
+    },
+    "scopeActual": [
+      {
+        "id": "by:legislative:2009-03-14:苗栗县:1",
+        "manifestDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "coverageDeepEqual": true
+      },
+      {
+        "id": "by:legislative:2009-03-28:台北市:6",
+        "manifestDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "coverageDeepEqual": true
+      },
+      {
+        "id": "by:legislative:2011-03-05:高雄市:4",
+        "manifestDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "coverageDeepEqual": true
+      },
+      {
+        "id": "by:legislative:2011-03-05:台南市:4",
+        "manifestDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "coverageDeepEqual": true
+      },
+      {
+        "id": "by:council:2004-07-17:高雄市:5",
+        "manifestDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "coverageDeepEqual": true
+      }
+    ],
+    "uiScope": [
+      {
+        "n": "335",
+        "id": "by:legislative:2023-01-08:台北市:3",
+        "exists": true,
+        "objectDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "allNewUIConditionsAbsent": true
+      },
+      {
+        "n": "335",
+        "id": "by:legislative:2011-03-05:高雄市:4",
+        "exists": true,
+        "objectDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "allNewUIConditionsAbsent": true
+      },
+      {
+        "n": "338",
+        "id": "by:legislative:2006-03-11:嘉义市:all",
+        "exists": true,
+        "objectDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "allNewUIConditionsAbsent": true
+      },
+      {
+        "n": "338",
+        "id": "by:township:2006-11-04:花莲县:壽豐鄉",
+        "exists": true,
+        "objectDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "allNewUIConditionsAbsent": true
+      },
+      {
+        "n": "365",
+        "id": "by:council:2019-10-26:花莲县:8",
+        "exists": true,
+        "objectDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "allNewUIConditionsAbsent": true
+      },
+      {
+        "n": "436",
+        "id": "by:township:2008-01-19:彰化县:溪州鄉",
+        "exists": true,
+        "objectDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "allNewUIConditionsAbsent": true
+      },
+      {
+        "n": "461",
+        "id": "by:township:2000-03-18:彰化县:線西鄉",
+        "exists": true,
+        "objectDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "allNewUIConditionsAbsent": true
+      },
+      {
+        "n": "461",
+        "id": "by:township:2008-01-26:云林县:斗六市",
+        "exists": true,
+        "objectDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "allNewUIConditionsAbsent": true
+      },
+      {
+        "n": "461",
+        "id": "by:township:2007-12-01:台南县:柳營鄉",
+        "exists": true,
+        "objectDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "allNewUIConditionsAbsent": true
+      },
+      {
+        "n": "622",
+        "id": "by:township:2007-04-15:彰化县:線西鄉",
+        "exists": true,
+        "objectDeepEqual": true,
+        "runtimeDeepEqual": true,
+        "allNewUIConditionsAbsent": true
+      }
+    ],
+    "uiLimits": "No browser claim: branch condition proof, all added conditional branches absent on prior exact scopes and raw data/runtime unchanged; unrelated old source and map assets not modified.",
+    "pr627": "Do not simply repin old gender-only receipt: same contest additionally gets verified winner and new source proof; require updated narrow adjudication preserving unknown candidate fields and task restrictions."
+  },
+  "limitations": [
+    "No fresh externally downloaded primary bytes claimed by this independent runtime/diff replay. Original new source proof and its script audited as fixed candidate evidence.",
+    "No added mapped geometry or formal signed notice. Existing 4 Lugu statistics not counted twice.",
+    "No full candidate list or other unknown values inferred."
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 291,
+  "researchHead": "ac7bb56e960e1466e39229c12ab4f602cc8486d6",
+  "office": "legislative",
+  "date": "1989-12-02",
+  "row": {
+    "district": "教育團體",
+    "electorate": "occupation",
+    "county": null,
+    "number": 5,
+    "name": "陳哲男",
+    "votes": 9368,
+    "electedAsListed": true,
+    "rawIncumbent": true,
+    "previousRuntime": null,
+    "incumbent": true,
+    "printedOccupation": "立法委員"
+  },
+  "registration": {
+    "source": "https://web.cec.gov.tw/api/file/88e03215-1d7c-4a0e-adbe-1b20481d5b3c.pdf",
+    "sha256": "03f31eecac791e7893968b33b4a37ce2d782f4a08dbe791f196743cfaead4ebd",
+    "page": 1,
+    "priorEvidence": "reports/research-handoffs/20261207-legislative1989-registration-291-292.json",
+    "priorEvidenceBlob": "ad78b5e716d4cad3d035602419f8e87c225dd0a1",
+    "currentAccess": "Current official original PDF independently downloaded exact prior hash by root, physical unique page rendered and name, ballot number, gender, recommendation and occupation directly visually inspected in the region recorded; no inference from election results.",
+    "freshDirectHTTP200ByRoot": {
+      "bytes": 8286099,
+      "sha256": "03f31eecac791e7893968b33b4a37ce2d782f4a08dbe791f196743cfaead4ebd",
+      "exactPriorFingerprint": true,
+      "observedAtBeijing": "2026-12-26 17:00 round",
+      "visualReview": {
+        "physicalPage": 1,
+        "physicalPageDimensionsPt": [
+          2224.32,
+          1516.08
+        ],
+        "renderPixels": [
+          3300,
+          2250
+        ],
+        "cropPixels": [
+          1810,
+          1170,
+          1985,
+          1640
+        ],
+        "readDirection": "right-to-left",
+        "personName": "陳哲男",
+        "ballotNumber": 5,
+        "district": "教育團體",
+        "genderPrinted": "男",
+        "formalRecommendationPrinted": "中國國民黨推薦",
+        "occupationPrinted": "立法委員",
+        "agePrinted": 48,
+        "directHumanVisualInspectionByRoot": true,
+        "ocrNotUsed": true
+      }
+    }
+  },
+  "independentCorroboration": [
+    {
+      "url": "https://gazette2.nat.gov.tw/EG_FileManager/eguploadpub/eg028098/ch01/type7/gov01/num2/images/Eg04.pdf#page=81",
+      "locator": "促轉會正式任務總結報告，印頁26注29，引用1989年立法院公報78卷6期（2222）頁107，明記陳哲男以立法委員身份質詢行政院。",
+      "actualOnlineText": true
+    },
+    {
+      "url": "https://www2.ios.sinica.edu.tw/%E6%B0%91%E7%87%9F%E5%8C%96%E3%80%81%E5%9C%8B%E7%87%9F%E4%BA%8B%E6%A5%AD%E5%8F%8A%E5%B7%A5%E6%9C%83%E6%96%B0%E8%81%9E%E8%88%87%E8%B3%87%E6%96%99%E5%85%B8%E8%97%8F/16_%E7%AB%8B%E6%B3%95%E9%99%A2%E5%85%AC%E5%A0%B1/78%20%2875%29-%E9%BB%83%E7%85%8C%E9%9B%84%EF%BC%9A%E5%8A%A0%E9%80%9F%E5%85%AC%E7%87%9F%E4%BA%8B%E6%A5%AD%E3%80%8C%E6%B0%91%E7%87%9F%E5%8C%96%E3%80%8D.pdf#page=2",
+      "locator": "中研院典藏同期立法院公報第78卷56期院會紀錄，行政院函送陳委員哲男兩項教育質詢書面答復。",
+      "actualOnlineText": true
+    },
+    {
+      "url": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/78/56/01/details",
+      "locator": "立法院官方第78卷56期會議日期1989-07-11、12、13，均早於本次投票；確認同一同期院會公報。",
+      "actualOnlineText": true
+    }
+  ],
+  "scope": "已经正式staging的唯一现任字段正确加载至候选档案；不新增原票，不将当届报载当选提升正式，其他候选保持不变。",
+  "retainedTaskKeys": [
+    "31cbff2b5bc6c679d7e88d68",
+    "0795f5e07c2892d60867bbfe",
+    "d689f76bb833e10254abf891",
+    "0e639931e7aa432c4c76d9be",
+    "d1f30fa9c36ed515d5bbf71c"
+  ],
+  "runtimeVerification": {
+    "records1989": 302,
+    "delta": 1,
+    "otherRecords1989": 301,
+    "records1991": 468,
+    "unchanged1991": 468,
+    "rejected": true,
+    "actual": [
+      [
+        {
+          "office": "legislative",
+          "year": 1989,
+          "routeYear": 1989,
+          "date": "1989-12-02",
+          "ballot": "occupation",
+          "county": "",
+          "district": "教育團體",
+          "name": "陳哲男",
+          "party": "中國國民黨",
+          "number": 5,
+          "votes": 9368,
+          "share": null,
+          "elected": null,
+          "incumbent": null,
+          "gender": "男",
+          "archiveOnly": true,
+          "listedParty": true,
+          "statistics": {
+            "registered_voters": 54409,
+            "ballots_cast": 45768,
+            "valid_votes": 45082,
+            "invalid_votes": 686
+          },
+          "sourceStatus": "二手表列记录，未作正式裁定；票数合计待核；性别与明印推荐已核公报，票数及当选口径不变",
+          "reportedElected": true,
+          "bulletinName": "陳哲男",
+          "bulletinGender": "男",
+          "bulletinRecommendation": "中國國民黨",
+          "bulletinSource": "https://web.cec.gov.tw/api/file/88e03215-1d7c-4a0e-adbe-1b20481d5b3c.pdf"
+        },
+        {
+          "office": "legislative",
+          "year": 1989,
+          "routeYear": 1989,
+          "date": "1989-12-02",
+          "ballot": "occupation",
+          "county": "",
+          "district": "教育團體",
+          "name": "陳哲男",
+          "party": "中國國民黨",
+          "number": 5,
+          "votes": 9368,
+          "share": null,
+          "elected": null,
+          "incumbent": true,
+          "gender": "男",
+          "archiveOnly": true,
+          "listedParty": true,
+          "statistics": {
+            "registered_voters": 54409,
+            "ballots_cast": 45768,
+            "valid_votes": 45082,
+            "invalid_votes": 686
+          },
+          "sourceStatus": "二手表列记录，未作正式裁定；票数合计待核；性别与明印推荐已核公报，票数及当选口径不变；当届公报职业栏明载立法委员，同年院会质询记录佐证",
+          "reportedElected": true,
+          "bulletinName": "陳哲男",
+          "bulletinGender": "男",
+          "bulletinRecommendation": "中國國民黨",
+          "bulletinSource": "https://web.cec.gov.tw/api/file/88e03215-1d7c-4a0e-adbe-1b20481d5b3c.pdf",
+          "incumbentSource": "https://web.cec.gov.tw/api/file/88e03215-1d7c-4a0e-adbe-1b20481d5b3c.pdf"
+        }
+      ]
+    ]
+  }
+}

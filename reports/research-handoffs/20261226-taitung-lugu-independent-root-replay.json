@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "scope": "Independent root direct source replay, retrospective results only, not signed winner proclamation",
+  "candidate": "8056044a9935811075d12ed9204dcfa4e386e0a7",
+  "checks": {
+    "cec": {
+      "bytes": 1656557,
+      "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+      "dates": [
+        "1995-09-23 第13屆第13選舉區",
+        "1999-06-26 第14屆第2選舉區"
+      ],
+      "actualText": true
+    },
+    "ncl": [
+      {
+        "id": "017_039_0000410931",
+        "bytes": 43852,
+        "htmlSHA256": "d884dbc97c1076bd2d5db9270999d3c8fdd330af169a325e9e03797cdff00242",
+        "exactReadoutSHA256": "19a07ecbd8f2bc6b674ffde77836aa76e9607e55c3cbec943962df4b73993996"
+      },
+      {
+        "id": "017_039_0000410952",
+        "bytes": 43834,
+        "htmlSHA256": "48d84cebf8b1bef6c6120958072572c3b9f0aa1ffaeda7fef160e0fdc4794cd9",
+        "exactReadoutSHA256": "7d7459dc1728a764c90c089395903fe33705a3b927db9e757ce70a85b7e5183e"
+      },
+      {
+        "id": "017_042_0000426499",
+        "bytes": 43615,
+        "htmlSHA256": "abd4b9ca6b67d105e421e46e50707cfa2c3602f7f78ae22399b91ca06bdbf542",
+        "exactReadoutSHA256": "e55270f599a256dd3c231e0740eb1c948c2ab7c7575529d1abb9ea4edd1ca6c6"
+      }
+    ],
+    "lugu": {
+      "archiveBytes": 4814575,
+      "archiveSHA256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+      "actualOriginalReplay": {
+        "archiveSHA256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+        "memberSHA256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+        "row": [
+          "第11屆補選            ",
+          "A Supplment of 11 th",
+          81,
+          10,
+          3,
+          15181,
+          4,
+          4,
+          "-",
+          9709,
+          9582,
+          127,
+          "-",
+          "林民政",
+          "",
+          63.95,
+          25
+        ]
+      },
+      "memberCRC32": "1bada754"
+    }
+  },
+  "limitations": [
+    "NCL HTML is dynamic and differs from earlier download but all visible text extracts are byte-identical by SHA. The county government published narrative and election commission date permit narrow elected truth; no full candidate list, votes, official winner notice or boundary.",
+    "Lugu four counts existed and now independently replayed, no repeated new statistic claim; candidate number/vote/party unknown and existing tickets task retained."
+  ]
+}

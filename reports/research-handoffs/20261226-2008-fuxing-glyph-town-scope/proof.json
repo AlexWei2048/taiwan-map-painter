@@ -1,0 +1,4704 @@
+{
+  "schemaVersion": 1,
+  "status": "source_replayed_historical_reference_only",
+  "electionDate": "2008-01-12",
+  "referenceDate": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "scope": "Four separate official CEC ballot village tables used county-only RIS code 10007000 and variant glyph 褔興鄉 in direct endpoint; original electronic elbase.csv has 福興鄉 for each same ballot parent and exact 22 village names. Original statistics and town fields preserved. 2008 president direct RIS correct code independently corroborates only.",
+  "county": "彰化縣",
+  "town": "福興鄉",
+  "townCode": "10007060",
+  "sourceTownCode": "source:03:007:005",
+  "sourceRoster": {
+    "roster": [
+      {
+        "date": "2007-12",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/f25d172e-b5f0-4d63-be45-3d5e4ecbd72b.zip",
+        "sha256": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae"
+      },
+      {
+        "date": "2008-03",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/941f1517-b45d-4813-bbe4-204db3112cc2.zip",
+        "sha256": "a080af0925c5cc98052ecdbfc655a9d84f339f78ed1cd56b6950084389fecc7b"
+      },
+      {
+        "date": "2008-06",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/b6f8c366-003e-4e2e-b168-b0cfeb11b482.zip",
+        "sha256": "ee3428afbf86633758309c16cc0a23426c90ec7b78e04a903a6d60cf3d2eb1cf"
+      },
+      {
+        "date": "2008-12",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+        "sha256": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c"
+      }
+    ],
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "archiveSHA256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "archiveDates": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ]
+  },
+  "rosterExactPeriods": 12,
+  "allPeriodsComplete22": true,
+  "officialElectionReport": {
+    "url": "https://web.cec.gov.tw/api/file/11055845-d24a-4820-a566-bb882cabd448.pdf#page=19",
+    "bytes": 15827247,
+    "sha256": "b88ef9bdecb4d96ef9d9064c3f7dfb1a54acf33394a8caa3e22fb19b22558678",
+    "indexedOfficialText": "福興鄉，32投開票所，129至160"
+  },
+  "geometry": {
+    "file": "assets/village-history/2011-01-01/10007-2008-stable-roster-reference.json",
+    "sha256": "62df78272468c912bbbf4f82f8a5e0dcaa3d212149924e6a99e4d43d7d98c757",
+    "rawUrl": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10007.json",
+    "rawSHA256": "1822297ca5d5dc7d298b4768aadbb62b61b89b115bb666a85024b5892f6e6002",
+    "oldFeatureCount": 585,
+    "validFeatures": 22,
+    "zeroSymmetricDifference": 22,
+    "bboxPairs": 118,
+    "positiveOverlap": 0
+  },
+  "shards": {
+    "regional": {
+      "path": "assets/village-elections/2008-legislative-regional/10007.json",
+      "rows": [
+        {
+          "id": "03:007:01:005:0084",
+          "geoId": "10007060009",
+          "nameOfficial": "番婆村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0084",
+          "statistics": {
+            "registered_voters": 2120,
+            "ballots_cast": 1458,
+            "valid_votes": 1425,
+            "invalid_votes": 33
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              487
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              205
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              733
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0085",
+          "geoId": "10007060003",
+          "nameOfficial": "大崙村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0085",
+          "statistics": {
+            "registered_voters": 1122,
+            "ballots_cast": 761,
+            "valid_votes": 740,
+            "invalid_votes": 21
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              311
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              103
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              326
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0086",
+          "geoId": "10007060004",
+          "nameOfficial": "外埔村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0086",
+          "statistics": {
+            "registered_voters": 1143,
+            "ballots_cast": 803,
+            "valid_votes": 786,
+            "invalid_votes": 17
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              379
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              180
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              227
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0087",
+          "geoId": "10007060007",
+          "nameOfficial": "三汴村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0087",
+          "statistics": {
+            "registered_voters": 1269,
+            "ballots_cast": 898,
+            "valid_votes": 881,
+            "invalid_votes": 17
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              277
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              215
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              389
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0088",
+          "geoId": "10007060008",
+          "nameOfficial": "萬豐村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0088",
+          "statistics": {
+            "registered_voters": 730,
+            "ballots_cast": 541,
+            "valid_votes": 531,
+            "invalid_votes": 10
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              199
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              125
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              207
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0089",
+          "geoId": "10007060005",
+          "nameOfficial": "外中村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0089",
+          "statistics": {
+            "registered_voters": 1154,
+            "ballots_cast": 843,
+            "valid_votes": 826,
+            "invalid_votes": 17
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              387
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              249
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              190
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0090",
+          "geoId": "10007060006",
+          "nameOfficial": "元中村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0090",
+          "statistics": {
+            "registered_voters": 1140,
+            "ballots_cast": 807,
+            "valid_votes": 782,
+            "invalid_votes": 25
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              387
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              154
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              241
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0091",
+          "geoId": "10007060010",
+          "nameOfficial": "橋頭村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0091",
+          "statistics": {
+            "registered_voters": 2356,
+            "ballots_cast": 1617,
+            "valid_votes": 1565,
+            "invalid_votes": 52
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              610
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              294
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              661
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0092",
+          "geoId": "10007060002",
+          "nameOfficial": "社尾村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0092",
+          "statistics": {
+            "registered_voters": 1383,
+            "ballots_cast": 1043,
+            "valid_votes": 1020,
+            "invalid_votes": 23
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              279
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              134
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              607
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0093",
+          "geoId": "10007060001",
+          "nameOfficial": "番社村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0093",
+          "statistics": {
+            "registered_voters": 1295,
+            "ballots_cast": 928,
+            "valid_votes": 903,
+            "invalid_votes": 25
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              392
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              259
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              252
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0094",
+          "geoId": "10007060021",
+          "nameOfficial": "同安村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0094",
+          "statistics": {
+            "registered_voters": 2164,
+            "ballots_cast": 1508,
+            "valid_votes": 1472,
+            "invalid_votes": 36
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              598
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              276
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              598
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0095",
+          "geoId": "10007060022",
+          "nameOfficial": "西勢村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0095",
+          "statistics": {
+            "registered_voters": 1770,
+            "ballots_cast": 1174,
+            "valid_votes": 1151,
+            "invalid_votes": 23
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              365
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              234
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              552
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0096",
+          "geoId": "10007060011",
+          "nameOfficial": "秀厝村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0096",
+          "statistics": {
+            "registered_voters": 2183,
+            "ballots_cast": 1513,
+            "valid_votes": 1478,
+            "invalid_votes": 35
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              541
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              206
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              731
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0097",
+          "geoId": "10007060012",
+          "nameOfficial": "鎮平村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0097",
+          "statistics": {
+            "registered_voters": 1108,
+            "ballots_cast": 756,
+            "valid_votes": 740,
+            "invalid_votes": 16
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              314
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              120
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              306
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0098",
+          "geoId": "10007060013",
+          "nameOfficial": "三和村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0098",
+          "statistics": {
+            "registered_voters": 1022,
+            "ballots_cast": 759,
+            "valid_votes": 749,
+            "invalid_votes": 10
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              198
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              204
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              347
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0099",
+          "geoId": "10007060014",
+          "nameOfficial": "麥厝村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0099",
+          "statistics": {
+            "registered_voters": 2175,
+            "ballots_cast": 1480,
+            "valid_votes": 1450,
+            "invalid_votes": 30
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              411
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              252
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              787
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0100",
+          "geoId": "10007060015",
+          "nameOfficial": "廈粘村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0100",
+          "statistics": {
+            "registered_voters": 1858,
+            "ballots_cast": 1347,
+            "valid_votes": 1327,
+            "invalid_votes": 20
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              524
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              174
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              629
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0101",
+          "geoId": "10007060016",
+          "nameOfficial": "頂粘村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0101",
+          "statistics": {
+            "registered_voters": 2107,
+            "ballots_cast": 1496,
+            "valid_votes": 1469,
+            "invalid_votes": 27
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              749
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              145
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              575
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0102",
+          "geoId": "10007060017",
+          "nameOfficial": "福寶村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0102",
+          "statistics": {
+            "registered_voters": 1219,
+            "ballots_cast": 859,
+            "valid_votes": 840,
+            "invalid_votes": 19
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              422
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              93
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              325
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0103",
+          "geoId": "10007060018",
+          "nameOfficial": "二港村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0103",
+          "statistics": {
+            "registered_voters": 1289,
+            "ballots_cast": 956,
+            "valid_votes": 935,
+            "invalid_votes": 21
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              401
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              131
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              403
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0104",
+          "geoId": "10007060019",
+          "nameOfficial": "福興村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0104",
+          "statistics": {
+            "registered_voters": 3194,
+            "ballots_cast": 2109,
+            "valid_votes": 2053,
+            "invalid_votes": 56
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              859
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              373
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              821
+            ]
+          ]
+        },
+        {
+          "id": "03:007:01:005:0105",
+          "geoId": "10007060020",
+          "nameOfficial": "福南村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0105",
+          "statistics": {
+            "registered_voters": 2259,
+            "ballots_cast": 1532,
+            "valid_votes": 1493,
+            "invalid_votes": 39
+          },
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:1:陈秀卿",
+              585
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:2:柯金德",
+              193
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第01选区:3:陈进丁",
+              715
+            ]
+          ]
+        }
+      ],
+      "rawSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_007_00_000_0000.json",
+          "sha256": "0ff3b865f8b707bab71ae91c8defb3a38485eb0059f3b3f5e465bb48ae171afc",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_007_00_000_0000.json",
+          "sha256": "f04669e7d3a94b9bb397399a6ba6aad40db0ffab74169a7d3ce90dc3d0674c60",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/D/03_007_00_000_0000.json",
+          "sha256": "c96c97d95924472778f2d2ebf942e4f2f80a3dacd59f3bce2b54b8a6572c4bbd",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elbase.csv",
+          "sha256": "b88a3e7662a7be4f566e432d0be201a62adceffbba56898c12c93ba8546116d2",
+          "access": "record",
+          "delivery": "official_electronic_source_mirror_hash_pinned"
+        }
+      ],
+      "sourceCountyRows": 589,
+      "sourceParentScopes": 26,
+      "parentName": "褔興鄉",
+      "electronicArchiveParentName": "福興鄉",
+      "sum": {
+        "registered_voters": 36060,
+        "ballots_cast": 25188,
+        "valid_votes": 24616,
+        "invalid_votes": 572
+      }
+    },
+    "party": {
+      "path": "assets/village-elections/2008-legislative-party/10007.json",
+      "rows": [
+        {
+          "id": "03:007:00:005:0084",
+          "geoId": "10007060009",
+          "nameOfficial": "番婆村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0084",
+          "statistics": {
+            "registered_voters": 2129,
+            "ballots_cast": 1459,
+            "valid_votes": 1334,
+            "invalid_votes": 125
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              8
+            ],
+            [
+              "00:000:01:2",
+              7
+            ],
+            [
+              "00:000:01:3",
+              86
+            ],
+            [
+              "00:000:01:4",
+              6
+            ],
+            [
+              "00:000:01:5",
+              485
+            ],
+            [
+              "00:000:01:6",
+              17
+            ],
+            [
+              "00:000:01:7",
+              4
+            ],
+            [
+              "00:000:01:8",
+              17
+            ],
+            [
+              "00:000:01:9",
+              47
+            ],
+            [
+              "00:000:01:10",
+              640
+            ],
+            [
+              "00:000:01:11",
+              12
+            ],
+            [
+              "00:000:01:12",
+              5
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0085",
+          "geoId": "10007060003",
+          "nameOfficial": "大崙村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0085",
+          "statistics": {
+            "registered_voters": 1127,
+            "ballots_cast": 761,
+            "valid_votes": 705,
+            "invalid_votes": 56
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              7
+            ],
+            [
+              "00:000:01:2",
+              1
+            ],
+            [
+              "00:000:01:3",
+              35
+            ],
+            [
+              "00:000:01:4",
+              8
+            ],
+            [
+              "00:000:01:5",
+              234
+            ],
+            [
+              "00:000:01:6",
+              4
+            ],
+            [
+              "00:000:01:7",
+              3
+            ],
+            [
+              "00:000:01:8",
+              3
+            ],
+            [
+              "00:000:01:9",
+              14
+            ],
+            [
+              "00:000:01:10",
+              389
+            ],
+            [
+              "00:000:01:11",
+              5
+            ],
+            [
+              "00:000:01:12",
+              2
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0086",
+          "geoId": "10007060004",
+          "nameOfficial": "外埔村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0086",
+          "statistics": {
+            "registered_voters": 1152,
+            "ballots_cast": 806,
+            "valid_votes": 764,
+            "invalid_votes": 42
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              12
+            ],
+            [
+              "00:000:01:2",
+              5
+            ],
+            [
+              "00:000:01:3",
+              38
+            ],
+            [
+              "00:000:01:4",
+              4
+            ],
+            [
+              "00:000:01:5",
+              339
+            ],
+            [
+              "00:000:01:6",
+              11
+            ],
+            [
+              "00:000:01:7",
+              4
+            ],
+            [
+              "00:000:01:8",
+              11
+            ],
+            [
+              "00:000:01:9",
+              14
+            ],
+            [
+              "00:000:01:10",
+              319
+            ],
+            [
+              "00:000:01:11",
+              2
+            ],
+            [
+              "00:000:01:12",
+              5
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0087",
+          "geoId": "10007060007",
+          "nameOfficial": "三汴村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0087",
+          "statistics": {
+            "registered_voters": 1280,
+            "ballots_cast": 903,
+            "valid_votes": 837,
+            "invalid_votes": 66
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              4
+            ],
+            [
+              "00:000:01:2",
+              5
+            ],
+            [
+              "00:000:01:3",
+              36
+            ],
+            [
+              "00:000:01:4",
+              3
+            ],
+            [
+              "00:000:01:5",
+              375
+            ],
+            [
+              "00:000:01:6",
+              9
+            ],
+            [
+              "00:000:01:7",
+              2
+            ],
+            [
+              "00:000:01:8",
+              15
+            ],
+            [
+              "00:000:01:9",
+              17
+            ],
+            [
+              "00:000:01:10",
+              365
+            ],
+            [
+              "00:000:01:11",
+              5
+            ],
+            [
+              "00:000:01:12",
+              1
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0088",
+          "geoId": "10007060008",
+          "nameOfficial": "萬豐村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0088",
+          "statistics": {
+            "registered_voters": 743,
+            "ballots_cast": 545,
+            "valid_votes": 524,
+            "invalid_votes": 21
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              6
+            ],
+            [
+              "00:000:01:2",
+              4
+            ],
+            [
+              "00:000:01:3",
+              32
+            ],
+            [
+              "00:000:01:4",
+              1
+            ],
+            [
+              "00:000:01:5",
+              195
+            ],
+            [
+              "00:000:01:6",
+              2
+            ],
+            [
+              "00:000:01:7",
+              1
+            ],
+            [
+              "00:000:01:8",
+              11
+            ],
+            [
+              "00:000:01:9",
+              14
+            ],
+            [
+              "00:000:01:10",
+              250
+            ],
+            [
+              "00:000:01:11",
+              6
+            ],
+            [
+              "00:000:01:12",
+              2
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0089",
+          "geoId": "10007060005",
+          "nameOfficial": "外中村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0089",
+          "statistics": {
+            "registered_voters": 1159,
+            "ballots_cast": 843,
+            "valid_votes": 785,
+            "invalid_votes": 58
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              10
+            ],
+            [
+              "00:000:01:2",
+              9
+            ],
+            [
+              "00:000:01:3",
+              37
+            ],
+            [
+              "00:000:01:4",
+              5
+            ],
+            [
+              "00:000:01:5",
+              358
+            ],
+            [
+              "00:000:01:6",
+              7
+            ],
+            [
+              "00:000:01:7",
+              7
+            ],
+            [
+              "00:000:01:8",
+              8
+            ],
+            [
+              "00:000:01:9",
+              16
+            ],
+            [
+              "00:000:01:10",
+              322
+            ],
+            [
+              "00:000:01:11",
+              4
+            ],
+            [
+              "00:000:01:12",
+              2
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0090",
+          "geoId": "10007060006",
+          "nameOfficial": "元中村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0090",
+          "statistics": {
+            "registered_voters": 1147,
+            "ballots_cast": 807,
+            "valid_votes": 765,
+            "invalid_votes": 42
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              7
+            ],
+            [
+              "00:000:01:2",
+              3
+            ],
+            [
+              "00:000:01:3",
+              30
+            ],
+            [
+              "00:000:01:4",
+              2
+            ],
+            [
+              "00:000:01:5",
+              269
+            ],
+            [
+              "00:000:01:6",
+              9
+            ],
+            [
+              "00:000:01:7",
+              5
+            ],
+            [
+              "00:000:01:8",
+              11
+            ],
+            [
+              "00:000:01:9",
+              23
+            ],
+            [
+              "00:000:01:10",
+              398
+            ],
+            [
+              "00:000:01:11",
+              7
+            ],
+            [
+              "00:000:01:12",
+              1
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0091",
+          "geoId": "10007060010",
+          "nameOfficial": "橋頭村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0091",
+          "statistics": {
+            "registered_voters": 2373,
+            "ballots_cast": 1626,
+            "valid_votes": 1548,
+            "invalid_votes": 78
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              10
+            ],
+            [
+              "00:000:01:2",
+              9
+            ],
+            [
+              "00:000:01:3",
+              85
+            ],
+            [
+              "00:000:01:4",
+              8
+            ],
+            [
+              "00:000:01:5",
+              576
+            ],
+            [
+              "00:000:01:6",
+              20
+            ],
+            [
+              "00:000:01:7",
+              13
+            ],
+            [
+              "00:000:01:8",
+              12
+            ],
+            [
+              "00:000:01:9",
+              36
+            ],
+            [
+              "00:000:01:10",
+              766
+            ],
+            [
+              "00:000:01:11",
+              9
+            ],
+            [
+              "00:000:01:12",
+              4
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0092",
+          "geoId": "10007060002",
+          "nameOfficial": "社尾村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0092",
+          "statistics": {
+            "registered_voters": 1387,
+            "ballots_cast": 1036,
+            "valid_votes": 926,
+            "invalid_votes": 110
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              14
+            ],
+            [
+              "00:000:01:2",
+              2
+            ],
+            [
+              "00:000:01:3",
+              62
+            ],
+            [
+              "00:000:01:4",
+              6
+            ],
+            [
+              "00:000:01:5",
+              334
+            ],
+            [
+              "00:000:01:6",
+              11
+            ],
+            [
+              "00:000:01:7",
+              3
+            ],
+            [
+              "00:000:01:8",
+              9
+            ],
+            [
+              "00:000:01:9",
+              69
+            ],
+            [
+              "00:000:01:10",
+              410
+            ],
+            [
+              "00:000:01:11",
+              5
+            ],
+            [
+              "00:000:01:12",
+              1
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0093",
+          "geoId": "10007060001",
+          "nameOfficial": "番社村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0093",
+          "statistics": {
+            "registered_voters": 1302,
+            "ballots_cast": 930,
+            "valid_votes": 871,
+            "invalid_votes": 59
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              9
+            ],
+            [
+              "00:000:01:2",
+              3
+            ],
+            [
+              "00:000:01:3",
+              50
+            ],
+            [
+              "00:000:01:4",
+              2
+            ],
+            [
+              "00:000:01:5",
+              502
+            ],
+            [
+              "00:000:01:6",
+              9
+            ],
+            [
+              "00:000:01:7",
+              2
+            ],
+            [
+              "00:000:01:8",
+              8
+            ],
+            [
+              "00:000:01:9",
+              26
+            ],
+            [
+              "00:000:01:10",
+              258
+            ],
+            [
+              "00:000:01:11",
+              1
+            ],
+            [
+              "00:000:01:12",
+              1
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0094",
+          "geoId": "10007060021",
+          "nameOfficial": "同安村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0094",
+          "statistics": {
+            "registered_voters": 2170,
+            "ballots_cast": 1505,
+            "valid_votes": 1387,
+            "invalid_votes": 118
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              21
+            ],
+            [
+              "00:000:01:2",
+              3
+            ],
+            [
+              "00:000:01:3",
+              68
+            ],
+            [
+              "00:000:01:4",
+              7
+            ],
+            [
+              "00:000:01:5",
+              511
+            ],
+            [
+              "00:000:01:6",
+              23
+            ],
+            [
+              "00:000:01:7",
+              3
+            ],
+            [
+              "00:000:01:8",
+              16
+            ],
+            [
+              "00:000:01:9",
+              38
+            ],
+            [
+              "00:000:01:10",
+              690
+            ],
+            [
+              "00:000:01:11",
+              7
+            ],
+            [
+              "00:000:01:12",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0095",
+          "geoId": "10007060022",
+          "nameOfficial": "西勢村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0095",
+          "statistics": {
+            "registered_voters": 1776,
+            "ballots_cast": 1175,
+            "valid_votes": 1133,
+            "invalid_votes": 42
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              8
+            ],
+            [
+              "00:000:01:2",
+              5
+            ],
+            [
+              "00:000:01:3",
+              48
+            ],
+            [
+              "00:000:01:4",
+              11
+            ],
+            [
+              "00:000:01:5",
+              435
+            ],
+            [
+              "00:000:01:6",
+              14
+            ],
+            [
+              "00:000:01:7",
+              9
+            ],
+            [
+              "00:000:01:8",
+              8
+            ],
+            [
+              "00:000:01:9",
+              42
+            ],
+            [
+              "00:000:01:10",
+              541
+            ],
+            [
+              "00:000:01:11",
+              9
+            ],
+            [
+              "00:000:01:12",
+              3
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0096",
+          "geoId": "10007060011",
+          "nameOfficial": "秀厝村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0096",
+          "statistics": {
+            "registered_voters": 2197,
+            "ballots_cast": 1513,
+            "valid_votes": 1373,
+            "invalid_votes": 140
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              17
+            ],
+            [
+              "00:000:01:2",
+              6
+            ],
+            [
+              "00:000:01:3",
+              61
+            ],
+            [
+              "00:000:01:4",
+              9
+            ],
+            [
+              "00:000:01:5",
+              493
+            ],
+            [
+              "00:000:01:6",
+              17
+            ],
+            [
+              "00:000:01:7",
+              1
+            ],
+            [
+              "00:000:01:8",
+              26
+            ],
+            [
+              "00:000:01:9",
+              46
+            ],
+            [
+              "00:000:01:10",
+              677
+            ],
+            [
+              "00:000:01:11",
+              15
+            ],
+            [
+              "00:000:01:12",
+              5
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0097",
+          "geoId": "10007060012",
+          "nameOfficial": "鎮平村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0097",
+          "statistics": {
+            "registered_voters": 1111,
+            "ballots_cast": 758,
+            "valid_votes": 705,
+            "invalid_votes": 53
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              5
+            ],
+            [
+              "00:000:01:2",
+              2
+            ],
+            [
+              "00:000:01:3",
+              34
+            ],
+            [
+              "00:000:01:4",
+              4
+            ],
+            [
+              "00:000:01:5",
+              251
+            ],
+            [
+              "00:000:01:6",
+              7
+            ],
+            [
+              "00:000:01:7",
+              2
+            ],
+            [
+              "00:000:01:8",
+              8
+            ],
+            [
+              "00:000:01:9",
+              23
+            ],
+            [
+              "00:000:01:10",
+              363
+            ],
+            [
+              "00:000:01:11",
+              5
+            ],
+            [
+              "00:000:01:12",
+              1
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0098",
+          "geoId": "10007060013",
+          "nameOfficial": "三和村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0098",
+          "statistics": {
+            "registered_voters": 1022,
+            "ballots_cast": 757,
+            "valid_votes": 717,
+            "invalid_votes": 40
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              13
+            ],
+            [
+              "00:000:01:2",
+              3
+            ],
+            [
+              "00:000:01:3",
+              39
+            ],
+            [
+              "00:000:01:4",
+              7
+            ],
+            [
+              "00:000:01:5",
+              386
+            ],
+            [
+              "00:000:01:6",
+              8
+            ],
+            [
+              "00:000:01:7",
+              4
+            ],
+            [
+              "00:000:01:8",
+              16
+            ],
+            [
+              "00:000:01:9",
+              24
+            ],
+            [
+              "00:000:01:10",
+              215
+            ],
+            [
+              "00:000:01:11",
+              1
+            ],
+            [
+              "00:000:01:12",
+              1
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0099",
+          "geoId": "10007060014",
+          "nameOfficial": "麥厝村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0099",
+          "statistics": {
+            "registered_voters": 2189,
+            "ballots_cast": 1480,
+            "valid_votes": 1358,
+            "invalid_votes": 122
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              19
+            ],
+            [
+              "00:000:01:2",
+              4
+            ],
+            [
+              "00:000:01:3",
+              61
+            ],
+            [
+              "00:000:01:4",
+              6
+            ],
+            [
+              "00:000:01:5",
+              602
+            ],
+            [
+              "00:000:01:6",
+              26
+            ],
+            [
+              "00:000:01:7",
+              4
+            ],
+            [
+              "00:000:01:8",
+              24
+            ],
+            [
+              "00:000:01:9",
+              39
+            ],
+            [
+              "00:000:01:10",
+              556
+            ],
+            [
+              "00:000:01:11",
+              14
+            ],
+            [
+              "00:000:01:12",
+              3
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0100",
+          "geoId": "10007060015",
+          "nameOfficial": "廈粘村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0100",
+          "statistics": {
+            "registered_voters": 1862,
+            "ballots_cast": 1347,
+            "valid_votes": 1213,
+            "invalid_votes": 134
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              10
+            ],
+            [
+              "00:000:01:2",
+              7
+            ],
+            [
+              "00:000:01:3",
+              50
+            ],
+            [
+              "00:000:01:4",
+              5
+            ],
+            [
+              "00:000:01:5",
+              402
+            ],
+            [
+              "00:000:01:6",
+              16
+            ],
+            [
+              "00:000:01:7",
+              4
+            ],
+            [
+              "00:000:01:8",
+              23
+            ],
+            [
+              "00:000:01:9",
+              47
+            ],
+            [
+              "00:000:01:10",
+              634
+            ],
+            [
+              "00:000:01:11",
+              11
+            ],
+            [
+              "00:000:01:12",
+              4
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0101",
+          "geoId": "10007060016",
+          "nameOfficial": "頂粘村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0101",
+          "statistics": {
+            "registered_voters": 2111,
+            "ballots_cast": 1497,
+            "valid_votes": 1377,
+            "invalid_votes": 120
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              24
+            ],
+            [
+              "00:000:01:2",
+              6
+            ],
+            [
+              "00:000:01:3",
+              52
+            ],
+            [
+              "00:000:01:4",
+              4
+            ],
+            [
+              "00:000:01:5",
+              392
+            ],
+            [
+              "00:000:01:6",
+              7
+            ],
+            [
+              "00:000:01:7",
+              7
+            ],
+            [
+              "00:000:01:8",
+              23
+            ],
+            [
+              "00:000:01:9",
+              46
+            ],
+            [
+              "00:000:01:10",
+              799
+            ],
+            [
+              "00:000:01:11",
+              9
+            ],
+            [
+              "00:000:01:12",
+              8
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0102",
+          "geoId": "10007060017",
+          "nameOfficial": "福寶村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0102",
+          "statistics": {
+            "registered_voters": 1221,
+            "ballots_cast": 861,
+            "valid_votes": 800,
+            "invalid_votes": 61
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              12
+            ],
+            [
+              "00:000:01:2",
+              7
+            ],
+            [
+              "00:000:01:3",
+              27
+            ],
+            [
+              "00:000:01:4",
+              8
+            ],
+            [
+              "00:000:01:5",
+              212
+            ],
+            [
+              "00:000:01:6",
+              11
+            ],
+            [
+              "00:000:01:7",
+              4
+            ],
+            [
+              "00:000:01:8",
+              8
+            ],
+            [
+              "00:000:01:9",
+              21
+            ],
+            [
+              "00:000:01:10",
+              481
+            ],
+            [
+              "00:000:01:11",
+              8
+            ],
+            [
+              "00:000:01:12",
+              1
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0103",
+          "geoId": "10007060018",
+          "nameOfficial": "二港村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0103",
+          "statistics": {
+            "registered_voters": 1292,
+            "ballots_cast": 950,
+            "valid_votes": 865,
+            "invalid_votes": 85
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              16
+            ],
+            [
+              "00:000:01:2",
+              12
+            ],
+            [
+              "00:000:01:3",
+              37
+            ],
+            [
+              "00:000:01:4",
+              2
+            ],
+            [
+              "00:000:01:5",
+              271
+            ],
+            [
+              "00:000:01:6",
+              8
+            ],
+            [
+              "00:000:01:7",
+              3
+            ],
+            [
+              "00:000:01:8",
+              12
+            ],
+            [
+              "00:000:01:9",
+              31
+            ],
+            [
+              "00:000:01:10",
+              460
+            ],
+            [
+              "00:000:01:11",
+              10
+            ],
+            [
+              "00:000:01:12",
+              3
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0104",
+          "geoId": "10007060019",
+          "nameOfficial": "福興村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0104",
+          "statistics": {
+            "registered_voters": 3204,
+            "ballots_cast": 2105,
+            "valid_votes": 1996,
+            "invalid_votes": 109
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              10
+            ],
+            [
+              "00:000:01:2",
+              7
+            ],
+            [
+              "00:000:01:3",
+              114
+            ],
+            [
+              "00:000:01:4",
+              11
+            ],
+            [
+              "00:000:01:5",
+              773
+            ],
+            [
+              "00:000:01:6",
+              23
+            ],
+            [
+              "00:000:01:7",
+              11
+            ],
+            [
+              "00:000:01:8",
+              22
+            ],
+            [
+              "00:000:01:9",
+              47
+            ],
+            [
+              "00:000:01:10",
+              960
+            ],
+            [
+              "00:000:01:11",
+              13
+            ],
+            [
+              "00:000:01:12",
+              5
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0105",
+          "geoId": "10007060020",
+          "nameOfficial": "福南村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0105",
+          "statistics": {
+            "registered_voters": 2270,
+            "ballots_cast": 1536,
+            "valid_votes": 1428,
+            "invalid_votes": 108
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              11
+            ],
+            [
+              "00:000:01:2",
+              7
+            ],
+            [
+              "00:000:01:3",
+              51
+            ],
+            [
+              "00:000:01:4",
+              9
+            ],
+            [
+              "00:000:01:5",
+              515
+            ],
+            [
+              "00:000:01:6",
+              15
+            ],
+            [
+              "00:000:01:7",
+              15
+            ],
+            [
+              "00:000:01:8",
+              3
+            ],
+            [
+              "00:000:01:9",
+              47
+            ],
+            [
+              "00:000:01:10",
+              740
+            ],
+            [
+              "00:000:01:11",
+              13
+            ],
+            [
+              "00:000:01:12",
+              2
+            ]
+          ]
+        }
+      ],
+      "rawSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_007_00_000_0000.json",
+          "sha256": "ce5353a426602b51f401ed0a3eb046730ac1cef795f4710de1fa61163a59e0fc",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_007_00_000_0000.json",
+          "sha256": "8c552781095ec63c0d121aa0746edd22ab68244754faa3f63345b132219a9df6",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/D/03_007_00_000_0000.json",
+          "sha256": "9d9a6d7209b4fcb88550c710734f393c667c12d0fc259f95625f4a958836a4ce",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elbase.csv",
+          "sha256": "e0353351d4f3abe79f11f5455c18f49b6209a9412b5d235ba1850ffab221cdaa",
+          "access": "record",
+          "delivery": "official_electronic_source_mirror_hash_pinned"
+        }
+      ],
+      "sourceCountyRows": 589,
+      "sourceParentScopes": 26,
+      "parentName": "褔興鄉",
+      "electronicArchiveParentName": "福興鄉",
+      "sum": {
+        "registered_voters": 36224,
+        "ballots_cast": 25200,
+        "valid_votes": 23411,
+        "invalid_votes": 1789
+      }
+    },
+    "plains": {
+      "path": "assets/village-elections/2008-legislative-plains/10007.json",
+      "rows": [
+        {
+          "id": "03:007:00:005:0084",
+          "geoId": "10007060009",
+          "nameOfficial": "番婆村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0084",
+          "statistics": {
+            "registered_voters": 2,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0085",
+          "geoId": "10007060003",
+          "nameOfficial": "大崙村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0085",
+          "statistics": {
+            "registered_voters": 4,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              1
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0086",
+          "geoId": "10007060004",
+          "nameOfficial": "外埔村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0086",
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              1
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0087",
+          "geoId": "10007060007",
+          "nameOfficial": "三汴村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0087",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0088",
+          "geoId": "10007060008",
+          "nameOfficial": "萬豐村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0088",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0089",
+          "geoId": "10007060005",
+          "nameOfficial": "外中村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0089",
+          "statistics": {
+            "registered_voters": 2,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0090",
+          "geoId": "10007060006",
+          "nameOfficial": "元中村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0090",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0091",
+          "geoId": "10007060010",
+          "nameOfficial": "橋頭村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0091",
+          "statistics": {
+            "registered_voters": 12,
+            "ballots_cast": 6,
+            "valid_votes": 6,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              5
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              1
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0092",
+          "geoId": "10007060002",
+          "nameOfficial": "社尾村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0092",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0093",
+          "geoId": "10007060001",
+          "nameOfficial": "番社村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0093",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0094",
+          "geoId": "10007060021",
+          "nameOfficial": "同安村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0094",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0095",
+          "geoId": "10007060022",
+          "nameOfficial": "西勢村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0095",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0096",
+          "geoId": "10007060011",
+          "nameOfficial": "秀厝村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0096",
+          "statistics": {
+            "registered_voters": 4,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0097",
+          "geoId": "10007060012",
+          "nameOfficial": "鎮平村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0097",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0098",
+          "geoId": "10007060013",
+          "nameOfficial": "三和村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0098",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0099",
+          "geoId": "10007060014",
+          "nameOfficial": "麥厝村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0099",
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 2,
+            "valid_votes": 2,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              2
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0100",
+          "geoId": "10007060015",
+          "nameOfficial": "廈粘村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0100",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0101",
+          "geoId": "10007060016",
+          "nameOfficial": "頂粘村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0101",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0102",
+          "geoId": "10007060017",
+          "nameOfficial": "福寶村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0102",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0103",
+          "geoId": "10007060018",
+          "nameOfficial": "二港村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0103",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0104",
+          "geoId": "10007060019",
+          "nameOfficial": "福興村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0104",
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0105",
+          "geoId": "10007060020",
+          "nameOfficial": "福南村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0105",
+          "statistics": {
+            "registered_voters": 2,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              1
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ]
+        }
+      ],
+      "rawSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_007_00_000_0000.json",
+          "sha256": "33c59424fa404e602da67c810f151719ec6309fbd260be13407868306c37d2ba",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_007_00_000_0000.json",
+          "sha256": "2ec8cf8dc31ee980ea4919161b2729b2234b66c82332232eb5b0b64c614a8493",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/D/03_007_00_000_0000.json",
+          "sha256": "bab20b0280ba58d1bd93206ce06211c4485af3c20faa81df57dd79bb83b5cb6d",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elbase.csv",
+          "sha256": "e0353351d4f3abe79f11f5455c18f49b6209a9412b5d235ba1850ffab221cdaa",
+          "access": "record",
+          "delivery": "official_electronic_source_mirror_hash_pinned"
+        }
+      ],
+      "sourceCountyRows": 589,
+      "sourceParentScopes": 26,
+      "parentName": "褔興鄉",
+      "electronicArchiveParentName": "福興鄉",
+      "sum": {
+        "registered_voters": 39,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      }
+    },
+    "mountain": {
+      "path": "assets/village-elections/2008-legislative-mountain/10007.json",
+      "rows": [
+        {
+          "id": "03:007:00:005:0084",
+          "geoId": "10007060009",
+          "nameOfficial": "番婆村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0084",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0085",
+          "geoId": "10007060003",
+          "nameOfficial": "大崙村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0085",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0086",
+          "geoId": "10007060004",
+          "nameOfficial": "外埔村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0086",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0087",
+          "geoId": "10007060007",
+          "nameOfficial": "三汴村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0087",
+          "statistics": {
+            "registered_voters": 4,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0088",
+          "geoId": "10007060008",
+          "nameOfficial": "萬豐村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0088",
+          "statistics": {
+            "registered_voters": 9,
+            "ballots_cast": 3,
+            "valid_votes": 3,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              2
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0089",
+          "geoId": "10007060005",
+          "nameOfficial": "外中村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0089",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0090",
+          "geoId": "10007060006",
+          "nameOfficial": "元中村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0090",
+          "statistics": {
+            "registered_voters": 5,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0091",
+          "geoId": "10007060010",
+          "nameOfficial": "橋頭村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0091",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0092",
+          "geoId": "10007060002",
+          "nameOfficial": "社尾村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0092",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0093",
+          "geoId": "10007060001",
+          "nameOfficial": "番社村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0093",
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 2,
+            "valid_votes": 2,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0094",
+          "geoId": "10007060021",
+          "nameOfficial": "同安村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0094",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0095",
+          "geoId": "10007060022",
+          "nameOfficial": "西勢村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0095",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0096",
+          "geoId": "10007060011",
+          "nameOfficial": "秀厝村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0096",
+          "statistics": {
+            "registered_voters": 5,
+            "ballots_cast": 2,
+            "valid_votes": 2,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              2
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0097",
+          "geoId": "10007060012",
+          "nameOfficial": "鎮平村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0097",
+          "statistics": {
+            "registered_voters": 2,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0098",
+          "geoId": "10007060013",
+          "nameOfficial": "三和村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0098",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0099",
+          "geoId": "10007060014",
+          "nameOfficial": "麥厝村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0099",
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 2,
+            "valid_votes": 2,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0100",
+          "geoId": "10007060015",
+          "nameOfficial": "廈粘村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0100",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0101",
+          "geoId": "10007060016",
+          "nameOfficial": "頂粘村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0101",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0102",
+          "geoId": "10007060017",
+          "nameOfficial": "福寶村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0102",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0103",
+          "geoId": "10007060018",
+          "nameOfficial": "二港村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0103",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0104",
+          "geoId": "10007060019",
+          "nameOfficial": "福興村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0104",
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0105",
+          "geoId": "10007060020",
+          "nameOfficial": "福南村",
+          "townCode": "source:03:007:005",
+          "sourceTownOfficial": "褔興鄉",
+          "originalCECRISTownCode": "10007000",
+          "originalReportingCode": "0105",
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ]
+        }
+      ],
+      "rawSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_007_00_000_0000.json",
+          "sha256": "0cbc751a7b8dda7abba16648c3c09adf9c6ec8af51de98ad2da181565a64a923",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_007_00_000_0000.json",
+          "sha256": "9179c2127f4d94934c32fbc7d95c09f61391270d6d29136ae0e65ae7a3f6e114",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/D/03_007_00_000_0000.json",
+          "sha256": "967a30fe3bb044d5105d972b7df3a926919d3ee7869a8a4088f02bd8121b9a9d",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elbase.csv",
+          "sha256": "e0353351d4f3abe79f11f5455c18f49b6209a9412b5d235ba1850ffab221cdaa",
+          "access": "record",
+          "delivery": "official_electronic_source_mirror_hash_pinned"
+        }
+      ],
+      "sourceCountyRows": 589,
+      "sourceParentScopes": 26,
+      "parentName": "褔興鄉",
+      "electronicArchiveParentName": "福興鄉",
+      "sum": {
+        "registered_voters": 40,
+        "ballots_cast": 13,
+        "valid_votes": 13,
+        "invalid_votes": 0
+      }
+    },
+    "president": {
+      "path": "assets/village-elections/2008-president-regional/10007.json",
+      "rows": [
+        {
+          "id": "03:007:00:005:0084",
+          "geoId": "10007060009",
+          "nameOfficial": "番婆村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0084",
+          "statistics": {
+            "registered_voters": 2144,
+            "ballots_cast": 1530,
+            "valid_votes": 1522,
+            "invalid_votes": 8
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              688
+            ],
+            [
+              "00:000:01:2",
+              834
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0085",
+          "geoId": "10007060003",
+          "nameOfficial": "大崙村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0085",
+          "statistics": {
+            "registered_voters": 1138,
+            "ballots_cast": 873,
+            "valid_votes": 862,
+            "invalid_votes": 11
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              351
+            ],
+            [
+              "00:000:01:2",
+              511
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0086",
+          "geoId": "10007060004",
+          "nameOfficial": "外埔村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0086",
+          "statistics": {
+            "registered_voters": 1164,
+            "ballots_cast": 890,
+            "valid_votes": 881,
+            "invalid_votes": 9
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              472
+            ],
+            [
+              "00:000:01:2",
+              409
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0087",
+          "geoId": "10007060007",
+          "nameOfficial": "三汴村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0087",
+          "statistics": {
+            "registered_voters": 1271,
+            "ballots_cast": 979,
+            "valid_votes": 965,
+            "invalid_votes": 14
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              503
+            ],
+            [
+              "00:000:01:2",
+              462
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0088",
+          "geoId": "10007060008",
+          "nameOfficial": "萬豐村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0088",
+          "statistics": {
+            "registered_voters": 743,
+            "ballots_cast": 600,
+            "valid_votes": 594,
+            "invalid_votes": 6
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              276
+            ],
+            [
+              "00:000:01:2",
+              318
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0089",
+          "geoId": "10007060005",
+          "nameOfficial": "外中村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0089",
+          "statistics": {
+            "registered_voters": 1166,
+            "ballots_cast": 889,
+            "valid_votes": 881,
+            "invalid_votes": 8
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              505
+            ],
+            [
+              "00:000:01:2",
+              376
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0090",
+          "geoId": "10007060006",
+          "nameOfficial": "元中村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0090",
+          "statistics": {
+            "registered_voters": 1149,
+            "ballots_cast": 916,
+            "valid_votes": 904,
+            "invalid_votes": 12
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              431
+            ],
+            [
+              "00:000:01:2",
+              473
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0091",
+          "geoId": "10007060010",
+          "nameOfficial": "橋頭村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0091",
+          "statistics": {
+            "registered_voters": 2374,
+            "ballots_cast": 1779,
+            "valid_votes": 1758,
+            "invalid_votes": 21
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              801
+            ],
+            [
+              "00:000:01:2",
+              957
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0092",
+          "geoId": "10007060002",
+          "nameOfficial": "社尾村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0092",
+          "statistics": {
+            "registered_voters": 1386,
+            "ballots_cast": 972,
+            "valid_votes": 963,
+            "invalid_votes": 9
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              457
+            ],
+            [
+              "00:000:01:2",
+              506
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0093",
+          "geoId": "10007060001",
+          "nameOfficial": "番社村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0093",
+          "statistics": {
+            "registered_voters": 1308,
+            "ballots_cast": 1025,
+            "valid_votes": 1015,
+            "invalid_votes": 10
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              665
+            ],
+            [
+              "00:000:01:2",
+              350
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0094",
+          "geoId": "10007060021",
+          "nameOfficial": "同安村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0094",
+          "statistics": {
+            "registered_voters": 2180,
+            "ballots_cast": 1609,
+            "valid_votes": 1592,
+            "invalid_votes": 17
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              750
+            ],
+            [
+              "00:000:01:2",
+              842
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0095",
+          "geoId": "10007060022",
+          "nameOfficial": "西勢村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0095",
+          "statistics": {
+            "registered_voters": 1793,
+            "ballots_cast": 1419,
+            "valid_votes": 1404,
+            "invalid_votes": 15
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              635
+            ],
+            [
+              "00:000:01:2",
+              769
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0096",
+          "geoId": "10007060011",
+          "nameOfficial": "秀厝村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0096",
+          "statistics": {
+            "registered_voters": 2209,
+            "ballots_cast": 1648,
+            "valid_votes": 1636,
+            "invalid_votes": 12
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              746
+            ],
+            [
+              "00:000:01:2",
+              890
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0097",
+          "geoId": "10007060012",
+          "nameOfficial": "鎮平村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0097",
+          "statistics": {
+            "registered_voters": 1114,
+            "ballots_cast": 817,
+            "valid_votes": 812,
+            "invalid_votes": 5
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              355
+            ],
+            [
+              "00:000:01:2",
+              457
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0098",
+          "geoId": "10007060013",
+          "nameOfficial": "三和村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0098",
+          "statistics": {
+            "registered_voters": 1020,
+            "ballots_cast": 774,
+            "valid_votes": 765,
+            "invalid_votes": 9
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              485
+            ],
+            [
+              "00:000:01:2",
+              280
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0099",
+          "geoId": "10007060014",
+          "nameOfficial": "麥厝村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0099",
+          "statistics": {
+            "registered_voters": 2194,
+            "ballots_cast": 1551,
+            "valid_votes": 1532,
+            "invalid_votes": 19
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              824
+            ],
+            [
+              "00:000:01:2",
+              708
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0100",
+          "geoId": "10007060015",
+          "nameOfficial": "廈粘村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0100",
+          "statistics": {
+            "registered_voters": 1860,
+            "ballots_cast": 1375,
+            "valid_votes": 1371,
+            "invalid_votes": 4
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              568
+            ],
+            [
+              "00:000:01:2",
+              803
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0101",
+          "geoId": "10007060016",
+          "nameOfficial": "頂粘村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0101",
+          "statistics": {
+            "registered_voters": 2118,
+            "ballots_cast": 1565,
+            "valid_votes": 1548,
+            "invalid_votes": 17
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              621
+            ],
+            [
+              "00:000:01:2",
+              927
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0102",
+          "geoId": "10007060017",
+          "nameOfficial": "福寶村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0102",
+          "statistics": {
+            "registered_voters": 1217,
+            "ballots_cast": 898,
+            "valid_votes": 878,
+            "invalid_votes": 20
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              297
+            ],
+            [
+              "00:000:01:2",
+              581
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0103",
+          "geoId": "10007060018",
+          "nameOfficial": "二港村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0103",
+          "statistics": {
+            "registered_voters": 1294,
+            "ballots_cast": 980,
+            "valid_votes": 971,
+            "invalid_votes": 9
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              403
+            ],
+            [
+              "00:000:01:2",
+              568
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0104",
+          "geoId": "10007060019",
+          "nameOfficial": "福興村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0104",
+          "statistics": {
+            "registered_voters": 3194,
+            "ballots_cast": 2342,
+            "valid_votes": 2315,
+            "invalid_votes": 27
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              1047
+            ],
+            [
+              "00:000:01:2",
+              1268
+            ]
+          ]
+        },
+        {
+          "id": "03:007:00:005:0105",
+          "geoId": "10007060020",
+          "nameOfficial": "福南村",
+          "townCode": "10007060",
+          "sourceTownOfficial": null,
+          "originalCECRISTownCode": null,
+          "originalReportingCode": "0105",
+          "statistics": {
+            "registered_voters": 2285,
+            "ballots_cast": 1653,
+            "valid_votes": 1631,
+            "invalid_votes": 22
+          },
+          "votes": [
+            [
+              "00:000:01:1",
+              692
+            ],
+            [
+              "00:000:01:2",
+              939
+            ]
+          ]
+        }
+      ],
+      "rawSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_007_00_000_0000.json",
+          "sha256": "d52f4da2e3c4fa258f58be30bdbde0bb74e4c6cc24a908ffc110ee3bc881f8bd",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_007_00_000_0000.json",
+          "sha256": "f9b664d2538aebe102f959ac437903838d12ebba177a837fbed74135434e7b2c",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/D/03_007_00_000_0000.json",
+          "sha256": "02c682fcc5b949a583b2efdf2042be5d73298d9fa08cfa4d774eb17509c7e4b4",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%2012%E4%BB%BB%E7%B8%BD%E7%B5%B1/elbase.csv",
+          "sha256": "32474b1c461720b24ccd2bf69b812610088d11cc003da945e4d0c727bd6d1399",
+          "access": "record",
+          "delivery": "official_electronic_source_mirror_hash_pinned"
+        }
+      ],
+      "sourceCountyRows": 589,
+      "sourceParentScopes": 26,
+      "parentName": "褔興鄉",
+      "electronicArchiveParentName": "福興鄉",
+      "sum": {
+        "registered_voters": 36321,
+        "ballots_cast": 27084,
+        "valid_votes": 26800,
+        "invalid_votes": 284
+      }
+    }
+  },
+  "delta": {
+    "referenceLinks": 88,
+    "legalBoundaryLinks": 0,
+    "voteCellsPreserved": 594,
+    "statsPreserved": 352,
+    "sourceUnitsAdded": 0,
+    "zeroRows": 31
+  }
+}

@@ -1,0 +1,3088 @@
+{
+  "schemaVersion": 1,
+  "reviewBase": "79f8d08abf1c2a863828c19fc3392ec00b23992d",
+  "actualOnlineMain": "b17c98b2c5ffd8d4b0b0caa0f162ed18f430ac3b",
+  "classification": "Existing formal legal text/seat-quota data reuse only; no historical polygon certification; no new data or map",
+  "release": {
+    "releasePR": 1388,
+    "releaseHead": "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+    "mergeSha": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+    "regressionRun": 51919095982,
+    "visualRun": 51919095905,
+    "pagesRun": 51920747585,
+    "verifyLiveRun": 51920749488,
+    "status": "success"
+  },
+  "originalPRs": [
+    {
+      "number": 346,
+      "head": "055078b39865e7137268eb913affff30144c7862",
+      "scope": "发现中选会1991-10-22 第36475号选举公告原刊（司法院公报第33卷第12期印21–25页），补交25县市56区、299条明列行政归属、9个整县市区、219原印席次；原印16组19个妇保席，另9组留白且不足门槛。逐区与既有1991库存相符；保留12个区与1996数字参考的原字差异，不把1991原文直接用于裁定1996。附定位、指纹、25县市任务映射与复算脚本，6项已有回归通过。与 #344 分党输入、#345 后届开票不同；仅研究文件，不改生产或公共审计，不合并、不部署。",
+      "files": [
+        {
+          "n": 346,
+          "path": "reports/research-handoffs/20261207-assembly91-official-election-notice.md",
+          "original": "4ed44ecdee267256dc9c0e49855197d94ced793d",
+          "current": "2beac1f538c457ea2f80a8ee094c681827c78e90",
+          "archivedNew": false,
+          "originalRetainedAsPrefix": true
+        },
+        {
+          "n": 346,
+          "path": "sources/history-expansion/research/1991-assembly-official-election-notice/comparison.json",
+          "original": "487d9d06cc5ae3b927efa32567ffd9aeab2f689c",
+          "current": "487d9d06cc5ae3b927efa32567ffd9aeab2f689c",
+          "archivedNew": false,
+          "originalRetainedAsPrefix": false
+        },
+        {
+          "n": 346,
+          "path": "sources/history-expansion/research/1991-assembly-official-election-notice/districts.tsv",
+          "original": "749d08f59dcf7aa2e9f9fa6cf85d324fd6daef30",
+          "current": "749d08f59dcf7aa2e9f9fa6cf85d324fd6daef30",
+          "archivedNew": false,
+          "originalRetainedAsPrefix": false
+        },
+        {
+          "n": 346,
+          "path": "sources/history-expansion/research/1991-assembly-official-election-notice/groups.tsv",
+          "original": "b71485aaad3c3bb74ee01fbbddc0780a08857386",
+          "current": "b71485aaad3c3bb74ee01fbbddc0780a08857386",
+          "archivedNew": false,
+          "originalRetainedAsPrefix": false
+        },
+        {
+          "n": 346,
+          "path": "sources/history-expansion/research/1991-assembly-official-election-notice/source.json",
+          "original": "b1fddec69466b6e111aa65e1100fa05af512dc94",
+          "current": "b1fddec69466b6e111aa65e1100fa05af512dc94",
+          "archivedNew": false,
+          "originalRetainedAsPrefix": false
+        },
+        {
+          "n": 346,
+          "path": "sources/history-expansion/research/1991-assembly-official-election-notice/verify.py",
+          "original": "de79ff40a154a7f43dbbbcfe2027a53054a92abb",
+          "current": "de79ff40a154a7f43dbbbcfe2027a53054a92abb",
+          "archivedNew": false,
+          "originalRetainedAsPrefix": false
+        }
+      ]
+    },
+    {
+      "number": 350,
+      "head": "f5c92b3330317898e8c5afbd2d651236b9bf7fda",
+      "scope": "1998-09-30 中选会第 79101 号公告（司法院公报 40 卷 11 期 pp102–105），以第 247 次会议同期记录补充 1 月改划原台北县背景。29 区 168 区域席与现库逐区一致，台北市/原台北县 41 个乡镇市区归属相符；高雄市 11 个归属不重复计算 #208。直接转录 12 个县市级妇保组共 14 席（台北市 2、原台北县 2、原高雄市 1 为共享），平地/山地各 4，全国不分区 41、侨选 8；后两类妇保按各自名单分配计算，不混算49席，不混入独立名单票。\\n\\n附逐页结构化数据和原件 SHA-256、受影响的任务 ID、验算程序与交接；原件对账及 9 项回归通过。不声称核实矢量、当选名册、投票统计或当前上线；不修改正式数据、main、公共审计和网页。",
+      "files": [
+        {
+          "n": 350,
+          "path": "reports/research-handoffs/20261207-legislative1998-statutory-notice.md",
+          "original": "82345830d1a39df6add67c29fd70fdfaa95ff690",
+          "current": "82345830d1a39df6add67c29fd70fdfaa95ff690",
+          "archivedNew": true,
+          "originalRetainedAsPrefix": false
+        },
+        {
+          "n": 350,
+          "path": "sources/history-expansion/research/1998-legislative-statutory-notice/statutory-notice.json",
+          "original": "340f4341b4937fa919b2f43a2c6e057ecc73e782",
+          "current": "340f4341b4937fa919b2f43a2c6e057ecc73e782",
+          "archivedNew": false,
+          "originalRetainedAsPrefix": false
+        },
+        {
+          "n": 350,
+          "path": "sources/history-expansion/research/1998-legislative-statutory-notice/verify.py",
+          "original": "1efe688939fcbaee3c215f638dbd5242f7341381",
+          "current": "1efe688939fcbaee3c215f638dbd5242f7341381",
+          "archivedNew": true,
+          "originalRetainedAsPrefix": false
+        }
+      ]
+    },
+    {
+      "number": 352,
+      "head": "da46319d2d69a19e98de3fca324ad0a2f1391966",
+      "scope": "第79106号原公告（司法公报40卷11期印106页）可补上现库缺的11个区域妇保值，各1席；两个合设少数民族选区原表空白，按当届门槛分列不适用。13个议员选区96席、23个书面区划归属以及两市各1个市长席与现库对账。第234次原决议还证实原高雄市1994第4／5区并为1998第4区、旧第6区改称第5区；保留第247次会议回引的会议编号差异，不误用1997初拟席次。\\n\\n附独立研究JSON、原件页码/指纹、跨届表和复算；17项回归通过。不重复同日民代 #350/#351，未改正式数据、公开审计或网页。",
+      "files": [
+        {
+          "n": 352,
+          "path": "reports/research-handoffs/20261207-metro-council-1998-statutory-notice.md",
+          "original": "4a7bbbb6a53dda87d521a74d0e6ba029c5d28745",
+          "current": "4a7bbbb6a53dda87d521a74d0e6ba029c5d28745",
+          "archivedNew": true,
+          "originalRetainedAsPrefix": false
+        },
+        {
+          "n": 352,
+          "path": "sources/history-expansion/research/1998-metro-council-statutory-notice/evidence.json",
+          "original": "060a5afd010a8e49e2cd9a7c99d53d48d0d3d09f",
+          "current": "060a5afd010a8e49e2cd9a7c99d53d48d0d3d09f",
+          "archivedNew": false,
+          "originalRetainedAsPrefix": false
+        },
+        {
+          "n": 352,
+          "path": "sources/history-expansion/research/1998-metro-council-statutory-notice/verify.py",
+          "original": "4282eab3a4abdd05979d0e2a9861734a0b61708d",
+          "current": "4282eab3a4abdd05979d0e2a9861734a0b61708d",
+          "archivedNew": true,
+          "originalRetainedAsPrefix": false
+        }
+      ]
+    }
+  ],
+  "actualOnline": {
+    "checkedAt": "2026-12-26T09:31Z",
+    "verifiedByRoot": true,
+    "files": [
+      {
+        "path": "sources/history-expansion/national-assembly-1991-1996-regional-scope-crosswalk.json",
+        "blob": "e8d78daabbcb700b85f8e2daf4835d0218dfb97b",
+        "bytes": 112204,
+        "status": 200,
+        "exact": true
+      },
+      {
+        "path": "assets/history-legislative-1998.json",
+        "blob": "0271246eda49bf9448249ecfd5877be89326eaa6",
+        "bytes": 4049664,
+        "status": 200,
+        "exact": true
+      },
+      {
+        "path": "assets/history-local-1998.json",
+        "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+        "bytes": 2316629,
+        "status": 200,
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/1998-legislative-statutory-notice/statutory-notice.json",
+        "blob": "340f4341b4937fa919b2f43a2c6e057ecc73e782",
+        "bytes": 26768,
+        "status": 200,
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/1998-metro-council-statutory-notice/evidence.json",
+        "blob": "060a5afd010a8e49e2cd9a7c99d53d48d0d3d09f",
+        "bytes": 13903,
+        "status": 200,
+        "exact": true
+      }
+    ]
+  },
+  "scopeRuntimeCompatibility": {
+    "same346": true,
+    "same352": true,
+    "same350": true,
+    "oldCoverageBlob": "ad59c0b74a158b812cef9b2effd6e36b5d86178e",
+    "newCoverageBlob": "cc7fecbb4adc305b8a989aba38d54a3482124e8c",
+    "oldLocalBlob": "e19d92090d2d88e2d6affb0731770a937f700dad",
+    "newLocalBlob": "631f3a24b75431e2e2efffc8343cd47cdc156993",
+    "legislativeBlob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+  },
+  "pr346": {
+    "actualRuntime": {
+      "national": {
+        "districts": 56,
+        "explicitAdministrativeNames": 299,
+        "wholeCountyDistricts": 9,
+        "geometryVerified": 0
+      },
+      "county": [
+        [
+          "台北市",
+          {
+            "districts": 3,
+            "explicitAdministrativeNames": 12,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "原高雄市",
+          {
+            "districts": 2,
+            "explicitAdministrativeNames": 11,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "新北市／台北县",
+          {
+            "districts": 7,
+            "explicitAdministrativeNames": 29,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "基隆市",
+          {
+            "districts": 1,
+            "explicitAdministrativeNames": 0,
+            "wholeCountyDistricts": 1,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "宜蘭县",
+          {
+            "districts": 2,
+            "explicitAdministrativeNames": 12,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "桃园市／桃园县",
+          {
+            "districts": 5,
+            "explicitAdministrativeNames": 13,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "新竹县",
+          {
+            "districts": 1,
+            "explicitAdministrativeNames": 0,
+            "wholeCountyDistricts": 1,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "新竹市",
+          {
+            "districts": 1,
+            "explicitAdministrativeNames": 0,
+            "wholeCountyDistricts": 1,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "苗栗县",
+          {
+            "districts": 2,
+            "explicitAdministrativeNames": 18,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "原台中县",
+          {
+            "districts": 4,
+            "explicitAdministrativeNames": 21,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "原台中市",
+          {
+            "districts": 2,
+            "explicitAdministrativeNames": 8,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "彰化县",
+          {
+            "districts": 4,
+            "explicitAdministrativeNames": 26,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "南投县",
+          {
+            "districts": 2,
+            "explicitAdministrativeNames": 13,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "云林县",
+          {
+            "districts": 2,
+            "explicitAdministrativeNames": 20,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "嘉義县",
+          {
+            "districts": 2,
+            "explicitAdministrativeNames": 18,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "嘉義市",
+          {
+            "districts": 1,
+            "explicitAdministrativeNames": 0,
+            "wholeCountyDistricts": 1,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "原台南县",
+          {
+            "districts": 2,
+            "explicitAdministrativeNames": 31,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "原台南市",
+          {
+            "districts": 2,
+            "explicitAdministrativeNames": 7,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "原高雄县",
+          {
+            "districts": 4,
+            "explicitAdministrativeNames": 27,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "屏东县",
+          {
+            "districts": 2,
+            "explicitAdministrativeNames": 33,
+            "wholeCountyDistricts": 0,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "花莲县",
+          {
+            "districts": 1,
+            "explicitAdministrativeNames": 0,
+            "wholeCountyDistricts": 1,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "台东县",
+          {
+            "districts": 1,
+            "explicitAdministrativeNames": 0,
+            "wholeCountyDistricts": 1,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "澎湖县",
+          {
+            "districts": 1,
+            "explicitAdministrativeNames": 0,
+            "wholeCountyDistricts": 1,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "金门县",
+          {
+            "districts": 1,
+            "explicitAdministrativeNames": 0,
+            "wholeCountyDistricts": 1,
+            "geometryVerified": 0
+          }
+        ],
+        [
+          "连江县",
+          {
+            "districts": 1,
+            "explicitAdministrativeNames": 0,
+            "wholeCountyDistricts": 1,
+            "geometryVerified": 0
+          }
+        ]
+      ],
+      "pins": [
+        [
+          "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json",
+          "d7c4bf88c55eac0503fc4cbbe21f633b7348a4e6"
+        ],
+        [
+          "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+          "6ab93dd92f910000d9481ea68ffa4664bbd270d1"
+        ],
+        [
+          "sources/history-expansion/national-assembly-taipei-1991-official.json",
+          "5aa047f75e035523aa0a100491b729dbafd63ed0"
+        ],
+        [
+          "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+          "b3ce7bad242f58226f8659192e7842e0fc5f2093"
+        ],
+        [
+          "reports/history-expansion-national-assembly-1991-roster-inventory.json",
+          "97146f419f5bdb14da3c5f088b8189696529463f"
+        ],
+        [
+          "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+          "22a0646a4d37de5eff86a37a5757781b4e0d7942"
+        ]
+      ]
+    },
+    "originalVsFormalScopeComparison": [
+      {
+        "key": "台北市|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "台北市|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "台北市|3",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "高雄市|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "高雄市|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "台北縣|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "台北縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "台北縣|3",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "台北縣|4",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "台北縣|5",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "台北縣|6",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "台北縣|7",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 21,
+        "formalPage": 22
+      },
+      {
+        "key": "宜蘭縣|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 22
+      },
+      {
+        "key": "宜蘭縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 22
+      },
+      {
+        "key": "桃園縣|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 22
+      },
+      {
+        "key": "桃園縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "桃園縣|3",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "桃園縣|4",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "桃園縣|5",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "新竹縣|",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "苗栗縣|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "苗栗縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "台中縣|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "台中縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "台中縣|3",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "台中縣|4",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "彰化縣|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "彰化縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "彰化縣|3",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "彰化縣|4",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "南投縣|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "南投縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "雲林縣|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "雲林縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "嘉義縣|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "嘉義縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 22,
+        "formalPage": 23
+      },
+      {
+        "key": "台南縣|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 23
+      },
+      {
+        "key": "台南縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      },
+      {
+        "key": "高雄縣|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      },
+      {
+        "key": "高雄縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      },
+      {
+        "key": "高雄縣|3",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      },
+      {
+        "key": "高雄縣|4",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      },
+      {
+        "key": "屏東縣|1",
+        "present": true,
+        "scopeMatch": false,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      },
+      {
+        "key": "屏東縣|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      },
+      {
+        "key": "台東縣|",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      },
+      {
+        "key": "花蓮縣|",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      },
+      {
+        "key": "澎湖縣|",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      },
+      {
+        "key": "基隆市|",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 22
+      },
+      {
+        "key": "新竹市|",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 22
+      },
+      {
+        "key": "台中市|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 22
+      },
+      {
+        "key": "台中市|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 22
+      },
+      {
+        "key": "嘉義市|",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 22
+      },
+      {
+        "key": "台南市|1",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 22
+      },
+      {
+        "key": "台南市|2",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 22
+      },
+      {
+        "key": "金門縣|",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      },
+      {
+        "key": "連江縣|",
+        "present": true,
+        "scopeMatch": true,
+        "seatMatch": true,
+        "originalPage": 23,
+        "formalPage": 24
+      }
+    ],
+    "seats": 219,
+    "regionalQuotaEvidence": {
+      "groups": 25,
+      "districts": 56,
+      "seats": 219,
+      "womenReservedSeatsDerivedTotal": 19,
+      "statusBreakdown": {
+        "quota-derived-from-official-seat-source": [
+          25,
+          56,
+          19
+        ]
+      },
+      "statusBreakdownOrder": [
+        "groups",
+        "districts",
+        "womenReservedSeatsDerived"
+      ],
+      "totalStatus": "official-regional-notice-verified-list-input-pending"
+    },
+    "printedPositiveQuotaGroups": 16,
+    "blankBelowThresholdGroups": 9,
+    "nonregionalSeats": [
+      {
+        "ballot": "plains",
+        "rawElectorate": "自由地區平地山胞",
+        "seats": 3,
+        "printedPage": 24
+      },
+      {
+        "ballot": "mountain",
+        "rawElectorate": "自由地區山地山胞",
+        "seats": 3,
+        "printedPage": 24
+      },
+      {
+        "ballot": "overseas",
+        "rawElectorate": "僑居國外國民",
+        "seats": 20,
+        "printedPage": 24,
+        "womenMinimumPerParty": "5–10名至少1人；超過10名，每滿10名增1人；無逐黨席次"
+      },
+      {
+        "ballot": "national",
+        "rawElectorate": "全國不分區",
+        "seats": 80,
+        "printedPage": 24,
+        "womenMinimumPerParty": "5–10名至少1人；超過10名，每滿10名增1人；無逐黨席次"
+      }
+    ],
+    "scopeConflict": {
+      "county": "屏東縣",
+      "district": 1,
+      "oldPrTranscription": "三地鄉",
+      "currentFormalTranscription": "三地門鄉",
+      "reference1996Raw": "地門鄉",
+      "notResolved": true
+    },
+    "originalPrintedPageLocatorDifference": "Original #346 p21–23; existing formal crosswalk locators p22–24. Retain both source transcriptions/locator controls; original image not reopened.",
+    "sourceStatus": "Judicial source file failed direct HTTP503 earlier; old originally visually verified research transcription accepted as old evidence only; not a new independent original-image review."
+  },
+  "pr350": {
+    "runtimeRows": [
+      [
+        "台北市第1选区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "台北市第2选区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "高雄市第1选区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "高雄市第2选区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "台北县第1选区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "台北县第2选区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "台北县第3选区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "宜兰县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "桃园县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "新竹县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "苗栗县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "台中县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "彰化县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "南投县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "云林县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "嘉义县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "台南县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "高雄县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "屏东县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "台东县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "花莲县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "澎湖县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "基隆市选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "新竹市选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "台中市选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "嘉义市选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "台南市选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "金门县选举区",
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        "连江县选举区",
+        true,
+        true,
+        true,
+        true
+      ]
+    ],
+    "regionalContests": 29,
+    "regionalSeats": 168,
+    "quotaGroups": 25,
+    "regionalWomenSeats": 14,
+    "unchangedVoteRows": true,
+    "unchangedCandidateRows": true,
+    "nonregionalArchive": [
+      {
+        "electorate": "plains",
+        "scope_raw": "自由地區平地原住民",
+        "seats": 4,
+        "gazette_page": 104,
+        "printed_women_quota": null,
+        "quota_evidence": "blank_in_notice",
+        "separate_direct_ballot": true
+      },
+      {
+        "electorate": "mountain",
+        "scope_raw": "自由地區山地原住民",
+        "seats": 4,
+        "gazette_page": 104,
+        "printed_women_quota": null,
+        "quota_evidence": "blank_in_notice",
+        "separate_direct_ballot": true
+      },
+      {
+        "electorate": "overseas",
+        "scope_raw": "僑居國外國民",
+        "seats": 8,
+        "gazette_page": 104,
+        "printed_women_quota": null,
+        "quota_evidence": "per_party_rule",
+        "women_rule": {
+          "denominator": "party_allocated_overseas_seats",
+          "minimum_threshold": 5,
+          "minimum_at_threshold": 1
+        },
+        "separate_direct_ballot": false
+      },
+      {
+        "electorate": "national",
+        "scope_raw": "全國不分區",
+        "seats": 41,
+        "gazette_page": 104,
+        "printed_women_quota": null,
+        "quota_evidence": "per_party_rule",
+        "women_rule": {
+          "denominator": "party_allocated_national_seats",
+          "range_5_through_10_minimum": 1,
+          "above_10_full_10_minimum": 1
+        },
+        "separate_direct_ballot": false
+      }
+    ],
+    "sourceStatus": "Judicial original PDF HTTP503 earlier; prior CEC 247 meeting independently downloaded exact fingerprint as corroboration, not original election notice. Do not certify national/overseas per-party roster, map geometry or new seats."
+  },
+  "pr352": {
+    "runtime": [
+      {
+        "id": "1998-council:台北市:regional:第1选举区",
+        "seatMatch": true,
+        "seats": 10,
+        "printed": 1,
+        "runtime": 1,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "北投區",
+          "士林區"
+        ],
+        "scopeRuntime": [
+          "北投区",
+          "士林区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:台北市:regional:第2选举区",
+        "seatMatch": true,
+        "seats": 7,
+        "printed": 1,
+        "runtime": 1,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "內湖區",
+          "南港區"
+        ],
+        "scopeRuntime": [
+          "内湖区",
+          "南港区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:台北市:regional:第3选举区",
+        "seatMatch": true,
+        "seats": 9,
+        "printed": 1,
+        "runtime": 1,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "松山區",
+          "信義區"
+        ],
+        "scopeRuntime": [
+          "信义区",
+          "松山区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:台北市:regional:第4选举区",
+        "seatMatch": true,
+        "seats": 7,
+        "printed": 1,
+        "runtime": 1,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "中山區",
+          "大同區"
+        ],
+        "scopeRuntime": [
+          "中山区",
+          "大同区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:台北市:regional:第5选举区",
+        "seatMatch": true,
+        "seats": 7,
+        "printed": 1,
+        "runtime": 1,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "中正區",
+          "萬華區"
+        ],
+        "scopeRuntime": [
+          "万华区",
+          "中正区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:台北市:regional:第6选举区",
+        "seatMatch": true,
+        "seats": 11,
+        "printed": 1,
+        "runtime": 1,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "大安區",
+          "文山區"
+        ],
+        "scopeRuntime": [
+          "大安区",
+          "文山区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:台北市:indigenous:原住民选区",
+        "seatMatch": true,
+        "seats": 1,
+        "printed": null,
+        "runtime": 0,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "原住民"
+        ],
+        "scopeRuntime": [
+          "万华区",
+          "中山区",
+          "中正区",
+          "信义区",
+          "内湖区",
+          "北投区",
+          "南港区",
+          "士林区",
+          "大同区",
+          "大安区",
+          "文山区",
+          "松山区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:高雄市:regional:第1选举区",
+        "seatMatch": true,
+        "seats": 5,
+        "printed": 1,
+        "runtime": 1,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "鹽埕區",
+          "鼓山區",
+          "旗津區"
+        ],
+        "scopeRuntime": [
+          "旗津区",
+          "盐埕区",
+          "鼓山区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:高雄市:regional:第2选举区",
+        "seatMatch": true,
+        "seats": 9,
+        "printed": 1,
+        "runtime": 1,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "左營區",
+          "楠梓區"
+        ],
+        "scopeRuntime": [
+          "左营区",
+          "楠梓区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:高雄市:regional:第3选举区",
+        "seatMatch": true,
+        "seats": 10,
+        "printed": 1,
+        "runtime": 1,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "三民區"
+        ],
+        "scopeRuntime": [
+          "三民区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:高雄市:regional:第4选举区",
+        "seatMatch": true,
+        "seats": 9,
+        "printed": 1,
+        "runtime": 1,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "新興區",
+          "前金區",
+          "苓雅區"
+        ],
+        "scopeRuntime": [
+          "前金区",
+          "新兴区",
+          "苓雅区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:高雄市:regional:第5选举区",
+        "seatMatch": true,
+        "seats": 10,
+        "printed": 1,
+        "runtime": 1,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "前鎮區",
+          "小港區"
+        ],
+        "scopeRuntime": [
+          "前镇区",
+          "小港区"
+        ],
+        "referenceGeometryNotClaimed": true
+      },
+      {
+        "id": "1998-council:高雄市:indigenous:原住民选区",
+        "seatMatch": true,
+        "seats": 1,
+        "printed": null,
+        "runtime": 0,
+        "scopeMatch": true,
+        "scopeAsPrinted": [
+          "原住民"
+        ],
+        "scopeRuntime": [
+          "三民区",
+          "前金区",
+          "前镇区",
+          "小港区",
+          "左营区",
+          "新兴区",
+          "旗津区",
+          "楠梓区",
+          "盐埕区",
+          "苓雅区",
+          "鼓山区"
+        ],
+        "referenceGeometryNotClaimed": true
+      }
+    ],
+    "seatCount": 96,
+    "positiveReserved": 11,
+    "blankBelowThreshold": 2,
+    "regionalAdministrativeMembers": 23,
+    "mayors": [
+      [
+        "1998-mayor:台北市:regional:台北市",
+        1
+      ],
+      [
+        "1998-mayor:高雄市:regional:高雄市",
+        1
+      ]
+    ],
+    "boundaryChanges": {
+      "city": "高雄市",
+      "changeAnnouncementDate": "1997-12-05",
+      "changeAnnouncementNumber": "八十六中選一字第74143號",
+      "changeAnnouncementRetrieved": false,
+      "meetingNumberDirect": 234,
+      "meetingNumberIn246Reference": 234,
+      "meetingNumberIn247Reference": 243,
+      "note": "第234次第三案直接决议；第247次回引记243，保留其差异，不把1997年7月户籍的试算席次作1994或1998法定席次。"
+    },
+    "sourceStatus": "Judicial original PDF HTTP503 earlier; three archived CEC contemporary meeting originals previously re-fetched exact; original printed blank remains distinct from legal runtime 0 below threshold."
+  },
+  "retained": {
+    "346": {
+      "originalKeys": [
+        "6fbb2af25af496ca35304ba0",
+        "366fddef21c9de752c74af3d",
+        "42ef3ef85da6e429c1cb5516",
+        "1d5fc9f24d5dc6cf89dbe264",
+        "64982e32f8f80ccd31854546",
+        "b594c3df9ad64affb10ad37c",
+        "af5a436c4418b4f6031f40ff",
+        "33e49ea50ebbb6712dfe2510",
+        "9b528d04c55f332d622bc95b",
+        "dfc1058c00d385fe547ecbcd",
+        "50c59fabe2f4755b19858fa5",
+        "2b1ab348e676fbb5c1672c54",
+        "b355c62bae3ce6431e1d08c8",
+        "3f28db27a2ac00bd612ad7b5",
+        "cb8dc9325cffbf37659a93ac",
+        "2316f13941d244364e2f6390",
+        "6ddc5c448b04540457a6d1ae",
+        "28ea20bd5b7dbe206643ed5a",
+        "f783b05b31fae24d3dcba20a",
+        "80b42ffdc4792f1a8c8dedc8",
+        "feb4ae875139c634fd944868",
+        "3a9b8a943d3dcb1b51470589",
+        "cce8f5ca0f7a00928c5e7761",
+        "ae5bd5b96dad4b871ba6cc8c",
+        "ede2277ebc2b00668ba98d3b",
+        "f257fe706b6b68658c319d51",
+        "e714481c7c6dee303810b6af",
+        "25636cafe7a826a70a348423",
+        "780cf625417d44ddf67bf043",
+        "0b25f6144bb9de43d22326b5",
+        "025f4cf2f7f3aea84882903d",
+        "6df6d342cc671bc0488788fa",
+        "664967b3aad79bf9aa57ab30",
+        "a73e96aacb4e6b7c4a28904c",
+        "086b0a86760f18e9b23b2dfe",
+        "7a2c0222fea0dcda64e26d83",
+        "a9ae3f0d8d1477610ec401df",
+        "9adf02703bc16153820368c1",
+        "1ba355c3a6ba73550b79d0b6",
+        "881195dec2e45441e32b7d16",
+        "bec987731b82c57458ff0f05",
+        "228257359b41fe3ed91a583a",
+        "24e8592770b1a48e9a7fb6a1",
+        "3e3eb1318b1c2d07dabca1b1",
+        "20abc181024f19a6f97faff5",
+        "fc302abdbf0fb7e2718f4d56",
+        "ace347997292bea94e1fa301",
+        "c080faea0f08c13f30769e85",
+        "5fff7d2e8ab78596701ed731",
+        "8aa5255b8d8892167a10c8e0",
+        "a879e4b75586064855a041ca"
+      ],
+      "activeRows": [
+        {
+          "taskId": "025f4cf2f7f3aea84882903d",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "嘉义市",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "086b0a86760f18e9b23b2dfe",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "原台南市",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "1ba355c3a6ba73550b79d0b6",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "屏东县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "20abc181024f19a6f97faff5",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "澎湖县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "24e8592770b1a48e9a7fb6a1",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "台东县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "42ef3ef85da6e429c1cb5516",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "原高雄市",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": {
+            "checkedAt": "2026-12-06",
+            "state": "unresolved",
+            "researchPR": 180,
+            "researchPRs": [
+              180
+            ],
+            "checkedSources": [
+              {
+                "url": "https://web.cec.gov.tw/api/file/df3ca2f7-4aa5-4700-b8ce-568f95b94a2a.pdf",
+                "locator": "《高雄市選舉史》印刷134–137頁（PDF 1–4）；p134引高雄市選舉實錄p583；pp135–137引市選委會選舉結果清冊。區域候選人資料、投票四項與行政區名分開記錄。",
+                "sha256": "82022fa4c4b9acd0af5283aaf10a3c2f7ebe53ff559807b2f004ce2e21c49a8b",
+                "access": "本轮重新取得原页图像并核验"
+              },
+              {
+                "url": "https://web.cec.gov.tw/api/file/8a10703d-ba43-49b7-8293-7ba18d0d01cb.pdf",
+                "locator": "台灣省選務實錄表十三，印刷267頁（PDF 1），報表頁4。PDF第2頁非高雄市，不納入。",
+                "sha256": "5ad031ddf9df6b7f859db14da37522b80e542974d50dc82a65b704bba8f29cb8",
+                "access": "本轮重新取得原页图像并核验"
+              },
+              {
+                "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221670/08ffff65-fb5c-46f9-ae26-2b66c136ae25.pdf#page=45",
+                "locator": "《高雄市行政概況》表15，印刷35頁（PDF 45）；民政局數據。兩屆區域的選舉人數／實投：1991年875075／627839；1996年934369／729099。只做市級對帳。",
+                "sha256": "2016a9addb6752c390196e32ac43a7148ccc27f701eacc14bf312a11d416f8d1",
+                "access": "研究转录及指纹"
+              }
+            ],
+            "decision": "当届北区6、南区5个行政区文字成员吻合；未核历史矢量。",
+            "acceptance": "按实际运行及自动审计确认；原高雄市与原高雄县分开，少数民族市级统计不分摊、不计席次。"
+          },
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "50c59fabe2f4755b19858fa5",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "桃园市／桃园县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 5；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "5fff7d2e8ab78596701ed731",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "连江县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "64982e32f8f80ccd31854546",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新北市／台北县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 7；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "664967b3aad79bf9aa57ab30",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "原台南县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "6ddc5c448b04540457a6d1ae",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "苗栗县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "6fbb2af25af496ca35304ba0",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "台北市",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 3；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": {
+            "checkedAt": "2026-12-09",
+            "state": "unresolved",
+            "checkedSources": [
+              {
+                "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/01臺北市/02台北市第2選區選舉國大代表.pdf",
+                "locator": "1991-12-10台北市第二区公报第1页右侧区域候选人栏及选区范围",
+                "access": "原始公报渲染页直接目视；未取得PDF字节"
+              }
+            ],
+            "decision": "第2区12人姓名号次、12性别、12正式推荐与现有暂存名单匹配；确认4行政区组成，不核得票、当选、现任、统计及几何边界。全市其余50名仍待原页。",
+            "acceptance": "其余选区及独立最终票表、投票统计、任职和历史边界仍待核；不提升整组核心完整。",
+            "evidenceReport": "sources/history-expansion/research/1991-assembly-taipei-city-d2-bulletin/evidence.json"
+          },
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "780cf625417d44ddf67bf043",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "嘉义县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "9b528d04c55f332d622bc95b",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "宜兰县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "a879e4b75586064855a041ca",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "national",
+          "county": "全部地区",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "适用的历史测绘边界待独立核查；非地域名单不绘制边界。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "a9ae3f0d8d1477610ec401df",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "原高雄县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 4；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "ace347997292bea94e1fa301",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "金门县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "af5a436c4418b4f6031f40ff",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "基隆市",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "b355c62bae3ce6431e1d08c8",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "bec987731b82c57458ff0f05",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "花莲县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "cb8dc9325cffbf37659a93ac",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "cce8f5ca0f7a00928c5e7761",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "彰化县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 4；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "e714481c7c6dee303810b6af",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "云林县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "ede2277ebc2b00668ba98d3b",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "f783b05b31fae24d3dcba20a",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "原台中县",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 4；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "feb4ae875139c634fd944868",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "原台中市",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        }
+      ],
+      "mainExact": true,
+      "inactiveKeys": [
+        "366fddef21c9de752c74af3d",
+        "1d5fc9f24d5dc6cf89dbe264",
+        "b594c3df9ad64affb10ad37c",
+        "33e49ea50ebbb6712dfe2510",
+        "dfc1058c00d385fe547ecbcd",
+        "2b1ab348e676fbb5c1672c54",
+        "3f28db27a2ac00bd612ad7b5",
+        "2316f13941d244364e2f6390",
+        "28ea20bd5b7dbe206643ed5a",
+        "80b42ffdc4792f1a8c8dedc8",
+        "3a9b8a943d3dcb1b51470589",
+        "ae5bd5b96dad4b871ba6cc8c",
+        "f257fe706b6b68658c319d51",
+        "25636cafe7a826a70a348423",
+        "0b25f6144bb9de43d22326b5",
+        "6df6d342cc671bc0488788fa",
+        "a73e96aacb4e6b7c4a28904c",
+        "7a2c0222fea0dcda64e26d83",
+        "9adf02703bc16153820368c1",
+        "881195dec2e45441e32b7d16",
+        "228257359b41fe3ed91a583a",
+        "3e3eb1318b1c2d07dabca1b1",
+        "fc302abdbf0fb7e2718f4d56",
+        "c080faea0f08c13f30769e85",
+        "8aa5255b8d8892167a10c8e0"
+      ]
+    },
+    "350": {
+      "originalKeys": [
+        "002da145ca3ebc3cf1c2225e",
+        "061544ce770c255118ff2e1b",
+        "1453325e56152e26f0afab66",
+        "1d77c7bf50179159b12c4ec9",
+        "438b98af9122888530cf4ab4",
+        "527e73876e365f6c9c125543",
+        "7243606cc67f0d467b485cb7",
+        "7260c229f6eb394a2f2ba376",
+        "7a5361fc93041b3cb1068976",
+        "88378a9b02dffdad986f32b8",
+        "9ba9a06712d9a6cf1a6f7036",
+        "9c7f729e07e2cf469e8cb91c",
+        "9d0cbaea7c5468d3bfc59aaa",
+        "9d7807db299706c07b41497a",
+        "a5a4fd696785ec24562f6bb4",
+        "b27370fdb1e03481b9303524",
+        "b4c6a4717c8ce776672d8b88",
+        "b995eea57854b8b7a88e95bc",
+        "bc97313f750211a941294a79",
+        "c654a481d60027cede55c432",
+        "debe7427adeb98aaa2c2507f",
+        "e2e9a190f0371060137b90c7",
+        "e4c2db675dedf091272d0285",
+        "ed39f238895b904e3ee4dead",
+        "f00c2a79f4db1c7027b0d6de",
+        "ff28fa8ec49b2b559eb792cd"
+      ],
+      "activeRows": [
+        {
+          "taskId": "002da145ca3ebc3cf1c2225e",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "澎湖县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "061544ce770c255118ff2e1b",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "宜兰县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "1453325e56152e26f0afab66",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "原台中县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "1d77c7bf50179159b12c4ec9",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "原台南市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "438b98af9122888530cf4ab4",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "金门县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "527e73876e365f6c9c125543",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "7243606cc67f0d467b485cb7",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "原高雄市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": {
+            "checkedAt": "2026-12-06",
+            "state": "unresolved",
+            "researchPR": 208,
+            "researchPRs": [
+              208
+            ],
+            "checkedSources": [
+              {
+                "url": "https://web.cec.gov.tw/api/file/2c57d41d-4e3a-4dee-8245-0f69072c2c26.pdf#page=1",
+                "locator": "PDF第1页；原印70",
+                "sha256": "f8ea2c3cede76cd595616edcebbfcc3ef02a68fbf5794580c8f2ca0f84ddb008",
+                "access": "主聊天直接复阅扫描第1页；其余依研究"
+              },
+              {
+                "url": "https://web.cec.gov.tw/api/file/2c57d41d-4e3a-4dee-8245-0f69072c2c26.pdf#page=2",
+                "locator": "PDF第2页；原印71",
+                "sha256": "f8ea2c3cede76cd595616edcebbfcc3ef02a68fbf5794580c8f2ca0f84ddb008",
+                "access": "蛋卷原件转录与指纹"
+              }
+            ],
+            "decision": "两选区11行政区书面范围一致；原册25人候选字段核对（主聊天直接见第1页11人，余据研究）；不认证矢量边界。",
+            "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。"
+          },
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "7260c229f6eb394a2f2ba376",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "national",
+          "county": "全部地区",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "全区及不分区名录独立证据待核"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "7a5361fc93041b3cb1068976",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "台东县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "88378a9b02dffdad986f32b8",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "花莲县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "9ba9a06712d9a6cf1a6f7036",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "9c7f729e07e2cf469e8cb91c",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "原台南县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "9d0cbaea7c5468d3bfc59aaa",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "屏东县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "9d7807db299706c07b41497a",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "基隆市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "a5a4fd696785ec24562f6bb4",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "云林县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "b27370fdb1e03481b9303524",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "嘉义县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "b4c6a4717c8ce776672d8b88",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "原高雄县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "b995eea57854b8b7a88e95bc",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "bc97313f750211a941294a79",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "桃园市／桃园县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "c654a481d60027cede55c432",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新北市／台北县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "debe7427adeb98aaa2c2507f",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "连江县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "e2e9a190f0371060137b90c7",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "嘉义市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "e4c2db675dedf091272d0285",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "苗栗县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "ed39f238895b904e3ee4dead",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "彰化县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "f00c2a79f4db1c7027b0d6de",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "台北市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "ff28fa8ec49b2b559eb792cd",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "原台中市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        }
+      ],
+      "mainExact": true,
+      "inactiveKeys": []
+    },
+    "352": {
+      "originalKeys": [
+        "54d0d24609e8c58e5257a555",
+        "5d3444e1d405572a6b4ca2b1",
+        "9e263144dc5555b2dac9d8ce",
+        "22ee0b0d072dfedfdcad3fd4",
+        "3a19fce0a414b1725f2c75cf",
+        "fc6aac302f08bedba0f709d9"
+      ],
+      "activeRows": [
+        {
+          "taskId": "22ee0b0d072dfedfdcad3fd4",
+          "year": 1998,
+          "office": "council",
+          "electorate": "",
+          "level": "county",
+          "county": "原高雄市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "source_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "3a19fce0a414b1725f2c75cf",
+          "year": 1998,
+          "office": "council",
+          "electorate": "",
+          "level": "county",
+          "county": "原高雄市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "54d0d24609e8c58e5257a555",
+          "year": 1998,
+          "office": "council",
+          "electorate": "",
+          "level": "county",
+          "county": "台北市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "geography_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "5d3444e1d405572a6b4ca2b1",
+          "year": 1998,
+          "office": "council",
+          "electorate": "",
+          "level": "county",
+          "county": "台北市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "source_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "9e263144dc5555b2dac9d8ce",
+          "year": 1998,
+          "office": "council",
+          "electorate": "",
+          "level": "county",
+          "county": "台北市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "fc6aac302f08bedba0f709d9",
+          "year": 1998,
+          "office": "council",
+          "electorate": "",
+          "level": "county",
+          "county": "原高雄市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "geography_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        }
+      ],
+      "mainExact": true,
+      "inactiveKeys": []
+    }
+  },
+  "retainedQueueBlob": "20cfe59c10ef7147a720a0f748815d987682895e",
+  "addedFields": 0,
+  "addedMaps": 0,
+  "closedPRs": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}

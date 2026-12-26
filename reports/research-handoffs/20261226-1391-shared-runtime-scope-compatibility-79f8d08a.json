@@ -1,0 +1,1066 @@
+{
+  "schemaVersion": 1,
+  "scope": "No-reference compatibility of exact previous generated baseline and candidate; only listed narrow scopes, no new field/map/task/PR closure or online claim.",
+  "actualPublishedBaseline": "3943a973a4e6103190a23d4ce70d985231027d00",
+  "candidateHead": "79f8d08abf1c2a863828c19fc3392ec00b23992d",
+  "previousCompatibilityProof": "reports/research-handoffs/20261226-closed-reuse-16-shared-runtime-compatibility-f08f1022.json",
+  "actualV8": {
+    "historyLocal2002": {
+      "completeDeepEqual": true,
+      "contests": 529,
+      "candidacies": 3175,
+      "rows": 3254,
+      "districtArchives": 208,
+      "sourcePins": [
+        [
+          "assets/history-local-council-supplement.json",
+          "2439fe951552750a1f8863257eb906e431c8e630"
+        ],
+        [
+          "assets/history-local-2002.json",
+          "9c25813d230886641d87b3914c833bc3b3d6869b"
+        ],
+        [
+          "assets/history-council-town-2002.json",
+          "e7df8e6fe9c476e81372873e79c38806c480d8a7"
+        ],
+        [
+          "sources/history-council-town-profiles-2002.json",
+          "39bef3d7b2bef53b09be11fd6b4932b767a02bd1"
+        ],
+        [
+          "sources/history-council-nccu-town-verification-20261201.json",
+          "4cbbd6dec9291a79664d517da0ad1f78a6b395ba"
+        ],
+        [
+          "sources/history-2002-taipei-nccu-adjudication-20261201.json",
+          "8c110103ee9ff7cad68b2dff014317ebfe1ef828"
+        ]
+      ],
+      "tainan": {
+        "actualV8Loader": "HistoryLocal.load(2002) + loadCouncilTownArchive",
+        "d": [
+          [
+            "2002-council:台南县:regional:第1选举区",
+            "新营市",
+            54649,
+            32353,
+            31882,
+            471
+          ],
+          [
+            "2002-council:台南县:regional:第1选举区",
+            "盐水镇",
+            21438,
+            14798,
+            14601,
+            197
+          ],
+          [
+            "2002-council:台南县:regional:第1选举区",
+            "柳营乡",
+            17980,
+            12663,
+            12466,
+            197
+          ],
+          [
+            "2002-council:台南县:regional:第2选举区",
+            "白河镇",
+            26439,
+            15416,
+            15156,
+            260
+          ],
+          [
+            "2002-council:台南县:regional:第2选举区",
+            "后壁乡",
+            21542,
+            14310,
+            14123,
+            187
+          ],
+          [
+            "2002-council:台南县:regional:第2选举区",
+            "东山乡",
+            19232,
+            12582,
+            12433,
+            149
+          ],
+          [
+            "2002-council:台南县:regional:第3选举区",
+            "麻豆镇",
+            34798,
+            23762,
+            23454,
+            308
+          ],
+          [
+            "2002-council:台南县:regional:第3选举区",
+            "下营乡",
+            20796,
+            14538,
+            14387,
+            151
+          ],
+          [
+            "2002-council:台南县:regional:第3选举区",
+            "六甲乡",
+            17950,
+            11412,
+            11288,
+            124
+          ],
+          [
+            "2002-council:台南县:regional:第3选举区",
+            "官田乡",
+            17650,
+            11831,
+            11685,
+            146
+          ],
+          [
+            "2002-council:台南县:regional:第4选举区",
+            "佳里镇",
+            41785,
+            23937,
+            23726,
+            211
+          ],
+          [
+            "2002-council:台南县:regional:第4选举区",
+            "西港乡",
+            18735,
+            12639,
+            12508,
+            131
+          ],
+          [
+            "2002-council:台南县:regional:第4选举区",
+            "七股乡",
+            19870,
+            13386,
+            13242,
+            144
+          ],
+          [
+            "2002-council:台南县:regional:第5选举区",
+            "学甲镇",
+            21956,
+            14188,
+            14035,
+            153
+          ],
+          [
+            "2002-council:台南县:regional:第5选举区",
+            "将军乡",
+            18198,
+            11977,
+            11814,
+            163
+          ],
+          [
+            "2002-council:台南县:regional:第5选举区",
+            "北门乡",
+            10278,
+            6707,
+            6655,
+            52
+          ],
+          [
+            "2002-council:台南县:regional:第6选举区",
+            "大内乡",
+            9559,
+            7130,
+            7023,
+            107
+          ],
+          [
+            "2002-council:台南县:regional:第6选举区",
+            "新化镇",
+            32468,
+            20254,
+            20008,
+            246
+          ],
+          [
+            "2002-council:台南县:regional:第6选举区",
+            "山上乡",
+            6163,
+            4511,
+            4454,
+            57
+          ],
+          [
+            "2002-council:台南县:regional:第7选举区",
+            "善化镇",
+            30549,
+            16429,
+            16207,
+            222
+          ],
+          [
+            "2002-council:台南县:regional:第7选举区",
+            "安定乡",
+            20911,
+            12700,
+            12537,
+            163
+          ],
+          [
+            "2002-council:台南县:regional:第8选举区",
+            "玉井乡",
+            12634,
+            8510,
+            8374,
+            136
+          ],
+          [
+            "2002-council:台南县:regional:第8选举区",
+            "楠西乡",
+            9140,
+            7155,
+            6997,
+            158
+          ],
+          [
+            "2002-council:台南县:regional:第8选举区",
+            "南化乡",
+            7426,
+            5563,
+            5493,
+            70
+          ],
+          [
+            "2002-council:台南县:regional:第8选举区",
+            "左镇乡",
+            4959,
+            2831,
+            2779,
+            52
+          ],
+          [
+            "2002-council:台南县:regional:第9选举区",
+            "仁德乡",
+            48394,
+            31075,
+            30635,
+            440
+          ],
+          [
+            "2002-council:台南县:regional:第9选举区",
+            "归仁乡",
+            44204,
+            27535,
+            27258,
+            277
+          ],
+          [
+            "2002-council:台南县:regional:第9选举区",
+            "关庙乡",
+            28199,
+            20338,
+            20112,
+            226
+          ],
+          [
+            "2002-council:台南县:regional:第9选举区",
+            "龙崎乡",
+            3700,
+            2634,
+            2609,
+            25
+          ],
+          [
+            "2002-council:台南县:regional:第10选举区",
+            "新市乡",
+            23783,
+            14917,
+            14742,
+            175
+          ],
+          [
+            "2002-council:台南县:regional:第10选举区",
+            "永康市",
+            135822,
+            64563,
+            63841,
+            722
+          ]
+        ],
+        "count": 124,
+        "diff": [
+          [
+            "新化镇",
+            "registered_voters",
+            32558,
+            32468,
+            90,
+            "2002-council:台南县:regional:第6选举区"
+          ],
+          [
+            "安定乡",
+            "registered_voters",
+            21631,
+            20911,
+            720,
+            "2002-council:台南县:regional:第7选举区"
+          ]
+        ],
+        "registeredTotal": 801207,
+        "originalReportMatch": 122,
+        "originalReportDifference": 2,
+        "officialDMatchesPinnedOriginalPR124": true
+      }
+    },
+    "historyLocal2005": {
+      "completeDeepEqual": true,
+      "contests": 538,
+      "candidacies": 2553,
+      "rows": 3771,
+      "districtArchives": 196,
+      "sourcePins": [
+        [
+          "assets/history-local-council-supplement.json",
+          "2439fe951552750a1f8863257eb906e431c8e630"
+        ],
+        [
+          "assets/history-local-2005.json",
+          "4c86be7e87201f5334503a177874580bc9040bc5"
+        ],
+        [
+          "assets/history-council-town-2005.json",
+          "6cbd5cb485d02ac43d448c4f9f9ca217351da123"
+        ],
+        [
+          "sources/history-council-town-profiles-2005.json",
+          "f31e8cff0686aebc3724416451def04e97ea7468"
+        ],
+        [
+          "sources/history-2005-indigenous-town-code-reconciliation.json",
+          "2e272a1a41a01e8ee62bd1b0a7a012827cadb118"
+        ]
+      ],
+      "candidateNameNumberExact": 61,
+      "townVotesAndPrintedRatesExact": 102,
+      "originalProof": "reports/research-handoffs/20261226-priority47-part3-pr310-reuse.json"
+    },
+    "historyLocal1994": {
+      "completeDeepEqual": true,
+      "contests": 121,
+      "candidacies": 515,
+      "rows": 618,
+      "sourcePins": [
+        [
+          "assets/history-local-1994.json",
+          "bd4088e4552171ab8b60851fe72b0dbb66c47ca5"
+        ],
+        [
+          "assets/history-local-council-supplement.json",
+          "2439fe951552750a1f8863257eb906e431c8e630"
+        ]
+      ],
+      "receiptScopes": [
+        551,
+        552,
+        553,
+        641
+      ]
+    },
+    "douliu1990": {
+      "wholeCoverageEqual": true,
+      "sourcePins": [
+        [
+          "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+          "0c005678d4dfa1be3b0403855b2e239ba24c9e34"
+        ],
+        [
+          "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+          "b5c9ab5d46ba6cda801961d428d9751b44f035bb"
+        ],
+        [
+          "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+          "ac4308897df1560d70650604a29fcfefa10aeac6"
+        ],
+        [
+          "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+          "eb94b7692c88b7ba9499c217e0764db6978f8728"
+        ],
+        [
+          "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+          "b1421febb786eda8135147eebfa6479a5ae93f09"
+        ],
+        [
+          "sources/history-expansion/penghu-1990-review.json",
+          "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+        ],
+        [
+          "sources/history-expansion/taitung-1990-local-winners-review.json",
+          "e0222f0b3aafbf5628d19082ef995bea720db684"
+        ],
+        [
+          "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+          "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+        ],
+        [
+          "sources/history-expansion/township-taipei-1990-official.json",
+          "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162"
+        ],
+        [
+          "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+          "f48b94ed3b71c9c9e20a0b08f4e305e192c70125"
+        ],
+        [
+          "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+          "efa1893414f769a6213baaba93a601eef0cfef93"
+        ],
+        [
+          "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+          "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05"
+        ],
+        [
+          "sources/history-expansion/township-yilan-1990-official.json",
+          "f794d1173417f6f9deac6a176e9995be3e9a7b3f"
+        ],
+        [
+          "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json",
+          "013e5a16b2f8f112bca47b85f5532a418228f367"
+        ],
+        [
+          "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+          "73f297c97e14a1e8b9dee4dba8a2fb518b378149"
+        ],
+        [
+          "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+          "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+        ],
+        [
+          "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+          "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+        ],
+        [
+          "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+          "24d1f51c08754b2b5ac695c6cbee26a17ff8b311"
+        ],
+        [
+          "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+          "2d26ae0d0ed13999b65565e697588fc79eb370e1"
+        ],
+        [
+          "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+          "2862f913195b4f42350ae283700e25b0fc81d249"
+        ],
+        [
+          "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+          "16b800516be9bd1fbb429dde3cbb0a2039bd694c"
+        ],
+        [
+          "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+          "a542605d24bd1197e7799709bcb0deb4d83742ac"
+        ],
+        [
+          "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+        ],
+        [
+          "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+          "f526b8f6029d58a867e49bc88f0d178e3c529fe8"
+        ],
+        [
+          "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+          "f13a96977b9ee25a603451049e121806ada6aa61"
+        ],
+        [
+          "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json",
+          "1a15e07fcfa3ec42bac7a9feb9df240ac809a1de"
+        ],
+        [
+          "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json",
+          "a8255163c9a30d985b542ca50c4a79c6bbb38482"
+        ]
+      ],
+      "actualInputs": [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+        "sources/history-expansion/township-taipei-1990-official.json",
+        "sources/history-expansion/township-yilan-1990-official.json",
+        "sources/history-expansion/penghu-1990-review.json",
+        "sources/history-expansion/taitung-1990-local-winners-review.json",
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+        "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+        "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json",
+        "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+        "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+        "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+        "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+        "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+        "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json",
+        "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json"
+      ],
+      "countyCount": 13,
+      "section": {
+        "title": "1990斗六市长选举概况",
+        "headers": [
+          "乡镇市",
+          "年报所载当选人",
+          "参选人数",
+          "选举人数",
+          "投票人数",
+          "有效票",
+          "无效票",
+          "投票率"
+        ],
+        "rows": [
+          [
+            "斗六市",
+            "李延敬",
+            3,
+            56384,
+            42805,
+            41850,
+            955,
+            "75.92%"
+          ]
+        ],
+        "links": [
+          [
+            "斗六市公所统计年报表3-6",
+            "https://drive.google.com/file/d/1YP9UZXPcHOEifmQukLx5yVPSqrfzD-bm/view"
+          ]
+        ]
+      },
+      "metric": [
+        {
+          "group": "statistics",
+          "label": "斗六市四项投票统计",
+          "complete": 4,
+          "total": 4
+        },
+        {
+          "group": "identity",
+          "label": "斗六市年报当选姓名",
+          "complete": 1,
+          "total": 1
+        }
+      ],
+      "status": "partial_verified"
+    },
+    "provincialByElection1996": {
+      "wholeCoverageEqual": true,
+      "sourcePins": [
+        [
+          "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+          "a0ed8d607a9767039b3070c470cdcc8e2be0cb7e"
+        ],
+        [
+          "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "5c1e7aaf3f1649bc1d022b38fd67cf8275d6e16b"
+        ],
+        [
+          "reports/provincial-council-by-election-completeness.json",
+          "ea2ef732ef32caaf339c3fdb6fcecfb8a3437fe1"
+        ]
+      ],
+      "records": 2,
+      "record": {
+        "id": "by:provincial-council:1996-05-12:plains-south",
+        "date": "1996-05-12",
+        "nature": "by-election",
+        "term": 10,
+        "ballotType": "plains",
+        "districtCode": "plains-south",
+        "district": "平地少数民族南区",
+        "districtOfficial": "臺灣省平地原住民南區",
+        "county": null,
+        "seats": 1,
+        "statistics": {
+          "registered_voters": 44337,
+          "ballots_cast": 16507,
+          "valid_votes": null,
+          "invalid_votes": null,
+          "turnout_printed_percent": 37.23
+        },
+        "candidates": [
+          {
+            "name": "林正二",
+            "number": null,
+            "party": null,
+            "gender": "男",
+            "incumbent": null,
+            "votes": null,
+            "vote_share": null,
+            "elected": true,
+            "sourcePages": {
+              "cec223": [
+                3
+              ],
+              "cec225": [
+                2
+              ]
+            },
+            "genderEvidence": {
+              "method": "cross-election official bulletin; same candidate corroborated",
+              "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/24%E8%87%BA%E6%9D%B1%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf#page=1",
+              "page": 1,
+              "sha256": "b86f5e577608632b4be39658e86ada8fd457ebf42dc6f564c28611da1d9b74e9",
+              "report": "sources/history-expansion/research/1996-provincial-plains-south-candidate-evidence/evidence.json"
+            }
+          },
+          {
+            "name": "鄭玉昌",
+            "number": null,
+            "party": null,
+            "gender": "男",
+            "incumbent": null,
+            "votes": null,
+            "vote_share": null,
+            "elected": false,
+            "sourcePages": {
+              "cec223": [
+                2,
+                3
+              ],
+              "cec225": [
+                2
+              ]
+            },
+            "genderEvidence": {
+              "method": "cross-election official bulletin; same candidate corroborated",
+              "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/091%E5%B9%B4/02%E9%AB%98%E9%9B%84%E5%B8%82/%E9%AB%98%E9%9B%84%E5%B8%82%E5%8E%9F%E4%BD%8F%E6%B0%91%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+              "page": 1,
+              "sha256": "bff9db55c2c3cfeb71d12662ee43c14540c8b7175b046c9efebc6e4491999697",
+              "report": "sources/history-expansion/research/1996-provincial-plains-south-candidate-evidence/evidence.json"
+            }
+          }
+        ],
+        "towns": [],
+        "countyStatistics": [],
+        "countiesNotifiedInDecision": [
+          "雲林縣",
+          "嘉義縣",
+          "台南縣",
+          "高雄縣",
+          "屏東縣",
+          "台東縣",
+          "澎湖縣",
+          "嘉義市",
+          "台南市"
+        ],
+        "scopeEvidenceStatus": "1996 official decision notice list corroborates geographic reach but is not a full legal boundary proclamation.",
+        "sourceStatus": "official minutes confirm poll, turnout, winner and both candidate names; not original candidate vote return",
+        "remaining": [
+          "正式當選公告原件及其得票、推荐栏",
+          "完整結果清冊及候选人号次",
+          "县市及乡镇投票统计",
+          "妇保条款及法定选区范围原件",
+          "投票日现任身份"
+        ],
+        "sources": [
+          "https://web.cec.gov.tw/api/file/5ff75b48-7bee-4906-a179-c45319cd7d51.pdf",
+          "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+          "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/24%E8%87%BA%E6%9D%B1%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf#page=1",
+          "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/091%E5%B9%B4/02%E9%AB%98%E9%9B%84%E5%B8%82/%E9%AB%98%E9%9B%84%E5%B8%82%E5%8E%9F%E4%BD%8F%E6%B0%91%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1"
+        ],
+        "dedupeNotes": [
+          "1994-12-03 平地南区是定期场次，既有得票不可沿用至 1996。",
+          "宜兰 1998-01-24 原票表已经在来源档与专项审计，不重复。",
+          "补选目录未穷尽，不对覆盖率给出百分比。"
+        ],
+        "office": "provincial-council",
+        "year": 1996,
+        "tickets": "pending",
+        "town": "pending",
+        "partialRoster": true,
+        "partialTurnout": true,
+        "archiveOnly": true,
+        "townVotes": [],
+        "sourceEvidence": {
+          "cec223": {
+            "url": "https://web.cec.gov.tw/api/file/5ff75b48-7bee-4906-a179-c45319cd7d51.pdf",
+            "sha256": "b94f92cd621315e16eee860d7a86681dce534d444a90eea43c2611031be585cd",
+            "pdfPages": [
+              2,
+              3,
+              4
+            ],
+            "notes": "1996-05-18 会議：p2 报告日期、1名当选、2名候选、选民、实投、投票率；p3 决议审定唯一当选人；p4 公告稿通过并列通函对象。"
+          },
+          "cec225": {
+            "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+            "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+            "pdfPages": [
+              2
+            ],
+            "printedPages": [
+              12
+            ],
+            "notes": "竞选经费查核案明确两名候选人姓名；结合 223 次只有两名候选且唯一当选人，不以漏名推落选。"
+          }
+        },
+        "verification": "official-minutes-poll-winner-and-roster",
+        "sourceReview": "pending"
+      },
+      "retainedTasks": [
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:candidate_results",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "candidate_results",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "正式候选票及得票率"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:ballot_number",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "ballot_number",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "两人号次"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:party",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "party",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "正式推荐"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:district_scope",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "district_scope",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "南区法定范围公告"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:reserved_seats",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "reserved_seats",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "当届补选适用妇保制度"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:official_elected_notice",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "official_elected_notice",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "正式当选公告原件"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:county_returns",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "county_returns",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "县市地方票及四项统计"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:town_returns",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "town_returns",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "乡镇地方票及四项统计"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:incumbent_at_election",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "incumbent_at_election",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "投票日现任身份待核"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:turnout",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "turnout",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "未收录的投票统计字段待核"
+        },
+        {
+          "id": "by:provincial-council:1996-05-12:plains-south:source_verification",
+          "contestId": "by:provincial-council:1996-05-12:plains-south",
+          "year": 1996,
+          "office": "provincial-council",
+          "field": "source_verification",
+          "status": "unverified",
+          "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "note": "独立原件核验及来源复核"
+        }
+      ]
+    },
+    "fiveMayor2026": {
+      "previousDataAndRawGeometryPathsUnchanged": true,
+      "actualRows": 3153,
+      "actualVotes": 12734,
+      "actualStatistics": 12612,
+      "maps": 3153,
+      "sourceLinks": 3153,
+      "sixMetricRows": 18918,
+      "rows": [
+        {
+          "code": "63000",
+          "rows": 456,
+          "mapped": 456,
+          "sourceLinks": 456,
+          "metricsEqual": true,
+          "allEqual": true
+        },
+        {
+          "code": "64000",
+          "rows": 893,
+          "mapped": 893,
+          "sourceLinks": 893,
+          "metricsEqual": true,
+          "allEqual": true
+        },
+        {
+          "code": "66000",
+          "rows": 625,
+          "mapped": 625,
+          "sourceLinks": 625,
+          "metricsEqual": true,
+          "allEqual": true
+        },
+        {
+          "code": "67000",
+          "rows": 650,
+          "mapped": 650,
+          "sourceLinks": 650,
+          "metricsEqual": true,
+          "allEqual": true
+        },
+        {
+          "code": "68000",
+          "rows": 529,
+          "mapped": 529,
+          "sourceLinks": 529,
+          "metricsEqual": true,
+          "allEqual": true
+        }
+      ],
+      "actualOriginalDataPins": [
+        [
+          "63000",
+          "db7fb5884664eca9767fc2313ac05f6f28a320f6"
+        ],
+        [
+          "64000",
+          "62752ab9e9422121ede337a69136b93d58145505"
+        ],
+        [
+          "66000",
+          "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4"
+        ],
+        [
+          "67000",
+          "5d93adbdf1437e97e2fcacff0fc2ddf05007166a"
+        ],
+        [
+          "68000",
+          "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e"
+        ]
+      ],
+      "geometryPins": [
+        [
+          "assets/map-villages-current-1.json",
+          "085057159172a52deaf5da7cda71a16e8c3897b4"
+        ],
+        [
+          "assets/map-villages-current-2.json",
+          "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+        ],
+        [
+          "assets/map-villages-current-4.json",
+          "83dd55e1784d1bc3206dd314ddd06ccddff309ae"
+        ],
+        [
+          "assets/map-villages-current-5.json",
+          "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e"
+        ]
+      ],
+      "repairPins": [
+        [
+          "village-geometry-repair.js",
+          "d63f0782abcfb4038db20997022854b9823fc9bd"
+        ],
+        [
+          "assets/village-dated-geometry-repairs.json",
+          "fb3d62bfda79310c3e0bc9b2e653b5c76152348e"
+        ]
+      ]
+    }
+  },
+  "geographyRelationCompatibility": {
+    "allEightAdministrativeEventsDeepEqual": true,
+    "relationObjects": [
+      {
+        "key": "nanzihQingfengRetainedNeighborhoodEvidence",
+        "oldNewAndPriorEqual": true,
+        "value": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "楠梓區",
+          "researchPRs": [
+            855,
+            889
+          ],
+          "duplicateArchivePR": 845,
+          "observedRelationCount": 12,
+          "originalPageCount": 168,
+          "detailedRecordPageCount": 168,
+          "originalLocator": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        }
+      },
+      {
+        "key": "fongshanChenggongNeighborhoodTransferEvidence",
+        "oldNewAndPriorEqual": true,
+        "value": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "鳳山區",
+          "researchPR": 889,
+          "observedRelationCount": 17,
+          "originalPageCount": 19,
+          "originalLocator": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        }
+      },
+      {
+        "key": "nanzihHongyiNeighborhoodTransferEvidence",
+        "oldNewAndPriorEqual": true,
+        "value": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "楠梓區",
+          "researchPR": 889,
+          "observedRelationCount": 10,
+          "originalPageCount": 17,
+          "originalLocator": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        }
+      }
+    ],
+    "originalRelationRows": [
+      [
+        843,
+        17,
+        17,
+        17,
+        true
+      ],
+      [
+        844,
+        10,
+        10,
+        10,
+        true
+      ],
+      [
+        845,
+        4,
+        4,
+        4,
+        true
+      ]
+    ],
+    "unchangedOriginalAndReplayPins": [
+      [
+        "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/observed-neighborhood-crosswalk.json",
+        "60be7451238f71cba2009953770c54b415c59e10"
+      ],
+      [
+        "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/crosswalk.json",
+        "e179204b5062edc793c90f1a1efd71f03d724fc3"
+      ],
+      [
+        "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/crosswalk.json",
+        "b986a196aad7172bad3cecddeaf3aecf12f0f7dc"
+      ],
+      [
+        "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+        "7063452376cb67fdaa7418c1f8a90a1b893b44ce"
+      ],
+      [
+        "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+        "733320e9ed73412e9a3fbf4e5e78960da66bc946"
+      ],
+      [
+        "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+        "8eed9ecdff80eed2bf825b3026f7ff58aa02352a"
+      ]
+    ],
+    "scope": "31 original relations, #845 four only; no votes allocated, legal precinct or exact geometry."
+  },
+  "dependencyChecks": {
+    "revalidatedNarrow": [
+      310,
+      551,
+      552,
+      553,
+      564,
+      641,
+      642,
+      814,
+      815,
+      816,
+      817,
+      843,
+      844,
+      845
+    ],
+    "pr323Unchanged": true,
+    "notRepin": [
+      362,
+      413
+    ],
+    "reason": "362 legal text crosswalk requires separate review; 413 actually changed judicial conclusion, old receipt not compatible."
+  },
+  "notes": [
+    "No changed source paths for these previously replayed scope inputs in exact base/head comparison. No new validation of original external PDFs was undertaken.",
+    "Only current-base-compatible pins; older stale receipt dependencies not upgraded."
+  ]
+}

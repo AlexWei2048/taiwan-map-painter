@@ -2913,6 +2913,10 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
  return {office:'national-assembly',year:2005,all:entry('全部地区',snapshot.counties,true),counties:snapshot.counties.map(p=>entry(countyKey(normalize(p.county),2005),[p]))};
 }
  function analyze(snapshot,office,normalize=defaultNorm,options={}){
+  if(office==='township'&&snapshot?.judicialJianshi?.proofPath==='sources/history-1998-jianshi-township-final-partial-20261226.json'&&Array.isArray(options.evidence?.entries)){
+   const note='1998年新竹县尖石乡：主表采用司法终审确定的1号曾效忠1422票、3号江瑞乾1423票，曾原当选无效。2号谢应隆931属旧一审及推导版本，终审未独立取得，不混计；新当选公告、完整终审第三人票与全乡有效／无效票待核。初次开票与选举人、实投、投票率另保留。';
+   options={...options,evidence:{...options.evidence,entries:options.evidence.entries.map(e=>e.year===1998&&e.office==='township'&&['新竹县','新竹縣'].includes(e.county)&&e.recountEvidence==='sources/history-1998-jianshi-township-recount-20261204.json'?{...e,sourceConflict:true,conflictNote:note,note:[e.note,'司法终审两人票数已采用，其余候选票和新当选公告未获，不作为完整正式终审。'].filter(Boolean).join('；'),currentRecountEvidence:snapshot.judicialJianshi.proofPath}:e)}};
+  }
   if(Number(snapshot.year)===1989&&['mayor','provincial-council'].includes(office))return earlyLocalCoverage(snapshot,office,normalize);
   if(office==='national-assembly')return Number(snapshot.year)===2005?nationalAssemblyCoverage(snapshot,normalize,options):earlyAssemblyCoverage(snapshot,normalize);
   if(office==='provincial-council')return provincialCouncilCoverage(snapshot,normalize,options);
