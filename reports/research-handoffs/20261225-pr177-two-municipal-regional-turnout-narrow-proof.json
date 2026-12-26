@@ -1,0 +1,685 @@
+{
+  "schemaVersion": 1,
+  "kind": "narrow-original-research-delivery-replay",
+  "number": 177,
+  "head": "3c3e9828bc4bed484a13495a09723415fd018bdd",
+  "branch": "research/1989-municipal-turnout-3c3e982",
+  "verifiedPublishedMain": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+  "candidateCompatibleBase": "c18a83ac1d3fdb3f8360dcf22fd2714cc5f8fd73",
+  "release": {
+    "releasePR": 1376,
+    "releaseHead": "ff4b8b026dce42788fa4764d6a78cf28c15d5732",
+    "mergeSha": "7ab3ff55bd30db3fcd1a86d580d8877c5bbb6bc6",
+    "pagesRun": 51784719021,
+    "verifyLiveRun": 51784720676,
+    "status": "success",
+    "regressionRun": 51782769598,
+    "visualRun": 51782769578
+  },
+  "archive": [
+    {
+      "path": "reports/research-handoffs/1989-legislative-municipal-turnout.md",
+      "blob": "a9f61e76a48c17443fd2dba1bdb78cef7a516a0b"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-municipal-turnout/evidence.json",
+      "blob": "09b4b6da2b42f54e5df8f97ebd27c74e2c0ab8ff"
+    }
+  ],
+  "actualSourceFetch": [
+    {
+      "key": "kaohsiungCivilAffairs2010",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "key": "kaohsiungCivilAffairs2006",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "key": "taipeiCityCec",
+      "http": 200,
+      "bytes": 54293,
+      "sha": "0da3e213d3635bedd857b416f5512216606ef136f118fe4866b5f6bc8934530c",
+      "expected": "0da3e213d3635bedd857b416f5512216606ef136f118fe4866b5f6bc8934530c",
+      "page": "  \n中華民國中央民意代表選舉台北市概況統計表 \n屆 別 \n投票日期 \n選舉人選  \n投票人數 \n投票率 \n備 註  \n六十九年 \n69.12.6 \n1,165,107 \n761,979 \n65.4 \n含國大代\n表及立法\n委員選舉 \n六十九年 \n69.12.27 \n49 \n49 \n100 \n僅有監察\n委員選舉 \n七十二年 \n72.12.3 \n1,300,088 \n818,049 \n69.92 \n僅有立法\n委員選舉 \n七十四年 \n74.4.27 \n1,104 \n134 \n12.14 \n僅有國大\n代表漁民\n團體補選 \n七十五年 \n75.12.6 \n1,424,975 \n926,490 \n65.02 \n含國大代\n表及立法\n委員選舉 \n七十六年 \n76.1.10 \n50 \n47 \n94.00 \n僅有監察\n委員選舉 \n七十八年 \n78.12.2 \n1,519,847 \n1,064,880 \n69.10 \n僅有立法\n委員選舉 \n第二屆國代  80.12.21 \n1,788,330 \n1,085,836 \n60.72 \n \n第二屆立委 \n81.12.19 \n1,790,918 \n1,211,427 \n67.64 \n \n第二屆立委 \n84.1.22 \n914,623 \n78,934 \n8.63 \n魏鏞 \n罷免案 \n第三屆立委 \n84.12.2 \n1,818,771 \n1,200,552 \n66.01 \n \n第三屆國代 \n85.3.23 \n1,807,897 \n1,382,385 \n76.46 \n \n第四屆立委 \n87.12.6 \n1,861,849 \n1,505,944 \n80.88 \n \n第五屆立委 \n90.12.1 \n1,920,379 \n1,236,066 \n64.36 \n \n第六屆立委 \n93.12.11 \n1,972,352 \n1,207,081 \n61.20 \n \n第七屆立委 \n97.1.12 \n2,022,563 \n1,256,074 \n62.10 \n \n \n"
+    }
+  ],
+  "actualStrongerElectionCommissionArchive": {
+    "http": 200,
+    "bytes": 6979524,
+    "sha256": "75d168d6dbefb902d72c24ffe48b65f021e34b168c10a7f2aafa9082c4d48ce1",
+    "members": [
+      [
+        "Ñ▀¬k⌐e¡√╝W┐∩(¡∞░¬╢»Ñ½«╔┤┴)/0781202Ñ▀¬k⌐e¡√▓─ñCª╕╝W┐∩(78ª~╝W├B).pdf",
+        "8748683acbfc5952763565e8a0a4290598acabdc0b2e215b3da24b839d3a0f66",
+        2
+      ]
+    ]
+  },
+  "strongerOriginalPriorVerified": {
+    "source": {
+      "publisher": "高雄市選舉委員會",
+      "title": "高雄市選舉史",
+      "index": "https://web.cec.gov.tw/khec/article/37760",
+      "archive": "https://web.cec.gov.tw/api/file/7469c79a-1afe-4a28-8b7f-aeaac74df2f1.zip",
+      "archiveSha256": "75d168d6dbefb902d72c24ffe48b65f021e34b168c10a7f2aafa9082c4d48ce1",
+      "pdfMemberBasenamePrefix": "0781202",
+      "pdfSha256": "8748683acbfc5952763565e8a0a4290598acabdc0b2e215b3da24b839d3a0f66",
+      "transcriptionMethod": "manual visual check of scanned tables",
+      "pdfPages": {
+        "1": {
+          "printedPage": 234,
+          "cites": "七十八年增額立法委員選舉高雄市選舉概況表"
+        },
+        "2": {
+          "printedPage": 235,
+          "cites": "七十八年增額立法委員選舉高雄市選舉結果清冊"
+        }
+      }
+    },
+    "archivedPriorIndependentActualRows": {
+      "status": "source_verified_research_only",
+      "regional": {
+        "staging": "sources/history-expansion/legislative-1989-secondary-staging.json",
+        "identityNumberVotesStatusMatchedRows": 24,
+        "winnerRowsMatched": 8,
+        "districtTurnoutMatchedFields": 8
+      },
+      "localOnlyTurnout": {
+        "minorityBallots": 2,
+        "occupationBallots": 6,
+        "newLocalCoreFields": 32,
+        "note": "These are returns within the original city. Do not substitute for national ballot totals. Candidate counts refer to the ballot rosters, not the candidates resident in Kaohsiung. Blank winner columns are not recorded as zero."
+      },
+      "tasks": {
+        "0a726589e6809817046f1cb4": "24 of 24 district-level elected statuses",
+        "9790e9a4f880f314d87d3f71": "24 of 24 names and numbers, independent election commission return",
+        "ada4efa84655357c96755c95": "independent source with full two-district roster",
+        "ca19115aa99b89acb2820edd": "2 of 2 district returns",
+        "df7154e21dd4a535bfcc5d0a": "source verification limited to fields covered"
+      }
+    },
+    "transcribedOriginalPrintedTotal": "regional_total,合計,749116,596203,577701,18502,12,79.59,24,20,4,8,7,1,1,234"
+  },
+  "sourceLimit": "Two civil affairs older PDF URLs returned HTTP503 in this run. Do not certify original typographical anomalies newly; retain their exact original research SHA, citations, printed labels and prior interpretation. Stronger election commission historical official original tables actually retrieved and SHA matched; exact city-total and district-level evidence is already persisted and verified.",
+  "originalScope": {
+    "scope": "原高雄市；不含高雄县，不分配到北、南二区",
+    "directCityEvidence": {
+      "registered_voters": 749116,
+      "ballots_cast": 596203,
+      "candidates": 24,
+      "seats": 8,
+      "turnout_percent_printed": "79.59"
+    },
+    "priorDistrictTotals": {
+      "registered_voters": 749116,
+      "ballots_cast": 596203,
+      "valid_votes": 577701,
+      "invalid_votes": 18502,
+      "candidates": 24,
+      "seats": 8,
+      "districts": [
+        "高雄市第一選舉區",
+        "高雄市第二選舉區"
+      ]
+    },
+    "directlyCorroborated": [
+      "registered_voters",
+      "ballots_cast",
+      "candidates",
+      "seats"
+    ],
+    "notIndependentlyCorroborated": [
+      "valid_votes",
+      "invalid_votes",
+      "per-district counts",
+      "candidate vote cells",
+      "individual election results"
+    ]
+  },
+  "originalTaipeiConflict": {
+    "scope": "台北市增额民代；不是同日台北市议员",
+    "directCitySourcePrinted": {
+      "registered_voters": 1519847,
+      "ballots_cast": 1064880,
+      "printed_turnout_percent": "69.10"
+    },
+    "priorDistrictTotals": {
+      "registered_voters": 1519847,
+      "ballots_cast": 1046880,
+      "valid_votes": 1020193,
+      "invalid_votes": 26687,
+      "candidates": 37,
+      "seats": 12,
+      "districts": [
+        "臺北市第一選舉區",
+        "臺北市第二選舉區"
+      ]
+    },
+    "directlyCorroborated": [
+      "registered_voters"
+    ],
+    "computedTurnoutUsingPrintedCounts": "70.06",
+    "computedTurnoutUsingDistrictTotal": "68.88",
+    "ballotsDifference": 18000,
+    "status": "unresolved-conflict",
+    "verdict": "不替换分区票、不把两位移位数字或不同口径的猜测当裁定；原印投票率与给出的分子和分母不闭合。"
+  },
+  "verifiedCurrentRuntime": [
+    {
+      "county": "台北市",
+      "rows": [
+        {
+          "district": "臺北市第一選舉區",
+          "stats": {
+            "registered_voters": 763219,
+            "ballots_cast": 551213,
+            "valid_votes": 538171,
+            "invalid_votes": 13042
+          },
+          "candidates": 20,
+          "seats": 6
+        },
+        {
+          "district": "臺北市第二選舉區",
+          "stats": {
+            "registered_voters": 756628,
+            "ballots_cast": 495667,
+            "valid_votes": 482022,
+            "invalid_votes": 13645
+          },
+          "candidates": 17,
+          "seats": 6
+        }
+      ]
+    },
+    {
+      "county": "原高雄市",
+      "rows": [
+        {
+          "district": "高雄市第一選舉區",
+          "stats": {
+            "registered_voters": 393356,
+            "ballots_cast": 312737,
+            "valid_votes": 303454,
+            "invalid_votes": 9283
+          },
+          "candidates": 13,
+          "seats": 4
+        },
+        {
+          "district": "高雄市第二選舉區",
+          "stats": {
+            "registered_voters": 355760,
+            "ballots_cast": 283466,
+            "valid_votes": 274247,
+            "invalid_votes": 9219
+          },
+          "candidates": 11,
+          "seats": 4
+        }
+      ]
+    }
+  ],
+  "originalPrimaryCandidateRowChecks": [
+    [
+      "1",
+      "1",
+      "王志雄",
+      59349,
+      "true",
+      true
+    ],
+    [
+      "1",
+      "2",
+      "陳錫璞",
+      841,
+      "false",
+      true
+    ],
+    [
+      "1",
+      "3",
+      "王義雄",
+      21135,
+      "false",
+      true
+    ],
+    [
+      "1",
+      "4",
+      "涂奇祥",
+      889,
+      "false",
+      true
+    ],
+    [
+      "1",
+      "5",
+      "林壽山",
+      47012,
+      "true",
+      true
+    ],
+    [
+      "1",
+      "6",
+      "蕭楚喬",
+      45799,
+      "false",
+      true
+    ],
+    [
+      "1",
+      "7",
+      "蘇秋鎮",
+      3348,
+      "false",
+      true
+    ],
+    [
+      "1",
+      "8",
+      "曹錫華",
+      1024,
+      "false",
+      true
+    ],
+    [
+      "1",
+      "9",
+      "黃天生",
+      73082,
+      "true",
+      true
+    ],
+    [
+      "1",
+      "10",
+      "吳虹瑤",
+      1829,
+      "false",
+      true
+    ],
+    [
+      "1",
+      "11",
+      "涂富村",
+      504,
+      "false",
+      true
+    ],
+    [
+      "1",
+      "12",
+      "林進興",
+      2277,
+      "false",
+      true
+    ],
+    [
+      "1",
+      "13",
+      "李慶雄",
+      46365,
+      "true",
+      true
+    ],
+    [
+      "2",
+      "1",
+      "周平德",
+      36285,
+      "false",
+      true
+    ],
+    [
+      "2",
+      "2",
+      "馬維邦",
+      2033,
+      "false",
+      true
+    ],
+    [
+      "2",
+      "3",
+      "林宏宗",
+      47285,
+      "true",
+      true
+    ],
+    [
+      "2",
+      "4",
+      "林洋介",
+      3908,
+      "false",
+      true
+    ],
+    [
+      "2",
+      "5",
+      "蘇順國",
+      5153,
+      "false",
+      true
+    ],
+    [
+      "2",
+      "6",
+      "張俊雄",
+      65753,
+      "true",
+      true
+    ],
+    [
+      "2",
+      "7",
+      "王天競",
+      42247,
+      "true",
+      true
+    ],
+    [
+      "2",
+      "8",
+      "劉戡宇",
+      1956,
+      "false",
+      true
+    ],
+    [
+      "2",
+      "9",
+      "許麗華",
+      29867,
+      "false",
+      true
+    ],
+    [
+      "2",
+      "10",
+      "蔡雲年",
+      1100,
+      "false",
+      true
+    ],
+    [
+      "2",
+      "11",
+      "吳德美",
+      38660,
+      "true",
+      true
+    ]
+  ],
+  "actualPublishedHTTP": [
+    [
+      "sources/history-expansion/legislative-1989-secondary-staging.json",
+      200,
+      152667,
+      "88b950ca6fdaa99033a582f6eed3468399484f1c",
+      "92ca419dfbabeaa31ca5bf00929aede74a14577fcdf24e0344ba87194953f5db",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1989-september-original-seat-announcement/district-seats-and-reservations.csv",
+      200,
+      10934,
+      "a8373e5e1fef076530bf30a120dab037729da567",
+      "c1a78fc6abe9f28361d8a838cb7819af62be04f087638c8df3d3603aea735340",
+      true
+    ],
+    [
+      "history-coverage.js",
+      200,
+      836352,
+      "595723ada9b41a8dff524ec98ca744aaa78cec3c",
+      "5cb3eba6cf289c679db9b4338365378721b74c53bf0bb618ccfc4eb9e37f1e50",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/turnout.csv",
+      200,
+      994,
+      "b3b72e9d529c50e1e5362d5c3859cc3c5b25447d",
+      "cbe870c718e2bb3063846ec199fe4cb742661362ad844afe6c574855f57655ad",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/regional-results.csv",
+      200,
+      808,
+      "84b8e180b1ea16a6356e6a04b1f70e0492c70800",
+      "2284f73e60a96e8dc7c9bd1c24420d5405fdb57bdd98809257e8555b75d3826c",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/verify.py",
+      200,
+      3143,
+      "dcd73a3d4442f8340792475e2031e75153ec9ada",
+      "979cfd9ecfee4a1dfbf7f2888ded9d883a9436be591d4ae854e85f6ba0991cf2",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/evidence.json",
+      200,
+      2319,
+      "c820e3fc265449d1c832340587582a0cc3b255df",
+      "7264215bfa9a5f13d794f307eb5233f106999d102d81bbef5d3b9360c2130671",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1989-legislative-three-local-yearbooks/evidence.json",
+      200,
+      2566,
+      "bfa3325bebe69d58eae298935c1bc0239ecbf9c1",
+      "f9a4593b13e72d24ec7e5f9effb79a93c2aef20599045c3b4dc89d65d596572f",
+      true
+    ]
+  ],
+  "retainedTaskKeys": [
+    {
+      "id": "4461010dfd177ee51b3b40d4",
+      "field": "town_returns",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "526d7003e568aac28a6ee0f8",
+      "field": "turnout",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "7378a731c0ac21efd61626ff",
+      "field": "town_returns",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "f55903b17df8e55c424c8d89",
+      "field": "turnout",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "0a726589e6809817046f1cb4",
+      "field": "elected",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "0d6418284fc375aedb3f5a86",
+      "field": "independent_roster",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "13d684f80d867daef1048d08",
+      "field": "independent_roster",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "33abed90396a585a1fadb593",
+      "field": "elected",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "46e27e49f73d5c383eae9800",
+      "field": "boundary_verification",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "525cb67ebea7b834b11b51f1",
+      "field": "county_returns",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "5c6625d9d6999416224bcc24",
+      "field": "party",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "6bf14157ff456006ceb08ef2",
+      "field": "boundary_verification",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "8a7d2a5c8371b529883e2b2a",
+      "field": "geography_verification",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "9790e9a4f880f314d87d3f71",
+      "field": "independent_roster",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "97e32d705885a67455c8f431",
+      "field": "county_returns",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "ada4efa84655357c96755c95",
+      "field": "independent_roster",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "b281f5a4aff03f4cfdf26fd8",
+      "field": "party",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "c7372b4de5ac2e79bc978c41",
+      "field": "geography_verification",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "ca19115aa99b89acb2820edd",
+      "field": "independent_roster",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "cae2ec55e73db689211fc3b6",
+      "field": "elected",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "d6115d6528d1276a79986c94",
+      "field": "source_verification",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "df7154e21dd4a535bfcc5d0a",
+      "field": "source_verification",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "f027bc1e0279004af0f004bc",
+      "field": "independent_roster",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "22267e144f3834b52a2fc7f5",
+      "field": "incumbent_at_election",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "2cc5b9c3b26e072932893b27",
+      "field": "gender",
+      "county": "台北市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "a8e6f644d1343eceebd7fc5e",
+      "field": "incumbent_at_election",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    },
+    {
+      "id": "fa778aeb681f383d320f7db2",
+      "field": "gender",
+      "county": "原高雄市",
+      "status": "unverified",
+      "verification": "pending"
+    }
+  ],
+  "candidateDependencyComparison": "All dependencies on current formal production/runtime, official archives and prior verification identical to c18a83ac. New archive and proof only.",
+  "excluded": [
+    "Taipei printed 1064880 vs district total 1046880, 18000 difference; printed69.10% vs source count70.06% and staging68.88%, no allocate or adjudicate.",
+    "KHH county-level source is original city only; do not mix county or ballot types. Old 2010/2006 municipal yearbook printed wrong cycle/year labels retained as originally recorded; neither newly retrieved and no new independent evidence claimed for labels.",
+    "Independent original precinct/town returns, legal geography, formal nomination, gender, other fields and source scope remain unverified; no new task closure or data value claimed.",
+    "Public data and statistics untouched; source cross-check narrow original PR only."
+  ],
+  "netDataDelta": 0,
+  "netTaskDelta": 0,
+  "closureApproved": true
+}

@@ -1,0 +1,821 @@
+{
+  "schemaVersion": 1,
+  "status": "mixed-source-research-only",
+  "office": "provincial-council",
+  "nature": "regular",
+  "mainRevision": "eac8861585ee52ad0258d51bdf7697c3ebd59996",
+  "auditRevision": "b2044ba74bd39f5cd35d627849682a8e9d1f42a9",
+  "sources": {
+    "1994-act": {
+      "url": "https://www.president.gov.tw/Page/294/36622",
+      "issue": 5902,
+      "promulgated": "1994-07-29",
+      "locator": "第17条第4项；第5项另为县市／乡镇少数民族席次规定",
+      "sha256": "25d3e863d943a9123e94d5283e9d1deb264e78d4ae28f8227cf7477a0d2c81ee"
+    },
+    "old-rule-historical": {
+      "url": "https://www.mh.sinica.edu.tw/MHDocument/PublicationDetail/PublicationDetail_110.pdf#page=23",
+      "pdfPages": [
+        10,
+        22,
+        23
+      ],
+      "printedPages": [
+        100,
+        112,
+        113
+      ],
+      "sha256": "89e2e75c7b734ca3c8cb3c7f7ac615a184dd13543110bebc8a8d9a4a442ce287",
+      "notes": "表二实际止第八届。仅支持早期制度背景，不当作本两届逐区原表。"
+    },
+    "1989-secondary-frozen": {
+      "url": "https://zh.wikipedia.org/w/index.php?title=1989年中華民國省市議員選舉選舉區投票結果列表&oldid=82803469",
+      "sha256": "43fab02cd3f2ca365351684ab24110fb73243f3310519f8a8957c1186e33986e",
+      "notes": "独立提取备注中的显式妇保数字，新字段虽来源与既有票表相同，仍只属于二次转录。无备注不算零。"
+    },
+    "zhang-1989": {
+      "url": "https://cpsr.brubecker.com/?volume=17",
+      "author": "張世賢",
+      "title": "競選經費公費補助之研究",
+      "printedPages": [
+        116,
+        117
+      ],
+      "pdfPages": [
+        30,
+        31
+      ],
+      "sourceAccess": "journal PDF indexed content; original election certification not yet obtained",
+      "notes": "直接叙明臺中市張溫鷹以婦女保障當選；42,676票、落选廖繼魯48,006票、前位何春木61,965票，三者均与现库一致。"
+    },
+    "1994-announcement-lead": {
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=167270&indexCode=Culture_Object",
+      "locator": "当届中选会 1994-09-26 及省选委会 1994-11-22 公告，市志叙述；须另取全文。"
+    },
+    "1994-regional-results-check": {
+      "url": "https://www.gvm.com.tw/article/3740",
+      "notes": "1995年2月同期观察报导 79席中16名女性，只复核实际当选人数，不用于确定妇保。"
+    }
+  },
+  "baselineInputs": [
+    {
+      "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+      "sha256": "64b2e2e0cc1fb56cb74e896ded07fbc8a31774d6402c57d02ec76ab3c6e6b643"
+    },
+    {
+      "path": "assets/history-provincial-council-1994.json",
+      "sha256": "83ffeb852fc8a2ef827f24bbbcd8777c4408ab352d6e075a151f9bf7a12d4cb3"
+    },
+    {
+      "path": "assets/history-provincial-council-1994-adjudications.json",
+      "sha256": "5b425c5f03f6133c57aafdf6fe97b959552fdfc3e40faaf343930c367685a53e"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "sha256": "c0823d8c7178e4448429b6be12ca1f602873244595f4e4920ee25516ceb5572f"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "新北市／台北县",
+      "district": "臺北縣",
+      "seats": 10,
+      "taskId": "a74208187ba70084010ebe77",
+      "quotaExact": 1,
+      "quotaMinimum": 1,
+      "status": "secondary-explicit-quota-pending-original",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "宜兰县",
+      "district": "宜蘭縣",
+      "seats": 2,
+      "taskId": "f1ea4fb1c14c847f2d61ad4e",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "桃园市／桃园县",
+      "district": "桃園縣",
+      "seats": 6,
+      "taskId": "ff83553aa775e197d6ca8de1",
+      "quotaExact": 1,
+      "quotaMinimum": 1,
+      "status": "secondary-explicit-quota-pending-original",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "新竹县",
+      "district": "新竹縣",
+      "seats": 2,
+      "taskId": "1c3104d394e91e98c95a48b6",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "苗栗县",
+      "district": "苗栗縣",
+      "seats": 3,
+      "taskId": "56910513050d7fa065288f0e",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "原台中县",
+      "district": "臺中縣",
+      "seats": 6,
+      "taskId": "e63faba4b3072ecc5a8fe078",
+      "quotaExact": 1,
+      "quotaMinimum": 1,
+      "status": "secondary-explicit-quota-pending-original",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "彰化县",
+      "district": "彰化縣",
+      "seats": 6,
+      "taskId": "1f17a522a904905afe2763f8",
+      "quotaExact": 1,
+      "quotaMinimum": 1,
+      "status": "secondary-explicit-quota-pending-original",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "南投县",
+      "district": "南投縣",
+      "seats": 3,
+      "taskId": "2cb4c7c1561d87bfafce4d72",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "云林县",
+      "district": "雲林縣",
+      "seats": 4,
+      "taskId": "6dfc66db2660f84660ab6f62",
+      "quotaExact": 1,
+      "quotaMinimum": 1,
+      "status": "secondary-explicit-quota-pending-original",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "嘉义县",
+      "district": "嘉義縣",
+      "seats": 3,
+      "taskId": "00fe091e6828c6868040b71b",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "原台南县",
+      "district": "臺南縣",
+      "seats": 5,
+      "taskId": "b655e55ae302f82671c93e01",
+      "quotaExact": 1,
+      "quotaMinimum": 1,
+      "status": "secondary-explicit-quota-pending-original",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "原高雄县",
+      "district": "高雄縣",
+      "seats": 5,
+      "taskId": "0f13151b0f0a9f6a6c4c53dd",
+      "quotaExact": 1,
+      "quotaMinimum": 1,
+      "status": "secondary-explicit-quota-pending-original",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "屏东县",
+      "district": "屏東縣",
+      "seats": 4,
+      "taskId": "fe1793fc6c381848627eb3fc",
+      "quotaExact": 1,
+      "quotaMinimum": 1,
+      "status": "secondary-explicit-quota-pending-original",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "台东县",
+      "district": "臺東縣",
+      "seats": 1,
+      "taskId": "10248d5941191dbaddd71c45",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "花莲县",
+      "district": "花蓮縣",
+      "seats": 1,
+      "taskId": "5e267af3525971ef0c55c925",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "澎湖县",
+      "district": "澎湖縣",
+      "seats": 1,
+      "taskId": "08175b23ad3762a2edab862b",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "基隆市",
+      "district": "基隆市",
+      "seats": 2,
+      "taskId": "f7e1799422b9bd62b9744e78",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "新竹市",
+      "district": "新竹市",
+      "seats": 1,
+      "taskId": "e34406faa5acbebfa7a4ba42",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "原台中市",
+      "district": "臺中市",
+      "seats": 4,
+      "taskId": "45fcfeaa90be536f2b952b6b",
+      "quotaExact": null,
+      "quotaMinimum": 1,
+      "status": "contemporary-study-confirms-use-not-exact-quota",
+      "sources": [
+        "zhang-1989",
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "嘉义市",
+      "district": "嘉義市",
+      "seats": 1,
+      "taskId": "5df223ad97cedaf3e07005a7",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "regional",
+      "auditArea": "原台南市",
+      "district": "臺南市",
+      "seats": 3,
+      "taskId": "2b4902feb3fffb4a21044311",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "plains",
+      "auditArea": "全部地区",
+      "district": "平地山胞（北區）",
+      "seats": 1,
+      "taskId": "0afc667afd41f2e4c6e2365f",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "plains",
+      "auditArea": "全部地区",
+      "district": "平地山胞（南區）",
+      "seats": 1,
+      "taskId": "0afc667afd41f2e4c6e2365f",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1989,
+      "ballot": "mountain",
+      "auditArea": "全部地区",
+      "district": "山地山胞",
+      "seats": 2,
+      "taskId": "1463e02a992df143981f2077",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "not-printed-on-secondary-reference",
+      "sources": [
+        "1989-secondary-frozen"
+      ]
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "新北市／台北县",
+      "district": "台北县",
+      "contestId": "provincial-council:1994:regional:01|001",
+      "seats": 12,
+      "taskId": "280f4d39d02fffc69d9a18c3",
+      "quotaExact": null,
+      "quotaMinimum": 1,
+      "status": "legal-minimum-confirmed-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 1
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "宜兰县",
+      "district": "宜蘭县",
+      "contestId": "provincial-council:1994:regional:01|002",
+      "seats": 2,
+      "taskId": "888a832e438605df47f00907",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "桃园市／桃园县",
+      "district": "桃園县",
+      "contestId": "provincial-council:1994:regional:01|003",
+      "seats": 6,
+      "taskId": "56e5279c12e29b888d6a705b",
+      "quotaExact": null,
+      "quotaMinimum": 1,
+      "status": "legal-minimum-confirmed-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 1
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "新竹县",
+      "district": "新竹县",
+      "contestId": "provincial-council:1994:regional:01|004",
+      "seats": 2,
+      "taskId": "80b059fbf656bc498ad7637e",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "苗栗县",
+      "district": "苗栗县",
+      "contestId": "provincial-council:1994:regional:01|005",
+      "seats": 3,
+      "taskId": "2e39d243911ef4447833a70b",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "原台中县",
+      "district": "台中县",
+      "contestId": "provincial-council:1994:regional:01|006",
+      "seats": 6,
+      "taskId": "0feb54a06193bd10ee8b2ea9",
+      "quotaExact": null,
+      "quotaMinimum": 1,
+      "status": "legal-minimum-confirmed-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 1
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "彰化县",
+      "district": "彰化县",
+      "contestId": "provincial-council:1994:regional:01|007",
+      "seats": 6,
+      "taskId": "77a802c4edfb0222d0be7bc3",
+      "quotaExact": null,
+      "quotaMinimum": 1,
+      "status": "legal-minimum-confirmed-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 2
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "南投县",
+      "district": "南投县",
+      "contestId": "provincial-council:1994:regional:01|008",
+      "seats": 3,
+      "taskId": "6cd6c6704595a6c2f6f6ee86",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "云林县",
+      "district": "雲林县",
+      "contestId": "provincial-council:1994:regional:01|009",
+      "seats": 4,
+      "taskId": "c0fc72eb99a10630b3e17c6b",
+      "quotaExact": null,
+      "quotaMinimum": 1,
+      "status": "legal-minimum-confirmed-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 3
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "嘉义县",
+      "district": "嘉義县",
+      "contestId": "provincial-council:1994:regional:01|010",
+      "seats": 3,
+      "taskId": "6613912dca14d1df13828b35",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "原台南县",
+      "district": "台南县",
+      "contestId": "provincial-council:1994:regional:01|011",
+      "seats": 5,
+      "taskId": "7a01e1ed7aab633c4ac6fa46",
+      "quotaExact": null,
+      "quotaMinimum": 1,
+      "status": "legal-minimum-confirmed-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 1
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "原高雄县",
+      "district": "高雄县",
+      "contestId": "provincial-council:1994:regional:01|012",
+      "seats": 5,
+      "taskId": "eaf44ae580775071378ee054",
+      "quotaExact": null,
+      "quotaMinimum": 1,
+      "status": "legal-minimum-confirmed-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 1
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "屏东县",
+      "district": "屏東县",
+      "contestId": "provincial-council:1994:regional:01|013",
+      "seats": 4,
+      "taskId": "57e38968dc73e0c974032e08",
+      "quotaExact": null,
+      "quotaMinimum": 1,
+      "status": "legal-minimum-confirmed-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 1
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "台东县",
+      "district": "台東县",
+      "contestId": "provincial-council:1994:regional:01|014",
+      "seats": 1,
+      "taskId": "18d86426c1d3b2179839acaf",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "花莲县",
+      "district": "花蓮县",
+      "contestId": "provincial-council:1994:regional:01|015",
+      "seats": 1,
+      "taskId": "2c335b7e0c035cec4c0c0d44",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "澎湖县",
+      "district": "澎湖县",
+      "contestId": "provincial-council:1994:regional:01|016",
+      "seats": 1,
+      "taskId": "a819234357029b34c4d08cda",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 1
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "基隆市",
+      "district": "基隆市",
+      "contestId": "provincial-council:1994:regional:01|017",
+      "seats": 2,
+      "taskId": "1d0e4b7c770030bc1e3caaf3",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 1
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "新竹市",
+      "district": "新竹市",
+      "contestId": "provincial-council:1994:regional:01|018",
+      "seats": 1,
+      "taskId": "8bb2f3847af47606293d3538",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 1
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "原台中市",
+      "district": "台中市",
+      "contestId": "provincial-council:1994:regional:01|019",
+      "seats": 4,
+      "taskId": "7fe13d00048aae006561a356",
+      "quotaExact": null,
+      "quotaMinimum": 1,
+      "status": "legal-minimum-confirmed-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 2
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "嘉义市",
+      "district": "嘉義市",
+      "contestId": "provincial-council:1994:regional:01|020",
+      "seats": 1,
+      "taskId": "178c919a214954d4bd88ac56",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    },
+    {
+      "year": 1994,
+      "ballot": "regional",
+      "auditArea": "原台南市",
+      "district": "台南市",
+      "contestId": "provincial-council:1994:regional:01|021",
+      "seats": 3,
+      "taskId": "5a3a234197c6dc03fbb10f4f",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    },
+    {
+      "year": 1994,
+      "ballot": "mountain",
+      "auditArea": "全部地区",
+      "district": "山地少数民族选区",
+      "contestId": "provincial-council:1994:mountain:mountain",
+      "seats": 2,
+      "taskId": "caebbd35c4b0cb7b05f334b0",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    },
+    {
+      "year": 1994,
+      "ballot": "plains",
+      "auditArea": "全部地区",
+      "district": "平地少数民族北区",
+      "contestId": "provincial-council:1994:plains:plains-north",
+      "seats": 1,
+      "taskId": "a0d0be015936357cf61eabaf",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    },
+    {
+      "year": 1994,
+      "ballot": "plains",
+      "auditArea": "全部地区",
+      "district": "平地少数民族南区",
+      "contestId": "provincial-council:1994:plains:plains-south",
+      "seats": 1,
+      "taskId": "a0d0be015936357cf61eabaf",
+      "quotaExact": null,
+      "quotaMinimum": null,
+      "status": "below-statutory-trigger-exact-announcement-pending",
+      "sources": [
+        "1994-act"
+      ],
+      "womenElectedFromEffectiveData": 0
+    }
+  ],
+  "summary": {
+    "1989": {
+      "districts": 24,
+      "secondaryExplicitQuotaCount": 8,
+      "independentEvidenceOfUseCount": 1
+    },
+    "1994": {
+      "districts": 24,
+      "regionalEligibleUnderArticle17": 9,
+      "belowStatutoryTrigger": 15,
+      "totalSeats": 79,
+      "actualWomenElected": 16
+    }
+  },
+  "integrationLimits": [
+    "1994第17条只写需要妇保，未给每区确切名额或倍数。不能套用1999年每4席有1席，也不从女性当选人数反推。",
+    "1994低于门槛仅指本条不强制；此处没有逐区公告确认的零，不填0。",
+    "1989原台中市有同期应用证据，不因二手表未填将其置零；两届均不宣布已核全省确切配额。",
+    "跨县市少数民族三个选区按法定票种保留，不以县市拆分名额。"
+  ]
+}

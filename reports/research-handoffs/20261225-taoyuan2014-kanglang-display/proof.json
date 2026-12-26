@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "scope": "2014桃园新屋四个原始票种仅访问者地名显示纠错",
+  "originalProof": "reports/research-handoffs/20261225-finalmetro2014-code-name-reference/proof.json",
+  "sourcePrinted": {
+    "url": "https://web.cec.gov.tw/api/file/33b69055-07a1-44dd-9bf3-776d5f737202.pdf",
+    "sha256": "c782f9e70e8f7b3bfad2917e04062daebc90170e6cc61890d3013bcfce0ad076",
+    "page": 73,
+    "printed": "桃園市新屋區槺榔里"
+  },
+  "sourceRIS": {
+    "archive10303": "7ae5a87cb2d768d487246aa99bb3830239c80e6b6fb3e218c90747d521927e3b",
+    "archive10307": "89cb911178e2c5c09f6c75711e4ab553bee03c50b2450aab200092324ffd1ab4",
+    "archive10603": "bac3a273071a759ac7ddf987ad8d99ab5e0e3bcb46681603a21972d196594b39",
+    "oldCode": "10003110020",
+    "oldPrinted": "槺榔村",
+    "newCode": "68000110020",
+    "newPrinted": "槺榔里",
+    "effectiveDate": "2014-12-25",
+    "upgradeSHA256": "f89b9b1d1fbfe6e2429a1f7154f5b0abc46f9552fd722834e42f6495a9a39e87"
+  },
+  "sourceLabel": "槊榔里",
+  "visitorDisplay": "槺榔里",
+  "visitorNote": "投票日户政名槺榔村；2014-12-25 村改里",
+  "originalElectionDate": "2014-11-29",
+  "referenceDate": "2014-07-01",
+  "exactElectionDayBoundary": false,
+  "originalReportingCode": "0020",
+  "sourceCode": "680001100020",
+  "ids": [
+    "68:000:00:110:0020",
+    "68:000:11:110:0020",
+    "68:000:13:110:0020",
+    "68:000:14:110:0020"
+  ],
+  "limitations": [
+    "Only presentation clones of these exact original rows use the corrected CEC print and site municipality nomenclature.",
+    "Original shard/source labels/nameOfficial, IDs, maps, candidates, votes, stats, all data/core/cache keys untouched in this isolated candidate.",
+    "No implied legal election-day boundary; retain pre-reform village name separately.",
+    "Unrelated same-name villages/years and all geometry matching remain unchanged."
+  ]
+}

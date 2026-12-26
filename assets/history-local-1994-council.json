@@ -31874,7 +31874,7 @@
           "吳寶玉",
           1678,
           "民主進步黨",
-          "",
+          "女",
           false
         ],
         [
@@ -31932,6 +31932,20 @@
           "confidence": "cross_source_identity_match",
           "original_name": "李信志",
           "value": "男"
+        },
+        "10": {
+          "method": "multi_source_cross_election_identity_with_political_organization_continuity",
+          "confidence": "multi_source_identity_match",
+          "source_url": "https://eebulletin.cec.gov.tw/103/04%E6%A1%83%E5%9C%92%E5%B8%82/%E5%B8%82%E8%AD%B0%E5%93%A1/%E6%A1%83%E5%9C%92%E5%B8%82%E7%AC%AC04%E9%81%B8%E8%88%89%E5%8D%80.pdf",
+          "source_sha256": "487fee303707556d5898afe00f76b565f52b4bdaa60dd637a52cca1abd1ff207",
+          "source_locator": "2014年桃園第4選區第4號原始公報PDF1明列女；1994基隆參選身份由市志、獨盟當屆名錄及1990–92官方/見證者活動資料、2003兩次落選後首度當選敘述和1998/2002正式票表聯合裁定。",
+          "source_report": "sources/history-expansion/research/20261225-1994-keelung-wu-baoyu-gender/evidence.json",
+          "original_name": "吳寶玉",
+          "ballot_number": 10,
+          "votes": 1678,
+          "previous_value": "",
+          "value": "女",
+          "limitation": "未取得1994候選人出生年月日或同屆公報，故不是逐人當屆原件直接核驗；不從此推改政黨、票數、當選或現任，亦不推算其他人性別。"
         },
         "11": {
           "method": "cross-election exact official name, county and overlapping historical geographic scope; reviewed district renumbering or township candidacy",
