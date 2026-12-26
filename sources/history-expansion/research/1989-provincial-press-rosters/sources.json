@@ -1,0 +1,45 @@
+{
+  "election_date": "1989-12-02",
+  "office": "provincial-council",
+  "baseline_main": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "checked_utc_date": "2026-12-05",
+  "scope": "同期刊载当选名录的比对，非正式当选公告；仅作证据，不替换结果",
+  "sources": [
+    {
+      "key": "paper",
+      "publication": "建國日報",
+      "publication_date": "1989-12-03",
+      "printed_page": 8,
+      "section": "省市議員部分／一、省議員部份",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_08.jpg",
+      "sha256": "4bc74e16fdb7fea19b85e7f1962ef43fa5edd146e7c2988e167f1865f50e0b93"
+    },
+    {
+      "key": "magazine",
+      "publication": "路與橋",
+      "issue": 89,
+      "publication_date": "1989-12-25",
+      "printed_page": 14,
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891225_89/rb19891225_14.jpg",
+      "sha256": "f56795c744ac194a7c49e374c873c73ed5bd5cd439f8832809542d7e91674347"
+    },
+    {
+      "key": "magazine",
+      "publication": "路與橋",
+      "issue": 89,
+      "publication_date": "1989-12-25",
+      "printed_page": 15,
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891225_89/rb19891225_15.jpg",
+      "sha256": "b3f330186d8e91a31fedffd1e6eb02f4bd578ffe81942725774b863920400d35"
+    },
+    {
+      "key": "official_kaohsiung",
+      "printed_page": 311,
+      "pdf_page": 1,
+      "url": "https://web.cec.gov.tw/api/file/6cfa801d-164c-438b-b9ba-48bb68ade9a0.pdf#page=1",
+      "sha256": "2b1ab36f7bb87ad0f482fc456ee6d3d46ba721caf7b213d66b1c330554aded7f",
+      "verified_scope": "鍾德珍当选，陳景星未当选。已在 main，作为刊物冲突参照，不重复入库。"
+    }
+  ],
+  "reading_rules": ["中文竖排逐栏读取；报纸省议员一节从上栏过渡到下栏，止于二、台北市議員", "县市标签统一臺字；仅少数民族两行县别不当作法定区域", "刊物党栏是背景标注，不证明当届正式推荐；不从照片推断性别", "职衔不证明1989-12-02投票当天仍任职；未复制履历或无关个人资料"]
+}
