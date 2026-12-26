@@ -28,7 +28,7 @@ function fullCountyCoverage(d){
 }
 function coverageNotice(d,detail=false){
  if(d.coverage?.status!=='partial')return '';
- const {includedCounties,expectedCounties}=d.coverage, scope=includedCounties+'/'+expectedCounties+' 县市';
+ const {includedCounties,expectedCounties}=d.coverage, n=Number.isInteger(includedCounties)?includedCounties:d.counties.length,scope=Number.isInteger(expectedCounties)&&expectedCounties>0?n+'/'+expectedCounties+' 县市':n+' 县市';
  if(fullCountyCoverage(d))return '已收录 '+scope+' 的村里资料；部分合报、历史边界或个别字段仍待核。';
  if(!detail)return '仅已收录 '+scope+'，其他县市待核。';
  return (d.office==='council'?officeLabel(d)+'。':'')+'本数据集仅收录 '+d.counties.map(c=>c.name).join('、')+'（'+scope+'）；其余县市待核。全部地区表示已收录范围，不代表全台完整结果。';

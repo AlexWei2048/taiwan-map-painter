@@ -186,7 +186,7 @@
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-chiayi2024-rows1';
  versions['history-villages.js']+='-sanhe2024-tv63-v1';
  versions['history-villages.js']+='-town13-source1';
- versions['history-villages.js']+='-council-rows1';
+ versions['history-villages.js']+='-council-rows1-lanyu-partial-count-v1';
  versions['history-early-workspace.js']+='-penghu1989-station92-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
