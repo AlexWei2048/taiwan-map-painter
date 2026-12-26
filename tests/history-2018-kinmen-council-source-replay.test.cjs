@@ -1,0 +1,25 @@
+const test=require('node:test'),assert=require('node:assert/strict'),C=require('../history-coverage.js'),OpenCC=require('../assets/opencc.js'),snapshot=require('../assets/history-local-2018.json'),town=require('../assets/history-council-town-2018.json'),profiles=require('../sources/history-council-town-profiles-2018.json'),base=require('../reports/coverage-evidence-v2.json'),proof=require('../sources/history-expansion/research/2018-kinmen-council-source-replay/evidence.json'),replay=require('../sources/history-expansion/research/2018-kinmen-council-source-replay/root-direct-crosscheck.json'),old=require('../reports/nccu-candidate-roster-verification-20261201.json');
+const norm=OpenCC.Converter({from:'t',to:'cn'}),archive=Object.fromEntries(town.contests.map(x=>[x.contest_id,{...x,town_profiles:profiles.contests.find(y=>y.contest_id===x.contest_id)?.town_profiles||[]}]));
+const run=(p=proof,q=replay,s=snapshot,a=archive,office='council',e=base)=>C.appendKinmen2018Replay(s,office,e,a,p,q),clone=x=>JSON.parse(JSON.stringify(x));
+test('2018 Kinmen three district returns and 35 candidate records pass exact source replay, all raw data and broad dimensions unchanged',()=>{
+ const result=run(),checks=result.verifiedChecks.slice(base.verifiedChecks.length);
+ assert.deepEqual(checks.map(c=>[c.kind,c.expected.length]),[['council_town_ballot_votes',60],['council_town_profiles',3],['council_town_ballot_votes',26],['council_town_profiles',2],['council_town_ballot_votes',2],['council_town_profiles',1],['candidate_records',35]]);
+ assert.equal(result.entries,base.entries);assert.deepEqual(result.verifiedChecks.slice(0,base.verifiedChecks.length),base.verifiedChecks);
+ assert.equal(checks[6].expected.reduce((s,r)=>s+r[7],0),48197);assert.equal(checks[6].expected.filter(r=>r[6]).length,19);
+ assert.deepEqual(checks[6].expected.find(r=>r[0]===proof.adjudication.candidateId),[proof.adjudication.candidateId,'谢东龙','11','中国国民党','男',true,false,1767]);
+ assert.deepEqual(checks[2].expected.filter(r=>r[1]===11).map(r=>r[2]).sort((a,b)=>a-b),[471,1296]);
+ const historic=old.results.find(x=>x.year===2018&&x.office==='council'&&x.county==='金门县');assert.equal(historic.recordsMatch,false);assert.equal(historic.mismatches.length,1);assert.equal(historic.mismatches[0].expected[5],true);assert.equal(historic.mismatches[0].actual[5],false);
+ const before=C.analyze(snapshot,'council',norm,{evidence:base,councilTown:archive}),after=C.analyze(snapshot,'council',norm,{evidence:result,councilTown:archive}),b=before.counties.find(r=>r.county==='金门县'),a=after.counties.find(r=>r.county==='金门县');
+ assert.deepEqual(a.verificationSummary,{passed:7,conflicts:0,unread:0,total:7});assert.deepEqual(a.evidenceDimensions,b.evidenceDimensions);assert.deepEqual(a.missingFields,b.missingFields);assert.deepEqual(a.geographyGaps,b.geographyGaps);
+ assert.deepEqual(after.counties.filter(r=>r.county!=='金门县'),before.counties.filter(r=>r.county!=='金门县'));assert.deepEqual(run(proof,replay,snapshot,archive,'council',result),result);
+});
+test('rejects wrong evidence, newly altered winner, candidate, original town vote or profile',()=>{
+ assert.equal(run(null),base);assert.equal(run(proof,null),base);assert.equal(run(proof,replay,snapshot,archive,'mayor'),base);
+ const invalid=(mp,mq,ms,ma)=>{const p=clone(proof),q=clone(replay),s=ms?clone(snapshot):snapshot,a=ma?clone(archive):archive;mp?.(p);mq?.(q);ms?.(s);ma?.(a);assert.equal(run(p,q,s,a),base);};
+ invalid(p=>p.nccu.rows.pop());invalid(p=>p.nccu.rows[0].votes++);invalid(p=>p.nccu.rows[0].elected=false);invalid(p=>p.nccu.rows.find(r=>r.name==='謝東龍').elected=false);invalid(p=>p.winners[1].push('謝東龍'));invalid(p=>p.winnerEvidence.countyNews.sha256='0'.repeat(64));invalid(null,q=>q.officialCEC.townVotes[0].votes++);invalid(null,q=>q.officialCEC.townStats[0].invalid_votes++);invalid(null,q=>q.taiwanVotes.townRows[0].votes++);invalid(null,q=>q.taiwanVotes.sha256='0'.repeat(64));invalid(null,null,s=>s.candidacies.find(c=>c.candidacy_id===proof.adjudication.candidateId).elected_official=true);invalid(null,null,null,a=>a['2018-council:金门县:regional:第1选举区'].rows[0].votes++);invalid(null,null,null,a=>a['2018-council:金门县:regional:第1选举区'].town_profiles[0].registered_voters++);
+});
+test('prepareOptions loads both exact replay evidence and real town archive; missing proof retains prior evidence',async()=>{
+ const seen=[],path=proof.directReplay.path.replace('root-direct-crosscheck','evidence'),fetcher=async(p)=>{seen.push(p);return {ok:p===proof.directReplay.path||p===path,json:async()=>p===proof.directReplay.path?replay:proof};},local={loadCouncilTownArchive:async()=>archive};
+ const o=await C.prepareOptions(snapshot,'council',{evidence:base,fetcher,local});assert.equal(o.evidence.verifiedChecks.length,base.verifiedChecks.length+7);assert.ok(seen.includes(proof.directReplay.path));assert.ok(seen.includes(path));
+ const z=await C.prepareOptions(snapshot,'council',{evidence:base,local,fetcher:async p=>({ok:p===path,json:async()=>proof})});assert.deepEqual(z.evidence,base);
+});

@@ -40,6 +40,27 @@
         "rootPublicExactBytes": 103680051,
         "rootReceipt": "#901 issuecomment-8091708011"
       }
+    },
+    {
+      "ref": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+      "tree": "48af3e3c27a40ec606188f48263cd854cbbb6ca1",
+      "reviewCacheBlob": "4d5c877d368d95c077622ff6ae84b615dd6db792",
+      "state": "published #1392, actual public byte and interaction verified",
+      "publication": {
+        "releasePR": 1392,
+        "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+        "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+        "tree": "48af3e3c27a40ec606188f48263cd854cbbb6ca1",
+        "regressionRun": 51941231512,
+        "visualRun": 51941231541,
+        "pagesRun": 51942942225,
+        "verifyLiveRun": 51942943493,
+        "dispatcherRun": 51943213046,
+        "status": "success",
+        "rootPublicExactFiles": 74,
+        "rootPublicExactBytes": 106139387,
+        "rootReceipt": "#901 issuecomment-8092264081"
+      }
     }
   ],
   "queuePins": [
@@ -111,14 +132,37 @@
           "fullReadUnavailable": true
         }
       ]
+    },
+    {
+      "ref": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+      "queues": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+          "verifiedFromGeneratedArtifact": true,
+          "taskCount": 26641
+        }
+      ]
     }
   ],
   "summary": {
     "total": 47,
     "githubClosed": 47,
-    "actualPublishedStructuredReceipt": 20,
+    "actualPublishedStructuredReceipt": 26,
     "awaitingReceipt1391": 0,
-    "awaitingReceipt1392": 6,
+    "awaitingReceipt1392": 0,
     "pendingNewFormalScopes": [],
     "classificationCounts": {
       "existing_runtime_data_adopted": 1,
@@ -162,7 +206,7 @@
       291,
       582
     ],
-    "snapshotVerifiedMain": "635963480f5c5680e2b136fc035e0503a219d47e"
+    "snapshotVerifiedMain": "195ead0f12aa670599cfbced625daf51e3a3d9ae"
   },
   "rows": [
     {
@@ -4952,8 +4996,8 @@
       "classification": "existing_formal_national_winner_roster",
       "currentFormalOrEvidenceScope": "80/80全国名单首届当选、党/性别值运行时一致；三旧姓名经后续更强双原件裁定保留，不回滚。个人票不适用，公告刊载顺序不当提名顺序。",
       "proofLevel": "current_fixed_main_runtime_replayed",
-      "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": "#1392_candidate_only",
+      "currentPublishedReviewReceipt": true,
+      "pendingReviewReceipt": null,
       "receiptViews": [
         null,
         null,
@@ -4973,6 +5017,38 @@
           },
           "closureApproved": false,
           "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json"
+        },
+        {
+          "ref": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+          "reviewId": "20261226-priority47-part5-518",
+          "scope": "data",
+          "release": {
+            "releasePR": 1390,
+            "releaseHead": "3943a973a4e6103190a23d4ce70d985231027d00",
+            "mergeSha": "f4f79a4877b49d7f44da9e21f792c5ef6eb08c2e",
+            "regressionRun": 51927816442,
+            "visualRun": 51927816361,
+            "pagesRun": 51930092830,
+            "verifyLiveRun": 51930094177,
+            "status": "success"
+          },
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+          "receiptPublication": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "tree": "48af3e3c27a40ec606188f48263cd854cbbb6ca1",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "dispatcherRun": 51943213046,
+            "status": "success",
+            "rootPublicExactFiles": 74,
+            "rootPublicExactBytes": 106139387,
+            "rootReceipt": "#901 issuecomment-8092264081"
+          }
         }
       ],
       "pendingNewFormalScope": null,
@@ -5104,8 +5180,8 @@
       "classification": "existing_formal_national_nomination_roster",
       "currentFormalOrEvidenceScope": "136/136全国名册提名顺序、性别、推荐、首次当选；5党，80首选56未列，实际名单无个人票；新取22,712,930字节原PDF同SHA但非本轮136人目读。",
       "proofLevel": "current_fixed_main_runtime_replayed",
-      "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": "#1392_candidate_only",
+      "currentPublishedReviewReceipt": true,
+      "pendingReviewReceipt": null,
       "receiptViews": [
         null,
         null,
@@ -5125,6 +5201,38 @@
           },
           "closureApproved": false,
           "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json"
+        },
+        {
+          "ref": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+          "reviewId": "20261226-priority47-part5-522",
+          "scope": "data",
+          "release": {
+            "releasePR": 1390,
+            "releaseHead": "3943a973a4e6103190a23d4ce70d985231027d00",
+            "mergeSha": "f4f79a4877b49d7f44da9e21f792c5ef6eb08c2e",
+            "regressionRun": 51927816442,
+            "visualRun": 51927816361,
+            "pagesRun": 51930092830,
+            "verifyLiveRun": 51930094177,
+            "status": "success"
+          },
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+          "receiptPublication": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "tree": "48af3e3c27a40ec606188f48263cd854cbbb6ca1",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "dispatcherRun": 51943213046,
+            "status": "success",
+            "rootPublicExactFiles": 74,
+            "rootPublicExactBytes": 106139387,
+            "rootReceipt": "#901 issuecomment-8092264081"
+          }
         }
       ],
       "pendingNewFormalScope": null,
@@ -5256,8 +5364,8 @@
       "classification": "existing_formal_two_city_statistics",
       "currentFormalOrEvidenceScope": "市选委会采用选民1753983实投1215160，主计原数差78/38保留，不拆差额或推有效无效。",
       "proofLevel": "current_fixed_main_runtime_replayed",
-      "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": "#1392_candidate_only",
+      "currentPublishedReviewReceipt": true,
+      "pendingReviewReceipt": null,
       "receiptViews": [
         null,
         null,
@@ -5277,6 +5385,38 @@
           },
           "closureApproved": false,
           "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json"
+        },
+        {
+          "ref": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+          "reviewId": "20261226-priority47-part5-530",
+          "scope": "data",
+          "release": {
+            "releasePR": 1390,
+            "releaseHead": "3943a973a4e6103190a23d4ce70d985231027d00",
+            "mergeSha": "f4f79a4877b49d7f44da9e21f792c5ef6eb08c2e",
+            "regressionRun": 51927816442,
+            "visualRun": 51927816361,
+            "pagesRun": 51930092830,
+            "verifyLiveRun": 51930094177,
+            "status": "success"
+          },
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+          "receiptPublication": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "tree": "48af3e3c27a40ec606188f48263cd854cbbb6ca1",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "dispatcherRun": 51943213046,
+            "status": "success",
+            "rootPublicExactFiles": 74,
+            "rootPublicExactBytes": 106139387,
+            "rootReceipt": "#901 issuecomment-8092264081"
+          }
         }
       ],
       "pendingNewFormalScope": null,
@@ -6007,8 +6147,8 @@
       "classification": "existing_archive_only_text_scope",
       "currentFormalOrEvidenceScope": "原台中1993 D3六乡镇文字范围、9/2–9/6登记五天及8/30更正，正式暂存实际runtime archiveOnly=true；票数两名是#463既有，票表/统计/号次/现任/准确几何未完成。",
       "proofLevel": "current_fixed_main_runtime_replayed",
-      "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": "#1392_candidate_only",
+      "currentPublishedReviewReceipt": true,
+      "pendingReviewReceipt": null,
       "receiptViews": [
         null,
         null,
@@ -6028,6 +6168,38 @@
           },
           "closureApproved": false,
           "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json"
+        },
+        {
+          "ref": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+          "reviewId": "20261226-priority47-part5-563",
+          "scope": "research_archive",
+          "release": {
+            "releasePR": 1390,
+            "releaseHead": "3943a973a4e6103190a23d4ce70d985231027d00",
+            "mergeSha": "f4f79a4877b49d7f44da9e21f792c5ef6eb08c2e",
+            "regressionRun": 51927816442,
+            "visualRun": 51927816361,
+            "pagesRun": 51930092830,
+            "verifyLiveRun": 51930094177,
+            "status": "success"
+          },
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+          "receiptPublication": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "tree": "48af3e3c27a40ec606188f48263cd854cbbb6ca1",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "dispatcherRun": 51943213046,
+            "status": "success",
+            "rootPublicExactFiles": 74,
+            "rootPublicExactBytes": 106139387,
+            "rootReceipt": "#901 issuecomment-8092264081"
+          }
         }
       ],
       "pendingNewFormalScope": null,
@@ -6301,8 +6473,8 @@
       "classification": "existing_formal_candidate_vote_adjudication_partial",
       "currentFormalOrEvidenceScope": "苗栗1989三票147760/87633/14253闭合249646有效；第三人系原证闭合而非原逐人签章清册直接读；96288异常保留，党别及原表待核。",
       "proofLevel": "current_fixed_main_runtime_replayed",
-      "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": "#1392_candidate_only",
+      "currentPublishedReviewReceipt": true,
+      "pendingReviewReceipt": null,
       "receiptViews": [
         null,
         null,
@@ -6322,6 +6494,38 @@
           },
           "closureApproved": false,
           "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json"
+        },
+        {
+          "ref": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+          "reviewId": "20261226-priority47-part5-568",
+          "scope": "data",
+          "release": {
+            "releasePR": 1390,
+            "releaseHead": "3943a973a4e6103190a23d4ce70d985231027d00",
+            "mergeSha": "f4f79a4877b49d7f44da9e21f792c5ef6eb08c2e",
+            "regressionRun": 51927816442,
+            "visualRun": 51927816361,
+            "pagesRun": 51930092830,
+            "verifyLiveRun": 51930094177,
+            "status": "success"
+          },
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+          "receiptPublication": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "tree": "48af3e3c27a40ec606188f48263cd854cbbb6ca1",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "dispatcherRun": 51943213046,
+            "status": "success",
+            "rootPublicExactFiles": 74,
+            "rootPublicExactBytes": 106139387,
+            "rootReceipt": "#901 issuecomment-8092264081"
+          }
         }
       ],
       "pendingNewFormalScope": null,
@@ -6483,8 +6687,8 @@
       "classification": "existing_research_ledger_and_prior_partial_results",
       "currentFormalOrEvidenceScope": "瑞芳、乌来请辞日期/改期进入正式研究台账；既有两场日期及瑞芳7040/乌来1443胜选部分，非本PR新值。完整原票表、统计及出缺函号未转新用户字段。",
       "proofLevel": "current_fixed_main_runtime_replayed",
-      "currentPublishedReviewReceipt": false,
-      "pendingReviewReceipt": "#1392_candidate_only",
+      "currentPublishedReviewReceipt": true,
+      "pendingReviewReceipt": null,
       "receiptViews": [
         null,
         null,
@@ -6504,6 +6708,38 @@
           },
           "closureApproved": false,
           "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json"
+        },
+        {
+          "ref": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+          "reviewId": "20261226-priority47-part5-600",
+          "scope": "research_archive",
+          "release": {
+            "releasePR": 1390,
+            "releaseHead": "3943a973a4e6103190a23d4ce70d985231027d00",
+            "mergeSha": "f4f79a4877b49d7f44da9e21f792c5ef6eb08c2e",
+            "regressionRun": 51927816442,
+            "visualRun": 51927816361,
+            "pagesRun": 51930092830,
+            "verifyLiveRun": 51930094177,
+            "status": "success"
+          },
+          "closureApproved": false,
+          "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+          "receiptPublication": {
+            "releasePR": 1392,
+            "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+            "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+            "tree": "48af3e3c27a40ec606188f48263cd854cbbb6ca1",
+            "regressionRun": 51941231512,
+            "visualRun": 51941231541,
+            "pagesRun": 51942942225,
+            "verifyLiveRun": 51942943493,
+            "dispatcherRun": 51943213046,
+            "status": "success",
+            "rootPublicExactFiles": 74,
+            "rootPublicExactBytes": 106139387,
+            "rootReceipt": "#901 issuecomment-8092264081"
+          }
         }
       ],
       "pendingNewFormalScope": null,
@@ -14633,6 +14869,7 @@
   "limitations": [
     "Each row separately states source/evidence use and actual formal runtime use; a prior successful published proof is not a fresh HTTP re-fetch. #1391/#1392 receipt publication and data candidates are not counted as live. A pending receipt may confirm formal values already deployed earlier.",
     "Large village task queue direct reader rejected full file; prior exact task evidence retained without reasserting current individual-row identity; queue blob and sizes pinned. No request to modify or remove any queues. For scope without explicit old task ID, retain original source limitations, not synthetic active task.",
-    "All 47 scope records trace immutable GitHub heads. Historical comments may state old baseline, so newer independent runtime evidence supersedes stale candidate-only claim, never overwrite old source evidence. No new field, vote, map, PR closure, branch, cache approval or release action."
+    "All 47 scope records trace immutable GitHub heads. Historical comments may state old baseline, so newer independent runtime evidence supersedes stale candidate-only claim, never overwrite old source evidence. No new field, vote, map, PR closure, branch, cache approval or release action.",
+    "#1392 six additional scoped receipts publicly verified; 26/47 structured receipt coverage does not imply all original material or all remaining tasks complete."
   ]
 }

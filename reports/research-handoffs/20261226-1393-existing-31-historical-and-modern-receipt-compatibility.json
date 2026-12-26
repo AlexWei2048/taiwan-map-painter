@@ -1,0 +1,2619 @@
+{
+  "schemaVersion": 1,
+  "scope": "Pre-generation historical narrow receipt shared pin compatibility; no new release, closure, or wider acceptance.",
+  "previousProspective": "034565b1577e900edd19cbdd96f48bbdaffc033f",
+  "actualGenerated1392": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+  "currentProspective": "4bd71ec264196a657973acc07cba1f645eff314b",
+  "currentTree": "26624ce93ce89f4947f1a3dc8cdfbbaf46f4889b",
+  "actualV8": {
+    "coverageComparisons": [
+      [
+        "p91",
+        true
+      ],
+      [
+        "b",
+        true
+      ],
+      [
+        "s",
+        true
+      ],
+      [
+        "town",
+        true
+      ],
+      [
+        "council",
+        false
+      ],
+      [
+        "mayor",
+        true
+      ],
+      [
+        "byCov",
+        true
+      ],
+      [
+        "provCov",
+        true
+      ]
+    ],
+    "additionalScopeComparisons": [
+      [
+        "base91",
+        true
+      ],
+      [
+        "agg91",
+        true
+      ],
+      [
+        "list91",
+        true
+      ],
+      [
+        "add96",
+        true
+      ],
+      [
+        "options",
+        true
+      ]
+    ],
+    "actualSources": [
+      [
+        "reports/history-expansion-national-assembly-1991-roster-inventory.json",
+        "97146f419f5bdb14da3c5f088b8189696529463f"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+        "ff533b5bdc9b6f6633ecc1a814d6a240cff04408"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+        "df677268327b85c3a5c6fd98324ca1ff03a9b3df"
+      ],
+      [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "6ab93dd92f910000d9481ea68ffa4664bbd270d1"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+        "451c040ebfdccc690337842871951ff9e421f10e"
+      ],
+      [
+        "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+        "b3ce7bad242f58226f8659192e7842e0fc5f2093"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+        "bcf296b3144af580870610347420464edc458024"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+        "cb564cef3340636bf1285341d5d2e15c27ae3f9e"
+      ],
+      [
+        "sources/history-expansion/national-assembly-taipei-1991-official.json",
+        "5aa047f75e035523aa0a100491b729dbafd63ed0"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+        "defc95288e4efdd03c51e60e7d9c666d83c0ff01"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+        "be468c5b7bd3f4054245b43d7669c353e6f6eb43"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+        "3a018d458907deb6a5f5829e2e122ba011e43dac"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json",
+        "586cf49095a9539633e162c6a498a216eb6d8255"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json",
+        "766509a8f05f07b75c7313e869ef5753357e4422"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json",
+        "0e80a94eff5b94299de54f4138f867ff351adfb4"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+        "419d3ce4d35c96796e9bb66d706cbaa04a8009e7"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json",
+        "db1b77079b91eed686ea785078290cbca0187053"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json",
+        "3b38bc2f03443e23678fa175a2794bb0d0e053b2"
+      ],
+      [
+        "reports/research-handoffs/20261223-lienchiang1991-original-winners.json",
+        "78962a1f158c0b5087501c51a0900cb2971eada8"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-original-elected-south-east/runtime-adoption-review.json",
+        "edf0008f5c876a46863468935de330116ba306b9"
+      ],
+      [
+        "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json",
+        "1711f6a8b12a64515bd47506bbdcefc2452c1d41"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json",
+        "1a2f30af0c70d55eef54fcd84396376d1b424879"
+      ],
+      [
+        "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+        "8614a6bc4e97943aea501330161512c6db4a2f90"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json",
+        "870e3854a5a476f15fbb78f3da05c218831e5309"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json",
+        "709b9f743d3efa1fe69f625d02e6b8d44c7d380a"
+      ],
+      [
+        "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+        "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json",
+        "c4f943fe5933717cc3e33a542564b2b99418e896"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json",
+        "840a71ec09b174e8e22ecd3c949e5d23ce9b5956"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+        "7afcf8902049510f317b4f9b32b1a3c2bd2339b0"
+      ],
+      [
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "e46a160e803661d1d39f954083906623351bb852"
+      ],
+      [
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+        "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+        "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+      ],
+      [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+        "0c005678d4dfa1be3b0403855b2e239ba24c9e34"
+      ],
+      [
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+        "b5c9ab5d46ba6cda801961d428d9751b44f035bb"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+        "eb94b7692c88b7ba9499c217e0764db6978f8728"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+        "b1421febb786eda8135147eebfa6479a5ae93f09"
+      ],
+      [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+        "ac4308897df1560d70650604a29fcfefa10aeac6"
+      ],
+      [
+        "sources/history-expansion/penghu-1990-review.json",
+        "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+      ],
+      [
+        "sources/history-expansion/township-yilan-1990-official.json",
+        "f794d1173417f6f9deac6a176e9995be3e9a7b3f"
+      ],
+      [
+        "sources/history-expansion/taitung-1990-local-winners-review.json",
+        "e0222f0b3aafbf5628d19082ef995bea720db684"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+        "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05"
+      ],
+      [
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+        "efa1893414f769a6213baaba93a601eef0cfef93"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+        "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+      ],
+      [
+        "sources/history-expansion/township-taipei-1990-official.json",
+        "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162"
+      ],
+      [
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+        "f48b94ed3b71c9c9e20a0b08f4e305e192c70125"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json",
+        "013e5a16b2f8f112bca47b85f5532a418228f367"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+        "73f297c97e14a1e8b9dee4dba8a2fb518b378149"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+        "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+        "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+        "24d1f51c08754b2b5ac695c6cbee26a17ff8b311"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+        "2d26ae0d0ed13999b65565e697588fc79eb370e1"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+        "2862f913195b4f42350ae283700e25b0fc81d249"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+        "16b800516be9bd1fbb429dde3cbb0a2039bd694c"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+        "a542605d24bd1197e7799709bcb0deb4d83742ac"
+      ],
+      [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+        "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+        "f526b8f6029d58a867e49bc88f0d178e3c529fe8"
+      ],
+      [
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+        "f13a96977b9ee25a603451049e121806ada6aa61"
+      ],
+      [
+        "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json",
+        "1a15e07fcfa3ec42bac7a9feb9df240ac809a1de"
+      ],
+      [
+        "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json",
+        "a8255163c9a30d985b542ca50c4a79c6bbb38482"
+      ],
+      [
+        "sources/history-expansion/kaohsiung-city-1989-independent-roster.json",
+        "f5152772a3e160e598ab1214d5365304dfa0ed06"
+      ],
+      [
+        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
+        "f96c3f15bcc14c9b5ef968ee165cba81ed352ee8"
+      ],
+      [
+        "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+        "fa3b5d2a0f649e67ff80a6282873f3808ea254b3"
+      ],
+      [
+        "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json",
+        "004876a18f6b1f18d5cf86c3eb6ec4903c79c37e"
+      ],
+      [
+        "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+        "608729707d5082508361881690826094b25cfd4c"
+      ],
+      [
+        "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+        "b3353885627ca562ee1dadb18fc2cb735971bdb2"
+      ],
+      [
+        "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json",
+        "8a82e5651d870d657fc940a32de7b75e860c4cd0"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-incumbents-review.json",
+        "677ba68a88e0d996a9afb1696db170868add7f04"
+      ],
+      [
+        "sources/history-expansion/mayor-kaohsiung-1989-official.json",
+        "925358a1330e7b67d0771ddbbf4dc6ab92f5d164"
+      ],
+      [
+        "sources/history-expansion/penghu-mayor-1989-and-1993-review.json",
+        "8141566d50f41095659cf15aeb09d451c0268739"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-provincial-winners-p411.json",
+        "c695f4201895aa2b340370a23ff0bf931ded0dcc"
+      ],
+      [
+        "sources/history-expansion/mayor-taipei-1989-official.json",
+        "d829bef5d61de26a5758bcab9a76593d33706838"
+      ],
+      [
+        "sources/history-expansion/mayor-yilan-1989-official.json",
+        "42e86031e157a544736cc95470d1e68892e3c383"
+      ],
+      [
+        "sources/history-expansion/mayor-pingtung-1989-official.json",
+        "8d305f507dac5451966a109b9226c419252dea1d"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-four-local-winner-evidence.json",
+        "e69df260e3fa23540ae47f3026ea6e047bebc955"
+      ],
+      [
+        "sources/history-expansion/keelung-1989-1990-profiles-review.json",
+        "65e001d7faf456c98f438eaa11301bfd9e2acd4d"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-secondary-staging.json",
+        "03201094735275203fc75d92bd50715240f3b6bf"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-final-three-winner-evidence.json",
+        "7f21857a72752ecf6e80a432674d2aeaf2c7eec5"
+      ],
+      [
+        "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json",
+        "96e7c38e38e980527d7daf342b04305ff61c71d0"
+      ],
+      [
+        "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json",
+        "2412e27e096c198a08dac1a8aea205d022ce3734"
+      ],
+      [
+        "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json",
+        "4544077064953350dd32e8636c46642f3a4b86f2"
+      ],
+      [
+        "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
+        "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d"
+      ],
+      [
+        "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json",
+        "24d1808e5fe7d49544393012441ed3f023a14be1"
+      ],
+      [
+        "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+        "6a476a64eae15160be5b83452c6bc543281232e4"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json",
+        "a41cd6c5be4cbaa3978d7a4c691a74d6faa79c37"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json",
+        "5e7b663a92899d7fd2101dd06dd16f45e16f8ad3"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json",
+        "5705ffb6750169eac0f4fa831b6a920dc116c77d"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json",
+        "a64e7fa7e6750745dd2e2effad72f26dd780ce2d"
+      ],
+      [
+        "sources/history-expansion/national-assembly-by-elections-staging.json",
+        "5be0345d184702ea5de90c221c48b77c76b7ddcc"
+      ],
+      [
+        "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+        "a0ed8d607a9767039b3070c470cdcc8e2be0cb7e"
+      ],
+      [
+        "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+        "5c1e7aaf3f1649bc1d022b38fd67cf8275d6e16b"
+      ]
+    ],
+    "additionalSources": [
+      [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json",
+        "d7c4bf88c55eac0503fc4cbbe21f633b7348a4e6"
+      ],
+      [
+        "sources/history-expansion/national-assembly-taipei-1996-original-review.json",
+        "3af640d78bd06a574442fcdc4cdc54d804d6275e"
+      ],
+      [
+        "reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json",
+        "494dd3f0a1dc2cbdc15d3d36f4833bfc5734f710"
+      ],
+      [
+        "reports/research-handoffs/20261207-assembly96-four-additional-rosters.json",
+        "501799380545b2ef2824f6eb33cb885b5cd55a86"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-list-text-review.json",
+        "7b75602b7f4156341551a9d232ae6813dc9c1602"
+      ]
+    ],
+    "scopeCounts": {
+      "assembly1991": 468,
+      "assembly1996": 432,
+      "assembly96PrimaryRegistration": 229,
+      "assembly96AdditionalRegistration": 165,
+      "assembly91NominationRanks": 160,
+      "nationalAssemblyByElectionRecords": 6,
+      "provincialByElectionRecords": 2
+    },
+    "taipei530": {
+      "originalTurnoutEvidence": {
+        "actualBallotsCast": 1215160,
+        "reportedRegistered": 1753983,
+        "otherRegistered": 1753905,
+        "otherTurnoutNumerator": 1215198,
+        "registeredConflict": 78,
+        "numeratorDifference": 38,
+        "issuedNotCast": null,
+        "validVotes": null,
+        "invalidVotes": null,
+        "originalImageReopenedByReviewer": true,
+        "source": "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json",
+        "adoptedRegistered": 1753983,
+        "adoptedBallotsCast": 1215160,
+        "adjudicationStatus": "resolved"
+      },
+      "currentTurnoutEvidence": {
+        "actualBallotsCast": 1215160,
+        "reportedRegistered": 1753983,
+        "otherRegistered": 1753905,
+        "otherTurnoutNumerator": 1215198,
+        "registeredConflict": 78,
+        "numeratorDifference": 38,
+        "issuedNotCast": null,
+        "validVotes": null,
+        "invalidVotes": null,
+        "originalImageReopenedByReviewer": true,
+        "source": "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json",
+        "adoptedRegistered": 1753983,
+        "adoptedBallotsCast": 1215160,
+        "adjudicationStatus": "resolved"
+      },
+      "turnoutEvidenceDeepEqual": true,
+      "fullCoverageDiff": [
+        {
+          "path": ".all.metrics.3.complete",
+          "old": 6,
+          "new": 11
+        },
+        {
+          "path": ".counties.0.metrics.2.complete",
+          "old": 6,
+          "new": 11
+        },
+        {
+          "path": ".counties.0.city1989Evidence.record.incumbencyReview.followupOfficeHistories",
+          "new": {
+            "schemaVersion": 1,
+            "method": "同屆任職回顧，任期跨過1989-12-02；1989-10-20及1989-12-22同屆公報館藏目錄均相符；不以過往當選推定任職，目錄並非簽到原頁。",
+            "rows": [
+              {
+                "district": 1,
+                "number": 2,
+                "name": "吳碧珠",
+                "partyAsReported": "中國國民黨",
+                "votesAsReported": 19394,
+                "gender": "女",
+                "sourceId": "cec-2014-wu",
+                "printedPage": null,
+                "termFirst": 4,
+                "termLast": 11,
+                "incumbent": true
+              },
+              {
+                "district": 1,
+                "number": 18,
+                "name": "陳政忠",
+                "partyAsReported": "中國國民黨",
+                "votesAsReported": 19899,
+                "gender": "男",
+                "sourceId": "cec-2018",
+                "printedPage": null,
+                "termFirst": 5,
+                "termLast": 12,
+                "incumbent": true
+              },
+              {
+                "district": 2,
+                "number": 1,
+                "name": "洪濬哲",
+                "partyAsReported": "中國國民黨",
+                "votesAsReported": 25321,
+                "gender": "男",
+                "sourceId": "ly-859",
+                "printedPage": null,
+                "termFirst": 5,
+                "termLast": 6,
+                "incumbent": true
+              },
+              {
+                "district": 3,
+                "number": 7,
+                "name": "潘維剛",
+                "partyAsReported": "中國國民黨",
+                "votesAsReported": 27587,
+                "gender": "女",
+                "sourceId": "ly-815",
+                "printedPage": null,
+                "termFirst": 4,
+                "termLast": 6,
+                "incumbent": true
+              },
+              {
+                "district": 5,
+                "number": 11,
+                "name": "顏錦福",
+                "partyAsReported": "民主進步黨",
+                "votesAsReported": 24398,
+                "gender": "男",
+                "sourceId": "ly-1300",
+                "printedPage": null,
+                "termFirst": 5,
+                "termLast": 6,
+                "incumbent": true
+              }
+            ],
+            "sources": [
+              {
+                "id": "2012-yearbook",
+                "url": "https://www-ws.gov.taipei/001/Upload/public/MMO/TCG/2012yb_people.pdf",
+                "description": "2012臺北市年鑑，印299、304人物資料",
+                "retrieval": "Official indexed PDF opened lines 45-51, 544-550; direct HTTP503; corroboration only, not counted as primary proof."
+              },
+              {
+                "id": "ly-859",
+                "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=859",
+                "description": "立法院第3屆委員洪濬哲，歷任第5、6屆",
+                "bytes": 160287,
+                "sha256": "e1aaf20bef43f186f320a29f57aa7e71bd9776331146e9972a85a0595368b276",
+                "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance."
+              },
+              {
+                "id": "ly-815",
+                "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=815",
+                "description": "立法院第3屆委員潘維剛，歷任第4、5、6屆",
+                "bytes": 160520,
+                "sha256": "3fdd90a0d4d34e02b4c2d3b5a36e135c49ae67bcfd312fd35c55424a9b1aac33",
+                "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance."
+              },
+              {
+                "id": "ly-1300",
+                "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1300",
+                "description": "立法院第5屆委員顏錦福，歷任第5、6屆",
+                "bytes": 161444,
+                "sha256": "820add75cec0878404588d4ac01a083280049e02c09762b3f1255d75b8bd508a",
+                "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance."
+              },
+              {
+                "id": "cec-2018",
+                "url": "https://web.cec.gov.tw/api/file/138a9c83-8440-4ebf-bbf1-90f5038e8488.pdf",
+                "description": "2018台北市議員第一選舉區公報PDF2，陳政忠第5-12屆",
+                "bytes": 6322824,
+                "sha256": "5663f1180138bc7b059b94a6f44a1b304e4ee9d204391ad6c0842eb19fa3cf12",
+                "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance.",
+                "pdfPage": 2
+              },
+              {
+                "id": "president-9086",
+                "url": "https://www.president.gov.tw/NEWS/9086",
+                "description": "2004總統府人物介紹顏錦福，歷任第5、6屆",
+                "bytes": 58813,
+                "sha256": "8b5a7b60a1227822228a5eebd094a25d807e58018b47659f4603022452760162",
+                "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance."
+              },
+              {
+                "id": "cec-2014-wu",
+                "url": "https://web.cec.gov.tw/api/file/1d76692b-3372-400e-9d87-95b0f8d6c4ae.pdf",
+                "description": "2014臺北市第一選舉區選舉公報PDF2，吳碧珠第4-11屆，女",
+                "pdfPage": 2,
+                "bytes": 3254216,
+                "sha256": "5817ad4378490a45e7d2d39e43bbc18c945aaf9e115c4c92a2583ea195d31e29",
+                "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance."
+              }
+            ]
+          }
+        },
+        {
+          "path": ".counties.0.city1989Evidence.verifiedTaipeiIncumbents.6",
+          "new": {
+            "district": 1,
+            "number": 2,
+            "name": "吳碧珠",
+            "partyAsReported": "中國國民黨",
+            "votesAsReported": 19394,
+            "gender": "女",
+            "sourceId": "cec-2014-wu",
+            "printedPage": null,
+            "termFirst": 4,
+            "termLast": 11,
+            "incumbent": true,
+            "source": "https://web.cec.gov.tw/api/file/1d76692b-3372-400e-9d87-95b0f8d6c4ae.pdf"
+          }
+        },
+        {
+          "path": ".counties.0.city1989Evidence.verifiedTaipeiIncumbents.7",
+          "new": {
+            "district": 1,
+            "number": 18,
+            "name": "陳政忠",
+            "partyAsReported": "中國國民黨",
+            "votesAsReported": 19899,
+            "gender": "男",
+            "sourceId": "cec-2018",
+            "printedPage": null,
+            "termFirst": 5,
+            "termLast": 12,
+            "incumbent": true,
+            "source": "https://web.cec.gov.tw/api/file/138a9c83-8440-4ebf-bbf1-90f5038e8488.pdf"
+          }
+        },
+        {
+          "path": ".counties.0.city1989Evidence.verifiedTaipeiIncumbents.8",
+          "new": {
+            "district": 2,
+            "number": 1,
+            "name": "洪濬哲",
+            "partyAsReported": "中國國民黨",
+            "votesAsReported": 25321,
+            "gender": "男",
+            "sourceId": "ly-859",
+            "printedPage": null,
+            "termFirst": 5,
+            "termLast": 6,
+            "incumbent": true,
+            "source": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=859"
+          }
+        },
+        {
+          "path": ".counties.0.city1989Evidence.verifiedTaipeiIncumbents.9",
+          "new": {
+            "district": 3,
+            "number": 7,
+            "name": "潘維剛",
+            "partyAsReported": "中國國民黨",
+            "votesAsReported": 27587,
+            "gender": "女",
+            "sourceId": "ly-815",
+            "printedPage": null,
+            "termFirst": 4,
+            "termLast": 6,
+            "incumbent": true,
+            "source": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=815"
+          }
+        },
+        {
+          "path": ".counties.0.city1989Evidence.verifiedTaipeiIncumbents.10",
+          "new": {
+            "district": 5,
+            "number": 11,
+            "name": "顏錦福",
+            "partyAsReported": "民主進步黨",
+            "votesAsReported": 24398,
+            "gender": "男",
+            "sourceId": "ly-1300",
+            "printedPage": null,
+            "termFirst": 5,
+            "termLast": 6,
+            "incumbent": true,
+            "source": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1300"
+          }
+        }
+      ],
+      "note": "#530 old scope city turnout and electorate only. Five new real tenure fields intentionally not included in old scope; #164/#175 remain separate, no identity receipt repin. 4 old genuine tasks remain."
+    },
+    "fiveMayor2026": {
+      "perCounty": [
+        {
+          "code": "63000",
+          "count": 456,
+          "mapped": 456,
+          "metrics": 2736,
+          "deepEqual": true,
+          "validation": []
+        },
+        {
+          "code": "64000",
+          "count": 893,
+          "mapped": 893,
+          "metrics": 5358,
+          "deepEqual": true,
+          "validation": []
+        },
+        {
+          "code": "66000",
+          "count": 625,
+          "mapped": 625,
+          "metrics": 3750,
+          "deepEqual": true,
+          "validation": []
+        },
+        {
+          "code": "67000",
+          "count": 650,
+          "mapped": 650,
+          "metrics": 3900,
+          "deepEqual": true,
+          "validation": []
+        },
+        {
+          "code": "68000",
+          "count": 529,
+          "mapped": 529,
+          "metrics": 3174,
+          "deepEqual": true,
+          "validation": []
+        }
+      ],
+      "votes": 12734,
+      "stats": 12612,
+      "metricRows": 18918,
+      "prospectivePins": [
+        {
+          "path": "assets/village-elections/2026-mayor-regional/63000.json",
+          "sha": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/64000.json",
+          "sha": "62752ab9e9422121ede337a69136b93d58145505",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/66000.json",
+          "sha": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/67000.json",
+          "sha": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/68000.json",
+          "sha": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/map-villages-current-1.json",
+          "sha": "085057159172a52deaf5da7cda71a16e8c3897b4",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/map-villages-current-2.json",
+          "sha": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/map-villages-current-4.json",
+          "sha": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/map-villages-current-5.json",
+          "sha": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "village-geometry-repair.js",
+          "sha": "d63f0782abcfb4038db20997022854b9823fc9bd",
+          "unchangedInExactDiff": true
+        },
+        {
+          "path": "assets/village-dated-geometry-repairs.json",
+          "sha": "fb3d62bfda79310c3e0bc9b2e653b5c76152348e",
+          "unchangedInExactDiff": true
+        }
+      ],
+      "sourceAndMapAllDeepEqual": true,
+      "note": "Actual V8 core result/mapMetric/references/geometry selection and presentation unit of both fixed revisions. No added ballot or map claims."
+    }
+  },
+  "geoCompatibility": {
+    "eventsEqual": true,
+    "relations": [
+      {
+        "p": "fongshanChenggongNeighborhoodTransferEvidence",
+        "old": [
+          {
+            "scope": "listed_parts_of_neighborhoods_only",
+            "town": "鳳山區",
+            "researchPR": 889,
+            "observedRelationCount": 17,
+            "originalPageCount": 19,
+            "originalLocator": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+            "acceptanceReport": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+            "exactGeometry": false,
+            "legalPrecinctMapping": false,
+            "transferVotes": false
+          }
+        ],
+        "current": [
+          {
+            "scope": "listed_parts_of_neighborhoods_only",
+            "town": "鳳山區",
+            "researchPR": 889,
+            "observedRelationCount": 17,
+            "originalPageCount": 19,
+            "originalLocator": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+            "acceptanceReport": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+            "exactGeometry": false,
+            "legalPrecinctMapping": false,
+            "transferVotes": false
+          }
+        ],
+        "equal": true
+      },
+      {
+        "p": "nanzihHongyiNeighborhoodTransferEvidence",
+        "old": [
+          {
+            "scope": "listed_parts_of_neighborhoods_only",
+            "town": "楠梓區",
+            "researchPR": 889,
+            "observedRelationCount": 10,
+            "originalPageCount": 17,
+            "originalLocator": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+            "acceptanceReport": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+            "exactGeometry": false,
+            "legalPrecinctMapping": false,
+            "transferVotes": false
+          }
+        ],
+        "current": [
+          {
+            "scope": "listed_parts_of_neighborhoods_only",
+            "town": "楠梓區",
+            "researchPR": 889,
+            "observedRelationCount": 10,
+            "originalPageCount": 17,
+            "originalLocator": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+            "acceptanceReport": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+            "exactGeometry": false,
+            "legalPrecinctMapping": false,
+            "transferVotes": false
+          }
+        ],
+        "equal": true
+      },
+      {
+        "p": "nanzihQingfengRetainedNeighborhoodEvidence",
+        "old": [
+          {
+            "scope": "listed_parts_of_neighborhoods_only",
+            "town": "楠梓區",
+            "researchPRs": [
+              855,
+              889
+            ],
+            "duplicateArchivePR": 845,
+            "observedRelationCount": 12,
+            "originalPageCount": 168,
+            "detailedRecordPageCount": 168,
+            "originalLocator": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+            "acceptanceReport": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+            "exactGeometry": false,
+            "legalPrecinctMapping": false,
+            "transferVotes": false
+          }
+        ],
+        "current": [
+          {
+            "scope": "listed_parts_of_neighborhoods_only",
+            "town": "楠梓區",
+            "researchPRs": [
+              855,
+              889
+            ],
+            "duplicateArchivePR": 845,
+            "observedRelationCount": 12,
+            "originalPageCount": 168,
+            "detailedRecordPageCount": 168,
+            "originalLocator": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+            "acceptanceReport": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+            "exactGeometry": false,
+            "legalPrecinctMapping": false,
+            "transferVotes": false
+          }
+        ],
+        "equal": true
+      }
+    ],
+    "originalSources": [
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/observed-neighborhood-crosswalk.json",
+        "blob": "60be7451238f71cba2009953770c54b415c59e10",
+        "exact": true,
+        "keys": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ],
+        "rows": []
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/crosswalk.json",
+        "blob": "e179204b5062edc793c90f1a1efd71f03d724fc3",
+        "exact": true,
+        "keys": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "rows": []
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/crosswalk.json",
+        "blob": "b986a196aad7172bad3cecddeaf3aecf12f0f7dc",
+        "exact": true,
+        "keys": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": []
+      },
+      {
+        "path": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+        "blob": "7063452376cb67fdaa7418c1f8a90a1b893b44ce",
+        "exact": true,
+        "keys": [
+          "schemaVersion",
+          "baseline",
+          "researchPR",
+          "fixedHead",
+          "formalFile",
+          "formalField",
+          "effectiveDate",
+          "electionDate",
+          "scope",
+          "original",
+          "verification",
+          "cecScope",
+          "triangulation",
+          "relations",
+          "exactGeometry",
+          "legalPrecinctMapping",
+          "transferVotes",
+          "closureApproved"
+        ],
+        "rows": [
+          [
+            "relations",
+            17
+          ]
+        ]
+      },
+      {
+        "path": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+        "blob": "733320e9ed73412e9a3fbf4e5e78960da66bc946",
+        "exact": true,
+        "keys": [
+          "schemaVersion",
+          "baseline",
+          "eventId",
+          "effectiveDate",
+          "research",
+          "primary",
+          "verification",
+          "relations",
+          "formalField",
+          "exactGeometry",
+          "legalPrecinctMapping",
+          "transferVotes",
+          "addedBallotValues",
+          "wholeNeighborhoodTransfer",
+          "closureApproved"
+        ],
+        "rows": [
+          [
+            "primary",
+            2
+          ],
+          [
+            "relations",
+            10
+          ]
+        ]
+      },
+      {
+        "path": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+        "blob": "8eed9ecdff80eed2bf825b3026f7ff58aa02352a",
+        "exact": true,
+        "keys": [
+          "schemaVersion",
+          "baseline",
+          "eventId",
+          "dateEffective",
+          "ballotDate",
+          "scope",
+          "sources",
+          "totalUniqueRelations",
+          "existingResearchOverlap",
+          "alreadyPublishedRegistryOverlap",
+          "notes",
+          "geometryCertified",
+          "legalPrecinctMapping",
+          "voteAllocation",
+          "closureApproved",
+          "formalField"
+        ],
+        "rows": [
+          [
+            "sources",
+            2
+          ],
+          [
+            "notes",
+            2
+          ]
+        ]
+      }
+    ],
+    "originalRelations": [
+      {
+        "n": 843,
+        "count": 17
+      },
+      {
+        "n": 844,
+        "count": 10
+      },
+      {
+        "n": 845,
+        "count": 4
+      }
+    ],
+    "scope": "Only 31 explicitly listed neighborhood parts, no geometry certification, no precinct mapping or vote transfer."
+  },
+  "taskRetention": {
+    "refs": [
+      {
+        "ref": "034565b1577e900edd19cbdd96f48bbdaffc033f",
+        "pins": [
+          [
+            "reports/backfill-task-library.json",
+            "ec569df589ef6fa019bed1b522ca7becf5eec529",
+            5474
+          ],
+          [
+            "reports/by-election-backfill-queue.json",
+            "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+            101
+          ],
+          [
+            "reports/village-by-election-queue.json",
+            "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+            null
+          ]
+        ]
+      },
+      {
+        "ref": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+        "pins": [
+          [
+            "reports/backfill-task-library.json",
+            "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+            5474
+          ],
+          [
+            "reports/by-election-backfill-queue.json",
+            "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+            101
+          ],
+          [
+            "reports/village-by-election-queue.json",
+            "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+            null
+          ]
+        ]
+      },
+      {
+        "ref": "4bd71ec264196a657973acc07cba1f645eff314b",
+        "pins": [
+          [
+            "reports/backfill-task-library.json",
+            "ec569df589ef6fa019bed1b522ca7becf5eec529",
+            5474
+          ],
+          [
+            "reports/by-election-backfill-queue.json",
+            "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+            101
+          ],
+          [
+            "reports/village-by-election-queue.json",
+            "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+            null
+          ]
+        ]
+      }
+    ],
+    "keys": 351,
+    "exact": 329,
+    "bad": [],
+    "non": [
+      "by:provincial-council:1996-05-12:plains-south:candidate_results",
+      "by:provincial-council:1996-05-12:plains-south:ballot_number",
+      "by:provincial-council:1996-05-12:plains-south:party",
+      "by:provincial-council:1996-05-12:plains-south:district_scope",
+      "by:provincial-council:1996-05-12:plains-south:reserved_seats",
+      "by:provincial-council:1996-05-12:plains-south:official_elected_notice",
+      "by:provincial-council:1996-05-12:plains-south:county_returns",
+      "by:provincial-council:1996-05-12:plains-south:town_returns",
+      "by:provincial-council:1996-05-12:plains-south:incumbent_at_election",
+      "by:provincial-council:1996-05-12:plains-south:turnout",
+      "by:provincial-council:1996-05-12:plains-south:source_verification",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區",
+      "village:2026-council-regional:64000:source:2026-mayor:64000:鳳山區",
+      "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+      "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+      "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+      "1993-10-02|臺中縣|第三選舉區:tickets pending (archive scope)",
+      "1993-10-02|臺中縣|第三選舉區:town pending (archive scope)",
+      "1993-10-02|臺中縣|第三選舉區:sourceReview pending (archive scope)"
+    ],
+    "archiveScope14": "Actual whole by-election V8 archive coverage deep equal, 1996 provincial candidate vote/number/nomination/incumbency null, sourceReview/tickets/town pending; 1993 Taichung scope likewise all pending.",
+    "villageEight": {
+      "actualRootIndependentArtifactCompare": true,
+      "previousArtifact": 17906060809,
+      "currentArtifact": 17909312010,
+      "currentArtifactSha256": "7e14871d47a01b43f23ba59bccf882b2eeef9c00596999f4f15d4bf55bc3ac44",
+      "exactFullObjects": 8,
+      "keys": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區"
+      ],
+      "method": "Root independently inspected actual downloaded zipped generated JSON task records via Python; all 8 exact objects preserved across prior and #1392 generated; prospective #1393 final generation recheck still mandatory.",
+      "priorRootProof": "cbc2490b (root supplied prior proof short ref)"
+    }
+  },
+  "receiptDeltas": [
+    {
+      "number": 564,
+      "head": "d2360d809b6e86d2f05c45d89e44256bf28e7525",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "research_archive",
+      "priorProof": "reports/research-handoffs/20261226-priority-47-part2-1994-township-1996-provincial-reuse.json",
+      "retainedKeys": [
+        "by:provincial-council:1996-05-12:plains-south:candidate_results",
+        "by:provincial-council:1996-05-12:plains-south:ballot_number",
+        "by:provincial-council:1996-05-12:plains-south:party",
+        "by:provincial-council:1996-05-12:plains-south:district_scope",
+        "by:provincial-council:1996-05-12:plains-south:reserved_seats",
+        "by:provincial-council:1996-05-12:plains-south:official_elected_notice",
+        "by:provincial-council:1996-05-12:plains-south:county_returns",
+        "by:provincial-council:1996-05-12:plains-south:town_returns",
+        "by:provincial-council:1996-05-12:plains-south:incumbent_at_election",
+        "by:provincial-council:1996-05-12:plains-south:turnout",
+        "by:provincial-council:1996-05-12:plains-south:source_verification"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 564,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": []
+    },
+    {
+      "number": 642,
+      "head": "ffa9b254f112ff39d663c45d3fc024ea31738484",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-641-642-624-627-620-reuse-verification.json",
+      "retainedKeys": [
+        "c6f7b7cd81d6db9167c88da5",
+        "e74737a34ef0603cd780599a"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 642,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5"
+        }
+      ]
+    },
+    {
+      "number": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "priorScope": "data",
+      "priorProof": null,
+      "retainedKeys": [],
+      "newlyStalePins": [
+        {
+          "n": 814,
+          "path": "history-villages.js",
+          "pin": "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7",
+          "newBlob": "2f4b09885b08175cf9077214b503e432f30c3c0e",
+          "knownOldPin": null,
+          "previousTreeBlob": "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7",
+          "newlyStale": true,
+          "alreadyStale": false
+        },
+        {
+          "n": 814,
+          "path": "history-village-core.js",
+          "pin": "4d76a2b3469d7686ce4e6137dcd704224f66c4db",
+          "newBlob": "debf07373ee24107ceb1f85d3b044568bce0dc3e",
+          "knownOldPin": null,
+          "previousTreeBlob": "4d76a2b3469d7686ce4e6137dcd704224f66c4db",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "priorScope": "data",
+      "priorProof": null,
+      "retainedKeys": [],
+      "newlyStalePins": [
+        {
+          "n": 815,
+          "path": "history-villages.js",
+          "pin": "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7",
+          "newBlob": "2f4b09885b08175cf9077214b503e432f30c3c0e",
+          "knownOldPin": null,
+          "previousTreeBlob": "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7",
+          "newlyStale": true,
+          "alreadyStale": false
+        },
+        {
+          "n": 815,
+          "path": "history-village-core.js",
+          "pin": "4d76a2b3469d7686ce4e6137dcd704224f66c4db",
+          "newBlob": "debf07373ee24107ceb1f85d3b044568bce0dc3e",
+          "knownOldPin": null,
+          "previousTreeBlob": "4d76a2b3469d7686ce4e6137dcd704224f66c4db",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "priorScope": "data",
+      "priorProof": null,
+      "retainedKeys": [],
+      "newlyStalePins": [
+        {
+          "n": 816,
+          "path": "history-villages.js",
+          "pin": "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7",
+          "newBlob": "2f4b09885b08175cf9077214b503e432f30c3c0e",
+          "knownOldPin": null,
+          "previousTreeBlob": "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7",
+          "newlyStale": true,
+          "alreadyStale": false
+        },
+        {
+          "n": 816,
+          "path": "history-village-core.js",
+          "pin": "4d76a2b3469d7686ce4e6137dcd704224f66c4db",
+          "newBlob": "debf07373ee24107ceb1f85d3b044568bce0dc3e",
+          "knownOldPin": null,
+          "previousTreeBlob": "4d76a2b3469d7686ce4e6137dcd704224f66c4db",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "priorScope": "data",
+      "priorProof": null,
+      "retainedKeys": [],
+      "newlyStalePins": [
+        {
+          "n": 817,
+          "path": "history-villages.js",
+          "pin": "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7",
+          "newBlob": "2f4b09885b08175cf9077214b503e432f30c3c0e",
+          "knownOldPin": null,
+          "previousTreeBlob": "e04e0d163e336265eae6b2b49a6aeaf10ae2b7f7",
+          "newlyStale": true,
+          "alreadyStale": false
+        },
+        {
+          "n": 817,
+          "path": "history-village-core.js",
+          "pin": "4d76a2b3469d7686ce4e6137dcd704224f66c4db",
+          "newBlob": "debf07373ee24107ceb1f85d3b044568bce0dc3e",
+          "knownOldPin": null,
+          "previousTreeBlob": "4d76a2b3469d7686ce4e6137dcd704224f66c4db",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 843,
+      "head": "e542493ddc64512bf60b0492a3ccbffad0f8b198",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "research_archive",
+      "priorProof": null,
+      "retainedKeys": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 843,
+          "path": "assets/village-geography.json",
+          "pin": "3d8b0d630ad35d0f281a72a67f4d2bca67a88076",
+          "newBlob": "ea4a4a3eb801352c7e70b8c5c15dbe4425406876",
+          "knownOldPin": null,
+          "previousTreeBlob": "3d8b0d630ad35d0f281a72a67f4d2bca67a88076",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scope_equivalence_eight_root_generated_task_objects_exact",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 844,
+      "head": "942712e27ec85253aafef9b138cbc25c2e762aff",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "research_archive",
+      "priorProof": null,
+      "retainedKeys": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 844,
+          "path": "assets/village-geography.json",
+          "pin": "3d8b0d630ad35d0f281a72a67f4d2bca67a88076",
+          "newBlob": "ea4a4a3eb801352c7e70b8c5c15dbe4425406876",
+          "knownOldPin": null,
+          "previousTreeBlob": "3d8b0d630ad35d0f281a72a67f4d2bca67a88076",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scope_equivalence_eight_root_generated_task_objects_exact",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 845,
+      "head": "db90c46886422d31f43b706ed4ad33d3a5c8a0a7",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "research_archive",
+      "priorProof": null,
+      "retainedKeys": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 845,
+          "path": "assets/village-geography.json",
+          "pin": "3d8b0d630ad35d0f281a72a67f4d2bca67a88076",
+          "newBlob": "ea4a4a3eb801352c7e70b8c5c15dbe4425406876",
+          "knownOldPin": null,
+          "previousTreeBlob": "3d8b0d630ad35d0f281a72a67f4d2bca67a88076",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scope_equivalence_eight_root_generated_task_objects_exact",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 346,
+      "head": "055078b39865e7137268eb913affff30144c7862",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-priority47-part4-legal-scope-346-350-352-reuse.json",
+      "retainedKeys": [
+        "025f4cf2f7f3aea84882903d",
+        "086b0a86760f18e9b23b2dfe",
+        "1ba355c3a6ba73550b79d0b6",
+        "20abc181024f19a6f97faff5",
+        "24e8592770b1a48e9a7fb6a1",
+        "42ef3ef85da6e429c1cb5516",
+        "50c59fabe2f4755b19858fa5",
+        "5fff7d2e8ab78596701ed731",
+        "64982e32f8f80ccd31854546",
+        "664967b3aad79bf9aa57ab30",
+        "6ddc5c448b04540457a6d1ae",
+        "6fbb2af25af496ca35304ba0",
+        "780cf625417d44ddf67bf043",
+        "9b528d04c55f332d622bc95b",
+        "a879e4b75586064855a041ca",
+        "a9ae3f0d8d1477610ec401df",
+        "ace347997292bea94e1fa301",
+        "af5a436c4418b4f6031f40ff",
+        "b355c62bae3ce6431e1d08c8",
+        "bec987731b82c57458ff0f05",
+        "cb8dc9325cffbf37659a93ac",
+        "cce8f5ca0f7a00928c5e7761",
+        "e714481c7c6dee303810b6af",
+        "ede2277ebc2b00668ba98d3b",
+        "f783b05b31fae24d3dcba20a",
+        "feb4ae875139c634fd944868"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 346,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "kind": "audit",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5"
+        }
+      ]
+    },
+    {
+      "number": 168,
+      "head": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-168-original-delivery-acceptance.json",
+      "retainedKeys": [
+        "119a05a58c766e9fcc79b1e9",
+        "227efe57fdbe4dc163ecd4fd",
+        "35fdcc57bfb311ac7f1ba69b",
+        "43d1e3a3d5af7f8c1a72376a",
+        "4aa8912e4b7cce7dc7cc4c33",
+        "553769408a632ae3934fb278",
+        "5b23ad53d03faadc261a30e8",
+        "8befdf79881ba2b151e40c76",
+        "af94f660ac1949eee5554d5f",
+        "b1db0558549e0b7b5b6f9e1d",
+        "de3d6b98c691904af497c20b",
+        "fd01285c781a63f1c07d9ad3"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 168,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 518,
+      "head": "b5f0d961a703077a6ad9539c67c97f5ac8386183",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+      "retainedKeys": [
+        "4a228e324450ed27df180d82",
+        "707cafe9813ec26b1a0a05ce",
+        "91ff0a20ea03df56d509f909",
+        "d6e810188738a9d84593d282",
+        "07ca4e699c845b5fc0f0cf96",
+        "1c0de18853f56d8d87299b8b",
+        "39bd57002e19725a9ecaf72f",
+        "3c12f1f9b61b5765847aa287",
+        "598c165a5e3d6067647689cd",
+        "a879e4b75586064855a041ca"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 518,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 522,
+      "head": "937fe17b87724a3f0870e514f0870355a70745e4",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+      "retainedKeys": [
+        "4a228e324450ed27df180d82",
+        "707cafe9813ec26b1a0a05ce",
+        "91ff0a20ea03df56d509f909",
+        "d6e810188738a9d84593d282",
+        "07ca4e699c845b5fc0f0cf96",
+        "1c0de18853f56d8d87299b8b",
+        "39bd57002e19725a9ecaf72f",
+        "3c12f1f9b61b5765847aa287",
+        "598c165a5e3d6067647689cd",
+        "a879e4b75586064855a041ca"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 522,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 530,
+      "head": "17a1d43e5c9cd95aee9ba6b241a00cec0afb57d6",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+      "retainedKeys": [
+        "2e0b1ccbd14f0315ee3c6a01",
+        "312bd07217a3b870ca93ceab",
+        "7b3eb75d50468cc9c2b713dc",
+        "e48240f2ce4acb9d1e759ce1"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 530,
+          "path": "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+          "pin": "4c352746dcd4aabe2553eb766c726ae4c6d74985",
+          "newBlob": "fa3b5d2a0f649e67ff80a6282873f3808ea254b3",
+          "knownOldPin": null,
+          "previousTreeBlob": "4c352746dcd4aabe2553eb766c726ae4c6d74985",
+          "newlyStale": true,
+          "alreadyStale": false
+        },
+        {
+          "n": 530,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_narrow_turnout_only_new_incumbents_acknowledged",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 563,
+      "head": "4ec034235549522bcc5d43126000244e5c255476",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "research_archive",
+      "priorProof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+      "retainedKeys": [
+        "1993-10-02|臺中縣|第三選舉區:tickets pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:town pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:sourceReview pending (archive scope)"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 563,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": []
+    },
+    {
+      "number": 568,
+      "head": "e03cb1d1f8587ed4838a98e0016a039150a81bd6",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+      "retainedKeys": [
+        "31b0e8060843dfcd08eda27c",
+        "6df5317702ff40c61dc5495c",
+        "710983c8634bfdb80755e574",
+        "c9ba504fdc80c45847a9bc08"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 568,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "head": "74369867f73ad7c66305768c5593264e36504613",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "4a228e324450ed27df180d82",
+        "554d40378665f1ec8b5450f2",
+        "b13c5e95a1d4770091409f14",
+        "159c53f3721271d143cb2155",
+        "4065f98d4628bdd81c257b5c",
+        "5c5bc56ebeee28a566625d48",
+        "6cd448046608555c98fea593",
+        "707cafe9813ec26b1a0a05ce",
+        "91ff0a20ea03df56d509f909",
+        "a95021fa14c4c5210a74a0d1",
+        "ab22472a2b3a38bc0462de4a",
+        "bd50d9a546e4030bf6082a04",
+        "ccc46a7910614ce66a6a7d1b",
+        "d6e810188738a9d84593d282",
+        "d78e5d5fe739ad0b702467af",
+        "de14b451bc1b7004fad5d3b1",
+        "07ca4e699c845b5fc0f0cf96",
+        "0e17fb67f3e2480863cf3732",
+        "1c0de18853f56d8d87299b8b",
+        "1dce30c53491158111642cfe",
+        "20abc181024f19a6f97faff5",
+        "24e8592770b1a48e9a7fb6a1",
+        "288c5b349f9fa9ed672cfeed",
+        "3490e97a6e542413ddd5bafb",
+        "37e2a1bb0c4f8b6c36bdcefa",
+        "39bd57002e19725a9ecaf72f",
+        "3c12f1f9b61b5765847aa287",
+        "4357b0b8422bab85ba47356e",
+        "43d1e3a3d5af7f8c1a72376a",
+        "4ef659bfe63c42a9b713c7e4",
+        "4fa629463c41bf3dd479188f",
+        "547df7ff14078cf10d72ab65",
+        "549015b7be7be7802251db92",
+        "54cf0ab7e6de4b46b0c0a1dc",
+        "553769408a632ae3934fb278",
+        "598c165a5e3d6067647689cd",
+        "5a2778396ca8d346572a3b83",
+        "5b1daab0ea0ffacc70ad17cd",
+        "5b23ad53d03faadc261a30e8",
+        "5fff7d2e8ab78596701ed731",
+        "6476108bccee611bd4727961",
+        "6da414762949642d8efb44bb",
+        "83ddcbeb5605b3b22a27df33",
+        "84af2ca2facdb89052101eb5",
+        "8befdf79881ba2b151e40c76",
+        "8d7b8a17b096be91658d5d2e",
+        "97c402236827729e8b4ce5be",
+        "98462f624bd52d3ca44237d4",
+        "a46c9772026098255d6f5353",
+        "a879e4b75586064855a041ca",
+        "aa288f582e50a8a14a26eded",
+        "ace347997292bea94e1fa301",
+        "baa26759a74148f4aac10a52",
+        "bae0d3993ea726151e9ab338",
+        "bec987731b82c57458ff0f05",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "d9cf05c41d24999786459140",
+        "de3d6b98c691904af497c20b",
+        "e5c840f6219e37e97b87e7fd",
+        "e66c906b6ed97503f2b988d1"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 73,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "head": "8339f4482c5f5a7e9f2ad8733a62f480ba986075",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "0c87459e0e0cc355bf8d4f76",
+        "34188c3b685d0f2cdb24c203",
+        "62c6a2b18fb367346094b8a7",
+        "70718d77256eb0de3415acc6",
+        "718addcea97a17d70aab3e65",
+        "729eccbe23b9e8c63b041a86",
+        "822728bd525cb97a0cfc1c33",
+        "9c43e022004b6ad99dc6bd03",
+        "a498eb7bd81311db8a3d8bb0",
+        "c1fdc4cd6880d19342543707",
+        "025f4cf2f7f3aea84882903d",
+        "03ef015e0bd49bed19a83dfb",
+        "0e37b7e5624597dbb4e2821c",
+        "119a05a58c766e9fcc79b1e9",
+        "14813aedc320fd39535f829c",
+        "15ff3e4dabb10f5f73b7dd80",
+        "16fa838ddbf131273f061999",
+        "211c7f450642384aad4f3790",
+        "227efe57fdbe4dc163ecd4fd",
+        "246744f3e639d74f6ae6968f",
+        "2da7b30a367217562e21b067",
+        "31122355a2258845be0db2f7",
+        "3d8f6ccda84bb4de6ccb25f7",
+        "4d3ec180ecb9516b95cdf357",
+        "56eed2f221b1e158fe1015f3",
+        "676f7a07b12e341867dc1ce7",
+        "69bce8039f87c6bf26ca77b3",
+        "6d869410317b27a8585593e3",
+        "780cf625417d44ddf67bf043",
+        "799ac3fe3d0eefb026ca7834",
+        "7bef747b41f419d914fd32f5",
+        "a19b1af74059d73fb7659899",
+        "a226a80eefb1c411eb5075ec",
+        "a8a7d744aa9f0d7e78c4c2b1",
+        "ab0bcea678d400417797fdf1",
+        "af5a436c4418b4f6031f40ff",
+        "b355c62bae3ce6431e1d08c8",
+        "b40ba14fe991ed4282744106",
+        "be761658b0988c5e7a280e57",
+        "cb8dc9325cffbf37659a93ac",
+        "cc312a05ce8f61c025e1d074",
+        "cef7322947487837dcf899e3",
+        "d256e05ef058622fbd70d331",
+        "da38a4fa4786befb6cf4e8d4",
+        "e1160b5ee02561510432f311",
+        "e50404fac8ffd582f0dcfc7e",
+        "ebb6e6faea732a3ca8967015",
+        "ec7175139244731885215fbe",
+        "fd01285c781a63f1c07d9ad3"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 74,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "head": "5d57a899ab4fa65a76849c1d1de202f6ceb1fdd8",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "ee3cdae1bd036ded96bb3d42",
+        "03305a99a1731af8febf4440",
+        "195e9b64cf41acff4167d31f",
+        "3580fc8a4dd0d9d819747ca5",
+        "7838c1c1a8f3320fb12ebd56",
+        "7f8accea33b1f207d749ffdd",
+        "806a30f623a4b6bb1ada3887",
+        "09ae74faea90d5cceb72233b",
+        "277b71771323c0b8552a74d6",
+        "39d00df19e8c07561b63167e",
+        "596a90a791ac618fcbc458bf",
+        "6460a064097798716c3ca618",
+        "662ceed282fca94f5912652d",
+        "6752e0a25db3bdc68c22a703",
+        "6ddc5c448b04540457a6d1ae",
+        "6f89536de7d4e5a5ee582995",
+        "798fad3da7ce7194761ef530",
+        "88f3fe377652d9c8755608ee",
+        "8f870f86a3c037eaaad57c10",
+        "982363ffbc4754f5fb937fae",
+        "9f50532e25d8c76b2897dff5",
+        "a44618a6f0b9006d51d7c4df",
+        "b5f3a95e4f4e3fdaaf56fed3",
+        "bb725df6203b92cf84fc1eee",
+        "caa975f92abce6439c17f17e",
+        "ce912b90607a23683613f847",
+        "db97b74ddb76d808cfb17015",
+        "e714481c7c6dee303810b6af",
+        "e9f0e5b3cc7cb9ba3da371b2",
+        "ede2277ebc2b00668ba98d3b",
+        "f705cadafb3c137513c579d2",
+        "f8d23a1933d1d66b7345a374"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 75,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "head": "32c50c44447a35b0d6e8810fdae8dad33625b887",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "e05619441ad45a2e8ecf879d",
+        "3b7505d44625f39a7d71b12c",
+        "715829ed986b66590352f6c0",
+        "b6dbdf8d0fef5f89777812c5",
+        "fd9c22b308c3f90d17ca12b2",
+        "07f266cff5ff56c23fbbd44d",
+        "340d8b9f80e8debc7b2a9f04",
+        "384cb0673def56c600d29d09",
+        "3d2aff30a030b2c554dcdac6",
+        "43bf96d574271a885463b5e5",
+        "73cae40f20c5e30616d4ee1d",
+        "93b1e4f6449c236134d6f881",
+        "9e2c750fa2d2ebb8ef3c08be",
+        "a37b9f839b9e4b4a4934ea3a",
+        "abebb1892cf4e4f7bdb2be72",
+        "af94f660ac1949eee5554d5f",
+        "c4af85e98c65a016f35019b1",
+        "e0c13da82b7898869000999e",
+        "f62ac9689a489bc9351fe83f",
+        "f783b05b31fae24d3dcba20a",
+        "feb4ae875139c634fd944868"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 77,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "head": "75836e068e2e3d043b5b8f25c24bf2b5e2da3acd",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "0d75776d40b007e70f75175a",
+        "abfefaddaee01cc375a2db2a",
+        "dae8de8d84af9bc8a9259ed7",
+        "e47d7e6c0c6e0f8628c02e2c",
+        "f31c073fff147e88e8b8d0d0",
+        "2063212967b257c7316ed19c",
+        "319eec75720aac2ad09f4962",
+        "4fb0f5f78edb74b250226bd8",
+        "50c59fabe2f4755b19858fa5",
+        "79b62e95d4cf78e8243c36b2",
+        "7dd610d5a680a07b0e5bb066",
+        "86535c669192a8e7e1b28d54",
+        "87fff0c1fa6f20c81ae802f7",
+        "98fe6f35394d4ffab982b6db",
+        "a5424524adde16eea1f2124f",
+        "a71dab50e32de6ff68e3ce30",
+        "c2377b452f20ec7be92769ce",
+        "cce8f5ca0f7a00928c5e7761",
+        "e4798ea96a6c5ad464e6facc",
+        "e55d5ada2b106a27fbf12f35"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 79,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "head": "77623179bd7305bfd1a65b4c7e46497caedc64b7",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "2232c824836bfaaae6b0a7ab",
+        "e1a65d9d9410de01318d42c6",
+        "5dc64580370785f885b90d68",
+        "6ca6a4bebee5b689b050b61e",
+        "714d38dd3a83f89afe18d014",
+        "f4047cebac00078c5a42c254",
+        "086b0a86760f18e9b23b2dfe",
+        "0989773160979e441f29800b",
+        "22b0c6627771a12f83e5c122",
+        "27931c69014794a9fa40d4c6",
+        "2b21f353a8eff9713f0c0755",
+        "4aa8912e4b7cce7dc7cc4c33",
+        "4f167b7d55b03ef2c9d8bc94",
+        "568c3d61b6649cf6f94b0b6f",
+        "6107e1861e92063cb5a8e67b",
+        "664967b3aad79bf9aa57ab30",
+        "6ed1aa25b52d58328d86a331",
+        "9438ba8fe5154d6eddf7b248",
+        "b13d916bfd1ac0397f196568",
+        "b1db0558549e0b7b5b6f9e1d",
+        "be9075079d43ab756acf9199",
+        "d8092b5e414718bc9f139065",
+        "f0ec45c2da32e800dad27134",
+        "f71fb1f2e1a88e1dcd1a1b38"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 81,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "head": "8828383a3c75db15fe7882a925d7ddf444cbbef6",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "7840b234be7f4cac67d89ec8",
+        "b0b829c42b3c716f764e67cf",
+        "d5eaf4d93f4516b6d1c87627",
+        "03ef1313831cd26539e581f9",
+        "1ba355c3a6ba73550b79d0b6",
+        "26cb06b47f898035393b8f49",
+        "29add8c808cab3593cc191a3",
+        "35fdcc57bfb311ac7f1ba69b",
+        "3a11b31611ac94e4a6b5cb17",
+        "42dce251ae52cff2f0eb6063",
+        "42ef3ef85da6e429c1cb5516",
+        "5038aedd7b52b9a4139e1f3a",
+        "5ef0f3c9b640116eb5495a40",
+        "7d63ff1dac2ebfa1d413fcb5",
+        "858ce54a071f6d9d957f7f73",
+        "9c5dc27107e1e104edf91468",
+        "9dfaf601502bbd990e344140",
+        "b4b59c8b890320168f2b413c",
+        "fe225b082ecbe2063157feff"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 82,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "6d8610706f42ea2569fb3eda",
+        "189ea2099c4b80c15e8f2bd5",
+        "2d98289ed790ef9e2dba0720",
+        "8949443b0e944ccb9f2e84f6",
+        "e5200d5e63ac53078f1c094e",
+        "3c99af440948a603b41bf5d4"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 181,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 285,
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "0d3a374cd13c0f0bcb4b30fa",
+        "0e5b66b2e8d922d40ae8042b",
+        "134101bc6aee80e0b00baf09",
+        "3f5f1dbabcc93af51964b6f7",
+        "451233b1788dbcd53c3d2539",
+        "4ec02cf38cb362df83bdbc3f",
+        "6c62cce508385a21ab4384ad",
+        "6dad8fd00d5d4d31f084c24a",
+        "739002c06531326fdefde912",
+        "84f690a925d0aaba6abe8e28",
+        "98c85efc9dc75428a334c8f1",
+        "a0e111f9f57d5e51e820bc4c",
+        "c4c1eb228fc9dd86ad5597af",
+        "ca75254b7fcbe3882fe20e6c",
+        "f11f2ee2bb379a87a5ad56f5",
+        "fde5304421f0f2297893c996",
+        "04ad96e409062b0fe46fb551",
+        "0a99cec2dc6d42899b24bd6c",
+        "0edbaea62f923a101be8f451",
+        "1ba5939685174332d6111ec3",
+        "2f45a9f884ed640910d1952e",
+        "36cf493e019550138b381d4a",
+        "4593af481941aeaeaa14e654",
+        "57e31be9268a1de0f7ef7498",
+        "74c896dd21bdff2a06bcf9c3",
+        "7525ad7364bf99aa22e6e88e",
+        "aa2d041ba9c1120f44222bfb",
+        "ba6fbab6b2a4c85fa5168d60",
+        "c5c5fe7a33f110a8cc072b9d",
+        "cde16418fc76b34d8e2be27d",
+        "f6f5cde6a7e9384ae4f0a9b1"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 285,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 287,
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "0181c5a7d2bab7f5495e4dac",
+        "0a99cec2dc6d42899b24bd6c",
+        "0edbaea62f923a101be8f451",
+        "1ba5939685174332d6111ec3",
+        "2f45a9f884ed640910d1952e",
+        "3d9ceb933e93b1faf1e9d5d6",
+        "4593af481941aeaeaa14e654",
+        "57e31be9268a1de0f7ef7498",
+        "644bc60c766daf31f667b6bb",
+        "74c896dd21bdff2a06bcf9c3",
+        "ba6fbab6b2a4c85fa5168d60",
+        "c9a5842a74aee65b4430c0d9",
+        "c9b712757c7aed2c03033168",
+        "e2a38e05431c2bf282c623ee",
+        "f6f5cde6a7e9384ae4f0a9b1",
+        "fa7530d9ebc53a59c70b2a0d",
+        "00e798305e64a7dc76222e69",
+        "605fe8c91838988e241fcb37",
+        "a4e7ff741a43d3615edbe991",
+        "e31936a0a4e8ec6e84d2f471"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 287,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 288,
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "833b10d06954187f952d88d9",
+        "1903465f51f1f50c0c870537",
+        "1c4a954dd6f79d4ffcc65bac",
+        "4af57d5d888aa3a5b812c06f",
+        "57099cda56e25fac35382cd2",
+        "72d6375213dbc80bfa81f747",
+        "77c4a0bac4e7570f40fd0324",
+        "b209bb955fc9fd405b06f977",
+        "b60f3fdad9b61d168b33b400",
+        "ba4ba57b45ec573e63d5abed",
+        "bfbecf851db3aa48047eb14b",
+        "c9aec0fdf75167cc897b9a08",
+        "f3072c0ad9c7288ae849ad91",
+        "3994bda15b3100fd2b2be9c4",
+        "6d81f94f144d35b0dd28b592",
+        "da8d9f96f6fa0081330ebc61"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 288,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 290,
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "016cdcaf2c9acd8e91f423ed",
+        "1d03a88fae48b50acfc553fa",
+        "3cdadd7af4f1b3b900d78cca",
+        "3e07c72dcc96322d399ed8b3",
+        "c7aecb6fb52c60b1b493d033",
+        "e842f056f8d11d8ca598d5ea",
+        "702a8e45c208df2f8733893f"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 290,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "2a65222ba787ac3010ba7344",
+        "217b88b94b51c0b69cbaf500",
+        "228c56abb239535b7875f0e0",
+        "27c8bda88942d69c9a8dd8a1",
+        "84b85c47d729231780f62426",
+        "c4af3dcfb55b4a2bbcdb7330",
+        "65526f0f5eb71b59297a8402",
+        "8d3cb63b9c5e88f67760bef6",
+        "a6f9625de49d78815c2eb89a",
+        "a90d289eeeeac8cfb61788f9",
+        "b2f6788ea8d15adce6974916",
+        "c10edc25133b256d3a72c137",
+        "f0d8c6eb7f9a6fd746ee61df"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 106,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 185,
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "6d8610706f42ea2569fb3eda",
+        "189ea2099c4b80c15e8f2bd5",
+        "2d98289ed790ef9e2dba0720",
+        "8949443b0e944ccb9f2e84f6",
+        "e5200d5e63ac53078f1c094e",
+        "3c99af440948a603b41bf5d4"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 185,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    },
+    {
+      "number": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "priorScope": "data",
+      "priorProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "retainedKeys": [
+        "a93b80b06840b67ce1208b4b",
+        "1cf983125fa9f603ad2ee56f",
+        "6f7db7d030a99cd2359be116",
+        "e4f0ff406ade1a1cdb0485be",
+        "f1076935a22d868d7d4b7f62",
+        "41686ae7991bb6eaff0c51b0"
+      ],
+      "newlyStalePins": [
+        {
+          "n": 279,
+          "path": "history-coverage.js",
+          "pin": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newBlob": "909f87d3733e35f2191471c955f2fef50bf8db19",
+          "knownOldPin": true,
+          "previousTreeBlob": "5a2087043afb5fafc9364a882bd6b355f25528d1",
+          "newlyStale": true,
+          "alreadyStale": false
+        }
+      ],
+      "status": "verified_scoped_equivalence",
+      "generated1392TaskPins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+          "kind": "audit"
+        }
+      ]
+    }
+  ],
+  "exclusions": [
+    "Do not alter existing receipt/disposition/closure flags; #168 only approved prior narrow delivery, not a closure event yet.",
+    "#164/#175 not reviewed for actual changed identity source; do not refresh blindly.",
+    "#1393 generated queues final not yet available; must recheck before repin."
+  ]
+}

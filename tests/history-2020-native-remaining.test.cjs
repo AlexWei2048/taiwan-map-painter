@@ -23,7 +23,7 @@ for(const [b,n] of [['plains',10],['mountain',11]])test('2020 '+b+' retains sour
  a.deepEqual(R.reconcile(city).issues,[]);
  const t=get(d.counties.find(e=>e.code==='10014').file),plan=C.shardGeometrySelection(g,t),matches=C.shardReferenceMatches(t,plan.files.flatMap(get));
  a.equal(plan.exactElectionDayBoundary,false);
- a.equal(matches.size,132);
+ a.equal(matches.size,140);
  a.equal(t.units.filter(u=>matches.has(u.id)&&u.statistics.valid_votes===0).length,b==='plains'?0:4);
  const taipei=get(d.counties.find(e=>e.code==='63000').file), taipeiPlan=C.shardGeometrySelection(g,taipei);
  const taipeiMatches=C.shardReferenceMatches(taipei,taipeiPlan.files.flatMap(get));

@@ -2859,6 +2859,135 @@
       "catalogName": "楊炯明",
       "reason": "本批不將同屆檔案名稱異文擴展到現任字段；既有初次當選公告票數裁定不改"
     },
-    "limits": "僅官方實任名錄、投票日前後同屆館檔目錄均一對一對應者採用；未將前次當選推現任。23名雙側目錄相關議員仍待直接原件／當屆任職原志，不補；其餘未命中不推非現任。只新增6正現任及周陳阿春1性別，候選票、號次、黨派及當選不變。"
+    "limits": "僅官方實任名錄、投票日前後同屆館檔目錄均一對一對應者採用；未將前次當選推現任。23名雙側目錄相關議員仍待直接原件／當屆任職原志，不補；其餘未命中不推非現任。只新增6正現任及周陳阿春1性別，候選票、號次、黨派及當選不變。",
+    "followupOfficeHistories": {
+      "schemaVersion": 1,
+      "method": "同屆任職回顧，任期跨過1989-12-02；1989-10-20及1989-12-22同屆公報館藏目錄均相符；不以過往當選推定任職，目錄並非簽到原頁。",
+      "rows": [
+        {
+          "district": 1,
+          "number": 2,
+          "name": "吳碧珠",
+          "partyAsReported": "中國國民黨",
+          "votesAsReported": 19394,
+          "gender": "女",
+          "sourceId": "cec-2014-wu",
+          "printedPage": null,
+          "termFirst": 4,
+          "termLast": 11,
+          "incumbent": true
+        },
+        {
+          "district": 1,
+          "number": 18,
+          "name": "陳政忠",
+          "partyAsReported": "中國國民黨",
+          "votesAsReported": 19899,
+          "gender": "男",
+          "sourceId": "cec-2018",
+          "printedPage": null,
+          "termFirst": 5,
+          "termLast": 12,
+          "incumbent": true
+        },
+        {
+          "district": 2,
+          "number": 1,
+          "name": "洪濬哲",
+          "partyAsReported": "中國國民黨",
+          "votesAsReported": 25321,
+          "gender": "男",
+          "sourceId": "ly-859",
+          "printedPage": null,
+          "termFirst": 5,
+          "termLast": 6,
+          "incumbent": true
+        },
+        {
+          "district": 3,
+          "number": 7,
+          "name": "潘維剛",
+          "partyAsReported": "中國國民黨",
+          "votesAsReported": 27587,
+          "gender": "女",
+          "sourceId": "ly-815",
+          "printedPage": null,
+          "termFirst": 4,
+          "termLast": 6,
+          "incumbent": true
+        },
+        {
+          "district": 5,
+          "number": 11,
+          "name": "顏錦福",
+          "partyAsReported": "民主進步黨",
+          "votesAsReported": 24398,
+          "gender": "男",
+          "sourceId": "ly-1300",
+          "printedPage": null,
+          "termFirst": 5,
+          "termLast": 6,
+          "incumbent": true
+        }
+      ],
+      "sources": [
+        {
+          "id": "2012-yearbook",
+          "url": "https://www-ws.gov.taipei/001/Upload/public/MMO/TCG/2012yb_people.pdf",
+          "description": "2012臺北市年鑑，印299、304人物資料",
+          "retrieval": "Official indexed PDF opened lines 45-51, 544-550; direct HTTP503; corroboration only, not counted as primary proof."
+        },
+        {
+          "id": "ly-859",
+          "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=859",
+          "description": "立法院第3屆委員洪濬哲，歷任第5、6屆",
+          "bytes": 160287,
+          "sha256": "e1aaf20bef43f186f320a29f57aa7e71bd9776331146e9972a85a0595368b276",
+          "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance."
+        },
+        {
+          "id": "ly-815",
+          "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=815",
+          "description": "立法院第3屆委員潘維剛，歷任第4、5、6屆",
+          "bytes": 160520,
+          "sha256": "3fdd90a0d4d34e02b4c2d3b5a36e135c49ae67bcfd312fd35c55424a9b1aac33",
+          "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance."
+        },
+        {
+          "id": "ly-1300",
+          "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1300",
+          "description": "立法院第5屆委員顏錦福，歷任第5、6屆",
+          "bytes": 161444,
+          "sha256": "820add75cec0878404588d4ac01a083280049e02c09762b3f1255d75b8bd508a",
+          "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance."
+        },
+        {
+          "id": "cec-2018",
+          "url": "https://web.cec.gov.tw/api/file/138a9c83-8440-4ebf-bbf1-90f5038e8488.pdf",
+          "description": "2018台北市議員第一選舉區公報PDF2，陳政忠第5-12屆",
+          "bytes": 6322824,
+          "sha256": "5663f1180138bc7b059b94a6f44a1b304e4ee9d204391ad6c0842eb19fa3cf12",
+          "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance.",
+          "pdfPage": 2
+        },
+        {
+          "id": "president-9086",
+          "url": "https://www.president.gov.tw/NEWS/9086",
+          "description": "2004總統府人物介紹顏錦福，歷任第5、6屆",
+          "bytes": 58813,
+          "sha256": "8b5a7b60a1227822228a5eebd094a25d807e58018b47659f4603022452760162",
+          "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance."
+        },
+        {
+          "id": "cec-2014-wu",
+          "url": "https://web.cec.gov.tw/api/file/1d76692b-3372-400e-9d87-95b0f8d6c4ae.pdf",
+          "description": "2014臺北市第一選舉區選舉公報PDF2，吳碧珠第4-11屆，女",
+          "pdfPage": 2,
+          "bytes": 3254216,
+          "sha256": "5817ad4378490a45e7d2d39e43bbc18c945aaf9e115c4c92a2583ea195d31e29",
+          "retrieval": "HTTP200 actual raw response checked by independent root; current official biographical source, not contemporaneous attendance."
+        }
+      ]
+    }
   }
 }

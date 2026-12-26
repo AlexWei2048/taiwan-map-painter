@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "pr": 168,
+  "fixedOriginalHead": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+  "observedMain": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+  "publication": {
+    "releasePR": 1392,
+    "releaseHead": "0b10d77d649e56deb39ea947ed222734796f3fd4",
+    "mergeSha": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+    "tree": "48af3e3c27a40ec606188f48263cd854cbbb6ca1",
+    "regressionRun": 51941231512,
+    "visualRun": 51941231541,
+    "pagesRun": 51942942225,
+    "verifyLiveRun": 51942943493,
+    "dispatcherRun": 51943213046,
+    "status": "success",
+    "rootPublicExactFiles": 74,
+    "rootPublicExactBytes": 106139387,
+    "rootReceipt": "#901 issuecomment-8092264081"
+  },
+  "dispatcherArtifact": {
+    "id": 17910008099,
+    "sha256": "46f54b6f4819fcb09d546dd3b0c40bf9c055cec16643d546923bc6a8948592b7",
+    "screen": {
+      "number": 168,
+      "reason": "invalid_evidence_path",
+      "lane": "receipt"
+    },
+    "actualState": "Open"
+  },
+  "correction": [
+    {
+      "path": "reports/research-handoffs/20261226-168-1391-generated-queue-retention.json",
+      "oldKind": "evidence",
+      "newKind": "audit",
+      "blob": "7f5657e7f01daedca14cf9086f3f2f0a8c268ccc"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/runtime-adoption-review.json",
+      "oldKind": "evidence",
+      "newKind": "production",
+      "blob": "edf0008f5c876a46863468935de330116ba306b9",
+      "runtime": "history-candidate-archive.js annotateAssembly1991Southeast168(final, await read(path)); actual #1390 original 55 exact and #1392 source unchanged; not mere archive"
+    }
+  ],
+  "retainedTaskKeys": [
+    "119a05a58c766e9fcc79b1e9",
+    "227efe57fdbe4dc163ecd4fd",
+    "35fdcc57bfb311ac7f1ba69b",
+    "43d1e3a3d5af7f8c1a72376a",
+    "4aa8912e4b7cce7dc7cc4c33",
+    "553769408a632ae3934fb278",
+    "5b23ad53d03faadc261a30e8",
+    "8befdf79881ba2b151e40c76",
+    "af94f660ac1949eee5554d5f",
+    "b1db0558549e0b7b5b6f9e1d",
+    "de3d6b98c691904af497c20b",
+    "fd01285c781a63f1c07d9ad3"
+  ],
+  "scope": "Original 55 proposed exact initial-winner fields only; six exclusions remain, original 12 tasks and all 259 1991 task objects retained. No closure before new protection and dispatcher. No change to protected validator or approval flags.",
+  "priorProof": "reports/research-handoffs/20261226-168-original-delivery-acceptance.json"
+}

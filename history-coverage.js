@@ -1512,6 +1512,22 @@ function council1989Coverage(k,t,proof){
    verifiedTaipeiIncumbents.push({...x,source:s[1].url});
   }
   if(verifiedTaipeiIncumbents.length!==6||verifiedTaipeiIncumbents.filter(x=>sc.find(z=>z.district_no===x.district&&z.candidate_no_reported===x.number).winner_sex_from_city_history==null).length!==1)bad();
+  const follow=r.followupOfficeHistories;
+  if(follow){
+   const expected=[[1,2,"吳碧珠","中國國民黨",19394,"女","cec-2014-wu",null,4,11],[1,18,"陳政忠","中國國民黨",19899,"男","cec-2018",null,5,12],[2,1,"洪濬哲","中國國民黨",25321,"男","ly-859",null,5,6],[3,7,"潘維剛","中國國民黨",27587,"女","ly-815",null,4,6],[5,11,"顏錦福","民主進步黨",24398,"男","ly-1300",null,5,6]], sourcePairs=[["2012-yearbook","https://www-ws.gov.taipei/001/Upload/public/MMO/TCG/2012yb_people.pdf"],["ly-859","https://www.ly.gov.tw/Pages/List.aspx?nodeid=859"],["ly-815","https://www.ly.gov.tw/Pages/List.aspx?nodeid=815"],["ly-1300","https://www.ly.gov.tw/Pages/List.aspx?nodeid=1300"],["cec-2018","https://web.cec.gov.tw/api/file/138a9c83-8440-4ebf-bbf1-90f5038e8488.pdf"],["president-9086","https://www.president.gov.tw/NEWS/9086"],["cec-2014-wu","https://web.cec.gov.tw/api/file/1d76692b-3372-400e-9d87-95b0f8d6c4ae.pdf"]];
+   if(follow.schemaVersion!==1||follow.rows?.length!==5||!eq(follow.sources?.map(x=>[x.id,x.url]),sourcePairs))bad();
+   const pinned={"cec-2014-wu":[3254216,"5817ad4378490a45e7d2d39e43bbc18c945aaf9e115c4c92a2583ea195d31e29"],"cec-2018":[6322824,"5663f1180138bc7b059b94a6f44a1b304e4ee9d204391ad6c0842eb19fa3cf12"],"ly-859":[160287,"e1aaf20bef43f186f320a29f57aa7e71bd9776331146e9972a85a0595368b276"],"ly-815":[160520,"3fdd90a0d4d34e02b4c2d3b5a36e135c49ae67bcfd312fd35c55424a9b1aac33"],"ly-1300":[161444,"820add75cec0878404588d4ac01a083280049e02c09762b3f1255d75b8bd508a"],"president-9086":[58813,"8b5a7b60a1227822228a5eebd094a25d807e58018b47659f4603022452760162"]};for(const s of follow.sources){if(pinned[s.id]&&!eq([s.bytes,s.sha256],pinned[s.id]))bad();}
+   const got=new Set();
+   for(const x of follow.rows){
+    const row=[x.district,x.number,x.name,x.partyAsReported,x.votesAsReported,x.gender,x.sourceId,x.printedPage,x.termFirst,x.termLast],key=x.district+'|'+x.number;
+    const old=r.rows.find(y=>y.district===x.district&&y.number===x.number&&y.name===x.name);
+    const p=sc.find(y=>y.district_no===x.district&&y.candidate_no_reported===x.number&&y.name_as_reported===x.name);
+    if(!expected.some(y=>eq(row,y))||got.has(key)||!old||old.accepted||!p||p.incumbent_at_election!==null||p.party_as_reported!==x.partyAsReported||p.votes_as_reported!==x.votesAsReported||p.winner_sex_from_city_history!==x.gender||(notice&&!verifiedTaipeiInitialVotes.some(y=>y.district===x.district&&y.number===x.number&&y.name===x.name&&y.votes===x.votesAsReported))||x.incumbent!==true||x.termFirst>5||x.termLast<6)bad();
+    got.add(key);
+    verifiedTaipeiIncumbents.push({...x,source:follow.sources.find(y=>y.id===x.sourceId).url});
+   }
+   if(verifiedTaipeiIncumbents.length!==11)bad();
+  }
  }
  const row=(county,metrics,notes,paths,details)=>({county,status:'conflict',dataStatus:'partial',verificationStatus:'conflict',sourceState:'conflict',rosterVerified:false,contests:0,candidates:0,towns:0,townRows:0,metrics,coverageNotes:notes,verificationReports:paths,city1989Evidence:details});
  const a=row('原高雄市',[m('coverage','原高雄市历史票表选区',6,6),m('core','原高雄市历史原印候选票表',94,94),m('identity','原高雄市原印性别',94,94),m('identity','原高雄市当选姓名独立核验',43,43),...(kv?[m('core','原高雄市初次当选公告冲突票数裁定',2,2)]:[]),...(incumbency?[m('identity','原高雄市投票日现任身份',verifiedKaohsiungIncumbents.length,94)]:[]),m('statistics','原高雄市市级四项独立统计',2,4)],['原高雄市6区94名原印候选人，43名当选姓名与市议会名册相符（女性6名）。'+(kv?'初次正式当选公告裁定贾先德11,836、陈田锚19,622票；地方历史原印11,636／19,623及两处姓名异文保留。六区候选票加总与二手有效票吻合，但不升为独立市级或分区有效票。':'两处票数异文仍待裁定；两处姓名采用市选委会选举史所载原表，二手异文保留。')+'原印党籍不是正式推荐。法定席额、妇保数、分区统计和边界待核。'],[kaohsiungCity1989Path,city1989RosterPath],{kind:'kaohsiung',record:k,proof,verifiedKaohsiungIncumbents,verifiedKaohsiungInitialVotes});
@@ -3864,6 +3880,56 @@ function verifyPenghu2020(snapshot,office,turnout,p){
   })};
  }
 
+ const kinmen2018ReplayPath='sources/history-expansion/research/2018-kinmen-council-source-replay/evidence.json',kinmen2018DirectReplayPath='sources/history-expansion/research/2018-kinmen-council-source-replay/root-direct-crosscheck.json';
+ function appendKinmen2018Replay(snapshot,office,evidence,archive,p,q){
+  const base=evidence||{},same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sum=xs=>xs.reduce((a,b)=>a+b,0),sort=(a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:Number(a[1])-Number(b[1]),fs=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  const n=p?.nccu,cec=q?.officialCEC,tv=q?.taiwanVotes,w=p?.winnerEvidence,rows=n?.rows;
+  if(Number(snapshot.year)!==2018||office!=='council'||p?.schemaVersion!==1||p.year!==2018||p.office!==office||p.county!=='金门县'||p.electionDate!=='2018-11-24'||p.directReplay?.path!==kinmen2018DirectReplayPath||p.directReplay.gitBlob!=='c6d55eb95e963fb43be84db5665115bd385baf5d'||q?.schemaVersion!==1||rows?.length!==35||tv?.districtRows?.length!==35||tv.townRows?.length!==88||tv.rawVillageCells!==538||cec?.townVotes?.length!==88||cec.townStats?.length!==6||!same(cec.physicalPages,[2,3,4,5,6])||p.extent?.candidates!==35||p.extent.winners!==19||p.extent.towns!==6||p.extent.townCandidateVotes!==88||p.extent.townStatistics!==24||p.extent.validVotes!==48197)return base;
+  const pin=(s,url,bytes,sha)=>s?.url===url&&s.bytes===bytes&&s.sha256===sha;
+  if(cec.http!==200||tv.http!==200||!pin(cec,'https://web.cec.gov.tw/api/file/0a9be4e9-8474-475e-9009-2c395e04f38a.pdf',752802,'aec0fded82dcfdbbb65e607f2178ad51cdc7236bc116eac33f9cdea84b8a8dca')||!pin(tv,'https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2018_%E9%87%91%E9%96%80%E7%B8%A3.csv?v=20261222132123',67425,'3f8275db7b75ad4a0db96c8f51660cab7b0dac43ccc2bdc765a47c721fb1a377')||n.url!=='https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O:89@8>9:@888888iii(('||n.archivedReport!=='reports/nccu-candidate-roster-verification-20261201.json'||!pin(w?.countyNews,'https://www.kmdn.gov.tw/1117/1271/1272/300361?cprint=pt',24000,'cac92028533d8a5488fb0b3deebb81654ecdc67fe1a64701613e9a82c219da84')||!pin(w.cecMeeting,'https://web.cec.gov.tw/api/file/45c52e6d-7909-4b68-820a-d242c07bd939.pdf',239782,'58e8d6c29d1c5dd0e8f64262eb23451abcecc1139ae4ded27dbab87d7ff96589')||w.councilSwearing?.url!=='https://www.kmcc.gov.tw/8844/8847/8850/41182/')return base;
+  const a=p.adjudication,ids=[1,2,3].map(i=>'2018-council:金门县:regional:第'+i+'选举区');
+  if(a?.candidateId!==ids[1]+':11'||a.district!==2||a.number!==11||a.name!=='謝東龍'||a.votes!==1767||a.originalNCCUElected!==true||a.actualElected!==false||a.taiwanVotesMark!=='-'||a.taiwanVotesCells!==16||a.townVotes?.金沙鎮!==471||a.townVotes?.金湖鎮!==1296||a.reservedWinner?.number!==7||a.reservedWinner.name!=='王秀玉'||a.reservedWinner.votes!==949||a.reservedWinner.mark!=='!')return base;
+  const townNames={'金城鎮':'金城镇','金寧鄉':'金宁乡','烏坵鄉':'乌坵乡','金沙鎮':'金沙镇','金湖鎮':'金湖镇','烈嶼鄉':'烈屿乡'},districtTowns=[['金城鎮','金寧鄉','烏坵鄉'],['金沙鎮','金湖鎮'],['烈嶼鄉']],districtCounts=[20,13,2],districtStats=[[63432,26753,25871,882],[43008,18872,18165,707],[11323,4760,4161,599]];
+  const ds=(snapshot.contests||[]).filter(d=>d.election_id==='2018-council'&&d.county_name==='金门县'&&d.electorate==='regional'),di=new Map(ds.map(d=>[d.contest_id,ids.indexOf(d.contest_id)+1])),cs=(snapshot.candidacies||[]).filter(c=>di.has(c.contest_id)),key=x=>x.district+'|'+Number(x.number),townKey=x=>key(x)+'|'+x.town,nmap=new Map(rows.map(x=>[key(x),x])),tmap=new Map(tv.districtRows.map(x=>[key(x),x])),otmap=new Map(cec.townVotes.map(x=>[townKey(x),x])),ttmap=new Map(tv.townRows.map(x=>[townKey(x),x])),smap=new Map(cec.townStats.map(x=>[x.town,x]));
+  if(ds.length!==3||!same(ds.map(d=>d.contest_id).sort(),ids)||cs.length!==35||new Set(cs.map(c=>c.candidacy_id)).size!==35||nmap.size!==35||tmap.size!==35||otmap.size!==88||ttmap.size!==88||smap.size!==6||sum(tv.districtRows.map(x=>x.cells))!==538||sum(tv.townRows.map(x=>x.cells))!==538||!same(p.winners?.map(x=>x.length),[10,7,2]))return base;
+  const noParty=v=>['無','無黨籍','無黨籍及未經政黨推薦','无党籍','无党籍及未经政党推荐'].includes(v)?'無':v,winner=x=>['*','!','＊','！'].includes(x),statOK=x=>fs.every(f=>Number.isSafeInteger(x[f])&&x[f]>=0)&&x.registered_voters>=x.ballots_cast&&x.ballots_cast===x.valid_votes+x.invalid_votes;
+  const checkRows=[],meta={year:2018,office:'council',county:'金门县',electorate:'regional',report:kinmen2018ReplayPath},checks=[],counts=[0,0,0];let discrep=0,winners=0,totalCells=0;
+  for(const d of ds){
+   const i=di.get(d.contest_id)-1,ts=districtTowns[i],a0=archive?.[d.contest_id],cc=cs.filter(c=>c.contest_id===d.contest_id);
+   if(cc.length!==districtCounts[i]||new Set(cc.map(c=>Number(c.ballot_number))).size!==cc.length||!same(fs.map(f=>d[f]),districtStats[i])||!same((d.scope_names||[]).map(canonicalTown).sort(),ts.map(t=>townNames[t]).sort())||a0?.rows?.length!==cc.length*ts.length||a0?.town_profiles?.length!==ts.length)return base;
+   const vr=new Map(a0.rows.map(x=>[Number(x.ballot_number)+'|'+canonicalTown(x.town),x])),pr=new Map(a0.town_profiles.map(x=>[canonicalTown(x.town),x])),townVotes=[],townStats=[];
+   if(vr.size!==cc.length*ts.length||pr.size!==ts.length)return base;
+   for(const c of cc){
+    const k=(i+1)+'|'+Number(c.ballot_number),n0=nmap.get(k),v=tmap.get(k);
+    if(!n0||!v||!Number.isSafeInteger(v.votes)||v.votes<0||!Number.isSafeInteger(v.cells)||v.cells<=0||n0.name!==c.candidate_name_official||v.name!==n0.name||n0.gender!==c.gender||n0.incumbent!==c.incumbent_at_election||noParty(n0.party)!==noParty(c.party_name_official)||noParty(v.party)!==noParty(c.party_name_official)||v.votes!==c.votes||n0.votes!==c.votes||winner(v.electedMark)!==c.elected_official||p.winners[i].includes(n0.name)!==c.elected_official)return base;
+    if(n0.elected!==c.elected_official){if(c.candidacy_id!==a.candidateId||n0.elected!==true||c.elected_official!==false||v.electedMark!==a.taiwanVotesMark||v.cells!==16)return base;discrep++;}
+    if(k==='2|7'&&(v.name!==a.reservedWinner.name||v.votes!==a.reservedWinner.votes||v.electedMark!=='!'))return base;
+    let cv=0,cn=0;
+    for(const t of ts){
+     const o=otmap.get(k+'|'+t),z=ttmap.get(k+'|'+t),r=vr.get(Number(c.ballot_number)+'|'+townNames[t]);
+     if(!o||!z||!r||r.candidacy_id!==c.candidacy_id||!Number.isSafeInteger(o.votes)||o.votes<0||!Number.isSafeInteger(z.cells)||z.cells<=0||z.name!==v.name||noParty(z.party)!==noParty(v.party)||z.electedMark!==v.electedMark||o.votes!==z.votes||o.votes!==r.votes||k==='2|11'&&o.votes!==a.townVotes[t])return base;
+     townVotes.push([townNames[t],Number(c.ballot_number),o.votes]);cv+=o.votes;cn+=z.cells;totalCells++;
+    }
+    if(cv!==c.votes||cn!==v.cells)return base;
+    counts[i]+=c.votes;if(c.elected_official)winners++;
+    checkRows.push([c.candidacy_id,c.candidate_name,String(Number(c.ballot_number)),noParty(c.party_name)==='無'?'无党籍':c.party_name,c.gender,c.incumbent_at_election,c.elected_official,c.votes]);
+   }
+   for(const t of ts){
+    const st=smap.get(t),r=pr.get(townNames[t]);
+    if(!st||!r||!statOK(st)||!same(fs.map(f=>r[f]),fs.map(f=>st[f]))||sum(townVotes.filter(x=>x[0]===townNames[t]).map(x=>x[2]))!==st.valid_votes)return base;
+    townStats.push([townNames[t],...fs.map(f=>st[f])]);
+   }
+   if(!fs.every(f=>sum(ts.map(t=>smap.get(t)[f]))===d[f]))return base;
+   checks.push({...meta,contest_id:d.contest_id,kind:'council_town_ballot_votes',label:'第'+(i+1)+'区原表乡镇候选票',source:cec.url+'；'+tv.url,expected:townVotes.sort(sort),note:'当届原表与同CEC家族TaiwanVotes原始村级汇总、正式乡镇票逐键。'});
+   checks.push({...meta,contest_id:d.contest_id,kind:'council_town_profiles',label:'第'+(i+1)+'区原表乡镇四项统计',source:cec.url,expected:townStats.sort(sort),note:'原表四统计及候选票合计、选区父闭合；已领未投保留内部原证据，不前台显示。'});
+  }
+  const roster=(base.entries||[]).filter(e=>e.year===2018&&e.office==='council'&&e.county==='金门县');
+  if(discrep!==1||winners!==19||totalCells!==88||!same(counts,[25871,18165,4161])||roster.length!==1||roster[0].rosterVerified!==true||roster[0].sourceConflict||!exactIds(roster[0].contestIds,new Set(ids))||!exactIds(roster[0].candidateIds,new Set(cs.map(c=>c.candidacy_id))))return base;
+  checks.push({...meta,kind:'candidate_records',label:'35人七项候选资料逐人核验',source:[n.url,w.countyNews.url,w.cecMeeting.url,tv.url].join('；'),expected:checkRows.sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0),note:'政大当届35人姓名/号次/性别/推荐党/现任/当选/得票逐键核对，唯一D2#11谢东龙当选标记以县选委会公布19人及TaiwanVotes明确落选裁定；无另行任职证明或法定边界认证。'});
+  const previous=base.verifiedChecks||[],seen=new Set(previous.map(e=>JSON.stringify([e.year,e.office,e.county,e.kind,e.contest_id||null])));
+  return {...base,verifiedChecks:[...previous,...checks.filter(e=>!seen.has(JSON.stringify([e.year,e.office,e.county,e.kind,e.contest_id||null])))]};
+ }
+
  const yunlin2022CandidatePath='sources/history-expansion/research/2022-yunlin-council-candidate-source-replay/evidence.json';
  const yunlin2022DirectReplayPath='sources/history-expansion/research/2022-yunlin-council-candidate-source-replay/root-direct-crosscheck.json';
  function appendYunlin2022CandidateReplay(snapshot,office,evidence,p,q){
@@ -4041,6 +4107,7 @@ function verifyPenghu2020(snapshot,office,turnout,p){
    options.evidence=appendHualien1994WinnerEvidence(snapshot,options.evidence,await response.json());
   }
   if(office==='council'&&services.local?.loadCouncilTownArchive){try{options.councilTown=await services.local.loadCouncilTownArchive(snapshot,services.fetcher)}catch(e){options.archiveError='待补齐或读取失败'}}
+  if(office==='council'&&Number(snapshot.year)===2018&&options.councilTown&&services.fetcher){try{const [p,q]=await Promise.all([kinmen2018ReplayPath,kinmen2018DirectReplayPath].map(path=>services.fetcher(path,{cache:'no-cache'})));if(p.ok&&q.ok)options.evidence=appendKinmen2018Replay(snapshot,office,options.evidence,options.councilTown,await p.json(),await q.json());}catch{/* missing or contradictory evidence never promotes */}}
   if(office==='council'&&Number(snapshot.year)===1998&&options.councilTown&&services.fetcher){try{const response=await services.fetcher(chiayi1998ProofPath,{cache:'no-cache'});if(response.ok)options.evidence=appendChiayi1998CouncilVerification(snapshot,options.evidence,options.councilTown,await response.json());}catch{/* unavailable, conflicting or out-of-scope evidence does not promote checks */}}
   if(office==='council'&&Number(snapshot.year)===2026&&services.fetcher){
    try{const fetcher=services.fetcher,response=await fetcher(districtNoticeFile,{cache:'no-cache'});if(response.ok)options.councilDistrictNotice=await response.json()}catch{/* supplemental evidence is optional */}
@@ -4957,7 +5024,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   return {...entry,status,metrics,scopeOnly:true,dataStatus:conflict?'conflict':gap?'partial':paired?'complete':'unknown',
    verificationStatus:status==='recorded'?'verified':status==='partial_verified'?'partial':conflict?'conflict':'unverified'};
  }
- const api={levelRows,publicCoverageNote,verifyTaichung2020,verifyPenghu2020,append2020LocalOriginals,minorityVotingSummary,townCoverage,appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989InitialWinners,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,appendYunlin2022CandidateReplay,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={appendKinmen2018Replay,levelRows,publicCoverageNote,verifyTaichung2020,verifyPenghu2020,append2020LocalOriginals,minorityVotingSummary,townCoverage,appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989InitialWinners,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,appendYunlin2022CandidateReplay,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
