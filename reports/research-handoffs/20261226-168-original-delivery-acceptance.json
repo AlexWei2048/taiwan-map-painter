@@ -1,0 +1,2519 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 168,
+  "researchHead": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+  "observedMain": "f4f79a4877b49d7f44da9e21f792c5ef6eb08c2e",
+  "compatibleCandidate": "a346d95503c2f7b3f9831121dec7526df2ae425e",
+  "scope": "original 55 exact initial-winner proposal only; 10 previously official; six explicitly excluded from proposed update",
+  "source": {
+    "election_date": "1991-12-21",
+    "office": "national-assembly",
+    "announcement_date": "1991-12-28",
+    "document_id": "八十中選一字第三八一五七號",
+    "publisher": "中央選舉委員會",
+    "source_url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+    "source_sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+    "source_pdf_pages": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "printed_pages": [
+      52,
+      53,
+      54,
+      55
+    ],
+    "completeness": "19 regional districts, two indigenous constituencies. Page 6 bottom only; page 9 top-right mountain block only.",
+    "initial_elected_rows": 71,
+    "matched_vote_cells": 69,
+    "unreadable_vote_cells": [
+      {
+        "name": "陳三思",
+        "pdf_page": 6,
+        "votes_already_in_repository": 30861,
+        "prior": "official county returns"
+      },
+      {
+        "name": "唐碧娥",
+        "pdf_page": 8,
+        "votes_already_in_repository": 22430,
+        "prior": "secondary staging"
+      }
+    ],
+    "name_differences": [
+      {
+        "name_in_notice": "盧文峯",
+        "name_in_existing_roster": "盧文峰"
+      },
+      {
+        "name_in_notice": "王百祺",
+        "name_in_existing_roster": "王百棋"
+      }
+    ],
+    "limit": "Only originally elected candidates, not a complete candidate roster. Party column is the post-election notice's own label, not proof of original formal recommendation. No change to main or public audit.",
+    "rawGitBlob": "66f8973867d35cf4e66c3755423d7c2de596b55b",
+    "rawBytes": 627267,
+    "priorPublishedOriginalExactByteReplay": true,
+    "currentDirectOriginalHost": false
+  },
+  "originalArchives": [
+    {
+      "path": "reports/research-handoffs/1991-assembly-original-elected-south-east.md",
+      "blob": "4067b06572cad7e06435c8f74a85126a7a2d4a41"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/audit-southeast.cjs",
+      "blob": "1e32d153a82d1902ecde711bb218e40c39adb9d7"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/intake-evidence.json",
+      "blob": "3014e8e9c46c09035e0ef4ed6651e5ec0173b20e"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/intake-reconciliation.json",
+      "blob": "3b2975a17baee9ca2427e2a8d5961b15afc041d1"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/intake-remaining.json",
+      "blob": "72f12b52854f755f65dd08a25a7ce21809927f13"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/merged-516-crosscheck-source.json",
+      "blob": "82eb90d7eab3337f5bac73a00cdd85a09a4abd6c"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/notice-structured.json",
+      "blob": "9c58100f28b2c70a526b89bfc1a4adaf3ba13bff"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/notice-transcription.csv",
+      "blob": "fc2185da9f9680952c6c87ca5601284c00e9eac4"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/raw/cec-38157.pdf",
+      "blob": "66f8973867d35cf4e66c3755423d7c2de596b55b"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/reconcile.py",
+      "blob": "5af8514e22af7126fc8a7326c0f0819e750e6f4e"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/reconciliation.csv",
+      "blob": "f86d5fad5aeb4d4229807fa90e177032159b69ff"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/research-package.json",
+      "blob": "cf4b6afae374cdbc82a32b51fad92bb4f1b530ff"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/source.json",
+      "blob": "6eb9c5cef87854eaf864d208eee032563d4f1fa5"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-south-east/southeast-runtime-candidates.json",
+      "blob": "9c56ebd177c063aaf6432c7867a1b2d9e3784c80"
+    }
+  ],
+  "online": {
+    "releasePR": 1390,
+    "releaseHead": "3943a973a4e6103190a23d4ce70d985231027d00",
+    "mergeSha": "f4f79a4877b49d7f44da9e21f792c5ef6eb08c2e",
+    "regressionRun": 51927816442,
+    "visualRun": 51927816361,
+    "pagesRun": 51930092830,
+    "verifyLiveRun": 51930094177,
+    "status": "success",
+    "parentIndependent": "16/16 HTTP exact: 11 changed and 5 audit assets; actual online national seat workspace 221/225, regional 215/219, two minority groups 3+3 independent."
+  },
+  "runtime": {
+    "records": 468,
+    "previousIndependentMainAndMarkerDeepEqual": true,
+    "sourcePins": [
+      [
+        "reports/history-expansion-national-assembly-1991-roster-inventory.json",
+        "97146f419f5bdb14da3c5f088b8189696529463f"
+      ],
+      [
+        "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+        "b3ce7bad242f58226f8659192e7842e0fc5f2093"
+      ],
+      [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "6ab93dd92f910000d9481ea68ffa4664bbd270d1"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+        "cb564cef3340636bf1285341d5d2e15c27ae3f9e"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+        "bcf296b3144af580870610347420464edc458024"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+        "451c040ebfdccc690337842871951ff9e421f10e"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+        "defc95288e4efdd03c51e60e7d9c666d83c0ff01"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+        "df677268327b85c3a5c6fd98324ca1ff03a9b3df"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+        "ff533b5bdc9b6f6633ecc1a814d6a240cff04408"
+      ],
+      [
+        "sources/history-expansion/national-assembly-taipei-1991-official.json",
+        "5aa047f75e035523aa0a100491b729dbafd63ed0"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json",
+        "0e80a94eff5b94299de54f4138f867ff351adfb4"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+        "419d3ce4d35c96796e9bb66d706cbaa04a8009e7"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+        "3a018d458907deb6a5f5829e2e122ba011e43dac"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json",
+        "db1b77079b91eed686ea785078290cbca0187053"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json",
+        "766509a8f05f07b75c7313e869ef5753357e4422"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json",
+        "586cf49095a9539633e162c6a498a216eb6d8255"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+        "be468c5b7bd3f4054245b43d7669c353e6f6eb43"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json",
+        "3b38bc2f03443e23678fa175a2794bb0d0e053b2"
+      ],
+      [
+        "reports/research-handoffs/20261223-lienchiang1991-original-winners.json",
+        "78962a1f158c0b5087501c51a0900cb2971eada8"
+      ],
+      [
+        "sources/history-expansion/research/1991-assembly-original-elected-south-east/runtime-adoption-review.json",
+        "edf0008f5c876a46863468935de330116ba306b9"
+      ]
+    ],
+    "originalProposal": [
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺南縣",
+          "district": "第2选区",
+          "referenceBallotNumber": 7,
+          "candidateName": "謝文彬",
+          "votes": 40829,
+          "pdfPage": 6,
+          "printedPage": 52,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺南縣",
+          "district": "第2选区",
+          "referenceBallotNumber": 4,
+          "candidateName": "李宗藩",
+          "votes": 36823,
+          "pdfPage": 6,
+          "printedPage": 52,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺南縣",
+          "district": "第2选区",
+          "referenceBallotNumber": 5,
+          "candidateName": "黃來鎰",
+          "votes": 32894,
+          "pdfPage": 6,
+          "printedPage": 52,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺南縣",
+          "district": "第2选区",
+          "referenceBallotNumber": 9,
+          "candidateName": "王振廷",
+          "votes": 30664,
+          "pdfPage": 6,
+          "printedPage": 52,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "屏東縣",
+          "district": "第1选区",
+          "referenceBallotNumber": 9,
+          "candidateName": "伍澤元",
+          "votes": 47262,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "屏東縣",
+          "district": "第1选区",
+          "referenceBallotNumber": 4,
+          "candidateName": "蘇明南",
+          "votes": 30737,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "屏東縣",
+          "district": "第1选区",
+          "referenceBallotNumber": 1,
+          "candidateName": "林淵熙",
+          "votes": 29588,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "屏東縣",
+          "district": "第1选区",
+          "referenceBallotNumber": 7,
+          "candidateName": "邱子正",
+          "votes": 28776,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "屏東縣",
+          "district": "第1选区",
+          "referenceBallotNumber": 10,
+          "candidateName": "李增昌",
+          "votes": 23247,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "屏東縣",
+          "district": "第2选区",
+          "referenceBallotNumber": 2,
+          "candidateName": "陳義雄",
+          "votes": 28330,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "屏東縣",
+          "district": "第2选区",
+          "referenceBallotNumber": 1,
+          "candidateName": "徐炳豐",
+          "votes": 28074,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "屏東縣",
+          "district": "第2选区",
+          "referenceBallotNumber": 7,
+          "candidateName": "廖婉汝",
+          "votes": 26895,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺東縣",
+          "district": "臺東縣",
+          "referenceBallotNumber": 2,
+          "candidateName": "蘇玉龍",
+          "votes": 20011,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺東縣",
+          "district": "臺東縣",
+          "referenceBallotNumber": 5,
+          "candidateName": "賴坤成",
+          "votes": 18259,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺東縣",
+          "district": "臺東縣",
+          "referenceBallotNumber": 3,
+          "candidateName": "唐明超",
+          "votes": 14944,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "花蓮縣",
+          "district": "花蓮縣",
+          "referenceBallotNumber": 1,
+          "candidateName": "陳清水",
+          "votes": 22433,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "花蓮縣",
+          "district": "花蓮縣",
+          "referenceBallotNumber": 10,
+          "candidateName": "虞會璋",
+          "votes": 22282,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "花蓮縣",
+          "district": "花蓮縣",
+          "referenceBallotNumber": 4,
+          "candidateName": "蔡運煌",
+          "votes": 18194,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "花蓮縣",
+          "district": "花蓮縣",
+          "referenceBallotNumber": 8,
+          "candidateName": "張福興",
+          "votes": 15966,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "澎湖縣",
+          "district": "澎湖縣",
+          "referenceBallotNumber": 3,
+          "candidateName": "鄭光博",
+          "votes": 15201,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "澎湖縣",
+          "district": "澎湖縣",
+          "referenceBallotNumber": 4,
+          "candidateName": "吳萬等",
+          "votes": 14770,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "基隆市",
+          "district": "基隆市",
+          "referenceBallotNumber": 8,
+          "candidateName": "王拓",
+          "votes": 34463,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "基隆市",
+          "district": "基隆市",
+          "referenceBallotNumber": 2,
+          "candidateName": "楊思勤",
+          "votes": 32972,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "基隆市",
+          "district": "基隆市",
+          "referenceBallotNumber": 1,
+          "candidateName": "陳亦文",
+          "votes": 30624,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "基隆市",
+          "district": "基隆市",
+          "referenceBallotNumber": 4,
+          "candidateName": "柯水源",
+          "votes": 29738,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "新竹市",
+          "district": "新竹市",
+          "referenceBallotNumber": 3,
+          "candidateName": "蔡仁堅",
+          "votes": 40309,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "新竹市",
+          "district": "新竹市",
+          "referenceBallotNumber": 4,
+          "candidateName": "張一熙",
+          "votes": 36275,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "新竹市",
+          "district": "新竹市",
+          "referenceBallotNumber": 5,
+          "candidateName": "任富勇",
+          "votes": 20138,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "新竹市",
+          "district": "新竹市",
+          "referenceBallotNumber": 2,
+          "candidateName": "呂學樟",
+          "votes": 18395,
+          "pdfPage": 7,
+          "printedPage": 53,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺中市",
+          "district": "第1选区",
+          "referenceBallotNumber": 4,
+          "candidateName": "林俊義",
+          "votes": 31712,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺中市",
+          "district": "第1选区",
+          "referenceBallotNumber": 5,
+          "candidateName": "朱麗玲",
+          "votes": 26338,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺中市",
+          "district": "第1选区",
+          "referenceBallotNumber": 7,
+          "candidateName": "林國華",
+          "votes": 25345,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺中市",
+          "district": "第1选区",
+          "referenceBallotNumber": 8,
+          "candidateName": "張光輝",
+          "votes": 24483,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺中市",
+          "district": "第1选区",
+          "referenceBallotNumber": 2,
+          "candidateName": "許榮淑",
+          "votes": 23857,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺中市",
+          "district": "第2选区",
+          "referenceBallotNumber": 3,
+          "candidateName": "黃顯洲",
+          "votes": 40551,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺中市",
+          "district": "第2选区",
+          "referenceBallotNumber": 1,
+          "candidateName": "廖文章",
+          "votes": 37096,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺中市",
+          "district": "第2选区",
+          "referenceBallotNumber": 2,
+          "candidateName": "余松俊",
+          "votes": 30345,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "嘉義市",
+          "district": "嘉義市",
+          "referenceBallotNumber": 2,
+          "candidateName": "江義雄",
+          "votes": 36733,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "reports/research-handoffs/20261218-515-chiayi-initial-winners.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "嘉義市",
+          "district": "嘉義市",
+          "referenceBallotNumber": 1,
+          "candidateName": "蔡啟芳",
+          "votes": 20114,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "reports/research-handoffs/20261218-515-chiayi-initial-winners.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "嘉義市",
+          "district": "嘉義市",
+          "referenceBallotNumber": 3,
+          "candidateName": "張炳文",
+          "votes": 17555,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "reports/research-handoffs/20261218-515-chiayi-initial-winners.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺南市",
+          "district": "第1选区",
+          "referenceBallotNumber": 8,
+          "candidateName": "杜振榮",
+          "votes": 29699,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺南市",
+          "district": "第1选区",
+          "referenceBallotNumber": 5,
+          "candidateName": "黃昭凱",
+          "votes": 26645,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺南市",
+          "district": "第2选区",
+          "referenceBallotNumber": 6,
+          "candidateName": "吳再福",
+          "votes": 33312,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺南市",
+          "district": "第2选区",
+          "referenceBallotNumber": 2,
+          "candidateName": "劉偉達",
+          "votes": 28945,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "臺南市",
+          "district": "第2选区",
+          "referenceBallotNumber": 3,
+          "candidateName": "蔡文斌",
+          "votes": 27194,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-south-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "金門縣",
+          "district": "金門縣",
+          "referenceBallotNumber": 3,
+          "candidateName": "陳允火",
+          "votes": 5921,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "金門縣",
+          "district": "金門縣",
+          "referenceBallotNumber": 4,
+          "candidateName": "楊肅元",
+          "votes": 5139,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "連江縣",
+          "district": "連江縣",
+          "referenceBallotNumber": 2,
+          "candidateName": "楊綏生",
+          "votes": 1276,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "reports/research-handoffs/20261223-lienchiang1991-original-winners.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "regional",
+          "county": "連江縣",
+          "district": "連江縣",
+          "referenceBallotNumber": 3,
+          "candidateName": "王慈官",
+          "votes": 830,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "reports/research-handoffs/20261223-lienchiang1991-original-winners.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "plains",
+          "county": "",
+          "district": "平地少数民族",
+          "referenceBallotNumber": 2,
+          "candidateName": "林榮輝",
+          "votes": 16935,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "plains",
+          "county": "",
+          "district": "平地少数民族",
+          "referenceBallotNumber": 3,
+          "candidateName": "林正二",
+          "votes": 13343,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "plains",
+          "county": "",
+          "district": "平地少数民族",
+          "referenceBallotNumber": 4,
+          "candidateName": "林忠信",
+          "votes": 8010,
+          "pdfPage": 8,
+          "printedPage": 54,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "mountain",
+          "county": "",
+          "district": "山地少数民族",
+          "referenceBallotNumber": 5,
+          "candidateName": "陳正德",
+          "votes": 19436,
+          "pdfPage": 9,
+          "printedPage": 55,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "mountain",
+          "county": "",
+          "district": "山地少数民族",
+          "referenceBallotNumber": 1,
+          "candidateName": "江吉明",
+          "votes": 17006,
+          "pdfPage": 9,
+          "printedPage": 55,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      },
+      {
+        "original": {
+          "ballot": "mountain",
+          "county": "",
+          "district": "山地少数民族",
+          "referenceBallotNumber": 3,
+          "candidateName": "翁文德",
+          "votes": 14859,
+          "pdfPage": 9,
+          "printedPage": 55,
+          "targetSourcePath": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "expectedElected": null,
+          "proposedInitialElected": true,
+          "evidenceId": "CEC-38157-SOUTHEAST"
+        },
+        "matched": [
+          [
+            true,
+            "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json"
+          ]
+        ]
+      }
+    ],
+    "priorOfficial": [
+      {
+        "original": {
+          "pdf_page": "6",
+          "ballot": "regional",
+          "county_as_printed": "高雄縣",
+          "district": "1",
+          "name_as_printed": "趙良燕",
+          "gender_as_printed": "女",
+          "party_in_notice": "中國國民黨",
+          "votes_as_read": "36222"
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第1选区",
+            "name": "趙良燕",
+            "party": "中國國民黨",
+            "listedParty": false,
+            "number": 2,
+            "votes": 36222,
+            "share": 31.176141498472266,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "女",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 116185,
+              "invalid_votes": 2024,
+              "ballots_cast": 118209,
+              "received_not_cast": 9,
+              "registered_voters": 179121
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "pdf_page": "6",
+          "ballot": "regional",
+          "county_as_printed": "高雄縣",
+          "district": "1",
+          "name_as_printed": "陳一雄",
+          "gender_as_printed": "男",
+          "party_in_notice": "中國國民黨",
+          "votes_as_read": "22444"
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第1选区",
+            "name": "陳一雄",
+            "party": "中國國民黨",
+            "listedParty": false,
+            "number": 5,
+            "votes": 22444,
+            "share": 19.317467831475664,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 116185,
+              "invalid_votes": 2024,
+              "ballots_cast": 118209,
+              "received_not_cast": 9,
+              "registered_voters": 179121
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "pdf_page": "6",
+          "ballot": "regional",
+          "county_as_printed": "高雄縣",
+          "district": "2",
+          "name_as_printed": "吳光訓",
+          "gender_as_printed": "男",
+          "party_in_notice": "中國國民黨",
+          "votes_as_read": "37077"
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第2选区",
+            "name": "吳光訓",
+            "party": "中國國民黨",
+            "listedParty": false,
+            "number": 4,
+            "votes": 37077,
+            "share": 27.20369201872423,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 136294,
+              "invalid_votes": 2438,
+              "ballots_cast": 138732,
+              "received_not_cast": 10,
+              "registered_voters": 185050
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "pdf_page": "6",
+          "ballot": "regional",
+          "county_as_printed": "高雄縣",
+          "district": "2",
+          "name_as_printed": "簡茂松",
+          "gender_as_printed": "男",
+          "party_in_notice": "中國國民黨",
+          "votes_as_read": "34187"
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第2选区",
+            "name": "簡茂松",
+            "party": "中國國民黨",
+            "listedParty": false,
+            "number": 3,
+            "votes": 34187,
+            "share": 25.08327585953894,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 136294,
+              "invalid_votes": 2438,
+              "ballots_cast": 138732,
+              "received_not_cast": 10,
+              "registered_voters": 185050
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "pdf_page": "6",
+          "ballot": "regional",
+          "county_as_printed": "高雄縣",
+          "district": "2",
+          "name_as_printed": "黃祖裕",
+          "gender_as_printed": "男",
+          "party_in_notice": "中國國民黨",
+          "votes_as_read": "32140"
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第2选区",
+            "name": "黃祖裕",
+            "party": "中國國民黨",
+            "listedParty": false,
+            "number": 1,
+            "votes": 32140,
+            "share": 23.581375555783822,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 136294,
+              "invalid_votes": 2438,
+              "ballots_cast": 138732,
+              "received_not_cast": 10,
+              "registered_voters": 185050
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "pdf_page": "6",
+          "ballot": "regional",
+          "county_as_printed": "高雄縣",
+          "district": "3",
+          "name_as_printed": "吳森發",
+          "gender_as_printed": "男",
+          "party_in_notice": "中國國民黨",
+          "votes_as_read": "39809"
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第3选区",
+            "name": "吳森發",
+            "party": "中國國民黨",
+            "listedParty": false,
+            "number": 1,
+            "votes": 39809,
+            "share": 21.674316297252123,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 183669,
+              "invalid_votes": 3064,
+              "ballots_cast": 186733,
+              "received_not_cast": 5,
+              "registered_voters": 239493
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "pdf_page": "6",
+          "ballot": "regional",
+          "county_as_printed": "高雄縣",
+          "district": "3",
+          "name_as_printed": "黃鴻都",
+          "gender_as_printed": "男",
+          "party_in_notice": "",
+          "votes_as_read": "30392"
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第3选区",
+            "name": "黃鴻都",
+            "party": "",
+            "listedParty": false,
+            "number": 6,
+            "votes": 30392,
+            "share": 16.54715820307183,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 183669,
+              "invalid_votes": 3064,
+              "ballots_cast": 186733,
+              "received_not_cast": 5,
+              "registered_voters": 239493
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "pdf_page": "6",
+          "ballot": "regional",
+          "county_as_printed": "高雄縣",
+          "district": "3",
+          "name_as_printed": "林朝英",
+          "gender_as_printed": "男",
+          "party_in_notice": "中國國民黨",
+          "votes_as_read": "30286"
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第3选区",
+            "name": "林朝英",
+            "party": "中國國民黨",
+            "listedParty": false,
+            "number": 4,
+            "votes": 30286,
+            "share": 16.489445687622844,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 183669,
+              "invalid_votes": 3064,
+              "ballots_cast": 186733,
+              "received_not_cast": 5,
+              "registered_voters": 239493
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "pdf_page": "7",
+          "ballot": "regional",
+          "county_as_printed": "高雄縣",
+          "district": "4",
+          "name_as_printed": "陳子欽",
+          "gender_as_printed": "男",
+          "party_in_notice": "中國國民黨",
+          "votes_as_read": "27260"
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第4选区",
+            "name": "陳子欽",
+            "party": "中國國民黨",
+            "listedParty": false,
+            "number": 4,
+            "votes": 27260,
+            "share": 35.57539216453945,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 76626,
+              "invalid_votes": 1317,
+              "ballots_cast": 77943,
+              "received_not_cast": 2,
+              "registered_voters": 110092
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "pdf_page": "7",
+          "ballot": "regional",
+          "county_as_printed": "高雄縣",
+          "district": "4",
+          "name_as_printed": "鄭添旺",
+          "gender_as_printed": "男",
+          "party_in_notice": "民主進步黨",
+          "votes_as_read": "23597"
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第4选区",
+            "name": "鄭添旺",
+            "party": "民主進步黨",
+            "listedParty": false,
+            "number": 1,
+            "votes": 23597,
+            "share": 30.79503040743351,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 76626,
+              "invalid_votes": 1317,
+              "ballots_cast": 77943,
+              "received_not_cast": 2,
+              "registered_voters": 110092
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      }
+    ],
+    "sourceHolds": [
+      {
+        "original": {
+          "name": "宋煦光",
+          "reason": "同一公报的#529读作宋照光，暂不认定",
+          "pdfPage": 6,
+          "votes": 41988
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "臺南縣",
+            "district": "第2选区",
+            "name": "宋煦光",
+            "party": "中國國民黨",
+            "listedParty": true,
+            "number": 2,
+            "votes": 41988,
+            "share": 18.71665143646778,
+            "elected": null,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": null,
+            "archiveOnly": true,
+            "statistics": {
+              "registered_voters": 316502,
+              "valid_votes": 224335,
+              "invalid_votes": 4319,
+              "ballots_cast": 228654,
+              "ballotsCastBasis": "sum of published valid and invalid votes",
+              "publishedTurnout": 72.24,
+              "calculatedTurnout": 72.2440932442765
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+            "sourceStatus": "二手票表；正式当选及推荐待核；公报名姓名异文，身份字段暂不合并",
+            "bulletinSourcePath": "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+            "bulletinSource": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/21臺南縣/02臺南縣第2選區選舉國大代表.pdf",
+            "bulletinName": "宋照光",
+            "bulletinGender": "女",
+            "recommendationAsPrinted": "中國國民黨推薦",
+            "bulletinRecommendation": "中國國民黨",
+            "bulletinNameVariant": true,
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "name": "陳三思",
+          "reason": "该张影像的得票字段不可独立清读",
+          "pdfPage": 6,
+          "votes": null
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第1选区",
+            "name": "陳三思",
+            "party": "民主進步黨",
+            "listedParty": false,
+            "number": 3,
+            "votes": 30861,
+            "share": 26.56194861643069,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 116185,
+              "invalid_votes": 2024,
+              "ballots_cast": 118209,
+              "received_not_cast": 9,
+              "registered_voters": 179121
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "name": "盧文峯",
+          "reason": "底表为盧文峰，本批不合并姓名异文",
+          "pdfPage": 6,
+          "votes": 33723
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "高雄縣",
+            "district": "第3选区",
+            "name": "盧文峰",
+            "party": "中國國民黨",
+            "listedParty": false,
+            "number": 8,
+            "votes": 33723,
+            "share": 18.360746778171603,
+            "elected": true,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "valid_votes": 183669,
+              "invalid_votes": 3064,
+              "ballots_cast": 186733,
+              "received_not_cast": 5,
+              "registered_voters": 239493
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+            "sourceStatus": "当届选委会原件；其余字段按原表保留",
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "name": "曹啟鴻",
+          "reason": "同一公报转录亦见曹啓鴻，暂不认定",
+          "pdfPage": 7,
+          "votes": 26564
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "屏東縣",
+            "district": "第2选区",
+            "name": "曹啟鴻",
+            "party": "民主進步黨",
+            "listedParty": true,
+            "number": 8,
+            "votes": 26564,
+            "share": 15.700505934086717,
+            "elected": null,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": null,
+            "archiveOnly": true,
+            "statistics": {
+              "registered_voters": 251832,
+              "valid_votes": 169192,
+              "invalid_votes": 2862,
+              "ballots_cast": 172054,
+              "ballotsCastBasis": "sum of published valid and invalid votes",
+              "publishedTurnout": 68.32,
+              "calculatedTurnout": 68.32094412147781
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+            "sourceStatus": "二手票表；正式当选及推荐待核；公报名姓名异文，身份字段暂不合并",
+            "bulletinSourcePath": "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json",
+            "bulletinSource": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/23屏東縣/01屏東縣第1、2選區選舉國大代表.pdf",
+            "bulletinName": "曹啓鴻",
+            "bulletinGender": "男",
+            "recommendationAsPrinted": "民主進步黨推薦",
+            "bulletinRecommendation": "民主進步黨",
+            "bulletinNameVariant": true,
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "name": "王百祺",
+          "reason": "底表为王百棋，本批不合并姓名异文",
+          "pdfPage": 8,
+          "votes": 31693
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "臺南市",
+            "district": "第1选区",
+            "name": "王百棋",
+            "party": "中國國民黨",
+            "listedParty": true,
+            "number": 2,
+            "votes": 31693,
+            "share": 19.215099006899564,
+            "elected": null,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "男",
+            "archiveOnly": true,
+            "statistics": {
+              "registered_voters": 237500,
+              "valid_votes": 164938,
+              "invalid_votes": 3195,
+              "ballots_cast": 168133,
+              "ballotsCastBasis": "sum of published valid and invalid votes",
+              "publishedTurnout": 70.79,
+              "calculatedTurnout": 70.79284210526316
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+            "sourceStatus": "二手票表；正式当选及推荐待核；当届公报登记性别已核；登记推荐与表列党别一致",
+            "bulletinSourcePath": "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+            "bulletinSource": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/20臺南市/01臺南市第1選區選舉國大代表.pdf",
+            "bulletinName": "王百棋",
+            "bulletinGender": "男",
+            "recommendationAsPrinted": "中國國民黨推薦",
+            "bulletinRecommendation": "中國國民黨",
+            "bulletinNameVariant": false,
+            "registrationRecommendationVerified": true,
+            "date": "1991-12-21"
+          }
+        ]
+      },
+      {
+        "original": {
+          "name": "唐碧娥",
+          "reason": "该张影像的得票字段不可独立清读",
+          "pdfPage": 8,
+          "votes": null
+        },
+        "actual": [
+          {
+            "office": "national-assembly",
+            "year": 1991,
+            "routeYear": 1991,
+            "ballot": "regional",
+            "county": "臺南市",
+            "district": "第1选区",
+            "name": "唐碧娥",
+            "party": "民主進步黨",
+            "listedParty": true,
+            "number": 3,
+            "votes": 22430,
+            "share": 13.599049339751906,
+            "elected": null,
+            "reportedElected": true,
+            "incumbent": null,
+            "gender": "女",
+            "archiveOnly": true,
+            "statistics": {
+              "registered_voters": 237500,
+              "valid_votes": 164938,
+              "invalid_votes": 3195,
+              "ballots_cast": 168133,
+              "ballotsCastBasis": "sum of published valid and invalid votes",
+              "publishedTurnout": 70.79,
+              "calculatedTurnout": 70.79284210526316
+            },
+            "sourcePath": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+            "sourceStatus": "二手票表；正式当选及推荐待核；当届公报登记性别已核；登记推荐与表列党别一致",
+            "bulletinSourcePath": "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+            "bulletinSource": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/20臺南市/01臺南市第1選區選舉國大代表.pdf",
+            "bulletinName": "唐碧娥",
+            "bulletinGender": "女",
+            "recommendationAsPrinted": "民主進步黨推薦",
+            "bulletinRecommendation": "民主進步黨",
+            "bulletinNameVariant": false,
+            "registrationRecommendationVerified": true,
+            "date": "1991-12-21"
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "source71": 71,
+      "proposal55": 55,
+      "already10": 10,
+      "originalExcluded6": 6,
+      "excludedPriorOfficial2": 2,
+      "excludedRemaining4": 4
+    }
+  },
+  "originalTasks": [
+    {
+      "queue": "regular",
+      "taskId": "119a05a58c766e9fcc79b1e9",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "227efe57fdbe4dc163ecd4fd",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "35fdcc57bfb311ac7f1ba69b",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "43d1e3a3d5af7f8c1a72376a",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "4aa8912e4b7cce7dc7cc4c33",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "553769408a632ae3934fb278",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "5b23ad53d03faadc261a30e8",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "8befdf79881ba2b151e40c76",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "af94f660ac1949eee5554d5f",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "b1db0558549e0b7b5b6f9e1d",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "de3d6b98c691904af497c20b",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "fd01285c781a63f1c07d9ad3",
+      "scope": "1991 首次公告有明确同人同票证据的局部运行时状态，不替代正式完整候选票表"
+    },
+    {
+      "queue": "regular",
+      "taskId": "supplemental:1991-12-21:national-assembly:plains-mountain:initial-winner-runtime",
+      "scope": "全国平地及山地少数民族首次当选范围，队列无独立同名旧任务"
+    }
+  ],
+  "retainedTaskObjects": [
+    {
+      "taskId": "119a05a58c766e9fcc79b1e9",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义市",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "227efe57fdbe4dc163ecd4fd",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "基隆市",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "35fdcc57bfb311ac7f1ba69b",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "屏东县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "43d1e3a3d5af7f8c1a72376a",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "4aa8912e4b7cce7dc7cc4c33",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "553769408a632ae3934fb278",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "5b23ad53d03faadc261a30e8",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "8befdf79881ba2b151e40c76",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "af94f660ac1949eee5554d5f",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "b1db0558549e0b7b5b6f9e1d",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南市",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "de3d6b98c691904af497c20b",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "fd01285c781a63f1c07d9ad3",
+      "year": 1991,
+      "office": "national-assembly",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹市",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+      ],
+      "notes": [
+        "区域候选人完整票表：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://tcmb.culture.tw/zh-tw/detail?id=167263&indexCode=Culture_Object",
+            "locator": "市志印843–846、851页；研究PR #99",
+            "access": "馆藏入口可读，扫描未能重取",
+            "evidenceReport": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json"
+          }
+        ],
+        "decision": "已接入地方志转录及闭合校验，正式原表和冲突仍待核；不关闭。",
+        "acceptance": "取得当届原始实录，逐项核对并解决异文。"
+      },
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    }
+  ],
+  "all1991TaskObjectsCount": 259,
+  "all1991TasksUnchanged": true,
+  "limitations": [
+    "Zero new data in this candidate; 50 already published by PR1390, 5 previously formal.",
+    "Original 55 proposal excludes six source holds; 4 still null, 2 previously official independently. Do not change original raw blank/variant or claim complete roster/votes/gender/recommendation/boundary.",
+    "12 actual tasks retained; supplemental minority scope not an existing task; all other 247 tasks unchanged. #516 archive 26 crosschecks (3 overlap,23 out of scope) not counted again."
+  ]
+}

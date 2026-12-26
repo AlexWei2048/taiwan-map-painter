@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "scope": "Independent V8 exact prospective shared-core compatibility only; no new fields/maps/task closure or live publication claim.",
+  "baseline": "ab461edb0879091540644b3a051f693a1dc908bd",
+  "candidateHead": "b66fc9a617555d65cf33651409210e875a302e13",
+  "candidateTree": "b2e02a58d6b2a2090d30ddca972ce27146242d5c",
+  "actualV8": {
+    "fiveMayor2026": {
+      "counties": [
+        {
+          "code": "63000",
+          "sha": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "rows": 456,
+          "votes": 2736,
+          "stats": 1824,
+          "mapped": 456,
+          "combined": 0,
+          "locations": 0,
+          "sourceLinks": 456,
+          "actualMetricRows": 2736,
+          "metricsEqual": true,
+          "allEqual": true,
+          "validation": []
+        },
+        {
+          "code": "64000",
+          "sha": "62752ab9e9422121ede337a69136b93d58145505",
+          "rows": 893,
+          "votes": 4465,
+          "stats": 3572,
+          "mapped": 893,
+          "combined": 0,
+          "locations": 0,
+          "sourceLinks": 893,
+          "actualMetricRows": 5358,
+          "metricsEqual": true,
+          "allEqual": true,
+          "validation": []
+        },
+        {
+          "code": "66000",
+          "sha": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "rows": 625,
+          "votes": 1875,
+          "stats": 2500,
+          "mapped": 625,
+          "combined": 0,
+          "locations": 0,
+          "sourceLinks": 625,
+          "actualMetricRows": 3750,
+          "metricsEqual": true,
+          "allEqual": true,
+          "validation": []
+        },
+        {
+          "code": "67000",
+          "sha": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "rows": 650,
+          "votes": 2600,
+          "stats": 2600,
+          "mapped": 650,
+          "combined": 0,
+          "locations": 0,
+          "sourceLinks": 650,
+          "actualMetricRows": 3900,
+          "metricsEqual": true,
+          "allEqual": true,
+          "validation": []
+        },
+        {
+          "code": "68000",
+          "sha": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "rows": 529,
+          "votes": 1058,
+          "stats": 2116,
+          "mapped": 529,
+          "combined": 0,
+          "locations": 0,
+          "sourceLinks": 529,
+          "actualMetricRows": 3174,
+          "metricsEqual": true,
+          "allEqual": true,
+          "validation": []
+        }
+      ],
+      "total": {
+        "rows": 3153,
+        "votes": 12734,
+        "stats": 12612,
+        "mapped": 3153,
+        "combined": 0,
+        "locations": 0,
+        "sourceLinks": 3153,
+        "actualMetricRows": 18918
+      },
+      "actualFunctions": [
+        "reportingUnits",
+        "shardGeometrySelection",
+        "usableVillageFeatures",
+        "shardReferenceMatches",
+        "shardCombinedReferences",
+        "displayLocations",
+        "presentationUnit",
+        "sourceInfo",
+        "boundaryFor",
+        "results",
+        "townshipLeadingMetric",
+        "summary",
+        "overview",
+        "validate",
+        "supplementalPlan"
+      ],
+      "actualSixMetrics": [
+        "party",
+        "candidate",
+        "share",
+        "votes",
+        "turnout",
+        "validRate"
+      ],
+      "sourceAndGeometryPins": [
+        {
+          "path": "assets/village-elections/2026-mayor-regional/63000.json",
+          "sha": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "unchangedInCandidate": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/64000.json",
+          "sha": "62752ab9e9422121ede337a69136b93d58145505",
+          "unchangedInCandidate": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/66000.json",
+          "sha": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "unchangedInCandidate": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/67000.json",
+          "sha": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "unchangedInCandidate": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/68000.json",
+          "sha": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "unchangedInCandidate": true
+        },
+        {
+          "path": "assets/map-villages-current-1.json",
+          "sha": "085057159172a52deaf5da7cda71a16e8c3897b4",
+          "unchangedInCandidate": true
+        },
+        {
+          "path": "assets/map-villages-current-2.json",
+          "sha": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+          "unchangedInCandidate": true
+        },
+        {
+          "path": "assets/map-villages-current-4.json",
+          "sha": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+          "unchangedInCandidate": true
+        },
+        {
+          "path": "assets/map-villages-current-5.json",
+          "sha": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "unchangedInCandidate": true
+        },
+        {
+          "path": "village-geometry-repair.js",
+          "sha": "d63f0782abcfb4038db20997022854b9823fc9bd",
+          "unchangedInCandidate": true
+        },
+        {
+          "path": "assets/village-dated-geometry-repairs.json",
+          "sha": "fb3d62bfda79310c3e0bc9b2e653b5c76152348e",
+          "unchangedInCandidate": true
+        }
+      ]
+    }
+  },
+  "geographyRelationCompatibility": {
+    "allEightAdministrativeEventsDeepEqual": true,
+    "originalVotesTransferAllowed": false,
+    "originalExactRows": 31,
+    "rows": [
+      {
+        "number": 843,
+        "count": 17,
+        "exact": true,
+        "allNoTransfer": true
+      },
+      {
+        "number": 844,
+        "count": 10,
+        "exact": true,
+        "allNoTransfer": true
+      },
+      {
+        "number": 845,
+        "count": 4,
+        "exact": true,
+        "allNoTransfer": true
+      }
+    ],
+    "values": [
+      {
+        "field": "fongshanChenggongNeighborhoodTransferEvidence",
+        "equal": true,
+        "value": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "鳳山區",
+          "researchPR": 889,
+          "observedRelationCount": 17,
+          "originalPageCount": 19,
+          "originalLocator": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        }
+      },
+      {
+        "field": "nanzihHongyiNeighborhoodTransferEvidence",
+        "equal": true,
+        "value": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "楠梓區",
+          "researchPR": 889,
+          "observedRelationCount": 10,
+          "originalPageCount": 17,
+          "originalLocator": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        }
+      },
+      {
+        "field": "nanzihQingfengRetainedNeighborhoodEvidence",
+        "equal": true,
+        "value": {
+          "scope": "listed_parts_of_neighborhoods_only",
+          "town": "楠梓區",
+          "researchPRs": [
+            855,
+            889
+          ],
+          "duplicateArchivePR": 845,
+          "observedRelationCount": 12,
+          "originalPageCount": 168,
+          "detailedRecordPageCount": 168,
+          "originalLocator": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "acceptanceReport": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "exactGeometry": false,
+          "legalPrecinctMapping": false,
+          "transferVotes": false
+        }
+      }
+    ],
+    "pins": [
+      [
+        "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/observed-neighborhood-crosswalk.json",
+        "60be7451238f71cba2009953770c54b415c59e10"
+      ],
+      [
+        "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/crosswalk.json",
+        "e179204b5062edc793c90f1a1efd71f03d724fc3"
+      ],
+      [
+        "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/crosswalk.json",
+        "b986a196aad7172bad3cecddeaf3aecf12f0f7dc"
+      ],
+      [
+        "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+        "7063452376cb67fdaa7418c1f8a90a1b893b44ce"
+      ],
+      [
+        "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+        "733320e9ed73412e9a3fbf4e5e78960da66bc946"
+      ],
+      [
+        "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+        "8eed9ecdff80eed2bf825b3026f7ff58aa02352a"
+      ]
+    ]
+  },
+  "receiptDependencies": [
+    {
+      "number": 814,
+      "receiptDeepEqual": true,
+      "changedPins": [
+        {
+          "path": "history-villages.js",
+          "receipt": "4b53549d8be853198f04031ca19b7a19398b6b74",
+          "old": "4b53549d8be853198f04031ca19b7a19398b6b74",
+          "new": "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde"
+        },
+        {
+          "path": "history-village-core.js",
+          "receipt": "e1703bb266a852aac4b02046b289c4965abd059a",
+          "old": "e1703bb266a852aac4b02046b289c4965abd059a",
+          "new": "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d"
+        }
+      ],
+      "otherDependencyPathChanges": []
+    },
+    {
+      "number": 815,
+      "receiptDeepEqual": true,
+      "changedPins": [
+        {
+          "path": "history-villages.js",
+          "receipt": "4b53549d8be853198f04031ca19b7a19398b6b74",
+          "old": "4b53549d8be853198f04031ca19b7a19398b6b74",
+          "new": "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde"
+        },
+        {
+          "path": "history-village-core.js",
+          "receipt": "e1703bb266a852aac4b02046b289c4965abd059a",
+          "old": "e1703bb266a852aac4b02046b289c4965abd059a",
+          "new": "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d"
+        }
+      ],
+      "otherDependencyPathChanges": []
+    },
+    {
+      "number": 816,
+      "receiptDeepEqual": true,
+      "changedPins": [
+        {
+          "path": "history-villages.js",
+          "receipt": "4b53549d8be853198f04031ca19b7a19398b6b74",
+          "old": "4b53549d8be853198f04031ca19b7a19398b6b74",
+          "new": "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde"
+        },
+        {
+          "path": "history-village-core.js",
+          "receipt": "e1703bb266a852aac4b02046b289c4965abd059a",
+          "old": "e1703bb266a852aac4b02046b289c4965abd059a",
+          "new": "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d"
+        }
+      ],
+      "otherDependencyPathChanges": []
+    },
+    {
+      "number": 817,
+      "receiptDeepEqual": true,
+      "changedPins": [
+        {
+          "path": "history-villages.js",
+          "receipt": "4b53549d8be853198f04031ca19b7a19398b6b74",
+          "old": "4b53549d8be853198f04031ca19b7a19398b6b74",
+          "new": "0888d72e8ba0d7b4a684d1c7b13f2f0a12a77bde"
+        },
+        {
+          "path": "history-village-core.js",
+          "receipt": "e1703bb266a852aac4b02046b289c4965abd059a",
+          "old": "e1703bb266a852aac4b02046b289c4965abd059a",
+          "new": "3ce4e92a0c760e292c2b1e6c67e6196e2df72a0d"
+        }
+      ],
+      "otherDependencyPathChanges": []
+    },
+    {
+      "number": 843,
+      "receiptDeepEqual": true,
+      "changedPins": [
+        {
+          "path": "assets/village-geography.json",
+          "receipt": "222f7617573b480bca97db787a54bd5c74dbe6e3",
+          "old": "222f7617573b480bca97db787a54bd5c74dbe6e3",
+          "new": "30eb975b568e25ff93263c241b28349f85247062"
+        }
+      ],
+      "otherDependencyPathChanges": []
+    },
+    {
+      "number": 844,
+      "receiptDeepEqual": true,
+      "changedPins": [
+        {
+          "path": "assets/village-geography.json",
+          "receipt": "222f7617573b480bca97db787a54bd5c74dbe6e3",
+          "old": "222f7617573b480bca97db787a54bd5c74dbe6e3",
+          "new": "30eb975b568e25ff93263c241b28349f85247062"
+        }
+      ],
+      "otherDependencyPathChanges": []
+    },
+    {
+      "number": 845,
+      "receiptDeepEqual": true,
+      "changedPins": [
+        {
+          "path": "assets/village-geography.json",
+          "receipt": "222f7617573b480bca97db787a54bd5c74dbe6e3",
+          "old": "222f7617573b480bca97db787a54bd5c74dbe6e3",
+          "new": "30eb975b568e25ff93263c241b28349f85247062"
+        }
+      ],
+      "otherDependencyPathChanges": []
+    }
+  ],
+  "limitations": [
+    "Exact scope only; do not extend to unrelated stale receipt pins or claim online deployment. Actual original source and geometry bytes loaded from exact baseline; identical paths are unchanged in exact compare. No new primary download or browser claim."
+  ],
+  "newChangesNotCountedHere": "65 historical map associations separately investigated by root; no duplicate progress attributed to receipt compatibility."
+}

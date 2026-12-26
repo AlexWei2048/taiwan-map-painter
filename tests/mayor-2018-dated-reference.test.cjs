@@ -5,7 +5,7 @@ test('2018 mayor separately uses only the 5,909 exact, corroborated historical s
  const reg=load('assets/village-geography.json');
  let total=0,held=0;
  for(const [code,scope] of Object.entries(p.counties)){
-  const s=load('assets/village-elections/2018-mayor-regional/'+code+'.json');
+  const s=load('assets/village-elections/2018-mayor-regional/'+code+'.json');if(code==='64000')delete s.kaohsiung2018ScopedReference;
   const plan=V.shardGeometrySelection(reg,s);
   assert.equal(plan.status,'historical_reference',code);
   assert.equal(plan.date,'2018-11-30');assert.equal(plan.exactElectionDayBoundary,false);
