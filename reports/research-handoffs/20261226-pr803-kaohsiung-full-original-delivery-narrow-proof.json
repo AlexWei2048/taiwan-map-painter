@@ -1,0 +1,4208 @@
+{
+  "schemaVersion": 1,
+  "status": "original-research-delivery-verified-new-narrow-scope-only",
+  "number": 803,
+  "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
+  "branch": "research/2026-kaohsiung-indigenous-council-village-returns",
+  "reviewedAtMain": "05bab92050b2c0d7ca870110fe0d8e00de384dc1",
+  "previousReview": {
+    "reviewActor": "main-chat",
+    "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+    "reviewedAtMain": "d4f93301740c4e6c19abcc1b146c086972b834ef",
+    "scope": "data",
+    "disposition": "verified",
+    "closureApproved": false,
+    "freezeApproved": false,
+    "number": 803,
+    "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
+    "reviewId": "20261221-keelung-scope-equivalence-803",
+    "taskKeys": [
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:內門區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:彌陀區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:旗山區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:梓官區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:永安區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:湖內區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:甲仙區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:茄萣區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:路竹區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:那瑪夏區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:六龜區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:前金區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:岡山區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:新興區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:桃源區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:橋頭區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:燕巢區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:美濃區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:阿蓮區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:鹽埕區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:仁武區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:前鎮區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:大寮區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:大樹區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:大社區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:小港區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:旗津區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:林園區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:苓雅區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:茂林區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:鳥松區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:仁武區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:前鎮區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:大寮區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:大樹區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:大社區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:小港區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:岡山區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:彌陀區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:旗山區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:旗津區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:杉林區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:林園區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:桃源區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:梓官區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:橋頭區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:永安區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:湖內區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:燕巢區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:甲仙區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:美濃區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:苓雅區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:茂林區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:路竹區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:那瑪夏區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:阿蓮區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:鳥松區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區"
+    ],
+    "remaining": [
+      "旧原印档案590组仍按其原始口径保留，不能当作新正式单村；合报不拆。原研究中两来源相异22处的法律辖里范围、原单元参与跨年比较资格未全部独立核实。",
+      "未确认当届法律边界；本批只准备484个有依据的参考形状，相关地图状态需以本发布后线上验收为准。"
+    ],
+    "dependencies": [
+      {
+        "kind": "rule",
+        "path": "AGENTS.md",
+        "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/election-data-standard.md",
+        "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "kind": "rule",
+        "path": "config/election-data-requirements.json",
+        "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/collaboration-v2.md",
+        "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/release-process.md",
+        "blob": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/village-elections.md",
+        "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+      },
+      {
+        "kind": "rule",
+        "path": "scripts/pr_review_cache.py",
+        "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/villages/kaohsiung-2026-indigenous-plains/zuoying0635-proof.json",
+        "blob": "746099316a8b37579efad3a143ee759d54b965ee"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/villages/kaohsiung-2026-indigenous-plains/witness.json",
+        "blob": "fa90b24715489fba704ed1b0e1559c45817f155e"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/villages/kaohsiung-2026-indigenous-mountain/witness.json",
+        "blob": "5c12dcb27a3ade2925f3a9ea205c5d22176c6aec"
+      },
+      {
+        "kind": "production",
+        "path": "assets/village-elections/2026-council-plains/64000.json",
+        "blob": "01faa28fe50939c8b0d722ba532dc656a78558c5"
+      },
+      {
+        "kind": "production",
+        "path": "assets/village-elections/2026-council-mountain/64000.json",
+        "blob": "7f9b5fdd26ad4e91ef3c1b4bc8d18dddf998095f"
+      },
+      {
+        "kind": "production",
+        "path": "assets/village-precincts/2026-council-reporting-64000-plains.json",
+        "blob": "d673ad1adf1e4b4bee0117f29f5111bdb67922cd"
+      },
+      {
+        "kind": "production",
+        "path": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+        "blob": "e212191bde9480a9c5ea5ae95c37e21e98dedc76"
+      },
+      {
+        "kind": "runtime",
+        "path": "history-village-core.js",
+        "blob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8"
+      },
+      {
+        "kind": "runtime",
+        "path": "history-villages.js",
+        "blob": "738067c093b3a61887d2982e7d39f92982737f3b"
+      },
+      {
+        "kind": "runtime",
+        "path": "scripts/council-reporting-kaohsiung-803-plains-audit.cjs",
+        "blob": "4fe870f12d1e4635b8a97e481dbc2e86123ee672"
+      },
+      {
+        "kind": "runtime",
+        "path": "scripts/council-reporting-kaohsiung-803-mountain-audit.cjs",
+        "blob": "b96959b5ee579044672f24eb0837628ba35e6ab4"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/pr-backlog/20261221-pr803-both-ballots-live-scope-0500.json",
+        "blob": "18e6831efdf7cc72730d79fbe493eb4b417b1e41"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/pr-backlog/20261221-pr803-kaohsiung-mountain-live-scope.json",
+        "blob": "802856deeb963e318546e923d44e17fe4ee777c3"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/pr-backlog/20261221-798-tainan-live-and-shared-runtime-0530.json",
+        "blob": "ba613bec3e60c8c5df57445753453ec82b4e5582"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+        "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
+        "blob": "4387acbe92bb35dcc5a80336c5d0dffeb458c4e0"
+      }
+    ],
+    "release": {
+      "releasePR": 1190,
+      "releaseHead": "47dc245f15cf4aef0c195382ce644ffde93584c7",
+      "mergeSha": "f2ef1e0a7b354851435c0f42526fb9a54f3ca7c6",
+      "regressionRun": 50679178171,
+      "visualRun": 50679178044,
+      "pagesRun": 50680236107,
+      "verifyLiveRun": 50680237781
+    },
+    "review": {
+      "scopeProof": "reports/pr-backlog/20261221-pr803-both-ballots-live-scope-0500.json",
+      "plainsCanonicalUnits": 518,
+      "mountainCanonicalUnits": 520,
+      "newTotalCanonicalUnits": 1038,
+      "plainsCandidateCells": 1554,
+      "mountainCandidateCells": 1182,
+      "totalCanonicalCandidateCells": 2736,
+      "plainsStatistics": 2072,
+      "mountainStatistics": 2080,
+      "totalCanonicalStatistics": 4152,
+      "plainsExistingPrintedOnly": 296,
+      "mountainExistingPrintedOnly": 294,
+      "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
+      "netNew": 0
+    }
+  },
+  "originalScope": "4,178所×票种统计、1,628原表统计单元、4,276格候选票；99组跨里原样保留。对照中选会分票种辖里及市选委会 ODS，22条（45有效票）证据不一致，不分票。1,037个原单元四项统计可审核；核对4名正式当选人及256项既有数据。可复验，未改正式数据或部署。",
+  "originalArchive": [
+    {
+      "path": "reports/research-handoffs/2026-kaohsiung-indigenous-council-village-returns.md",
+      "blob": "2eafa5a937cbc7fc119e17d93a948fe37e5f3d46"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/bulletin.py",
+      "blob": "d12d111515028b63ec25c896e4d1e9757c4a7d69"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/metrics.json",
+      "blob": "bd79987b5f8395d8d15a9c2c23924615a20b3b1f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/official-page-index.json.gz",
+      "blob": "889e8cc9bd12f1d90b1371345596fd855f357b61"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/original-village-units.json.gz",
+      "blob": "4502001444a3fa879f8334862c814daec682e922"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/original-votes-and-scopes.tar.gz",
+      "blob": "662619d7784c81fda1ac14ad6aeb870691ee7a83"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/reconciliation.json.gz",
+      "blob": "45e0f6035a369b234b0f1545e0205a3b13981c2e"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/research-record.json",
+      "blob": "d7538f1f543d644321d8403658a7e445bca8d1ac"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/sources-special.json",
+      "blob": "c37acac29f2963efefca332e41173e7c614a8b33"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-00.tar.gz",
+      "blob": "cc6b6feb98cc7022534823ea68bfbadd70fd226b"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-01.tar.gz",
+      "blob": "bfdf6e1621d7e1bcd3a71a65645307717911cee5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-02.tar.gz",
+      "blob": "21a05a576ab80b18087ca222d2923d395fc9d1fd"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-03.tar.gz",
+      "blob": "ffa1c4ce1a70cd6d43eccab7d26e11fdae5ba207"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-04.tar.gz",
+      "blob": "5aa9e08c7abcc4dcc09df49893fac904ae59fea8"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-archive-05.tar.gz",
+      "blob": "b75092429c975ef4da72af4cd1d52b0d22d428c5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/special-areas.txt",
+      "blob": "31356d0a870bf4afe1f7f83cb4318e75e2bfdb29"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/station-ballot-statistics.json.gz",
+      "blob": "9f3bcc9302695edcc9252061f0898f91fc2dbc85"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-council-village-returns/verify-special.py",
+      "blob": "8c4e65c6b79302e345d5212b9af2b252329ab3da"
+    }
+  ],
+  "sourceReplay": {
+    "actualOfficialFiles": [
+      {
+        "path": "raw/scope02.json",
+        "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/64000/0264000.json",
+        "status": 200,
+        "bytes": 239307,
+        "sha256": "9491dd0ee9422109aaf7856ba6c7725675357cf0f1aef665999b3c0b39bcc000",
+        "match": true
+      },
+      {
+        "path": "raw/scope03.json",
+        "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/64000/0364000.json",
+        "status": 200,
+        "bytes": 239573,
+        "sha256": "3cbec86ba6ed0bab22ecc0edc2ddc2e75ab743c569a40efe0d13ebe095cd862e",
+        "match": true
+      },
+      {
+        "path": "winners.pdf",
+        "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+        "status": 200,
+        "bytes": 1140445,
+        "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+        "match": true
+      },
+      {
+        "path": "notice.ods",
+        "url": "https://web.cec.gov.tw/api/file/f32a6a13-5c30-4943-84b6-e88a99ea9047.ods",
+        "status": 200,
+        "bytes": 159960,
+        "sha256": "cfad23cd734b34a4b90d694f26ac288548521a546c447ce37e47c28a99fbc469",
+        "match": true
+      },
+      {
+        "path": "legal.pdf",
+        "url": "https://info.cec.gov.tw/vote2026/static/file/2074fdd683844689b5bbdfe0e3ac48b3.pdf",
+        "status": 200,
+        "bytes": 523029,
+        "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629",
+        "match": true
+      }
+    ],
+    "taiwanVotesDirect": "2026-12-26 direct HTTP403 both CSV; same-source dissemination not independent",
+    "archivedInputReplay": "ARCH 102506 662619d7784c81fda1ac14ad6aeb870691ee7a83\n['山地原住民議員.csv', '平地原住民議員.csv', 'raw/scope02.json', 'raw/scope03.json']\n[('山地原住民議員.csv', 273776, 'd7bbc6a79cce051233d26c152c01501deaca4385533289de7c415407d99d2c53'), ('平地原住民議員.csv', 333690, '630a84a36449c2c803d190344f09f605ab495e7d81e1f6a780ff3b3fbfd9cd91'), ('raw/scope02.json', 239307, '9491dd0ee9422109aaf7856ba6c7725675357cf0f1aef665999b3c0b39bcc000'), ('raw/scope03.json', 239573, '3cbec86ba6ed0bab22ecc0edc2ddc2e75ab743c569a40efe0d13ebe095cd862e')]\n",
+    "archivedCsvReplay": "CSV 1628 4276 4276 0 badfirst []",
+    "originalStationBlob": "9f3bcc9302695edcc9252061f0898f91fc2dbc85",
+    "originalVillageBlob": "4502001444a3fa879f8334862c814daec682e922",
+    "originalDataScope": "4,178 station×ballot rows/16,712 four statistics; 1,628 complete original member keys/4,276 candidate control cells, 1,037 groups/4,148 four stats; 99 combined original units. All exact current formal, no estimate or allocation."
+  },
+  "liveActual": {
+    "releasePR": 1384,
+    "releaseHead": "d0c2e680f6a9a1718cce94e0c0bd43f7df3612f9",
+    "mergeSha": "05bab92050b2c0d7ca870110fe0d8e00de384dc1",
+    "pagesRun": 51906131681,
+    "verifyLiveRun": 51906132703,
+    "regressionRun": 51904265047,
+    "visualRun": 51904265029,
+    "files": [
+      {
+        "path": "assets/village-precincts/2026-council-reporting-64000-plains.json",
+        "status": 200,
+        "bytes": 512853,
+        "blob": "d673ad1adf1e4b4bee0117f29f5111bdb67922cd",
+        "sha256": "e89527da4f42fcf03be79564b5f01e6ff0db23ae5341b5b51ddb9c169e21216d",
+        "match": true
+      },
+      {
+        "path": "history-villages.js",
+        "status": 200,
+        "bytes": 172436,
+        "blob": "e00bfb0db2512e98036f4b52650c81c92981e2a3",
+        "sha256": "f753ddad9ec3dccacb71dec30684e87fcd6fb91e05411850e42acd0b925a0f17",
+        "match": true
+      },
+      {
+        "path": "assets/village-elections/manifest.json",
+        "status": 200,
+        "bytes": 1203612,
+        "blob": "5df8325a7496a3b60a4075caf00fea4bdb840dd9",
+        "sha256": "03920adda0427334201da4961d2107d3fb3029da08b130b2fd8cc420b05ae607",
+        "match": true
+      },
+      {
+        "path": "assets/village-elections/2026-council-plains/64000.json",
+        "status": 200,
+        "bytes": 1182606,
+        "blob": "fb49d441d26ec9cb7437d331fade7cfbe911b9ef",
+        "sha256": "db3d392df944d089bac928be6438de89391b9eeb8694293ae172b9493ea88a76",
+        "match": true
+      },
+      {
+        "path": "history-village-core.js",
+        "status": 200,
+        "bytes": 2892460,
+        "blob": "6ac30aa1e1dda32d6b833609328055aa8e6dba84",
+        "sha256": "041d64b29bf9bfd603401844d8fcd5f1f29925b3fcef0672a00f01f2e34ee570",
+        "match": true
+      },
+      {
+        "path": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+        "status": 200,
+        "bytes": 745759,
+        "blob": "e212191bde9480a9c5ea5ae95c37e21e98dedc76",
+        "sha256": "e234f871d2bf97ed6aca6aa0be658fe747025d4337b7da89c9663f1ea0fc7079",
+        "match": true
+      },
+      {
+        "path": "assets/village-elections/2026-council-mountain/64000.json",
+        "status": 200,
+        "bytes": 1215444,
+        "blob": "b85f637b4ab968cf95425397c6e9f3b0e4721846",
+        "sha256": "8dff93218e6043c2a377387edb2f8c0d82cf8f61f4a8a9438c6ec67709c4e270",
+        "match": true
+      },
+      {
+        "path": "assets/village-precincts/2026-council-plains.json",
+        "status": 200,
+        "bytes": 6929547,
+        "blob": "f7af696e4f17acad8227fcef6578ca215ecb9f8f",
+        "sha256": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+        "match": true
+      },
+      {
+        "path": "assets/village-precincts/2026-council-mountain.json",
+        "status": 200,
+        "bytes": 7294230,
+        "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d",
+        "sha256": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+        "match": true
+      },
+      {
+        "path": "reports/village-backfill-queue.json",
+        "status": 200,
+        "bytes": 43154313,
+        "blob": "9cd510c0e0f671e057b9e3786a349cda19840164",
+        "sha256": "1451af72905df45582231927bce77545cde2b48e447453179d286d0359e4f03c",
+        "match": true
+      },
+      {
+        "path": "reports/research-handoffs/20261224-kaohsiung-829-direct/scope-03.json",
+        "status": 200,
+        "bytes": 239573,
+        "blob": "72f83883ed8a791921e623ba6a7ff7013f8fe783",
+        "sha256": "3cbec86ba6ed0bab22ecc0edc2ddc2e75ab743c569a40efe0d13ebe095cd862e",
+        "match": true
+      },
+      {
+        "path": "reports/research-handoffs/20261224-kaohsiung-829-direct/proof-plains.json",
+        "status": 200,
+        "bytes": 88932,
+        "blob": "2aeaef1c236f8c5402e99a469b152e23319e5b9d",
+        "sha256": "d0ad34fe53b5a81e7386caaa616b34d59e1213fce329113a9110ce20e7727379",
+        "match": true
+      },
+      {
+        "path": "reports/research-handoffs/20261224-kaohsiung-829-direct/proof-mountain.json",
+        "status": 200,
+        "bytes": 60962,
+        "blob": "d8650b21390c75fd0d49e6ecec2a9bf77299a5dd",
+        "sha256": "abaeb5ff360638a3e8fb157aaf7cc7293f863657e7b88bf5114a451c7c40aa43",
+        "match": true
+      },
+      {
+        "path": "reports/research-handoffs/20261224-kaohsiung-829-direct/scope-02.json",
+        "status": 200,
+        "bytes": 239307,
+        "blob": "67cc7011be4657cd019c91b14a70ac7f4a446eea",
+        "sha256": "9491dd0ee9422109aaf7856ba6c7725675357cf0f1aef665999b3c0b39bcc000",
+        "match": true
+      },
+      {
+        "path": "assets/village-history/2026-11-26-council-canonical/64000.json",
+        "status": 200,
+        "bytes": 3677182,
+        "blob": "2a8357563340f9ff3efeb1b6b3881a250593116b",
+        "sha256": "634ca1555e37688bfc56ae28feae18545462a96afa5815b3c3c6e4b272acd638",
+        "match": true
+      },
+      {
+        "path": "assets/village-geography.json",
+        "status": 200,
+        "bytes": 351073,
+        "blob": "f9f86b7592cb8d48408172629042eb8251cce868",
+        "sha256": "204c11dc8caf57c95c121fc476c42e2ff27b6f8b662b7919af5a80a8c0042867",
+        "match": true
+      }
+    ]
+  },
+  "verification": {
+    "stationRows": 4178,
+    "stationStatistics": 16712,
+    "stationDiff": 0,
+    "originalGroups": 1628,
+    "voteCells": 4276,
+    "voteDiff": 0,
+    "originalFullStatsGroups": 1037,
+    "originalStatsCells": 4148,
+    "statsDiff": 0,
+    "originalCombinedGroups": 99,
+    "scopeDigest": "5396ec5d2cc902f19a4c5be3c90d76730cfb880f08632dcfbaabba997c4df109",
+    "actualV8": [
+      {
+        "path": "assets/village-elections/2026-council-plains/64000.json",
+        "validation": [],
+        "units": 781,
+        "single": 747,
+        "combined": 34,
+        "legalBoundaryClaim": 0,
+        "comparabilityClaim": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-mountain/64000.json",
+        "validation": [],
+        "units": 787,
+        "single": 747,
+        "combined": 40,
+        "legalBoundaryClaim": 0,
+        "comparabilityClaim": 0
+      }
+    ],
+    "referenceDate": "2026-11-26",
+    "exactElectionDayBoundary": false
+  },
+  "original22StationConflicts": [
+    {
+      "key": [
+        "council:64000:12",
+        "0992"
+      ],
+      "town": "鹽埕區",
+      "stats": {
+        "registered_voters": 7,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "沙地里",
+          "rawScope": "<span style=\"color:#E8710A\">北端里、河濱里、沙地里平地原住民議員異動至本所</span>",
+          "scopeText": "北端里、河濱里、沙地里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "河濱里",
+          "rawScope": "<span style=\"color:#E8710A\">北端里、河濱里、沙地里平地原住民議員異動至本所</span>",
+          "scopeText": "北端里、河濱里、沙地里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "北端里",
+          "rawScope": "<span style=\"color:#E8710A\">北端里、河濱里、沙地里平地原住民議員異動至本所</span>",
+          "scopeText": "北端里、河濱里、沙地里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "光明里",
+          "rawScope": "光明里",
+          "scopeText": "光明里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 1069,
+          "ballotTag": "平地/山地原住民",
+          "village": "光明里",
+          "neighbors": "全里",
+          "note": ""
+        },
+        {
+          "row": 1070,
+          "ballotTag": "平地原住民",
+          "village": "河濱里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1071,
+          "ballotTag": "平地原住民",
+          "village": "沙地里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "光明里、河濱里、沙地里、北端里",
+        "row": 1069,
+        "votes": [
+          [
+            "council:64000:12:003",
+            1,
+            1,
+            "D"
+          ],
+          [
+            "council:64000:12:002",
+            2,
+            2,
+            "E"
+          ],
+          [
+            "council:64000:12:001",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "鹽埕區",
+          [
+            "光明里",
+            "北端里",
+            "沙地里",
+            "河濱里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:12:001": 0,
+            "council:64000:12:002": 2,
+            "council:64000:12:003": 1
+          },
+          {
+            "ballots_cast": 3,
+            "invalid_votes": 0,
+            "registered_voters": 7,
+            "valid_votes": 3
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:12",
+        "0968"
+      ],
+      "town": "鼓山區",
+      "stats": {
+        "registered_voters": 13,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "自強里",
+          "rawScope": "<span style=\"color:#E8710A\">自強里、樹德里、惠安里平地原住民議員異動至本所</span>",
+          "scopeText": "自強里、樹德里、惠安里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "惠安里",
+          "rawScope": "<span style=\"color:#E8710A\">自強里、樹德里、惠安里平地原住民議員異動至本所</span>",
+          "scopeText": "自強里、樹德里、惠安里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "寶樹里",
+          "rawScope": "寶樹里",
+          "scopeText": "寶樹里",
+          "mode": "normal"
+        },
+        {
+          "village": "樹德里",
+          "rawScope": "<span style=\"color:#E8710A\">自強里、樹德里、惠安里平地原住民議員異動至本所</span>",
+          "scopeText": "自強里、樹德里、惠安里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 1038,
+          "ballotTag": "平地/山地原住民",
+          "village": "寶樹里",
+          "neighbors": "全里",
+          "note": ""
+        },
+        {
+          "row": 1039,
+          "ballotTag": "平地原住民",
+          "village": "自強里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1041,
+          "ballotTag": "平地/山地原住民",
+          "village": "樹德里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1042,
+          "ballotTag": "平地原住民",
+          "village": "興宗里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "自強里、樹德里、寶樹里、惠安里",
+        "row": 1041,
+        "votes": [
+          [
+            "council:64000:12:003",
+            1,
+            2,
+            "D"
+          ],
+          [
+            "council:64000:12:002",
+            2,
+            1,
+            "E"
+          ],
+          [
+            "council:64000:12:001",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "鼓山區",
+          [
+            "寶樹里",
+            "惠安里",
+            "樹德里",
+            "自強里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:12:001": 0,
+            "council:64000:12:002": 1,
+            "council:64000:12:003": 2
+          },
+          {
+            "ballots_cast": 3,
+            "invalid_votes": 0,
+            "registered_voters": 13,
+            "valid_votes": 3
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:12",
+        "0613"
+      ],
+      "town": "左營區",
+      "stats": {
+        "registered_voters": 25,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "中北里",
+          "rawScope": "<span style=\"color:#E8710A\">中北里、尾南里平地原住民議員異動至本所</span>",
+          "scopeText": "中北里、尾南里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "尾南里",
+          "rawScope": "<span style=\"color:#E8710A\">中北里、尾南里平地原住民議員異動至本所</span>",
+          "scopeText": "中北里、尾南里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "進學里",
+          "rawScope": "進學里",
+          "scopeText": "進學里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 676,
+          "ballotTag": "平地/山地原住民",
+          "village": "進學里",
+          "neighbors": "全里",
+          "note": ""
+        },
+        {
+          "row": 677,
+          "ballotTag": "平地原住民",
+          "village": "中北里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 678,
+          "ballotTag": "平地原住民",
+          "village": "尾南里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 679,
+          "ballotTag": "平地原住民",
+          "village": "埤東里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "進學里、中北里、尾南里",
+        "row": 677,
+        "votes": [
+          [
+            "council:64000:12:003",
+            1,
+            2,
+            "D"
+          ],
+          [
+            "council:64000:12:002",
+            2,
+            3,
+            "E"
+          ],
+          [
+            "council:64000:12:001",
+            3,
+            1,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "左營區",
+          [
+            "中北里",
+            "尾南里",
+            "進學里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:12:001": 1,
+            "council:64000:12:002": 3,
+            "council:64000:12:003": 2
+          },
+          {
+            "ballots_cast": 6,
+            "invalid_votes": 0,
+            "registered_voters": 25,
+            "valid_votes": 6
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:12",
+        "1212"
+      ],
+      "town": "三民區",
+      "stats": {
+        "registered_voters": 4,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "民享里",
+          "rawScope": "<span style=\"color:#E8710A\">德行里、精華里、民享里平地原住民議員異動至本所</span>",
+          "scopeText": "德行里、精華里、民享里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "精華里",
+          "rawScope": "<span style=\"color:#E8710A\">德行里、精華里、民享里平地原住民議員異動至本所</span>",
+          "scopeText": "德行里、精華里、民享里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "德東里",
+          "rawScope": "德東里",
+          "scopeText": "德東里",
+          "mode": "normal"
+        },
+        {
+          "village": "德行里",
+          "rawScope": "<span style=\"color:#E8710A\">德行里、精華里、民享里平地原住民議員異動至本所</span>",
+          "scopeText": "德行里、精華里、民享里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 1300,
+          "ballotTag": "平地/山地原住民",
+          "village": "德東里",
+          "neighbors": "全里",
+          "note": ""
+        },
+        {
+          "row": 1302,
+          "ballotTag": "平地原住民",
+          "village": "精華里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1303,
+          "ballotTag": "平地原住民",
+          "village": "民享里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "德東里、德行里、精華里、民享里",
+        "row": 1299,
+        "votes": [
+          [
+            "council:64000:12:003",
+            1,
+            0,
+            "D"
+          ],
+          [
+            "council:64000:12:002",
+            2,
+            0,
+            "E"
+          ],
+          [
+            "council:64000:12:001",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "三民區",
+          [
+            "德東里",
+            "德行里",
+            "民享里",
+            "精華里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:12:001": 0,
+            "council:64000:12:002": 0,
+            "council:64000:12:003": 0
+          },
+          {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 4,
+            "valid_votes": 0
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:12",
+        "1294"
+      ],
+      "town": "新興區",
+      "stats": {
+        "registered_voters": 7,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "黎明里",
+          "rawScope": "<span style=\"color:#E8710A\">黎明里、愛平里、秋山里、長驛里、東坡里平地原住民議員異動至本所</span>",
+          "scopeText": "黎明里、愛平里、秋山里、長驛里、東坡里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "秋山里",
+          "rawScope": "<span style=\"color:#E8710A\">黎明里、愛平里、秋山里、長驛里、東坡里平地原住民議員異動至本所</span>",
+          "scopeText": "黎明里、愛平里、秋山里、長驛里、東坡里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "愛平里",
+          "rawScope": "<span style=\"color:#E8710A\">黎明里、愛平里、秋山里、長驛里、東坡里平地原住民議員異動至本所</span>",
+          "scopeText": "黎明里、愛平里、秋山里、長驛里、東坡里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "長驛里",
+          "rawScope": "<span style=\"color:#E8710A\">黎明里、愛平里、秋山里、長驛里、東坡里平地原住民議員異動至本所</span>",
+          "scopeText": "黎明里、愛平里、秋山里、長驛里、東坡里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "東坡里",
+          "rawScope": "<span style=\"color:#E8710A\">黎明里、愛平里、秋山里、長驛里、東坡里平地原住民議員異動至本所</span>",
+          "scopeText": "黎明里、愛平里、秋山里、長驛里、東坡里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "德望里",
+          "rawScope": "德望里",
+          "scopeText": "德望里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 1397,
+          "ballotTag": "平地/山地原住民",
+          "village": "德望里",
+          "neighbors": "全里",
+          "note": ""
+        },
+        {
+          "row": 1404,
+          "ballotTag": "平地原住民",
+          "village": "華聲里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1405,
+          "ballotTag": "平地原住民",
+          "village": "黎明里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1406,
+          "ballotTag": "平地原住民",
+          "village": "愛平里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1407,
+          "ballotTag": "平地原住民",
+          "village": "秋山里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1408,
+          "ballotTag": "平地/山地原住民",
+          "village": "長驛里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1409,
+          "ballotTag": "平地/山地原住民",
+          "village": "東坡里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "德望里、黎明里、愛平里、秋山里、長驛里、東坡里",
+        "row": 1392,
+        "votes": [
+          [
+            "council:64000:12:003",
+            1,
+            0,
+            "D"
+          ],
+          [
+            "council:64000:12:002",
+            2,
+            1,
+            "E"
+          ],
+          [
+            "council:64000:12:001",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "新興區",
+          [
+            "德望里",
+            "愛平里",
+            "東坡里",
+            "秋山里",
+            "長驛里",
+            "黎明里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:12:001": 0,
+            "council:64000:12:002": 1,
+            "council:64000:12:003": 0
+          },
+          {
+            "ballots_cast": 1,
+            "invalid_votes": 0,
+            "registered_voters": 7,
+            "valid_votes": 1
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:12",
+        "1295"
+      ],
+      "town": "新興區",
+      "stats": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "華聲里",
+          "rawScope": "華聲里",
+          "scopeText": "華聲里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "華聲里",
+        "row": 1398,
+        "votes": [
+          [
+            "council:64000:12:003",
+            1,
+            1,
+            "D"
+          ],
+          [
+            "council:64000:12:002",
+            2,
+            0,
+            "E"
+          ],
+          [
+            "council:64000:12:001",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "新興區",
+          [
+            "華聲里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:12:001": 0,
+            "council:64000:12:002": 0,
+            "council:64000:12:003": 1
+          },
+          {
+            "ballots_cast": 1,
+            "invalid_votes": 0,
+            "registered_voters": 2,
+            "valid_votes": 1
+          }
+        ],
+        [
+          "assets/village-elections/2026-council-plains/64000.json",
+          "新興區",
+          [
+            "華聲里"
+          ],
+          "village",
+          "829-direct-20261224",
+          "explicit_station_village_mapping",
+          "missing",
+          "unverified",
+          null,
+          {
+            "council:64000:12:001": 0,
+            "council:64000:12:002": 0,
+            "council:64000:12:003": 1
+          },
+          {
+            "ballots_cast": 1,
+            "invalid_votes": 0,
+            "registered_voters": 2,
+            "valid_votes": 1
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:12",
+        "1270"
+      ],
+      "town": "前金區",
+      "stats": {
+        "registered_voters": 6,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "後金里",
+          "rawScope": "<span style=\"color:#E8710A\">三川里、後金里、國民里、復元里、社東里平地原住民議員異動至本所</span>",
+          "scopeText": "三川里、後金里、國民里、復元里、社東里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "社東里",
+          "rawScope": "<span style=\"color:#E8710A\">三川里、後金里、國民里、復元里、社東里平地原住民議員異動至本所</span>",
+          "scopeText": "三川里、後金里、國民里、復元里、社東里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "復元里",
+          "rawScope": "<span style=\"color:#E8710A\">三川里、後金里、國民里、復元里、社東里平地原住民議員異動至本所</span>",
+          "scopeText": "三川里、後金里、國民里、復元里、社東里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "民生里",
+          "rawScope": "民生里",
+          "scopeText": "民生里",
+          "mode": "normal"
+        },
+        {
+          "village": "國民里",
+          "rawScope": "<span style=\"color:#E8710A\">三川里、後金里、國民里、復元里、社東里平地原住民議員異動至本所</span>",
+          "scopeText": "三川里、後金里、國民里、復元里、社東里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "三川里",
+          "rawScope": "<span style=\"color:#E8710A\">三川里、後金里、國民里、復元里、社東里平地原住民議員異動至本所</span>",
+          "scopeText": "三川里、後金里、國民里、復元里、社東里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 1367,
+          "ballotTag": "平地原住民",
+          "village": "後金里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1369,
+          "ballotTag": "平地原住民",
+          "village": "復元里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1370,
+          "ballotTag": "平地/山地原住民",
+          "village": "國民里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1372,
+          "ballotTag": "平地/山地原住民",
+          "village": "三川里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1373,
+          "ballotTag": "平地/山地原住民",
+          "village": "民生里",
+          "neighbors": "全里",
+          "note": ""
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "三川里、後金里、民生里、復元里、國民里、社東里",
+        "row": 1362,
+        "votes": [
+          [
+            "council:64000:12:003",
+            1,
+            0,
+            "D"
+          ],
+          [
+            "council:64000:12:002",
+            2,
+            1,
+            "E"
+          ],
+          [
+            "council:64000:12:001",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "前金區",
+          [
+            "三川里",
+            "國民里",
+            "後金里",
+            "復元里",
+            "民生里",
+            "社東里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:12:001": 0,
+            "council:64000:12:002": 1,
+            "council:64000:12:003": 0
+          },
+          {
+            "ballots_cast": 1,
+            "invalid_votes": 0,
+            "registered_voters": 6,
+            "valid_votes": 1
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:12",
+        "0150"
+      ],
+      "town": "茄萣區",
+      "stats": {
+        "registered_voters": 4,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "吉定里",
+          "rawScope": "<span style=\"color:#E8710A\">和協里、嘉定里、吉定里平地原住民議員異動至本所</span>",
+          "scopeText": "和協里、嘉定里、吉定里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "和協里",
+          "rawScope": "<span style=\"color:#E8710A\">和協里、嘉定里、吉定里平地原住民議員異動至本所</span>",
+          "scopeText": "和協里、嘉定里、吉定里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "嘉定里",
+          "rawScope": "<span style=\"color:#E8710A\">和協里、嘉定里、吉定里平地原住民議員異動至本所</span>",
+          "scopeText": "和協里、嘉定里、吉定里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "嘉福里",
+          "rawScope": "嘉福里",
+          "scopeText": "嘉福里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 181,
+          "ballotTag": "平地/山地原住民",
+          "village": "嘉福里",
+          "neighbors": "全里",
+          "note": ""
+        },
+        {
+          "row": 184,
+          "ballotTag": "平地原住民",
+          "village": "嘉定里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 185,
+          "ballotTag": "平地原住民",
+          "village": "吉定里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "嘉定里、吉定里、嘉福里、和協里",
+        "row": 185,
+        "votes": [
+          [
+            "council:64000:12:003",
+            1,
+            1,
+            "D"
+          ],
+          [
+            "council:64000:12:002",
+            2,
+            0,
+            "E"
+          ],
+          [
+            "council:64000:12:001",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "茄萣區",
+          [
+            "吉定里",
+            "和協里",
+            "嘉定里",
+            "嘉福里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:12:001": 0,
+            "council:64000:12:002": 0,
+            "council:64000:12:003": 1
+          },
+          {
+            "ballots_cast": 1,
+            "invalid_votes": 0,
+            "registered_voters": 4,
+            "valid_votes": 1
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:12",
+        "0025"
+      ],
+      "town": "六龜區",
+      "stats": {
+        "registered_voters": 6,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "寶來里",
+          "rawScope": "<span style=\"color:#E8710A\">新發里、寶來里平地原住民議員異動至本所</span>",
+          "scopeText": "新發里、寶來里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "新發里",
+          "rawScope": "<span style=\"color:#E8710A\">新發里、寶來里平地原住民議員異動至本所</span>",
+          "scopeText": "新發里、寶來里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "荖濃里",
+          "rawScope": "荖濃里",
+          "scopeText": "荖濃里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 31,
+          "ballotTag": "平地/山地原住民",
+          "village": "荖濃里",
+          "neighbors": "全里",
+          "note": ""
+        },
+        {
+          "row": 32,
+          "ballotTag": "平地原住民",
+          "village": "新發里",
+          "neighbors": "全里",
+          "note": ""
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "新發里、荖濃里、寶來里",
+        "row": 37,
+        "votes": [
+          [
+            "council:64000:12:003",
+            1,
+            0,
+            "D"
+          ],
+          [
+            "council:64000:12:002",
+            2,
+            0,
+            "E"
+          ],
+          [
+            "council:64000:12:001",
+            3,
+            2,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "六龜區",
+          [
+            "寶來里",
+            "新發里",
+            "荖濃里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:12:001": 2,
+            "council:64000:12:002": 0,
+            "council:64000:12:003": 0
+          },
+          {
+            "ballots_cast": 2,
+            "invalid_votes": 0,
+            "registered_voters": 6,
+            "valid_votes": 2
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:12",
+        "0053"
+      ],
+      "town": "內門區",
+      "stats": {
+        "registered_voters": 6,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "瑞山里",
+          "rawScope": "<span style=\"color:#E8710A\">瑞山里平地原住民議員異動至本所</span>",
+          "scopeText": "瑞山里平地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "觀亭里",
+          "rawScope": "觀亭里",
+          "scopeText": "觀亭里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 68,
+          "ballotTag": "平地/山地原住民",
+          "village": "觀亭里",
+          "neighbors": "全里",
+          "note": ""
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "觀亭里、瑞山里",
+        "row": 73,
+        "votes": [
+          [
+            "council:64000:12:003",
+            1,
+            1,
+            "D"
+          ],
+          [
+            "council:64000:12:002",
+            2,
+            1,
+            "E"
+          ],
+          [
+            "council:64000:12:001",
+            3,
+            1,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "內門區",
+          [
+            "瑞山里",
+            "觀亭里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:12:001": 1,
+            "council:64000:12:002": 1,
+            "council:64000:12:003": 1
+          },
+          {
+            "ballots_cast": 3,
+            "invalid_votes": 0,
+            "registered_voters": 6,
+            "valid_votes": 3
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:12",
+        "0060"
+      ],
+      "town": "內門區",
+      "stats": {
+        "registered_voters": 2,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "木柵里",
+          "rawScope": "木柵里",
+          "scopeText": "木柵里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 75,
+          "ballotTag": "平地原住民",
+          "village": "內興里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 76,
+          "ballotTag": "平地原住民",
+          "village": "木柵里",
+          "neighbors": "全里",
+          "note": "山地原住民投票所異動至編號0061投票所"
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "木柵里",
+        "row": 81,
+        "votes": [
+          [
+            "council:64000:12:003",
+            1,
+            0,
+            "D"
+          ],
+          [
+            "council:64000:12:002",
+            2,
+            0,
+            "E"
+          ],
+          [
+            "council:64000:12:001",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "內門區",
+          [
+            "木柵里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:12:001": 0,
+            "council:64000:12:002": 0,
+            "council:64000:12:003": 0
+          },
+          {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 2,
+            "valid_votes": 0
+          }
+        ],
+        [
+          "assets/village-elections/2026-council-plains/64000.json",
+          "內門區",
+          [
+            "木柵里"
+          ],
+          "village",
+          "829-direct-20261224",
+          "explicit_station_village_mapping",
+          "missing",
+          "unverified",
+          null,
+          {
+            "council:64000:12:001": 0,
+            "council:64000:12:002": 0,
+            "council:64000:12:003": 0
+          },
+          {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 2,
+            "valid_votes": 0
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:13",
+        "0613"
+      ],
+      "town": "左營區",
+      "stats": {
+        "registered_voters": 17,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "廟北里",
+          "rawScope": "<span style=\"color:#E8710A\">尾西里、廟北里、頂西里山地原住民議員異動至本所</span>",
+          "scopeText": "尾西里、廟北里、頂西里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "尾西里",
+          "rawScope": "<span style=\"color:#E8710A\">尾西里、廟北里、頂西里山地原住民議員異動至本所</span>",
+          "scopeText": "尾西里、廟北里、頂西里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "頂西里",
+          "rawScope": "<span style=\"color:#E8710A\">尾西里、廟北里、頂西里山地原住民議員異動至本所</span>",
+          "scopeText": "尾西里、廟北里、頂西里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "進學里",
+          "rawScope": "進學里",
+          "scopeText": "進學里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 676,
+          "ballotTag": "平地/山地原住民",
+          "village": "進學里",
+          "neighbors": "全里",
+          "note": ""
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "進學里、尾西里、廟北里、頂西里",
+        "row": 419,
+        "votes": [
+          [
+            "council:64000:13:002",
+            1,
+            4,
+            "D"
+          ],
+          [
+            "council:64000:13:001",
+            2,
+            4,
+            "E"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "左營區",
+          [
+            "尾西里",
+            "廟北里",
+            "進學里",
+            "頂西里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:13:001": 4,
+            "council:64000:13:002": 4
+          },
+          {
+            "ballots_cast": 8,
+            "invalid_votes": 0,
+            "registered_voters": 17,
+            "valid_votes": 8
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:13",
+        "1204"
+      ],
+      "town": "三民區",
+      "stats": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "同德里",
+          "rawScope": "同德里",
+          "scopeText": "同德里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "同德里",
+        "row": 725,
+        "votes": [
+          [
+            "council:64000:13:002",
+            1,
+            2,
+            "D"
+          ],
+          [
+            "council:64000:13:001",
+            2,
+            1,
+            "E"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "三民區",
+          [
+            "同德里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:13:001": 1,
+            "council:64000:13:002": 2
+          },
+          {
+            "ballots_cast": 3,
+            "invalid_votes": 0,
+            "registered_voters": 4,
+            "valid_votes": 3
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:13",
+        "1211"
+      ],
+      "town": "三民區",
+      "stats": {
+        "registered_voters": 5,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "安生里",
+          "rawScope": "安生里",
+          "scopeText": "安生里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 1296,
+          "ballotTag": "平地/山地原住民",
+          "village": "安生里",
+          "neighbors": "全里",
+          "note": ""
+        },
+        {
+          "row": 1298,
+          "ballotTag": "山地原住民",
+          "village": "同德里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "安生里",
+        "row": 732,
+        "votes": [
+          [
+            "council:64000:13:002",
+            1,
+            4,
+            "D"
+          ],
+          [
+            "council:64000:13:001",
+            2,
+            1,
+            "E"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "三民區",
+          [
+            "安生里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:13:001": 1,
+            "council:64000:13:002": 4
+          },
+          {
+            "ballots_cast": 5,
+            "invalid_votes": 0,
+            "registered_voters": 5,
+            "valid_votes": 5
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:13",
+        "1244"
+      ],
+      "town": "三民區",
+      "stats": {
+        "registered_voters": 5,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "鳳北里",
+          "rawScope": "<span style=\"color:#E8710A\">鳳北里、千北里、長明里山地原住民議員異動至本所</span>",
+          "scopeText": "鳳北里、千北里、長明里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "長明里",
+          "rawScope": "<span style=\"color:#E8710A\">鳳北里、千北里、長明里山地原住民議員異動至本所</span>",
+          "scopeText": "鳳北里、千北里、長明里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "千北里",
+          "rawScope": "<span style=\"color:#E8710A\">鳳北里、千北里、長明里山地原住民議員異動至本所</span>",
+          "scopeText": "鳳北里、千北里、長明里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "鳳南里",
+          "rawScope": "鳳南里",
+          "scopeText": "鳳南里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 1336,
+          "ballotTag": "平地/山地原住民",
+          "village": "鳳南里",
+          "neighbors": "全里",
+          "note": ""
+        },
+        {
+          "row": 1337,
+          "ballotTag": "山地原住民",
+          "village": "立業里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1338,
+          "ballotTag": "山地原住民",
+          "village": "長明里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1339,
+          "ballotTag": "山地原住民",
+          "village": "鳳北里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1341,
+          "ballotTag": "山地原住民",
+          "village": "千北里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "長明里、鳳南里、鳳北里、千北里",
+        "row": 767,
+        "votes": [
+          [
+            "council:64000:13:002",
+            1,
+            0,
+            "D"
+          ],
+          [
+            "council:64000:13:001",
+            2,
+            2,
+            "E"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "三民區",
+          [
+            "千北里",
+            "長明里",
+            "鳳北里",
+            "鳳南里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:13:001": 2,
+            "council:64000:13:002": 0
+          },
+          {
+            "ballots_cast": 2,
+            "invalid_votes": 0,
+            "registered_voters": 5,
+            "valid_votes": 2
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:13",
+        "0040"
+      ],
+      "town": "杉林區",
+      "stats": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [],
+      "rawOctober": [],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "月眉里",
+        "row": 31,
+        "votes": [
+          [
+            "council:64000:13:002",
+            1,
+            1,
+            "D"
+          ],
+          [
+            "council:64000:13:001",
+            2,
+            0,
+            "E"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "杉林區",
+          [
+            "月眉里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:13:001": 0,
+            "council:64000:13:002": 1
+          },
+          {
+            "ballots_cast": 1,
+            "invalid_votes": 0,
+            "registered_voters": 3,
+            "valid_votes": 1
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:14",
+        "0968"
+      ],
+      "town": "鼓山區",
+      "stats": {
+        "registered_voters": 10,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "登山里",
+          "rawScope": "<span style=\"color:#E8710A\">鼓岩里、樹德里、登山里、麗興里山地原住民議員異動至本所</span>",
+          "scopeText": "鼓岩里、樹德里、登山里、麗興里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "麗興里",
+          "rawScope": "<span style=\"color:#E8710A\">鼓岩里、樹德里、登山里、麗興里山地原住民議員異動至本所</span>",
+          "scopeText": "鼓岩里、樹德里、登山里、麗興里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "鼓岩里",
+          "rawScope": "<span style=\"color:#E8710A\">鼓岩里、樹德里、登山里、麗興里山地原住民議員異動至本所</span>",
+          "scopeText": "鼓岩里、樹德里、登山里、麗興里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "寶樹里",
+          "rawScope": "寶樹里",
+          "scopeText": "寶樹里",
+          "mode": "normal"
+        },
+        {
+          "village": "樹德里",
+          "rawScope": "<span style=\"color:#E8710A\">鼓岩里、樹德里、登山里、麗興里山地原住民議員異動至本所</span>",
+          "scopeText": "鼓岩里、樹德里、登山里、麗興里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 1038,
+          "ballotTag": "平地/山地原住民",
+          "village": "寶樹里",
+          "neighbors": "全里",
+          "note": ""
+        },
+        {
+          "row": 1040,
+          "ballotTag": "山地原住民",
+          "village": "鼓岩里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1041,
+          "ballotTag": "平地/山地原住民",
+          "village": "樹德里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1043,
+          "ballotTag": "山地原住民",
+          "village": "登山里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1044,
+          "ballotTag": "山地原住民",
+          "village": "麗興里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 1045,
+          "ballotTag": "山地原住民",
+          "village": "新民里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "鼓岩里、樹德里、寶樹里、登山里、麗興里",
+        "row": 329,
+        "votes": [
+          [
+            "council:64000:14:001",
+            1,
+            1,
+            "D"
+          ],
+          [
+            "council:64000:14:003",
+            2,
+            1,
+            "E"
+          ],
+          [
+            "council:64000:14:002",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "鼓山區",
+          [
+            "寶樹里",
+            "樹德里",
+            "登山里",
+            "麗興里",
+            "鼓岩里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:14:001": 1,
+            "council:64000:14:002": 0,
+            "council:64000:14:003": 1
+          },
+          {
+            "ballots_cast": 2,
+            "invalid_votes": 0,
+            "registered_voters": 10,
+            "valid_votes": 2
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:14",
+        "0977"
+      ],
+      "town": "鼓山區",
+      "stats": {
+        "registered_voters": 2,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "新民里",
+          "rawScope": "新民里",
+          "scopeText": "新民里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "新民里",
+        "row": 342,
+        "votes": [
+          [
+            "council:64000:14:001",
+            1,
+            0,
+            "D"
+          ],
+          [
+            "council:64000:14:003",
+            2,
+            0,
+            "E"
+          ],
+          [
+            "council:64000:14:002",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "鼓山區",
+          [
+            "新民里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:14:001": 0,
+            "council:64000:14:002": 0,
+            "council:64000:14:003": 0
+          },
+          {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 2,
+            "valid_votes": 0
+          }
+        ],
+        [
+          "assets/village-elections/2026-council-mountain/64000.json",
+          "鼓山區",
+          [
+            "新民里"
+          ],
+          "village",
+          "829-direct-20261224",
+          "explicit_station_village_mapping",
+          "missing",
+          "unverified",
+          null,
+          {
+            "council:64000:14:001": 0,
+            "council:64000:14:002": 0,
+            "council:64000:14:003": 0
+          },
+          {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 2,
+            "valid_votes": 0
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:14",
+        "0260"
+      ],
+      "town": "田寮區",
+      "stats": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 0,
+        "invalid_votes": 1
+      },
+      "rawScopeWeb": [
+        {
+          "village": "鹿埔里",
+          "rawScope": "鹿埔里",
+          "scopeText": "鹿埔里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "鹿埔里",
+        "row": 92,
+        "votes": [
+          [
+            "council:64000:14:001",
+            1,
+            0,
+            "D"
+          ],
+          [
+            "council:64000:14:003",
+            2,
+            0,
+            "E"
+          ],
+          [
+            "council:64000:14:002",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "田寮區",
+          [
+            "鹿埔里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:14:001": 0,
+            "council:64000:14:002": 0,
+            "council:64000:14:003": 0
+          },
+          {
+            "ballots_cast": 1,
+            "invalid_votes": 1,
+            "registered_voters": 2,
+            "valid_votes": 0
+          }
+        ],
+        [
+          "assets/village-elections/2026-council-mountain/64000.json",
+          "田寮區",
+          [
+            "鹿埔里"
+          ],
+          "village",
+          "829-direct-20261224",
+          "explicit_station_village_mapping",
+          "missing",
+          "unverified",
+          null,
+          {
+            "council:64000:14:001": 0,
+            "council:64000:14:002": 0,
+            "council:64000:14:003": 0
+          },
+          {
+            "ballots_cast": 1,
+            "invalid_votes": 1,
+            "registered_voters": 2,
+            "valid_votes": 0
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:14",
+        "0263"
+      ],
+      "town": "田寮區",
+      "stats": {
+        "registered_voters": 3,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "七星里",
+          "rawScope": "<span style=\"color:#E8710A\">南安里、七星里山地原住民議員異動至本所</span>",
+          "scopeText": "南安里、七星里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "南安里",
+          "rawScope": "<span style=\"color:#E8710A\">南安里、七星里山地原住民議員異動至本所</span>",
+          "scopeText": "南安里、七星里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "大同里",
+          "rawScope": "大同里",
+          "scopeText": "大同里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 308,
+          "ballotTag": "山地原住民",
+          "village": "鹿埔里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 309,
+          "ballotTag": "山地原住民",
+          "village": "七星里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 310,
+          "ballotTag": "平地/山地原住民",
+          "village": "大同里",
+          "neighbors": "全里",
+          "note": ""
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "南安里、大同里、七星里",
+        "row": 95,
+        "votes": [
+          [
+            "council:64000:14:001",
+            1,
+            0,
+            "D"
+          ],
+          [
+            "council:64000:14:003",
+            2,
+            0,
+            "E"
+          ],
+          [
+            "council:64000:14:002",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "田寮區",
+          [
+            "七星里",
+            "南安里",
+            "大同里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:14:001": 0,
+            "council:64000:14:002": 0,
+            "council:64000:14:003": 0
+          },
+          {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 3,
+            "valid_votes": 0
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:14",
+        "0269"
+      ],
+      "town": "田寮區",
+      "stats": {
+        "registered_voters": 3,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "崇德里",
+          "rawScope": "<span style=\"color:#E8710A\">崇德里山地原住民議員異動至本所</span>",
+          "scopeText": "崇德里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "古亭里",
+          "rawScope": "古亭里",
+          "scopeText": "古亭里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 316,
+          "ballotTag": "平地/山地原住民",
+          "village": "古亭里",
+          "neighbors": "全里",
+          "note": ""
+        },
+        {
+          "row": 317,
+          "ballotTag": "山地原住民",
+          "village": "崇德里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        },
+        {
+          "row": 318,
+          "ballotTag": "山地原住民",
+          "village": "鹿埔里",
+          "neighbors": "全里",
+          "note": "115年9月異動"
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "崇德里、古亭里",
+        "row": 103,
+        "votes": [
+          [
+            "council:64000:14:001",
+            1,
+            2,
+            "D"
+          ],
+          [
+            "council:64000:14:003",
+            2,
+            0,
+            "E"
+          ],
+          [
+            "council:64000:14:002",
+            3,
+            0,
+            "F"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "田寮區",
+          [
+            "古亭里",
+            "崇德里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:14:001": 2,
+            "council:64000:14:002": 0,
+            "council:64000:14:003": 0
+          },
+          {
+            "ballots_cast": 2,
+            "invalid_votes": 0,
+            "registered_voters": 3,
+            "valid_votes": 2
+          }
+        ]
+      ]
+    },
+    {
+      "key": [
+        "council:64000:15",
+        "1672"
+      ],
+      "town": "鳳山區",
+      "stats": {
+        "registered_voters": 6,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "rawScopeWeb": [
+        {
+          "village": "南和里",
+          "rawScope": "<span style=\"color:#E8710A\">南和里山地原住民議員異動至本所</span>",
+          "scopeText": "南和里山地原住民議員異動至本所",
+          "mode": "relocated_here"
+        },
+        {
+          "village": "鎮南里",
+          "rawScope": "鎮南里",
+          "scopeText": "鎮南里",
+          "mode": "normal"
+        }
+      ],
+      "rawOctober": [
+        {
+          "row": 1809,
+          "ballotTag": "平地/山地原住民",
+          "village": "鎮南里",
+          "neighbors": "全里",
+          "note": ""
+        }
+      ],
+      "officialRawStation": {
+        "unitId": null,
+        "scopeStatus": "raw_scope_only_no_village_allocation",
+        "label": "鎮南里、南和里",
+        "row": 550,
+        "votes": [
+          [
+            "council:64000:15:002",
+            1,
+            0,
+            "D"
+          ],
+          [
+            "council:64000:15:001",
+            2,
+            1,
+            "E"
+          ]
+        ]
+      },
+      "assigned": [
+        [
+          "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "鳳山區",
+          [
+            "南和里",
+            "鎮南里"
+          ],
+          null,
+          null,
+          null,
+          null,
+          null,
+          "original_printed_reporting_unit_not_legal_village_mapping",
+          {
+            "council:64000:15:001": 1,
+            "council:64000:15:002": 0
+          },
+          {
+            "ballots_cast": 1,
+            "invalid_votes": 0,
+            "registered_voters": 6,
+            "valid_votes": 1
+          }
+        ]
+      ]
+    }
+  ],
+  "later4IndependentlyAccepted": [
+    {
+      "key": [
+        "council:64000:12",
+        "1295"
+      ],
+      "valid": 1,
+      "scopeProof": {
+        "ballot": "plains",
+        "contestId": "council:64000:12",
+        "town": "新興區",
+        "name": "華聲里",
+        "reportingKey": "council:64000:12|新興區|華聲里|1295",
+        "stationIds": [
+          "1295"
+        ],
+        "stats": {
+          "ballots_cast": 1,
+          "invalid_votes": 0,
+          "registered_voters": 2,
+          "valid_votes": 1
+        },
+        "votes": {
+          "council:64000:12:001": 0,
+          "council:64000:12:002": 0,
+          "council:64000:12:003": 1
+        },
+        "zero": false,
+        "cecTownId": "060",
+        "cecVillageId": "009",
+        "displayTown": "新兴区",
+        "displayName": "华声里",
+        "mapId": "64000060009",
+        "scopeVerified": true,
+        "geometryValid": true,
+        "mapPathSha256": "2baca2dcb8f2c1c7dc9a845a93ac0c052313954154239c17c9c4f03afc60e41b"
+      },
+      "exact": true
+    },
+    {
+      "key": [
+        "council:64000:12",
+        "0060"
+      ],
+      "valid": 0,
+      "scopeProof": {
+        "ballot": "plains",
+        "contestId": "council:64000:12",
+        "town": "內門區",
+        "name": "木柵里",
+        "reportingKey": "council:64000:12|內門區|木柵里|0060",
+        "stationIds": [
+          "0060"
+        ],
+        "stats": {
+          "ballots_cast": 0,
+          "invalid_votes": 0,
+          "registered_voters": 2,
+          "valid_votes": 0
+        },
+        "votes": {
+          "council:64000:12:001": 0,
+          "council:64000:12:002": 0,
+          "council:64000:12:003": 0
+        },
+        "zero": false,
+        "cecTownId": "350",
+        "cecVillageId": "015",
+        "displayTown": "内门区",
+        "displayName": "木栅里",
+        "mapId": "64000350015",
+        "scopeVerified": true,
+        "geometryValid": true,
+        "mapPathSha256": "e88035f5c44ac76f34757e487ffbc5a43aaed687e96d00aff2be596013c41f61"
+      },
+      "exact": true
+    },
+    {
+      "key": [
+        "council:64000:14",
+        "0977"
+      ],
+      "valid": 0,
+      "scopeProof": {
+        "ballot": "mountain",
+        "contestId": "council:64000:14",
+        "town": "鼓山區",
+        "name": "新民里",
+        "reportingKey": "council:64000:14|鼓山區|新民里|0977",
+        "stationIds": [
+          "0977"
+        ],
+        "stats": {
+          "ballots_cast": 0,
+          "invalid_votes": 0,
+          "registered_voters": 2,
+          "valid_votes": 0
+        },
+        "votes": {
+          "council:64000:14:001": 0,
+          "council:64000:14:002": 0,
+          "council:64000:14:003": 0
+        },
+        "zero": false,
+        "cecTownId": "020",
+        "cecVillageId": "032",
+        "displayTown": "鼓山区",
+        "displayName": "新民里",
+        "mapId": "64000020032",
+        "scopeVerified": true,
+        "geometryValid": true,
+        "mapPathSha256": "f87511ccc462febd6998c2fb5784c5a1369fce122d306f1a143d013eabedbd35"
+      },
+      "exact": true
+    },
+    {
+      "key": [
+        "council:64000:14",
+        "0260"
+      ],
+      "valid": 0,
+      "scopeProof": {
+        "ballot": "mountain",
+        "contestId": "council:64000:14",
+        "town": "田寮區",
+        "name": "鹿埔里",
+        "reportingKey": "council:64000:14|田寮區|鹿埔里|0260",
+        "stationIds": [
+          "0260"
+        ],
+        "stats": {
+          "ballots_cast": 1,
+          "invalid_votes": 1,
+          "registered_voters": 2,
+          "valid_votes": 0
+        },
+        "votes": {
+          "council:64000:14:001": 0,
+          "council:64000:14:002": 0,
+          "council:64000:14:003": 0
+        },
+        "zero": false,
+        "cecTownId": "220",
+        "cecVillageId": "001",
+        "displayTown": "田寮区",
+        "displayName": "鹿埔里",
+        "mapId": "64000220001",
+        "scopeVerified": true,
+        "geometryValid": true,
+        "mapPathSha256": "2ae5c2a06928bddf60ee6abc1c8e1feb06b4d1cd02b41ed2bc28d06deddfccd0"
+      },
+      "exact": true
+    }
+  ],
+  "stillRawOnly": {
+    "stations": 18,
+    "validVotes": 44
+  },
+  "retainedTasks": [
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:內門區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 18
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:彌陀區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 12
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:旗山區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 20
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:梓官區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 15
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 37
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:永安區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 6
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:湖內區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 14
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:甲仙區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 7
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:茄萣區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 13
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:路竹區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 20
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:那瑪夏區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 4
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:六龜區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 12
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:前金區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 17
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:岡山區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 32
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:新興區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 25
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:桃源區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 8
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:橋頭區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 15
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:燕巢區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 11
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:美濃區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 19
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:阿蓮區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 10
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:鹽埕區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 18
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:仁武區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 17
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:前鎮區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 59
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:大寮區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 24
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:大樹區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 17
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:大社區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 9
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:小港區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 37
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:旗津區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 13
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:林園區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 24
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:苓雅區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 62
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:茂林區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 3
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:鳥松區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 7
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 73
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:左營區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 36
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:杉林區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 4
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:田寮區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 4
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:鼓山區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 34
+    },
+    {
+      "id": "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 71
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:仁武區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 16
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:前鎮區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 57
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:大寮區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 24
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:大樹區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 17
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:大社區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 9
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:小港區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 38
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:岡山區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 33
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 38
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:彌陀區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 12
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:旗山區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 14
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:旗津區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 11
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:杉林區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 8
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:林園區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 24
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:桃源區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 8
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:梓官區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 15
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 37
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:橋頭區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 16
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:永安區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 6
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:湖內區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 14
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:燕巢區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 11
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:甲仙區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 7
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:美濃區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 18
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:苓雅區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 67
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:茂林區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 3
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:路竹區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 18
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:那瑪夏區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 4
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:阿蓮區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 9
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:鳥松區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 7
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 75
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:三民區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 73
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:內門區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 10
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:六龜區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 7
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:前金區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 14
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:新興區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 26
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:田寮區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 8
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:茄萣區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 10
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:鹽埕區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 16
+    },
+    {
+      "id": "village:2026-council-plains:64000:source:2026-mayor:64000:鼓山區",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "state": "pending",
+      "unitGaps": 35
+    }
+  ],
+  "retainedTaskSummary": {
+    "rows": 76,
+    "fields": 608,
+    "allPending": true,
+    "oldMainAndNewMainSameTaskSummary": true
+  },
+  "exclusions": [
+    "Original research expressly preserved 22 station×ballot scope discrepancies,45 valid votes; all original station evidence and raw no-unit mapping remain. Four now independently accepted by #829 direct proof (1295/0060 plains,0977/0260 mountain) for original whole single labels, 1 valid vote total. Remaining18/44 no member allocation, no claim both sources now agree; 0060 October variant retained.",
+    "All 99 original combined reporting groups stay whole, never split; 60 currently archive-only groups remain according to existing tests (33 plains,27 mountain). No formal row, map geometry or task changed by this receipt.",
+    "Legal election-day boundary, source independence, election-day roster, official codes, administration, station mapping and cross-year comparability remain pending; all76 current town×ballot tasks with608 fields preserved.",
+    "TaiwanVotes CSV not a third independent original; current direct request failed403, exact fixed tar re-read and original rows 4276/4276 match. No new original workbook acquisition claimed; formal worksheet references remain fixed."
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

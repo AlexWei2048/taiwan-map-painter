@@ -1,0 +1,4604 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_only_not_production",
+  "base": "05bab92050b2c0d7ca870110fe0d8e00de384dc1",
+  "referenceDate": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "rawSources": {
+    "roster": [
+      {
+        "date": "2007-12",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/f25d172e-b5f0-4d63-be45-3d5e4ecbd72b.zip",
+        "sha256": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae"
+      },
+      {
+        "date": "2008-03",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/941f1517-b45d-4813-bbe4-204db3112cc2.zip",
+        "sha256": "a080af0925c5cc98052ecdbfc655a9d84f339f78ed1cd56b6950084389fecc7b"
+      },
+      {
+        "date": "2008-06",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/b6f8c366-003e-4e2e-b168-b0cfeb11b482.zip",
+        "sha256": "ee3428afbf86633758309c16cc0a23426c90ec7b78e04a903a6d60cf3d2eb1cf"
+      },
+      {
+        "date": "2008-12",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+        "sha256": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c"
+      }
+    ],
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "archiveSHA256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "archiveDates": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ]
+  },
+  "counties": {
+    "10004": {
+      "geometry": {
+        "oldPath": "assets/village-history/2011-01-01/10004-2008-reference.json",
+        "oldSHA256": "70e7b44e285f811e030eb388d9068d14dd9e6ad5466304c039b1dd029682e9ae",
+        "newPath": "assets/village-history/2011-01-01/10004-2008-stable-roster-reference.json",
+        "newSHA256": "c612971634337d1f9c9664bcbcdb00c18c9fe89821066a20e62c8e49c997d7b3",
+        "prior": [
+          [
+            "assets/village-history/2011-01-01/10004-2012-reference.json",
+            "9870eab9ec4083eceee688bf0a522b8d78c60ea06b82455b3ca04738ab0a104a"
+          ]
+        ],
+        "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10004.json",
+        "sourceSHA256": "66fa32feef5f7307b724c82bc971eccc5e02b82f22b947b171475f54b7b3e607",
+        "verifiedOldPaths": 160,
+        "verifiedNewPaths": 22,
+        "bboxPairs": 80,
+        "materialOverlapPairs": [],
+        "projection": "rotate([-120.97,-23.6]) spherical Mercator, scale 10000, translate [275,300], six decimal render coordinates; direct raw topology decoded; all 182 exact coordinate sets, 80 bbox pair checks no material overlap, no invalid polygon",
+        "verifiedCoordinateSets": 182
+      },
+      "mapRows": {
+        "10004060001": {
+          "geoId": "10004060001",
+          "nameOfficial": "福興村",
+          "townCode": "10004060",
+          "rosterName": "福興村",
+          "rosterSnapshots": 12
+        },
+        "10004060003": {
+          "geoId": "10004060003",
+          "nameOfficial": "青埔村",
+          "townCode": "10004060",
+          "rosterName": "青埔村",
+          "rosterSnapshots": 12
+        },
+        "10004060002": {
+          "geoId": "10004060002",
+          "nameOfficial": "後湖村",
+          "townCode": "10004060",
+          "rosterName": "後湖村",
+          "rosterSnapshots": 12
+        },
+        "10004060005": {
+          "geoId": "10004060005",
+          "nameOfficial": "瑞興村",
+          "townCode": "10004060",
+          "rosterName": "瑞興村",
+          "rosterSnapshots": 12
+        },
+        "10004060006": {
+          "geoId": "10004060006",
+          "nameOfficial": "坡頭村",
+          "townCode": "10004060",
+          "rosterName": "坡頭村",
+          "rosterSnapshots": 12
+        },
+        "10004060004": {
+          "geoId": "10004060004",
+          "nameOfficial": "埔和村",
+          "townCode": "10004060",
+          "rosterName": "埔和村",
+          "rosterSnapshots": 12
+        },
+        "10004060009": {
+          "geoId": "10004060009",
+          "nameOfficial": "新豐村",
+          "townCode": "10004060",
+          "rosterName": "新豐村",
+          "rosterSnapshots": 12
+        },
+        "10004060010": {
+          "geoId": "10004060010",
+          "nameOfficial": "員山村",
+          "townCode": "10004060",
+          "rosterName": "員山村",
+          "rosterSnapshots": 12
+        },
+        "10004060007": {
+          "geoId": "10004060007",
+          "nameOfficial": "中崙村",
+          "townCode": "10004060",
+          "rosterName": "中崙村",
+          "rosterSnapshots": 12
+        },
+        "10004060012": {
+          "geoId": "10004060012",
+          "nameOfficial": "上坑村",
+          "townCode": "10004060",
+          "rosterName": "上坑村",
+          "rosterSnapshots": 12
+        },
+        "10004060013": {
+          "geoId": "10004060013",
+          "nameOfficial": "鳳坑村",
+          "townCode": "10004060",
+          "rosterName": "鳳坑村",
+          "rosterSnapshots": 12
+        },
+        "10004060008": {
+          "geoId": "10004060008",
+          "nameOfficial": "重興村",
+          "townCode": "10004060",
+          "rosterName": "重興村",
+          "rosterSnapshots": 12
+        },
+        "10004060011": {
+          "geoId": "10004060011",
+          "nameOfficial": "松林村",
+          "townCode": "10004060",
+          "rosterName": "松林村",
+          "rosterSnapshots": 12
+        },
+        "10004100001": {
+          "geoId": "10004100001",
+          "nameOfficial": "雙溪村",
+          "townCode": "10004100",
+          "rosterName": "雙溪村",
+          "rosterSnapshots": 12
+        },
+        "10004100002": {
+          "geoId": "10004100002",
+          "nameOfficial": "大崎村",
+          "townCode": "10004100",
+          "rosterName": "大崎村",
+          "rosterSnapshots": 12
+        },
+        "10004100003": {
+          "geoId": "10004100003",
+          "nameOfficial": "三峰村",
+          "townCode": "10004100",
+          "rosterName": "三峰村",
+          "rosterSnapshots": 12
+        },
+        "10004100004": {
+          "geoId": "10004100004",
+          "nameOfficial": "新城村",
+          "townCode": "10004100",
+          "rosterName": "新城村",
+          "rosterSnapshots": 12
+        },
+        "10004100006": {
+          "geoId": "10004100006",
+          "nameOfficial": "寶斗村",
+          "townCode": "10004100",
+          "rosterName": "寶斗村",
+          "rosterSnapshots": 12
+        },
+        "10004100005": {
+          "geoId": "10004100005",
+          "nameOfficial": "深井村",
+          "townCode": "10004100",
+          "rosterName": "深井村",
+          "rosterSnapshots": 12
+        },
+        "10004100008": {
+          "geoId": "10004100008",
+          "nameOfficial": "寶山村",
+          "townCode": "10004100",
+          "rosterName": "寶山村",
+          "rosterSnapshots": 12
+        },
+        "10004100009": {
+          "geoId": "10004100009",
+          "nameOfficial": "油田村",
+          "townCode": "10004100",
+          "rosterName": "油田村",
+          "rosterSnapshots": 12
+        },
+        "10004100007": {
+          "geoId": "10004100007",
+          "nameOfficial": "山湖村",
+          "townCode": "10004100",
+          "rosterName": "山湖村",
+          "rosterSnapshots": 12
+        }
+      },
+      "shards": {
+        "president-regional": {
+          "before": 160,
+          "after": 182,
+          "sourceRaw": [
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_004_00_000_0000.json",
+              "sha256": "b55c179bd73817635a449caf9bac3faad8a061a2e433be8a7e2fa6fabc8cd28c",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            },
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_004_00_000_0000.json",
+              "sha256": "37a79c0c5b0dfb6940fe3cb88c4440f2c4e7e4ad9e4c85112ec5e178bf8296d0",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            },
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/D/03_004_00_000_0000.json",
+              "sha256": "a85fbbc68e2283c11e36d87b0f1de7938322e792f1a108089b03eb1bbc1eb794",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            }
+          ],
+          "sourceUnits": 183,
+          "parentChecks": 13,
+          "rows": [
+            {
+              "id": "03:004:00:006:0112",
+              "originalReportingKey": "03:004:00:006:0112",
+              "nameOfficial": "福興村",
+              "townCode": "10004060",
+              "geoId": "10004060001",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  251
+                ],
+                [
+                  "00:000:01:2",
+                  494
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 959,
+                "ballots_cast": 752,
+                "valid_votes": 745,
+                "invalid_votes": 7
+              }
+            },
+            {
+              "id": "03:004:00:006:0113",
+              "originalReportingKey": "03:004:00:006:0113",
+              "nameOfficial": "青埔村",
+              "townCode": "10004060",
+              "geoId": "10004060003",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  320
+                ],
+                [
+                  "00:000:01:2",
+                  785
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1446,
+                "ballots_cast": 1116,
+                "valid_votes": 1105,
+                "invalid_votes": 11
+              }
+            },
+            {
+              "id": "03:004:00:006:0114",
+              "originalReportingKey": "03:004:00:006:0114",
+              "nameOfficial": "後湖村",
+              "townCode": "10004060",
+              "geoId": "10004060002",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  430
+                ],
+                [
+                  "00:000:01:2",
+                  901
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1742,
+                "ballots_cast": 1339,
+                "valid_votes": 1331,
+                "invalid_votes": 8
+              }
+            },
+            {
+              "id": "03:004:00:006:0115",
+              "originalReportingKey": "03:004:00:006:0115",
+              "nameOfficial": "瑞興村",
+              "townCode": "10004060",
+              "geoId": "10004060005",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  364
+                ],
+                [
+                  "00:000:01:2",
+                  705
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1473,
+                "ballots_cast": 1082,
+                "valid_votes": 1069,
+                "invalid_votes": 13
+              }
+            },
+            {
+              "id": "03:004:00:006:0116",
+              "originalReportingKey": "03:004:00:006:0116",
+              "nameOfficial": "坡頭村",
+              "townCode": "10004060",
+              "geoId": "10004060006",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  266
+                ],
+                [
+                  "00:000:01:2",
+                  361
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 815,
+                "ballots_cast": 643,
+                "valid_votes": 627,
+                "invalid_votes": 16
+              }
+            },
+            {
+              "id": "03:004:00:006:0117",
+              "originalReportingKey": "03:004:00:006:0117",
+              "nameOfficial": "埔和村",
+              "townCode": "10004060",
+              "geoId": "10004060004",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  846
+                ],
+                [
+                  "00:000:01:2",
+                  1000
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2479,
+                "ballots_cast": 1869,
+                "valid_votes": 1846,
+                "invalid_votes": 23
+              }
+            },
+            {
+              "id": "03:004:00:006:0118",
+              "originalReportingKey": "03:004:00:006:0118",
+              "nameOfficial": "新豐村",
+              "townCode": "10004060",
+              "geoId": "10004060009",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  809
+                ],
+                [
+                  "00:000:01:2",
+                  829
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2105,
+                "ballots_cast": 1658,
+                "valid_votes": 1638,
+                "invalid_votes": 20
+              }
+            },
+            {
+              "id": "03:004:00:006:0119",
+              "originalReportingKey": "03:004:00:006:0119",
+              "nameOfficial": "員山村",
+              "townCode": "10004060",
+              "geoId": "10004060010",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  1421
+                ],
+                [
+                  "00:000:01:2",
+                  4939
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 7938,
+                "ballots_cast": 6409,
+                "valid_votes": 6360,
+                "invalid_votes": 49
+              }
+            },
+            {
+              "id": "03:004:00:006:0120",
+              "originalReportingKey": "03:004:00:006:0120",
+              "nameOfficial": "中崙村",
+              "townCode": "10004060",
+              "geoId": "10004060007",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  527
+                ],
+                [
+                  "00:000:01:2",
+                  1449
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2587,
+                "ballots_cast": 1995,
+                "valid_votes": 1976,
+                "invalid_votes": 19
+              }
+            },
+            {
+              "id": "03:004:00:006:0121",
+              "originalReportingKey": "03:004:00:006:0121",
+              "nameOfficial": "上坑村",
+              "townCode": "10004060",
+              "geoId": "10004060012",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  315
+                ],
+                [
+                  "00:000:01:2",
+                  932
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1637,
+                "ballots_cast": 1260,
+                "valid_votes": 1247,
+                "invalid_votes": 13
+              }
+            },
+            {
+              "id": "03:004:00:006:0122",
+              "originalReportingKey": "03:004:00:006:0122",
+              "nameOfficial": "鳳坑村",
+              "townCode": "10004060",
+              "geoId": "10004060013",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  233
+                ],
+                [
+                  "00:000:01:2",
+                  532
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1003,
+                "ballots_cast": 774,
+                "valid_votes": 765,
+                "invalid_votes": 9
+              }
+            },
+            {
+              "id": "03:004:00:006:0123",
+              "originalReportingKey": "03:004:00:006:0123",
+              "nameOfficial": "重興村",
+              "townCode": "10004060",
+              "geoId": "10004060008",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  1140
+                ],
+                [
+                  "00:000:01:2",
+                  3768
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 6383,
+                "ballots_cast": 4964,
+                "valid_votes": 4908,
+                "invalid_votes": 56
+              }
+            },
+            {
+              "id": "03:004:00:006:0124",
+              "originalReportingKey": "03:004:00:006:0124",
+              "nameOfficial": "松林村",
+              "townCode": "10004060",
+              "geoId": "10004060011",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  1055
+                ],
+                [
+                  "00:000:01:2",
+                  3665
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 6037,
+                "ballots_cast": 4770,
+                "valid_votes": 4720,
+                "invalid_votes": 50
+              }
+            },
+            {
+              "id": "03:004:00:010:0157",
+              "originalReportingKey": "03:004:00:010:0157",
+              "nameOfficial": "雙溪村",
+              "townCode": "10004100",
+              "geoId": "10004100001",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  747
+                ],
+                [
+                  "00:000:01:2",
+                  2395
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 3961,
+                "ballots_cast": 3173,
+                "valid_votes": 3142,
+                "invalid_votes": 31
+              }
+            },
+            {
+              "id": "03:004:00:010:0158",
+              "originalReportingKey": "03:004:00:010:0158",
+              "nameOfficial": "大崎村",
+              "townCode": "10004100",
+              "geoId": "10004100002",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  310
+                ],
+                [
+                  "00:000:01:2",
+                  771
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1381,
+                "ballots_cast": 1092,
+                "valid_votes": 1081,
+                "invalid_votes": 11
+              }
+            },
+            {
+              "id": "03:004:00:010:0159",
+              "originalReportingKey": "03:004:00:010:0159",
+              "nameOfficial": "三峰村",
+              "townCode": "10004100",
+              "geoId": "10004100003",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  212
+                ],
+                [
+                  "00:000:01:2",
+                  491
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 901,
+                "ballots_cast": 707,
+                "valid_votes": 703,
+                "invalid_votes": 4
+              }
+            },
+            {
+              "id": "03:004:00:010:0160",
+              "originalReportingKey": "03:004:00:010:0160",
+              "nameOfficial": "新城村",
+              "townCode": "10004100",
+              "geoId": "10004100004",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  272
+                ],
+                [
+                  "00:000:01:2",
+                  589
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1118,
+                "ballots_cast": 868,
+                "valid_votes": 861,
+                "invalid_votes": 7
+              }
+            },
+            {
+              "id": "03:004:00:010:0161",
+              "originalReportingKey": "03:004:00:010:0161",
+              "nameOfficial": "寶斗村",
+              "townCode": "10004100",
+              "geoId": "10004100006",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  156
+                ],
+                [
+                  "00:000:01:2",
+                  338
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 639,
+                "ballots_cast": 498,
+                "valid_votes": 494,
+                "invalid_votes": 4
+              }
+            },
+            {
+              "id": "03:004:00:010:0162",
+              "originalReportingKey": "03:004:00:010:0162",
+              "nameOfficial": "深井村",
+              "townCode": "10004100",
+              "geoId": "10004100005",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  167
+                ],
+                [
+                  "00:000:01:2",
+                  404
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 714,
+                "ballots_cast": 577,
+                "valid_votes": 571,
+                "invalid_votes": 6
+              }
+            },
+            {
+              "id": "03:004:00:010:0163",
+              "originalReportingKey": "03:004:00:010:0163",
+              "nameOfficial": "寶山村",
+              "townCode": "10004100",
+              "geoId": "10004100008",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  106
+                ],
+                [
+                  "00:000:01:2",
+                  428
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 671,
+                "ballots_cast": 539,
+                "valid_votes": 534,
+                "invalid_votes": 5
+              }
+            },
+            {
+              "id": "03:004:00:010:0164",
+              "originalReportingKey": "03:004:00:010:0164",
+              "nameOfficial": "油田村",
+              "townCode": "10004100",
+              "geoId": "10004100009",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  117
+                ],
+                [
+                  "00:000:01:2",
+                  328
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 579,
+                "ballots_cast": 449,
+                "valid_votes": 445,
+                "invalid_votes": 4
+              }
+            },
+            {
+              "id": "03:004:00:010:0165",
+              "originalReportingKey": "03:004:00:010:0165",
+              "nameOfficial": "山湖村",
+              "townCode": "10004100",
+              "geoId": "10004100007",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  101
+                ],
+                [
+                  "00:000:01:2",
+                  265
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 469,
+                "ballots_cast": 368,
+                "valid_votes": 366,
+                "invalid_votes": 2
+              }
+            }
+          ],
+          "held": [
+            [
+              "03:004:00:012:0172",
+              "義興村、嘉樂村",
+              "10004120",
+              "combined"
+            ]
+          ],
+          "electionDate": "2008-03-22"
+        },
+        "legislative-regional": {
+          "before": 160,
+          "after": 182,
+          "sourceRaw": [
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_004_00_000_0000.json",
+              "sha256": "5d98ecbec79039460c81e9f67d1033b31781ed01c932ea9629f66c2bc4b8d55d",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            },
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_004_00_000_0000.json",
+              "sha256": "e2f66aad72ca173d7485641afd38c92afb98347c1e2ac4965f481e44d3a32eda",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            },
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/D/03_004_00_000_0000.json",
+              "sha256": "dadc685e55c1ad16ace9237f2ad62bc3d8c8083a30e07a37ebdacc64a13db9d6",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            }
+          ],
+          "sourceUnits": 182,
+          "parentChecks": 13,
+          "rows": [
+            {
+              "id": "03:004:01:006:0112",
+              "originalReportingKey": "03:004:01:006:0112",
+              "nameOfficial": "福興村",
+              "townCode": "10004060",
+              "geoId": "10004060001",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  225
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  10
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  331
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 930,
+                "ballots_cast": 581,
+                "valid_votes": 566,
+                "invalid_votes": 15
+              }
+            },
+            {
+              "id": "03:004:01:006:0113",
+              "originalReportingKey": "03:004:01:006:0113",
+              "nameOfficial": "青埔村",
+              "townCode": "10004060",
+              "geoId": "10004060003",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  276
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  17
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  514
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1414,
+                "ballots_cast": 823,
+                "valid_votes": 807,
+                "invalid_votes": 16
+              }
+            },
+            {
+              "id": "03:004:01:006:0114",
+              "originalReportingKey": "03:004:01:006:0114",
+              "nameOfficial": "後湖村",
+              "townCode": "10004060",
+              "geoId": "10004060002",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  372
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  17
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  552
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1738,
+                "ballots_cast": 961,
+                "valid_votes": 941,
+                "invalid_votes": 20
+              }
+            },
+            {
+              "id": "03:004:01:006:0115",
+              "originalReportingKey": "03:004:01:006:0115",
+              "nameOfficial": "瑞興村",
+              "townCode": "10004060",
+              "geoId": "10004060005",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  363
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  13
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  385
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1463,
+                "ballots_cast": 779,
+                "valid_votes": 761,
+                "invalid_votes": 18
+              }
+            },
+            {
+              "id": "03:004:01:006:0116",
+              "originalReportingKey": "03:004:01:006:0116",
+              "nameOfficial": "坡頭村",
+              "townCode": "10004060",
+              "geoId": "10004060006",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  171
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  8
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  248
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 811,
+                "ballots_cast": 442,
+                "valid_votes": 427,
+                "invalid_votes": 15
+              }
+            },
+            {
+              "id": "03:004:01:006:0117",
+              "originalReportingKey": "03:004:01:006:0117",
+              "nameOfficial": "埔和村",
+              "townCode": "10004060",
+              "geoId": "10004060004",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  488
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  49
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  574
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2470,
+                "ballots_cast": 1145,
+                "valid_votes": 1111,
+                "invalid_votes": 34
+              }
+            },
+            {
+              "id": "03:004:01:006:0118",
+              "originalReportingKey": "03:004:01:006:0118",
+              "nameOfficial": "新豐村",
+              "townCode": "10004060",
+              "geoId": "10004060009",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  535
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  28
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  496
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2083,
+                "ballots_cast": 1095,
+                "valid_votes": 1059,
+                "invalid_votes": 36
+              }
+            },
+            {
+              "id": "03:004:01:006:0119",
+              "originalReportingKey": "03:004:01:006:0119",
+              "nameOfficial": "員山村",
+              "townCode": "10004060",
+              "geoId": "10004060010",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  1269
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  83
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  3009
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 7843,
+                "ballots_cast": 4440,
+                "valid_votes": 4361,
+                "invalid_votes": 79
+              }
+            },
+            {
+              "id": "03:004:01:006:0120",
+              "originalReportingKey": "03:004:01:006:0120",
+              "nameOfficial": "中崙村",
+              "townCode": "10004060",
+              "geoId": "10004060007",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  413
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  37
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  860
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2530,
+                "ballots_cast": 1334,
+                "valid_votes": 1310,
+                "invalid_votes": 24
+              }
+            },
+            {
+              "id": "03:004:01:006:0121",
+              "originalReportingKey": "03:004:01:006:0121",
+              "nameOfficial": "上坑村",
+              "townCode": "10004060",
+              "geoId": "10004060012",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  227
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  18
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  577
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1619,
+                "ballots_cast": 842,
+                "valid_votes": 822,
+                "invalid_votes": 20
+              }
+            },
+            {
+              "id": "03:004:01:006:0122",
+              "originalReportingKey": "03:004:01:006:0122",
+              "nameOfficial": "鳳坑村",
+              "townCode": "10004060",
+              "geoId": "10004060013",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  163
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  13
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  361
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 993,
+                "ballots_cast": 555,
+                "valid_votes": 537,
+                "invalid_votes": 18
+              }
+            },
+            {
+              "id": "03:004:01:006:0123",
+              "originalReportingKey": "03:004:01:006:0123",
+              "nameOfficial": "重興村",
+              "townCode": "10004060",
+              "geoId": "10004060008",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  906
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  73
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  2291
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 6250,
+                "ballots_cast": 3353,
+                "valid_votes": 3270,
+                "invalid_votes": 83
+              }
+            },
+            {
+              "id": "03:004:01:006:0124",
+              "originalReportingKey": "03:004:01:006:0124",
+              "nameOfficial": "松林村",
+              "townCode": "10004060",
+              "geoId": "10004060011",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  868
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  53
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  2208
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 5899,
+                "ballots_cast": 3181,
+                "valid_votes": 3129,
+                "invalid_votes": 52
+              }
+            },
+            {
+              "id": "03:004:01:010:0157",
+              "originalReportingKey": "03:004:01:010:0157",
+              "nameOfficial": "雙溪村",
+              "townCode": "10004100",
+              "geoId": "10004100001",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  621
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  45
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  1473
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 3883,
+                "ballots_cast": 2176,
+                "valid_votes": 2139,
+                "invalid_votes": 37
+              }
+            },
+            {
+              "id": "03:004:01:010:0158",
+              "originalReportingKey": "03:004:01:010:0158",
+              "nameOfficial": "大崎村",
+              "townCode": "10004100",
+              "geoId": "10004100002",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  254
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  14
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  518
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1360,
+                "ballots_cast": 801,
+                "valid_votes": 786,
+                "invalid_votes": 15
+              }
+            },
+            {
+              "id": "03:004:01:010:0159",
+              "originalReportingKey": "03:004:01:010:0159",
+              "nameOfficial": "三峰村",
+              "townCode": "10004100",
+              "geoId": "10004100003",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  159
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  12
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  297
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 862,
+                "ballots_cast": 479,
+                "valid_votes": 468,
+                "invalid_votes": 11
+              }
+            },
+            {
+              "id": "03:004:01:010:0160",
+              "originalReportingKey": "03:004:01:010:0160",
+              "nameOfficial": "新城村",
+              "townCode": "10004100",
+              "geoId": "10004100004",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  223
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  20
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  416
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1100,
+                "ballots_cast": 668,
+                "valid_votes": 659,
+                "invalid_votes": 9
+              }
+            },
+            {
+              "id": "03:004:01:010:0161",
+              "originalReportingKey": "03:004:01:010:0161",
+              "nameOfficial": "寶斗村",
+              "townCode": "10004100",
+              "geoId": "10004100006",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  119
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  9
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  233
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 636,
+                "ballots_cast": 368,
+                "valid_votes": 361,
+                "invalid_votes": 7
+              }
+            },
+            {
+              "id": "03:004:01:010:0162",
+              "originalReportingKey": "03:004:01:010:0162",
+              "nameOfficial": "深井村",
+              "townCode": "10004100",
+              "geoId": "10004100005",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  115
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  12
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  342
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 715,
+                "ballots_cast": 474,
+                "valid_votes": 469,
+                "invalid_votes": 5
+              }
+            },
+            {
+              "id": "03:004:01:010:0163",
+              "originalReportingKey": "03:004:01:010:0163",
+              "nameOfficial": "寶山村",
+              "townCode": "10004100",
+              "geoId": "10004100008",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  94
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  5
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  318
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 671,
+                "ballots_cast": 421,
+                "valid_votes": 417,
+                "invalid_votes": 4
+              }
+            },
+            {
+              "id": "03:004:01:010:0164",
+              "originalReportingKey": "03:004:01:010:0164",
+              "nameOfficial": "油田村",
+              "townCode": "10004100",
+              "geoId": "10004100009",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  86
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  6
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  269
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 576,
+                "ballots_cast": 364,
+                "valid_votes": 361,
+                "invalid_votes": 3
+              }
+            },
+            {
+              "id": "03:004:01:010:0165",
+              "originalReportingKey": "03:004:01:010:0165",
+              "nameOfficial": "山湖村",
+              "townCode": "10004100",
+              "geoId": "10004100007",
+              "votes": [
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:1:徐欣莹",
+                  58
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:2:余玉池",
+                  7
+                ],
+                [
+                  "legislative:2008:regional:新竹县:新竹县第01选区:3:邱镜淳",
+                  211
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 467,
+                "ballots_cast": 281,
+                "valid_votes": 276,
+                "invalid_votes": 5
+              }
+            }
+          ],
+          "held": [],
+          "electionDate": "2008-01-12"
+        },
+        "legislative-party": {
+          "before": 160,
+          "after": 182,
+          "sourceRaw": [
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_004_00_000_0000.json",
+              "sha256": "63443a28e4edacc17e9476da6c6f8dc75b66c054affcf5a03b152d8801e8e0ad",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            },
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_004_00_000_0000.json",
+              "sha256": "03a86a714d28e38c07f495b8535cd5f396d1f09089f1e8f913941cec8bed688d",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            },
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/D/03_004_00_000_0000.json",
+              "sha256": "d5368d9e04034d86a0f3cdca55d3e617f08f2a22dfd7a059769a7a8f22ee0296",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            }
+          ],
+          "sourceUnits": 182,
+          "parentChecks": 13,
+          "rows": [
+            {
+              "id": "03:004:00:006:0112",
+              "originalReportingKey": "03:004:00:006:0112",
+              "nameOfficial": "福興村",
+              "townCode": "10004060",
+              "geoId": "10004060001",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  5
+                ],
+                [
+                  "00:000:01:2",
+                  1
+                ],
+                [
+                  "00:000:01:3",
+                  17
+                ],
+                [
+                  "00:000:01:4",
+                  1
+                ],
+                [
+                  "00:000:01:5",
+                  154
+                ],
+                [
+                  "00:000:01:6",
+                  8
+                ],
+                [
+                  "00:000:01:7",
+                  0
+                ],
+                [
+                  "00:000:01:8",
+                  3
+                ],
+                [
+                  "00:000:01:9",
+                  5
+                ],
+                [
+                  "00:000:01:10",
+                  346
+                ],
+                [
+                  "00:000:01:11",
+                  3
+                ],
+                [
+                  "00:000:01:12",
+                  15
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 948,
+                "ballots_cast": 585,
+                "valid_votes": 558,
+                "invalid_votes": 27
+              }
+            },
+            {
+              "id": "03:004:00:006:0113",
+              "originalReportingKey": "03:004:00:006:0113",
+              "nameOfficial": "青埔村",
+              "townCode": "10004060",
+              "geoId": "10004060003",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  10
+                ],
+                [
+                  "00:000:01:2",
+                  1
+                ],
+                [
+                  "00:000:01:3",
+                  20
+                ],
+                [
+                  "00:000:01:4",
+                  8
+                ],
+                [
+                  "00:000:01:5",
+                  165
+                ],
+                [
+                  "00:000:01:6",
+                  12
+                ],
+                [
+                  "00:000:01:7",
+                  2
+                ],
+                [
+                  "00:000:01:8",
+                  9
+                ],
+                [
+                  "00:000:01:9",
+                  4
+                ],
+                [
+                  "00:000:01:10",
+                  542
+                ],
+                [
+                  "00:000:01:11",
+                  5
+                ],
+                [
+                  "00:000:01:12",
+                  16
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1441,
+                "ballots_cast": 828,
+                "valid_votes": 794,
+                "invalid_votes": 34
+              }
+            },
+            {
+              "id": "03:004:00:006:0114",
+              "originalReportingKey": "03:004:00:006:0114",
+              "nameOfficial": "後湖村",
+              "townCode": "10004060",
+              "geoId": "10004060002",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  12
+                ],
+                [
+                  "00:000:01:2",
+                  3
+                ],
+                [
+                  "00:000:01:3",
+                  14
+                ],
+                [
+                  "00:000:01:4",
+                  1
+                ],
+                [
+                  "00:000:01:5",
+                  273
+                ],
+                [
+                  "00:000:01:6",
+                  19
+                ],
+                [
+                  "00:000:01:7",
+                  1
+                ],
+                [
+                  "00:000:01:8",
+                  12
+                ],
+                [
+                  "00:000:01:9",
+                  11
+                ],
+                [
+                  "00:000:01:10",
+                  541
+                ],
+                [
+                  "00:000:01:11",
+                  3
+                ],
+                [
+                  "00:000:01:12",
+                  20
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1749,
+                "ballots_cast": 951,
+                "valid_votes": 910,
+                "invalid_votes": 41
+              }
+            },
+            {
+              "id": "03:004:00:006:0115",
+              "originalReportingKey": "03:004:00:006:0115",
+              "nameOfficial": "瑞興村",
+              "townCode": "10004060",
+              "geoId": "10004060005",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  8
+                ],
+                [
+                  "00:000:01:2",
+                  4
+                ],
+                [
+                  "00:000:01:3",
+                  11
+                ],
+                [
+                  "00:000:01:4",
+                  1
+                ],
+                [
+                  "00:000:01:5",
+                  205
+                ],
+                [
+                  "00:000:01:6",
+                  12
+                ],
+                [
+                  "00:000:01:7",
+                  8
+                ],
+                [
+                  "00:000:01:8",
+                  10
+                ],
+                [
+                  "00:000:01:9",
+                  5
+                ],
+                [
+                  "00:000:01:10",
+                  440
+                ],
+                [
+                  "00:000:01:11",
+                  4
+                ],
+                [
+                  "00:000:01:12",
+                  21
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1477,
+                "ballots_cast": 780,
+                "valid_votes": 729,
+                "invalid_votes": 51
+              }
+            },
+            {
+              "id": "03:004:00:006:0116",
+              "originalReportingKey": "03:004:00:006:0116",
+              "nameOfficial": "坡頭村",
+              "townCode": "10004060",
+              "geoId": "10004060006",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  1
+                ],
+                [
+                  "00:000:01:2",
+                  0
+                ],
+                [
+                  "00:000:01:3",
+                  17
+                ],
+                [
+                  "00:000:01:4",
+                  1
+                ],
+                [
+                  "00:000:01:5",
+                  131
+                ],
+                [
+                  "00:000:01:6",
+                  11
+                ],
+                [
+                  "00:000:01:7",
+                  3
+                ],
+                [
+                  "00:000:01:8",
+                  6
+                ],
+                [
+                  "00:000:01:9",
+                  3
+                ],
+                [
+                  "00:000:01:10",
+                  241
+                ],
+                [
+                  "00:000:01:11",
+                  8
+                ],
+                [
+                  "00:000:01:12",
+                  3
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 816,
+                "ballots_cast": 442,
+                "valid_votes": 425,
+                "invalid_votes": 17
+              }
+            },
+            {
+              "id": "03:004:00:006:0117",
+              "originalReportingKey": "03:004:00:006:0117",
+              "nameOfficial": "埔和村",
+              "townCode": "10004060",
+              "geoId": "10004060004",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  9
+                ],
+                [
+                  "00:000:01:2",
+                  3
+                ],
+                [
+                  "00:000:01:3",
+                  28
+                ],
+                [
+                  "00:000:01:4",
+                  6
+                ],
+                [
+                  "00:000:01:5",
+                  426
+                ],
+                [
+                  "00:000:01:6",
+                  27
+                ],
+                [
+                  "00:000:01:7",
+                  1
+                ],
+                [
+                  "00:000:01:8",
+                  14
+                ],
+                [
+                  "00:000:01:9",
+                  11
+                ],
+                [
+                  "00:000:01:10",
+                  549
+                ],
+                [
+                  "00:000:01:11",
+                  7
+                ],
+                [
+                  "00:000:01:12",
+                  12
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2490,
+                "ballots_cast": 1151,
+                "valid_votes": 1093,
+                "invalid_votes": 58
+              }
+            },
+            {
+              "id": "03:004:00:006:0118",
+              "originalReportingKey": "03:004:00:006:0118",
+              "nameOfficial": "新豐村",
+              "townCode": "10004060",
+              "geoId": "10004060009",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  10
+                ],
+                [
+                  "00:000:01:2",
+                  3
+                ],
+                [
+                  "00:000:01:3",
+                  27
+                ],
+                [
+                  "00:000:01:4",
+                  3
+                ],
+                [
+                  "00:000:01:5",
+                  466
+                ],
+                [
+                  "00:000:01:6",
+                  13
+                ],
+                [
+                  "00:000:01:7",
+                  10
+                ],
+                [
+                  "00:000:01:8",
+                  9
+                ],
+                [
+                  "00:000:01:9",
+                  9
+                ],
+                [
+                  "00:000:01:10",
+                  491
+                ],
+                [
+                  "00:000:01:11",
+                  8
+                ],
+                [
+                  "00:000:01:12",
+                  9
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2101,
+                "ballots_cast": 1109,
+                "valid_votes": 1058,
+                "invalid_votes": 51
+              }
+            },
+            {
+              "id": "03:004:00:006:0119",
+              "originalReportingKey": "03:004:00:006:0119",
+              "nameOfficial": "員山村",
+              "townCode": "10004060",
+              "geoId": "10004060010",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  13
+                ],
+                [
+                  "00:000:01:2",
+                  5
+                ],
+                [
+                  "00:000:01:3",
+                  92
+                ],
+                [
+                  "00:000:01:4",
+                  11
+                ],
+                [
+                  "00:000:01:5",
+                  791
+                ],
+                [
+                  "00:000:01:6",
+                  116
+                ],
+                [
+                  "00:000:01:7",
+                  20
+                ],
+                [
+                  "00:000:01:8",
+                  20
+                ],
+                [
+                  "00:000:01:9",
+                  27
+                ],
+                [
+                  "00:000:01:10",
+                  3103
+                ],
+                [
+                  "00:000:01:11",
+                  42
+                ],
+                [
+                  "00:000:01:12",
+                  84
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 7899,
+                "ballots_cast": 4447,
+                "valid_votes": 4324,
+                "invalid_votes": 123
+              }
+            },
+            {
+              "id": "03:004:00:006:0120",
+              "originalReportingKey": "03:004:00:006:0120",
+              "nameOfficial": "中崙村",
+              "townCode": "10004060",
+              "geoId": "10004060007",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  8
+                ],
+                [
+                  "00:000:01:2",
+                  1
+                ],
+                [
+                  "00:000:01:3",
+                  29
+                ],
+                [
+                  "00:000:01:4",
+                  6
+                ],
+                [
+                  "00:000:01:5",
+                  283
+                ],
+                [
+                  "00:000:01:6",
+                  30
+                ],
+                [
+                  "00:000:01:7",
+                  3
+                ],
+                [
+                  "00:000:01:8",
+                  13
+                ],
+                [
+                  "00:000:01:9",
+                  10
+                ],
+                [
+                  "00:000:01:10",
+                  864
+                ],
+                [
+                  "00:000:01:11",
+                  14
+                ],
+                [
+                  "00:000:01:12",
+                  35
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2567,
+                "ballots_cast": 1342,
+                "valid_votes": 1296,
+                "invalid_votes": 46
+              }
+            },
+            {
+              "id": "03:004:00:006:0121",
+              "originalReportingKey": "03:004:00:006:0121",
+              "nameOfficial": "上坑村",
+              "townCode": "10004060",
+              "geoId": "10004060012",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  3
+                ],
+                [
+                  "00:000:01:2",
+                  3
+                ],
+                [
+                  "00:000:01:3",
+                  19
+                ],
+                [
+                  "00:000:01:4",
+                  3
+                ],
+                [
+                  "00:000:01:5",
+                  154
+                ],
+                [
+                  "00:000:01:6",
+                  22
+                ],
+                [
+                  "00:000:01:7",
+                  5
+                ],
+                [
+                  "00:000:01:8",
+                  5
+                ],
+                [
+                  "00:000:01:9",
+                  6
+                ],
+                [
+                  "00:000:01:10",
+                  570
+                ],
+                [
+                  "00:000:01:11",
+                  9
+                ],
+                [
+                  "00:000:01:12",
+                  8
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1631,
+                "ballots_cast": 842,
+                "valid_votes": 807,
+                "invalid_votes": 35
+              }
+            },
+            {
+              "id": "03:004:00:006:0122",
+              "originalReportingKey": "03:004:00:006:0122",
+              "nameOfficial": "鳳坑村",
+              "townCode": "10004060",
+              "geoId": "10004060013",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  4
+                ],
+                [
+                  "00:000:01:2",
+                  1
+                ],
+                [
+                  "00:000:01:3",
+                  13
+                ],
+                [
+                  "00:000:01:4",
+                  0
+                ],
+                [
+                  "00:000:01:5",
+                  136
+                ],
+                [
+                  "00:000:01:6",
+                  3
+                ],
+                [
+                  "00:000:01:7",
+                  0
+                ],
+                [
+                  "00:000:01:8",
+                  3
+                ],
+                [
+                  "00:000:01:9",
+                  5
+                ],
+                [
+                  "00:000:01:10",
+                  355
+                ],
+                [
+                  "00:000:01:11",
+                  6
+                ],
+                [
+                  "00:000:01:12",
+                  3
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1001,
+                "ballots_cast": 556,
+                "valid_votes": 529,
+                "invalid_votes": 27
+              }
+            },
+            {
+              "id": "03:004:00:006:0123",
+              "originalReportingKey": "03:004:00:006:0123",
+              "nameOfficial": "重興村",
+              "townCode": "10004060",
+              "geoId": "10004060008",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  12
+                ],
+                [
+                  "00:000:01:2",
+                  6
+                ],
+                [
+                  "00:000:01:3",
+                  68
+                ],
+                [
+                  "00:000:01:4",
+                  17
+                ],
+                [
+                  "00:000:01:5",
+                  616
+                ],
+                [
+                  "00:000:01:6",
+                  87
+                ],
+                [
+                  "00:000:01:7",
+                  12
+                ],
+                [
+                  "00:000:01:8",
+                  14
+                ],
+                [
+                  "00:000:01:9",
+                  25
+                ],
+                [
+                  "00:000:01:10",
+                  2356
+                ],
+                [
+                  "00:000:01:11",
+                  30
+                ],
+                [
+                  "00:000:01:12",
+                  43
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 6353,
+                "ballots_cast": 3384,
+                "valid_votes": 3286,
+                "invalid_votes": 98
+              }
+            },
+            {
+              "id": "03:004:00:006:0124",
+              "originalReportingKey": "03:004:00:006:0124",
+              "nameOfficial": "松林村",
+              "townCode": "10004060",
+              "geoId": "10004060011",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  8
+                ],
+                [
+                  "00:000:01:2",
+                  4
+                ],
+                [
+                  "00:000:01:3",
+                  58
+                ],
+                [
+                  "00:000:01:4",
+                  19
+                ],
+                [
+                  "00:000:01:5",
+                  518
+                ],
+                [
+                  "00:000:01:6",
+                  108
+                ],
+                [
+                  "00:000:01:7",
+                  16
+                ],
+                [
+                  "00:000:01:8",
+                  14
+                ],
+                [
+                  "00:000:01:9",
+                  26
+                ],
+                [
+                  "00:000:01:10",
+                  2244
+                ],
+                [
+                  "00:000:01:11",
+                  32
+                ],
+                [
+                  "00:000:01:12",
+                  62
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 5978,
+                "ballots_cast": 3201,
+                "valid_votes": 3109,
+                "invalid_votes": 92
+              }
+            },
+            {
+              "id": "03:004:00:010:0157",
+              "originalReportingKey": "03:004:00:010:0157",
+              "nameOfficial": "雙溪村",
+              "townCode": "10004100",
+              "geoId": "10004100001",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  8
+                ],
+                [
+                  "00:000:01:2",
+                  4
+                ],
+                [
+                  "00:000:01:3",
+                  33
+                ],
+                [
+                  "00:000:01:4",
+                  15
+                ],
+                [
+                  "00:000:01:5",
+                  436
+                ],
+                [
+                  "00:000:01:6",
+                  85
+                ],
+                [
+                  "00:000:01:7",
+                  16
+                ],
+                [
+                  "00:000:01:8",
+                  5
+                ],
+                [
+                  "00:000:01:9",
+                  30
+                ],
+                [
+                  "00:000:01:10",
+                  1465
+                ],
+                [
+                  "00:000:01:11",
+                  28
+                ],
+                [
+                  "00:000:01:12",
+                  34
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 3955,
+                "ballots_cast": 2203,
+                "valid_votes": 2159,
+                "invalid_votes": 44
+              }
+            },
+            {
+              "id": "03:004:00:010:0158",
+              "originalReportingKey": "03:004:00:010:0158",
+              "nameOfficial": "大崎村",
+              "townCode": "10004100",
+              "geoId": "10004100002",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  7
+                ],
+                [
+                  "00:000:01:2",
+                  0
+                ],
+                [
+                  "00:000:01:3",
+                  23
+                ],
+                [
+                  "00:000:01:4",
+                  8
+                ],
+                [
+                  "00:000:01:5",
+                  173
+                ],
+                [
+                  "00:000:01:6",
+                  40
+                ],
+                [
+                  "00:000:01:7",
+                  8
+                ],
+                [
+                  "00:000:01:8",
+                  3
+                ],
+                [
+                  "00:000:01:9",
+                  8
+                ],
+                [
+                  "00:000:01:10",
+                  501
+                ],
+                [
+                  "00:000:01:11",
+                  2
+                ],
+                [
+                  "00:000:01:12",
+                  19
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1399,
+                "ballots_cast": 818,
+                "valid_votes": 792,
+                "invalid_votes": 26
+              }
+            },
+            {
+              "id": "03:004:00:010:0159",
+              "originalReportingKey": "03:004:00:010:0159",
+              "nameOfficial": "三峰村",
+              "townCode": "10004100",
+              "geoId": "10004100003",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  6
+                ],
+                [
+                  "00:000:01:2",
+                  0
+                ],
+                [
+                  "00:000:01:3",
+                  17
+                ],
+                [
+                  "00:000:01:4",
+                  4
+                ],
+                [
+                  "00:000:01:5",
+                  106
+                ],
+                [
+                  "00:000:01:6",
+                  22
+                ],
+                [
+                  "00:000:01:7",
+                  2
+                ],
+                [
+                  "00:000:01:8",
+                  5
+                ],
+                [
+                  "00:000:01:9",
+                  5
+                ],
+                [
+                  "00:000:01:10",
+                  285
+                ],
+                [
+                  "00:000:01:11",
+                  3
+                ],
+                [
+                  "00:000:01:12",
+                  10
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 894,
+                "ballots_cast": 499,
+                "valid_votes": 465,
+                "invalid_votes": 34
+              }
+            },
+            {
+              "id": "03:004:00:010:0160",
+              "originalReportingKey": "03:004:00:010:0160",
+              "nameOfficial": "新城村",
+              "townCode": "10004100",
+              "geoId": "10004100004",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  8
+                ],
+                [
+                  "00:000:01:2",
+                  3
+                ],
+                [
+                  "00:000:01:3",
+                  14
+                ],
+                [
+                  "00:000:01:4",
+                  2
+                ],
+                [
+                  "00:000:01:5",
+                  154
+                ],
+                [
+                  "00:000:01:6",
+                  10
+                ],
+                [
+                  "00:000:01:7",
+                  5
+                ],
+                [
+                  "00:000:01:8",
+                  16
+                ],
+                [
+                  "00:000:01:9",
+                  2
+                ],
+                [
+                  "00:000:01:10",
+                  398
+                ],
+                [
+                  "00:000:01:11",
+                  5
+                ],
+                [
+                  "00:000:01:12",
+                  18
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1108,
+                "ballots_cast": 670,
+                "valid_votes": 635,
+                "invalid_votes": 35
+              }
+            },
+            {
+              "id": "03:004:00:010:0161",
+              "originalReportingKey": "03:004:00:010:0161",
+              "nameOfficial": "寶斗村",
+              "townCode": "10004100",
+              "geoId": "10004100006",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  2
+                ],
+                [
+                  "00:000:01:2",
+                  0
+                ],
+                [
+                  "00:000:01:3",
+                  6
+                ],
+                [
+                  "00:000:01:4",
+                  0
+                ],
+                [
+                  "00:000:01:5",
+                  92
+                ],
+                [
+                  "00:000:01:6",
+                  2
+                ],
+                [
+                  "00:000:01:7",
+                  0
+                ],
+                [
+                  "00:000:01:8",
+                  3
+                ],
+                [
+                  "00:000:01:9",
+                  3
+                ],
+                [
+                  "00:000:01:10",
+                  231
+                ],
+                [
+                  "00:000:01:11",
+                  2
+                ],
+                [
+                  "00:000:01:12",
+                  5
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 643,
+                "ballots_cast": 372,
+                "valid_votes": 346,
+                "invalid_votes": 26
+              }
+            },
+            {
+              "id": "03:004:00:010:0162",
+              "originalReportingKey": "03:004:00:010:0162",
+              "nameOfficial": "深井村",
+              "townCode": "10004100",
+              "geoId": "10004100005",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  4
+                ],
+                [
+                  "00:000:01:2",
+                  2
+                ],
+                [
+                  "00:000:01:3",
+                  4
+                ],
+                [
+                  "00:000:01:4",
+                  1
+                ],
+                [
+                  "00:000:01:5",
+                  107
+                ],
+                [
+                  "00:000:01:6",
+                  1
+                ],
+                [
+                  "00:000:01:7",
+                  2
+                ],
+                [
+                  "00:000:01:8",
+                  4
+                ],
+                [
+                  "00:000:01:9",
+                  1
+                ],
+                [
+                  "00:000:01:10",
+                  317
+                ],
+                [
+                  "00:000:01:11",
+                  3
+                ],
+                [
+                  "00:000:01:12",
+                  9
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 718,
+                "ballots_cast": 476,
+                "valid_votes": 455,
+                "invalid_votes": 21
+              }
+            },
+            {
+              "id": "03:004:00:010:0163",
+              "originalReportingKey": "03:004:00:010:0163",
+              "nameOfficial": "寶山村",
+              "townCode": "10004100",
+              "geoId": "10004100008",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  1
+                ],
+                [
+                  "00:000:01:2",
+                  0
+                ],
+                [
+                  "00:000:01:3",
+                  6
+                ],
+                [
+                  "00:000:01:4",
+                  2
+                ],
+                [
+                  "00:000:01:5",
+                  67
+                ],
+                [
+                  "00:000:01:6",
+                  4
+                ],
+                [
+                  "00:000:01:7",
+                  3
+                ],
+                [
+                  "00:000:01:8",
+                  2
+                ],
+                [
+                  "00:000:01:9",
+                  1
+                ],
+                [
+                  "00:000:01:10",
+                  312
+                ],
+                [
+                  "00:000:01:11",
+                  6
+                ],
+                [
+                  "00:000:01:12",
+                  8
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 680,
+                "ballots_cast": 425,
+                "valid_votes": 412,
+                "invalid_votes": 13
+              }
+            },
+            {
+              "id": "03:004:00:010:0164",
+              "originalReportingKey": "03:004:00:010:0164",
+              "nameOfficial": "油田村",
+              "townCode": "10004100",
+              "geoId": "10004100009",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  2
+                ],
+                [
+                  "00:000:01:2",
+                  0
+                ],
+                [
+                  "00:000:01:3",
+                  11
+                ],
+                [
+                  "00:000:01:4",
+                  2
+                ],
+                [
+                  "00:000:01:5",
+                  68
+                ],
+                [
+                  "00:000:01:6",
+                  4
+                ],
+                [
+                  "00:000:01:7",
+                  2
+                ],
+                [
+                  "00:000:01:8",
+                  12
+                ],
+                [
+                  "00:000:01:9",
+                  6
+                ],
+                [
+                  "00:000:01:10",
+                  229
+                ],
+                [
+                  "00:000:01:11",
+                  1
+                ],
+                [
+                  "00:000:01:12",
+                  12
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 579,
+                "ballots_cast": 365,
+                "valid_votes": 349,
+                "invalid_votes": 16
+              }
+            },
+            {
+              "id": "03:004:00:010:0165",
+              "originalReportingKey": "03:004:00:010:0165",
+              "nameOfficial": "山湖村",
+              "townCode": "10004100",
+              "geoId": "10004100007",
+              "votes": [
+                [
+                  "00:000:01:1",
+                  3
+                ],
+                [
+                  "00:000:01:2",
+                  1
+                ],
+                [
+                  "00:000:01:3",
+                  5
+                ],
+                [
+                  "00:000:01:4",
+                  1
+                ],
+                [
+                  "00:000:01:5",
+                  52
+                ],
+                [
+                  "00:000:01:6",
+                  11
+                ],
+                [
+                  "00:000:01:7",
+                  7
+                ],
+                [
+                  "00:000:01:8",
+                  4
+                ],
+                [
+                  "00:000:01:9",
+                  2
+                ],
+                [
+                  "00:000:01:10",
+                  182
+                ],
+                [
+                  "00:000:01:11",
+                  1
+                ],
+                [
+                  "00:000:01:12",
+                  10
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 476,
+                "ballots_cast": 286,
+                "valid_votes": 279,
+                "invalid_votes": 7
+              }
+            }
+          ],
+          "held": [],
+          "electionDate": "2008-01-12"
+        },
+        "legislative-plains": {
+          "before": 160,
+          "after": 182,
+          "sourceRaw": [
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_004_00_000_0000.json",
+              "sha256": "58b81d52a0ed523cc801a41b811cb3f4db0709b8e1703d60a230d2bd8473eb04",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            },
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_004_00_000_0000.json",
+              "sha256": "ec063d6a2eeb048fec7c445d3194fdae0dcee090fb6446e559ac33315397b7ba",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            },
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/D/03_004_00_000_0000.json",
+              "sha256": "40941f46ca4ee080c652513383180539f9d0085f3b098140c00c9482e4d8611f",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            }
+          ],
+          "sourceUnits": 182,
+          "parentChecks": 13,
+          "rows": [
+            {
+              "id": "03:004:00:006:0112",
+              "originalReportingKey": "03:004:00:006:0112",
+              "nameOfficial": "福興村",
+              "townCode": "10004060",
+              "geoId": "10004060001",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  1
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0113",
+              "originalReportingKey": "03:004:00:006:0113",
+              "nameOfficial": "青埔村",
+              "townCode": "10004060",
+              "geoId": "10004060003",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  3
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 6,
+                "ballots_cast": 3,
+                "valid_votes": 3,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0114",
+              "originalReportingKey": "03:004:00:006:0114",
+              "nameOfficial": "後湖村",
+              "townCode": "10004060",
+              "geoId": "10004060002",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0115",
+              "originalReportingKey": "03:004:00:006:0115",
+              "nameOfficial": "瑞興村",
+              "townCode": "10004060",
+              "geoId": "10004060005",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  1
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0116",
+              "originalReportingKey": "03:004:00:006:0116",
+              "nameOfficial": "坡頭村",
+              "townCode": "10004060",
+              "geoId": "10004060006",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  1
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0117",
+              "originalReportingKey": "03:004:00:006:0117",
+              "nameOfficial": "埔和村",
+              "townCode": "10004060",
+              "geoId": "10004060004",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  1
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  1
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 6,
+                "ballots_cast": 3,
+                "valid_votes": 2,
+                "invalid_votes": 1
+              }
+            },
+            {
+              "id": "03:004:00:006:0118",
+              "originalReportingKey": "03:004:00:006:0118",
+              "nameOfficial": "新豐村",
+              "townCode": "10004060",
+              "geoId": "10004060009",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  3
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  1
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 5,
+                "ballots_cast": 4,
+                "valid_votes": 4,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0119",
+              "originalReportingKey": "03:004:00:006:0119",
+              "nameOfficial": "員山村",
+              "townCode": "10004060",
+              "geoId": "10004060010",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  2
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 5,
+                "ballots_cast": 2,
+                "valid_votes": 2,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0120",
+              "originalReportingKey": "03:004:00:006:0120",
+              "nameOfficial": "中崙村",
+              "townCode": "10004060",
+              "geoId": "10004060007",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  1
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 10,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0121",
+              "originalReportingKey": "03:004:00:006:0121",
+              "nameOfficial": "上坑村",
+              "townCode": "10004060",
+              "geoId": "10004060012",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 3,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0122",
+              "originalReportingKey": "03:004:00:006:0122",
+              "nameOfficial": "鳳坑村",
+              "townCode": "10004060",
+              "geoId": "10004060013",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 0,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0123",
+              "originalReportingKey": "03:004:00:006:0123",
+              "nameOfficial": "重興村",
+              "townCode": "10004060",
+              "geoId": "10004060008",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  1
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  1
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  3
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  2
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  9
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 39,
+                "ballots_cast": 19,
+                "valid_votes": 16,
+                "invalid_votes": 3
+              }
+            },
+            {
+              "id": "03:004:00:006:0124",
+              "originalReportingKey": "03:004:00:006:0124",
+              "nameOfficial": "松林村",
+              "townCode": "10004060",
+              "geoId": "10004060011",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  1
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  3
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 17,
+                "ballots_cast": 4,
+                "valid_votes": 4,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0157",
+              "originalReportingKey": "03:004:00:010:0157",
+              "nameOfficial": "雙溪村",
+              "townCode": "10004100",
+              "geoId": "10004100001",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  2
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  3
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 10,
+                "ballots_cast": 5,
+                "valid_votes": 5,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0158",
+              "originalReportingKey": "03:004:00:010:0158",
+              "nameOfficial": "大崎村",
+              "townCode": "10004100",
+              "geoId": "10004100002",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  1
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  2
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 11,
+                "ballots_cast": 3,
+                "valid_votes": 3,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0159",
+              "originalReportingKey": "03:004:00:010:0159",
+              "nameOfficial": "三峰村",
+              "townCode": "10004100",
+              "geoId": "10004100003",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  1
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 3,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0160",
+              "originalReportingKey": "03:004:00:010:0160",
+              "nameOfficial": "新城村",
+              "townCode": "10004100",
+              "geoId": "10004100004",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  1
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0161",
+              "originalReportingKey": "03:004:00:010:0161",
+              "nameOfficial": "寶斗村",
+              "townCode": "10004100",
+              "geoId": "10004100006",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  1
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  1
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 3,
+                "ballots_cast": 3,
+                "valid_votes": 2,
+                "invalid_votes": 1
+              }
+            },
+            {
+              "id": "03:004:00:010:0162",
+              "originalReportingKey": "03:004:00:010:0162",
+              "nameOfficial": "深井村",
+              "townCode": "10004100",
+              "geoId": "10004100005",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 0,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0163",
+              "originalReportingKey": "03:004:00:010:0163",
+              "nameOfficial": "寶山村",
+              "townCode": "10004100",
+              "geoId": "10004100008",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 0,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0164",
+              "originalReportingKey": "03:004:00:010:0164",
+              "nameOfficial": "油田村",
+              "townCode": "10004100",
+              "geoId": "10004100009",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 0,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0165",
+              "originalReportingKey": "03:004:00:010:0165",
+              "nameOfficial": "山湖村",
+              "townCode": "10004100",
+              "geoId": "10004100007",
+              "votes": [
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+                  1
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+                  0
+                ],
+                [
+                  "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            }
+          ],
+          "held": [],
+          "electionDate": "2008-01-12"
+        },
+        "legislative-mountain": {
+          "before": 160,
+          "after": 182,
+          "sourceRaw": [
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_004_00_000_0000.json",
+              "sha256": "1a660a517d6c994b7721efccedf1ec53b9dcf51c55fbb7bff8b6a593f566f863",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            },
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_004_00_000_0000.json",
+              "sha256": "897ce4cbf25b35f2ad8fff420f5b102b555386b510411212e6ae29f8aff33551",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            },
+            {
+              "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/D/03_004_00_000_0000.json",
+              "sha256": "61d343cdd5f5dc9c668f57d2824bbb165ab4bda09249e1db468333edb875b34c",
+              "access": "record",
+              "delivery": "official_direct_village_and_town_scope"
+            }
+          ],
+          "sourceUnits": 182,
+          "parentChecks": 13,
+          "rows": [
+            {
+              "id": "03:004:00:006:0112",
+              "originalReportingKey": "03:004:00:006:0112",
+              "nameOfficial": "福興村",
+              "townCode": "10004060",
+              "geoId": "10004060001",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 4,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0113",
+              "originalReportingKey": "03:004:00:006:0113",
+              "nameOfficial": "青埔村",
+              "townCode": "10004060",
+              "geoId": "10004060003",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 7,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0114",
+              "originalReportingKey": "03:004:00:006:0114",
+              "nameOfficial": "後湖村",
+              "townCode": "10004060",
+              "geoId": "10004060002",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0115",
+              "originalReportingKey": "03:004:00:006:0115",
+              "nameOfficial": "瑞興村",
+              "townCode": "10004060",
+              "geoId": "10004060005",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 6,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0116",
+              "originalReportingKey": "03:004:00:006:0116",
+              "nameOfficial": "坡頭村",
+              "townCode": "10004060",
+              "geoId": "10004060006",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 0,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0117",
+              "originalReportingKey": "03:004:00:006:0117",
+              "nameOfficial": "埔和村",
+              "townCode": "10004060",
+              "geoId": "10004060004",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 4,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0118",
+              "originalReportingKey": "03:004:00:006:0118",
+              "nameOfficial": "新豐村",
+              "townCode": "10004060",
+              "geoId": "10004060009",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  2
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 7,
+                "ballots_cast": 4,
+                "valid_votes": 4,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0119",
+              "originalReportingKey": "03:004:00:006:0119",
+              "nameOfficial": "員山村",
+              "townCode": "10004060",
+              "geoId": "10004060010",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 12,
+                "ballots_cast": 2,
+                "valid_votes": 2,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0120",
+              "originalReportingKey": "03:004:00:006:0120",
+              "nameOfficial": "中崙村",
+              "townCode": "10004060",
+              "geoId": "10004060007",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 11,
+                "ballots_cast": 3,
+                "valid_votes": 3,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0121",
+              "originalReportingKey": "03:004:00:006:0121",
+              "nameOfficial": "上坑村",
+              "townCode": "10004060",
+              "geoId": "10004060012",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 3,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0122",
+              "originalReportingKey": "03:004:00:006:0122",
+              "nameOfficial": "鳳坑村",
+              "townCode": "10004060",
+              "geoId": "10004060013",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  2
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 4,
+                "ballots_cast": 2,
+                "valid_votes": 2,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0123",
+              "originalReportingKey": "03:004:00:006:0123",
+              "nameOfficial": "重興村",
+              "townCode": "10004060",
+              "geoId": "10004060008",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  2
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  2
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  2
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  1
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 34,
+                "ballots_cast": 9,
+                "valid_votes": 9,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:006:0124",
+              "originalReportingKey": "03:004:00:006:0124",
+              "nameOfficial": "松林村",
+              "townCode": "10004060",
+              "geoId": "10004060011",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  2
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  4
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  2
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 23,
+                "ballots_cast": 10,
+                "valid_votes": 9,
+                "invalid_votes": 1
+              }
+            },
+            {
+              "id": "03:004:00:010:0157",
+              "originalReportingKey": "03:004:00:010:0157",
+              "nameOfficial": "雙溪村",
+              "townCode": "10004100",
+              "geoId": "10004100001",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  2
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  3
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  3
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 15,
+                "ballots_cast": 8,
+                "valid_votes": 8,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0158",
+              "originalReportingKey": "03:004:00:010:0158",
+              "nameOfficial": "大崎村",
+              "townCode": "10004100",
+              "geoId": "10004100002",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 2,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0159",
+              "originalReportingKey": "03:004:00:010:0159",
+              "nameOfficial": "三峰村",
+              "townCode": "10004100",
+              "geoId": "10004100003",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  2
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 3,
+                "ballots_cast": 2,
+                "valid_votes": 2,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0160",
+              "originalReportingKey": "03:004:00:010:0160",
+              "nameOfficial": "新城村",
+              "townCode": "10004100",
+              "geoId": "10004100004",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0161",
+              "originalReportingKey": "03:004:00:010:0161",
+              "nameOfficial": "寶斗村",
+              "townCode": "10004100",
+              "geoId": "10004100006",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 0,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0162",
+              "originalReportingKey": "03:004:00:010:0162",
+              "nameOfficial": "深井村",
+              "townCode": "10004100",
+              "geoId": "10004100005",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0163",
+              "originalReportingKey": "03:004:00:010:0163",
+              "nameOfficial": "寶山村",
+              "townCode": "10004100",
+              "geoId": "10004100008",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 3,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0164",
+              "originalReportingKey": "03:004:00:010:0164",
+              "nameOfficial": "油田村",
+              "townCode": "10004100",
+              "geoId": "10004100009",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 0,
+                "ballots_cast": 0,
+                "valid_votes": 0,
+                "invalid_votes": 0
+              }
+            },
+            {
+              "id": "03:004:00:010:0165",
+              "originalReportingKey": "03:004:00:010:0165",
+              "nameOfficial": "山湖村",
+              "townCode": "10004100",
+              "geoId": "10004100007",
+              "votes": [
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+                  1
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+                  0
+                ],
+                [
+                  "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+                  0
+                ]
+              ],
+              "statistics": {
+                "registered_voters": 1,
+                "ballots_cast": 1,
+                "valid_votes": 1,
+                "invalid_votes": 0
+              }
+            }
+          ],
+          "held": [],
+          "electionDate": "2008-01-12"
+        }
+      },
+      "holds": [
+        [
+          "尖石鄉",
+          "義興村、嘉樂村",
+          "combined; no split"
+        ]
+      ]
+    }
+  },
+  "summary": {
+    "mapLinks": 110,
+    "voteCells": 638,
+    "existingStats": 440,
+    "positive": 97,
+    "zero": 13,
+    "sourceFiles": 15,
+    "sourceRows": 911,
+    "parentChecks": 65,
+    "legalBoundaryIncrement": 0,
+    "newVoteCells": 0,
+    "newStatistics": 0
+  }
+}
