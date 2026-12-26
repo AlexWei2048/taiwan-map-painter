@@ -1117,9 +1117,15 @@ test('Jianshi judicial comparison is scoped to the 1998 township total', {timeou
  },i);
  await show(id);
  const box=p.locator('#historyJianshiDialog');await box.waitFor();
- assert.match(await box.innerText(),/江瑞乾\s+1,422\s+1,423/);
- assert.match(await box.innerText(),/未核到重行公告.*不据此标记当选/);
- assert.match(await box.innerText(),/有效票 3,776.*无效票 103/);
+ assert.match(await box.innerText(),/江瑞乾\s+1,423\s+1,422/);
+ assert.match(await box.innerText(),/重行公告未核，不标记当选/);
+ assert.match(await box.innerText(),/有效票 3,781.*无效票 98/);
+ assert.match(await p.locator('#historyDialogMessage').innerText(),/有效票 待核.*主表采用司法终审/);
+ const current=p.locator('#historyDialogRows tr');
+ assert.match(await current.filter({hasText:'曾效忠'}).innerText(),/1,422.*原当选无效/s);
+ assert.match(await current.filter({hasText:'江瑞乾'}).innerText(),/1,423.*待核/s);
+ assert.match(await current.filter({hasText:'谢应隆'}).innerText(),/—.*待核/s);
+ assert.equal(await current.locator('img[alt="当选"]').count(),0);
  await p.locator('#closeHistoryResult').click();
  await p.evaluate(()=>History2022View.openByElectionResult({title:'其他场次',message:'其他场次',rows:[]}));
  assert.equal(await box.count(),0);

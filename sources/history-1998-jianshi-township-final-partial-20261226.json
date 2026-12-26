@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "contestId": "1998-township:新竹县:regional:尖石乡",
+  "electionDate": "1998-01-24",
+  "oldEvidencePath": "sources/history-1998-jianshi-township-recount-20261204.json",
+  "oldEvidenceBlob": "0e92dd09f22ad09321bdf92a26db354d565eae66",
+  "researchPRs": [
+    413,
+    582
+  ],
+  "decidedDate": "1998-10-20",
+  "case": "臺灣高等法院87年度選上字第1號",
+  "caseFinal": true,
+  "originalProclamation": {
+    "date": "1998-01-31",
+    "documentNumber": "八七新縣選一字第二六九號"
+  },
+  "original": {
+    "registeredVoters": 5301,
+    "ballotsCast": 3879,
+    "validVotes": 3781,
+    "invalidVotes": 98,
+    "rows": [
+      [
+        1,
+        "曾效忠",
+        1424,
+        true
+      ],
+      [
+        2,
+        "謝應隆",
+        935,
+        false
+      ],
+      [
+        3,
+        "江瑞乾",
+        1422,
+        false
+      ]
+    ]
+  },
+  "judicial": {
+    "status": "final-court-partial-not-reproclaimed",
+    "rows": [
+      [
+        1,
+        "曾效忠",
+        1422,
+        false
+      ],
+      [
+        2,
+        "謝應隆",
+        null,
+        null
+      ],
+      [
+        3,
+        "江瑞乾",
+        1423,
+        null
+      ]
+    ],
+    "validVotes": null,
+    "invalidVotes": null,
+    "newWinnerAnnouncement": null,
+    "originalWinnerInvalidated": true,
+    "firstInstanceThirdCandidateVotes": 931,
+    "formalFullResultVerified": false,
+    "originalStatisticsOnly": true
+  },
+  "sources": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf",
+      "meeting": 250,
+      "bytes": 446385,
+      "sha256": "822d24ed41778ffea3144e7ce89f2edc7cccc17d5e8da516d3506f8c2ba5206d",
+      "pdfPages": [
+        5,
+        6,
+        13
+      ],
+      "printedPages": [
+        151,
+        152,
+        159
+      ],
+      "freshRetrieval": true,
+      "locator": "第5案：p5案由；p6二审十九争议票勘验，江1423、曾1422，曾当选无效确定；县政府八七府民行字第128801号函解除职务；p13重行审定决议。第5页背景初次票有自身异文，不取代独立原票。"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/30a0f6ad-1863-466e-8fff-f3e0745b9688.pdf",
+      "meeting": 278,
+      "bytes": 420553,
+      "sha256": "b59d3c96d63d06885e4aa9f17809b3443e049213f4c6833aa131e531684138bc",
+      "pdfPages": [
+        12
+      ],
+      "printedPages": [
+        146
+      ],
+      "freshRetrieval": true,
+      "locator": "原PDF文字层明确江1423、曾1422、原判无效确定；页面搜索摘要误作平票，勿采。"
+    },
+    {
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2C87%2C%E9%81%B8%E4%B8%8A%2C1%2C19981020%2C1",
+      "freshRetrieval": false,
+      "httpStatus": 503,
+      "locator": "司法直接站当前无法访问；仅以中选会明确记载终审案号、已确定状态及票数裁定。"
+    },
+    {
+      "url": "https://lawplayer.com/valuable-judgment/646b3ba1c3e2a9cc78b2dd10",
+      "freshRetrieval": false,
+      "httpStatus": 403,
+      "locator": "旧#413判决全文镜像指纹已存；当前搜索摘要与两CEC原件吻合，但本轮直接未成功，不认证第三票。"
+    }
+  ],
+  "limits": [
+    "原司法源旧记录的第三票931仅为第一审报告及旧算术推导，终审全文独立未重取，因此终审第三票/新有效无效明确null；旧推导版本保留于旧证据，不作为当届正式结果。",
+    "法院已确定原曾当选无效，CEC命重行审定；县志任职线索不能代替新公告，江新当选null。",
+    "原始投票人数、选举人和初次投票率仍有原件，现行显示必须标初次统计，不倒推出终审全部有效/无效。",
+    "不回写下级村/投开票所，不用两人票推合计或当选，非补选。"
+  ]
+}

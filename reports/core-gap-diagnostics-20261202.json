@@ -2249,7 +2249,28 @@
       "county": "新竹县",
       "year": 1998,
       "status": "conflict",
-      "coreGaps": [],
+      "coreGaps": [
+        [
+          "winner_count",
+          12,
+          13
+        ],
+        [
+          "valid_reconcile",
+          12,
+          13
+        ],
+        [
+          "votes",
+          34,
+          35
+        ],
+        [
+          "elected",
+          33,
+          35
+        ]
+      ],
       "rosterVerified": true,
       "direct": [
         {
@@ -2288,13 +2309,69 @@
         "extraCandidates": []
       },
       "verificationSummary": {
-        "passed": 1,
-        "conflicts": 0,
+        "passed": 0,
+        "conflicts": 1,
         "unread": 0,
         "total": 1
       },
-      "metrics": [],
-      "verificationConflicts": []
+      "metrics": [
+        {
+          "key": "winner_count",
+          "label": "当选人数与席次",
+          "group": "core",
+          "complete": 12,
+          "total": 13
+        },
+        {
+          "key": "valid_reconcile",
+          "label": "候选人票数与有效票对账",
+          "group": "core",
+          "complete": 12,
+          "total": 13
+        },
+        {
+          "key": "valid_votes",
+          "label": "有效票",
+          "group": "statistics",
+          "complete": 12,
+          "total": 13
+        },
+        {
+          "key": "invalid_votes",
+          "label": "无效票",
+          "group": "statistics",
+          "complete": 12,
+          "total": 13
+        },
+        {
+          "key": "profile",
+          "label": "完整投票概况",
+          "group": "statistics",
+          "complete": 12,
+          "total": 13
+        },
+        {
+          "key": "votes",
+          "label": "候选人得票",
+          "group": "core",
+          "complete": 34,
+          "total": 35
+        },
+        {
+          "key": "elected",
+          "label": "当选标记",
+          "group": "core",
+          "complete": 33,
+          "total": 35
+        }
+      ],
+      "verificationConflicts": [
+        {
+          "kind": "candidate_records",
+          "expected": "35 条逐人记录",
+          "actual": "35 条逐人记录"
+        }
+      ]
     },
     {
       "office": "township",

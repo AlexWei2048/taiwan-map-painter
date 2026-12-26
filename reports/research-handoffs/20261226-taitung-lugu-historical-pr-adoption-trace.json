@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "scope": "Historical PR adoption trace, candidate pending formal deployment and independent website verification",
+  "candidate": "6813e10d5851cddb3af189bd53d3b2ffd6dd5fe1",
+  "original": [
+    {
+      "n": 440,
+      "head": "9128ea69dbd01c1e58d05417fd60905bb246d369",
+      "state": "open",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261208-taitung-1999-2000-council-evidence.md",
+          "sha": "6df7c95346169cc822ca9da954fd5f640a547b40",
+          "status": "added"
+        },
+        {
+          "path": "reports/research-handoffs/20261209-taitung-1999-d2-winner.md",
+          "sha": "f1fd0fbbfc79fae3cbcbc5c7907513abdc526988",
+          "status": "added"
+        },
+        {
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/1999-d2-winner-evidence.json",
+          "sha": "785dd6d5d34d42dcbe6f1a6aad0ebf1b975fc539",
+          "status": "added"
+        },
+        {
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/2000-d10-poll-date-replay.json",
+          "sha": "116d0390c5754afd989747dcde0859dd50c04ff2",
+          "status": "added"
+        },
+        {
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/evidence.json",
+          "sha": "7c43a74162a1c5b25834092581e7ce053eb62ba5",
+          "status": "added"
+        },
+        {
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/raw/cec-meeting-271.pdf",
+          "sha": "2bde702873682f80516ee47f9f71eb9fd35f08f2",
+          "status": "added"
+        },
+        {
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/verify-poll-date-replay.py",
+          "sha": "ceb721f8000775337b6271f1f37e7a30fafcf60d",
+          "status": "added"
+        },
+        {
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/verify.py",
+          "sha": "fc6d801d9f33c4afd30372f121ec8bcd1273101c",
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "n": 544,
+      "head": "f86459b49bf0a5538b4c7514dec26b30629f3b1e",
+      "state": "closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261209-1995-taitung-d13-winner.md",
+          "sha": "53a8fa7227d929d0f11b7e1a26dc5000694d6ceb",
+          "status": "added"
+        },
+        {
+          "path": "sources/history-expansion/research/1995-taitung-d13-by-election-winner/evidence.json",
+          "sha": "09618a13a3f85e047a7acc1ea959e6d4273fa693",
+          "status": "added"
+        }
+      ]
+    },
+    {
+      "n": 472,
+      "head": "f5f5731225df3bc7d315bedbb370ed682f304f01",
+      "state": "closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261208-1992-lugu-township-by-election.md",
+          "sha": "ffab7bbe7f78ec98893b578dd95cecc18621c8e5",
+          "status": "added"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-lugu-township-by-election/check.py",
+          "sha": "478319bafc7545fd90227c4a45703366ae3cc8bc",
+          "status": "added"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json",
+          "sha": "4ebee0bc23a09317e952a3111d43ff05f2aa57f4",
+          "status": "added"
+        }
+      ]
+    }
+  ],
+  "retainedFiles": [
+    {
+      "pr": 440,
+      "path": "reports/research-handoffs/20261208-taitung-1999-2000-council-evidence.md",
+      "original": "6df7c95346169cc822ca9da954fd5f640a547b40",
+      "actual": null,
+      "exact": false
+    },
+    {
+      "pr": 440,
+      "path": "reports/research-handoffs/20261209-taitung-1999-d2-winner.md",
+      "original": "f1fd0fbbfc79fae3cbcbc5c7907513abdc526988",
+      "actual": null,
+      "exact": false
+    },
+    {
+      "pr": 440,
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/1999-d2-winner-evidence.json",
+      "original": "785dd6d5d34d42dcbe6f1a6aad0ebf1b975fc539",
+      "actual": null,
+      "exact": false
+    },
+    {
+      "pr": 440,
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/2000-d10-poll-date-replay.json",
+      "original": "116d0390c5754afd989747dcde0859dd50c04ff2",
+      "actual": null,
+      "exact": false
+    },
+    {
+      "pr": 440,
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/evidence.json",
+      "original": "7c43a74162a1c5b25834092581e7ce053eb62ba5",
+      "actual": "7c43a74162a1c5b25834092581e7ce053eb62ba5",
+      "exact": true
+    },
+    {
+      "pr": 440,
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/verify-poll-date-replay.py",
+      "original": "ceb721f8000775337b6271f1f37e7a30fafcf60d",
+      "actual": null,
+      "exact": false
+    },
+    {
+      "pr": 440,
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/verify.py",
+      "original": "fc6d801d9f33c4afd30372f121ec8bcd1273101c",
+      "actual": null,
+      "exact": false
+    },
+    {
+      "pr": 544,
+      "path": "reports/research-handoffs/20261209-1995-taitung-d13-winner.md",
+      "original": "53a8fa7227d929d0f11b7e1a26dc5000694d6ceb",
+      "actual": "53a8fa7227d929d0f11b7e1a26dc5000694d6ceb",
+      "exact": true
+    },
+    {
+      "pr": 544,
+      "path": "sources/history-expansion/research/1995-taitung-d13-by-election-winner/evidence.json",
+      "original": "09618a13a3f85e047a7acc1ea959e6d4273fa693",
+      "actual": "09618a13a3f85e047a7acc1ea959e6d4273fa693",
+      "exact": true
+    },
+    {
+      "pr": 472,
+      "path": "reports/research-handoffs/20261208-1992-lugu-township-by-election.md",
+      "original": "ffab7bbe7f78ec98893b578dd95cecc18621c8e5",
+      "actual": "ffab7bbe7f78ec98893b578dd95cecc18621c8e5",
+      "exact": true
+    },
+    {
+      "pr": 472,
+      "path": "sources/history-expansion/research/1992-lugu-township-by-election/check.py",
+      "original": "478319bafc7545fd90227c4a45703366ae3cc8bc",
+      "actual": "478319bafc7545fd90227c4a45703366ae3cc8bc",
+      "exact": true
+    },
+    {
+      "pr": 472,
+      "path": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json",
+      "original": "4ebee0bc23a09317e952a3111d43ff05f2aa57f4",
+      "actual": "4ebee0bc23a09317e952a3111d43ff05f2aa57f4",
+      "exact": true
+    }
+  ],
+  "restoreOnlyOriginalD2Source": [
+    {
+      "path": "reports/research-handoffs/20261209-taitung-1999-d2-winner.md",
+      "blob": "f1fd0fbbfc79fae3cbcbc5c7907513abdc526988"
+    },
+    {
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/1999-d2-winner-evidence.json",
+      "blob": "785dd6d5d34d42dcbe6f1a6aad0ebf1b975fc539"
+    }
+  ],
+  "rows": [
+    {
+      "researchPR": 544,
+      "contestId": "by:council:1995-09-23:台东县:13",
+      "term": 13,
+      "districtNumber": 13,
+      "date": "1995-09-23",
+      "electionNoticeDate": "1995-08-10",
+      "chronologyPage": 8,
+      "name": "林忠平",
+      "priorElected": null,
+      "elected": true,
+      "primaryResultSource": "ncl1995Result",
+      "sameBookInductionSource": "ncl1995Oath",
+      "formalWinnerNoticeLocated": false,
+      "formalWinnerNoticeDate": null,
+      "otherCandidatesUnknown": true
+    },
+    {
+      "researchPR": 440,
+      "contestId": "by:council:1999-06-26:台东县:2",
+      "term": 14,
+      "districtNumber": 2,
+      "date": "1999-06-26",
+      "electionNoticeDate": "1999-05-10",
+      "chronologyPage": 11,
+      "name": "張清忠",
+      "priorElected": null,
+      "elected": true,
+      "primaryResultSource": "ncl1999Result",
+      "formalWinnerNoticeLocated": false,
+      "formalWinnerNoticeDate": null,
+      "otherCandidatesUnknown": true
+    },
+    {
+      "researchPR": 472,
+      "contestId": "by:township:1992-10-03:南投县:鹿谷鄉",
+      "term": 11,
+      "districtNumber": null,
+      "date": "1992-10-03",
+      "name": "林民政",
+      "priorElected": null,
+      "elected": true,
+      "primaryResultSource": "lugu",
+      "formalWinnerNoticeLocated": false,
+      "formalWinnerNoticeDate": null,
+      "otherCandidatesUnknown": true,
+      "existingStatisticsReplayed": [
+        15181,
+        9709,
+        9582,
+        127
+      ],
+      "existingStatisticsNetIncrease": 0,
+      "expectedCandidates": 4,
+      "genderAlreadyKnown": "男"
+    }
+  ],
+  "rootIndependentReplay": {
+    "path": "reports/research-handoffs/20261226-taitung-lugu-independent-root-replay.json",
+    "blob": "1e1acf7eb7405a273f1b62b820f65d21320f29dd"
+  },
+  "scopeCompatibility": {
+    "path": "reports/research-handoffs/20261226-1391-by-election-three-winners-scope-compatibility-5cc9a0fe.json",
+    "blob": "f8316c249abd4892bd9df81b836353b29bf41793"
+  },
+  "actualCandidateRuntime": {
+    "priorPartialKnownWinners": 59,
+    "newPartialKnownWinners": 62,
+    "other170ContestsUnchanged": true,
+    "existingLuguFourStatisticsReplayedNotNew": true
+  },
+  "retainedTaskIds": [
+    "by:council:2000-04-08:台东县:10#tickets",
+    "by:council:1999-06-26:台东县:2#tickets",
+    "by:council:1995-09-23:台东县:13#tickets",
+    "by:township:1992-10-03:南投县:鹿谷鄉#tickets"
+  ],
+  "limits": [
+    "#440 remains open: 1999 narrow winner use only; original 2000 D10 second scope and full formal results still pending, no closure.",
+    "#544 and #472 are already closed: actual adoption of one winner each only, not complete original PR adoption or new closure.",
+    "#627 original gender remains exact; independent #472 archive provides separate winner evidence. Existing tickets task remains."
+  ]
+}

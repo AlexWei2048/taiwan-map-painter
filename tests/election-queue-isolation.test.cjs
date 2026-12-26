@@ -34,12 +34,13 @@ test('by-election queue cannot silently lose tasks or mix unrelated contest IDs'
  assert.throws(()=>buildQueue({...a,tasks:[{...a.tasks[0],id:'1994:regular'},...a.tasks.slice(1)]}),/identity/);
 });
 
-// Local history is not a formal election return.
-test('1995 Taitung D13 gazetteer lead remains partial and cannot award official seats',()=>{
- const id="by:council:1995-09-23:台东县:13",c=manifest.contests.find(c=>c.id===id),p=c.partial_candidate_returns,r=p.rows[0];
- assert.equal(r.name,'林忠平');assert.equal(r.reportedElected,true);assert.equal(r.elected,null);assert.equal(r.votes,null);assert.equal(c.seats,null);assert.equal(c.candidates,null);assert.equal(c.turnout,null);assert.equal(p.rosterComplete,false);
- const report=By.completeness(By.activeManifest(manifest)),entry=report.records.find(r=>r.id===id);assert.equal(entry.tickets,'pending');assert.equal(entry.partialRoster.knownWinners,0);assert.ok(report.tasks.some(t=>t.id===id&&t.field==='tickets'));
- const wrong=structuredClone(manifest);wrong.contests.find(c=>c.id===id).partial_candidate_returns.rows[0].elected=true;assert.ok(By.validate(By.activeManifest(wrong)).some(x=>x.includes(id)));
+// A narrow, independently replayed county-history winner is not a complete election return.
+test('1995 Taitung D13 verified single winner remains partial and cannot award official seats',()=>{
+ const id="by:council:1995-09-23:台东县:13",c=manifest.contests.find(c=>c.id===id),p=c.partial_candidate_returns,r=p.rows[0],proof=p.retrospectiveWinnerAdjudication;
+ assert.equal(r.name,'林忠平');assert.equal(r.reportedElected,true);assert.equal(r.elected,true);assert.equal(r.votes,null);assert.equal(c.seats,null);assert.equal(c.candidates,null);assert.equal(c.turnout,null);assert.equal(c.geometry,null);assert.equal(c.status,'catalog-only');assert.equal(p.rosterComplete,false);
+ assert.equal(proof.method,'county-history-result-official-chronology-replayed');assert.equal(proof.officialWinnerNoticeLocated,false);assert.equal(proof.officialWinnerNoticeDate,null);assert.equal(By.candidateRows(c),null);assert.equal(By.mapStatus([c],JSON.stringify([c.office,c.county,c.electorate,c.district])),'missing');
+ const report=By.completeness(By.activeManifest(manifest)),entry=report.records.find(r=>r.id===id);assert.equal(entry.tickets,'pending');assert.equal(entry.partialRoster.knownWinners,1);assert.ok(report.tasks.some(t=>t.id===id&&t.field==='tickets'));
+ const wrong=structuredClone(manifest);delete wrong.contests.find(c=>c.id===id).partial_candidate_returns.retrospectiveWinnerAdjudication;assert.ok(By.validate(By.activeManifest(wrong)).some(x=>x.includes(id)));
 });
 
 // Exact candidate sum is not an independently printed turnout statistic.
@@ -48,7 +49,20 @@ test('2007 Baisha derived valid votes preserve incomplete coverage',()=>{
  assert.deepEqual(c.candidates,g.candidates);assert.deepEqual(c.partial_turnout,g.partial_turnout);assert.equal(c.candidates[0].gender,'男');assert.equal(c.candidates[1].gender,null);assert.equal(c.partial_turnout.valid,c.candidates.reduce((n,r)=>n+r.votes,0));assert.equal(c.partial_turnout.invalid,null);assert.equal(c.turnout,null);
  const report=By.completeness(By.activeManifest(manifest));assert.equal(report.records.find(r=>r.id===id).turnout,'pending');assert.ok(report.tasks.some(t=>t.id===id&&t.field==='gender'));assert.ok(report.tasks.some(t=>t.id===id&&t.field==='turnout'));
  const wrong=structuredClone(manifest);wrong.contests.find(c=>c.id===id).partial_turnout.valid++;assert.ok(By.validate(wrong).some(x=>x.includes(id)));
- const tair=manifest.contests.find(c=>c.id==='by:council:1995-09-23:台东县:13'),archive=require('../sources/history-by-election-gazette-returns.json')[tair.id];assert.deepEqual(archive.catalog.partial_candidate_returns,tair.partial_candidate_returns);
+ // Baisha mutations cannot change any of the three independently adjudicated partial winners.
+ const ids=['by:council:1995-09-23:台东县:13','by:council:1999-06-26:台东县:2','by:township:1992-10-03:南投县:鹿谷鄉'],archives=require('../sources/history-by-election-gazette-returns.json');
+ for(const x of ids){
+  const c=manifest.contests.find(y=>y.id===x),p=c.partial_candidate_returns;
+  assert.deepEqual(wrong.contests.find(y=>y.id===x),c);
+  assert.equal(p.rows[0].elected,true);assert.equal(p.rows[0].votes,null);assert.equal(p.rosterComplete,false);assert.equal(c.status,'catalog-only');assert.equal(c.seats,null);assert.equal(c.geometry,null);assert.equal(p.retrospectiveWinnerAdjudication.officialWinnerNoticeLocated,false);
+  assert.ok(report.tasks.some(t=>t.id===x&&t.field==='tickets'));
+  // Preserve the old archive as evidence; only the scoped winner adjudication differs.
+  const archived=archives[x]?.catalog?.partial_candidate_returns;
+  if(x!==ids[1]){
+   assert.ok(archived);assert.equal(archived.rows[0].elected,null);assert.ok(p.priorNotes.startsWith(archived.notes));
+   const normalized=structuredClone(p.rows[0]);assert.equal(normalized.winnerSourcePrior,archived.rows[0].winnerSource);normalized.winnerSource=normalized.winnerSourcePrior;normalized.winnerSourceStatus=archived.rows[0].winnerSourceStatus;normalized.elected=null;delete normalized.winnerSourcePrior;delete normalized.winnerAdjudicationEvidenceReport;assert.deepEqual(normalized,archived.rows[0]);
+  }
+ }
 });
 
 // Cross-term gender evidence must not fill recommendation or close the remaining task.

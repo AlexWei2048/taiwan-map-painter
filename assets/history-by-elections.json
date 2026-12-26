@@ -27259,7 +27259,7 @@
           {
             "name": "張清忠",
             "reportedElected": true,
-            "elected": null,
+            "elected": true,
             "gender": null,
             "incumbent": null,
             "number": null,
@@ -27267,11 +27267,30 @@
             "votes": null,
             "source": "https://tm.ncl.edu.tw/article?u=017_042_0000426499",
             "winnerSource": "https://tm.ncl.edu.tw/article?u=017_042_0000426499",
-            "winnerSourceStatus": "county-chronicle-reported-official-return-pending",
-            "evidenceReport": "sources/history-expansion/research/1999-taitung-d2-440/chronicle-replay.json"
+            "winnerSourceStatus": "county-history-result-official-chronology-replayed",
+            "evidenceReport": "sources/history-expansion/research/1999-taitung-d2-440/chronicle-replay.json",
+            "winnerSourcePrior": "https://tm.ncl.edu.tw/article?u=017_042_0000426499",
+            "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json"
           }
         ],
-        "notes": "臺東縣政府《臺東縣史》下冊記載張清忠當選；中選會資料僅確認補選日期及選區。尚無正式當選公告或候選人票表；不補正式當選、得票及其他候選欄位。"
+        "notes": "县政府县志结果条目与中选会同届同区补选日期原件相互印证，此当选人单项已核；签章公告、完整名册与票表待查。",
+        "retrospectiveWinnerAdjudication": {
+          "method": "county-history-result-official-chronology-replayed",
+          "pollingDate": "1999-06-26",
+          "term": 14,
+          "districtNumber": 2,
+          "officialWinnerNoticeLocated": false,
+          "officialWinnerNoticeDate": null,
+          "resultSource": "https://tm.ncl.edu.tw/article?u=017_042_0000426499",
+          "resultTextSHA256": "e55270f599a256dd3c231e0740eb1c948c2ab7c7575529d1abb9ea4edd1ca6c6",
+          "inductionSource": null,
+          "inductionTextSHA256": null,
+          "chronologySource": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+          "chronologySHA256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+          "chronologyPage": 11,
+          "evidenceReport": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json"
+        },
+        "priorNotes": "臺東縣政府《臺東縣史》下冊記載張清忠當選；中選會資料僅確認補選日期及選區。尚無正式當選公告或候選人票表；不補正式當選、得票及其他候選欄位。 2026-12-26：本轮独立实取县政府出版县志原条目及中选会场次大事纪，狭义裁定该候选当选；县志非当届签章当选公告，其他候选票、号次、性别、推荐、现任、统计、应补席及边界等未知不变。"
       },
       "turnout": null,
       "geometry": null,
@@ -27288,7 +27307,7 @@
         ],
         "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
       },
-      "source_notes": "中选会选举大事纪记载：1999-05-10发布选举公告；这不是当选公告，公告原张尚待查。",
+      "source_notes": "中选会选举大事纪记载：1999-05-10发布选举公告；这不是当选公告，公告原张尚待查。 2026-12-26：县政府出版县志结果条目与中选会同届同区补选日期独立复取并相印证；当选仅采此具名候选，签章公告及完整票表待核。",
       "catalogVerification": {
         "electionNotice": {
           "date": "1999-05-10",
@@ -28704,7 +28723,7 @@
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
-        "notes": "2026-12-09：#544 台东县志数字条目载林忠平补选当选，同书宣誓条目互证；主聊天复查检索索引取得宣誓条目文字，结果条目正文及中选会大事纪原页本轮未重取。仅记地方志所载当选线索，正式当选公告、候选名录、得票、性别、推荐、当届现任、法定范围、席次和投票统计仍待核；1998同名同区资料不移填。",
+        "notes": "县政府县志结果条目与中选会同届同区补选日期原件相互印证，此当选人单项已核；签章公告、完整名册与票表待查。",
         "rows": [
           {
             "number": null,
@@ -28712,17 +28731,36 @@
             "gender": null,
             "party": null,
             "votes": null,
-            "elected": null,
+            "elected": true,
             "incumbent": null,
             "reportedElected": true,
             "source": "https://tm.ncl.edu.tw/article?u=017_039_0000410931",
-            "winnerSource": "https://tm.ncl.edu.tw/article?u=017_039_0000410952",
-            "winnerSourceStatus": "county-history-reported-primary-pending",
-            "evidenceReport": "sources/history-expansion/research/1995-taitung-d13-by-election-winner/evidence.json"
+            "winnerSource": "https://tm.ncl.edu.tw/article?u=017_039_0000410931",
+            "winnerSourceStatus": "county-history-result-official-chronology-replayed",
+            "evidenceReport": "sources/history-expansion/research/1995-taitung-d13-by-election-winner/evidence.json",
+            "winnerSourcePrior": "https://tm.ncl.edu.tw/article?u=017_039_0000410952",
+            "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json"
           }
-        ]
+        ],
+        "retrospectiveWinnerAdjudication": {
+          "method": "county-history-result-official-chronology-replayed",
+          "pollingDate": "1995-09-23",
+          "term": 13,
+          "districtNumber": 13,
+          "officialWinnerNoticeLocated": false,
+          "officialWinnerNoticeDate": null,
+          "resultSource": "https://tm.ncl.edu.tw/article?u=017_039_0000410931",
+          "resultTextSHA256": "19a07ecbd8f2bc6b674ffde77836aa76e9607e55c3cbec943962df4b73993996",
+          "inductionSource": "https://tm.ncl.edu.tw/article?u=017_039_0000410952",
+          "inductionTextSHA256": "7d7459dc1728a764c90c089395903fe33705a3b927db9e757ce70a85b7e5183e",
+          "chronologySource": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+          "chronologySHA256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+          "chronologyPage": 8,
+          "evidenceReport": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json"
+        },
+        "priorNotes": "2026-12-09：#544 台东县志数字条目载林忠平补选当选，同书宣誓条目互证；主聊天复查检索索引取得宣誓条目文字，结果条目正文及中选会大事纪原页本轮未重取。仅记地方志所载当选线索，正式当选公告、候选名录、得票、性别、推荐、当届现任、法定范围、席次和投票统计仍待核；1998同名同区资料不移填。 2026-12-26：本轮独立实取县政府出版县志原条目及中选会场次大事纪，狭义裁定该候选当选；县志非当届签章当选公告，其他候选票、号次、性别、推荐、现任、统计、应补席及边界等未知不变。"
       },
-      "source_notes": "2026-12-09：#544 台东县志数字条目载林忠平补选当选，同书宣誓条目互证；主聊天复查检索索引取得宣誓条目文字，结果条目正文及中选会大事纪原页本轮未重取。仅记地方志所载当选线索，正式当选公告、候选名录、得票、性别、推荐、当届现任、法定范围、席次和投票统计仍待核；1998同名同区资料不移填。",
+      "source_notes": "2026-12-09：#544 台东县志数字条目载林忠平补选当选，同书宣誓条目互证；主聊天复查检索索引取得宣誓条目文字，结果条目正文及中选会大事纪原页本轮未重取。仅记地方志所载当选线索，正式当选公告、候选名录、得票、性别、推荐、当届现任、法定范围、席次和投票统计仍待核；1998同名同区资料不移填。 2026-12-26：县政府出版县志结果条目与中选会同届同区补选日期独立复取并相印证；当选仅采此具名候选，签章公告及完整票表待核。",
       "catalogVerification": {
         "electionNotice": {
           "date": "1995-08-10",
@@ -29319,11 +29357,11 @@
       "electorate": "regional",
       "source_url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
       "catalogSourceType": "supplemental-official-return",
-      "source_notes": "2026-12-08：采纳蛋卷研究 #472。南投县政府96年统计要览表3-11、工作表3-11-1第10行（印3-28页）明载第11届鹿谷乡长补选日期、参选4人、林民政及四项统计；原始工作表和汇整表相同，非两个独立来源。本轮复阅县政府出版入口并复算转录，RAR原件未能独立重取，沿用研究原件指纹。林民政为汇编所载胜者，正式当选公告未获，正式当选标记留空。完整候选票表、号次、性别、推荐、现任与当届范围仍待查。 2026-12-11：蛋卷#627读取2005当届官方议员公报第8号，性别男，经历为鹿谷第11、12届乡长，准确对应1992第11届补选；本轮独立检索2026玉山电子报明确林哲生为前鹿谷乡长林民政与吴瑞芳之子，联合新闻亦证实亲属关系。2005公报已定位但截图失败，2004名单网页未命中姓名，沿用研究指纹与转录，不声称独立复验。政大及TaiwanVotes当届未逐项查，1992中选会原件未取得，不移植异届推荐或号次。",
+      "source_notes": "2026-12-08：采纳蛋卷研究 #472。南投县政府96年统计要览表3-11、工作表3-11-1第10行（印3-28页）明载第11届鹿谷乡长补选日期、参选4人、林民政及四项统计；原始工作表和汇整表相同，非两个独立来源。本轮复阅县政府出版入口并复算转录，RAR原件未能独立重取，沿用研究原件指纹。林民政为汇编所载胜者，正式当选公告未获，正式当选标记留空。完整候选票表、号次、性别、推荐、现任与当届范围仍待查。 2026-12-11：蛋卷#627读取2005当届官方议员公报第8号，性别男，经历为鹿谷第11、12届乡长，准确对应1992第11届补选；本轮独立检索2026玉山电子报明确林哲生为前鹿谷乡长林民政与吴瑞芳之子，联合新闻亦证实亲属关系。2005公报已定位但截图失败，2004名单网页未命中姓名，沿用研究指纹与转录，不声称独立复验。政大及TaiwanVotes当届未逐项查，1992中选会原件未取得，不移植异届推荐或号次。 2026-12-26：原RAR及成员SHA完全匹配，现有四统计获原件独立重放证据；新增林民政当选一项，签章公告及完整候选票待核。",
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": 4,
-        "notes": "2026-12-08：采纳蛋卷研究 #472。南投县政府96年统计要览表3-11、工作表3-11-1第10行（印3-28页）明载第11届鹿谷乡长补选日期、参选4人、林民政及四项统计；原始工作表和汇整表相同，非两个独立来源。本轮复阅县政府出版入口并复算转录，RAR原件未能独立重取，沿用研究原件指纹。林民政为汇编所载胜者，正式当选公告未获，正式当选标记留空。完整候选票表、号次、性别、推荐、现任与当届范围仍待查。 2026-12-11：蛋卷#627读取2005当届官方议员公报第8号，性别男，经历为鹿谷第11、12届乡长，准确对应1992第11届补选；本轮独立检索2026玉山电子报明确林哲生为前鹿谷乡长林民政与吴瑞芳之子，联合新闻亦证实亲属关系。2005公报已定位但截图失败，2004名单网页未命中姓名，沿用研究指纹与转录，不声称独立复验。政大及TaiwanVotes当届未逐项查，1992中选会原件未取得，不移植异届推荐或号次。",
+        "notes": "县政府统计要览原件及四项原值已复验，林民政当选单项已核；正式签章公告、其余候选和完整票表待查。",
         "rows": [
           {
             "number": null,
@@ -29331,12 +29369,12 @@
             "gender": "男",
             "party": null,
             "votes": null,
-            "elected": null,
+            "elected": true,
             "incumbent": null,
             "source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
             "reportedElected": true,
-            "winnerSource": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
-            "winnerSourceStatus": "official-retrospective-summary-formal-notice-pending",
+            "winnerSource": "https://www.nantou.gov.tw/getfile.php?path=upload%2F100565_1.rar",
+            "winnerSourceStatus": "county-yearbook-result-original-member-replayed",
             "evidenceReport": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json",
             "genderSource": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/16%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC4%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
             "genderSourceStatus": "cross-term-official-profile-research-transcription-corroborated",
@@ -29348,9 +29386,33 @@
               "reviewer": "Chat",
               "reviewedAt": "2026-12-11",
               "externalSource": "https://yushan-news.com/%E5%8F%B0%E7%81%A3%E5%90%8C%E9%84%89%E6%9C%83%E9%95%B7%E6%9E%97%E5%93%B2%E7%94%9F%E9%B9%BF%E8%B0%B7%E7%AB%B6%E7%B8%BD%E6%88%90%E7%AB%8B-%E8%AA%93%E8%A8%80%E7%A7%91%E6%8A%80%E5%89%B5%E6%96%B0%E7%B9%81%E6%A6%AE%E7%AB%B9%E9%B9%BF/"
-            }
+            },
+            "winnerSourcePrior": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json"
           }
-        ]
+        ],
+        "retrospectiveWinnerAdjudication": {
+          "method": "county-yearbook-result-original-member-replayed",
+          "pollingDate": "1992-10-03",
+          "term": 11,
+          "districtNumber": null,
+          "officialWinnerNoticeLocated": false,
+          "officialWinnerNoticeDate": null,
+          "resultSource": "https://www.nantou.gov.tw/getfile.php?path=upload%2F100565_1.rar",
+          "archiveSHA256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+          "memberSHA256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+          "memberCRC32": "1bada754",
+          "sheet": "3-11-1",
+          "excelRow": 10,
+          "statistics": [
+            15181,
+            9709,
+            9582,
+            127
+          ],
+          "evidenceReport": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json"
+        },
+        "priorNotes": "2026-12-08：采纳蛋卷研究 #472。南投县政府96年统计要览表3-11、工作表3-11-1第10行（印3-28页）明载第11届鹿谷乡长补选日期、参选4人、林民政及四项统计；原始工作表和汇整表相同，非两个独立来源。本轮复阅县政府出版入口并复算转录，RAR原件未能独立重取，沿用研究原件指纹。林民政为汇编所载胜者，正式当选公告未获，正式当选标记留空。完整候选票表、号次、性别、推荐、现任与当届范围仍待查。 2026-12-11：蛋卷#627读取2005当届官方议员公报第8号，性别男，经历为鹿谷第11、12届乡长，准确对应1992第11届补选；本轮独立检索2026玉山电子报明确林哲生为前鹿谷乡长林民政与吴瑞芳之子，联合新闻亦证实亲属关系。2005公报已定位但截图失败，2004名单网页未命中姓名，沿用研究指纹与转录，不声称独立复验。政大及TaiwanVotes当届未逐项查，1992中选会原件未取得，不移植异届推荐或号次。 2026-12-26：政府统计年鉴原RAR及XLS成员SHA精确复验，直接读原行确证四项现有统计及林民政当选；这不是签章当选公告，完整候选票表、号次等未知不改。"
       },
       "partial_turnout": {
         "status": "official-retrospective-summary",
@@ -29362,8 +29424,18 @@
         "sources": [
           "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565"
         ],
-        "notes": "县级官方统计要览所载乡级四项完整，已复算票数等式；候选人总票待原始票表复核，不升级核心完整。",
-        "evidenceReport": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json"
+        "notes": "县级官方统计要览所载乡级四项完整，已复算票数等式；候选人总票待原始票表复核，不升级核心完整。 本轮原件重放完全一致，原四项值不变。",
+        "evidenceReport": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json",
+        "originalReplay": {
+          "method": "county-yearbook-result-original-member-replayed",
+          "source": "https://www.nantou.gov.tw/getfile.php?path=upload%2F100565_1.rar",
+          "archiveSHA256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+          "memberSHA256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+          "memberCRC32": "1bada754",
+          "sheet": "3-11-1",
+          "excelRow": 10,
+          "evidenceReport": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json"
+        }
       },
       "turnout_source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
       "status": "catalog-only",

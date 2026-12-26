@@ -3038,14 +3038,31 @@ function checkedMatsu1991(s){
  if(!r||u.county!==s.county||u.countyCode!==s.countyCode||u.sourceCode!==null||u.townCode!==r[0]||u.nameOfficial!==r[1]||u.unitType!==r[2]||u.sourceRow!==r[3]||(m[u.id]??null)!==r[4]||JSON.stringify(c[u.id]??null)!==JSON.stringify(r[5])||JSON.stringify(u.referenceMemberNames)!==JSON.stringify(r[6])||JSON.stringify(members)!==JSON.stringify(r[7])||members.some(k=>!k.startsWith(u.townCode)))return false;claims.push(...members)}
  return claims.length===22&&new Set(claims).size===22;
 }
+const matsu1991TopologyDescriptor=Object.freeze({"file":"assets/village-history/2011-01-01/09007-1991-three-original-groups-reference.json","sha256":"53df45c4dce51b2aa969d9c390e36f44169d21dfaa8c30d8d9fdfcc84d545369","proofFile":"reports/research-handoffs/20261226-1991-matsu-three-original-groups-reference/proof.json","proofSHA256":"1ea83f9c286f0cbd61fe07d5d90680e37fd034d91b25a104e8cd8ca7c4d114b5","date":"2011-01-01","exactElectionDayBoundary":false});
+const matsu1991TopologyRows=Object.freeze({"matsu:1991:assembly:0004":["09007010004","清水村","09007010","village",["09007010004"]],"matsu:1991:assembly:0005":["09007010005+09007010006","仁愛、津沙村","09007010","combined",["09007010005","09007010006"]],"matsu:1991:assembly:0006":["09007010007+09007010008+09007010009","馬祖、珠螺、四維","09007010","combined",["09007010007","09007010008","09007010009"]]});
+function checkedMatsu1991Topology(s){
+ const a=s?.matsu1991TopologySupplement,p=matsu1991TopologyDescriptor;if(!a||!checkedMatsu1991(s)||Object.keys(p).some(k=>a[k]!==p[k]))return false;
+ const {unitCodes:u,combinedCodes:c}=a;if(!u||!c||Object.keys(u).length!==1||Object.keys(c).length!==2)return false;
+ return Object.entries(matsu1991TopologyRows).every(([id,[g,n,t,type,m]])=>{const x=s.units.find(v=>v.id===id);return x&&x.nameOfficial===n&&x.townCode===t&&x.unitType===type&&(type==='village'?u[id]===g&&!Object.hasOwn(c,id):!Object.hasOwn(u,id)&&JSON.stringify(c[id])===JSON.stringify(m));});
+}
+function matsu1991TopologyMatches(s,features){
+ const single=new Map(),combined=new Map();if(!checkedMatsu1991Topology(s))return {single,combined};
+ const by=new Map(features.map(f=>[f.id,f]));if(by.size!==features.length)return {single,combined};
+ for(const [id,[k,n,t,type,m]] of Object.entries(matsu1991TopologyRows)){
+  const x=by.get(k),u=s.units.find(v=>v.id===id);if(!x||x.county!==s.county||x.townId!==t||x.townOfficial!==u.townOfficial||x.nameOfficial!==n||x.referenceDate!=='2011-01-01'||x.exactElectionDayBoundary!==false||!x.d||x.d[0]!=='M'||!x.d.endsWith('Z')||!x.box.every(Number.isFinite))return {single:new Map(),combined:new Map()};
+  if(type==='village'){if(x.geoOriginalId!==k||x.wholeGroupOnly)return {single:new Map(),combined:new Map()};single.set(id,x);}else{if(x.wholeGroupOnly!==true||JSON.stringify(x.memberIds)!==JSON.stringify(m)||m.some(j=>by.has(j)))return {single:new Map(),combined:new Map()};combined.set(id,{...x,id,memberIds:m});}
+ }
+ return {single,combined};
+}
 function matsu1991Plan(registry,s){const pending={status:'boundary_pending',version:null,date:null,files:[]};if(!checkedMatsu1991(s))return pending;
  const file='assets/village-history/2011-01-01/09007-2001-legislative-reference.json',hash='9ccd249742497dd5f4adfc930b47577a6001a804a400cac879768e5ccd4f55d1',v=registry.versions?.find(q=>q.version===s.historicalReferenceScope.version&&q.date==='2011-01-01'&&q.available===true&&q.status==='historical_reference'&&q.exactElectionDayBoundary===false&&JSON.stringify(q.electionScope)===JSON.stringify({'1991-12-21':{'national-assembly':['regional']}}));
  if(!v||v.scopeEvidence!=='reports/research-handoffs/20261223-lienchiang1991-original-scope.json'||v.scopeEvidenceSHA256!=='473a80968e8b893d3210ee0611a2192fe87ce7244b11d2f7dbc15e1f098f710f'||v.sha256!=='1bf22f9f8690b889f5c5b93932b2939a75634fa4d6c90813741dc978494f4522'||v.countyFiles?.['09007']!==file||v.renderSHA256ByCounty?.['09007']!==hash)return pending;
- return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[file],source:v.source,sha256:hash,attribution:v.attribution,exactElectionDayBoundary:false};
+ const base={status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[file],source:v.source,sha256:hash,attribution:v.attribution,exactElectionDayBoundary:false};const d=registry.matsu1991TopologySupplement,p=matsu1991TopologyDescriptor;if(checkedMatsu1991Topology(s)&&d&&Object.keys(p).every(k=>d[k]===p[k]))return {...base,files:[file,p.file],scopedReferenceSHA256:p.sha256,attribution:v.attribution+'；南竿3原报组同源六位重投影、整组拓扑并集，不拆票或推测内部村界。'};return base;
 }
 function matsu1991Matches(s,features){
  const out=new Map();if(!checkedMatsu1991(s))return out;const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
  for(const u of s.units){const f=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(u.unitType==='village'&&f&&f.nameOfficial===u.referenceMemberNames[0]&&f.county===s.county&&f.townId===u.townCode&&f.townOfficial===u.townOfficial&&f.d)out.set(u.id,f);}
+ for(const [id,x] of matsu1991TopologyMatches(s,features).single)out.set(id,x);
  return out;
 }
 function matsu1991Combined(s,features){
@@ -3056,6 +3073,7 @@ function matsu1991Combined(s,features){
   const box=[0,1,2,3].map(i=>(i<2?Math.min:Math.max)(...members.map(f=>f.box[i])));
   out.set(u.id,{id:u.id,county:u.county,town:u.town,name:u.name,box,center:members[0].center,labelAnchor:members[0].labelAnchor,memberIds:ids,d:members.map(f=>f.d).join(' ')});
  }
+ for(const [id,x] of matsu1991TopologyMatches(s,features).combined)out.set(id,x);
  return out;
 }
 
@@ -3495,7 +3513,24 @@ function kaohsiungPlains112Matches(s,features,base){
  }
  return new Map([...old,...pending]);
 }
+const fuxing2008Descriptor={"proofFile":"reports/research-handoffs/20261226-2008-fuxing-glyph-town-scope/proof.json","proofSHA256":"7a34146647e5815e34a957d825a3ce05d8fed147727a0e54c283af78c64da5f1","date":"2011-01-01","exactElectionDayBoundary":false,"geometryFile":"assets/village-history/2011-01-01/10007-2008-stable-roster-reference.json","geometrySHA256":"62df78272468c912bbbf4f82f8a5e0dcaa3d212149924e6a99e4d43d7d98c757"},fuxing2008Rows=[["番婆村","10007060009","0084"],["大崙村","10007060003","0085"],["外埔村","10007060004","0086"],["三汴村","10007060007","0087"],["萬豐村","10007060008","0088"],["外中村","10007060005","0089"],["元中村","10007060006","0090"],["橋頭村","10007060010","0091"],["社尾村","10007060002","0092"],["番社村","10007060001","0093"],["同安村","10007060021","0094"],["西勢村","10007060022","0095"],["秀厝村","10007060011","0096"],["鎮平村","10007060012","0097"],["三和村","10007060013","0098"],["麥厝村","10007060014","0099"],["廈粘村","10007060015","0100"],["頂粘村","10007060016","0101"],["福寶村","10007060017","0102"],["二港村","10007060018","0103"],["福興村","10007060019","0104"],["福南村","10007060020","0105"]];
+function checkedFuxing2008(s){
+ const a=s?.fuxing2008Reference;if(!a||s.year!==2008||s.electionDate!=='2008-01-12'||s.nature!=='regular'||s.office!=='legislative'||!['regional','party','plains','mountain'].includes(s.ballot)||s.countyCode!=='10007'||s.historicalReferenceScope?.version!=='atlas-segis-201101-2008-national-corroborated'||s.historicalReferenceScope?.date!=='2011-01-01'||Object.keys(fuxing2008Descriptor).some(k=>a[k]!==fuxing2008Descriptor[k])||Object.keys(a.unitCodes||{}).length!==22)return false;
+ const rows=s.units.filter(u=>u.townCode==='source:03:007:005');if(rows.length!==22)return false;
+ return fuxing2008Rows.every(([n,k,code])=>{const id='03:007:'+(s.ballot==='regional'?'01':'00')+':005:'+code,u=rows.find(x=>x.id===id);return u&&u.nameOfficial===n&&u.townOfficial==='福興鄉'&&u.sourceTownOfficial==='褔興鄉'&&u.originalCECRISTownCode==='10007000'&&u.originalReportingCode===code&&u.sourceCode===null&&u.unitType==='village'&&u.memberSourceCodes.length===0&&u.boundaryStatus==='missing'&&a.unitCodes[id]===k&&!Object.hasOwn(s.historicalReferenceScope.unitCodes,id);});
+}
+function fuxing2008Matches(s,features){
+ const base=shardReferenceMatches({...s,fuxing2008Reference:undefined},features);
+ if(!checkedFuxing2008(s))return base;
+ const extra=[];for(const [id,k] of Object.entries(s.fuxing2008Reference.unitCodes)){
+  const u=s.units.find(x=>x.id===id),f=features.filter(x=>x.id===k),x=f[0];
+  if(base.has(id)||[...base.values()].some(y=>y.id===k)||f.length!==1||x.geoOriginalId!==k||x.townId!=='10007060'||x.county!==s.county||x.townOfficial!=='福興鄉'||x.nameOfficial!==u.nameOfficial||x.geoNameOfficial!==u.nameOfficial||x.wholeGroupOnly||!x.d||x.d[0]!=='M'||!x.d.endsWith('Z')||!x.box.every(Number.isFinite))return base;
+  extra.push([id,x]);
+ }
+ for(const [id,x] of extra)base.set(id,x);return base;
+}
 function shardReferenceMatches(s,features){
+ if(s?.fuxing2008Reference)return fuxing2008Matches(s,features);
  if(s?.chiayi2009HistoricalReferenceSupplement)return chiayi2009Matches(s,features);
  if(s?.chiayi2008HistoricalReferenceSupplement)return chiayi2008Matches(s,features);
  if(lanyu1994TownshipTarget(s))return lanyu1994TownshipMatches(s,features);

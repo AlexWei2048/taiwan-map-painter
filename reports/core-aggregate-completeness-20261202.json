@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "c60cbb57e5d81cdcbed72ce847e81c2e25412d6d",
+  "revision": "297c7d1a9b8e647f65b82d2d25e3e0f16b278890",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -1426,7 +1426,7 @@
       "status": "conflict",
       "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 1,
+        "core": 2,
         "ancillary": 0
       },
       "rosterVerified": false,
@@ -1451,9 +1451,68 @@
           "reference": false
         }
       ],
-      "coreGaps": [],
-      "otherGaps": [],
-      "conflicts": [],
+      "coreGaps": [
+        {
+          "key": "winner_count",
+          "label": "当选人数与席次",
+          "group": "core",
+          "complete": 318,
+          "total": 319
+        },
+        {
+          "key": "valid_reconcile",
+          "label": "候选人票数与有效票对账",
+          "group": "core",
+          "complete": 318,
+          "total": 319
+        },
+        {
+          "key": "votes",
+          "label": "候选人得票",
+          "group": "core",
+          "complete": 826,
+          "total": 827
+        },
+        {
+          "key": "elected",
+          "label": "当选标记",
+          "group": "core",
+          "complete": 825,
+          "total": 827
+        }
+      ],
+      "otherGaps": [
+        {
+          "key": "valid_votes",
+          "label": "有效票",
+          "group": "statistics",
+          "complete": 318,
+          "total": 319
+        },
+        {
+          "key": "invalid_votes",
+          "label": "无效票",
+          "group": "statistics",
+          "complete": 318,
+          "total": 319
+        },
+        {
+          "key": "profile",
+          "label": "完整投票概况",
+          "group": "statistics",
+          "complete": 318,
+          "total": 319
+        }
+      ],
+      "conflicts": [
+        {
+          "county": "新竹县",
+          "kind": "candidate_records",
+          "expected": "35 records",
+          "actual": "35 records",
+          "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P9AA@8>:8<888888iii(("
+        }
+      ],
       "geographicConflicts": [],
       "countyBlockers": [
         {

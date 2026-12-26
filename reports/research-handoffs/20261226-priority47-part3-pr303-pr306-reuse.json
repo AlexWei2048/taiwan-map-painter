@@ -1,0 +1,1520 @@
+{
+  "schemaVersion": 1,
+  "reviewBase": "3820ac417612ddc505275a964f92f010f18fc467",
+  "liveMain": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+  "referenceRelease": {
+    "releasePR": 1388,
+    "releaseHead": "8493ea201e611256d8ecf7bdfe9bd0bcff593cbf",
+    "mergeSha": "b5e1f4f7ff0b5cd3c5d2ea9b0693db175f0fc1be",
+    "regressionRun": 51919095982,
+    "visualRun": 51919095905,
+    "pagesRun": 51920747585,
+    "verifyLiveRun": 51920749488,
+    "status": "success"
+  },
+  "classification": "partial closed-research original reuse; 31-town four core statistics exact existing 2002 actual runtime, not new data",
+  "originalPRs": [
+    {
+      "number": 303,
+      "head": "b0f86dee8a9d13d4f9fadc9cc8c60912aaadded3",
+      "githubState": "closed",
+      "scope": "从原台南县官方报告附表3-1～3-4提取四场128行，复验480个按组汇总的得票格及387项已有或可复算的投票字段。新增2002区域议员31乡镇124项投票统计观察；第6、7区选民数分别差90、720，共810，保留原值，受影响的5乡镇选民数暂不建议覆盖。38项议员选区四字段核对一致，另2项是上述差异。原PDF哈希、机器提取复建、汇总及差异检查通过。不当作逐人票表或正式候选推荐。仅交研究，不改生产、审计和网站。",
+      "originalArchive": [
+        {
+          "path": "reports/research-handoffs/2001-2002-tainan-county-election-statistics.md",
+          "blob": "cd7cdfba722bce09174d4d01c099fded4db48b4d"
+        },
+        {
+          "path": "sources/history-expansion/research/2001-2002-tainan-county-election-statistics/differences.csv",
+          "blob": "988bd0bb19e98585a425664ec71c3673b8dad796"
+        },
+        {
+          "path": "sources/history-expansion/research/2001-2002-tainan-county-election-statistics/extract.py",
+          "blob": "d3d1a2b8e5d2ac6b5bc476a1355a714b2baa175b"
+        },
+        {
+          "path": "sources/history-expansion/research/2001-2002-tainan-county-election-statistics/source.json",
+          "blob": "be33b3e0bfe7b7d90a22977ba6bd4af88d3f71f4"
+        },
+        {
+          "path": "sources/history-expansion/research/2001-2002-tainan-county-election-statistics/township-observations.csv",
+          "blob": "5f77c9c53aebdb9661dc5c95fcaf25cb6e4b30c2"
+        },
+        {
+          "path": "sources/history-expansion/research/2001-2002-tainan-county-election-statistics/verify.py",
+          "blob": "659e6a1fa15ba91b9261221d9c5067ba846774c9"
+        }
+      ]
+    },
+    {
+      "number": 306,
+      "head": "893528ce50ac5847ee230d4f011aa3528de36981",
+      "githubState": "closed",
+      "scope": "以实际加载后的 main `bfd2015` 作基线。中选会官方 JSON 覆盖 23 县市、149 个区域选区、348 个选区内乡镇小计；1,392 项对账，1,365 项直读相同，其余差值保留现有政大及原始错位裁定。\n\n**更正 #303**：原台南县 31 乡镇四项核心统计已载，124 格不可重复入库。新化 32,468、安定 20,911 由中选会具名直发资料支持；县报告原值 32,558、21,631 保留作异文。任务 `986d5619a4f5200298733a09`，不作边界验收。\n\n仅研究交接说明、机器差异及来源指纹、可重跑脚本。23 项既有功能测试通过。未改生产文件、审计或部署。",
+      "originalArchive": [
+        {
+          "path": "reports/research-handoffs/2002-council-cec-town-profile-check.md",
+          "blob": "bdb39408c0da26eb2eb863e7438c256dde7e90ce"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-council-cec-town-profile-check/findings.json",
+          "blob": "e66f568e6b1380055775a273dd576d3732477d92"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-council-cec-town-profile-check/verify.py",
+          "blob": "935f12620d66ef6d0f7faf955f72eedd51293064"
+        }
+      ]
+    }
+  ],
+  "sourceReplays": {
+    "countyReport": {
+      "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/92_03.pdf",
+      "sha256": "df030889428b0d546b39084bb741fec669bef27cbcf62aef35e75f56db22d14a",
+      "bytes": 272262,
+      "httpStatus": 200,
+      "actualOriginalExact": true,
+      "physicalPage37TextExtractedByRoot": true,
+      "physicalPages": 39,
+      "table3_3": {
+        "新化": {
+          "registered": 32558,
+          "ballots": 20254,
+          "valid": 20008,
+          "invalid": 246,
+          "printedRate": "62.21%"
+        },
+        "安定": {
+          "registered": 21631,
+          "ballots": 12700,
+          "valid": 12537,
+          "invalid": 163,
+          "printedRate": "58.71%"
+        }
+      }
+    },
+    "officialCecTainanD": {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_011_00_000_0000.json",
+      "sha256": "f64adb616f03374ffcee905b5783f093729d72653ab5243599dc96e402e904c7",
+      "bytes": 17418,
+      "httpStatus": 200,
+      "actualOriginalExact": true,
+      "tenParentGroups": 10,
+      "townRows": 31,
+      "totalElectorate": 801207,
+      "新化": [
+        32468,
+        20254,
+        20008,
+        246
+      ],
+      "安定": [
+        20911,
+        12700,
+        12537,
+        163
+      ]
+    }
+  },
+  "runtimeReview": {
+    "actualV8Loader": "HistoryLocal.load(2002) + loadCouncilTownArchive",
+    "d": [
+      [
+        "2002-council:台南县:regional:第1选举区",
+        "新营市",
+        54649,
+        32353,
+        31882,
+        471
+      ],
+      [
+        "2002-council:台南县:regional:第1选举区",
+        "盐水镇",
+        21438,
+        14798,
+        14601,
+        197
+      ],
+      [
+        "2002-council:台南县:regional:第1选举区",
+        "柳营乡",
+        17980,
+        12663,
+        12466,
+        197
+      ],
+      [
+        "2002-council:台南县:regional:第2选举区",
+        "白河镇",
+        26439,
+        15416,
+        15156,
+        260
+      ],
+      [
+        "2002-council:台南县:regional:第2选举区",
+        "后壁乡",
+        21542,
+        14310,
+        14123,
+        187
+      ],
+      [
+        "2002-council:台南县:regional:第2选举区",
+        "东山乡",
+        19232,
+        12582,
+        12433,
+        149
+      ],
+      [
+        "2002-council:台南县:regional:第3选举区",
+        "麻豆镇",
+        34798,
+        23762,
+        23454,
+        308
+      ],
+      [
+        "2002-council:台南县:regional:第3选举区",
+        "下营乡",
+        20796,
+        14538,
+        14387,
+        151
+      ],
+      [
+        "2002-council:台南县:regional:第3选举区",
+        "六甲乡",
+        17950,
+        11412,
+        11288,
+        124
+      ],
+      [
+        "2002-council:台南县:regional:第3选举区",
+        "官田乡",
+        17650,
+        11831,
+        11685,
+        146
+      ],
+      [
+        "2002-council:台南县:regional:第4选举区",
+        "佳里镇",
+        41785,
+        23937,
+        23726,
+        211
+      ],
+      [
+        "2002-council:台南县:regional:第4选举区",
+        "西港乡",
+        18735,
+        12639,
+        12508,
+        131
+      ],
+      [
+        "2002-council:台南县:regional:第4选举区",
+        "七股乡",
+        19870,
+        13386,
+        13242,
+        144
+      ],
+      [
+        "2002-council:台南县:regional:第5选举区",
+        "学甲镇",
+        21956,
+        14188,
+        14035,
+        153
+      ],
+      [
+        "2002-council:台南县:regional:第5选举区",
+        "将军乡",
+        18198,
+        11977,
+        11814,
+        163
+      ],
+      [
+        "2002-council:台南县:regional:第5选举区",
+        "北门乡",
+        10278,
+        6707,
+        6655,
+        52
+      ],
+      [
+        "2002-council:台南县:regional:第6选举区",
+        "大内乡",
+        9559,
+        7130,
+        7023,
+        107
+      ],
+      [
+        "2002-council:台南县:regional:第6选举区",
+        "新化镇",
+        32468,
+        20254,
+        20008,
+        246
+      ],
+      [
+        "2002-council:台南县:regional:第6选举区",
+        "山上乡",
+        6163,
+        4511,
+        4454,
+        57
+      ],
+      [
+        "2002-council:台南县:regional:第7选举区",
+        "善化镇",
+        30549,
+        16429,
+        16207,
+        222
+      ],
+      [
+        "2002-council:台南县:regional:第7选举区",
+        "安定乡",
+        20911,
+        12700,
+        12537,
+        163
+      ],
+      [
+        "2002-council:台南县:regional:第8选举区",
+        "玉井乡",
+        12634,
+        8510,
+        8374,
+        136
+      ],
+      [
+        "2002-council:台南县:regional:第8选举区",
+        "楠西乡",
+        9140,
+        7155,
+        6997,
+        158
+      ],
+      [
+        "2002-council:台南县:regional:第8选举区",
+        "南化乡",
+        7426,
+        5563,
+        5493,
+        70
+      ],
+      [
+        "2002-council:台南县:regional:第8选举区",
+        "左镇乡",
+        4959,
+        2831,
+        2779,
+        52
+      ],
+      [
+        "2002-council:台南县:regional:第9选举区",
+        "仁德乡",
+        48394,
+        31075,
+        30635,
+        440
+      ],
+      [
+        "2002-council:台南县:regional:第9选举区",
+        "归仁乡",
+        44204,
+        27535,
+        27258,
+        277
+      ],
+      [
+        "2002-council:台南县:regional:第9选举区",
+        "关庙乡",
+        28199,
+        20338,
+        20112,
+        226
+      ],
+      [
+        "2002-council:台南县:regional:第9选举区",
+        "龙崎乡",
+        3700,
+        2634,
+        2609,
+        25
+      ],
+      [
+        "2002-council:台南县:regional:第10选举区",
+        "新市乡",
+        23783,
+        14917,
+        14742,
+        175
+      ],
+      [
+        "2002-council:台南县:regional:第10选举区",
+        "永康市",
+        135822,
+        64563,
+        63841,
+        722
+      ]
+    ],
+    "count": 124,
+    "diff": [
+      [
+        "新化镇",
+        "registered_voters",
+        32558,
+        32468,
+        90,
+        "2002-council:台南县:regional:第6选举区"
+      ],
+      [
+        "安定乡",
+        "registered_voters",
+        21631,
+        20911,
+        720,
+        "2002-council:台南县:regional:第7选举区"
+      ]
+    ],
+    "registeredTotal": 801207,
+    "originalReportMatch": 122,
+    "originalReportDifference": 2,
+    "officialDMatchesPinnedOriginalPR124": true
+  },
+  "retainedTaskKeys": [
+    "a07c19fb9c1d280f95daba88",
+    "1191a0de6fabe628f7f5b81a",
+    "2cfbe3c11c25aeb8fcf5a0a3",
+    "2ed97d75dd8f1af1382ed5f1",
+    "30ba2752c193a79ad126e557",
+    "33abd896bc40cb048318be60",
+    "3ba0de5248564faff9ebd59e",
+    "414513de9a16a3b613c63ea8",
+    "41e23f6c9de10e34645c3775",
+    "6d7db594bad3960d0f9fecc2",
+    "869a3fca209d3745fd694624",
+    "8bcdd7f5399f509cb5750dd4",
+    "8e59d696aafcb3a04e510464",
+    "8ff80bf271d5c0eca38064e9",
+    "986d5619a4f5200298733a09",
+    "a885a2a54041d1083ff8ea52",
+    "b346236861aab9f08f968748",
+    "b6ace05b97c1ad59bfd05a5a",
+    "bca7797a3301f163c4a4379f",
+    "d59181df8092dcfcc2ddb948",
+    "e5e22c5b8c9ec5f3dee64fcc",
+    "ec6bf1119452933fe860631a",
+    "612148cb103db6d0f7f8b9a9",
+    "a3a68cd88cbbbd9a990c10a3"
+  ],
+  "retainedTasks": [
+    {
+      "taskId": "a07c19fb9c1d280f95daba88",
+      "year": 2001,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          303
+        ],
+        "checkedSources": [
+          {
+            "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/92_03.pdf",
+            "sha256": "df030889428b0d546b39084bb741fec669bef27cbcf62aef35e75f56db22d14a",
+            "locator": "附表3-1，PDF页32–33；reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "研究原件转录；本轮复算内部及县乡合计"
+          }
+        ],
+        "decision": "保留县报告按党组票与投票统计核验，不据党组票推定逐人票或身份。",
+        "acceptance": "整项来源认证仍须补齐其他证据。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "1191a0de6fabe628f7f5b81a",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "桃园市／桃园县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_003_00_000_0000.json",
+            "sha256": "e9ebd0b794e4af585a0fabdfd66f2379bcf39c4a73bc4fbbce5fdb73017fee04",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "桃園縣区域议员12区、13乡镇组；研究对账51/52项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "2cfbe3c11c25aeb8fcf5a0a3",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_016_00_000_0000.json",
+            "sha256": "f54d82a7bc69dc3ace8e9fe5c5a3bfa7b43a4b4da42f51cc8d2d4648ffbebacc",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "澎湖縣区域议员6区、6乡镇组；研究对账24/24项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "2ed97d75dd8f1af1382ed5f1",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_012_00_000_0000.json",
+            "sha256": "970bcc54e3255f5c09a73ce61c1d616b0ee879d60de547757f66926d56b39171",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "高雄縣区域议员6区、27乡镇组；研究对账108/108项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "30ba2752c193a79ad126e557",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "基隆市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_017_00_000_0000.json",
+            "sha256": "a454f76e87caa5c41b93474d4775864be6355592395040e23ca0d95b408e7a89",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "基隆市区域议员7区、7乡镇组；研究对账28/28项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "33abd896bc40cb048318be60",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_008_00_000_0000.json",
+            "sha256": "bf8b15e569b2dceaf247659f1f9de4427ffc0fcadea9cd10e2d743ae4a83172e",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "南投縣区域议员5区、13乡镇组；研究对账44/52项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "3ba0de5248564faff9ebd59e",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_018_00_000_0000.json",
+            "sha256": "1a8d923a480873829bbe3d5d9001a10b3aca8b7975bca42c64a7397196ccc345",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "新竹市区域议员5区、5乡镇组；研究对账20/20项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "414513de9a16a3b613c63ea8",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_021_00_000_0000.json",
+            "sha256": "f9738bfb67d049f009b883e90bcfd81491d0026a32bb222271c69ca9b13073f1",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "臺南市区域议员6区、7乡镇组；研究对账28/28项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "41e23f6c9de10e34645c3775",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_020_00_000_0000.json",
+            "sha256": "2cf50ac704e9af70f05195cf898deb3e23f2b94d60babe718a73c4c9dac4227b",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "嘉義市区域议员2区、2乡镇组；研究对账8/8项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "6d7db594bad3960d0f9fecc2",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "苗栗县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_005_00_000_0000.json",
+            "sha256": "8c728b6353bd16b511e859cca87b8e83bda8fe4ab05e78d291bb9a59f6950de1",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "苗栗縣区域议员6区、18乡镇组；研究对账72/72项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "869a3fca209d3745fd694624",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_023_00_000_0000.json",
+            "sha256": "6ee05b65b1457e1b7d56f03d1602def800bc8269c12f87fbf1123581326b4304",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "連江縣区域议员4区、4乡镇组；研究对账0/16项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "8bcdd7f5399f509cb5750dd4",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_022_00_000_0000.json",
+            "sha256": "4ced1ffbe90656540e61836a326a960a72b7486a4771c8052b596eb043a51f2b",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "金門縣区域议员1区、6乡镇组；研究对账24/24项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "8e59d696aafcb3a04e510464",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_006_00_000_0000.json",
+            "sha256": "4e9910b450b7acf3d8eda7b77ba6ef21b3a0e15a40ba3aa745478c6790223cef",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "臺中縣区域议员8区、21乡镇组；研究对账84/84项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "8ff80bf271d5c0eca38064e9",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_009_00_000_0000.json",
+            "sha256": "dacec815a6a0b7f98cf93aa8e94ce75563ae786ec07b235fc61590d08295ee7e",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "雲林縣区域议员6区、20乡镇组；研究对账80/80项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "986d5619a4f5200298733a09",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306,
+          303
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_011_00_000_0000.json",
+            "sha256": "f64adb616f03374ffcee905b5783f093729d72653ab5243599dc96e402e904c7",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          },
+          {
+            "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/92_03.pdf",
+            "sha256": "df030889428b0d546b39084bb741fec669bef27cbcf62aef35e75f56db22d14a",
+            "locator": "附表3-3，PDF页36–37；reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "研究原件转录；本轮复算内部及县乡合计"
+          }
+        ],
+        "decision": "臺南縣区域议员10区、31乡镇组；研究对账124/124项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。；原台南县31乡镇124项已收录，不重复导入；新化、安定选民数保留中选会具名值32468、20911，县报告32558、21631存为异文。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "a885a2a54041d1083ff8ea52",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "屏东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPR": 265,
+        "researchPRs": [
+          265,
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/944f16bf-e1ba-46ee-9f99-46b21540a5a5.pdf",
+            "locator": "PDF 1–134, 第9区93/96页",
+            "sha256": "97e50e866f22d9f1466ad94c54fd21a3802cf34b8edd74becb01248eae0631a3",
+            "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_013_00_000_0000.json",
+            "sha256": "e379c07b166b011e9e76a8c9a00e9ddba8d4d86a49886d35f3d7d82c3342235e",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "614票格全对，3处姓名异文保留，研究政大区级支持现库151532；本轮政大访问失败。；屏東縣区域议员7区、33乡镇组；研究对账132/132项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "b346236861aab9f08f968748",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_004_00_000_0000.json",
+            "sha256": "2ee5e41dcff7342ffd7c0a5ff656121ebbf2f8e6129cefc83570cb3842034231",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "新竹縣区域议员9区、13乡镇组；研究对账52/52项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "b6ace05b97c1ad59bfd05a5a",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_010_00_000_0000.json",
+            "sha256": "9dc49d3622722d7a4cc50a4ff2d478e8ad2bf7040c4132005e20ca2b206685a5",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "嘉義縣区域议员6区、18乡镇组；研究对账72/72项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "bca7797a3301f163c4a4379f",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "彰化县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_007_00_000_0000.json",
+            "sha256": "b244b21e0ccd23fffeeef037b95f184a127e2d072c2587cca620985d369b2bcd",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "彰化縣区域议员8区、26乡镇组；研究对账104/104项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "d59181df8092dcfcc2ddb948",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_015_00_000_0000.json",
+            "sha256": "5ec1c509ac430b593838046a312c6dfa578561959898c6b38f8d49bfd330b330",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "花蓮縣区域议员4区、13乡镇组；研究对账52/52项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "e5e22c5b8c9ec5f3dee64fcc",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_019_00_000_0000.json",
+            "sha256": "8a9796ccb863af7bd4719ca5b37613b62c7ceca30c4201c0a8b68b5225c73d7e",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "臺中市区域议员6区、8乡镇组；研究对账32/32项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "ec6bf1119452933fe860631a",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          306
+        ],
+        "checkedSources": [
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_014_00_000_0000.json",
+            "sha256": "87ee97b74f56dbfad6a8a203260a8286bcaa6d1118742cf925e6fa8b4b368153",
+            "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "采用研究转录与指纹；当前未重取原JSON"
+          }
+        ],
+        "decision": "臺東縣区域议员5区、16乡镇组；研究对账64/64项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+        "acceptance": "待其余来源核验维度独立验收。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "612148cb103db6d0f7f8b9a9",
+      "year": 2002,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          303
+        ],
+        "checkedSources": [
+          {
+            "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/92_03.pdf",
+            "sha256": "df030889428b0d546b39084bb741fec669bef27cbcf62aef35e75f56db22d14a",
+            "locator": "附表3-2，PDF页34–35；reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "研究原件转录；本轮复算内部及县乡合计"
+          }
+        ],
+        "decision": "保留县报告按党组票与投票统计核验，不据党组票推定逐人票或身份。",
+        "acceptance": "整项来源认证仍须补齐其他证据。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "a3a68cd88cbbbd9a990c10a3",
+      "year": 2002,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          303
+        ],
+        "checkedSources": [
+          {
+            "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/92_03.pdf",
+            "sha256": "df030889428b0d546b39084bb741fec669bef27cbcf62aef35e75f56db22d14a",
+            "locator": "附表3-4，PDF页38–39；reports/research-handoffs/20261207-council2002-source-review.json",
+            "access": "研究原件转录；本轮复算内部及县乡合计"
+          }
+        ],
+        "decision": "保留县报告按党组票与投票统计核验，不据党组票推定逐人票或身份。",
+        "acceptance": "整项来源认证仍须补齐其他证据。"
+      },
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "assets/history-local-council-supplement.json",
+      "kind": "production",
+      "blob": "2439fe951552750a1f8863257eb906e431c8e630",
+      "mainBlob": "2439fe951552750a1f8863257eb906e431c8e630"
+    },
+    {
+      "path": "assets/history-local-2002.json",
+      "kind": "production",
+      "blob": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "mainBlob": "9c25813d230886641d87b3914c833bc3b3d6869b"
+    },
+    {
+      "path": "assets/history-council-town-2002.json",
+      "kind": "production",
+      "blob": "e7df8e6fe9c476e81372873e79c38806c480d8a7",
+      "mainBlob": "e7df8e6fe9c476e81372873e79c38806c480d8a7"
+    },
+    {
+      "path": "sources/history-council-town-profiles-2002.json",
+      "kind": "evidence",
+      "blob": "39bef3d7b2bef53b09be11fd6b4932b767a02bd1",
+      "mainBlob": "39bef3d7b2bef53b09be11fd6b4932b767a02bd1"
+    },
+    {
+      "path": "sources/history-council-nccu-town-verification-20261201.json",
+      "kind": "evidence",
+      "blob": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba",
+      "mainBlob": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba"
+    },
+    {
+      "path": "sources/history-2002-taipei-nccu-adjudication-20261201.json",
+      "kind": "evidence",
+      "blob": "8c110103ee9ff7cad68b2dff014317ebfe1ef828",
+      "mainBlob": "8c110103ee9ff7cad68b2dff014317ebfe1ef828"
+    },
+    {
+      "path": "history-local.js",
+      "kind": "runtime",
+      "blob": "e19d92090d2d88e2d6affb0731770a937f700dad",
+      "mainBlob": "e19d92090d2d88e2d6affb0731770a937f700dad"
+    },
+    {
+      "path": "history-query-cache.js",
+      "kind": "runtime",
+      "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "mainBlob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+    },
+    {
+      "path": "assets/opencc.js",
+      "kind": "runtime",
+      "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "mainBlob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "kind": "audit",
+      "blob": "550728523a093c9c8c675f3287109a797784c624",
+      "mainBlob": "f3e50407352f54f6baa0a1b2f132df269e79f123"
+    }
+  ],
+  "original23CountyReviewNotFreshFull": true,
+  "limits": [
+    "#303 other three tables not independently replayed in this run; no 480 ballot-group cells or 387 statistics newly claimed.",
+    "#306 only Tainan D source newly downloaded exact; do not certify remaining 22 counties or 27 discrepancies wholesale.",
+    "No turnout inference, no map boundary claim, no new candidate or vote fields.",
+    "Preserve registered-voter discrepancies 90 and 720 (county 810), official named values not overwritten."
+  ],
+  "addedFields": 0,
+  "addedMaps": 0,
+  "closedPRs": 0,
+  "closureApproved": false,
+  "freezeApproved": false,
+  "actualOnline": {
+    "main": "b17c98b2c5ffd8d4b0b0caa0f162ed18f430ac3b",
+    "time": "2026-12-26T09:14Z",
+    "releasePR": 1389,
+    "files": [
+      {
+        "path": "assets/history-local-2002.json",
+        "blob": "9c25813d230886641d87b3914c833bc3b3d6869b",
+        "bytes": 2430399,
+        "http": 200,
+        "exact": true
+      },
+      {
+        "path": "assets/history-council-town-2002.json",
+        "blob": "e7df8e6fe9c476e81372873e79c38806c480d8a7",
+        "bytes": 1085177,
+        "http": 200,
+        "exact": true
+      },
+      {
+        "path": "sources/history-council-town-profiles-2002.json",
+        "blob": "39bef3d7b2bef53b09be11fd6b4932b767a02bd1",
+        "bytes": 284746,
+        "http": 200,
+        "exact": true
+      },
+      {
+        "path": "sources/history-council-nccu-town-verification-20261201.json",
+        "blob": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba",
+        "bytes": 96271,
+        "http": 200,
+        "exact": true
+      },
+      {
+        "path": "sources/history-2002-taipei-nccu-adjudication-20261201.json",
+        "blob": "8c110103ee9ff7cad68b2dff014317ebfe1ef828",
+        "bytes": 70399,
+        "http": 200,
+        "exact": true
+      }
+    ],
+    "supplement": {
+      "path": "assets/history-local-council-supplement.json",
+      "blob": "2439fe951552750a1f8863257eb906e431c8e630",
+      "actualHTTP200ExactByRootEarlier": true
+    }
+  }
+}

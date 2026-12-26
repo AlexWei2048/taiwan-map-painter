@@ -400,7 +400,11 @@
    const shard=await response.json();
    if(shard.schemaVersion!==2||shard.year!==year||!shard.rows?.length||!shard.candidacies?.length||
       !shard.contests?.length||!shard.elections?.length)throw Error('历史选举数据不完整');
-   const loaded=enrichLienchiangTownshipTenure(enrich1998HsinchuIncumbency(enrich1998LienchiangIncumbency(reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement)))))))));
+   let loaded=enrichLienchiangTownshipTenure(enrich1998HsinchuIncumbency(enrich1998LienchiangIncumbency(reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement)))))))));
+   if(year===1998){
+    const judicial=root.HistoryJianshiRecount||(typeof module!=='undefined'&&module.exports?require('./history-jianshi-recount.js'):null);
+    if(judicial)loaded=judicial.adjudicate(loaded);
+   }
    // #308: correct report grouping only; the historical legal geometry is still unverified.
    if(year!==1998)return loaded;
    const six=loaded.contests.find(d=>d.contest_id==='1998-council:花莲县:plains:第6选举区'),seven=loaded.contests.find(d=>d.contest_id==='1998-council:花莲县:plains:第7选举区');

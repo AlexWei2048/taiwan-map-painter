@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "scope": "Narrow retrospective county government results and original yearbook replay; not signed winner notices",
+  "base": "79f8d08abf1c2a863828c19fc3392ec00b23992d",
+  "sources": {
+    "cec": {
+      "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+      "bytes": 1656557,
+      "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+      "pdfPages": [
+        8,
+        11
+      ],
+      "publisher": "中央選舉委員會",
+      "directHTTP": 200
+    },
+    "ncl1995Result": {
+      "url": "https://tm.ncl.edu.tw/article?u=017_039_0000410931",
+      "bytes": 43852,
+      "htmlSHA256": "8fbe475e0aa0d2c3b2a8856981d9a96d3beb7ba5c82b715c0f7371ea8898a016",
+      "textSHA256": "19a07ecbd8f2bc6b674ffde77836aa76e9607e55c3cbec943962df4b73993996",
+      "directHTTP": 200,
+      "readout": "第十三選區議員及臺東市南王里里長補選，選舉結果第十三選區議員林忠平 當選，南王里長李金平當選。"
+    },
+    "ncl1995Oath": {
+      "url": "https://tm.ncl.edu.tw/article?u=017_039_0000410952",
+      "bytes": 43834,
+      "htmlSHA256": "45cd81d02fc2795aeb0d4d4b380f2a57c4f9806e3e8e051f90e30a624919aca4",
+      "textSHA256": "7d7459dc1728a764c90c089395903fe33705a3b927db9e757ce70a85b7e5183e",
+      "directHTTP": 200,
+      "readout": "第十三選舉區當選議員林忠平宣誓就職，由議長李忠憲主持，縣長陳建年率 縣府一級主管列席觀禮。"
+    },
+    "ncl1999Result": {
+      "url": "https://tm.ncl.edu.tw/article?u=017_042_0000426499",
+      "bytes": 43615,
+      "htmlSHA256": "660082f496d21c45b058e1e0dd30da70eb0cbd0a5c3646e195bd535eb04385f3",
+      "textSHA256": "e55270f599a256dd3c231e0740eb1c948c2ab7c7575529d1abb9ea4edd1ca6c6",
+      "directHTTP": 200,
+      "readout": "縣議員第二選區補選，投票結果張清忠當選。"
+    },
+    "lugu": {
+      "catalogUrl": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+      "archiveUrl": "https://www.nantou.gov.tw/getfile.php?path=upload%2F100565_1.rar",
+      "legacyArchiveUrl": "https://www.nantou.gov.tw/upload/100565_1.rar",
+      "directHTTP": 200,
+      "archiveBytes": 4814575,
+      "archiveSHA256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+      "member": "96年/原始檔/3行政組織/3-11.xls",
+      "memberHeaderOffset": 3987709,
+      "memberHeaderBytes": 98,
+      "compressedBytes": 9876,
+      "memberBytes": 49152,
+      "memberCRC32": "1bada754",
+      "memberSHA256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+      "sheet": "3-11-1",
+      "headingExcelRow": 8,
+      "resultExcelRow": 10,
+      "resultRow": [
+        "第11屆補選            ",
+        "A Supplment of 11 th",
+        81,
+        10,
+        3,
+        15181,
+        4,
+        4,
+        "-",
+        9709,
+        9582,
+        127,
+        "-",
+        "林民政",
+        "",
+        63.95,
+        25
+      ],
+      "publisher": "南投縣政府主計處",
+      "tableSource": "南投縣選舉委員會",
+      "method": "Direct download original archive SHA exact; initial libarchive sequential read stops on malformed preceding segment; non-solid member located by original header CRC, compressed bytes copied verbatim and independently decompressed via libarchive, file CRC32 and SHA256 both exact, xlrd read original XLS row."
+    }
+  },
+  "nclPublication": {
+    "publisher": "臺東縣政府",
+    "title": "臺東縣史‧大事篇（下冊）",
+    "collection": "002372232",
+    "dateMetadata": "200108",
+    "dateMeaning": "publication date, not polling or winner proclamation date",
+    "dynamicHtmlHash": true,
+    "independentSameBook": false
+  },
+  "rows": [
+    {
+      "researchPR": 544,
+      "contestId": "by:council:1995-09-23:台东县:13",
+      "term": 13,
+      "districtNumber": 13,
+      "date": "1995-09-23",
+      "electionNoticeDate": "1995-08-10",
+      "chronologyPage": 8,
+      "name": "林忠平",
+      "priorElected": null,
+      "elected": true,
+      "primaryResultSource": "ncl1995Result",
+      "sameBookInductionSource": "ncl1995Oath",
+      "formalWinnerNoticeLocated": false,
+      "formalWinnerNoticeDate": null,
+      "otherCandidatesUnknown": true
+    },
+    {
+      "researchPR": 440,
+      "contestId": "by:council:1999-06-26:台东县:2",
+      "term": 14,
+      "districtNumber": 2,
+      "date": "1999-06-26",
+      "electionNoticeDate": "1999-05-10",
+      "chronologyPage": 11,
+      "name": "張清忠",
+      "priorElected": null,
+      "elected": true,
+      "primaryResultSource": "ncl1999Result",
+      "formalWinnerNoticeLocated": false,
+      "formalWinnerNoticeDate": null,
+      "otherCandidatesUnknown": true
+    },
+    {
+      "researchPR": 472,
+      "contestId": "by:township:1992-10-03:南投县:鹿谷鄉",
+      "term": 11,
+      "districtNumber": null,
+      "date": "1992-10-03",
+      "name": "林民政",
+      "priorElected": null,
+      "elected": true,
+      "primaryResultSource": "lugu",
+      "formalWinnerNoticeLocated": false,
+      "formalWinnerNoticeDate": null,
+      "otherCandidatesUnknown": true,
+      "existingStatisticsReplayed": [
+        15181,
+        9709,
+        9582,
+        127
+      ],
+      "existingStatisticsNetIncrease": 0,
+      "expectedCandidates": 4,
+      "genderAlreadyKnown": "男"
+    }
+  ],
+  "limitations": [
+    "县政府出版的回顾性县志明确补选结果；中选会官方大事纪独立确认两场同届同区日期，两者合用裁定单项当选。不是当届签章当选公告；不确认其他候选、票数、性别、推荐、现任、范围或席次。1995同书宣誓条目属同一出版物，不双计独立来源。",
+    "NCL网页日期是2001出版，非事件日期；1999标题SHA与旧转录同，动态整页字节可变，不冒称静态历史网页hash完全相同。",
+    "县志另载的里长补选不在收录范围。",
+    "鹿谷县级年鉴原表（注明县选委会）完整同场统计和当选人已重新取得核对；四项原值已展示且不重复计新增。四候选只有具名胜者已核；推荐栏原空，不作无党籍，男4女横线不造未知其他三名。无当届签章公告、完整候选票、号次及当届几何。"
+  ],
+  "summary": {
+    "newWinnerFields": 3,
+    "existingTurnoutFieldsReplayed": 4,
+    "newTurnoutFields": 0,
+    "newVotes": 0,
+    "newMapLinks": 0,
+    "taskClosures": 0,
+    "oldKnownPartialWinners": 59,
+    "newKnownPartialWinners": 62,
+    "otherCandidateReturnsComplete": false,
+    "priorProofs": [
+      "sources/history-expansion/research/1995-taitung-d13-by-election-winner/evidence.json",
+      "sources/history-expansion/research/1999-taitung-d2-440/chronicle-replay.json",
+      "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json"
+    ]
+  },
+  "reproduction": {
+    "script": "scripts/verify-lugu-1992-original-member.py",
+    "note": "Use already downloaded archive or --download; exact archive SHA + non-solid original member header and compressed-byte CRC/size + decompressed member CRC/SHA + original XLS row replay."
+  }
+}

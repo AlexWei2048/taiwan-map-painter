@@ -300,7 +300,9 @@
    overview={...overview,registeredVoters,ballotsCast,validVotes,
     invalidVotes,turnout,turnoutGroups:[group],hidePeopleMetrics:true,peopleComparison:false,peopleNote:'乡镇市区仅统计当地投票，正式当选依据原法定选区。'};
   }
-  return{result,overview,scope,county,area,townVotesVerified,noElection,scopeStatus,tallyBasis};
+  const judicialPartialScope=year===1998&&office==='township'&&result.contests.some(c=>c.contest_id==='1998-township:新竹县:regional:尖石乡'&&c.judicial_result_pending===true&&c.tally_basis==='judicial_final_partial');
+  if(judicialPartialScope)overview={...overview,judicialInitialTurnoutNote:scope==='town'?'选举人数、投票人数及投票率为初次开票统计；终审票券统计待核。':'本统计范围包含尖石乡初次开票的选举人数与投票人数；投票率含初次口径，不是完整终审统计。'};
+  return{result,overview,scope,county,area,townVotesVerified,noElection,scopeStatus,tallyBasis,judicialPartialScope};
  }
  function featurePresentation({office='mayor',level='county',metric='party',region=null,partyColor=()=> '#edf1e9'}={}){
   if(office==='council'){
@@ -336,7 +338,7 @@
   if(overview.notHeld)return [{label:'选举状态',value:'当批未举行选举',group:'scope',detail:'投票与当选统计不适用'}];
   const value=n=>countKnown(n)?Number(n).toLocaleString('zh-CN'):'暂无资料';
   const percent=(n,denominator)=>denominator===0?'不适用':Number.isFinite(n)&&n>=0&&n<=100?n.toFixed(2)+'%':'暂无资料';
-  const detail=(key,fallback)=>overview.partial?.[key]||fallback;
+  const detail=(key,fallback)=>overview.judicialInitialTurnoutNote&&['registeredVoters','ballotsCast','turnout'].includes(key)?overview.judicialInitialTurnoutNote:(overview.partial?.[key]||fallback);
   const countValue=(key)=>value(overview[key])+(countKnown(overview[key])&&overview.partial?.[key]?'（部分）':'');
   const isSeparated=separateOverviewBallots(overview),acc=overview.accumulated===true,pre=acc?'累计':'';
   const people=overview.hidePeopleMetrics?[]:overview.peopleMetrics?overview.peopleMetrics.map(m=>({label:m.label,value:value(m.value),group:'people',detail:m.detail})): [{label:pre+'候选人数',value:value(overview.candidateCount),group:'people',detail:acc?'按场次累计，未按人去重':'本范围候选人'},{label:overview.partial?.electedCount?'已收录当选人数':pre+'当选人数',value:countValue('electedCount'),group:'people',detail:detail('electedCount',acc?'按场次累计的正式当选记录':'当选人数')}];
@@ -415,7 +417,9 @@
  function historyCsv(result={contests:[],candidacies:[]},selection={}){
   const presidential=selection.office==='president',council=['council','legislative'].includes(selection.office);
   const extra=presidential?['副领导人候选人','正职性别','副职性别','选举时现任']:['性别','选举时现任'];
-  const headers=['年份','选举类别','县市','选区',...(council?['选区类型']:[]),presidential?'正领导人候选人':'候选人',...extra,'政党','号次','得票数','得票率','当选'];
+  const isJudicial=item=>selection.office==='township'&&item.contest_id==='1998-township:新竹县:regional:尖石乡'&&item.judicial_result_pending===true&&item.tally_basis==='judicial_final_partial';
+  const partialJudicial=(result.candidacies||[]).some(isJudicial);
+  const headers=['年份','选举类别','县市','选区',...(council?['选区类型']:[]),presidential?'正领导人候选人':'候选人',...extra,'政党','号次','得票数','得票率','当选',...(partialJudicial?['计票口径','初次得票（历史对照）','初次当选（历史对照）']:[])];
   const contests=new Map((result.contests||[]).map(item=>[item.contest_id,item]));
   const offices={president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”'};
   const identities={regional:'区域',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）'};
@@ -433,7 +437,9 @@
    rows.push([actualYear||selection.year||2022,offices[selection.office]||selection.office,county,selection.office==='governor'||district===county?'':district,
     ...(council?[identities[contest.electorate]||'区域']:[]),item.candidate_name||item.candidate_name_official||'',
     ...(presidential?[item.deputy_name||'',item.gender||'',item.deputy_gender||'',item.incumbent_at_election===true?'现任':'']:[item.gender||'',item.incumbent_at_election===true?'现任':'']),
-    item.party_name||item.party_name_official||'',item.ballot_number,item.votes,csvPercent(item.vote_share),item.elected_official?'是':'']);
+    item.party_name||item.party_name_official||'',item.ballot_number,item.votes,csvPercent(item.vote_share),
+    isJudicial(item)?item.elected_official===false?'原当选无效':'待核':item.elected_official?'是':'',
+    ...(partialJudicial?(isJudicial(item)?[item.votes===null?'司法终审票数待核':'司法终审已核票数',item.initial_opening_votes,item.initial_opening_elected?'是':'否']:['','','']):[])]);
   }
   return '\uFEFF'+rows.map(row=>row.map(csvCell).join(',')).join('\r\n');
  }
@@ -632,7 +638,7 @@
    const fullArea=all?(['governor','provincial-council'].includes(state.office)?'台湾省':'全部地区（含金门、马祖）'):
     [county,district].filter(Boolean).join(' · ');
    const certified=scoped?.result?.contests?.some(d=>d.tally_basis==='certified_recount')&&overviewScope!=='town';
-   description.textContent='当前统计范围：'+fullArea+(yun?' · 概况统计为初次公告口径；末席以重行公告为准。':'')+(certified?' · 已重行审定的选区采用正式重计票数；未公布同口径的投票统计不混用。':rec||court?' · 原概况按投票日初次开票；重计见独立对照。':'')+
+   description.textContent='当前统计范围：'+fullArea+(yun?' · 概况统计为初次公告口径；末席以重行公告为准。':'')+(certified?' · 已重行审定的选区采用正式重计票数；未公布同口径的投票统计不混用。':court?' · 主表为司法终审部分，最终有效／无效及当选公告待核；选举人与实投、投票率为初次统计。':scoped?.judicialPartialScope?' · 本范围包含尖石乡司法终审部分，新当选公告及最终有效／无效票待核；'+scoped.overview.judicialInitialTurnoutNote:rec?' · 原概况按投票日初次开票；重计见独立对照。':'')+
     (scoped?.noElection?' · 该县市没有举行此类乡镇市区长选举':scoped?.scopeStatus==='unverified'?' · 选举目录或历史范围待核，不认定为未举行':'')+
     (scoped?.overview?.turnoutSource?' · 投票统计来自已核验的选举概况':'')+(scoped?.overview?.peopleNote?' · '+scoped.overview.peopleNote:'')+
     (scoped?.tallyBasis==='certified_recount'?' · 本区投票统计和候选人分区得票均采用重计后数据。':

@@ -19,8 +19,8 @@ test('2009 two Chiayi original ballots independently match 106 unchanged pre-reo
  }
  A.deepEqual([units,links,prior,links-prior,cells,stats,hold],[216,212,104,108,1910,848,4]);
 });
-test('Closed PR #456 evidence already in actual 1991 Matsu runtime: 5 single and 5 whole groups; three unresolved stay held',()=>{
- const q=proof.closedReview.matsu456,s=require('../'+q.officialShard),original=require('../'+q.originalEvidence),plan=C.shardGeometrySelection(reg,s),f=plan.files.flatMap(x=>require('../'+x)),m=C.shardReferenceMatches(s,f),g=C.shardCombinedReferences(s,f);
+test('Closed PR #456 evidence and prior baseline map retained: 5 single and 5 whole groups before the separate topology supplement',()=>{
+ const q=proof.closedReview.matsu456,s=structuredClone(require('../'+q.officialShard));delete s.matsu1991TopologySupplement;const original=require('../'+q.originalEvidence),plan=C.shardGeometrySelection(reg,s),f=plan.files.flatMap(x=>require('../'+x)),m=C.shardReferenceMatches(s,f),g=C.shardCombinedReferences(s,f);
  A.equal(original.researchPR,456);A.equal(original.rawStationRows.length,13);A.equal(original.source.sha256,q.originalSourcePDFSHA256);A.equal(q.release,1001);A.deepEqual(plan,q.runtimePlan);A.equal(hash(plan.files[0]),plan.sha256);A.equal(plan.exactElectionDayBoundary,false);
  A.equal(s.units.length,13);A.equal(m.size,5);A.equal(g.size,5);A.deepEqual(s.units.filter(u=>!m.has(u.id)&&!g.has(u.id)).map(u=>u.nameOfficial),q.held);for(const [id,x] of g)A.ok(x.memberIds?.length>=2&&!m.has(id));A.equal(q.newLinks,0);
 });
@@ -28,5 +28,5 @@ test('2009 precise cache scope does not change 2008 or other ballot shard versio
  const ui=fs.readFileSync(path.join(__dirname,'../history-villages.js'),'utf8'),loader=fs.readFileSync(path.join(__dirname,'../history-loader.js'),'utf8');
  A.ok(ui.includes('["assets/village-elections/2009-mayor-regional/10020.json","assets/village-elections/2009-council-regional/10020.json"].includes(entry.file)?\'?v=20261226-chiayi2009-old106-v1\''));
  A.ok(ui.includes('["assets/village-elections/2008-president-regional/10020.json","assets/village-elections/2008-legislative-regional/10020.json","assets/village-elections/2008-legislative-party/10020.json"].includes(entry.file)?\'?v=20261226-chiayi2008-old106-v1\''));
- A.ok(loader.includes('-chiayi2008-old106-v1-chiayi2009-old106-v1'));for(const h of ['index.html','map-v60.html'])A.ok(fs.readFileSync(path.join(__dirname,'..',h),'utf8').includes('-chiayi2008-old106-v1-chiayi2009-old106-v1'));
+ A.ok(loader.includes('-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1'));for(const h of ['index.html','map-v60.html'])A.ok(fs.readFileSync(path.join(__dirname,'..',h),'utf8').includes('-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1'));
 });

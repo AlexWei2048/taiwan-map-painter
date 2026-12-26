@@ -1,0 +1,24 @@
+{
+  "baseMain": "0a12daa35270dd97b8c1aecd6c8de2627d1a38bd",
+  "county": "臺南縣",
+  "source": {
+    "title": "臺南縣選民結構分析",
+    "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/92_03.pdf",
+    "originalSeriesPerTable": "臺南縣選舉委員會編印各投開票所得票數一覽表",
+    "sha256": "df030889428b0d546b39084bb741fec669bef27cbcf62aef35e75f56db22d14a"
+  },
+  "tables": [
+    {"office":"legislative","date":"2001-12-01","table":"3-1","pdf":[32,33],"printed":[26,27],"tasks":["a07c19fb9c1d280f95daba88"]},
+    {"office":"mayor","date":"2001-12-01","table":"3-2","pdf":[34,35],"printed":[28,29],"tasks":["612148cb103db6d0f7f8b9a9"],"note":"主任务统编为2002批次；实际2001投票。"},
+    {"office":"council","date":"2002-01-26","table":"3-3","pdf":[36,37],"printed":[30,31],"tasks":["986d5619a4f5200298733a09"],"electorate":"regional"},
+    {"office":"township","date":"2002-01-26","table":"3-4","pdf":[38,39],"printed":[32,33],"tasks":["a3a68cd88cbbbd9a990c10a3"]}
+  ],
+  "coverage": {
+    "sourceRows": 128,
+    "alreadyRecordedOrComputableCoreFieldsMatching": 387,
+    "groupedCandidateVoteAggregatesMatching": 480,
+    "newCouncilTownCoreObservations": 124,
+    "councilTownRegisteredObservationsWithinDisputedDistricts": 5,
+    "sourceDoesNotContain": ["named candidates", "individual votes", "winner marks", "legal district boundary announcement"]
+  }
+}
