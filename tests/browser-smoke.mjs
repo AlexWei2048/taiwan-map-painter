@@ -5780,8 +5780,12 @@ for(const width of [1200,430])test('National assembly 1991 Lienchiang original v
  await p.goto(base+'#/history/national-assembly/1991/'+encodeURIComponent('连江县')+'?level=village&villageBallot=regional');
  await p.locator('#villageMatsu1991Scope').waitFor({state:'attached',timeout:90000});
  // Wait for the visible scope heading and actual map together, not a transient text node while geometry is loading.
- await p.waitForFunction(()=>/1991.*连江县.*村里/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===7&&window.HistoryVillages?.getData()?.shards?.some(s=>s.countyCode==='09007'&&s.coverageScope==='matsu1991_contemporary_village_group_returns'));
- assert.match(await p.locator('#scopeTitle').innerText(),/1991.*连江县.*村里/);
+ const waitMatsu=async()=>{
+  try{await p.waitForFunction(()=>/^1991年“国大代表”选举结果 · 马祖 · 村里$/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===7&&window.HistoryVillages?.getData()?.shards?.some(s=>s.countyCode==='09007'&&s.coverageScope==='matsu1991_contemporary_village_group_returns'));}
+  catch(e){const diagnostic=await p.evaluate(()=>{const d=window.HistoryVillages?.getData?.(),g=d?.geometryByCounty?.get('09007');return {title:document.querySelector('#scopeTitle')?.innerText,scope:document.querySelector('#villageMatsu1991Scope')?.innerText,combinedPaths:[...document.querySelectorAll('#villageMap [data-combined-members]')].map(x=>x.dataset.unit),paths:[...document.querySelectorAll('#villageMap path[data-unit]')].map(x=>x.dataset.unit),units:d?.units?.length,matches:d?.matches?.size,combined:d?.combined?.size,geometry:g?.status,files:g?.files,route:location.hash,town:document.querySelector('#villageTownFilter')?.value,state:window.HistoryVillages?.getState?.(),load:document.querySelector('#historyLoadStatus')?.innerText};});console.error('Matsu 1991 browser diagnostics',JSON.stringify({width,errs,...diagnostic}));throw e;}
+ };
+ await waitMatsu();
+ assert.match(await p.locator('#scopeTitle').innerText(),/^1991年“国大代表”选举结果 · 马祖 · 村里$/);
  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return [d.units.length,d.matches.size,d.combined.size,g.status,g.exactElectionDayBoundary]}),[13,6,7,'historical_reference',false]);
  await p.waitForFunction(()=>document.querySelectorAll('#villageMap [data-combined-members]').length===7);
  assert.equal(await p.locator('#villageMap [data-combined-members]').count(),7);
@@ -5789,7 +5793,7 @@ for(const width of [1200,430])test('National assembly 1991 Lienchiang original v
  assert.equal(await p.locator('#villageMap path[data-unit="matsu:1991:assembly:0004"]').count(),1);
  await p.selectOption('#villageTownFilter','09007010');const loc=p.locator('#villageMap path[data-unit="matsu:1991:assembly:0001"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const n of ['354','61','84'])assert.ok(d.includes(n),d);assert.match(d,/1991/);assert.ok(!d.includes('300席仅全国分配'));
  await p.locator('#closeHistoryResult').click();await p.selectOption('#historyScale','county');await p.locator('#earlyHistoryMap').waitFor();await p.locator('#villageWorkspace').waitFor({state:'hidden'});assert.equal(await p.locator('#villageWorkspace').isVisible(),false);
- await p.selectOption('#historyScale','village');await p.locator('#villageMatsu1991Scope').waitFor({state:'attached'});await p.waitForFunction(()=>/1991.*连江县.*村里/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===7);assert.match(await p.locator('#scopeTitle').innerText(),/1991.*连江县.*村里/);assert.deepEqual(errs,[]);
+ await p.selectOption('#historyScale','village');await p.locator('#villageMatsu1991Scope').waitFor({state:'attached'});await waitMatsu();assert.match(await p.locator('#scopeTitle').innerText(),/^1991年“国大代表”选举结果 · 马祖 · 村里$/);assert.deepEqual(errs,[]);
 });
 test('National assembly 1991 Lienchiang four township returns use whole historical township reference without seats',{timeout:90000},async t=>{
  const context=await browser.newContext({viewport:{width:1200,height:850}});t.after(()=>context.close());

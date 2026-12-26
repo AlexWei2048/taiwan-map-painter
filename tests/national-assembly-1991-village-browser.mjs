@@ -7,15 +7,15 @@ for(const width of [1200,430])test('1991 Lienchiang original vote groups and ear
  const p=await b.newPage({viewport:{width,height:840}});t.after(()=>p.close());const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/national-assembly/1991/'+encodeURIComponent('连江县')+'?level=village&villageBallot=regional');
  await p.locator('#villageMatsu1991Scope').waitFor({state:'attached'});
- await p.waitForFunction(()=>/1991.*连江县.*村里/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===7&&window.HistoryVillages?.getData()?.shards?.some(s=>s.countyCode==='09007'&&s.coverageScope==='matsu1991_contemporary_village_group_returns'));
- assert.match(await p.locator('#scopeTitle').innerText(),/1991.*连江县.*村里/);
+ await p.waitForFunction(()=>/^1991年“国大代表”选举结果 · 马祖 · 村里$/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===7&&window.HistoryVillages?.getData()?.shards?.some(s=>s.countyCode==='09007'&&s.coverageScope==='matsu1991_contemporary_village_group_returns'));
+ assert.match(await p.locator('#scopeTitle').innerText(),/^1991年“国大代表”选举结果 · 马祖 · 村里$/);
  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return [d.units.length,d.matches.size,d.combined.size,g.status,g.exactElectionDayBoundary]}),[13,6,7,'historical_reference',false]);
  assert.equal(await p.locator('#villageMap [data-combined-members]').count(),7);
  for(const id of ['matsu:1991:assembly:0005','matsu:1991:assembly:0006']){const group=p.locator('#villageMap path[data-unit="'+id+'"][data-combined-members]');assert.equal(await group.count(),1);assert.ok(await group.getAttribute('d'));}
  assert.equal(await p.locator('#villageMap path[data-unit="matsu:1991:assembly:0004"]').count(),1);
  await p.selectOption('#villageTownFilter','09007010');const loc=p.locator('#villageMap path[data-unit="matsu:1991:assembly:0001"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const n of ['354','61','84'])assert.ok(d.includes(n));assert.match(d,/1991/);assert.ok(!d.includes('300席仅全国分配'));
  await p.locator('#closeHistoryResult').click();await p.selectOption('#historyScale','county');await p.locator('#earlyHistoryMap').waitFor();await p.locator('#villageWorkspace').waitFor({state:'hidden'});assert.equal(await p.locator('#villageWorkspace').isVisible(),false);
- await p.selectOption('#historyScale','village');await p.locator('#villageMatsu1991Scope').waitFor({state:'attached'});await p.waitForFunction(()=>/1991.*连江县.*村里/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===7);assert.match(await p.locator('#scopeTitle').innerText(),/1991.*连江县.*村里/);
+ await p.selectOption('#historyScale','village');await p.locator('#villageMatsu1991Scope').waitFor({state:'attached'});await p.waitForFunction(()=>/^1991年“国大代表”选举结果 · 马祖 · 村里$/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===7);assert.match(await p.locator('#scopeTitle').innerText(),/^1991年“国大代表”选举结果 · 马祖 · 村里$/);
  assert.deepEqual(errs,[]);
 });
 test('1991 four township results use whole historical township reference without creating seats',{timeout:90000},async t=>{
