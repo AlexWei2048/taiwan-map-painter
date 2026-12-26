@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 1,
+  "scope": "Narrow compatibility revalidation of already closed #814–817 and #843–845, not new intake, no PR/task change",
+  "actualPublishedBaseline": "b17c98b2c5ffd8d4b0b0caa0f162ed18f430ac3b",
+  "candidateHead": "83930d938b8e3b0d97e053e061fe8218b58a833a",
+  "candidateTree": "21553a84eac1f1603028f0db0266c52cd0a68297",
+  "scopeReplay": {
+    "method": "Actual old/new V8 source modules; byte-identical five 2026 mayor shards; exact current four geometry files repaired by the same pinned official display-only repair package; actual loaded county features, all singles/combined/displayOnly, sourceInfo, presentationUnit, boundaryFor and six display metrics (results/mapMetric/summary/overview) deep equality",
+    "mayor": {
+      "wholeScopeEqual": true,
+      "shards": [
+        {
+          "county": "63000",
+          "sha": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "rows": 456,
+          "votes": 2736,
+          "stats": 1824,
+          "countyGeometry": 456,
+          "mapped": 456,
+          "combined": 0,
+          "displayOnly": 0,
+          "sourceLinks": 456,
+          "sixMetricsDeepEqual": true,
+          "sourceInfoAndBoundariesDeepEqual": true,
+          "scopeDeepEqual": true
+        },
+        {
+          "county": "64000",
+          "sha": "62752ab9e9422121ede337a69136b93d58145505",
+          "rows": 893,
+          "votes": 4465,
+          "stats": 3572,
+          "countyGeometry": 893,
+          "mapped": 893,
+          "combined": 0,
+          "displayOnly": 0,
+          "sourceLinks": 893,
+          "sixMetricsDeepEqual": true,
+          "sourceInfoAndBoundariesDeepEqual": true,
+          "scopeDeepEqual": true
+        },
+        {
+          "county": "66000",
+          "sha": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "rows": 625,
+          "votes": 1875,
+          "stats": 2500,
+          "countyGeometry": 625,
+          "mapped": 625,
+          "combined": 0,
+          "displayOnly": 0,
+          "sourceLinks": 625,
+          "sixMetricsDeepEqual": true,
+          "sourceInfoAndBoundariesDeepEqual": true,
+          "scopeDeepEqual": true
+        },
+        {
+          "county": "67000",
+          "sha": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "rows": 650,
+          "votes": 2600,
+          "stats": 2600,
+          "countyGeometry": 650,
+          "mapped": 650,
+          "combined": 0,
+          "displayOnly": 0,
+          "sourceLinks": 650,
+          "sixMetricsDeepEqual": true,
+          "sourceInfoAndBoundariesDeepEqual": true,
+          "scopeDeepEqual": true
+        },
+        {
+          "county": "68000",
+          "sha": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "rows": 529,
+          "votes": 1058,
+          "stats": 2116,
+          "countyGeometry": 529,
+          "mapped": 529,
+          "combined": 0,
+          "displayOnly": 0,
+          "sourceLinks": 529,
+          "sixMetricsDeepEqual": true,
+          "sourceInfoAndBoundariesDeepEqual": true,
+          "scopeDeepEqual": true
+        }
+      ],
+      "totals": {
+        "rows": 3153,
+        "votes": 12734,
+        "statistics": 12612,
+        "maps": 3153,
+        "sourceLinks": 3153,
+        "metricRowChecks": 18918
+      },
+      "unchangedProductionPins": [
+        [
+          "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73"
+        ],
+        [
+          "assets/village-precincts/2026-mayor-five-city-intake.json",
+          "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8"
+        ]
+      ],
+      "geometryPins": [
+        [
+          "assets/map-villages-current-1.json",
+          "085057159172a52deaf5da7cda71a16e8c3897b4"
+        ],
+        [
+          "assets/map-villages-current-2.json",
+          "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+        ],
+        [
+          "assets/map-villages-current-4.json",
+          "83dd55e1784d1bc3206dd314ddd06ccddff309ae"
+        ],
+        [
+          "assets/map-villages-current-5.json",
+          "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e"
+        ]
+      ],
+      "repairPins": [
+        [
+          "village-geometry-repair.js",
+          "d63f0782abcfb4038db20997022854b9823fc9bd"
+        ],
+        [
+          "assets/village-dated-geometry-repairs.json",
+          "fb3d62bfda79310c3e0bc9b2e653b5c76152348e"
+        ]
+      ]
+    },
+    "neighborhoodRelations": {
+      "allFieldsDeepEqual": true,
+      "scope": {
+        "nanzihQingfengRetainedNeighborhoodEvidence": {
+          "path": [
+            "administrativeEvents",
+            "1",
+            "nanzihQingfengRetainedNeighborhoodEvidence"
+          ],
+          "value": {
+            "scope": "listed_parts_of_neighborhoods_only",
+            "town": "楠梓區",
+            "researchPRs": [
+              855,
+              889
+            ],
+            "duplicateArchivePR": 845,
+            "observedRelationCount": 12,
+            "originalPageCount": 168,
+            "detailedRecordPageCount": 168,
+            "originalLocator": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+            "acceptanceReport": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+            "exactGeometry": false,
+            "legalPrecinctMapping": false,
+            "transferVotes": false
+          }
+        },
+        "fongshanChenggongNeighborhoodTransferEvidence": {
+          "path": [
+            "administrativeEvents",
+            "1",
+            "fongshanChenggongNeighborhoodTransferEvidence"
+          ],
+          "value": {
+            "scope": "listed_parts_of_neighborhoods_only",
+            "town": "鳳山區",
+            "researchPR": 889,
+            "observedRelationCount": 17,
+            "originalPageCount": 19,
+            "originalLocator": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+            "acceptanceReport": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+            "exactGeometry": false,
+            "legalPrecinctMapping": false,
+            "transferVotes": false
+          }
+        },
+        "nanzihHongyiNeighborhoodTransferEvidence": {
+          "path": [
+            "administrativeEvents",
+            "1",
+            "nanzihHongyiNeighborhoodTransferEvidence"
+          ],
+          "value": {
+            "scope": "listed_parts_of_neighborhoods_only",
+            "town": "楠梓區",
+            "researchPR": 889,
+            "observedRelationCount": 10,
+            "originalPageCount": 17,
+            "originalLocator": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+            "acceptanceReport": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+            "exactGeometry": false,
+            "legalPrecinctMapping": false,
+            "transferVotes": false
+          }
+        }
+      },
+      "originalRowsMatch": [
+        [
+          843,
+          17,
+          17,
+          17,
+          true
+        ],
+        [
+          844,
+          10,
+          10,
+          10,
+          true
+        ],
+        [
+          845,
+          4,
+          4,
+          4,
+          true
+        ]
+      ],
+      "totalDistinctOriginalRelations": 31,
+      "originalSources": [
+        [
+          843,
+          "sources/history-expansion/research/2026-kaohsiung-fongshan-official-neighborhood-crosswalk/observed-neighborhood-crosswalk.json",
+          "60be7451238f71cba2009953770c54b415c59e10",
+          17
+        ],
+        [
+          844,
+          "sources/history-expansion/research/2026-kaohsiung-nanzih-hongyi-neighborhood-crosswalk/crosswalk.json",
+          "e179204b5062edc793c90f1a1efd71f03d724fc3",
+          10
+        ],
+        [
+          845,
+          "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-23-26-neighborhood-crosswalk/crosswalk.json",
+          "b986a196aad7172bad3cecddeaf3aecf12f0f7dc",
+          4
+        ]
+      ],
+      "acceptedReplayReports": [
+        [
+          "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "7063452376cb67fdaa7418c1f8a90a1b893b44ce"
+        ],
+        [
+          "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "733320e9ed73412e9a3fbf4e5e78960da66bc946"
+        ],
+        [
+          "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "8eed9ecdff80eed2bf825b3026f7ff58aa02352a"
+        ]
+      ],
+      "limitsUnchanged": true
+    }
+  },
+  "changedSharedPins": [
+    {
+      "path": "history-villages.js",
+      "old": "07912648c48e00647505ae3e14feb72d632852a2",
+      "new": "dce3bfe1c025ceafadf79088ca1485b19eb2a4d4"
+    },
+    {
+      "path": "history-village-core.js",
+      "old": "a86050520a20c74327272e1598fb00cb19b774d4",
+      "new": "a596521560ac6d66cc9449134564ef2c22cd0f91"
+    },
+    {
+      "path": "assets/village-geography.json",
+      "old": "5e9d960260a5d8e806e6a1705bb69a2784756e0c",
+      "new": "d52670e7db821305fbf1994258f11bf85727e5d4"
+    }
+  ],
+  "receiptScope": [
+    {
+      "number": 814,
+      "receiptEqual": true,
+      "fixedHead": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "remaining": [],
+      "retainedTaskKeys": [
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:松山區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:信義區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:大安區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:中正區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:大同區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:萬華區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:文山區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:南港區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:內湖區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:士林區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:北投區"
+      ],
+      "exclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "priorClosureApproved": true,
+      "priorFreezeApproved": true
+    },
+    {
+      "number": 815,
+      "receiptEqual": true,
+      "fixedHead": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "remaining": [],
+      "retainedTaskKeys": [
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:桃園區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:中壢區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:大溪區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:楊梅區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:蘆竹區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:大園區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:龜山區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:八德區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:龍潭區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:平鎮區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:新屋區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:觀音區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:復興區"
+      ],
+      "exclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "priorClosureApproved": true,
+      "priorFreezeApproved": true
+    },
+    {
+      "number": 816,
+      "receiptEqual": true,
+      "fixedHead": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "remaining": [],
+      "retainedTaskKeys": [
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鼓山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:左營區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:三民區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:新興區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前金區"
+      ],
+      "exclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "priorClosureApproved": true,
+      "priorFreezeApproved": true
+    },
+    {
+      "number": 817,
+      "receiptEqual": true,
+      "fixedHead": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "remaining": [],
+      "retainedTaskKeys": [
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:苓雅區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前鎮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗津區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:小港區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:林園區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大樹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大社區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:仁武區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳥松區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:岡山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:橋頭區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:燕巢區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:田寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:阿蓮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:路竹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:湖內區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茄萣區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:永安區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:彌陀區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:梓官區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:美濃區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:六龜區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:甲仙區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:杉林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:內門區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茂林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:桃源區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:那瑪夏區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:中區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:東區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:南區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:西區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:北區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:西屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:南屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:北屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:豐原區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:東勢區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大甲區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:清水區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:沙鹿區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:梧棲區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:后里區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:神岡區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:潭子區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大雅區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:新社區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:石岡區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:外埔區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大安區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:烏日區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大肚區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:龍井區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:霧峰區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:太平區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大里區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:和平區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:鹽水區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:白河區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:柳營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:後壁區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:東山區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:麻豆區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:下營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:六甲區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:官田區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:大內區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:佳里區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:學甲區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:西港區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:七股區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:將軍區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:北門區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:善化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新市區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安定區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:山上區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:玉井區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:楠西區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:南化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:左鎮區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:仁德區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:歸仁區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:關廟區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:龍崎區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:永康區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:東區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:南區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:北區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安南區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安平區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:中西區"
+      ],
+      "exclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "priorClosureApproved": true,
+      "priorFreezeApproved": true
+    },
+    {
+      "number": 843,
+      "receiptEqual": true,
+      "fixedHead": "e542493ddc64512bf60b0492a3ccbffad0f8b198",
+      "remaining": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區"
+      ],
+      "retainedTaskKeys": [],
+      "exclusions": [
+        "Official original PDF direct refetch HTTP503, previous independently replayed formal source evidence remains valid for narrow relation only; no new election day boundaries, polling station/voter mappings, ballot split or transfer.",
+        "No exact election-day legal geometry, precinct mapping or vote transfer."
+      ],
+      "priorClosureApproved": false,
+      "priorFreezeApproved": false
+    },
+    {
+      "number": 844,
+      "receiptEqual": true,
+      "fixedHead": "942712e27ec85253aafef9b138cbc25c2e762aff",
+      "remaining": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區"
+      ],
+      "retainedTaskKeys": [],
+      "exclusions": [
+        "Official original PDF direct refetch HTTP503, previous independently replayed formal source evidence remains valid for narrow relation only; no new election day boundaries, polling station/voter mappings, ballot split or transfer.",
+        "No exact election-day legal geometry, precinct mapping or vote transfer."
+      ],
+      "priorClosureApproved": false,
+      "priorFreezeApproved": false
+    },
+    {
+      "number": 845,
+      "receiptEqual": true,
+      "fixedHead": "db90c46886422d31f43b706ed4ad33d3a5c8a0a7",
+      "remaining": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區"
+      ],
+      "retainedTaskKeys": [],
+      "exclusions": [
+        "Official original PDF direct refetch HTTP503, previous independently replayed formal source evidence remains valid for narrow relation only; no new election day boundaries, polling station/voter mappings, ballot split or transfer.",
+        "No exact election-day legal geometry, precinct mapping or vote transfer."
+      ],
+      "priorClosureApproved": false,
+      "priorFreezeApproved": false
+    }
+  ],
+  "generatedQueue": "Root independently checked exact candidate queue: 26,641 tasks, no removal, only four Chiayi objects changed. This proof does not re-run or approve queue generation.",
+  "newDataFields": 0,
+  "newMaps": 0,
+  "closedTasks": 0,
+  "closedPRs": 0,
+  "closureApproved": false,
+  "freezeApproved": false,
+  "notes": [
+    "Previous independently reviewed official source replays remain the basis; no new claim of independent source or election-day boundaries.",
+    "Neighborhood relation count 31 is the original PR-specific 17+10+4, not the registry's 12 Qingfeng relations which already include 8 from #855.",
+    "Candidate compatibility only, not an actual Pages receipt or authorization for new closure."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "scope": "Generated reports and prior closed adoption queue retention; no closure authorization",
+  "oldArtifact": {
+    "id": 17901379558,
+    "sha256": "767348efad3bb6fa253478835edc2d8b7a33427cb64188d1207ae69b754a27af",
+    "main": "b17c98b2c5ffd8d4b0b0caa0f162ed18f430ac3b"
+  },
+  "newArtifact": {
+    "id": 17904150274,
+    "sha256": "9dfc06c0f24bd46640b465a4dd9dc631f1b2b97728d49ff6953c949811e05966",
+    "tree": "21553a84eac1f1603028f0db0266c52cd0a68297",
+    "matchedGitBlobs": 116,
+    "totalFiles": 116
+  },
+  "queues": {
+    "backfill-task-library.json": {
+      "oldBlob": "550728523a093c9c8c675f3287109a797784c624",
+      "newBlob": "20cfe59c10ef7147a720a0f748815d987682895e",
+      "oldCount": 5468,
+      "newCount": 5468,
+      "removed": [],
+      "added": [],
+      "changed": []
+    },
+    "by-election-backfill-queue.json": {
+      "oldBlob": "3f904373d8baf4d530d9d0278c13d9f13410be6a",
+      "newBlob": "3f904373d8baf4d530d9d0278c13d9f13410be6a",
+      "oldCount": 101,
+      "newCount": 101,
+      "removed": [],
+      "added": [],
+      "changed": []
+    },
+    "village-backfill-queue.json": {
+      "oldBlob": "9f76e80706396cf3d2f62e5734dfdee0fbb68edc",
+      "newBlob": "26627f21d633b382aca7aed9be245270e6465517",
+      "oldCount": 26641,
+      "newCount": 26641,
+      "removed": [],
+      "added": [],
+      "changed": [
+        "village:2009-council-regional:10020:10020010",
+        "village:2009-council-regional:10020:10020020",
+        "village:2009-mayor-regional:10020:10020010",
+        "village:2009-mayor-regional:10020:10020020"
+      ]
+    },
+    "village-by-election-queue.json": {
+      "oldBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "newBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "oldCount": 175,
+      "newCount": 175,
+      "removed": [],
+      "added": [],
+      "changed": []
+    }
+  },
+  "regularNonRecordOnlyChange": "revision",
+  "maps": {
+    "old": 441485,
+    "new": 441593,
+    "net": 108,
+    "existingRasterUpgraded": 104,
+    "errors": 0
+  },
+  "scopeProof": {
+    "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+    "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6"
+  },
+  "limits": "All four queue counts unchanged; 4 Chiayi scopes updated without deletion; #168 50 candidate flags runtime, not claimed as task reduction. #310 two true tasks unchanged; #323 village-by-election queue unchanged."
+}
