@@ -1,0 +1,1212 @@
+{
+  "status": "narrow-secondary-aggregate-research-verified-not-official-nomination-or-source-completion",
+  "pr": 297,
+  "head": "53c28e1ae20ec9be27f3e177214a65649671c679",
+  "branch": "research/1989-legislative-regional-recommendation-counts-53c28e1",
+  "reviewedAtMain": "d155ff8b2d78618a21d2b7f51673424a2233cd00",
+  "originalScope": "对照政大《选举研究》表四图像，录入26区推荐／报准统计，及原高雄市民政局表22汇总。26区席次、候选人及国民党籍人数与暂存逐区相符；原高雄市五项汇总相符。附可复算脚本、页码、文件 SHA、任务关联及限制。仅研究交接；不逐人推断推荐，不改正式票表、审计或网站，不合并、不部署。",
+  "originalArchive": [
+    {
+      "path": "reports/research-handoffs/1989-legislative-regional-recommendation-counts.md",
+      "blob": "56333ee07cf0cdc8e4fdcdcd01514fc138bd780b"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-regional-recommendation-counts/evidence.json",
+      "blob": "e22eaabe6aed234b68cf343c362b47548e2a2e79"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-regional-recommendation-counts/original-table-4.csv",
+      "blob": "e806dc7e4ee6f320bf41b79f05b59b7bb4e0aaf5"
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-regional-recommendation-counts/verify.py",
+      "blob": "c8d8db87feb3bb9266da20581def8b0089a9abe4"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/1998%20%E5%90%B3%E9%87%8D%E7%A6%AE%E3%80%88%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%88%9D%E9%81%B8%E5%88%B6%E5%BA%A6%E6%95%88%E6%87%89%E7%9A%84%E5%86%8D%E8%A9%95%E4%BC%B0%E3%80%89.pdf#page=11",
+      "title": "吳重禮《國民黨初選制度效應的再評估》",
+      "publisher": "國立政治大學選舉研究中心《選舉研究》5(2)",
+      "sourceType": "academic-table-citing-cec-election-record; original-cec-record-not-viewed",
+      "pdfPage": 11,
+      "printedPage": 139,
+      "table": 4,
+      "pdfSha256": "9475628c758ca1ecd3458f4899c0b4e63770bf3ecc8680c70b88f3282401fc1d",
+      "printedTotals": [
+        79,
+        226,
+        103,
+        55,
+        41,
+        14,
+        48
+      ],
+      "notes": "台灣省欄含福建省金門縣、連江縣；福建省選區合金門縣、連江縣。只保存表内匿名汇总，不将籍贯门类映射到个人。",
+      "status": 200,
+      "bytes": 1789086,
+      "actualPdfSha256": "9475628c758ca1ecd3458f4899c0b4e63770bf3ecc8680c70b88f3282401fc1d",
+      "visualRead": "Physical11 printed139: rendered page visual independent 26x7=182 exact source grid; 7 totals79/226/103/55/41/14/48. Table references CEC record but paper not original."
+    },
+    {
+      "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221672/1fee07a6-49b3-42c2-ac56-9741da156a96.pdf#page=48",
+      "title": "高雄市行政概況：高雄市歷年中央民意代表選舉概況",
+      "publisher": "高雄市政府；表内资料来源高雄市政府民政局",
+      "sourceType": "official-city-summary-not-original-district-return",
+      "pdfPage": 48,
+      "printedPage": 34,
+      "table": 22,
+      "pdfSha256": "eb65aac3ae8a16e702e4221248f72285420ae176f1e17914541323268e59072d",
+      "rawYearLabel": "民國78年",
+      "rawElectionLabel": "第二屆增額立法委員選舉",
+      "reviewNote": "表内年度与前页同年12月2日记载及当届两区规模一致，归1989年，但原表届次称谓与中选会第1届第6次增额不同，不继承该标签。",
+      "oldKaohsiungCityRegionalTotals": {
+        "populationAsPrinted": 1369827,
+        "registeredVoters": 749116,
+        "ballotsCast": 596203,
+        "reportedCandidateCount": 24,
+        "reportedElectedCount": 8,
+        "turnoutPercentAsPrinted": 79.59,
+        "validVotesAsPrinted": null,
+        "invalidVotesAsPrinted": null
+      },
+      "taskIds": [
+        "df7154e21dd4a535bfcc5d0a",
+        "0a726589e6809817046f1cb4"
+      ],
+      "status": 200,
+      "bytes": 3436775,
+      "actualPdfSha256": "eb65aac3ae8a16e702e4221248f72285420ae176f1e17914541323268e59072d",
+      "actualText": "Physical48 print34 table22 original old election label 第二屆增額立法委員選舉, year民78 population1369827; electorate749116 cast596203 candidates24 elected8 turnout79.59; no valid/invalid printed."
+    }
+  ],
+  "visualGrid": [
+    [
+      11,
+      29,
+      15,
+      6,
+      4,
+      2,
+      9
+    ],
+    [
+      2,
+      4,
+      2,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      5,
+      8,
+      5,
+      3,
+      2,
+      1,
+      2
+    ],
+    [
+      1,
+      3,
+      2,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      2,
+      4,
+      2,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      4,
+      12,
+      6,
+      3,
+      3,
+      0,
+      3
+    ],
+    [
+      4,
+      13,
+      4,
+      2,
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      7,
+      4,
+      1,
+      1,
+      0,
+      3
+    ],
+    [
+      3,
+      7,
+      3,
+      3,
+      3,
+      0,
+      0
+    ],
+    [
+      2,
+      6,
+      2,
+      2,
+      2,
+      0,
+      0
+    ],
+    [
+      4,
+      10,
+      5,
+      3,
+      3,
+      0,
+      2
+    ],
+    [
+      4,
+      8,
+      4,
+      3,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      6,
+      3,
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      6,
+      2,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      4,
+      2,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      2,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      6,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      3,
+      12,
+      4,
+      2,
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      3,
+      2,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      2,
+      9,
+      3,
+      2,
+      2,
+      0,
+      1
+    ],
+    [
+      6,
+      20,
+      10,
+      5,
+      2,
+      3,
+      5
+    ],
+    [
+      6,
+      17,
+      8,
+      5,
+      3,
+      2,
+      3
+    ],
+    [
+      4,
+      13,
+      5,
+      3,
+      1,
+      2,
+      2
+    ],
+    [
+      4,
+      11,
+      3,
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      4,
+      3,
+      1,
+      1,
+      0,
+      2
+    ]
+  ],
+  "formalCrosscheck": {
+    "districtRows": [
+      [
+        "台北縣",
+        11,
+        29,
+        15,
+        6,
+        4,
+        2,
+        9,
+        11,
+        29,
+        15
+      ],
+      [
+        "宜蘭縣",
+        2,
+        4,
+        2,
+        1,
+        1,
+        0,
+        1,
+        2,
+        4,
+        2
+      ],
+      [
+        "桃園縣",
+        5,
+        8,
+        5,
+        3,
+        2,
+        1,
+        2,
+        5,
+        8,
+        5
+      ],
+      [
+        "新竹縣",
+        1,
+        3,
+        2,
+        0,
+        0,
+        0,
+        2,
+        1,
+        3,
+        2
+      ],
+      [
+        "苗栗縣",
+        2,
+        4,
+        2,
+        1,
+        1,
+        0,
+        1,
+        2,
+        4,
+        2
+      ],
+      [
+        "台中縣",
+        4,
+        12,
+        6,
+        3,
+        3,
+        0,
+        3,
+        4,
+        12,
+        6
+      ],
+      [
+        "彰化縣",
+        4,
+        13,
+        4,
+        2,
+        2,
+        0,
+        2,
+        4,
+        13,
+        4
+      ],
+      [
+        "南投縣",
+        2,
+        7,
+        4,
+        1,
+        1,
+        0,
+        3,
+        2,
+        7,
+        4
+      ],
+      [
+        "雲林縣",
+        3,
+        7,
+        3,
+        3,
+        3,
+        0,
+        0,
+        3,
+        7,
+        3
+      ],
+      [
+        "嘉義縣",
+        2,
+        6,
+        2,
+        2,
+        2,
+        0,
+        0,
+        2,
+        6,
+        2
+      ],
+      [
+        "台南縣",
+        4,
+        10,
+        5,
+        3,
+        3,
+        0,
+        2,
+        4,
+        10,
+        5
+      ],
+      [
+        "高雄縣",
+        4,
+        8,
+        4,
+        3,
+        2,
+        1,
+        1,
+        4,
+        8,
+        4
+      ],
+      [
+        "屏東縣",
+        3,
+        6,
+        3,
+        2,
+        1,
+        1,
+        1,
+        3,
+        6,
+        3
+      ],
+      [
+        "台東縣",
+        1,
+        6,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        6,
+        2
+      ],
+      [
+        "花蓮縣",
+        1,
+        4,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        "澎湖縣",
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        "基隆市",
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        "新竹市",
+        1,
+        6,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        6,
+        1
+      ],
+      [
+        "台中市",
+        3,
+        12,
+        4,
+        2,
+        1,
+        1,
+        2,
+        3,
+        12,
+        4
+      ],
+      [
+        "嘉義市",
+        1,
+        3,
+        2,
+        0,
+        0,
+        0,
+        2,
+        1,
+        3,
+        2
+      ],
+      [
+        "台南市",
+        2,
+        9,
+        3,
+        2,
+        2,
+        0,
+        1,
+        2,
+        9,
+        3
+      ],
+      [
+        "台北市第一選區",
+        6,
+        20,
+        10,
+        5,
+        2,
+        3,
+        5,
+        6,
+        20,
+        10
+      ],
+      [
+        "台北市第二選區",
+        6,
+        17,
+        8,
+        5,
+        3,
+        2,
+        3,
+        6,
+        17,
+        8
+      ],
+      [
+        "高雄市第一選區",
+        4,
+        13,
+        5,
+        3,
+        1,
+        2,
+        2,
+        4,
+        13,
+        5
+      ],
+      [
+        "高雄市第二選區",
+        4,
+        11,
+        3,
+        2,
+        1,
+        1,
+        1,
+        4,
+        11,
+        3
+      ],
+      [
+        "福建省",
+        1,
+        4,
+        3,
+        1,
+        1,
+        0,
+        2,
+        1,
+        4,
+        3
+      ]
+    ],
+    "aggregateTotals": [
+      79,
+      226,
+      103,
+      55,
+      41,
+      14,
+      48
+    ],
+    "kaohsiung": [
+      749116,
+      596203,
+      24,
+      8
+    ],
+    "turnoutRound": 79.59,
+    "currentRuntime": {
+      "county": "原高雄市",
+      "status": "partial_verified",
+      "dataStatus": "partial",
+      "verificationStatus": "partial",
+      "sourceState": "archive_checked",
+      "rosterVerified": false,
+      "contests": 2,
+      "candidates": 24,
+      "towns": 0,
+      "townRows": 0,
+      "countyVoteRows": 0,
+      "legislative1989LocalResearch": {
+        "townGroups": [],
+        "localStats": [
+          {
+            "county": "高雄市",
+            "ballot": "平地",
+            "pr": 301,
+            "registered_voters": 1867,
+            "ballots_cast": 985,
+            "valid_votes": 928,
+            "invalid_votes": 57
+          },
+          {
+            "county": "高雄市",
+            "ballot": "山地",
+            "pr": 301,
+            "registered_voters": 421,
+            "ballots_cast": 284,
+            "valid_votes": 265,
+            "invalid_votes": 19
+          },
+          {
+            "county": "高雄市",
+            "ballot": "農民",
+            "pr": 301,
+            "registered_voters": 4546,
+            "ballots_cast": 4139,
+            "valid_votes": 3929,
+            "invalid_votes": 210
+          },
+          {
+            "county": "高雄市",
+            "ballot": "漁民",
+            "pr": 301,
+            "registered_voters": 14005,
+            "ballots_cast": 8869,
+            "valid_votes": 8394,
+            "invalid_votes": 475
+          },
+          {
+            "county": "高雄市",
+            "ballot": "勞工",
+            "pr": 301,
+            "registered_voters": 54313,
+            "ballots_cast": 42199,
+            "valid_votes": 39497,
+            "invalid_votes": 2702
+          },
+          {
+            "county": "高雄市",
+            "ballot": "工業",
+            "pr": 301,
+            "registered_voters": 3040,
+            "ballots_cast": 2507,
+            "valid_votes": 2451,
+            "invalid_votes": 56
+          },
+          {
+            "county": "高雄市",
+            "ballot": "商業",
+            "pr": 301,
+            "registered_voters": 9388,
+            "ballots_cast": 7688,
+            "valid_votes": 7343,
+            "invalid_votes": 345
+          },
+          {
+            "county": "高雄市",
+            "ballot": "教育",
+            "pr": 301,
+            "registered_voters": 6454,
+            "ballots_cast": 5579,
+            "valid_votes": 5488,
+            "invalid_votes": 91
+          }
+        ],
+        "countyGroups": []
+      },
+      "metrics": [
+        {
+          "group": "coverage",
+          "label": "已收录选区票表（应有目录待核）",
+          "complete": 2,
+          "total": null
+        },
+        {
+          "group": "coverage",
+          "label": "已收录候选人（应有名录待核）",
+          "complete": 24,
+          "total": null
+        },
+        {
+          "group": "core",
+          "label": "选区内部候选人票数对账",
+          "complete": 2,
+          "total": 2
+        },
+        {
+          "group": "statistics",
+          "label": "选区四项投票统计内部对账",
+          "complete": 2,
+          "total": 2
+        },
+        {
+          "group": "identity",
+          "label": "候选人号次",
+          "complete": 24,
+          "total": 24
+        },
+        {
+          "group": "identity",
+          "label": "正式推荐政党",
+          "complete": 0,
+          "total": 24
+        },
+        {
+          "group": "identity",
+          "label": "候选人性别",
+          "complete": 8,
+          "total": 24
+        },
+        {
+          "group": "identity",
+          "label": "当届现任身份",
+          "complete": 0,
+          "total": 24
+        },
+        {
+          "group": "identity",
+          "label": "正式当选标记独立核实",
+          "complete": 8,
+          "total": 24
+        },
+        {
+          "group": "geography",
+          "label": "新增分乡镇候选票格（部分档案）",
+          "complete": 0,
+          "total": null
+        },
+        {
+          "group": "geography",
+          "label": "已收录县市级少数民族候选票格（部分档案）",
+          "complete": 0,
+          "total": null,
+          "auditField": "county_returns"
+        },
+        {
+          "group": "statistics",
+          "label": "新增地方非区域票四项统计（非全域票）",
+          "complete": 32,
+          "total": null
+        },
+        {
+          "group": "identity",
+          "label": "原计票清册候选与当选标记核对",
+          "complete": 24,
+          "total": 24
+        }
+      ],
+      "verificationReports": [
+        "reports/history-expansion-legislative-1989-audit.json",
+        "sources/history-expansion/legislative-1989-secondary-staging.json",
+        "reports/research-handoffs/20261207-legislative1989-local-returns.json"
+      ],
+      "coverageNotes": [
+        "二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认；初次当选公告已核名单单列，未列者不推定。",
+        "职业团体不绘制地域地图；1989年金门、马祖为共同选区（原称福建省选举区），应选1席；候选人票数和席次只统计一次，不视为两场县级选举。两地各自的分地区得票仍待原表核查。"
+      ],
+      "earlyLegislative1989": [
+        {
+          "electorate": "regional",
+          "district": "高雄市第一選舉區",
+          "county": "高雄市",
+          "statistics": {
+            "registered_voters": 393356,
+            "ballots_cast": 312737,
+            "valid_votes": 303454,
+            "invalid_votes": 9283
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "王志雄",
+              "party_as_listed": "中國國民黨",
+              "votes": 59349,
+              "elected_as_listed": true,
+              "gender": "男",
+              "incumbent": null,
+              "nomination": null,
+              "initialElectedVerified": true,
+              "initialElectedNotice": "七十八中選一字第二七八二九號"
+            },
+            {
+              "number": 2,
+              "name": "陳錫璞",
+              "party_as_listed": "無黨籍",
+              "votes": 841,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 3,
+              "name": "王義雄",
+              "party_as_listed": "工黨",
+              "votes": 21135,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 4,
+              "name": "涂奇祥",
+              "party_as_listed": "無黨籍",
+              "votes": 889,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 5,
+              "name": "林壽山",
+              "party_as_listed": "中國國民黨",
+              "votes": 47012,
+              "elected_as_listed": true,
+              "gender": "男",
+              "incumbent": null,
+              "nomination": null,
+              "initialElectedVerified": true,
+              "initialElectedNotice": "七十八中選一字第二七八二九號"
+            },
+            {
+              "number": 6,
+              "name": "蕭楚喬",
+              "party_as_listed": "中國國民黨",
+              "votes": 45799,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 7,
+              "name": "蘇秋鎮",
+              "party_as_listed": "無黨籍",
+              "votes": 3348,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 8,
+              "name": "曹錫華",
+              "party_as_listed": "中國國民黨",
+              "votes": 1024,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 9,
+              "name": "黃天生",
+              "party_as_listed": "民主進步黨",
+              "votes": 73082,
+              "elected_as_listed": true,
+              "gender": "男",
+              "incumbent": null,
+              "nomination": null,
+              "initialElectedVerified": true,
+              "initialElectedNotice": "七十八中選一字第二七八二九號"
+            },
+            {
+              "number": 10,
+              "name": "吳虹瑤",
+              "party_as_listed": "民主進步黨",
+              "votes": 1829,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 11,
+              "name": "涂富村",
+              "party_as_listed": "無黨籍",
+              "votes": 504,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 12,
+              "name": "林進興",
+              "party_as_listed": "中國國民黨",
+              "votes": 2277,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 13,
+              "name": "李慶雄",
+              "party_as_listed": "民主進步黨",
+              "votes": 46365,
+              "elected_as_listed": true,
+              "gender": "男",
+              "incumbent": null,
+              "nomination": null,
+              "initialElectedVerified": true,
+              "initialElectedNotice": "七十八中選一字第二七八二九號"
+            }
+          ],
+          "sourceSeats": 4,
+          "candidateVoteSum": 303454,
+          "voteDifference": 0,
+          "sourceVerification": "secondary-table-only"
+        },
+        {
+          "electorate": "regional",
+          "district": "高雄市第二選舉區",
+          "county": "高雄市",
+          "statistics": {
+            "registered_voters": 355760,
+            "ballots_cast": 283466,
+            "valid_votes": 274247,
+            "invalid_votes": 9219
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "周平德",
+              "party_as_listed": "民主進步黨",
+              "votes": 36285,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 2,
+              "name": "馬維邦",
+              "party_as_listed": "無黨籍",
+              "votes": 2033,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 3,
+              "name": "林宏宗",
+              "party_as_listed": "無黨籍",
+              "votes": 47285,
+              "elected_as_listed": true,
+              "gender": "男",
+              "incumbent": null,
+              "nomination": null,
+              "initialElectedVerified": true,
+              "initialElectedNotice": "七十八中選一字第二七八二九號"
+            },
+            {
+              "number": 4,
+              "name": "林洋介",
+              "party_as_listed": "無黨籍",
+              "votes": 3908,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 5,
+              "name": "蘇順國",
+              "party_as_listed": "中國國民黨",
+              "votes": 5153,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 6,
+              "name": "張俊雄",
+              "party_as_listed": "民主進步黨",
+              "votes": 65753,
+              "elected_as_listed": true,
+              "gender": "男",
+              "incumbent": null,
+              "nomination": null,
+              "initialElectedVerified": true,
+              "initialElectedNotice": "七十八中選一字第二七八二九號"
+            },
+            {
+              "number": 7,
+              "name": "王天競",
+              "party_as_listed": "中國國民黨",
+              "votes": 42247,
+              "elected_as_listed": true,
+              "gender": "男",
+              "incumbent": null,
+              "nomination": null,
+              "initialElectedVerified": true,
+              "initialElectedNotice": "七十八中選一字第二七八二九號"
+            },
+            {
+              "number": 8,
+              "name": "劉戡宇",
+              "party_as_listed": "無黨籍",
+              "votes": 1956,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 9,
+              "name": "許麗華",
+              "party_as_listed": "工黨",
+              "votes": 29867,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 10,
+              "name": "蔡雲年",
+              "party_as_listed": "中國中和黨",
+              "votes": 1100,
+              "elected_as_listed": false,
+              "gender": null,
+              "incumbent": null,
+              "nomination": null
+            },
+            {
+              "number": 11,
+              "name": "吳德美",
+              "party_as_listed": "中國國民黨",
+              "votes": 38660,
+              "elected_as_listed": true,
+              "gender": "女",
+              "incumbent": null,
+              "nomination": null,
+              "initialElectedVerified": true,
+              "initialElectedNotice": "七十八中選一字第二七八二九號"
+            }
+          ],
+          "sourceSeats": 4,
+          "candidateVoteSum": 274247,
+          "voteDifference": 0,
+          "sourceVerification": "secondary-table-only"
+        }
+      ]
+    },
+    "live": [
+      {
+        "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+        "status": 200,
+        "bytes": 152667,
+        "blob": "88b950ca6fdaa99033a582f6eed3468399484f1c",
+        "sha256": "92ca419dfbabeaa31ca5bf00929aede74a14577fcdf24e0344ba87194953f5db"
+      },
+      {
+        "path": "history-coverage.js",
+        "status": 200,
+        "bytes": 838156,
+        "blob": "fbea5f4da4ed36cc29a03a5fbd7292514d75a035",
+        "sha256": "75c700f38ed3e62245fffeab149dbcae986a0683f617934695b66d609180bbf3"
+      },
+      {
+        "path": "reports/backfill-task-library.json",
+        "status": 200,
+        "bytes": 5251562,
+        "blob": "af15e505c0c0af5ade16f298db4a46e150be8111",
+        "sha256": "d409fa518c4af50ffb500b7efc3456ec73b83007b433f35cc9e3e66621cb226b"
+      }
+    ],
+    "formalDistrictExistingCells": 78,
+    "formalKaohsiungExistingCells": 5
+  },
+  "retainedTaskKeys": [
+    "0795f5e07c2892d60867bbfe",
+    "0a726589e6809817046f1cb4",
+    "2dce68ffad9a60e779ddcba2",
+    "3c1b3c3ce09d52c6a16ff056",
+    "4071f66b82d829b23395a2c5",
+    "47b128db3970de08d3825882",
+    "56a643e34d201ed7e51046c3",
+    "5c6625d9d6999416224bcc24",
+    "7e1b693be8789f3c85a329fd",
+    "7f8481ee540094caf7d74fe7",
+    "8808bbf57496dff1d6b615b6",
+    "8ff6c4d007427be48c7ab8f5",
+    "922f961808c6777f3a752bac",
+    "9244be383345fb40d511a4e5",
+    "ac4f26d6a9b429362f6e12c8",
+    "b281f5a4aff03f4cfdf26fd8",
+    "b42d27a955df40e6cc4e142b",
+    "c6d7f65e850d7a12943d9f41",
+    "ce3f7630e480812f5a9c5678",
+    "ceb4d3d8a0988de68b6b10d6",
+    "d56ce0db6111c2d0a9f7ca99",
+    "df7154e21dd4a535bfcc5d0a",
+    "ebca2b55078e98f9e6139f27",
+    "ec43a3082ef36016fc7c7b64",
+    "efaa86cf728a331cd285d73a",
+    "fa67fff5a12fe07457f97960",
+    "fca598ed5b3ab14e5ae31bd5"
+  ],
+  "exclusions": [
+    "Anonymous 55 KMT recommended,48 permitted,41 Taiwan/Fujian and14 other province counts are research aggregate only; no individual recommendation, affiliation or identity inference.",
+    "Hsinchu county and Chiayi city printed zero recommendation are aggregate not each candidate verified formal status. All25 party tasks retain.",
+    "Kaohsiung printed city aggregate does not prove individual winners or district statistics; original source_verification and elected tasks remain. Printed year/different election title retained as source variant, not retitled.",
+    "No CEC election-day original recommendation roster or signed record now claimed. Existing county data continue under secondary provenance."
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

@@ -279,7 +279,7 @@ function lienchiang1989TownData(proof,jointRows,features,normalize=String){
 }
 // Existing adopted five-town press returns, with complete six-town 2011 reference geometry.
 function penghu1989TownData(raw,features,office,countyRows,normalize=String){
- const scoped=office==='legislative'?{names:['陳癸淼','洪條根'],county:[19516,6210],votes:[[3768,574],[1927,632],[1197,399],[808,113],[524,116]]}:office==='provincial-council'?{names:['許素葉','許麗音'],county:[25657,13348],votes:[[4748,1369],[2392,1999],[2902,1060],[1243,308],[799,398]]}:null;
+ const scoped=office==='legislative'?{names:['陳癸淼','洪條根'],county:[19516,6210],votes:[[3768,574],[1927,632],[1197,399],[798,113],[524,116]]}:office==='provincial-council'?{names:['許素葉','許麗音'],county:[25657,13348],votes:[[4748,1369],[2392,1999],[2902,1060],[1243,308],[799,398]]}:null;
  const fail=()=>{throw Error('1989澎湖五乡原票及历史参考范围核验失败')},county=normalize('澎湖縣'),names=['馬公市','湖西鄉','白沙鄉','西嶼鄉','望安鄉','七美鄉'],counts=[33,22,15,11,9,6],bounds=[[42,63],[64,78],[79,90],[91,99],[100,105]];
  if(!scoped||raw?.electionDate!=='1989-12-02'||raw.office!==office||raw.ballot!=='regional'||raw.county!==county||raw.countyCoverage!=='partial'||raw.sources?.returns?.sha256!=='1a5e21539c97b4c28b3cb90ab602c4dbc5c0c313aeaa83175629cdfc52332c81'||raw.precincts?.length!==64||JSON.stringify(raw.candidates?.map(x=>x.nameAsPrinted))!==JSON.stringify(scoped.names)||countyRows.length!==2||features.length!==6)fail();
  const base=scoped.names.map((name,i)=>countyRows.find(r=>r.name===normalize(name)&&r.number===i+1&&r.ballot==='regional'&&r.county===county&&r.votes===scoped.county[i]));

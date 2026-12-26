@@ -26172,6 +26172,315 @@
         "taskDelta": 0,
         "receiptCorrection": "2026-12-26: actual dispatcher 51888724495 blocked because regressionRun and visualRun were missing. Re-read #1378 merged af54da81, same protected head f75906e5, 51793821754 and 51793821830 success, Pages/verify-live both same merge success. No other receipt or dependency changed; controlled dispatcher only."
       }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "d155ff8b2d78618a21d2b7f51673424a2233cd00",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1382,
+        "releaseHead": "e931182ddad59b8b69465ff011d0d48167861318",
+        "mergeSha": "d155ff8b2d78618a21d2b7f51673424a2233cd00",
+        "pagesRun": 51896314174,
+        "verifyLiveRun": 51896315927,
+        "status": "success",
+        "regressionRun": 51893904581,
+        "visualRun": 51893904588
+      },
+      "number": 108,
+      "head": "5934b463b03b46297f9055156b23358670794181",
+      "reviewId": "20261226-pr108-by-election-catalog-evidence-narrow",
+      "taskKeys": [
+        "1996-by-election-catalog#historical-person-count-evidence-only",
+        "2015-2016-by-election-catalog#twelve-aggregate-calibration-cases"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "blob": "5c1e7aaf3f1649bc1d022b38fd67cf8275d6e16b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/provincial-council-by-election-completeness.json",
+          "blob": "ea2ef732ef32caaf339c3fdb6fcecfb8a3437fe1"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "36f3b51efef0a6547f5a69438defbc2411664896"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/by-election-cec-catalog-check-1996-2016.md",
+          "blob": "e10e3e4d9887aaa479959ec2e6b78564811c7c53"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/by-election-cec-catalog-check-1996-2016/catalog-reconciliation.json",
+          "blob": "5ff3d49b18655a76799d092277433062e41742e7"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-pr108-by-election-catalog-evidence-narrow-proof.json",
+          "blob": "d8a20f4d993febc2132dfd69813a38cfd0e2c284"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-pr108-pr297-generated-queue-retention-proof.json",
+          "kind": "audit",
+          "blob": "a13a49732d406707f9f16b1df8f40c6e88a7510c"
+        }
+      ],
+      "exclusions": [
+        "1996 H1 three township chiefs plus one elected county council person still cannot be linked to locations/dates or official notices. No invented contests or extrapolated denominator.",
+        "1996 Xinyi catalog entry remains unlinked; publication date not voting date.",
+        "1997 H1/H2 and 1999 H1 original count attachments missing; agenda pointers only.",
+        "1996 two Chiayi township records catalog-only, Yilan results partial provenance, and southern plains provincial candidate/local results remain pending; all 18 matched-scope existing task keys preserved.",
+        "2015/2016 category counts calibrate known cases, not completeness of nationwide catalogue."
+      ],
+      "review": {
+        "proof": "reports/research-handoffs/20261226-pr108-by-election-catalog-evidence-narrow-proof.json",
+        "originalArchive": 2,
+        "formalScope": "Six official source PDFs independently replayed; 15 actual ordinary catalog records and 1 special archive association remain, 4 historical unlinked persons and 3 missing attachments retained; only original catalog-evidence research scope discharged",
+        "actualPublic": "5/5 HTTP200 Git byte exact current main, runtime validation [] and 15/15 selections present; no new data or completeness claim",
+        "retainedTaskKeys": [
+          "by:township:1996-09-22:嘉义县:水上鄉#tickets",
+          "by:township:1996-09-22:嘉义县:溪口鄉#tickets",
+          "by:township:1996-04-21:宜兰县:宜蘭市#primary-source",
+          "by:township:1996-04-21:宜兰县:宜蘭市#turnout",
+          "by:council:2016-06-25:屏东县:9#town",
+          "by:township:1996-04-21:宜兰县:宜蘭市#number",
+          "by:township:1996-04-21:宜兰县:宜蘭市#party",
+          "by:provincial-council:1996-05-12:plains-south:candidate_results",
+          "by:provincial-council:1996-05-12:plains-south:ballot_number",
+          "by:provincial-council:1996-05-12:plains-south:party",
+          "by:provincial-council:1996-05-12:plains-south:district_scope",
+          "by:provincial-council:1996-05-12:plains-south:reserved_seats",
+          "by:provincial-council:1996-05-12:plains-south:official_elected_notice",
+          "by:provincial-council:1996-05-12:plains-south:county_returns",
+          "by:provincial-council:1996-05-12:plains-south:town_returns",
+          "by:provincial-council:1996-05-12:plains-south:incumbent_at_election",
+          "by:provincial-council:1996-05-12:plains-south:turnout",
+          "by:provincial-council:1996-05-12:plains-south:source_verification"
+        ],
+        "netNew": 0,
+        "taskDelta": 0
+      }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewedAtMain": "d155ff8b2d78618a21d2b7f51673424a2233cd00",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "release": {
+        "releasePR": 1382,
+        "releaseHead": "e931182ddad59b8b69465ff011d0d48167861318",
+        "mergeSha": "d155ff8b2d78618a21d2b7f51673424a2233cd00",
+        "pagesRun": 51896314174,
+        "verifyLiveRun": 51896315927,
+        "status": "success",
+        "regressionRun": 51893904581,
+        "visualRun": 51893904588
+      },
+      "number": 297,
+      "head": "53c28e1ae20ec9be27f3e177214a65649671c679",
+      "reviewId": "20261226-pr297-1989-regional-nomination-aggregate-narrow",
+      "taskKeys": [
+        "1989-legislative:regional#26-district-anonymous-nomination-research",
+        "1989-legislative:old-kaohsiung#municipal-aggregate-crosscheck"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "blob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354"
+        },
+        {
+          "path": "history-coverage.js",
+          "kind": "runtime",
+          "blob": "fbea5f4da4ed36cc29a03a5fbd7292514d75a035"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "kind": "audit",
+          "blob": "13c93f490b96cb929f4cdbaeb0bc3ad3a92321ed"
+        },
+        {
+          "path": "reports/research-handoffs/1989-legislative-regional-recommendation-counts.md",
+          "kind": "audit",
+          "blob": "56333ee07cf0cdc8e4fdcdcd01514fc138bd780b"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-legislative-regional-recommendation-counts/evidence.json",
+          "kind": "evidence",
+          "blob": "e22eaabe6aed234b68cf343c362b47548e2a2e79"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-legislative-regional-recommendation-counts/original-table-4.csv",
+          "kind": "evidence",
+          "blob": "e806dc7e4ee6f320bf41b79f05b59b7bb4e0aaf5"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-legislative-regional-recommendation-counts/verify.py",
+          "kind": "evidence",
+          "blob": "c8d8db87feb3bb9266da20581def8b0089a9abe4"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-pr297-regional-recommendation-aggregate-narrow-proof.json",
+          "kind": "audit",
+          "blob": "2c905257c1094047843fef45d6ef8c8677b64a07"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-pr297-penghu-transcription-compatibility-proof.json",
+          "blob": "7e99b895c194f1dac378fe9c1f97cd2267579e70"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-pr108-pr297-generated-queue-retention-proof.json",
+          "kind": "audit",
+          "blob": "a13a49732d406707f9f16b1df8f40c6e88a7510c"
+        }
+      ],
+      "exclusions": [
+        "Anonymous 55 KMT recommended,48 permitted,41 Taiwan/Fujian and14 other province counts are research aggregate only; no individual recommendation, affiliation or identity inference.",
+        "Hsinchu county and Chiayi city printed zero recommendation are aggregate not each candidate verified formal status. All25 party tasks retain.",
+        "Kaohsiung printed city aggregate does not prove individual winners or district statistics; original source_verification and elected tasks remain. Printed year/different election title retained as source variant, not retitled.",
+        "No CEC election-day original recommendation roster or signed record now claimed. Existing county data continue under secondary provenance."
+      ],
+      "review": {
+        "proof": "reports/research-handoffs/20261226-pr297-regional-recommendation-aggregate-narrow-proof.json",
+        "originalArchive": 4,
+        "formalScope": "182 print cells independently matched; 78 existing aggregate cells & 5 old Kaohsiung city values match formal; remaining anonymous recommendation totals retained in research archive only",
+        "actualPublic": "3/3 HTTP200 Git exact; 2/2 complete PDFs SHA exact, actual academic table visual and official municipality text replay",
+        "retainedTaskKeys": [
+          "0795f5e07c2892d60867bbfe",
+          "0a726589e6809817046f1cb4",
+          "2dce68ffad9a60e779ddcba2",
+          "3c1b3c3ce09d52c6a16ff056",
+          "4071f66b82d829b23395a2c5",
+          "47b128db3970de08d3825882",
+          "56a643e34d201ed7e51046c3",
+          "5c6625d9d6999416224bcc24",
+          "7e1b693be8789f3c85a329fd",
+          "7f8481ee540094caf7d74fe7",
+          "8808bbf57496dff1d6b615b6",
+          "8ff6c4d007427be48c7ab8f5",
+          "922f961808c6777f3a752bac",
+          "9244be383345fb40d511a4e5",
+          "ac4f26d6a9b429362f6e12c8",
+          "b281f5a4aff03f4cfdf26fd8",
+          "b42d27a955df40e6cc4e142b",
+          "c6d7f65e850d7a12943d9f41",
+          "ce3f7630e480812f5a9c5678",
+          "ceb4d3d8a0988de68b6b10d6",
+          "d56ce0db6111c2d0a9f7ca99",
+          "df7154e21dd4a535bfcc5d0a",
+          "ebca2b55078e98f9e6139f27",
+          "ec43a3082ef36016fc7c7b64",
+          "efaa86cf728a331cd285d73a",
+          "fa67fff5a12fe07457f97960",
+          "fca598ed5b3ab14e5ae31bd5"
+        ],
+        "netNew": 0,
+        "taskDelta": 0,
+        "compatibility": {
+          "proof": "reports/research-handoffs/20261226-pr297-penghu-transcription-compatibility-proof.json",
+          "candidate": "d28fa0d07bc95620925e8ad584bbe9e23642fce6",
+          "newProductionBlob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354",
+          "formalScopeUnchanged": true,
+          "onlineNewCandidatePending": true,
+          "queuePinRetained": true
+        }
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"

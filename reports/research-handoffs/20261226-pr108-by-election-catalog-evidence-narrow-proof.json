@@ -1,0 +1,361 @@
+{
+  "status": "narrow-research-catalog-evidence-verified-no-completeness-claim",
+  "number": 108,
+  "head": "5934b463b03b46297f9055156b23358670794181",
+  "branch": "research/by-election-cec-catalog-check-1996-2016-5934b46",
+  "reviewedAtMain": "d155ff8b2d78618a21d2b7f51673424a2233cd00",
+  "originalScope": "按最新 main `4fcf5d8`、6050 项统一任务库及待整合 #107 检查。第225、226次中选会会议记录区分当选人数与场次数，确认1996上半年有4个乡镇市长及1个县议员补选名额尚未定位；下半年两场乡长已在目录，不重录。南投信义乡补选保留书目线索，不从出版日推投票日。附2015全年和2016上半年12场按县市/职位对账作为校验，以及1997和1999三份统计附件定位。74项相关测试通过，仅研究档和交接，不改正式资产、全时期分母或网页。",
+  "originalArchive": [
+    {
+      "path": "reports/research-handoffs/by-election-cec-catalog-check-1996-2016.md",
+      "blob": "e10e3e4d9887aaa479959ec2e6b78564811c7c53"
+    },
+    {
+      "path": "sources/history-expansion/research/by-election-cec-catalog-check-1996-2016/catalog-reconciliation.json",
+      "blob": "5ff3d49b18655a76799d092277433062e41742e7"
+    }
+  ],
+  "sources": {
+    "cec225": {
+      "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+      "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+      "pdfPages": [
+        1,
+        2
+      ],
+      "printedPages": [
+        11,
+        12
+      ],
+      "status": 200,
+      "bytes": 467502,
+      "documentSha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03"
+    },
+    "cec226": {
+      "url": "https://web.cec.gov.tw/api/file/8ff4646c-970c-43ea-aa4a-324fdf6df2ee.pdf",
+      "sha256": "2510f2ffa12f028a3d5d4dee5805b38797f6ae2f7831c55eab9c2e54f5a8707e",
+      "pdfPages": [
+        2,
+        3
+      ],
+      "printedPages": [
+        30,
+        31
+      ],
+      "status": 200,
+      "bytes": 228990,
+      "documentSha256": "2510f2ffa12f028a3d5d4dee5805b38797f6ae2f7831c55eab9c2e54f5a8707e"
+    },
+    "cec229": {
+      "url": "https://web.cec.gov.tw/api/file/b33f1b06-4b9f-4116-ae33-b66189ebccb4.pdf",
+      "sha256": "646d27143429629d2903f773e3994b947b6345aa53070aab0465f4f88f77425c",
+      "pdfPages": [
+        1
+      ],
+      "printedPages": [
+        49
+      ],
+      "status": 200,
+      "bytes": 579879,
+      "documentSha256": "646d27143429629d2903f773e3994b947b6345aa53070aab0465f4f88f77425c"
+    },
+    "cec239": {
+      "url": "https://web.cec.gov.tw/api/file/c7758d63-8790-4ed3-abaa-52b10394df6f.pdf",
+      "sha256": "43434fce49c5b40e18a7ac340555b92fcbef15db266d2d5169b247d68100f196",
+      "pdfPages": [
+        1,
+        2
+      ],
+      "printedPages": [
+        17,
+        18
+      ],
+      "status": 200,
+      "bytes": 264070,
+      "documentSha256": "43434fce49c5b40e18a7ac340555b92fcbef15db266d2d5169b247d68100f196"
+    },
+    "cec260": {
+      "url": "https://web.cec.gov.tw/api/file/850e25f8-98ac-43a9-bc0b-206ba0b2ff89.pdf",
+      "sha256": "9e7084714930a208141f0825568164a7369663a8840b0373628e8516878d1dd6",
+      "pdfPages": [
+        1
+      ],
+      "printedPages": [
+        61
+      ],
+      "status": 200,
+      "bytes": 168563,
+      "documentSha256": "9e7084714930a208141f0825568164a7369663a8840b0373628e8516878d1dd6"
+    },
+    "cec2015_2016": {
+      "url": "https://web.cec.gov.tw/api/file/2d3e23ce-3e83-488f-9a50-d2c5df38e321.pdf",
+      "sha256": "3915ad5a579989d249d448bffeb0c185fe5f9c479441f9705015558e3f446eff",
+      "pdfPages": [
+        1,
+        2
+      ],
+      "index": "https://web.cec.gov.tw/central/article/21890",
+      "status": 200,
+      "bytes": 104443,
+      "documentSha256": "3915ad5a579989d249d448bffeb0c185fe5f9c479441f9705015558e3f446eff"
+    }
+  },
+  "independentPageReplay": {
+    "cec225": "Physical1 printed11 explicitly recounts elected PERSONS Taiwan province: provincial council1, county council1, township representatives8, township chiefs4, village chiefs27. Physical2 printed12 confirms Fujian/Taipei/Kaohsiung none and names 林正二、鄭玉昌 as two candidate expenditure declarations, not candidate votes or winners.",
+    "cec226": "Physical2–3 printed30–31 1996 H2 township chiefs2, representatives2, village chiefs40; Taipei village chiefs3, Kaohsiung4, Fujian no. No named dates for the township chiefs.",
+    "cec229": "Physical1 print49 1997 H1 agenda item and acknowledgement only; count attachment missing.",
+    "cec239": "Physical1–2 print17–18 1997 H2 agenda and decision only; count attachment missing.",
+    "cec260": "Physical1 print61 1999 H1 agenda and acknowledgement only; count attachment missing.",
+    "cec2015_2016": "Physical1 2015 2 council,5 township: Taoyuan council1/chief1, Yilan council1, Changhua chief1, Pingtung chiefs2, Hualien chief1. Physical2 2016 H1 2 council,3 township: Pingtung council1/chief2,Taitung council1,Miaoli chief1. Original counts borough/representatives excluded."
+  },
+  "formalDirectory": {
+    "live": [
+      {
+        "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+        "status": 200,
+        "bytes": 4837,
+        "blob": "5c1e7aaf3f1649bc1d022b38fd67cf8275d6e16b",
+        "sha256": "31d13dab348ac0774fdaa03404e18e99a1aa92a5a342551400d3c83f6b94d3c3"
+      },
+      {
+        "path": "reports/provincial-council-by-election-completeness.json",
+        "status": 200,
+        "bytes": 7833,
+        "blob": "ea2ef732ef32caaf339c3fdb6fcecfb8a3437fe1",
+        "sha256": "1370da49676e5f9c24f8b5eff7931f70a591fc91e6d8a36849c6fc9ad645757d"
+      },
+      {
+        "path": "history-by-election-core.js",
+        "status": 200,
+        "bytes": 112003,
+        "blob": "36f3b51efef0a6547f5a69438defbc2411664896",
+        "sha256": "506e4ad90ed0084e95140b4c276e7673a45db4c081e0fe8247ec5c3261a7956e"
+      },
+      {
+        "path": "reports/by-election-backfill-queue.json",
+        "status": 200,
+        "bytes": 256167,
+        "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58",
+        "sha256": "31f8131b7f8ebb2ca241e33633b24dcff85b2d5fde476ae4c64886b1646a0b9a"
+      },
+      {
+        "path": "assets/history-by-elections.json",
+        "status": 200,
+        "bytes": 1113408,
+        "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+        "sha256": "a66833aefb0242e9a56f3e4fd3d5a82bdd3ad9a8887d0fb77dbd44617e016819"
+      }
+    ],
+    "validation": [],
+    "runtimeMatches": [
+      [
+        "by:council:2015-11-14:桃園市:12",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:council:2015-09-05:宜兰县:2",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:township:2015-07-11:桃園市:復興區",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:township:2015-03-28:彰化县:永靖鄉",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:township:2015-12-27:屏东县:鹽埔鄉",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:township:2015-09-19:屏东县:琉球鄉",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:township:2015-11-14:花莲县:秀林鄉",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:council:2016-06-25:屏东县:9",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:council:2016-01-16:台东县:12",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:township:2016-03-05:苗栗县:獅潭鄉",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:township:2016-05-28:屏东县:里港鄉",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:township:2016-04-09:屏东县:三地門鄉",
+        true,
+        true,
+        "district-results"
+      ],
+      [
+        "by:township:1996-09-22:嘉义县:溪口鄉",
+        true,
+        true,
+        "catalog-only"
+      ],
+      [
+        "by:township:1996-09-22:嘉义县:水上鄉",
+        true,
+        true,
+        "catalog-only"
+      ],
+      [
+        "by:township:1996-04-21:宜兰县:宜蘭市",
+        true,
+        true,
+        "district-results"
+      ]
+    ],
+    "provincialCatalogEntry": {
+      "id": "by:provincial-council:1996-05-12:plains-south",
+      "date": "1996-05-12",
+      "county": null,
+      "district": "平地少数民族南区",
+      "candidateNames": 2,
+      "knownGenders": 2,
+      "knownStatistics": [
+        "registered_voters",
+        "ballots_cast"
+      ],
+      "candidateReturns": "pending",
+      "townReturns": "pending"
+    },
+    "ordinaryCoverage": {
+      "legislative": "partial",
+      "mayor": "partial",
+      "council": "partial",
+      "township": "partial"
+    },
+    "catalogUniverse": "unknown"
+  },
+  "knownAssociations": {
+    "h1": {
+      "townshipElectedPersons": 4,
+      "knownPeriodAssociation": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "notProofOfNamedRegister": true,
+      "unidentifiedTownshipPersons": 3,
+      "unidentifiedCouncilPersons": 1,
+      "provincial": "by:provincial-council:1996-05-12:plains-south"
+    },
+    "h2": {
+      "knownPeriodAssociations": [
+        "by:township:1996-09-22:嘉义县:溪口鄉",
+        "by:township:1996-09-22:嘉义县:水上鄉"
+      ],
+      "count": 2,
+      "notNamedSource": true
+    },
+    "modernCalibration": [
+      [
+        "by:council:2015-11-14:桃園市:12",
+        "by:council:2015-11-14:桃園市:12"
+      ],
+      [
+        "by:council:2015-09-05:宜兰县:2",
+        "by:council:2015-09-05:宜兰县:2"
+      ],
+      [
+        "by:township:2015-07-11:桃園市:復興區",
+        "by:township:2015-07-11:桃園市:復興區"
+      ],
+      [
+        "by:township:2015-03-28:彰化县:永靖鄉",
+        "by:township:2015-03-28:彰化县:永靖鄉"
+      ],
+      [
+        "by:township:2015-12-27:屏东县:鹽埔鄉",
+        "by:township:2015-12-27:屏东县:鹽埔鄉"
+      ],
+      [
+        "by:township:2015-09-19:屏东县:琉球鄉",
+        "by:township:2015-09-19:屏东县:琉球鄉"
+      ],
+      [
+        "by:township:2015-11-14:花莲县:秀林鄉",
+        "by:township:2015-11-14:花莲县:秀林鄉"
+      ],
+      [
+        "by:council:2016-06-25:屏东县:9",
+        "by:council:2016-06-25:屏东县:9"
+      ],
+      [
+        "by:council:2016-01-16:台东县:12",
+        "by:council:2016-01-16:台东县:12"
+      ],
+      [
+        "by:township:2016-03-05:苗栗县:獅潭鄉",
+        "by:township:2016-03-05:苗栗县:獅潭鄉"
+      ],
+      [
+        "by:township:2016-05-28:屏东县:里港鄉",
+        "by:township:2016-05-28:屏东县:里港鄉"
+      ],
+      [
+        "by:township:2016-04-09:屏东县:三地門鄉",
+        "by:township:2016-04-09:屏东县:三地門鄉"
+      ]
+    ]
+  },
+  "retainedTaskKeys": [
+    "by:township:1996-09-22:嘉义县:水上鄉#tickets",
+    "by:township:1996-09-22:嘉义县:溪口鄉#tickets",
+    "by:township:1996-04-21:宜兰县:宜蘭市#primary-source",
+    "by:township:1996-04-21:宜兰县:宜蘭市#turnout",
+    "by:council:2016-06-25:屏东县:9#town",
+    "by:township:1996-04-21:宜兰县:宜蘭市#number",
+    "by:township:1996-04-21:宜兰县:宜蘭市#party",
+    "by:provincial-council:1996-05-12:plains-south:candidate_results",
+    "by:provincial-council:1996-05-12:plains-south:ballot_number",
+    "by:provincial-council:1996-05-12:plains-south:party",
+    "by:provincial-council:1996-05-12:plains-south:district_scope",
+    "by:provincial-council:1996-05-12:plains-south:reserved_seats",
+    "by:provincial-council:1996-05-12:plains-south:official_elected_notice",
+    "by:provincial-council:1996-05-12:plains-south:county_returns",
+    "by:provincial-council:1996-05-12:plains-south:town_returns",
+    "by:provincial-council:1996-05-12:plains-south:incumbent_at_election",
+    "by:provincial-council:1996-05-12:plains-south:turnout",
+    "by:provincial-council:1996-05-12:plains-south:source_verification"
+  ],
+  "exclusions": [
+    "1996 H1 three township chiefs plus one elected county council person still cannot be linked to locations/dates or official notices. No invented contests or extrapolated denominator.",
+    "1996 Xinyi catalog entry remains unlinked; publication date not voting date.",
+    "1997 H1/H2 and 1999 H1 original count attachments missing; agenda pointers only.",
+    "1996 two Chiayi township records catalog-only, Yilan results partial provenance, and southern plains provincial candidate/local results remain pending; all 18 matched-scope existing task keys preserved.",
+    "2015/2016 category counts calibrate known cases, not completeness of nationwide catalogue."
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

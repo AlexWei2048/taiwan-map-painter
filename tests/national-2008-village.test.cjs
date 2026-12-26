@@ -1,7 +1,7 @@
 const {originalReferenceMatches}=require('./helpers/penghu-original-reference.cjs');
 const {test}=require('node:test'),a=require('node:assert/strict'),V=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),g=require('../assets/village-geography.json'),M=require('../assets/village-elections/manifest.json');
 test('2008 original five ballots and pre-merger scope tied to independently checked later historical references',()=>{
- const expected={'2008-president-regional':[7798,15596,6890,34,0,2358,0],'2008-legislative-regional':[7807,29008,6928,33,0,3549,3],'2008-legislative-party':[7810,93720,6924,33,6,6288,0],'2008-legislative-plains':[7810,39050,6924,33,6,3537,3595],'2008-legislative-mountain':[7810,54670,6924,33,6,4323,3472]};
+ const expected={'2008-president-regional':[7798,15596,6980,34,0,2358,0],'2008-legislative-regional':[7807,29008,7018,33,0,3549,3],'2008-legislative-party':[7810,93720,7014,33,6,6288,0],'2008-legislative-plains':[7810,39050,7014,33,6,3537,3595],'2008-legislative-mountain':[7810,54670,7014,33,6,4323,3472]};
  for(const d of M.datasets.filter(x=>x.year===2008)){
   a.equal(d.counties.length,25);let n=0,v=0,m=0,co=0,u0=0,checks=0,zeros=0,held=0;
   for(const e of d.counties){const s=require('../'+e.file),p=V.shardGeometrySelection(g,s),f=p.files.flatMap(file=>require('../'+file)),ref=originalReferenceMatches(V,s,f),q=R.reconcile(s);

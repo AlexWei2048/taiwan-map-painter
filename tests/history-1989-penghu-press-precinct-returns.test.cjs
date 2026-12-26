@@ -33,3 +33,6 @@ test('early history offers distinct partial downloads only for the 1989 Penghu r
   for(const t of [{year:1994},{county:''},{county:'台东县'},{office:'mayor'},{ballot:'plains'},{ballot:'all'},{level:'town'}])assert.equal(historicalPrecinctDownload({...query,...t}),null);
  }
 });
+
+// Independent re-read of the same 1989 printed table: no official county total changed.
+test('Penghu 1989 station 92 reading is 116, not historical transcription 126',()=>{const row=raw[0].precincts.find(r=>r.station==='0092');assert.deepEqual(row.votes,[116,8]);const group=staging[0].localResearch.townGroups.find(x=>x.county==='澎湖縣'&&x.researchPRs?.includes(569));assert.equal(group.towns.find(x=>x.town==='望安鄉').candidates[0].votes,798);assert.equal(group.derivedCandidateVoteSum,10048);assert.equal(staging[0].contests.find(x=>x.county==='澎湖縣'&&x.electorate==='regional').candidates[0].votes,19516);});
