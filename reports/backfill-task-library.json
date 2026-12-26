@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "c60cbb57e5d81cdcbed72ce847e81c2e25412d6d",
+  "revision": "297c7d1a9b8e647f65b82d2d25e3e0f16b278890",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5468,
+  "taskCount": 5474,
   "byPriority": {
-    "P0": 484,
+    "P0": 485,
     "P1": 313,
-    "P2": 193,
-    "P3": 3716,
+    "P2": 195,
+    "P3": 3719,
     "P4": 762
   },
   "byYear": {
@@ -22,7 +22,7 @@
     "1994": 1666,
     "1995": 78,
     "1996": 170,
-    "1998": 279,
+    "1998": 285,
     "2000": 26,
     "2001": 78,
     "2002": 198,
@@ -45,20 +45,20 @@
     "legislative": 1128,
     "provincial-council": 298,
     "council": 1738,
-    "township": 829,
+    "township": 835,
     "national-assembly": 458,
     "mayor": 688,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
-    "conflict": 49,
-    "missing": 1042,
+    "conflict": 50,
+    "missing": 1047,
     "unverified": 4137,
     "partial": 240
   },
   "conflictBreakdown": {
-    "core": 33,
+    "core": 34,
     "ancillary": 16
   },
   "records": [
@@ -11621,6 +11621,31 @@
       "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
     },
     {
+      "taskId": "e98ddb0296fe4b8a49aeeb19",
+      "year": 1998,
+      "office": "township",
+      "electorate": "",
+      "level": "evidence",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "candidate_records",
+      "name": "完整名录与七项候选资料逐人核对",
+      "field": "external_evidence",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P9AA@8>:8<888888iii(("
+      ],
+      "notes": [
+        "外部依据 [[\"1998-township:新竹县:regional:五峰乡:1\",\"苏瑞政\",\"1\",\"中国国民党\",\"男\",false,false,775],[\"1998-township:新竹县:regional:五峰乡:2\",\"曾家宏\",\"2\",\"中国国民党\",\"男\",false,false,855],[\"1998-township:新竹县:regional:五峰乡:3\",\"陈焕明\",\"3\",\"无党籍\",\"男\",false,false,61],[\"1998-township:新竹县:regional:五峰乡:4\",\"杨世杰\",\"4\",\"中国国民党\",\"男\",true,true,940],[\"1998-township:新竹县:regional:关西镇:1\",\"黄国宪\",\"1\",\"中国国民党\",\"男\",true,true,11915],[\"1998-township:新竹县:regional:关西镇:2\",\"罗彭喜美\",\"2\",\"无党籍\",\"女\",false,false,4697],[\"1998-township:新竹县:regional:北埔乡:1\",\"涂春海\",\"1\",\"中国国民党\",\"男\",false,false,2938],[\"1998-township:新竹县:regional:北埔乡:2\",\"陈正顺\",\"2\",\"中国国民党\",\"男\",true,true,3214],[\"1998-township:新竹县:regional:宝山乡:1\",\"李文榜\",\"1\",\"中国国民党\",\"男\",true,false,3108],[\"1998-township:新竹县:regional:宝山乡:2\",\"钟华朋\",\"2\",\"中国国民党\",\"男\",false,true,3461],[\"1998-township:新竹县:regional:尖石乡:1\",\"曾效忠\",\"1\",\"无党籍\",\"男\",false,true,1424],[\"1998-township:新竹县:regional:尖石乡:2\",\"谢应隆\",\"2\",\"中国国民党\",\"男\",false,false,935],[\"1998-township:新竹县:regional:尖石乡:3\",\"江瑞干\",\"3\",\"中国国民党\",\"男\",true,false,1422],[\"1998-township:新竹县:regional:峨眉乡:1\",\"温振隆\",\"1\",\"中国国民党\",\"男\",false,true,1662],[\"1998-township:新竹县:regional:峨眉乡:2\",\"黄子能\",\"2\",\"中国国民党\",\"男\",false,false,1206],[\"1998-township:新竹县:regional:峨眉乡:3\",\"曾绍梁\",\"3\",\"中国国民党\",\"男\",false,false,451],[\"1998-township:新竹县:regional:峨眉乡:4\",\"郭光晁\",\"4\",\"民主进步党\",\"男\",false,false,785],[\"1998-township:新竹县:regional:新丰乡:1\",\"卢朝杭\",\"1\",\"无党籍\",\"男\",false,false,6548],[\"1998-township:新竹县:regional:新丰乡:2\",\"李锦复\",\"2\",\"中国国民党\",\"男\",true,true,8597],[\"1998-township:新竹县:regional:新丰乡:3\",\"徐进财\",\"3\",\"无党籍\",\"男\",false,false,2290],[\"1998-township:新竹县:regional:新埔镇:1\",\"林保漳\",\"1\",\"无党籍\",\"男\",false,false,6047],[\"1998-township:新竹县:regional:新埔镇:2\",\"范日富\",\"2\",\"中国国民党\",\"男\",false,true,10254],[\"1998-township:新竹县:regional:新埔镇:3\",\"张贵弘\",\"3\",\"无党籍\",\"男\",false,false,589],[\"1998-township:新竹县:regional:横山乡:1\",\"温文结\",\"1\",\"中国国民党\",\"男\",false,true,4428],[\"1998-township:新竹县:regional:横山乡:2\",\"古荣耀\",\"2\",\"无党籍\",\"男\",true,false,3726],[\"1998-township:新竹县:regional:湖口乡:1\",\"黄德共\",\"1\",\"中国国民党\",\"男\",false,true,11266],[\"1998-township:新竹县:regional:湖口乡:2\",\"范锦标\",\"2\",\"中国国民党\",\"男\",true,false,9341],[\"1998-township:新竹县:regional:湖口乡:3\",\"罗世洞\",\"3\",\"中国国民党\",\"男\",false,false,7426],[\"1998-township:新竹县:regional:竹东镇:1\",\"卢东文\",\"1\",\"中国国民党\",\"男\",false,true,14107],[\"1998-township:新竹县:regional:竹东镇:2\",\"陈邦男\",\"2\",\"民主进步党\",\"男\",false,false,9315],[\"1998-township:新竹县:regional:竹东镇:3\",\"郑永堂\",\"3\",\"中国国民党\",\"男\",false,false,12306],[\"1998-township:新竹县:regional:竹北市:1\",\"杨敬赐\",\"1\",\"无党籍\",\"男\",false,false,14879],[\"1998-township:新竹县:regional:竹北市:2\",\"叶芳雄\",\"2\",\"中国国民党\",\"男\",false,true,16623],[\"1998-township:新竹县:regional:芎林乡:1\",\"郑安治\",\"1\",\"无党籍\",\"男\",true,false,4407],[\"1998-township:新竹县:regional:芎林乡:2\",\"林章秀\",\"2\",\"中国国民党\",\"男\",false,true,5049]]；站内 [[\"1998-township:新竹县:regional:五峰乡:1\",\"苏瑞政\",\"1\",\"中国国民党\",\"男\",false,false,775],[\"1998-township:新竹县:regional:五峰乡:2\",\"曾家宏\",\"2\",\"中国国民党\",\"男\",false,false,855],[\"1998-township:新竹县:regional:五峰乡:3\",\"陈焕明\",\"3\",\"无党籍\",\"男\",false,false,61],[\"1998-township:新竹县:regional:五峰乡:4\",\"杨世杰\",\"4\",\"中国国民党\",\"男\",true,true,940],[\"1998-township:新竹县:regional:关西镇:1\",\"黄国宪\",\"1\",\"中国国民党\",\"男\",true,true,11915],[\"1998-township:新竹县:regional:关西镇:2\",\"罗彭喜美\",\"2\",\"无党籍\",\"女\",false,false,4697],[\"1998-township:新竹县:regional:北埔乡:1\",\"涂春海\",\"1\",\"中国国民党\",\"男\",false,false,2938],[\"1998-township:新竹县:regional:北埔乡:2\",\"陈正顺\",\"2\",\"中国国民党\",\"男\",true,true,3214],[\"1998-township:新竹县:regional:宝山乡:1\",\"李文榜\",\"1\",\"中国国民党\",\"男\",true,false,3108],[\"1998-township:新竹县:regional:宝山乡:2\",\"钟华朋\",\"2\",\"中国国民党\",\"男\",false,true,3461],[\"1998-township:新竹县:regional:尖石乡:1\",\"曾效忠\",\"1\",\"无党籍\",\"男\",false,false,1422],[\"1998-township:新竹县:regional:尖石乡:2\",\"谢应隆\",\"2\",\"中国国民党\",\"男\",false,null,null],[\"1998-township:新竹县:regional:尖石乡:3\",\"江瑞干\",\"3\",\"中国国民党\",\"男\",true,null,1423],[\"1998-township:新竹县:regional:峨眉乡:1\",\"温振隆\",\"1\",\"中国国民党\",\"男\",false,true,1662],[\"1998-township:新竹县:regional:峨眉乡:2\",\"黄子能\",\"2\",\"中国国民党\",\"男\",false,false,1206],[\"1998-township:新竹县:regional:峨眉乡:3\",\"曾绍梁\",\"3\",\"中国国民党\",\"男\",false,false,451],[\"1998-township:新竹县:regional:峨眉乡:4\",\"郭光晁\",\"4\",\"民主进步党\",\"男\",false,false,785],[\"1998-township:新竹县:regional:新丰乡:1\",\"卢朝杭\",\"1\",\"无党籍\",\"男\",false,false,6548],[\"1998-township:新竹县:regional:新丰乡:2\",\"李锦复\",\"2\",\"中国国民党\",\"男\",true,true,8597],[\"1998-township:新竹县:regional:新丰乡:3\",\"徐进财\",\"3\",\"无党籍\",\"男\",false,false,2290],[\"1998-township:新竹县:regional:新埔镇:1\",\"林保漳\",\"1\",\"无党籍\",\"男\",false,false,6047],[\"1998-township:新竹县:regional:新埔镇:2\",\"范日富\",\"2\",\"中国国民党\",\"男\",false,true,10254],[\"1998-township:新竹县:regional:新埔镇:3\",\"张贵弘\",\"3\",\"无党籍\",\"男\",false,false,589],[\"1998-township:新竹县:regional:横山乡:1\",\"温文结\",\"1\",\"中国国民党\",\"男\",false,true,4428],[\"1998-township:新竹县:regional:横山乡:2\",\"古荣耀\",\"2\",\"无党籍\",\"男\",true,false,3726],[\"1998-township:新竹县:regional:湖口乡:1\",\"黄德共\",\"1\",\"中国国民党\",\"男\",false,true,11266],[\"1998-township:新竹县:regional:湖口乡:2\",\"范锦标\",\"2\",\"中国国民党\",\"男\",true,false,9341],[\"1998-township:新竹县:regional:湖口乡:3\",\"罗世洞\",\"3\",\"中国国民党\",\"男\",false,false,7426],[\"1998-township:新竹县:regional:竹东镇:1\",\"卢东文\",\"1\",\"中国国民党\",\"男\",false,true,14107],[\"1998-township:新竹县:regional:竹东镇:2\",\"陈邦男\",\"2\",\"民主进步党\",\"男\",false,false,9315],[\"1998-township:新竹县:regional:竹东镇:3\",\"郑永堂\",\"3\",\"中国国民党\",\"男\",false,false,12306],[\"1998-township:新竹县:regional:竹北市:1\",\"杨敬赐\",\"1\",\"无党籍\",\"男\",false,false,14879],[\"1998-township:新竹县:regional:竹北市:2\",\"叶芳雄\",\"2\",\"中国国民党\",\"男\",false,true,16623],[\"1998-township:新竹县:regional:芎林乡:1\",\"郑安治\",\"1\",\"无党籍\",\"男\",true,false,4407],[\"1998-township:新竹县:regional:芎林乡:2\",\"林章秀\",\"2\",\"中国国民党\",\"男\",false,true,5049]]；逐人比较姓名、号次、政党、性别、当届现任、当选及得票；不替代乡镇票表、统计及历史边界核验。"
+      ],
+      "conflictScope": "core",
+      "priority": "P0",
+      "research": null,
+      "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
+    },
+    {
       "taskId": "ff2909ec57bfd147ec8d2b1e",
       "year": 1998,
       "office": "township",
@@ -11638,7 +11663,7 @@
         "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P9AA@8>:8<888888iii((；https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf#page=6；https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf#page=13；https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8#page=45"
       ],
       "notes": [
-        "1998年新竹县尖石乡：现表保留初次开票票数与当选标记。二审判决重验1号曾效忠1422票、2号谢应隆931票、3号江瑞乾1423票，原当选无效。中选会第250次会议要求重行审定公告；县志第13届列江瑞乾。重行公告日期、原件及全乡修订票券统计待查，不混写两版票数。"
+        "1998年新竹县尖石乡：主表采用司法终审确定的1号曾效忠1422票、3号江瑞乾1423票，曾原当选无效。2号谢应隆931属旧一审及推导版本，终审未独立取得，不混计；新当选公告、完整终审第三人票与全乡有效／无效票待核。初次开票与选举人、实投、投票率另保留。"
       ],
       "conflictScope": "core",
       "priority": "P0",
@@ -24633,6 +24658,50 @@
       "notes": [
         "已有可对账字段：valid_votes=5 (town_profile)、ballots_cast=7 (town_profile)、invalid_votes=2 (town_profile)；待补字段：registered_voters；仍需完整原始统计表核验"
       ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "8cca76e8e040360c8119973b",
+      "year": 1998,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "新竹县",
+      "district": "尖石乡",
+      "recordId": "1998-township:新竹县:regional:尖石乡",
+      "name": "",
+      "field": "invalid_votes",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1998.json"
+      ],
+      "notes": [],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "eb6e91f385e97be5d632b317",
+      "year": 1998,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "新竹县",
+      "district": "尖石乡",
+      "recordId": "1998-township:新竹县:regional:尖石乡",
+      "name": "",
+      "field": "valid_votes",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1998.json"
+      ],
+      "notes": [],
       "priority": "P2",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -66969,6 +67038,28 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "0b466e82af9789b1ced1f34d",
+      "year": 1998,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "新竹县",
+      "district": "尖石乡",
+      "recordId": "1998-township:新竹县:regional:尖石乡:3",
+      "name": "江瑞乾",
+      "field": "elected",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1998.json"
+      ],
+      "notes": [],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
       "taskId": "1321455cf08234f750f5caa7",
       "year": 1998,
       "office": "township",
@@ -67199,6 +67290,28 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "2f34747182592cb014aba602",
+      "year": 1998,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "新竹县",
+      "district": "尖石乡",
+      "recordId": "1998-township:新竹县:regional:尖石乡:2",
+      "name": "谢应隆",
+      "field": "votes",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1998.json"
+      ],
+      "notes": [],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "2f3e74e9e64b1a23fe0ad0e8",
@@ -67655,6 +67768,28 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "73f6ddcdfb8c2395585a795a",
+      "year": 1998,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "新竹县",
+      "district": "尖石乡",
+      "recordId": "1998-township:新竹县:regional:尖石乡:2",
+      "name": "谢应隆",
+      "field": "elected",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1998.json"
+      ],
+      "notes": [],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "7fd8f2b2adfece96cda1c7e8",
