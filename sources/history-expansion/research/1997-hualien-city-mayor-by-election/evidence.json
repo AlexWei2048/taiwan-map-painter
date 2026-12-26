@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "66a5f59b74fb6591de7353d98c99291940fc9c3b",
+  "checkedDate": "2026-12-08",
+  "classification": "supplemental research only; missing from current date-keyed catalogue",
+  "taskId": null,
+  "researchKey": "research:township:1997-03:花蓮縣:花蓮市",
+  "contest": {
+    "office": "township",
+    "nature": "by-election",
+    "county": "花蓮縣",
+    "district": "花蓮市",
+    "term": 12,
+    "seats": 1,
+    "pollingDate": null,
+    "pollingWindow": {
+      "fromInclusive": "1997-03-13",
+      "toInclusive": "1997-03-24",
+      "inferenceOnly": true,
+      "sourceIds": [
+        "footage",
+        "award"
+      ],
+      "note": "3月13日仍在竞选；3月24日已报道领取当选证书。两端均不能视作实际投票日。"
+    },
+    "rosterComplete": false,
+    "officialRosterCount": null,
+    "turnout": null
+  },
+  "reportedCandidates": [
+    {
+      "name": "葉耀輝",
+      "reportedNomination": "中國國民黨",
+      "registeredParty": null,
+      "votes": null,
+      "number": null,
+      "electedOfficial": null,
+      "reportedElected": true,
+      "sources": [
+        "footage",
+        "award",
+        "retrospective"
+      ]
+    },
+    {
+      "name": "盧博基",
+      "reportedNomination": "民主進步黨",
+      "registeredParty": null,
+      "votes": null,
+      "number": null,
+      "electedOfficial": null,
+      "reportedElected": false,
+      "sources": [
+        "campaign",
+        "retrospective"
+      ]
+    }
+  ],
+  "unverifiedLeads": [
+    {
+      "name": "廖定城",
+      "reportedCandidate": true,
+      "sourceId": "pressRef",
+      "note": "维基据报纸转述；未原读，不生成候选人正式行。"
+    },
+    {
+      "reportedCandidatesAtDraw": 4,
+      "sourceId": "pressRef",
+      "note": "报纸标题记四人抽签；不是完整名录，也不证实第四人姓名。"
+    }
+  ],
+  "sources": {
+    "award": {
+      "url": "https://groups.google.com/g/cna.today/c/cjbMH5uO7AU",
+      "locator": "CNA News Subject Summary (Mar/24 1997), item 253, 18:09",
+      "type": "contemporary-wire-index-reprint",
+      "sha256": "afe562e0075d96cbcf538208a8cdee5ae7b1e739bb218a9d8d4a7b386a9e6622",
+      "local": "cna-award.html",
+      "markers": [
+        "葉耀輝",
+        "補選市長當選證書"
+      ]
+    },
+    "footage": {
+      "url": "https://visiontaiwan.info/media/video/%E5%89%AF%E7%B8%BD%E7%B5%B1%E5%85%BC%E8%A1%8C%E6%94%BF%E9%99%A2%E9%99%A2%E9%95%B7%E9%80%A3%E6%88%B0%E5%B7%A1%E8%A6%96%E8%8A%B1%E8%93%AE%E5%9C%B0%E6%96%B9%E5%BB%BA%E8%A8%AD/",
+      "locator": "1997-03-13 archival footage description, SKU 16c37e7fd4b9, campaign-office segment",
+      "type": "archive-of-contemporary-footage",
+      "sha256": "09e6ccead71deee9e9b51234b74c4c43a4722bb953cd4ba1f1cb443a6e56d6ec",
+      "local": "footage.html",
+      "markers": [
+        "民國86年3月13日",
+        "國民黨提名花蓮市長候選人葉耀輝"
+      ]
+    },
+    "governmentPhoto": {
+      "url": "https://www.ey.gov.tw/Page/35A2599DF4457B2B/4c1b1275-821c-405f-9452-12f851289313",
+      "locator": "行政院新聞傳播處，確認1997-03-13連戰巡視花蓮；不單獨確認選舉資料",
+      "type": "government-photograph-index"
+    },
+    "campaign": {
+      "url": "https://groups.google.com/g/tw.bbs.soc.hualien/c/eoiZ9vdTuwA",
+      "locator": "中央社劉嘉泰，1997-02-19，第2則",
+      "type": "contemporary-wire-reprint",
+      "sha256": "068d3d986d461ad76e8f6ae837a6cf6a319febcd47f65108f14120af45c72b4f",
+      "local": "cna-feb.html",
+      "markers": [
+        "選擇未在花蓮地",
+        "盧博基"
+      ]
+    },
+    "retrospective": {
+      "url": "https://www.mirrormedia.mg/external/amp/dailycolumn_75385",
+      "locator": "第12屆花蓮市長選舉段落",
+      "type": "retrospective-opinion",
+      "sha256": "8f8858b7fb6ac840468fd8f3f01fbacd5c15c1d78913dbc4f7e3264f4ccdb357",
+      "local": "retrospective.html",
+      "markers": [
+        "第12屆花蓮市長補選",
+        "盧博基"
+      ]
+    },
+    "pressRef": {
+      "url": "https://zh.wikipedia.org/wiki/花蓮縣關懷二二八紀念碑",
+      "locator": "引註5：溫富振，《中國時報》1997-03-01〈花蓮市長補選 四候選人抽出號次〉；未取得原版",
+      "type": "bibliographic-lead-only"
+    },
+    "checkedIndex": {
+      "url": "https://web.cec.gov.tw/api/file/7dd8456e-b621-4179-93f1-d81fc3360717.pdf",
+      "locator": "花蓮縣各類選舉實錄索引，未列本場，不把索引未列視作未舉辦",
+      "sha256": "664247da59a9c9862ccec2ce9e23fe5529d0b85e74fab0ae332b0ad6363c7ef6",
+      "local": "index.pdf",
+      "markers": []
+    }
+  },
+  "limitations": [
+    "不使用1998年1月24日同人定期选举成绩。",
+    "没有当选公告或证书原件，分开报载当选和正式核验。",
+    "不新增公开补选目录记录或分母，待投票日及原始票表。",
+    "网页指纹仅对应本次存档快照，动态模板可能改变。"
+  ]
+}
