@@ -7,7 +7,7 @@ before(async()=>b=await chromium.launch({headless:true,executablePath:process.en
 after(async()=>b.close());
 const url=process.env.MAP_TEST_URL||'http://127.0.0.1:8808/';
 for(const [name,code,total,map] of [
- ['新竹县','10004',192,189],['苗栗县','10005',276,264],['彰化县','10007',589,589],
+ ['新竹县','10004',192,189],['苗栗县','10005',276,270],['彰化县','10007',589,589],
  ['南投县','10008',263,237],['云林县','10009',391,387]
 ])test(name+' party lists are separate and use the verified dated map',{timeout:30000},async t=>{
  const p=await b.newPage({acceptDownloads:true,viewport:{width:1024,height:820}});t.after(()=>p.close());

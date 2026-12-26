@@ -1,0 +1,6034 @@
+{
+  "schemaVersion": 1,
+  "priorArtifact": 17909312010,
+  "newArtifact": 17910875544,
+  "fixedGeneratedHead": "6d7c647972e757dda0c9e13480b89db4125dd257",
+  "priorActualMain": "195ead0f12aa670599cfbced625daf51e3a3d9ae",
+  "fixedGeneratedTree": "f2d7f9e7bdb2a51d44fa8965ffb3d9957814d15a",
+  "exactGeneratedFileCount": 116,
+  "queues": {
+    "reports/backfill-task-library.json": {
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "oldCount": 5474,
+      "newCount": 5474,
+      "sameObjects": 5474,
+      "removedTasks": [],
+      "addedTasks": [],
+      "changedTasks": [],
+      "gapRemoved": 0,
+      "gapAdded": 0,
+      "removedGapTypes": {}
+    },
+    "reports/by-election-backfill-queue.json": {
+      "oldBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "newBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "oldCount": 101,
+      "newCount": 101,
+      "sameObjects": 101,
+      "removedTasks": [],
+      "addedTasks": [],
+      "changedTasks": [],
+      "gapRemoved": 0,
+      "gapAdded": 0,
+      "removedGapTypes": {}
+    },
+    "reports/village-backfill-queue.json": {
+      "oldBlob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+      "newBlob": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+      "oldCount": 26641,
+      "newCount": 26641,
+      "sameObjects": 26621,
+      "removedTasks": [],
+      "addedTasks": [],
+      "changedTasks": [
+        {
+          "taskId": "village:2018-council-mountain:68000:68000120",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "68:000:14:120:0001",
+              "观音里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0002",
+              "白玉里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0003",
+              "广兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0005",
+              "武威里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0006",
+              "保生里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0007",
+              "三和里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0008",
+              "新兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0009",
+              "坑尾里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0010",
+              "金湖里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0011",
+              "蓝埔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0012",
+              "大同里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0013",
+              "大堀里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0014",
+              "仑坪里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0016",
+              "上大里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0017",
+              "新坡里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0018",
+              "广福里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0019",
+              "塔脚里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0020",
+              "保障里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0021",
+              "草漯里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0022",
+              "树林里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0023",
+              "富林里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:120:0024",
+              "草新里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2018-mayor-regional:68000:68000110",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "2018-mayor:680001100001",
+              "新屋里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100002",
+              "新生里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100003",
+              "后湖里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100004",
+              "清华里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100006",
+              "埔顶里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100007",
+              "九斗里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100008",
+              "社子里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100009",
+              "东明里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100010",
+              "石磊里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100011",
+              "下埔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100012",
+              "下田里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100013",
+              "石牌里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100014",
+              "赤栏里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100015",
+              "永兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100016",
+              "永安里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100017",
+              "笨港里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100018",
+              "深圳里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100019",
+              "蚵间里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100020",
+              "槺榔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100021",
+              "后庄里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100022",
+              "大坡里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001100023",
+              "望间里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-regional:10005:10005070",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "02:10005070:0001",
+              "中街里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "02:10005070:0002",
+              "新厝里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "02:10005070:0004",
+              "丰田里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "02:10005070:0007",
+              "老庄里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "02:10005070:0008",
+              "新荣里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "02:10005070:0010",
+              "苗丰里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2018-council-plains:68000:68000120",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "68:000:13:120:0001",
+              "观音里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0002",
+              "白玉里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0003",
+              "广兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0005",
+              "武威里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0006",
+              "保生里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0007",
+              "三和里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0008",
+              "新兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0009",
+              "坑尾里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0010",
+              "金湖里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0011",
+              "蓝埔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0012",
+              "大同里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0013",
+              "大堀里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0014",
+              "仑坪里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0016",
+              "上大里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0017",
+              "新坡里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0018",
+              "广福里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0019",
+              "塔脚里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0020",
+              "保障里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0021",
+              "草漯里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0022",
+              "树林里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0023",
+              "富林里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:120:0024",
+              "草新里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2018-council-regional:68000:68000120",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "68:000:12:120:0001",
+              "观音里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0002",
+              "白玉里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0003",
+              "广兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0005",
+              "武威里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0006",
+              "保生里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0007",
+              "三和里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0008",
+              "新兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0009",
+              "坑尾里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0010",
+              "金湖里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0011",
+              "蓝埔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0012",
+              "大同里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0013",
+              "大堀里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0014",
+              "仑坪里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0016",
+              "上大里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0017",
+              "新坡里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0018",
+              "广福里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0019",
+              "塔脚里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0020",
+              "保障里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0021",
+              "草漯里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0022",
+              "树林里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0023",
+              "富林里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:12:120:0024",
+              "草新里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-party:10014:10014090",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "10:014:01:090:0002",
+              "三和村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0003",
+              "华源村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0005",
+              "泰和村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0008",
+              "金仑村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0009",
+              "多良村",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2018-mayor-regional:68000:68000120",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "2018-mayor:680001200001",
+              "观音里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200002",
+              "白玉里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200003",
+              "广兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200005",
+              "武威里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200006",
+              "保生里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200007",
+              "三和里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200008",
+              "新兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200009",
+              "坑尾里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200010",
+              "金湖里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200011",
+              "蓝埔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200012",
+              "大同里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200013",
+              "大堀里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200014",
+              "仑坪里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200016",
+              "上大里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200017",
+              "新坡里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200018",
+              "广福里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200019",
+              "塔脚里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200020",
+              "保障里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200021",
+              "草漯里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200022",
+              "树林里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200023",
+              "富林里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "2018-mayor:680001200024",
+              "草新里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2018-council-regional:68000:68000110",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "68:000:11:110:0001",
+              "新屋里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0002",
+              "新生里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0003",
+              "后湖里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0004",
+              "清华里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0006",
+              "埔顶里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0007",
+              "九斗里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0008",
+              "社子里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0009",
+              "东明里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0010",
+              "石磊里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0011",
+              "下埔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0012",
+              "下田里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0013",
+              "石牌里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0014",
+              "赤栏里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0015",
+              "永兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0016",
+              "永安里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0017",
+              "笨港里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0018",
+              "深圳里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0019",
+              "蚵间里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0020",
+              "槺榔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0021",
+              "后庄里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0022",
+              "大坡里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:11:110:0023",
+              "望间里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2018-council-mountain:68000:68000110",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "68:000:14:110:0001",
+              "新屋里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0002",
+              "新生里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0003",
+              "后湖里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0004",
+              "清华里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0006",
+              "埔顶里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0007",
+              "九斗里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0008",
+              "社子里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0009",
+              "东明里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0010",
+              "石磊里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0011",
+              "下埔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0012",
+              "下田里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0013",
+              "石牌里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0014",
+              "赤栏里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0015",
+              "永兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0016",
+              "永安里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0017",
+              "笨港里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0018",
+              "深圳里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0019",
+              "蚵间里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0020",
+              "槺榔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0021",
+              "后庄里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0022",
+              "大坡里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:14:110:0023",
+              "望间里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-mountain:10014:10014090",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "10:014:01:090:0002",
+              "三和村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0003",
+              "华源村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0005",
+              "泰和村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0008",
+              "金仑村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0009",
+              "多良村",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2018-council-plains:68000:68000110",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "68:000:13:110:0001",
+              "新屋里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0002",
+              "新生里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0003",
+              "后湖里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0004",
+              "清华里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0006",
+              "埔顶里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0007",
+              "九斗里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0008",
+              "社子里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0009",
+              "东明里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0010",
+              "石磊里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0011",
+              "下埔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0012",
+              "下田里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0013",
+              "石牌里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0014",
+              "赤栏里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0015",
+              "永兴里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0016",
+              "永安里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0017",
+              "笨港里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0018",
+              "深圳里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0019",
+              "蚵间里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0020",
+              "槺榔里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0021",
+              "后庄里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0022",
+              "大坡里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "68:000:13:110:0023",
+              "望间里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-party:10014:10014140",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "10:014:01:140:0002",
+              "正兴村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:140:0004",
+              "宾茂村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:140:0005",
+              "历坵村",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-plains:10014:10014140",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "10:014:01:140:0002",
+              "正兴村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:140:0004",
+              "宾茂村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:140:0005",
+              "历坵村",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-party:10005:10005070",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "10:005:01:070:0001",
+              "中街里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0002",
+              "新厝里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0004",
+              "丰田里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0007",
+              "老庄里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0008",
+              "新荣里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0010",
+              "苗丰里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-mountain:10005:10005070",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "10:005:01:070:0001",
+              "中街里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0002",
+              "新厝里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0004",
+              "丰田里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0007",
+              "老庄里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0008",
+              "新荣里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0010",
+              "苗丰里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-regional:10014:10014140",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "01:10014140:0002",
+              "正兴村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "01:10014140:0004",
+              "宾茂村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "01:10014140:0005",
+              "历坵村",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-mountain:10014:10014140",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "10:014:01:140:0002",
+              "正兴村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:140:0004",
+              "宾茂村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:140:0005",
+              "历坵村",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-regional:10014:10014090",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "01:10014090:0002",
+              "三和村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "01:10014090:0003",
+              "华源村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "01:10014090:0005",
+              "泰和村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "01:10014090:0008",
+              "金仑村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "01:10014090:0009",
+              "多良村",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-plains:10014:10014090",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "10:014:01:090:0002",
+              "三和村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0003",
+              "华源村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0005",
+              "泰和村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0008",
+              "金仑村",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:014:01:090:0009",
+              "多良村",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        },
+        {
+          "taskId": "village:2020-legislative-plains:10005:10005070",
+          "keys": [
+            "unitGaps"
+          ],
+          "removed": [
+            [
+              "10:005:01:070:0001",
+              "中街里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0002",
+              "新厝里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0004",
+              "丰田里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0007",
+              "老庄里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0008",
+              "新荣里",
+              [
+                "reference_geometry_match"
+              ]
+            ],
+            [
+              "10:005:01:070:0010",
+              "苗丰里",
+              [
+                "reference_geometry_match"
+              ]
+            ]
+          ],
+          "added": []
+        }
+      ],
+      "gapRemoved": 232,
+      "gapAdded": 0,
+      "removedGapTypes": {
+        "reference_geometry_match": 232
+      }
+    },
+    "reports/village-by-election-queue.json": {
+      "oldBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "newBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "oldCount": 175,
+      "newCount": 175,
+      "sameObjects": 175,
+      "removedTasks": [],
+      "addedTasks": [],
+      "changedTasks": [],
+      "gapRemoved": 0,
+      "gapAdded": 0,
+      "removedGapTypes": {}
+    }
+  },
+  "eligibleRepins": [
+    {
+      "number": 310,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 2,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "closed-research:310:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "d8dcbc321218c9885116ae65": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "bf4412446a54f4f657b18dde": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 551,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 2,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "9c84e702ac17507b9ac6b44d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "be16e446ca0f07e408cf6201": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:551:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 552,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 18,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "f8e86336e4c79d17f71592dc": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7570deedc56baf8cae43942c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fa31fce86e31227382c10343": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0026b7bda4aae685d934b927": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1edbb938791c2e304d39eeda": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:552:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "b06f028db7de667491937e58": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e4f214976018b58fe216d2c7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "891624417ea6791198ee75c4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c0f697fa0c6c580b22e15159": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7328207c1c6e0ffe5e53893a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "87748e0b3a434beaba5c87c0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "bf7d8d7cff47dc0ff239ffd9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1af1844eb0e11b9f2e690fdc": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1ecf1bce6ac2c4c2319aa6d3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a416db8e3863812205cc82b5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "94c44b727f8c5600500e9200": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f800a7a2451dff61509f56cb": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "13622ea4cec0a1fe1bec2576": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 553,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 18,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "f8e86336e4c79d17f71592dc": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7570deedc56baf8cae43942c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fa31fce86e31227382c10343": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0026b7bda4aae685d934b927": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1edbb938791c2e304d39eeda": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b06f028db7de667491937e58": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e4f214976018b58fe216d2c7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "891624417ea6791198ee75c4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c0f697fa0c6c580b22e15159": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7328207c1c6e0ffe5e53893a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "87748e0b3a434beaba5c87c0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "bf7d8d7cff47dc0ff239ffd9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1af1844eb0e11b9f2e690fdc": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:553:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "1ecf1bce6ac2c4c2319aa6d3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a416db8e3863812205cc82b5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "94c44b727f8c5600500e9200": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f800a7a2451dff61509f56cb": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "13622ea4cec0a1fe1bec2576": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 620,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 0,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "closed-research:620:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 641,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 0,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "closed-research:641:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 642,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 0,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "closed-research:642:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 814,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+      "newBlob": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+      "existingKeys": 0,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "mayor:2026:precinct:pr814:already-published-original-returns": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 815,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+      "newBlob": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+      "existingKeys": 0,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "mayor:2026:precinct:pr815:already-published-original-returns": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 816,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+      "newBlob": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+      "existingKeys": 0,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "mayor:2026:precinct:pr816:already-published-original-returns": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 817,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+      "newBlob": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+      "existingKeys": 0,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "mayor:2026:precinct:pr817:already-published-original-returns": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 843,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+      "newBlob": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+      "existingKeys": 0,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "closed-research:843:listed-neighborhood-source-relations": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 844,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+      "newBlob": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+      "existingKeys": 0,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "closed-research:844:listed-neighborhood-source-relations": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 845,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "c7b5403190fb6194eb99b9fe4ca0f42e8612bd8a",
+      "newBlob": "5d49fc17555ea8db13ace916928c19cfc8fb9f6e",
+      "existingKeys": 0,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "closed-research:845:listed-neighborhood-source-relations": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 303,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 4,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "a3a68cd88cbbbd9a990c10a3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:303:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "612148cb103db6d0f7f8b9a9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "986d5619a4f5200298733a09": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a07c19fb9c1d280f95daba88": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 306,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 21,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "869a3fca209d3745fd694624": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3ba0de5248564faff9ebd59e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ec6bf1119452933fe860631a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b6ace05b97c1ad59bfd05a5a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "d59181df8092dcfcc2ddb948": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "8bcdd7f5399f509cb5750dd4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "8e59d696aafcb3a04e510464": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2cfbe3c11c25aeb8fcf5a0a3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "414513de9a16a3b613c63ea8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "bca7797a3301f163c4a4379f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b346236861aab9f08f968748": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6d7db594bad3960d0f9fecc2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "41e23f6c9de10e34645c3775": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:306:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "a885a2a54041d1083ff8ea52": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "30ba2752c193a79ad126e557": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2ed97d75dd8f1af1382ed5f1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "986d5619a4f5200298733a09": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e5e22c5b8c9ec5f3dee64fcc": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "8ff80bf271d5c0eca38064e9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "33abd896bc40cb048318be60": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1191a0de6fabe628f7f5b81a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 346,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 26,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "5fff7d2e8ab78596701ed731": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "664967b3aad79bf9aa57ab30": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "025f4cf2f7f3aea84882903d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f783b05b31fae24d3dcba20a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9b528d04c55f332d622bc95b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ace347997292bea94e1fa301": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "50c59fabe2f4755b19858fa5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:346:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "ede2277ebc2b00668ba98d3b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "feb4ae875139c634fd944868": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "bec987731b82c57458ff0f05": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b355c62bae3ce6431e1d08c8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1ba355c3a6ba73550b79d0b6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "20abc181024f19a6f97faff5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a879e4b75586064855a041ca": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "cb8dc9325cffbf37659a93ac": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "af5a436c4418b4f6031f40ff": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "42ef3ef85da6e429c1cb5516": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a9ae3f0d8d1477610ec401df": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6ddc5c448b04540457a6d1ae": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "086b0a86760f18e9b23b2dfe": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "24e8592770b1a48e9a7fb6a1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e714481c7c6dee303810b6af": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "780cf625417d44ddf67bf043": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6fbb2af25af496ca35304ba0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "cce8f5ca0f7a00928c5e7761": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "64982e32f8f80ccd31854546": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 350,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 26,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "b4c6a4717c8ce776672d8b88": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ed39f238895b904e3ee4dead": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7a5361fc93041b3cb1068976": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1d77c7bf50179159b12c4ec9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e2e9a190f0371060137b90c7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b995eea57854b8b7a88e95bc": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1453325e56152e26f0afab66": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "bc97313f750211a941294a79": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "438b98af9122888530cf4ab4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c654a481d60027cede55c432": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9d0cbaea7c5468d3bfc59aaa": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9ba9a06712d9a6cf1a6f7036": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "88378a9b02dffdad986f32b8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:350:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "527e73876e365f6c9c125543": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "debe7427adeb98aaa2c2507f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f00c2a79f4db1c7027b0d6de": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9c7f729e07e2cf469e8cb91c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a5a4fd696785ec24562f6bb4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7260c229f6eb394a2f2ba376": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e4c2db675dedf091272d0285": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ff28fa8ec49b2b559eb792cd": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "002da145ca3ebc3cf1c2225e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7243606cc67f0d467b485cb7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b27370fdb1e03481b9303524": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9d7807db299706c07b41497a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "061544ce770c255118ff2e1b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 352,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 6,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "54d0d24609e8c58e5257a555": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3a19fce0a414b1725f2c75cf": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9e263144dc5555b2dac9d8ce": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fc6aac302f08bedba0f709d9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:352:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "22ee0b0d072dfedfdcad3fd4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5d3444e1d405572a6b4ca2b1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 168,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 12,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "553769408a632ae3934fb278": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "de3d6b98c691904af497c20b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fd01285c781a63f1c07d9ad3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "af94f660ac1949eee5554d5f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "43d1e3a3d5af7f8c1a72376a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "227efe57fdbe4dc163ecd4fd": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b1db0558549e0b7b5b6f9e1d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "8befdf79881ba2b151e40c76": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "supplemental:1991-12-21:national-assembly:plains-mountain:initial-winner-runtime": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "5b23ad53d03faadc261a30e8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "119a05a58c766e9fcc79b1e9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "35fdcc57bfb311ac7f1ba69b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4aa8912e4b7cce7dc7cc4c33": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 518,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 10,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "d6e810188738a9d84593d282": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1c0de18853f56d8d87299b8b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "598c165a5e3d6067647689cd": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a879e4b75586064855a041ca": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4a228e324450ed27df180d82": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "707cafe9813ec26b1a0a05ce": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "07ca4e699c845b5fc0f0cf96": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "39bd57002e19725a9ecaf72f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "91ff0a20ea03df56d509f909": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:518:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "3c12f1f9b61b5765847aa287": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 522,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 10,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "d6e810188738a9d84593d282": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1c0de18853f56d8d87299b8b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "598c165a5e3d6067647689cd": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a879e4b75586064855a041ca": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4a228e324450ed27df180d82": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "707cafe9813ec26b1a0a05ce": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:522:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "07ca4e699c845b5fc0f0cf96": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "39bd57002e19725a9ecaf72f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "91ff0a20ea03df56d509f909": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3c12f1f9b61b5765847aa287": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 530,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 4,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "312bd07217a3b870ca93ceab": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2e0b1ccbd14f0315ee3c6a01": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7b3eb75d50468cc9c2b713dc": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e48240f2ce4acb9d1e759ce1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:530:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 568,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 4,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "6df5317702ff40c61dc5495c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c9ba504fdc80c45847a9bc08": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:568:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "31b0e8060843dfcd08eda27c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "710983c8634bfdb80755e574": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 73,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 60,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "5b1daab0ea0ffacc70ad17cd": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0e17fb67f3e2480863cf3732": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5fff7d2e8ab78596701ed731": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "43d1e3a3d5af7f8c1a72376a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1c0de18853f56d8d87299b8b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:73:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "d9cf05c41d24999786459140": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6da414762949642d8efb44bb": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4ef659bfe63c42a9b713c7e4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1dce30c53491158111642cfe": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "707cafe9813ec26b1a0a05ce": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6476108bccee611bd4727961": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "97c402236827729e8b4ce5be": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ace347997292bea94e1fa301": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4065f98d4628bdd81c257b5c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5b23ad53d03faadc261a30e8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "d78e5d5fe739ad0b702467af": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "8befdf79881ba2b151e40c76": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ccc46a7910614ce66a6a7d1b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "547df7ff14078cf10d72ab65": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "553769408a632ae3934fb278": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "bae0d3993ea726151e9ab338": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "554d40378665f1ec8b5450f2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "37e2a1bb0c4f8b6c36bdcefa": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "598c165a5e3d6067647689cd": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "cae57b8c7c9b5fcd8e18d5e8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "bd50d9a546e4030bf6082a04": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "07ca4e699c845b5fc0f0cf96": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "39bd57002e19725a9ecaf72f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "aa288f582e50a8a14a26eded": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a46c9772026098255d6f5353": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "159c53f3721271d143cb2155": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "54cf0ab7e6de4b46b0c0a1dc": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "549015b7be7be7802251db92": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4357b0b8422bab85ba47356e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "baa26759a74148f4aac10a52": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5a2778396ca8d346572a3b83": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "bec987731b82c57458ff0f05": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e66c906b6ed97503f2b988d1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "20abc181024f19a6f97faff5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "8d7b8a17b096be91658d5d2e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a879e4b75586064855a041ca": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "98462f624bd52d3ca44237d4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b13c5e95a1d4770091409f14": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "288c5b349f9fa9ed672cfeed": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "91ff0a20ea03df56d509f909": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3c12f1f9b61b5765847aa287": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "84af2ca2facdb89052101eb5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a95021fa14c4c5210a74a0d1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4fa629463c41bf3dd479188f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "de3d6b98c691904af497c20b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "d6e810188738a9d84593d282": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "83ddcbeb5605b3b22a27df33": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5c5bc56ebeee28a566625d48": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "24e8592770b1a48e9a7fb6a1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6cd448046608555c98fea593": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3490e97a6e542413ddd5bafb": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4a228e324450ed27df180d82": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "de14b451bc1b7004fad5d3b1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ab22472a2b3a38bc0462de4a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e5c840f6219e37e97b87e7fd": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 74,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 49,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "d256e05ef058622fbd70d331": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "03ef015e0bd49bed19a83dfb": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "14813aedc320fd39535f829c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "15ff3e4dabb10f5f73b7dd80": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "799ac3fe3d0eefb026ca7834": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "34188c3b685d0f2cdb24c203": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "025f4cf2f7f3aea84882903d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "246744f3e639d74f6ae6968f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "56eed2f221b1e158fe1015f3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3d8f6ccda84bb4de6ccb25f7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4d3ec180ecb9516b95cdf357": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "119a05a58c766e9fcc79b1e9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b40ba14fe991ed4282744106": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a19b1af74059d73fb7659899": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a498eb7bd81311db8a3d8bb0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a226a80eefb1c411eb5075ec": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ebb6e6faea732a3ca8967015": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0c87459e0e0cc355bf8d4f76": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c1fdc4cd6880d19342543707": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0e37b7e5624597dbb4e2821c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "227efe57fdbe4dc163ecd4fd": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ec7175139244731885215fbe": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "be761658b0988c5e7a280e57": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9c43e022004b6ad99dc6bd03": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e50404fac8ffd582f0dcfc7e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "822728bd525cb97a0cfc1c33": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "16fa838ddbf131273f061999": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "62c6a2b18fb367346094b8a7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "31122355a2258845be0db2f7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fd01285c781a63f1c07d9ad3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b355c62bae3ce6431e1d08c8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7bef747b41f419d914fd32f5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "729eccbe23b9e8c63b041a86": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "cb8dc9325cffbf37659a93ac": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:74:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "af5a436c4418b4f6031f40ff": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "211c7f450642384aad4f3790": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2da7b30a367217562e21b067": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a8a7d744aa9f0d7e78c4c2b1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ab0bcea678d400417797fdf1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "69bce8039f87c6bf26ca77b3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "cc312a05ce8f61c025e1d074": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6d869410317b27a8585593e3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "cef7322947487837dcf899e3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "676f7a07b12e341867dc1ce7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "780cf625417d44ddf67bf043": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "da38a4fa4786befb6cf4e8d4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e1160b5ee02561510432f311": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "718addcea97a17d70aab3e65": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "70718d77256eb0de3415acc6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 75,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 32,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "f705cadafb3c137513c579d2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "662ceed282fca94f5912652d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e9f0e5b3cc7cb9ba3da371b2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "8f870f86a3c037eaaad57c10": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:75:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "88f3fe377652d9c8755608ee": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "bb725df6203b92cf84fc1eee": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "277b71771323c0b8552a74d6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "982363ffbc4754f5fb937fae": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "db97b74ddb76d808cfb17015": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ede2277ebc2b00668ba98d3b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "caa975f92abce6439c17f17e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7838c1c1a8f3320fb12ebd56": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ee3cdae1bd036ded96bb3d42": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "798fad3da7ce7194761ef530": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6752e0a25db3bdc68c22a703": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "806a30f623a4b6bb1ada3887": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "596a90a791ac618fcbc458bf": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9f50532e25d8c76b2897dff5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3580fc8a4dd0d9d819747ca5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a44618a6f0b9006d51d7c4df": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6ddc5c448b04540457a6d1ae": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "09ae74faea90d5cceb72233b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6f89536de7d4e5a5ee582995": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7f8accea33b1f207d749ffdd": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "39d00df19e8c07561b63167e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6460a064097798716c3ca618": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ce912b90607a23683613f847": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f8d23a1933d1d66b7345a374": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e714481c7c6dee303810b6af": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "195e9b64cf41acff4167d31f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b5f3a95e4f4e3fdaaf56fed3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "03305a99a1731af8febf4440": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 77,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 21,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "af94f660ac1949eee5554d5f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e05619441ad45a2e8ecf879d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "07f266cff5ff56c23fbbd44d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f783b05b31fae24d3dcba20a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3d2aff30a030b2c554dcdac6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b6dbdf8d0fef5f89777812c5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fd9c22b308c3f90d17ca12b2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "abebb1892cf4e4f7bdb2be72": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "715829ed986b66590352f6c0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "43bf96d574271a885463b5e5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "73cae40f20c5e30616d4ee1d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "feb4ae875139c634fd944868": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f62ac9689a489bc9351fe83f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3b7505d44625f39a7d71b12c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c4af85e98c65a016f35019b1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a37b9f839b9e4b4a4934ea3a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9e2c750fa2d2ebb8ef3c08be": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "93b1e4f6449c236134d6f881": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "384cb0673def56c600d29d09": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:77:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "340d8b9f80e8debc7b2a9f04": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e0c13da82b7898869000999e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 79,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 20,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "0d75776d40b007e70f75175a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f31c073fff147e88e8b8d0d0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "50c59fabe2f4755b19858fa5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4fb0f5f78edb74b250226bd8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "dae8de8d84af9bc8a9259ed7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "abfefaddaee01cc375a2db2a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "319eec75720aac2ad09f4962": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:79:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "a71dab50e32de6ff68e3ce30": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "79b62e95d4cf78e8243c36b2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e55d5ada2b106a27fbf12f35": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e47d7e6c0c6e0f8628c02e2c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "87fff0c1fa6f20c81ae802f7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e4798ea96a6c5ad464e6facc": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c2377b452f20ec7be92769ce": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2063212967b257c7316ed19c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "cce8f5ca0f7a00928c5e7761": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7dd610d5a680a07b0e5bb066": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "98fe6f35394d4ffab982b6db": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "86535c669192a8e7e1b28d54": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a5424524adde16eea1f2124f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 81,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 24,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "f4047cebac00078c5a42c254": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "664967b3aad79bf9aa57ab30": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9438ba8fe5154d6eddf7b248": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:81:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "4aa8912e4b7cce7dc7cc4c33": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2b21f353a8eff9713f0c0755": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "be9075079d43ab756acf9199": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4f167b7d55b03ef2c9d8bc94": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f0ec45c2da32e800dad27134": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2232c824836bfaaae6b0a7ab": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6107e1861e92063cb5a8e67b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f71fb1f2e1a88e1dcd1a1b38": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0989773160979e441f29800b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e1a65d9d9410de01318d42c6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "27931c69014794a9fa40d4c6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "22b0c6627771a12f83e5c122": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5dc64580370785f885b90d68": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6ed1aa25b52d58328d86a331": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "d8092b5e414718bc9f139065": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "086b0a86760f18e9b23b2dfe": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6ca6a4bebee5b689b050b61e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "568c3d61b6649cf6f94b0b6f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b1db0558549e0b7b5b6f9e1d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "714d38dd3a83f89afe18d014": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b13d916bfd1ac0397f196568": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 82,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 19,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "7d63ff1dac2ebfa1d413fcb5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9c5dc27107e1e104edf91468": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5038aedd7b52b9a4139e1f3a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fe225b082ecbe2063157feff": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "42dce251ae52cff2f0eb6063": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5ef0f3c9b640116eb5495a40": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:82:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "d5eaf4d93f4516b6d1c87627": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1ba355c3a6ba73550b79d0b6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9dfaf601502bbd990e344140": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7840b234be7f4cac67d89ec8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "42ef3ef85da6e429c1cb5516": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "35fdcc57bfb311ac7f1ba69b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b0b829c42b3c716f764e67cf": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "03ef1313831cd26539e581f9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "29add8c808cab3593cc191a3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3a11b31611ac94e4a6b5cb17": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "858ce54a071f6d9d957f7f73": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b4b59c8b890320168f2b413c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "26cb06b47f898035393b8f49": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 181,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 6,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "189ea2099c4b80c15e8f2bd5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "8949443b0e944ccb9f2e84f6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e5200d5e63ac53078f1c094e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3c99af440948a603b41bf5d4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2d98289ed790ef9e2dba0720": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6d8610706f42ea2569fb3eda": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:181:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 285,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 31,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "3f5f1dbabcc93af51964b6f7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a0e111f9f57d5e51e820bc4c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "57e31be9268a1de0f7ef7498": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "36cf493e019550138b381d4a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "98c85efc9dc75428a334c8f1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fde5304421f0f2297893c996": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1ba5939685174332d6111ec3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4593af481941aeaeaa14e654": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "134101bc6aee80e0b00baf09": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6c62cce508385a21ab4384ad": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2f45a9f884ed640910d1952e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f11f2ee2bb379a87a5ad56f5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:285:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "4ec02cf38cb362df83bdbc3f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ba6fbab6b2a4c85fa5168d60": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "74c896dd21bdff2a06bcf9c3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "84f690a925d0aaba6abe8e28": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0edbaea62f923a101be8f451": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0e5b66b2e8d922d40ae8042b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c5c5fe7a33f110a8cc072b9d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "cde16418fc76b34d8e2be27d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6dad8fd00d5d4d31f084c24a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0d3a374cd13c0f0bcb4b30fa": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c4c1eb228fc9dd86ad5597af": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f6f5cde6a7e9384ae4f0a9b1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "739002c06531326fdefde912": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "04ad96e409062b0fe46fb551": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ca75254b7fcbe3882fe20e6c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "aa2d041ba9c1120f44222bfb": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "451233b1788dbcd53c3d2539": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7525ad7364bf99aa22e6e88e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0a99cec2dc6d42899b24bd6c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 287,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 20,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "e2a38e05431c2bf282c623ee": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0181c5a7d2bab7f5495e4dac": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "57e31be9268a1de0f7ef7498": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1ba5939685174332d6111ec3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4593af481941aeaeaa14e654": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "644bc60c766daf31f667b6bb": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c9b712757c7aed2c03033168": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2f45a9f884ed640910d1952e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a4e7ff741a43d3615edbe991": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fa7530d9ebc53a59c70b2a0d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ba6fbab6b2a4c85fa5168d60": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "74c896dd21bdff2a06bcf9c3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0edbaea62f923a101be8f451": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "00e798305e64a7dc76222e69": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:287:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "e31936a0a4e8ec6e84d2f471": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f6f5cde6a7e9384ae4f0a9b1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3d9ceb933e93b1faf1e9d5d6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "605fe8c91838988e241fcb37": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c9a5842a74aee65b4430c0d9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0a99cec2dc6d42899b24bd6c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 288,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 16,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "b209bb955fc9fd405b06f977": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "72d6375213dbc80bfa81f747": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c9aec0fdf75167cc897b9a08": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b60f3fdad9b61d168b33b400": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6d81f94f144d35b0dd28b592": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "da8d9f96f6fa0081330ebc61": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1903465f51f1f50c0c870537": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4af57d5d888aa3a5b812c06f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "833b10d06954187f952d88d9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "77c4a0bac4e7570f40fd0324": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "57099cda56e25fac35382cd2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1c4a954dd6f79d4ffcc65bac": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ba4ba57b45ec573e63d5abed": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "bfbecf851db3aa48047eb14b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f3072c0ad9c7288ae849ad91": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3994bda15b3100fd2b2be9c4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:288:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 290,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 7,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "3cdadd7af4f1b3b900d78cca": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "702a8e45c208df2f8733893f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3e07c72dcc96322d399ed8b3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e842f056f8d11d8ca598d5ea": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:290:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "c7aecb6fb52c60b1b493d033": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1d03a88fae48b50acfc553fa": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "016cdcaf2c9acd8e91f423ed": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 106,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 13,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "a90d289eeeeac8cfb61788f9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2a65222ba787ac3010ba7344": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "217b88b94b51c0b69cbaf500": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "84b85c47d729231780f62426": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a6f9625de49d78815c2eb89a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c10edc25133b256d3a72c137": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:106:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "27c8bda88942d69c9a8dd8a1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "228c56abb239535b7875f0e0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f0d8c6eb7f9a6fd746ee61df": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c4af3dcfb55b4a2bbcdb7330": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "65526f0f5eb71b59297a8402": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b2f6788ea8d15adce6974916": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "8d3cb63b9c5e88f67760bef6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 185,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 6,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "189ea2099c4b80c15e8f2bd5": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:185:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "8949443b0e944ccb9f2e84f6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e5200d5e63ac53078f1c094e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3c99af440948a603b41bf5d4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2d98289ed790ef9e2dba0720": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6d8610706f42ea2569fb3eda": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 279,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 6,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "41686ae7991bb6eaff0c51b0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6f7db7d030a99cd2359be116": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e4f0ff406ade1a1cdb0485be": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1cf983125fa9f603ad2ee56f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a93b80b06840b67ce1208b4b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f1076935a22d868d7d4b7f62": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:279:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 217,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 36,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "c4d13c21bcc1f1cd6a780581": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "54e41bdcde7a70b7024865c2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b840637f91ff1d351e7b6054": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fca200bd92959cc8a833f428": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "276f054276020b03aa88c7ef": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1e507bea16e1f24beebbf828": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6f006726f40518bd956c94d2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "affa13c047cedf03307686d9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6c3c26d0ac4bc45f967bf38c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f3786a679aea4e4863aa9a57": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2425adefcc29c1e1c6974f84": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ebac52fa9b84919fc001909a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ddf244c95f3cd0ad985eb3da": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "55f197e7c4b6a93d66c9d930": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2f4e8901e9fa1aec64d96d31": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "d4d424fd9616185799097932": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4471137eb82f23ec0ccdfc0b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a9c503050f144fd63cd76e0f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c7178fb537cdf5a6e53d78f7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4ba9ce76c3ddab7463fcc4a0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "530ddc4e14c933769c59b51b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fc8704aa3397a61250b65623": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:217:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "b3b5af11275c78998c4e5817": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "440cfb82a384f949482e5be4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b55c27d4eb77de4bba5360f4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1a4fedd5012446d39a1eb1aa": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "57392868037253eebec26907": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "642513ffd6bd80c49feca480": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "083276e8ae9302f719f8d5f0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b5e30095a8db455af6ddb5ab": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3b0ac2dfb8fb4a90f2cc307a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7ac602a61e15f37d726ca238": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e8ae6de96fb243584d3dd772": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "aa428146a7e10fdd6ae618c1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0e2c5886893628eb2ae99a1b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c2b9bb694e776b6fc4de02a6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 218,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 7,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "closed-research:218:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "cd63df5a6a7dfe4319750dfe": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b92a2dd12f5c410b8e054520": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "70fe666d8de2b6a05fc9a374": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7bb8ac693af06c80ae29ed11": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "34235328f745f9bd32fcaeef": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "19143dca92da1ef0f2081da3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5160300f9d7f596805a59e0c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 219,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 36,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "c4d13c21bcc1f1cd6a780581": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "54e41bdcde7a70b7024865c2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b840637f91ff1d351e7b6054": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fca200bd92959cc8a833f428": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "276f054276020b03aa88c7ef": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1e507bea16e1f24beebbf828": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6f006726f40518bd956c94d2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "affa13c047cedf03307686d9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "6c3c26d0ac4bc45f967bf38c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f3786a679aea4e4863aa9a57": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2425adefcc29c1e1c6974f84": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ebac52fa9b84919fc001909a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ddf244c95f3cd0ad985eb3da": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "55f197e7c4b6a93d66c9d930": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2f4e8901e9fa1aec64d96d31": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "d4d424fd9616185799097932": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4471137eb82f23ec0ccdfc0b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:219:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "a9c503050f144fd63cd76e0f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c7178fb537cdf5a6e53d78f7": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4ba9ce76c3ddab7463fcc4a0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "530ddc4e14c933769c59b51b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fc8704aa3397a61250b65623": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b3b5af11275c78998c4e5817": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "440cfb82a384f949482e5be4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b55c27d4eb77de4bba5360f4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1a4fedd5012446d39a1eb1aa": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "57392868037253eebec26907": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "642513ffd6bd80c49feca480": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "083276e8ae9302f719f8d5f0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b5e30095a8db455af6ddb5ab": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3b0ac2dfb8fb4a90f2cc307a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7ac602a61e15f37d726ca238": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e8ae6de96fb243584d3dd772": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "aa428146a7e10fdd6ae618c1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0e2c5886893628eb2ae99a1b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c2b9bb694e776b6fc4de02a6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 220,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 64,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "4692b79c41dc5e515fcf0b8f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "69d11898ae4dd9cf2516b059": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "26707d670f2925652cb20800": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "52ac54b256fb1760c726440f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f3a16e5ccdda93bc4681fb09": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0fe10fc46763698e8a3aea26": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c507d3f24bfd78454f544619": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1a648f717440215987c4d2f8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f08d6d7f6d032932f469d38d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7aeead3a5b7e8ecba3324c48": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "55e0b2f1cc3ceba908ce8a23": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ae20e4e52d98a16a9d14b176": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5f27dec9d793bc4377d29a4e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a7984cb31198b657ef1ae2fc": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "04b0440f2caf500345a33eae": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "599fa8a7b4a4868f27d2af99": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "09bf38a2c6a2c04f67688962": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f48433f0eecb581a33a828ae": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e10eb9f1def3316d81bb9b28": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "70d6ae222b0937b4f3820303": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "1249eebd8079d4c0193b0fbe": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "d35af96a769a49b0c98bfe8f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ecd5f74be144776e89c2cfa3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5d8eeedc20695133ed42376b": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7ec9cbf5679666523781149c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "062b45e87d43beb04c1719b2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "02ae8b1920b77b9df40a6734": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "11e14a434c9ef96e9b1a6d37": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c6f25ac54481db75f1772347": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "087ddbff1ee82c678387c1d3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "e8c9f13cc79ea4c698fa1eae": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7d88e809d112d6723c2965aa": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c30508250f64cbb9885562b1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "497c321dbbde34e07c0cbce9": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "f5e0b5ba878c773323761ac0": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "cc7621bf9ee9f245842759ba": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:220:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "6f45839572544d456a8c2fcb": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5d9427575ba1960200914213": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2848444d484a35e35ad1cd8f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "b852cf4608628d77c8450294": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0f10ad88f921c3cd52932bd8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "fa5795c209b7042ff771551d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "a3320bfe4ec8864c35fc02e4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "38c6197bc4b22c272e526714": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2a14430da008ffed35930f8e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2b8c93d4cfb0a1e59ffaebb2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5e6c99f856324722d2e111d2": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "3ad5ba71b6142efd0b75c3f1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "10f25c5040542302374cd336": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5913f956ff11df2104cc905c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "ebc5e9772dfdcb413efdee72": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9f087cff319ff9f1698336b1": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "5661ba0528dbcbc8faaef692": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "40b35980e98ac4db66de437d": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "4b6ea4fd9b7002b537196d57": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "63c1c003d38f778d1d4e387e": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "d90378d209946d36df3ad60c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "52776cd53374c678b5a3e63f": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "cf24e74c1552c418d1c0a844": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "470bab32a138553374d360c4": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "d37e93450643925f313764f8": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "0c638ecfcffe49a51578bc28": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "9b134d47e55bc556cb6b1f96": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "d3bc577ec51e178c5f7ce321": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 222,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 2,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "closed-research:222:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "b92a2dd12f5c410b8e054520": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "19143dca92da1ef0f2081da3": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 223,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 1,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "closed-research:223:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "5160300f9d7f596805a59e0c": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 224,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 3,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "3cbf2997b56c26496d01da87": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "8845c2a73dcffbb20ca33bd6": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "7bb8ac693af06c80ae29ed11": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:224:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 226,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 2,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "closed-research:226:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "70fe666d8de2b6a05fc9a374": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "34235328f745f9bd32fcaeef": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 227,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 3,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "cd63df5a6a7dfe4319750dfe": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "c6719cdc81a54288907f2907": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "2c1de793c20a5b52271ce753": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:227:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 228,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 1,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "7bb8ac693af06c80ae29ed11": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:228:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 229,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 1,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "cd63df5a6a7dfe4319750dfe": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:229:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 230,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 2,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "9fdba699e6119370c2d0702a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:230:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "af398c444cd8aa8eb420e65a": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    },
+    {
+      "number": 233,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 1,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "cd63df5a6a7dfe4319750dfe": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:233:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 234,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 1,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "cd63df5a6a7dfe4319750dfe": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:234:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        }
+      }
+    },
+    {
+      "number": 235,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "0cba71e06f70e1f2f463a23dfc76acaf34b7f3f5",
+      "newBlob": "0d50dc95fac7fbef17caa9936a79be65c29bd29d",
+      "existingKeys": 2,
+      "allExistingKeysExact": true,
+      "badKeys": [],
+      "scope": {
+        "70fe666d8de2b6a05fc9a374": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        },
+        "closed-research:235:original-delivery": {
+          "existsOld": false,
+          "existsNew": false,
+          "wholeEqual": false
+        },
+        "34235328f745f9bd32fcaeef": {
+          "existsOld": true,
+          "existsNew": true,
+          "wholeEqual": true
+        }
+      }
+    }
+  ],
+  "heldRepins": [],
+  "limits": "Every existing named task across any four queue files retained full equality before pin change; nonexisting supplemental keys do not become tasks; no receipt approvals changed; old stale pin not promoted.",
+  "modernVillageTaskObjects": {
+    "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區": true,
+    "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區": true,
+    "village:2026-council-regional:64000:source:2026-mayor:64000:鳳山區": true,
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區": true,
+    "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區": true,
+    "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區": true,
+    "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區": true,
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區": true
+  },
+  "all1991CoreTasks": {
+    "count": 259,
+    "allExact": true
+  },
+  "uniqueExistingNamedScopeCount": 518,
+  "mapSummary": {
+    "oldReferenceMatches": 442347,
+    "newReferenceMatches": 442579,
+    "combinedReferences": 1627
+  },
+  "zeroNamedPolicy": "For three core receipts, entire 5474 old task objects unchanged; for seven modern village receipts, explicit 8 old 2026 scope objects checked. Legacy supplemental key not presented as actual task or progress."
+}
