@@ -1,0 +1,4711 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "3432ea3d",
+  "candidate": "f05707415942960e57a9cb3f28eeec1315e0ea27",
+  "status": "detached compatibility evidence only; not release, no generated pins",
+  "baseline": {
+    "reviewCacheBlob": "d08703778016ff1cb51e4157818d2bd1e96284a2",
+    "all": 290,
+    "exact": 126,
+    "staleHeld": 164,
+    "affectedExact": 114,
+    "unaffectedExact": 12,
+    "eligible": 112,
+    "special": 2,
+    "oldExactNumbers": [
+      199,
+      323,
+      347,
+      371,
+      564,
+      572,
+      615,
+      619,
+      620,
+      624,
+      627,
+      887,
+      346,
+      350,
+      168,
+      518,
+      522,
+      530,
+      563,
+      568,
+      600,
+      73,
+      74,
+      75,
+      77,
+      79,
+      81,
+      82,
+      181,
+      285,
+      287,
+      288,
+      290,
+      106,
+      185,
+      279,
+      217,
+      218,
+      219,
+      220,
+      222,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      233,
+      234,
+      235,
+      51,
+      53,
+      54,
+      84,
+      104,
+      107,
+      110,
+      148,
+      203,
+      274,
+      275,
+      277,
+      278,
+      280,
+      281,
+      282,
+      283,
+      284,
+      291,
+      292,
+      134,
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      146,
+      150,
+      151,
+      152,
+      240,
+      241,
+      244,
+      245,
+      246,
+      268,
+      270,
+      271,
+      272,
+      273,
+      153,
+      197,
+      253,
+      255,
+      257,
+      236,
+      238,
+      249,
+      336,
+      357,
+      313,
+      319,
+      320,
+      340,
+      341,
+      342,
+      415,
+      416,
+      412,
+      445,
+      441,
+      358,
+      361,
+      363,
+      89,
+      90,
+      91,
+      155,
+      156,
+      158,
+      92,
+      93,
+      94,
+      95
+    ],
+    "unaffectedExactNumbers": [
+      199,
+      371,
+      572,
+      615,
+      619,
+      620,
+      887,
+      350,
+      104,
+      203,
+      155,
+      156
+    ]
+  },
+  "changedFiles": {
+    "assets/history-by-elections.json": {
+      "old": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "new": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+    },
+    "history-by-election-core.js": {
+      "old": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "new": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+    },
+    "sources/history-expansion/legislative-1989-secondary-staging.json": {
+      "old": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354",
+      "new": "f947802286a998f6016d97e0152933e9733fb9d0"
+    },
+    "history-coverage.js": {
+      "old": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+      "new": "7929a0d7626f11bece6fc164817990be1040431d"
+    },
+    "history-2022.js": {
+      "old": "561a5828d1840448dc5a06adc2ce1d55595944ad",
+      "new": "e7e0ce156f88bc446583c6dd5e7cc00e3a4845d4"
+    },
+    "sources/history-expansion/provincial-council-1989-secondary-staging.json": {
+      "old": "6a206949fd20a67976a4099d2e20ce3051734ef6",
+      "new": "2e96280570e2bc5668f4046880888f58f6b409e0"
+    }
+  },
+  "eligible": [
+    {
+      "number": 323,
+      "head": "1f5e88383b549d0120a8f66e1eea6471b3fcf5b2",
+      "reviewId": "20261226-priority47-part3-323",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/research.json",
+        "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/daan-stations.json",
+        "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/daan-villages.json",
+        "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/extract.py"
+      ],
+      "originalExclusion": "7 gender turnout rows remain archived source evidence rather than formal candidate or turnout field updates",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 347,
+      "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
+      "reviewId": "20261227-pr347-original-march-source-link-online-narrow-closure",
+      "pins": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "oldBlob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354",
+          "newBlob": "f947802286a998f6016d97e0152933e9733fb9d0"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1989-legislative-march-scope-notice/raw/march-notice.pdf",
+        "sources/history-expansion/research/1989-legislative-march-scope-notice/regions.csv",
+        "sources/history-expansion/research/1989-legislative-march-scope-notice/remaining.json",
+        "sources/history-expansion/research/1989-legislative-march-scope-notice/research-package.json"
+      ],
+      "originalExclusion": "No fresh direct judicial PDFs, 503 both; actual exact officially-originated archived PDF visually reread, and fixed September comparison bytes matched existing official extraction.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 564,
+      "head": "d2360d809b6e86d2f05c45d89e44256bf28e7525",
+      "reviewId": "20261226-priority47-part2-564",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1996-provincial-plains-south-candidate-evidence/evidence.json",
+        "sources/history-expansion/research/1996-provincial-plains-south-candidate-evidence/verify.cjs",
+        "sources/history-expansion/provincial-council-yilan-1989-1998-official.json"
+      ],
+      "originalExclusion": "Two cross-election official bulletins gender corroborated, staging actual runtime archiveOnly=true, no formal public map or candidate return. No new incumbent judgment, not overlapping #107.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 624,
+      "head": "9fb25d2c8c9ff7e784e7cbcf1c876b0c1cecab1e",
+      "reviewId": "20261226-closed-scope-reuse-624",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2004-kaohsiung-d5-su-name-facsimile/evidence.json",
+        "sources/history-expansion/research/2004-kaohsiung-d5-su-name-facsimile/verify.py",
+        "sources/history-by-election-gazette-returns.json"
+      ],
+      "originalExclusion": "2014 sheet corroborates name only, never migrates 2014 ballot number or other fields; incomplete 2004 formal results.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 627,
+      "head": "9d48823ad28078846b4ed87bf320701b767b2b94",
+      "reviewId": "20261226-closed-scope-reuse-627",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1992-lugu-lin-gender/evidence.json",
+        "sources/history-expansion/research/1992-lugu-lin-gender/verify.py",
+        "sources/history-by-election-gazette-returns.json"
+      ],
+      "originalExclusion": "Two later official sources corroborate identity/gender only; no 1992 election-day individual values from later contest.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 346,
+      "head": "055078b39865e7137268eb913affff30144c7862",
+      "reviewId": "20261226-priority47-part4-346",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json",
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "sources/history-expansion/national-assembly-taipei-1991-official.json",
+        "sources/history-expansion/national-assembly-kaohsiung-1991-official.json"
+      ],
+      "originalExclusion": "Historical legal text does not establish surveyed election-day geometry.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 168,
+      "head": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+      "reviewId": "20261226-168-original-delivery-acceptance",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+        "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json"
+      ],
+      "originalExclusion": "Zero new data in this candidate; 50 already published by PR1390, 5 previously formal.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 518,
+      "head": "b5f0d961a703077a6ad9539c67c97f5ac8386183",
+      "reviewId": "20261226-priority47-part5-518",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json",
+        "sources/history-expansion/research/1991-assembly-national-official-winners/evidence.json",
+        "sources/history-expansion/research/1991-assembly-national-nomination-order/evidence.json"
+      ],
+      "originalExclusion": "No PR closure change, zero new election fields, votes, maps, task closures, or duplicate counted progress.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 522,
+      "head": "937fe17b87724a3f0870e514f0870355a70745e4",
+      "reviewId": "20261226-priority47-part5-522",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json",
+        "sources/history-expansion/research/1991-assembly-national-official-winners/evidence.json",
+        "sources/history-expansion/research/1991-assembly-national-nomination-order/evidence.json"
+      ],
+      "originalExclusion": "No PR closure change, zero new election fields, votes, maps, task closures, or duplicate counted progress.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 530,
+      "head": "17a1d43e5c9cd95aee9ba6b241a00cec0afb57d6",
+      "reviewId": "20261226-priority47-part5-530",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
+        "sources/history-expansion/kaohsiung-city-1989-independent-roster.json",
+        "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json",
+        "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json"
+      ],
+      "originalExclusion": "No PR closure change, zero new election fields, votes, maps, task closures, or duplicate counted progress.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 563,
+      "head": "4ec034235549522bcc5d43126000244e5c255476",
+      "reviewId": "20261226-priority47-part5-563",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1993-taichung-na-d3-registration-scope/evidence.json"
+      ],
+      "originalExclusion": "No PR closure change, zero new election fields, votes, maps, task closures, or duplicate counted progress.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 600,
+      "head": "633a8204f0c51fe6060e64b8ea0b2b89c76ae719",
+      "reviewId": "20261226-priority47-part5-600",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/by-election-backfill-research-ledger.json",
+        "sources/history-expansion/research/2008-ruifang-wulai-schedule-and-vacancy/evidence.json",
+        "sources/history-expansion/research/2008-ruifang-wulai-schedule-and-vacancy/verify.py"
+      ],
+      "originalExclusion": "No PR closure change, zero new election fields, votes, maps, task closures, or duplicate counted progress.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 73,
+      "head": "74369867f73ad7c66305768c5593264e36504613",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-73",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 74,
+      "head": "8339f4482c5f5a7e9f2ad8733a62f480ba986075",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-74",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 75,
+      "head": "5d57a899ab4fa65a76849c1d1de202f6ceb1fdd8",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-75",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 77,
+      "head": "32c50c44447a35b0d6e8810fdae8dad33625b887",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-77",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 79,
+      "head": "75836e068e2e3d043b5b8f25c24bf2b5e2da3acd",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-79",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 81,
+      "head": "77623179bd7305bfd1a65b4c7e46497caedc64b7",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-81",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 82,
+      "head": "8828383a3c75db15fe7882a925d7ddf444cbbef6",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-82",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+        "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 285,
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 287,
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 288,
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 290,
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 106,
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 185,
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json"
+      ],
+      "originalExclusion": "All original fixed file blobs already present on next candidate; no archival duplicates written. No new data, votes, maps, task closure or PR state changes.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 217,
+      "head": "f108895de7c3a2280b32866726331fea28f508fb",
+      "reviewId": "20261226-closed-2009-2010-original-scope-217",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2009-council-notice-scope-reconciliation/check.py",
+        "sources/history-expansion/research/2009-council-notice-scope-reconciliation/evidence.json"
+      ],
+      "originalExclusion": "144/144 formal district text membership, 129 explicit lists/10 countywide/5 actual village lists 120 members, 592 seats and 102 legal reserved quota incl 5 shared groups. Text, not legal geometry.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 218,
+      "head": "003d23308af4881762b9ef4be0dac92edddab103",
+      "reviewId": "20261226-closed-2009-2010-original-scope-218",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-five-cities-council-legal-scope-and-results/check.py",
+        "sources/history-expansion/research/2010-five-cities-council-legal-scope-and-results/evidence.json"
+      ],
+      "originalExclusion": "69/69 formal district text membership and original legal seats/quotas; 314/314 initial winners by district, exact votes/sex and explicit party; 7 punctuation or wrap variants only. Subsequent seats and legal geometry not certified.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 219,
+      "head": "467a0387eb70b91f639918ea857364fade5f1996",
+      "reviewId": "20261226-closed-2009-2010-original-scope-219",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+        "sources/history-expansion/research/2009-council-printed-results/check.py",
+        "sources/history-expansion/research/2009-council-printed-results/sources.json",
+        "sources/history-expansion/research/2009-council-printed-results/unassigned-zero-slots.json"
+      ],
+      "originalExclusion": "935/935 candidate keyed votes/sex/explicit printed party and award marks; 14 ● confirmed winners, one punctuation-only name variant. Three unassigned ballot slots absent. Existing acceptance permits 15/17 county source scopes; Nantou/Miaoli holds remain.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 220,
+      "head": "c92711d133859c68be6c54416db3c33ec6f70a92",
+      "reviewId": "20261226-closed-2009-2010-original-scope-220",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+        "sources/history-expansion/research/2009-mayor-township-printed-results/check.py",
+        "sources/history-expansion/research/2009-mayor-township-printed-results/sources-and-notices.json",
+        "sources/history-expansion/research/2009-mayor-township-printed-results/statistical-evidence.json"
+      ],
+      "originalExclusion": "524/524 candidate records incl votes/sex/recommendation/award, 31/31 county four-stat profiles; two Hengchun vacant slots absent. Existing acceptance 17/17 mayors and12/14 township scopes, Yunlin/Chiayi holds; aggregate 96 experience counts not used to infer individual incumbency; no claim new alternate name.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 222,
+      "head": "30bdbc9df8f68b6cb0dc56f78e128a181a059593",
+      "reviewId": "20261226-closed-2009-2010-original-scope-222",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-taichung-council-town-returns/check.py",
+        "sources/history-expansion/research/2010-taichung-council-town-returns/evidence.json",
+        "sources/history-expansion/research/2010-taichung-council-town-returns/sources.json"
+      ],
+      "originalExclusion": "87/87 Taichung administrative reporting rows,448 candidate vote cells/348 stats, district number1 ballot10 姚應龍 absent; existing geography verified only. Original citywide party/gender 48 aggregate groups not upgraded; candidate source task retained.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 223,
+      "head": "7ba16f9c24b732aa19ce7d157dd413e77bc34fac",
+      "reviewId": "20261226-closed-2009-2010-original-scope-223",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-taipei-council-returns/check.py",
+        "sources/history-expansion/research/2010-taipei-council-returns/evidence.json",
+        "sources/history-expansion/research/2010-taipei-council-returns/sources.json"
+      ],
+      "originalExclusion": "36 physical admin groups 296 vote/144 stats plus 8 district totals 103/32; 103 candidate keyed votes/gender and explicit party; Huang PUA name retained source separate. Existing geography+source verified.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 224,
+      "head": "da59e6ed8560ac558ceb4fd18e1ff1a2746dcb0d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-224",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-new-taipei-town-returns/check.py",
+        "sources/history-expansion/research/2010-new-taipei-town-returns/evidence.json",
+        "sources/history-expansion/research/2010-new-taipei-town-returns/sources.json"
+      ],
+      "originalExclusion": "116 groups New Taipei 87 council and29 mayor; 737+58 candidate vote cells/464 stats, 11 original traditional names mapped individually to canonical stored names, no geometry inference. Existing geography verified both.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 226,
+      "head": "3c086d989c42051f65ccad763363405bd13025c2",
+      "reviewId": "20261226-closed-2009-2010-original-scope-226",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-tainan-council-returns/check.py",
+        "sources/history-expansion/research/2010-tainan-council-returns/evidence.json",
+        "sources/history-expansion/research/2010-tainan-council-returns/source.json"
+      ],
+      "originalExclusion": "130/130 candidate votes, gender, name and formal party; 5 source D17 mistaken rows resolved by actual uniquely named/ballot D18 candidates; original undifferentiated 無黨籍及其它 category mapped to formal no recommendation only in prior adjudication. Geographic division still unresolved.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 227,
+      "head": "d0a77f63afbbde2fbbfd58fb542de3835af2aea5",
+      "reviewId": "20261226-closed-2009-2010-original-scope-227",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-kaohsiung-mayor-town-returns/check.py",
+        "sources/history-expansion/research/2010-kaohsiung-mayor-town-returns/mayor.tsv",
+        "sources/history-expansion/research/2010-kaohsiung-mayor-town-returns/source.json"
+      ],
+      "originalExclusion": "38 physical Kaohsiung mayor groups 114 vote/152 stats + city total3/4; existing geography verified. Original council four aggregate groups not newly replayed; no new council claim.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 228,
+      "head": "1fe2b907fa597e9bc6c3716b53f94d2aae667300",
+      "reviewId": "20261226-closed-2009-2010-original-scope-228",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-new-taipei-council-candidate-returns/check.py",
+        "sources/history-expansion/research/2010-new-taipei-council-candidate-returns/evidence.json"
+      ],
+      "originalExclusion": "142/142 original official names, votes, gender, explicit party keyed district+ballot match. Existing source verified.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 229,
+      "head": "c6e8b64134a4e4b3bf3ef6bf168f5f0bcaa28e38",
+      "reviewId": "20261226-closed-2009-2010-original-scope-229",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-kaohsiung-council-candidate-returns/check.py",
+        "sources/history-expansion/research/2010-kaohsiung-council-candidate-returns/evidence.json",
+        "sources/history-expansion/research/2010-kaohsiung-council-candidate-returns/transcription.txt"
+      ],
+      "originalExclusion": "134/134 local vote/gender/explicit party match, six documented name variants retained; original local 否 for 蘇炎城 D9#15 conflicts with formal original winner true, latter actual value. Existing source verified.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 230,
+      "head": "e6669a13378749ed1672e3609c96db96cfa1a676",
+      "reviewId": "20261226-closed-2009-2010-original-scope-230",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-tainan-mayor-town-returns/check.py",
+        "sources/history-expansion/research/2010-tainan-mayor-town-returns/evidence.json"
+      ],
+      "originalExclusion": "37/37 Tainan administrative mayor groups,74 candidate vote cells/148 statistics, existing geography verified. Issued-not-cast remains internal.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 233,
+      "head": "e8f425810344ccf0f609ebebd0ae9f3091d37c9d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-233",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-kaohsiung-council-indigenous-town/official.tsv",
+        "sources/history-expansion/research/2010-kaohsiung-council-indigenous-town/verify.py"
+      ],
+      "originalExclusion": "76 physical indigenous administrative reporting groups,226 candidate vote cells/304 statistics plus four district totals 12/16; actual geography verified, not legal map.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 234,
+      "head": "8b0a7e2bf4642e765b75a6ff9ba02271c186d173",
+      "reviewId": "20261226-closed-2009-2010-original-scope-234",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-kaohsiung-council-regional-town/official.tsv",
+        "sources/history-expansion/research/2010-kaohsiung-council-regional-town/verify.py"
+      ],
+      "originalExclusion": "38 physical regional administrative groups,358 candidate vote cells/152 stats; existing Kaohsiung geography verified, no historical boundary certification.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 235,
+      "head": "9d7a61c654cf0642275181b147ada7411e934838",
+      "reviewId": "20261226-closed-2009-2010-original-scope-235",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-tainan-council-original-status/results.tsv",
+        "sources/history-expansion/research/2010-tainan-council-original-status/source.json",
+        "sources/history-expansion/research/2010-tainan-council-original-status/verify.py"
+      ],
+      "originalExclusion": "130/130 candidate original election status and votes by district+number. Aggregate vote-type statistics not newly replayed; no claim new formal fields.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 51,
+      "head": "f6c234a3b312351921b925ba1fa8169da964cc9d",
+      "reviewId": "20261226-priority47-remaining-scope-51",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.csv",
+        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
+        "sources/history-expansion/research/1989-kaohsiung-city-council/transcription.txt",
+        "sources/history-expansion/research/1989-kaohsiung-city-council/verify_and_export.py"
+      ],
+      "originalExclusion": "Original six district/94 candidate raw rows remain unchanged; 43 independent initial winner evidence, 41 matches and two formal announcement corrections 11836/19622 retaining local raw11636/19623. Full signed original candidate results not claimed.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 53,
+      "head": "4da4a0326b63561fd0e7b7e4f4bc8c019cf0c414",
+      "reviewId": "20261226-priority47-remaining-scope-53",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+        "sources/history-expansion/research/1989-taipei-city-council/municipal-open-data-1989.csv",
+        "sources/history-expansion/research/1989-taipei-city-council/official-winners.txt",
+        "sources/history-expansion/research/1989-taipei-city-council/secondary-candidates.tsv"
+      ],
+      "originalExclusion": "51 Taipei actual official original winner names/sex/votes, five seats groups, Beitou 4 stats and two city statistics. 100 secondary rows not full primary return. Live6 incumbent, prospective5 additional unrelated; not credited to old PR.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 54,
+      "head": "2f26cc57c90deaf41faabecbedfa5321efa6d63a",
+      "reviewId": "20261226-priority47-remaining-scope-54",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+        "sources/history-expansion/research/1989-1990-taoyuan/provincial-town-percentages.csv",
+        "sources/history-expansion/research/1989-1990-taoyuan/verify_and_export.py",
+        "sources/history-expansion/research/1989-1990-taoyuan/yearbook-profiles.csv"
+      ],
+      "originalExclusion": "13 original yearbook profiles unchanged; runtime 4 county stats each 1989 mayor/1990 council/1990 township. Six-town 11-candidate 66 old secondary absolute votes and 132 printed percentages archival only, no inference.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 84,
+      "head": "468a5b5651654e13c377c052003c86769ce19466",
+      "reviewId": "20261226-priority47-remaining-scope-84",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1991-assembly-taipei-city-bulletins/bulletin-candidate-fields.csv",
+        "sources/history-expansion/research/1991-assembly-taipei-city-bulletins/evidence.json"
+      ],
+      "originalExclusion": "62 original fixed registration rows vs formal d2 12+d1/d3 50: sex/printed party/explicit recommendation 62 equal,60 exact names and 李成獄/李成嶽、楊裕灝/楊裕瀨 retained. Actual coverage D2 12+ D1/3 50 registration source, 53 explicit nominations; not full result.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 107,
+      "head": "d5ba85fca71737af4b2d23d27be5d2406b802925",
+      "reviewId": "20261226-priority47-remaining-scope-107",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+        "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json",
+        "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json"
+      ],
+      "originalExclusion": "176 candidates,3168 current town cells,336 town groups. Original 3156 printed+1342 statistical cells accepted scope, provider deep equal; 1996 plains south archive two names, winner,44337/16507, no candidate votes/party. No broad source or legal scope increase.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 110,
+      "head": "02a01878a237c25abf8a6782e14dbbe4ca85170e",
+      "reviewId": "20261226-priority47-remaining-scope-110",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json",
+        "sources/history-expansion/research/1991-assembly-women-legal-quota/regional-groups.csv"
+      ],
+      "originalExclusion": "Four original official input groups, Taipei County7/Yilan2/Taichung4/Kaohsiung4 districts, 61 seats/6 legal minimum, all original group objects exact. Other 21 originally provisional, now separately sourced not credited. Quota not female elected count.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 148,
+      "head": "2fc675b61d940800446d684c5fc4b1d21e6d58e6",
+      "reviewId": "20261226-priority47-remaining-scope-148",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1999-assembly-by-election-official-yilan/evidence.json",
+        "sources/history-expansion/research/1999-assembly-by-election-official-yilan/verify.py",
+        "sources/history-expansion/research/1999-assembly-by-election-official-yilan/yilan-town-votes.tsv"
+      ],
+      "originalExclusion": "1999 Yilan one district archive-only six township 12 candidate votes,21924+17697=39621, two genders, sourceReview and other true formal gaps pending. Not full public promotion.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 274,
+      "head": "16b67c32a11c3dd97e52d48f2bc015857d8dc9c7",
+      "reviewId": "20261226-priority47-remaining-scope-274",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1997-2001-pingtung-mayor-original-returns/arithmetic-flags.csv",
+        "sources/history-expansion/research/1997-2001-pingtung-mayor-original-returns/comparison-differences.csv",
+        "sources/history-expansion/research/1997-2001-pingtung-mayor-original-returns/county-precinct-rollup.csv",
+        "sources/history-expansion/research/1997-2001-pingtung-mayor-original-returns/county-town-totals.csv"
+      ],
+      "originalExclusion": "1997/2001 Pingtung mayor6 candidates,66 town profiles,198 vote cells,264 stats exact; 608 precinct observations only internal.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 275,
+      "head": "64171d248013bdb7300573ff2c0bba3718240115",
+      "reviewId": "20261226-priority47-remaining-scope-275",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1993-2001-pingtung-mayor-original-evidence/1993-comparison-differences.csv",
+        "sources/history-expansion/research/1993-2001-pingtung-mayor-original-evidence/1993-county-town-returns.csv",
+        "sources/history-expansion/research/1993-2001-pingtung-mayor-original-evidence/registration-bulletins.csv",
+        "sources/history-expansion/research/1993-2001-pingtung-mayor-original-evidence/source.json"
+      ],
+      "originalExclusion": "1993 Pingtung 4 candidates,33 town series,132 votes/132 stats exact, original registration three years evidence linked, no repeat 1997/2001 vote scope.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 277,
+      "head": "b6e2eca235103fc4c716ee912b54855aa7e50ead",
+      "reviewId": "20261226-priority47-remaining-scope-277",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1998-2002-pingtung-township-nccu-returns/candidates.csv",
+        "sources/history-expansion/research/1998-2002-pingtung-township-nccu-returns/differences.csv",
+        "sources/history-expansion/research/1998-2002-pingtung-township-nccu-returns/returns.csv",
+        "sources/history-expansion/research/1998-2002-pingtung-township-nccu-returns/source.json"
+      ],
+      "originalExclusion": "1998/2002 Pingtung township83+88 candidate all fields exact,66 contest profiles264 stats exact. Actual runtime source verification true, legal boundary and signed winner notice remain separately pending.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 278,
+      "head": "33361591f0415732992dac2b7edbe5322caa6533",
+      "reviewId": "20261226-priority47-remaining-scope-278",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1997-pingtung-d16-by-election-announcement/evidence.json",
+        "sources/history-expansion/research/1997-pingtung-d16-by-election-announcement/verify.py"
+      ],
+      "originalExclusion": "Catalog-only Pingtung D16 1997-01-19, 沙本賞 male/report elected true, actual elected/vote/number/party/incumbent null. Tickets remains. Original archive not re-opened.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 280,
+      "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1996-assembly-miaoli-nantou-yunlin-incumbency/evidence.json",
+        "sources/history-expansion/research/1996-assembly-miaoli-nantou-yunlin-incumbency/rows.csv",
+        "sources/history-expansion/research/1996-assembly-miaoli-nantou-yunlin-incumbency/verify.py"
+      ],
+      "originalExclusion": "4 positive exact current incumbent keys; 吳國重 null, raw false vs NCCU true held.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 281,
+      "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1996-assembly-chiayi-kaohsiung-county-incumbency/evidence.json",
+        "sources/history-expansion/research/1996-assembly-chiayi-kaohsiung-county-incumbency/rows.csv",
+        "sources/history-expansion/research/1996-assembly-chiayi-kaohsiung-county-incumbency/verify.py"
+      ],
+      "originalExclusion": "4 exact current incumbent positives from original independent bulletin.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 282,
+      "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1996-assembly-six-counties-incumbency/evidence.json",
+        "sources/history-expansion/research/1996-assembly-six-counties-incumbency/rows.csv",
+        "sources/history-expansion/research/1996-assembly-six-counties-incumbency/verify.py"
+      ],
+      "originalExclusion": "10 exact current incumbent positives from original independent bulletin.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 283,
+      "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1996-assembly-taipei-county-incumbency/evidence.json",
+        "sources/history-expansion/research/1996-assembly-taipei-county-incumbency/rows.csv",
+        "sources/history-expansion/research/1996-assembly-taipei-county-incumbency/verify.py"
+      ],
+      "originalExclusion": "12 exact current incumbent positives, old aggregate discrepancy one preserved.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 284,
+      "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1996-assembly-east-and-kaohsiung-incumbency/east-roster.csv",
+        "sources/history-expansion/research/1996-assembly-east-and-kaohsiung-incumbency/evidence.json",
+        "sources/history-expansion/research/1996-assembly-east-and-kaohsiung-incumbency/rows.csv",
+        "sources/history-expansion/research/1996-assembly-east-and-kaohsiung-incumbency/verify.py"
+      ],
+      "originalExclusion": "3 exact current incumbent positives; 12 east registration original appendix separate narrow source, not complete official returns.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 291,
+      "head": "ac7bb56e960e1466e39229c12ab4f602cc8486d6",
+      "reviewId": "20261226-priority47-remaining-scope-291",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        },
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "oldBlob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354",
+          "newBlob": "f947802286a998f6016d97e0152933e9733fb9d0"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1989-legislative-occupation-minority-registration/evidence.json",
+        "sources/history-expansion/research/1989-legislative-occupation-minority-registration/roster.csv",
+        "sources/history-expansion/research/1989-legislative-occupation-minority-registration/verify.py"
+      ],
+      "originalExclusion": "33 original name/gender and14 explicit recommendations exact actual; 陳哲男 true,9368 unchanged, original occupation evidence. Other actual unknown votes/identity/recommendation/boundary tasks retained.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 292,
+      "head": "81fa6008e1ca81564196dc23dbe7440a644a99e6",
+      "reviewId": "20261226-priority47-remaining-scope-292",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        },
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "oldBlob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354",
+          "newBlob": "f947802286a998f6016d97e0152933e9733fb9d0"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1989-legislative-labor-commerce-registration/evidence.json",
+        "sources/history-expansion/research/1989-legislative-labor-commerce-registration/roster.csv",
+        "sources/history-expansion/research/1989-legislative-labor-commerce-registration/verify.py"
+      ],
+      "originalExclusion": "38 original name/gender and10 explicit recommendations exact actual; later 鄭聰課 distinct formal source not credited, raw conflicts remain.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 134,
+      "head": "c543797ce1fc02faa6cf407b9cf54cb29bb30ca0",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-134",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-assembly-official-gazette-registrations/cec-final-verified-three-lists.tsv",
+        "sources/history-expansion/research/2005-assembly-official-gazette-registrations/miaoli-april29.tsv",
+        "sources/history-expansion/research/2005-assembly-official-gazette-registrations/parse_county_minutes.py",
+        "sources/history-expansion/research/2005-assembly-official-gazette-registrations/verify.py"
+      ],
+      "originalExclusion": "110 registered nominees and22 certified elected exact from original final gazette, three lists; archived earlier 686-row April registration text is provisional only, stands separate.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 136,
+      "head": "ce1f742126a015e94e4fc14574bebb685e75e23a",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-136",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/cecbulletin-final-3-4-12.tsv",
+        "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/evidence.json",
+        "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/verify.py",
+        "sources/history-expansion/national-assembly-2005-direct-returns.json"
+      ],
+      "originalExclusion": "54 original final registered nominees and6 initial certified elected exact; separate 31→30 exclusion and 149→150 omitted rank71 plus pre-assumption two certified replacements; original variants unchanged.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 138,
+      "head": "2cd26fe59aa82b553a0517e59cf3fdb5893a0e0f",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-138",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/cecbulletin-final-1-2-9.tsv",
+        "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/evidence.json",
+        "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/verify.py",
+        "sources/history-expansion/national-assembly-2005-direct-returns.json"
+      ],
+      "originalExclusion": "75 final nominees and23 certified elected exact three lists; original variant identifiers retained.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 140,
+      "head": "b84c230d4f965c9fa229e04a37b35c11d5047be5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-140",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-assembly-gazette-list-11/cec-final-11.tsv",
+        "sources/history-expansion/research/2005-assembly-gazette-list-11/evidence.json",
+        "sources/history-expansion/research/2005-assembly-gazette-list-11/verify.py",
+        "sources/history-expansion/national-assembly-2005-direct-returns.json"
+      ],
+      "originalExclusion": "150 final list11 nominees and5 certified elected exact; rank71 陳福誠 already adopted, do not duplicate #136 early count.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 141,
+      "head": "dd659e7a06937db5b9e6f633c9c7be227d46356e",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-141",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-assembly-gazette-list-8/cec-gazette-list8.tsv",
+        "sources/history-expansion/research/2005-assembly-gazette-list-8/evidence.json",
+        "sources/history-expansion/research/2005-assembly-gazette-list-8/verify.py",
+        "sources/history-expansion/national-assembly-2005-direct-returns.json"
+      ],
+      "originalExclusion": "150 DPP final nominees and127 initial certified elected exact; three source spelling variants retained; rank76 林翠芸 not local seat.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 143,
+      "head": "6ef99432997954fc8f3326bd0f062c26f092fc23",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-143",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-assembly-gazette-list-10/cec-gazette-list10.tsv",
+        "sources/history-expansion/research/2005-assembly-gazette-list-10/evidence.json",
+        "sources/history-expansion/research/2005-assembly-gazette-list-10/verify.py",
+        "sources/history-expansion/national-assembly-2005-direct-returns.json"
+      ],
+      "originalExclusion": "147 KMT final nominees and117 initial certified elected exact; rank80 female and rank120 identifier exact, early application rank not official nomination.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 145,
+      "head": "ee91727324d2fba726a9639d80f5cde6e444ca77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-145",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-assembly-list-legal-quotas/evidence.json",
+        "sources/history-expansion/research/2005-assembly-list-legal-quotas/legal-list-quotas.tsv",
+        "sources/history-expansion/research/2005-assembly-list-legal-quotas/verify.py",
+        "sources/history-expansion/national-assembly-2005-direct-returns.json"
+      ],
+      "originalExclusion": "All12 statutory allocation table entries exact: women70, indigenous7, actual female90, minority13, dual1. Current Article25 actually read; no local seats or later tenure claim.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 146,
+      "head": "379b9fc9e7376837307cce5684bd4036ce095878",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-146",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/evidence.json",
+        "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/kaohsiung-county.tsv",
+        "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/verify.py",
+        "sources/history-expansion/national-assembly-2005-direct-returns.json"
+      ],
+      "originalExclusion": "28 original county/town profiles 336 party-ballot cells112 four statistics exact; old Kaohsiung original PDF fresh byte match. Two supplemental city electorate/cast pairs compare actual existing values; those city PDFs not freshly downloaded. No geodesy or split.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 150,
+      "head": "ac6382cc1cb5d4de19b1e26f8d3d0291438423a5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-150",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/evidence.json",
+        "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/list-votes.tsv",
+        "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/verify.py",
+        "sources/history-expansion/national-assembly-2005-direct-returns.json"
+      ],
+      "originalExclusion": "24 original county ballot cells match two CEC and local minutes sources fresh; 1995 Taitung council D13 unrelated ticket task remains. Derived valid totals and rounding do not prove turnout/invalid independently.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 151,
+      "head": "48bf5d0679f7f8fd5c634fbbf0b70d0946bd4bd9",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-151",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/chiayi-town-official.tsv",
+        "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/evidence.json",
+        "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/verify.py",
+        "sources/history-expansion/national-assembly-2005-direct-returns.json"
+      ],
+      "originalExclusion": "19 county/town rows228 original party cells76 four statistics all equal; Keelung final 293107 vs preliminary293195 archived, independently fresh same minutes; 3 issued-not-cast kept hidden.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 152,
+      "head": "07c8df6b290b634a7f0458c407f4b40ce1df5d77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-152",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/chiayi-aggregation.tsv",
+        "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/evidence.json",
+        "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/reconcile.py",
+        "sources/history-expansion/national-assembly-2005-direct-returns.json"
+      ],
+      "originalExclusion": "Previously verified 466 station aggregate replayed 18 town profiles216 votes72 stats exact plus county totals via #151; fresh original identical hash, not freshly transcribed 466 stations, no independent station layer.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 240,
+      "head": "a58608ad34a45a09ebec26f7d2a4395a93bbe20d",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-240",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-chiayi-county-township-official/candidates.tsv",
+        "sources/history-expansion/research/2005-chiayi-county-township-official/profiles.tsv",
+        "sources/history-expansion/research/2005-chiayi-county-township-official/source.json",
+        "sources/history-expansion/research/2005-chiayi-county-township-official/verify.py"
+      ],
+      "originalExclusion": "34 original township candidates and18 signed winners,18 township four stats and county aggregate exact; existing 20 explicit recommendations and 1 statutory seat each; aggregate8 incumbent/26 other does not prove any identity.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 241,
+      "head": "d41d9eed7b4599f75c9768a5f6c0002869577990",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-241",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-chiayi-county-council-official/candidates.csv",
+        "sources/history-expansion/research/2005-chiayi-county-council-official/check.py",
+        "sources/history-expansion/research/2005-chiayi-county-council-official/districts.csv",
+        "sources/history-expansion/research/2005-chiayi-county-council-official/evidence.json"
+      ],
+      "originalExclusion": "56 original candidates and37 initial winners, seven district statutory seats and statistics, six printed regional women quotas exact; mountain7 original blank remains derived statutory0, not printed zero. No actual boundary geometry.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 244,
+      "head": "10e24fddaf508a63cf572bf479fc1bfc42f18b7e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-244",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-chiayi-county-council-regional-town-returns/source.json",
+        "sources/history-expansion/research/2005-chiayi-county-council-regional-town-returns/town-returns.csv",
+        "sources/history-expansion/research/2005-chiayi-county-council-regional-town-returns/verify.py"
+      ],
+      "originalExclusion": "18 physical town groups162 regional candidate vote cells72 stats exact; 54 internal ticket-control fields not visitor figures. No mountain mix.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 245,
+      "head": "cc78ac2ed76e6f3c28c9ea28025595566175d034",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-245",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-chiayi-county-council-mountain-town-returns/precinct-transcription.csv",
+        "sources/history-expansion/research/2005-chiayi-county-council-mountain-town-returns/source.json",
+        "sources/history-expansion/research/2005-chiayi-county-council-mountain-town-returns/town-returns.csv",
+        "sources/history-expansion/research/2005-chiayi-county-council-mountain-town-returns/verify.py"
+      ],
+      "originalExclusion": "175 original precinct transcription grouped18 towns, 54 mountain candidate votes and72 statistics exact; 37 pre-correction electronic mis-mapped votes retained in audit; no station final layer or estimation.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 246,
+      "head": "5602ed9e225e7b2fbc52b876f773b5659df943ed",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-246",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-chiayi-county-mayor-official/source.json",
+        "sources/history-expansion/research/2005-chiayi-county-mayor-official/town-returns.csv",
+        "sources/history-expansion/research/2005-chiayi-county-mayor-official/verify.py"
+      ],
+      "originalExclusion": "18 towns36 candidate votes72 statistics exact,2 candidate official six values exact; original precinct467 aggregation prior accepted and PDF fresh same hash but no new independent station reading. Legal county one seat only.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 268,
+      "head": "bff8ec53f03ce9e924a97f30fe6e2c11e424d09b",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-268",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-pingtung-council-registration-bulletins/comparison-differences.csv",
+        "sources/history-expansion/research/2005-pingtung-council-registration-bulletins/printed-registration.tsv",
+        "sources/history-expansion/research/2005-pingtung-council-registration-bulletins/registration.csv",
+        "sources/history-expansion/research/2005-pingtung-council-registration-bulletins/source.json"
+      ],
+      "originalExclusion": "93 council registration rows and2 Liuqiu township registration rows; all95 gender and number exact; two old spelling variants preserved. D16 #1 杜春生 explicit printed incumbent actual true. Printed membership not formal nomination.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 270,
+      "head": "aae7a9cf1eff26d291628bf4791630b31dbbb34e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-270",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-pingtung-nccu-returns/candidates.csv",
+        "sources/history-expansion/research/2005-pingtung-nccu-returns/differences.csv",
+        "sources/history-expansion/research/2005-pingtung-nccu-returns/districts.csv",
+        "sources/history-expansion/research/2005-pingtung-nccu-returns/source.json"
+      ],
+      "originalExclusion": "93 original NCCU candidate gender/ballot/votes/official party/elected/incumbent fields exact after 46 no party equivalent and4 documented spelling variants;16 district64 stats and99 town396 stats exact. Fresh NCCU8/20 exact,12 direct503. Archived official/source proof stands narrow.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 271,
+      "head": "72b266292ca2d505a009fd45d2fb2277671a5cef",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-271",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-pingtung-council-town-ballots/candidate-rollups.csv",
+        "sources/history-expansion/research/2005-pingtung-council-town-ballots/candidate-town-votes.csv",
+        "sources/history-expansion/research/2005-pingtung-council-town-ballots/differences.csv",
+        "sources/history-expansion/research/2005-pingtung-council-town-ballots/source.json"
+      ],
+      "originalExclusion": "480 candidate town vote cells including15 originals zeros,99 reporting groups; actual all existing exact. Fresh NCCU5/16 exact,11 direct503; current evidence is partial refetch with archive replay, no new voting or geographic scope.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 272,
+      "head": "176c9fd8c66bcb7a5902fb594620416f9ae03924",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-272",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-pingtung-township-original-returns/accounting-anomalies.csv",
+        "sources/history-expansion/research/2005-pingtung-township-original-returns/candidate-roster.csv",
+        "sources/history-expansion/research/2005-pingtung-township-original-returns/differences.csv",
+        "sources/history-expansion/research/2005-pingtung-township-original-returns/precinct-rollups.csv"
+      ],
+      "originalExclusion": "92 original candidates33 winners,33 township132 stats exact; one 玛家古/胡 variant preserved from NCCU and other table. Existing seven precinct-rollup differences retained, including Pingtung issued inconsistency; 620 stations not final layer.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 273,
+      "head": "a46bebbde27f9b39b9c9be439ed2ea801983c0e1",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-273",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-pingtung-mayor-original-returns/accounting-flags.csv",
+        "sources/history-expansion/research/2005-pingtung-mayor-original-returns/candidate-crosscheck.csv",
+        "sources/history-expansion/research/2005-pingtung-mayor-original-returns/county-results.csv",
+        "sources/history-expansion/research/2005-pingtung-mayor-original-returns/precinct-rollups.csv"
+      ],
+      "originalExclusion": "33 township132 candidate votes and132 stats exact, county totals and4 candidate identity/status exact; 620 old precinct aggregation363 rows no nonzero delta. Decimal original unused .77 preserved internal; not public new value.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 197,
+      "head": "3fbf7f8ae4fe7eb55cf647a76aa5ed4b8e5a36ba",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-197",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1998-yilan-council-register/compare.py",
+        "sources/history-expansion/research/1998-yilan-council-register/reconciliation.json",
+        "sources/history-expansion/research/1998-yilan-council-register/register.csv",
+        "sources/history-expansion/research/1998-yilan-council-register/replay-official-register.py"
+      ],
+      "originalExclusion": "69 original candidates 12 districts, 34 initial winners and 51 explicit recommendations match, 18 original blanks retained. D10 original/NCCU reversed marks preserved; source remains pending.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 253,
+      "head": "99e88dea24cd83a0890e0c1aec2fb8c9263db458",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-253",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-yilan-council-official/candidate-returns.csv",
+        "sources/history-expansion/research/2005-yilan-council-official/evidence.json",
+        "sources/history-expansion/research/2005-yilan-council-official/verify.py"
+      ],
+      "originalExclusion": "57 original candidates,34 initial winners,43 explicit recommendation; 12 legal textual scopes exact and no geometric promotion. #255 replacement original PDF byte revalidated, old redirected link not used; D8 later invalidation and replacement are separate, not initial results.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 255,
+      "head": "998d5305cb702d272cad389fc768d6bd1b22667f",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-255",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2005-yilan-executive-returns/candidate-returns.csv",
+        "sources/history-expansion/research/2005-yilan-executive-returns/extract-and-verify.py",
+        "sources/history-expansion/research/2005-yilan-executive-returns/mayor-town-votes.csv",
+        "sources/history-expansion/research/2005-yilan-executive-returns/sources.json"
+      ],
+      "originalExclusion": "33 executive candidates, 36 township mayor vote cells and successor PDF for #253 candidate roster; source true currently, geometry/independent four stats still pending.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 257,
+      "head": "2f47593472233cd7682c7a34e3f799895f68e009",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-257",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1997-2001-yilan-local-returns/1998-council-scope.csv",
+        "sources/history-expansion/research/1997-2001-yilan-local-returns/candidate-returns.csv",
+        "sources/history-expansion/research/1997-2001-yilan-local-returns/differences.json",
+        "sources/history-expansion/research/1997-2001-yilan-local-returns/mayor-town-votes.csv"
+      ],
+      "originalExclusion": "106 original candidate rows (69 overlap #197), 72 mayor township vote cells, 12 district textual scopes. Exact initial results and row-level fields; separate 1998 council source unknown and other genuine geography/boundary pending.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 236,
+      "head": "6da22fb429fc7f7bdf0adf0f8b77a76dc1d1d7f6",
+      "reviewId": "20261227-closed-236-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json",
+        "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/verify.py",
+        "sources/history-expansion/penghu-1990-review.json",
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "originalExclusion": "Four original pinned sources re-fetched exact, includes 2005 official bulletin. Direct judicial same-sex evidence URL read but body hash not previously pinned; no new claim. Original male registration conflict preserved; only gender already formally adopted, no new values, no complete original 1990 roster/source or boundary.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 238,
+      "head": "b457b4f3f75821ace9a1570ec6ead3e22ff5ebc2",
+      "reviewId": "20261227-closed-238-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/verify.py",
+        "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+        "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json"
+      ],
+      "originalExclusion": "Four reported local winners and four Si-Hu profile totals already adopted in archive. Three other township original values missing, Linnei only term evidence. Three fresh official URLs inaccessible (403/503); Mailiao exact member independently retrieved. No direct source-validation promotion, no formal county total or individual votes. No new data.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 249,
+      "head": "379e90224543468aee64d307f80009cf808f2d68",
+      "reviewId": "20261227-closed-249-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/registered-by-administrative-unit.csv",
+        "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/returns.csv",
+        "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/source.json",
+        "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/verify.py"
+      ],
+      "originalExclusion": "Joint 中西區 source label and 14+83 individual registration electorate counts only. Joint ballots13 and votes11/2 retained unsplit; no legal geometry, village, or precinct mapping. No new values.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 336,
+      "head": "e4a05ba37f40e230c941a8a80a9920f9c4d1b4d3",
+      "reviewId": "20261227-closed-336-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/kaohsiung-candidate-numbers.csv",
+        "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/other-evidence.json",
+        "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/verify.py"
+      ],
+      "originalExclusion": "#336 4 candidate numbers are sourced to party notice, not formal election commission roster. Dynamic web hash differed but actual rows re-read exact. Each number displayed in actual partial table; numberSource not currently displayed in source link list, so no direct-source-link adoption credit. D4 campaign card direct timeout; keep prior party metadata provenance. All five complete original results still missing.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 357,
+      "head": "4099dc10e6b94709cec446619d5dd9836754f3d5",
+      "reviewId": "20261227-closed-357-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2026-taipei-council-winner-name-variants/evidence.json",
+        "sources/history-expansion/research/2026-taipei-council-winner-name-variants/verify.py"
+      ],
+      "originalExclusion": "#357 signed visual variants both preserved; companion PDF and official registration & gazettes corroborate current official names, no administrative correction claimed. Additional 2024 Taichung single-page PDF fresh retrieval timed out, retain village task. Broad Taipei source verification remains open.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 313,
+      "head": "7cc4f55920b451400b265d1c36c3478274c6cef5",
+      "reviewId": "20261227-closed-313-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-by-election-gazette-returns.json"
+      ],
+      "originalExclusion": "#313 original registration sex split, issue-control data not claimed formally used; no source scope inferred beyond explicit notice; legal election-day geometry unverified.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 319,
+      "head": "3c9085fa6ad2fe94ae7184a22415ebea02580b66",
+      "reviewId": "20261227-closed-319-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/extract.py",
+        "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/hualien-stations-001-093.json",
+        "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/hualien-stations-094-186.json",
+        "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/hualien-stations-187-277.json"
+      ],
+      "originalExclusion": "#319 separate sex-turnout actual voter values 30 cells remain unadopted; no duplicate credit for prior #314 registration. Hualien and Chiayi gender actual turnout remains evidence gap.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 320,
+      "head": "98792c0789962b0ae017668387364a11c204ab91",
+      "reviewId": "20261227-closed-320-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/cy2-stations.json",
+        "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/cy2-villages.json",
+        "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/extract.py",
+        "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/hs-stations.json"
+      ],
+      "originalExclusion": "#320 three Hsinchu printed glyph holds/10 stations; maintain separate issued-ballot control, not core stats.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 340,
+      "head": "ebc8cebec0da30c89e892ad6ff6a321e55705f8f",
+      "reviewId": "20261227-closed-340-narrow-actual-use",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1994-taipei-governor-official/check.py",
+        "sources/history-expansion/research/1994-taipei-governor-official/returns.csv",
+        "sources/history-expansion/research/1994-taipei-governor-official/source-evidence.json"
+      ],
+      "originalExclusion": "仅确认明确实际采用范围，保留所有剩余真实任务，不重复计量。",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 341,
+      "head": "4e8ed081225d1dd3b8d6d9473f4acd2cfaa87662",
+      "reviewId": "20261227-closed-341-narrow-actual-use",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1994-provincial-three-regional-rosters/roster.csv",
+        "sources/history-expansion/research/1994-provincial-three-regional-rosters/sources.json",
+        "sources/history-expansion/research/1994-provincial-three-regional-rosters/verify.py",
+        "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json"
+      ],
+      "originalExclusion": "仅确认明确实际采用范围，保留所有剩余真实任务，不重复计量。",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 342,
+      "head": "5cb22e83320a3835deab8bec5bede5b54842e523",
+      "reviewId": "20261227-closed-342-narrow-actual-use",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1994-provincial-nine-regional-rosters/roster.csv",
+        "sources/history-expansion/research/1994-provincial-nine-regional-rosters/sources.json",
+        "sources/history-expansion/research/1994-provincial-nine-regional-rosters/verify.py"
+      ],
+      "originalExclusion": "仅确认明确实际采用范围，保留所有剩余真实任务，不重复计量。",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 415,
+      "head": "3c0660b0478218ecb876610d18203a5cad603ff4",
+      "reviewId": "20261227-closed-415-narrow-actual-use",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1990-waipu-township-returns/evidence.json",
+        "sources/history-expansion/research/1990-waipu-township-returns/rows.csv",
+        "sources/history-expansion/research/1990-waipu-township-returns/verify.py"
+      ],
+      "originalExclusion": "仅确认明确实际采用范围，保留所有剩余真实任务，不重复计量。",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 416,
+      "head": "32bc00df93c404754294e0f568e98a3ebd69e55d",
+      "reviewId": "20261227-closed-416-narrow-actual-use",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/new-field-observations.csv",
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/verify.py"
+      ],
+      "originalExclusion": "仅确认明确实际采用范围，保留所有剩余真实任务，不重复计量。",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 412,
+      "head": "23077627f62044ee796c03e103287bc5ab41ca27",
+      "reviewId": "20261227-closed-412-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+        "sources/history-expansion/research/2004-kaohsiung-byelection-quota/verify.py",
+        "sources/history-by-election-gazette-returns.json"
+      ],
+      "originalExclusion": "#412 yearbook binary 503, indigenous quota remains unknown; no current raw vote/candidate/whole-city statistic correction.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 445,
+      "head": "dda54891c0732744a5e6700b5fd97aa16abe5d61",
+      "reviewId": "20261227-closed-445-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json",
+        "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/verify.py",
+        "sources/history-by-election-gazette-returns.json"
+      ],
+      "originalExclusion": "#445 official council readable semantic recheck succeeded, raw HTML 503 and handbook503; no new exact-source status claim; one candidate identity name glyph adjudication explicitly retained.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 441,
+      "head": "d8b90cb47afc18eaf72e0eba918356630988a65d",
+      "reviewId": "20261227-closed-441-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "oldBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "newBlob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "oldBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "newBlob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1999-tainan-d8-council-by-election/evidence.json",
+        "sources/history-expansion/research/1999-tainan-d8-council-by-election/verify.py",
+        "sources/history-by-election-gazette-returns.json"
+      ],
+      "originalExclusion": "#441 all six sources bytes exact, no complete candidate roster/votes/official recommendations/maps or turnout inferred.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 358,
+      "head": "8ac96f94625942fc3bdf965fad70e5234432b466",
+      "reviewId": "20261227-closed-358-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-2022.js",
+          "oldBlob": "561a5828d1840448dc5a06adc2ce1d55595944ad",
+          "newBlob": "e7e0ce156f88bc446583c6dd5e7cc00e3a4845d4"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2026-council-post-election-turnout/district-turnout.json",
+        "sources/history-expansion/research/2026-council-post-election-turnout/verify.py",
+        "sources/history-expansion/research/2026-council-post-election-turnout/cec-overviews.zip",
+        "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json"
+      ],
+      "originalExclusion": "161行四项选后原表已正式引用，初开快照166行全部复验。台中D4以12-18重行审定运行时数据优先，初开原表保留；来源任务其他身份、三源、地域、地图和完整度范围不据此关。",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 361,
+      "head": "26a8efa5e92bbb5239ac8cdcdb42e3c7e2f36d45",
+      "reviewId": "20261227-closed-361-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-2022.js",
+          "oldBlob": "561a5828d1840448dc5a06adc2ce1d55595944ad",
+          "newBlob": "e7e0ce156f88bc446583c6dd5e7cc00e3a4845d4"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2026-mayor-township-post-election-turnout/sources.json",
+        "sources/history-expansion/research/2026-mayor-township-post-election-turnout/turnout-evidence.csv",
+        "sources/history-expansion/research/2026-mayor-township-post-election-turnout/verify.py",
+        "sources/history-expansion/research/2026-mayor-township-post-election-turnout/cec-overviews.zip"
+      ],
+      "originalExclusion": "129行来源实际已采用。东引原建议两值早已上线，不重复入库；大同初开保留且12-14公告及法院重计为现行值。云林、花莲县级12-18重计覆盖初开票，下级和缺项不逆推。3份SD直取503仅从SHA不变原档重放，其他25份本轮直取精确。",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 363,
+      "head": "e75591a5b284f0d34037ab3e42687bca97f302fd",
+      "reviewId": "20261227-closed-363-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-2022.js",
+          "oldBlob": "561a5828d1840448dc5a06adc2ce1d55595944ad",
+          "newBlob": "e7e0ce156f88bc446583c6dd5e7cc00e3a4845d4"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/verify.py"
+      ],
+      "originalExclusion": "地方PDF及逐站票数重新解析，正式实际采用的同范围83乡镇、34选区票格及36四项统计均一致；实际运行时使用中选会原表，金门县选委会原PDF仅交叉核验，不将其称作新引用/新数据；法定边界、身份、当选及三源其余缺口不触动。",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 89,
+      "head": "f27f646eff858da089c5410552dbb3b4a33d7d75",
+      "reviewId": "20261227-closed-89-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.csv",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/extract.py",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/nccu-town-vote-crosscheck.csv"
+      ],
+      "originalExclusion": "25 identity rows, 2 direct incumbents and 160 town printed votes existing; remaining candidate party and election-day status unresolved.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 90,
+      "head": "edcda16a01dce6e5d41a43611b7e6e8bc6f4bfae",
+      "reviewId": "20261227-closed-90-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.csv",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/extract.py",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/nccu-town-vote-crosscheck.csv"
+      ],
+      "originalExclusion": "33 identity rows, 2 direct incumbents and 330 existing printed town votes; identity variant and party blanks retained.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 91,
+      "head": "6d70978b0eb74c116596b7f4733c8e5fcdab097f",
+      "reviewId": "20261227-closed-91-actual-adoption-replay",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1996-assembly-nccu-town-vote-crosscheck/extract.py",
+        "sources/history-expansion/research/1996-assembly-nccu-town-vote-crosscheck/nccu-town-vote-crosscheck.csv",
+        "sources/history-expansion/research/1996-assembly-nccu-town-vote-crosscheck/verification-summary.json"
+      ],
+      "originalExclusion": "2236 existing printed town votes; three omitted cells are rollup-zero not directly printed. Historical legal maps and source conflicts remain.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 158,
+      "head": "6b4d974477d5faa391145dba25da7be9d887875f",
+      "reviewId": "20261227-closed-158-actual-quota-adoption-replay",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/2026-council-shared-zero-group-review/evidence.json",
+        "sources/history-expansion/research/2026-council-shared-zero-group-review/reconcile.py",
+        "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json",
+        "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json"
+      ],
+      "originalExclusion": "Existing legally announced reserved quota values and shared groups only; no new elected persons, seat changes, map claims, or task removals.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 92,
+      "head": "f7ba9b057f054370ad0583855fa4a013dc407e49",
+      "reviewId": "20261227-closed-92-actual-provincial-adoption-replay",
+      "pins": [
+        {
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "oldBlob": "6a206949fd20a67976a4099d2e20ce3051734ef6",
+          "newBlob": "2e96280570e2bc5668f4046880888f58f6b409e0"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1994-provincial-council-profile-conflicts/bulletin-candidate-evidence.csv",
+        "sources/history-expansion/research/1994-provincial-council-profile-conflicts/extract.py",
+        "sources/history-expansion/research/1994-provincial-council-profile-conflicts/verification-evidence.json",
+        "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json"
+      ],
+      "originalExclusion": "Existing accepted fields/printed votes, no new gain or closure. Unresolved original verification, historical map and actual votes preserved.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 93,
+      "head": "dab4ad3b3cae6105f238bdfe707d929f3d1ceb6d",
+      "reviewId": "20261227-closed-93-actual-provincial-adoption-replay",
+      "pins": [
+        {
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "oldBlob": "6a206949fd20a67976a4099d2e20ce3051734ef6",
+          "newBlob": "2e96280570e2bc5668f4046880888f58f6b409e0"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1994-provincial-council-incumbent-bulletins/extract.py",
+        "sources/history-expansion/research/1994-provincial-council-incumbent-bulletins/incumbent-evidence.csv",
+        "sources/history-expansion/research/1994-provincial-council-incumbent-bulletins/incumbent-evidence.json",
+        "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json"
+      ],
+      "originalExclusion": "Existing accepted fields/printed votes, no new gain or closure. Unresolved original verification, historical map and actual votes preserved.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 94,
+      "head": "56e432b408e24be6011726439390f9ac27867651",
+      "reviewId": "20261227-closed-94-actual-provincial-adoption-replay",
+      "pins": [
+        {
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "oldBlob": "6a206949fd20a67976a4099d2e20ce3051734ef6",
+          "newBlob": "2e96280570e2bc5668f4046880888f58f6b409e0"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1994-provincial-council-hsinchu-minority/chronicle-scan-index.txt",
+        "sources/history-expansion/research/1994-provincial-council-hsinchu-minority/extract.py",
+        "sources/history-expansion/research/1994-provincial-council-hsinchu-minority/hsinchu-minority-town-returns.csv",
+        "sources/history-expansion/research/1994-provincial-council-hsinchu-minority/verification-evidence.json"
+      ],
+      "originalExclusion": "Existing accepted fields/printed votes, no new gain or closure. Unresolved original verification, historical map and actual votes preserved.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    },
+    {
+      "number": 95,
+      "head": "2b8f2e78c2558cd9c1969af96e2e4a883ab66e0d",
+      "reviewId": "20261227-closed-95-actual-provincial-adoption-replay",
+      "pins": [
+        {
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "oldBlob": "6a206949fd20a67976a4099d2e20ce3051734ef6",
+          "newBlob": "2e96280570e2bc5668f4046880888f58f6b409e0"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "originalScopeEvidence": [
+        "sources/history-expansion/research/1989-provincial-council-hsinchu-city/extract.py",
+        "sources/history-expansion/research/1989-provincial-council-hsinchu-city/hsinchu-city-votes.csv",
+        "sources/history-expansion/research/1989-provincial-council-hsinchu-city/urls.txt",
+        "sources/history-expansion/research/1989-provincial-council-hsinchu-city/verification-evidence.json"
+      ],
+      "originalExclusion": "Existing accepted fields/printed votes, no new gain or closure. Unresolved original verification, historical map and actual votes preserved.",
+      "method": "Actual scoped runtime and source diff; changed branch disjoint or preserves proven rows. Do not update queues or stale dependencies."
+    }
+  ],
+  "requiresExplicitReceiptRevision": [
+    {
+      "number": 153,
+      "head": "25e6dde6494195642583d67293cb6000a7562a4e",
+      "reviewId": "20261226-153-partial-adoption-archive-restoration",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "oldAcceptedScope": "75 explicit original scope gender/electedFalse/ballotNumber all exact, 69 actual runtime candidate identity/vote/status snapshots unchanged; three earlier explicit recommendation holds now supported by distinct #1413 candidate evidence, no duplicate attribution.",
+      "originalRemaining": [
+        "4d1aee7a06c8a75f8c26a350",
+        "5c727c573651868674741b50",
+        "6df5317702ff40c61dc5495c",
+        "8ee915a7bea3f195ead5ce3e",
+        "95d2bd087e52a646deb5623e",
+        "a4fd529c815399596b057d87",
+        "a8a0e15a7fb86b320620058d",
+        "bf3500f8e59021d8a2561d1a",
+        "c9ba504fdc80c45847a9bc08",
+        "d446d2b80d4684df8684341a"
+      ],
+      "actualNewScope": "Only after #1413 publication and actual generator, update current scope note and remove c9ba504fdc80c45847a9bc08 only if actual task disappears; other original source and registration/geometry holds remain.",
+      "candidateCountyDelta": [
+        {
+          "county": "苗栗县",
+          "old": {
+            "status": "partial_verified",
+            "verificationStatus": "partial",
+            "sourceState": "archive_checked",
+            "candidates": [
+              [
+                "張榮顯",
+                1,
+                14253,
+                "男",
+                false,
+                false,
+                null
+              ],
+              [
+                "張秋華",
+                2,
+                147760,
+                "男",
+                true,
+                false,
+                null
+              ],
+              [
+                "陳秀龍",
+                3,
+                87633,
+                "男",
+                false,
+                false,
+                null
+              ]
+            ],
+            "stats": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "sourceVoteSum": 249646,
+            "rosterVerified": null,
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "已存候选人",
+                "complete": 3,
+                "total": null
+              },
+              {
+                "group": "identity",
+                "label": "推荐政党",
+                "complete": 0,
+                "total": 3
+              }
+            ]
+          },
+          "new": {
+            "status": "core",
+            "verificationStatus": "partial",
+            "sourceState": "archive_checked",
+            "candidates": [
+              [
+                "張榮顯",
+                1,
+                14253,
+                "男",
+                false,
+                false,
+                "無黨籍"
+              ],
+              [
+                "張秋華",
+                2,
+                147760,
+                "男",
+                true,
+                false,
+                "中國國民黨"
+              ],
+              [
+                "陳秀龍",
+                3,
+                87633,
+                "男",
+                false,
+                false,
+                "無黨籍"
+              ]
+            ],
+            "stats": [
+              347892,
+              260513,
+              249646,
+              10867
+            ],
+            "sourceVoteSum": 249646,
+            "rosterVerified": true,
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "已存候选人",
+                "complete": 3,
+                "total": 3
+              },
+              {
+                "group": "identity",
+                "label": "推荐政党",
+                "complete": 3,
+                "total": 3
+              }
+            ]
+          },
+          "oldVoteTableEqual": true
+        },
+        {
+          "county": "原台南县",
+          "old": {
+            "status": "partial_verified",
+            "verificationStatus": "partial",
+            "sourceState": "archive_checked",
+            "candidates": [
+              [
+                "蔡四結",
+                1,
+                16954,
+                "男",
+                false,
+                false,
+                null
+              ],
+              [
+                "李宗藩",
+                2,
+                234237,
+                "男",
+                false,
+                false,
+                null
+              ],
+              [
+                "李雅樵",
+                3,
+                243766,
+                "男",
+                true,
+                true,
+                null
+              ]
+            ],
+            "stats": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "sourceVoteSum": 494957,
+            "rosterVerified": null,
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "已存候选人",
+                "complete": 3,
+                "total": null
+              },
+              {
+                "group": "identity",
+                "label": "推荐政党",
+                "complete": 0,
+                "total": 3
+              }
+            ]
+          },
+          "new": {
+            "status": "partial_verified",
+            "verificationStatus": "partial",
+            "sourceState": "archive_checked",
+            "candidates": [
+              [
+                "蔡四結",
+                1,
+                16954,
+                "男",
+                false,
+                false,
+                "中國自強黨"
+              ],
+              [
+                "李宗藩",
+                2,
+                234237,
+                "男",
+                false,
+                false,
+                "民主進步黨"
+              ],
+              [
+                "李雅樵",
+                3,
+                243766,
+                "男",
+                true,
+                true,
+                "中國國民黨"
+              ]
+            ],
+            "stats": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "sourceVoteSum": 494957,
+            "rosterVerified": null,
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "已存候选人",
+                "complete": 3,
+                "total": null
+              },
+              {
+                "group": "identity",
+                "label": "推荐政党",
+                "complete": 3,
+                "total": 3
+              }
+            ]
+          },
+          "oldVoteTableEqual": true
+        }
+      ]
+    },
+    {
+      "number": 568,
+      "head": "e03cb1d1f8587ed4838a98e0016a039150a81bd6",
+      "reviewId": "20261226-priority47-part5-568",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "3ef6d949532413a2085038a8adfd05fca030a0a0",
+          "newBlob": "7929a0d7626f11bece6fc164817990be1040431d"
+        }
+      ],
+      "oldAcceptedScope": "Original 14,253 reconciled and 96,288 held out, winner vote and county original statistics remain exact, prior full signed original vote tally still unavailable.",
+      "originalRemaining": [
+        "31b0e8060843dfcd08eda27c",
+        "6df5317702ff40c61dc5495c",
+        "710983c8634bfdb80755e574",
+        "c9ba504fdc80c45847a9bc08"
+      ],
+      "actualNewScope": "Only after #1413 publication and actual generator, update current scope note and remove c9ba504fdc80c45847a9bc08 only if actual task disappears; other original source and registration/geometry holds remain.",
+      "candidateCountyDelta": [
+        {
+          "county": "苗栗县",
+          "old": {
+            "status": "partial_verified",
+            "verificationStatus": "partial",
+            "sourceState": "archive_checked",
+            "candidates": [
+              [
+                "張榮顯",
+                1,
+                14253,
+                "男",
+                false,
+                false,
+                null
+              ],
+              [
+                "張秋華",
+                2,
+                147760,
+                "男",
+                true,
+                false,
+                null
+              ],
+              [
+                "陳秀龍",
+                3,
+                87633,
+                "男",
+                false,
+                false,
+                null
+              ]
+            ],
+            "stats": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "sourceVoteSum": 249646,
+            "rosterVerified": null,
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "已存候选人",
+                "complete": 3,
+                "total": null
+              },
+              {
+                "group": "identity",
+                "label": "推荐政党",
+                "complete": 0,
+                "total": 3
+              }
+            ]
+          },
+          "new": {
+            "status": "core",
+            "verificationStatus": "partial",
+            "sourceState": "archive_checked",
+            "candidates": [
+              [
+                "張榮顯",
+                1,
+                14253,
+                "男",
+                false,
+                false,
+                "無黨籍"
+              ],
+              [
+                "張秋華",
+                2,
+                147760,
+                "男",
+                true,
+                false,
+                "中國國民黨"
+              ],
+              [
+                "陳秀龍",
+                3,
+                87633,
+                "男",
+                false,
+                false,
+                "無黨籍"
+              ]
+            ],
+            "stats": [
+              347892,
+              260513,
+              249646,
+              10867
+            ],
+            "sourceVoteSum": 249646,
+            "rosterVerified": true,
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "已存候选人",
+                "complete": 3,
+                "total": 3
+              },
+              {
+                "group": "identity",
+                "label": "推荐政党",
+                "complete": 3,
+                "total": 3
+              }
+            ]
+          },
+          "oldVoteTableEqual": true
+        },
+        {
+          "county": "原台南县",
+          "old": {
+            "status": "partial_verified",
+            "verificationStatus": "partial",
+            "sourceState": "archive_checked",
+            "candidates": [
+              [
+                "蔡四結",
+                1,
+                16954,
+                "男",
+                false,
+                false,
+                null
+              ],
+              [
+                "李宗藩",
+                2,
+                234237,
+                "男",
+                false,
+                false,
+                null
+              ],
+              [
+                "李雅樵",
+                3,
+                243766,
+                "男",
+                true,
+                true,
+                null
+              ]
+            ],
+            "stats": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "sourceVoteSum": 494957,
+            "rosterVerified": null,
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "已存候选人",
+                "complete": 3,
+                "total": null
+              },
+              {
+                "group": "identity",
+                "label": "推荐政党",
+                "complete": 0,
+                "total": 3
+              }
+            ]
+          },
+          "new": {
+            "status": "partial_verified",
+            "verificationStatus": "partial",
+            "sourceState": "archive_checked",
+            "candidates": [
+              [
+                "蔡四結",
+                1,
+                16954,
+                "男",
+                false,
+                false,
+                "中國自強黨"
+              ],
+              [
+                "李宗藩",
+                2,
+                234237,
+                "男",
+                false,
+                false,
+                "民主進步黨"
+              ],
+              [
+                "李雅樵",
+                3,
+                243766,
+                "男",
+                true,
+                true,
+                "中國國民黨"
+              ]
+            ],
+            "stats": [
+              null,
+              null,
+              null,
+              null
+            ],
+            "sourceVoteSum": 494957,
+            "rosterVerified": null,
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "已存候选人",
+                "complete": 3,
+                "total": null
+              },
+              {
+                "group": "identity",
+                "label": "推荐政党",
+                "complete": 3,
+                "total": 3
+              }
+            ]
+          },
+          "oldVoteTableEqual": true
+        }
+      ]
+    }
+  ],
+  "native": {
+    "oldTaichungSections": 4,
+    "newTaichungSections": 5,
+    "allOldTaichungSectionsExact": true,
+    "onlyTaichungNewTitle": [
+      "1990清水镇乡志现任旁证（非当届正式名册）"
+    ],
+    "hsinchuScope": {
+      "before": 0,
+      "after": 17,
+      "changes": [
+        {
+          "name": "冀世正",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "張淇淋彡",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "江政弘",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "曾瑞興",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "徐信芳",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "黃鴻銘",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "林茂松",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "許文河",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "郁慶榮",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "陳憲聰",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "方應臣",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "彭昆耀",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "楊金木",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "何清田",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "吳秋穀",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "王明魁",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        },
+        {
+          "name": "鄭成光",
+          "old": null,
+          "new": true,
+          "changed": [
+            "incumbent",
+            "incumbentSource"
+          ]
+        }
+      ],
+      "originalRosterPartyVotesElectedExact": true
+    },
+    "exactCounties": {
+      "council": [
+        "宜兰县",
+        "新北市／台北县",
+        "原高雄县",
+        "澎湖县",
+        "基隆市",
+        "原台南市",
+        "台东县",
+        "彰化县",
+        "苗栗县",
+        "嘉义市",
+        "花莲县",
+        "南投县",
+        "云林县",
+        "桃园市／桃园县",
+        "原台中县",
+        "原台中市"
+      ],
+      "township": [
+        "新北市／台北县",
+        "宜兰县",
+        "澎湖县",
+        "台东县",
+        "彰化县",
+        "苗栗县",
+        "云林县",
+        "花莲县",
+        "连江县",
+        "金门县",
+        "南投县",
+        "原高雄县"
+      ],
+      "mayor": [
+        "新北市／台北县",
+        "宜蘭县",
+        "新竹县",
+        "原台中县",
+        "彰化县",
+        "南投县",
+        "云林县",
+        "嘉義县",
+        "原高雄县",
+        "屏东县",
+        "台东县",
+        "花莲县",
+        "澎湖县",
+        "基隆市",
+        "新竹市",
+        "原台中市",
+        "嘉義市",
+        "原台南市",
+        "台北市",
+        "原高雄市",
+        "金门县",
+        "连江县",
+        "桃园市／桃园县"
+      ]
+    },
+    "source75": [
+      {
+        "row": {
+          "county": "桃園縣",
+          "name": "楊良茂",
+          "votes": 21836,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 8,
+          "printedPage": 118,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "桃園縣",
+          "name": "楊良茂",
+          "votes": 21836,
+          "asPrintedBallotNumber": 1,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 8,
+          "printedPage": 118,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "桃園縣",
+          "name": "張貴木",
+          "votes": 237026,
+          "asPrintedBallotNumber": 3,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 8,
+          "printedPage": 118,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "桃園縣",
+          "name": "張貴木",
+          "votes": 237026,
+          "asPrintedBallotNumber": 3,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 8,
+          "printedPage": 118,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "新竹縣",
+          "name": "傅忠雄",
+          "votes": 94411,
+          "asPrintedBallotNumber": 2,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 8,
+          "printedPage": 118,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "新竹縣",
+          "name": "傅忠雄",
+          "votes": 94411,
+          "asPrintedBallotNumber": 2,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 8,
+          "printedPage": 118,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "苗栗縣",
+          "name": "張榮顯",
+          "votes": 14253,
+          "asPrintedBallotNumber": 1,
+          "field": "number",
+          "value": 1,
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": 1,
+        "new": 1
+      },
+      {
+        "row": {
+          "county": "苗栗縣",
+          "name": "張榮顯",
+          "votes": 14253,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "苗栗縣",
+          "name": "張榮顯",
+          "votes": 14253,
+          "asPrintedBallotNumber": 1,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "苗栗縣",
+          "name": "張秋華",
+          "votes": 147760,
+          "asPrintedBallotNumber": 2,
+          "field": "number",
+          "value": 2,
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": 2,
+        "new": 2
+      },
+      {
+        "row": {
+          "county": "苗栗縣",
+          "name": "陳秀龍",
+          "votes": 87633,
+          "asPrintedBallotNumber": 3,
+          "field": "number",
+          "value": 3,
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": 3,
+        "new": 3
+      },
+      {
+        "row": {
+          "county": "苗栗縣",
+          "name": "陳秀龍",
+          "votes": 87633,
+          "asPrintedBallotNumber": 3,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "苗栗縣",
+          "name": "陳秀龍",
+          "votes": 87633,
+          "asPrintedBallotNumber": 3,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "臺中縣",
+          "name": "楊嘉猷",
+          "votes": 237156,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺中縣",
+          "name": "楊嘉猷",
+          "votes": 237156,
+          "asPrintedBallotNumber": 1,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "彰化縣",
+          "name": "施松輝",
+          "votes": 285842,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "彰化縣",
+          "name": "施松輝",
+          "votes": 285842,
+          "asPrintedBallotNumber": 1,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "彰化縣",
+          "name": "白忠信",
+          "votes": 19710,
+          "asPrintedBallotNumber": 3,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "彰化縣",
+          "name": "白忠信",
+          "votes": 19710,
+          "asPrintedBallotNumber": 3,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "南投縣",
+          "name": "楊國平",
+          "votes": 2130,
+          "asPrintedBallotNumber": 3,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "南投縣",
+          "name": "楊國平",
+          "votes": 2130,
+          "asPrintedBallotNumber": 3,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "雲林縣",
+          "name": "張清泉",
+          "votes": 22905,
+          "asPrintedBallotNumber": 2,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "雲林縣",
+          "name": "張清泉",
+          "votes": 22905,
+          "asPrintedBallotNumber": 2,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "雲林縣",
+          "name": "廖大林",
+          "votes": 89634,
+          "asPrintedBallotNumber": 3,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "雲林縣",
+          "name": "廖大林",
+          "votes": 89634,
+          "asPrintedBallotNumber": 3,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 9,
+          "printedPage": 119,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "嘉義縣",
+          "name": "何嘉榮",
+          "votes": 95721,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "嘉義縣",
+          "name": "何嘉榮",
+          "votes": 95721,
+          "asPrintedBallotNumber": 1,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "嘉義縣",
+          "name": "侯海熊",
+          "votes": 57421,
+          "asPrintedBallotNumber": 2,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "嘉義縣",
+          "name": "侯海熊",
+          "votes": 57421,
+          "asPrintedBallotNumber": 2,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "臺南縣",
+          "name": "蔡四結",
+          "votes": 16954,
+          "asPrintedBallotNumber": 1,
+          "field": "number",
+          "value": 1,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": 1,
+        "new": 1
+      },
+      {
+        "row": {
+          "county": "臺南縣",
+          "name": "蔡四結",
+          "votes": 16954,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺南縣",
+          "name": "蔡四結",
+          "votes": 16954,
+          "asPrintedBallotNumber": 1,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "臺南縣",
+          "name": "李雅樵",
+          "votes": 243766,
+          "asPrintedBallotNumber": 3,
+          "field": "number",
+          "value": 3,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": 3,
+        "new": 3
+      },
+      {
+        "row": {
+          "county": "臺東縣",
+          "name": "宋彥雄",
+          "votes": 22426,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺東縣",
+          "name": "宋彥雄",
+          "votes": 22426,
+          "asPrintedBallotNumber": 1,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "臺東縣",
+          "name": "屠耀生",
+          "votes": 2956,
+          "asPrintedBallotNumber": 2,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺東縣",
+          "name": "屠耀生",
+          "votes": 2956,
+          "asPrintedBallotNumber": 2,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "臺東縣",
+          "name": "鄭烈",
+          "votes": 55193,
+          "asPrintedBallotNumber": 3,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺東縣",
+          "name": "楊傳廣",
+          "votes": 8130,
+          "asPrintedBallotNumber": 4,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺東縣",
+          "name": "楊傳廣",
+          "votes": 8130,
+          "asPrintedBallotNumber": 4,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "臺東縣",
+          "name": "許添枝",
+          "votes": 1158,
+          "asPrintedBallotNumber": 5,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺東縣",
+          "name": "許添枝",
+          "votes": 1158,
+          "asPrintedBallotNumber": 5,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 10,
+          "printedPage": 120,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "花蓮縣",
+          "name": "吳國棟",
+          "votes": 83975,
+          "asPrintedBallotNumber": 1,
+          "field": "number",
+          "value": 1,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": 1,
+        "new": 1
+      },
+      {
+        "row": {
+          "county": "花蓮縣",
+          "name": "吳國棟",
+          "votes": 83975,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "花蓮縣",
+          "name": "陳清水",
+          "votes": 48570,
+          "asPrintedBallotNumber": 2,
+          "field": "number",
+          "value": 2,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": 2,
+        "new": 2
+      },
+      {
+        "row": {
+          "county": "花蓮縣",
+          "name": "陳清水",
+          "votes": 48570,
+          "asPrintedBallotNumber": 2,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "花蓮縣",
+          "name": "陳清水",
+          "votes": 48570,
+          "asPrintedBallotNumber": 2,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "基隆市",
+          "name": "王拓",
+          "votes": 66152,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "基隆市",
+          "name": "王拓",
+          "votes": 66152,
+          "asPrintedBallotNumber": 1,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "基隆市",
+          "name": "金國凱",
+          "votes": 2454,
+          "asPrintedBallotNumber": 2,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "基隆市",
+          "name": "金國凱",
+          "votes": 2454,
+          "asPrintedBallotNumber": 2,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "基隆市",
+          "name": "林水木",
+          "votes": 88338,
+          "asPrintedBallotNumber": 3,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺中市",
+          "name": "許榮淑",
+          "votes": 131924,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "女",
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "女",
+        "new": "女"
+      },
+      {
+        "row": {
+          "county": "臺中市",
+          "name": "許榮淑",
+          "votes": 131924,
+          "asPrintedBallotNumber": 1,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "臺中市",
+          "name": "林柏榕",
+          "votes": 207959,
+          "asPrintedBallotNumber": 2,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 11,
+          "printedPage": 121,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "張榮藏",
+          "votes": 11016,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "張榮藏",
+          "votes": 11016,
+          "asPrintedBallotNumber": 1,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "李宣鋒",
+          "votes": 634,
+          "asPrintedBallotNumber": 2,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "李宣鋒",
+          "votes": 634,
+          "asPrintedBallotNumber": 2,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "張文英",
+          "votes": 57627,
+          "asPrintedBallotNumber": 3,
+          "field": "gender",
+          "value": "女",
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "女",
+        "new": "女"
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "呂秀惠",
+          "votes": 41571,
+          "asPrintedBallotNumber": 4,
+          "field": "gender",
+          "value": "女",
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "女",
+        "new": "女"
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "呂秀惠",
+          "votes": 41571,
+          "asPrintedBallotNumber": 4,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "龍宜群",
+          "votes": 156,
+          "asPrintedBallotNumber": 5,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "龍宜群",
+          "votes": 156,
+          "asPrintedBallotNumber": 5,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "周哲宇",
+          "votes": 369,
+          "asPrintedBallotNumber": 6,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "周哲宇",
+          "votes": 369,
+          "asPrintedBallotNumber": 6,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "黃福卿",
+          "votes": 955,
+          "asPrintedBallotNumber": 7,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "嘉義市",
+          "name": "黃福卿",
+          "votes": 955,
+          "asPrintedBallotNumber": 7,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "臺南市",
+          "name": "陳森茂",
+          "votes": 83748,
+          "asPrintedBallotNumber": 1,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺南市",
+          "name": "陳森茂",
+          "votes": 83748,
+          "asPrintedBallotNumber": 1,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "臺南市",
+          "name": "蘇裕夫",
+          "votes": 25218,
+          "asPrintedBallotNumber": 2,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺南市",
+          "name": "蘇裕夫",
+          "votes": 25218,
+          "asPrintedBallotNumber": 2,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      },
+      {
+        "row": {
+          "county": "臺南市",
+          "name": "施治明",
+          "votes": 171630,
+          "asPrintedBallotNumber": 3,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺南市",
+          "name": "陳進興",
+          "votes": 21775,
+          "asPrintedBallotNumber": 4,
+          "field": "gender",
+          "value": "男",
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": "男",
+        "new": "男"
+      },
+      {
+        "row": {
+          "county": "臺南市",
+          "name": "陳進興",
+          "votes": 21775,
+          "asPrintedBallotNumber": 4,
+          "field": "elected",
+          "value": false,
+          "pdfPage": 12,
+          "printedPage": 122,
+          "sourceStatus": "published-study exact table transcription, not official original"
+        },
+        "old": false,
+        "new": false
+      }
+    ],
+    "source75BothExact": true,
+    "all69RuntimeIdentityVotesIncumbentExact": true,
+    "countyDelta": [
+      {
+        "county": "苗栗县",
+        "old": {
+          "status": "partial_verified",
+          "verificationStatus": "partial",
+          "sourceState": "archive_checked",
+          "candidates": [
+            [
+              "張榮顯",
+              1,
+              14253,
+              "男",
+              false,
+              false,
+              null
+            ],
+            [
+              "張秋華",
+              2,
+              147760,
+              "男",
+              true,
+              false,
+              null
+            ],
+            [
+              "陳秀龍",
+              3,
+              87633,
+              "男",
+              false,
+              false,
+              null
+            ]
+          ],
+          "stats": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sourceVoteSum": 249646,
+          "rosterVerified": null,
+          "metrics": [
+            {
+              "group": "coverage",
+              "label": "已存候选人",
+              "complete": 3,
+              "total": null
+            },
+            {
+              "group": "identity",
+              "label": "推荐政党",
+              "complete": 0,
+              "total": 3
+            }
+          ]
+        },
+        "new": {
+          "status": "core",
+          "verificationStatus": "partial",
+          "sourceState": "archive_checked",
+          "candidates": [
+            [
+              "張榮顯",
+              1,
+              14253,
+              "男",
+              false,
+              false,
+              "無黨籍"
+            ],
+            [
+              "張秋華",
+              2,
+              147760,
+              "男",
+              true,
+              false,
+              "中國國民黨"
+            ],
+            [
+              "陳秀龍",
+              3,
+              87633,
+              "男",
+              false,
+              false,
+              "無黨籍"
+            ]
+          ],
+          "stats": [
+            347892,
+            260513,
+            249646,
+            10867
+          ],
+          "sourceVoteSum": 249646,
+          "rosterVerified": true,
+          "metrics": [
+            {
+              "group": "coverage",
+              "label": "已存候选人",
+              "complete": 3,
+              "total": 3
+            },
+            {
+              "group": "identity",
+              "label": "推荐政党",
+              "complete": 3,
+              "total": 3
+            }
+          ]
+        },
+        "oldVoteTableEqual": true
+      },
+      {
+        "county": "原台南县",
+        "old": {
+          "status": "partial_verified",
+          "verificationStatus": "partial",
+          "sourceState": "archive_checked",
+          "candidates": [
+            [
+              "蔡四結",
+              1,
+              16954,
+              "男",
+              false,
+              false,
+              null
+            ],
+            [
+              "李宗藩",
+              2,
+              234237,
+              "男",
+              false,
+              false,
+              null
+            ],
+            [
+              "李雅樵",
+              3,
+              243766,
+              "男",
+              true,
+              true,
+              null
+            ]
+          ],
+          "stats": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sourceVoteSum": 494957,
+          "rosterVerified": null,
+          "metrics": [
+            {
+              "group": "coverage",
+              "label": "已存候选人",
+              "complete": 3,
+              "total": null
+            },
+            {
+              "group": "identity",
+              "label": "推荐政党",
+              "complete": 0,
+              "total": 3
+            }
+          ]
+        },
+        "new": {
+          "status": "partial_verified",
+          "verificationStatus": "partial",
+          "sourceState": "archive_checked",
+          "candidates": [
+            [
+              "蔡四結",
+              1,
+              16954,
+              "男",
+              false,
+              false,
+              "中國自強黨"
+            ],
+            [
+              "李宗藩",
+              2,
+              234237,
+              "男",
+              false,
+              false,
+              "民主進步黨"
+            ],
+            [
+              "李雅樵",
+              3,
+              243766,
+              "男",
+              true,
+              true,
+              "中國國民黨"
+            ]
+          ],
+          "stats": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sourceVoteSum": 494957,
+          "rosterVerified": null,
+          "metrics": [
+            {
+              "group": "coverage",
+              "label": "已存候选人",
+              "complete": 3,
+              "total": null
+            },
+            {
+              "group": "identity",
+              "label": "推荐政党",
+              "complete": 3,
+              "total": 3
+            }
+          ]
+        },
+        "oldVoteTableEqual": true
+      }
+    ],
+    "legislative1989": {
+      "totalCounties": 24,
+      "changedCounties": [
+        "澎湖县"
+      ],
+      "countyContestArraysExact": true,
+      "onlyLocalResearchTownGroupChanges": true,
+      "acceptedPriorLegalAndOccupationScopeUnaffected": [
+        347,
+        291,
+        292
+      ]
+    },
+    "provincial1989": {
+      "countyContestArraysExact": true,
+      "onlyLocalResearchTownGroupChanges": true,
+      "priorScopes": [
+        92,
+        93,
+        94,
+        95
+      ],
+      "scopeDetail": "92–94 1994 provincial, 95 1989 Hsinchu City not Penghu. Existing source data and 1994 runtime unchanged."
+    },
+    "byScope": {
+      "contests": 173,
+      "modified": [
+        "by:township:2003-06-28:金门县:金湖鎮"
+      ],
+      "fullCompletenessExact": true,
+      "ownPrior13Scopes": [
+        323,
+        624,
+        627,
+        600,
+        278,
+        249,
+        336,
+        313,
+        319,
+        320,
+        412,
+        445,
+        441
+      ]
+    },
+    "quotaProof": {
+      "path": "reports/research-handoffs/20261227-2026-shared-quota-labels-ui-replay.json",
+      "blob": "5fd96ef6d40f9322b3a20d9bb30b87161f516f82",
+      "scope": {
+        "districts": 221,
+        "seats": 919,
+        "womenReservedDeduplicated": 162,
+        "sharedGroups": 10,
+        "members": 35,
+        "positiveGroups": 4,
+        "positiveMembers": 21,
+        "zeroMembers": 14,
+        "originalDataUnchanged": true
+      },
+      "detailChanged": 21,
+      "priorReceipts": [
+        158,
+        358,
+        361,
+        363
+      ]
+    },
+    "lienchiang1998Proof": {
+      "path": "reports/research-handoffs/20261227-pr118-lienchiang1998-regional-source-replay.json",
+      "blob": "cd295056cc2bcb52f5d29dcdc7b75b38ad9ff852",
+      "scope": "narrow source flags only; no underlying votes/statistics changed"
+    },
+    "penghuProof": {
+      "path": "reports/research-handoffs/20261227-186-penghu-1989-printed-town-corrections/proof.json",
+      "blob": "94000414afed4af9634a566759de1f6d46379941",
+      "cells": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "office": "legislative",
+          "town": "七美鄉",
+          "number": 2,
+          "name": "洪條根",
+          "old": 116,
+          "next": 127,
+          "priorBlob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354",
+          "oldScopeSum": 10048,
+          "nextScopeSum": 10059
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "office": "provincial-council",
+          "town": "西嶼鄉",
+          "number": 1,
+          "name": "許素葉",
+          "old": 2902,
+          "next": 2922,
+          "priorBlob": "6a206949fd20a67976a4099d2e20ce3051734ef6",
+          "oldScopeSum": 17218,
+          "nextScopeSum": 17249
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "office": "provincial-council",
+          "town": "西嶼鄉",
+          "number": 2,
+          "name": "許麗音",
+          "old": 1060,
+          "next": 1071,
+          "priorBlob": "6a206949fd20a67976a4099d2e20ce3051734ef6",
+          "oldScopeSum": 17218,
+          "nextScopeSum": 17249
+        }
+      ]
+    }
+  },
+  "newDrafts": {
+    "numbers": [
+      49,
+      56,
+      61,
+      62,
+      97,
+      100,
+      101,
+      102
+    ],
+    "fixedOriginalFiles": 44,
+    "retainedDistinctCoreTasks": 173,
+    "allActualCoreTasksRetainedCurrent": true,
+    "localActualReplay": {
+      "Hsinchu1993FourCandidatesAndContestExact": true,
+      "Hsinchu1994All49IncumbentKnownAndOriginal5PositiveExact": true,
+      "Hualien1994Original32AndVariantOneCandidatesExact": true
+    },
+    "proofBlobs": [
+      "fb30fc73f904503d3a7f7cd112ad7e354ea4f920",
+      "65da35a08b0237a0eefd22db75974eb71a2770a4"
+    ],
+    "limitations": "No new gains from historical adoption. #101 update current 17 independently proven, old roster accepted fields exact; #56 Qingshui five remain independent partial witness. #62 source name variant conflict remains."
+  }
+}

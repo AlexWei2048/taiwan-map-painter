@@ -1,0 +1,4080 @@
+{
+  "schemaVersion": 1,
+  "baseline": "6a40f70378559fe508deaa121389d298f6a13cc3",
+  "scope": "Four previously closed research original scopes actual runtime replay, not newly adopted formal results; one open task remains held.",
+  "sourceReplay": {
+    "attempts": 42,
+    "exactDirect37": 37,
+    "unavailable": 5,
+    "files": [
+      {
+        "n": 61,
+        "p": "49",
+        "url": "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-12-01/024c-12-01-0071.jpg",
+        "sha": "a23e3cc13e8dfeec14d81ffd51bf124adab6b00bac84cb2104aec2b2f8ea052e",
+        "status": 200,
+        "bytes": 190648,
+        "actual": "a23e3cc13e8dfeec14d81ffd51bf124adab6b00bac84cb2104aec2b2f8ea052e",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 61,
+        "p": "50",
+        "url": "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-12-01/024c-12-01-0072.jpg",
+        "sha": "00f87312c6cfbe224de309baad77de56d364429f8cabc0cb74d5d98416931d39",
+        "status": 200,
+        "bytes": 221402,
+        "actual": "00f87312c6cfbe224de309baad77de56d364429f8cabc0cb74d5d98416931d39",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 61,
+        "p": "51",
+        "url": "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-12-01/024c-12-01-0073.jpg",
+        "sha": "ce4cb052ba8b20216102469f2ddd76d77e5bca6f98d153a0fd0260e69c21f161",
+        "status": 200,
+        "bytes": 205730,
+        "actual": "ce4cb052ba8b20216102469f2ddd76d77e5bca6f98d153a0fd0260e69c21f161",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 61,
+        "p": "52",
+        "url": "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-12-01/024c-12-01-0074.jpg",
+        "sha": "09a61cfb4a5500720e8e39109bf79e8b6399124515b1e50414f2df2d1ae2d0e7",
+        "status": 200,
+        "bytes": 217412,
+        "actual": "09a61cfb4a5500720e8e39109bf79e8b6399124515b1e50414f2df2d1ae2d0e7",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 61,
+        "p": "53",
+        "url": "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-12-01/024c-12-01-0075.jpg",
+        "sha": "4e4ba005bd62b4b32357bab2a4cca154e8c9676604f46040bb5a20eaa490c400",
+        "status": 200,
+        "bytes": 87730,
+        "actual": "4e4ba005bd62b4b32357bab2a4cca154e8c9676604f46040bb5a20eaa490c400",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 62,
+        "p": "17",
+        "url": "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-13-01/024c-13-01-0031.jpg",
+        "sha": "4406612e5481d8cb59dc5d4e4e4b13583f05e4f5c0ea92850cd0508d73d7ddf7",
+        "status": 200,
+        "bytes": 233011,
+        "actual": "4406612e5481d8cb59dc5d4e4e4b13583f05e4f5c0ea92850cd0508d73d7ddf7",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 62,
+        "p": "18",
+        "url": "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-13-01/024c-13-01-0032.jpg",
+        "sha": "172f3f85dcf6b72bdb0b4c39c53734ddaf5c340f6b91e2849be4c9d110809c39",
+        "status": 200,
+        "bytes": 239641,
+        "actual": "172f3f85dcf6b72bdb0b4c39c53734ddaf5c340f6b91e2849be4c9d110809c39",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 62,
+        "p": "19",
+        "url": "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-13-01/024c-13-01-0033.jpg",
+        "sha": "3bf50cac226c8b3531d2292aa24f5402871901f4d61fa8f03154e955207cffb2",
+        "status": 200,
+        "bytes": 246571,
+        "actual": "3bf50cac226c8b3531d2292aa24f5402871901f4d61fa8f03154e955207cffb2",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 62,
+        "p": "20",
+        "url": "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-13-01/024c-13-01-0034.jpg",
+        "sha": "38dc428a826cb792079942042f68a837d168a85b9f4e68fc6e0b35547e924493",
+        "status": 200,
+        "bytes": 241879,
+        "actual": "38dc428a826cb792079942042f68a837d168a85b9f4e68fc6e0b35547e924493",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 3,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0010.jpg",
+        "sha": "30615c22708c127a7f818af490f87fa3aa567b0ca2bf1188ee11b09a457d1ec3",
+        "status": 200,
+        "bytes": 374595,
+        "actual": "30615c22708c127a7f818af490f87fa3aa567b0ca2bf1188ee11b09a457d1ec3",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 7,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0014.jpg",
+        "sha": "4e158f97f6402ae112ec63a8ea717a6249164806b099b2d8aa8da611bf538a5a",
+        "status": 200,
+        "bytes": 270913,
+        "actual": "4e158f97f6402ae112ec63a8ea717a6249164806b099b2d8aa8da611bf538a5a",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 8,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0015.jpg",
+        "sha": "b0eafd0fcce84120c9f7180ceb106844e14bf740fa2a3d1ff8492eeb95109b06",
+        "status": 200,
+        "bytes": 360292,
+        "actual": "b0eafd0fcce84120c9f7180ceb106844e14bf740fa2a3d1ff8492eeb95109b06",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 9,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0018.jpg",
+        "sha": "bb2905f2025a52e81ba84779e7d2c975cb166fe0ad3d37329441182285700b63",
+        "status": 200,
+        "bytes": 317727,
+        "actual": "bb2905f2025a52e81ba84779e7d2c975cb166fe0ad3d37329441182285700b63",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 10,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0019.jpg",
+        "sha": "9ab3abbc570a4947333978024e248cca96a4c4b3aa074c19546b77ecc73181e1",
+        "status": 200,
+        "bytes": 454475,
+        "actual": "9ab3abbc570a4947333978024e248cca96a4c4b3aa074c19546b77ecc73181e1",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 11,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0020.jpg",
+        "sha": "7446518169a6e44350639a0f3ebd0c352f8c96adf1e14dde25d1107fd1b989c3",
+        "status": 200,
+        "bytes": 372010,
+        "actual": "7446518169a6e44350639a0f3ebd0c352f8c96adf1e14dde25d1107fd1b989c3",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 12,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0021.jpg",
+        "sha": "fe6ffff929f234a970e9fbf08898d310cf79db4a05b336acb7ca22725e8db636",
+        "status": 200,
+        "bytes": 395404,
+        "actual": "fe6ffff929f234a970e9fbf08898d310cf79db4a05b336acb7ca22725e8db636",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 13,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0022.jpg",
+        "sha": "4fa9633ee70864ca537f51692378cbed5d325c12f27e76d2f7738b5044252cff",
+        "status": 200,
+        "bytes": 359773,
+        "actual": "4fa9633ee70864ca537f51692378cbed5d325c12f27e76d2f7738b5044252cff",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 14,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0023.jpg",
+        "sha": "3583404adb80ae959d1809146cc7af0caa6597f17cfd34fed9edf4412f7c88ee",
+        "status": 200,
+        "bytes": 409299,
+        "actual": "3583404adb80ae959d1809146cc7af0caa6597f17cfd34fed9edf4412f7c88ee",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 15,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0024.jpg",
+        "sha": "cc2e83c1a4cadc0d10c6319c976f68052a6f9eba482b47a2ef6aebe2eef7b1a5",
+        "status": 200,
+        "bytes": 359343,
+        "actual": "cc2e83c1a4cadc0d10c6319c976f68052a6f9eba482b47a2ef6aebe2eef7b1a5",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 16,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0025.jpg",
+        "sha": "3eb6ec502b3cb3efbfdb896a9f88722925e536a7f7d1e0b5150a59234bcd3265",
+        "status": 200,
+        "bytes": 454197,
+        "actual": "3eb6ec502b3cb3efbfdb896a9f88722925e536a7f7d1e0b5150a59234bcd3265",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 17,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0026.jpg",
+        "sha": "4f8a3565c296e7c88fca4e06055a8ee523718d6cf7001aed91034349df8169e1",
+        "status": 200,
+        "bytes": 495716,
+        "actual": "4f8a3565c296e7c88fca4e06055a8ee523718d6cf7001aed91034349df8169e1",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 18,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0027.jpg",
+        "sha": "e8c53a0c5c7132cc725d2cf45c6985287c89c9f2d002d45a1b622cfa0cae9704",
+        "status": 200,
+        "bytes": 431473,
+        "actual": "e8c53a0c5c7132cc725d2cf45c6985287c89c9f2d002d45a1b622cfa0cae9704",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 19,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0028.jpg",
+        "sha": "89a7caa36d41a77660c6f1fd15f5b9f0d6ca2cc289876e7105e61e1b02100ec1",
+        "status": 200,
+        "bytes": 428881,
+        "actual": "89a7caa36d41a77660c6f1fd15f5b9f0d6ca2cc289876e7105e61e1b02100ec1",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 20,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0029.jpg",
+        "sha": "4d097d73335bab27dd61b0f6f88eff481dd8716aa92cfac1407178e1a08a0e25",
+        "status": 200,
+        "bytes": 424492,
+        "actual": "4d097d73335bab27dd61b0f6f88eff481dd8716aa92cfac1407178e1a08a0e25",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 21,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0030.jpg",
+        "sha": "b5bcf95c94c8ff9cb3f2ae32bd1fd4ab3720f9888c882f7e79d968dc03851505",
+        "status": 200,
+        "bytes": 527577,
+        "actual": "b5bcf95c94c8ff9cb3f2ae32bd1fd4ab3720f9888c882f7e79d968dc03851505",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 22,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0031.jpg",
+        "sha": "4806aa6953505ed347f7e10b28a26f9854a49a02029cc72566f01e04ee7f3d24",
+        "status": 200,
+        "bytes": 405733,
+        "actual": "4806aa6953505ed347f7e10b28a26f9854a49a02029cc72566f01e04ee7f3d24",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 23,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0032.jpg",
+        "sha": "c87d52504848ebe55717fa5321d3fa03626267057ab8f141ddfb62c30af80186",
+        "status": 200,
+        "bytes": 385476,
+        "actual": "c87d52504848ebe55717fa5321d3fa03626267057ab8f141ddfb62c30af80186",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 24,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0033.jpg",
+        "sha": "2b0f5dc20f6e6799cbb306ee0a06c9ef728dbf0ddf06e057c745ee38e7c123f1",
+        "status": 200,
+        "bytes": 563235,
+        "actual": "2b0f5dc20f6e6799cbb306ee0a06c9ef728dbf0ddf06e057c745ee38e7c123f1",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 25,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0034.jpg",
+        "sha": "3982fa09a9736b9035c01ccd106550fe62b2167dfec5eb21fb7a811b976ea889",
+        "status": 200,
+        "bytes": 565790,
+        "actual": "3982fa09a9736b9035c01ccd106550fe62b2167dfec5eb21fb7a811b976ea889",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 26,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0035.jpg",
+        "sha": "eb5fa5a48bed3635e102caec0a30456f3af1ad1850acce7b310ae2e0df634157",
+        "status": 200,
+        "bytes": 424088,
+        "actual": "eb5fa5a48bed3635e102caec0a30456f3af1ad1850acce7b310ae2e0df634157",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 27,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0036.jpg",
+        "sha": "f1973c7963f8c480a4254a0aadc6cb9c49ddb2d2738b0cf92b7ee216d99f50c3",
+        "status": 200,
+        "bytes": 348833,
+        "actual": "f1973c7963f8c480a4254a0aadc6cb9c49ddb2d2738b0cf92b7ee216d99f50c3",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 28,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0037.jpg",
+        "sha": "0a45a55ddb806ab0fe16a31fd3f0232171197ef8c95d6a372490d9742aff38b6",
+        "status": 200,
+        "bytes": 233833,
+        "actual": "0a45a55ddb806ab0fe16a31fd3f0232171197ef8c95d6a372490d9742aff38b6",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 6,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+        "sha": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+        "status": 200,
+        "bytes": 114802,
+        "actual": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 7,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-01/019z-12-01-0015.jpg",
+        "sha": "619aeb165906cdd0347543109922840b8e0c4de9cfa74902cd2c5d64b7785e22",
+        "status": 200,
+        "bytes": 137606,
+        "actual": "619aeb165906cdd0347543109922840b8e0c4de9cfa74902cd2c5d64b7785e22",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": 8,
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-01/019z-12-01-0016.jpg",
+        "sha": "e835ba6d9796dbfff88e3295d3108c538e85f650d534793bdb8dea7ba62ec836",
+        "status": 200,
+        "bytes": 172875,
+        "actual": "e835ba6d9796dbfff88e3295d3108c538e85f650d534793bdb8dea7ba62ec836",
+        "match": true,
+        "magic": "ffd8ffe000104a46",
+        "contentType": "image/jpeg"
+      },
+      {
+        "n": 49,
+        "p": "Kouhu PDF",
+        "url": "https://ws.yunlin.gov.tw/Download.ashx?n=MTEz5bm057Wx6KiI5bm05aCxKOS4jeWQq%2BWwgeiDjCkxMTQxMjA1MDEucGRm&u=LzAwMS9VcGxvYWQvNjA5L3JlbGZpbGUvMC8zNDI4Mi9jYWEzZDBjYi0xMmU4LTQ3NmMtYTNmZC1mNWY4ZjA2ZTNjY2MucGRm",
+        "sha": null,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "n": 56,
+        "p": "qingshui",
+        "url": "https://www.taichung.gov.tw/media/270401/551110255171.pdf",
+        "sha": "920ce0ae324eecba0f71f457da5f6a4a455e7960edf217c3122b8a0c93855e69",
+        "status": 200,
+        "bytes": 40125537,
+        "actual": "920ce0ae324eecba0f71f457da5f6a4a455e7960edf217c3122b8a0c93855e69",
+        "match": true,
+        "magic": "255044462d312e36",
+        "contentType": "application/pdf"
+      },
+      {
+        "n": 56,
+        "p": "longjing",
+        "url": "https://www.taichung.gov.tw/media/267771/661416535671.pdf",
+        "sha": "35990af77e4f65904bf7a8c9e7bc40561054704fdbcaca99c063593dc2987f52",
+        "status": 200,
+        "bytes": 25705004,
+        "actual": "35990af77e4f65904bf7a8c9e7bc40561054704fdbcaca99c063593dc2987f52",
+        "match": true,
+        "magic": "255044462d312e36",
+        "contentType": "application/pdf"
+      },
+      {
+        "n": 56,
+        "p": "dali",
+        "url": "https://www.taichung.gov.tw/media/267665/3351701771.pdf",
+        "sha": null,
+        "error": "<urlopen error timed out>"
+      },
+      {
+        "n": 56,
+        "p": "91",
+        "url": "https://www.dbas.taichung.gov.tw/media/296525/91%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf",
+        "sha": null,
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "n": 56,
+        "p": "92",
+        "url": "https://www.dbas.taichung.gov.tw/media/296526/92%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf",
+        "sha": null,
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "n": 56,
+        "p": "95",
+        "url": "https://www.dbas.taichung.gov.tw/media/296502/95%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf",
+        "sha": null,
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    ]
+  },
+  "fixedOriginalFiles": [
+    {
+      "pr": 49,
+      "head": "539d10b2744749aee5176c27bcb34b3ef1d80001",
+      "state": "Closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1990-nantou-yunlin.md",
+          "originalBlob": "017666067de0978b89966c18b6f09e959173c54c",
+          "baselineBlob": "017666067de0978b89966c18b6f09e959173c54c",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/check_and_export.py",
+          "originalBlob": "787c376b1745feb179afc93283d929ef6a5e57c8",
+          "baselineBlob": "787c376b1745feb179afc93283d929ef6a5e57c8",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/council-1990-applicability.json",
+          "originalBlob": "6f82638133341b335a06a365e4cd95c5b6d13841",
+          "baselineBlob": "6f82638133341b335a06a365e4cd95c5b6d13841",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/kouhu-1990-township.csv",
+          "originalBlob": "b537fffb39213c1335c3366677d5cc7ad761c118",
+          "baselineBlob": "b537fffb39213c1335c3366677d5cc7ad761c118",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.csv",
+          "originalBlob": "cb4c2d3912b1453fe30ffacce689b2f702875c5e",
+          "baselineBlob": "cb4c2d3912b1453fe30ffacce689b2f702875c5e",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+          "originalBlob": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+          "baselineBlob": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+          "originalBlob": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+          "baselineBlob": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council.csv",
+          "originalBlob": "5bddec3e656ddf7c8a67b223010a630d055035d9",
+          "baselineBlob": "5bddec3e656ddf7c8a67b223010a630d055035d9",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "pr": 56,
+      "head": "e502cf453c22f57dd9d439f85fb970784d4785d0",
+      "state": "Closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1989-1990-taichung.md",
+          "originalBlob": "775dbdf1ee837e71a752667074054ddcc3b2e8d1",
+          "baselineBlob": "775dbdf1ee837e71a752667074054ddcc3b2e8d1",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/city-council-term-roster.csv",
+          "originalBlob": "6fead407bf3e925aa86bdf84552171cc47c68ffa",
+          "baselineBlob": "6fead407bf3e925aa86bdf84552171cc47c68ffa",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/county-council-term-roster.csv",
+          "originalBlob": "11ead44572959a1d68cec2f0601e20619a7b83f1",
+          "baselineBlob": "11ead44572959a1d68cec2f0601e20619a7b83f1",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/county-portrait-labels.tsv",
+          "originalBlob": "3c11d8d1600b6f49db2e2b664a53886537a9bc42",
+          "baselineBlob": "3c11d8d1600b6f49db2e2b664a53886537a9bc42",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+          "originalBlob": "b1421febb786eda8135147eebfa6479a5ae93f09",
+          "baselineBlob": "b1421febb786eda8135147eebfa6479a5ae93f09",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/taichung-county-profiles.csv",
+          "originalBlob": "317af9c2d99c76fe716ad894e5215a4d13e245d7",
+          "baselineBlob": "317af9c2d99c76fe716ad894e5215a4d13e245d7",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/verify_and_export.py",
+          "originalBlob": "7808bf563fd806fbe1c8d9394321dbd928c4f2c3",
+          "baselineBlob": "7808bf563fd806fbe1c8d9394321dbd928c4f2c3",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "pr": 61,
+      "head": "1e219eebc97d408ae04395c58a7bcb55b1fce9dc",
+      "state": "Closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1990-hualien-council-elected.md",
+          "originalBlob": "0116e935aa874c5b0b49049628db6670089d0e3f",
+          "baselineBlob": "0116e935aa874c5b0b49049628db6670089d0e3f",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hualien-council-elected/build.py",
+          "originalBlob": "1e7855d3c912bed52e4b7d4491a4bfb1b6f6f7af",
+          "baselineBlob": "1e7855d3c912bed52e4b7d4491a4bfb1b6f6f7af",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+          "originalBlob": "ac4308897df1560d70650604a29fcfefa10aeac6",
+          "baselineBlob": "ac4308897df1560d70650604a29fcfefa10aeac6",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hualien-council-elected/transcription.tsv",
+          "originalBlob": "0489e0b06dfe771d859cbfc33c74db70700f8ba5",
+          "baselineBlob": "0489e0b06dfe771d859cbfc33c74db70700f8ba5",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "pr": 62,
+      "head": "abbb430354019b0171dcb9764663c5ff447b914a",
+      "state": "Closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1994-hualien-council-roster-check.md",
+          "originalBlob": "5353e1ea21ee80579cb321ac9324151cded38219",
+          "baselineBlob": "5353e1ea21ee80579cb321ac9324151cded38219",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-roster-check/reconciliation.json",
+          "originalBlob": "a313f02e237af88b33e74a4798c2185b68cffd6b",
+          "baselineBlob": "a313f02e237af88b33e74a4798c2185b68cffd6b",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-roster-check/roster.tsv",
+          "originalBlob": "39245cf0107de7adcc58913d319ef20626c33144",
+          "baselineBlob": "39245cf0107de7adcc58913d319ef20626c33144",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-roster-check/verify.py",
+          "originalBlob": "13fee11ec76191131c11e97a699995e9f2e693f5",
+          "baselineBlob": "13fee11ec76191131c11e97a699995e9f2e693f5",
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "livePublic": [
+    {
+      "path": "history-coverage.js",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-coverage.js?proof=20261227-1900",
+      "status": 200,
+      "bytes": 922732,
+      "blob": "6743540398131eba167bb7f1c22f74012648c086",
+      "baselineOriginalArchiveMatch": false
+    },
+    {
+      "path": "history-local.js",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-local.js?proof=20261227-1900",
+      "status": 200,
+      "bytes": 148491,
+      "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "baselineOriginalArchiveMatch": false
+    },
+    {
+      "path": "assets/history-local-1994-council.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-local-1994-council.json?proof=20261227-1900",
+      "status": 200,
+      "bytes": 1602764,
+      "blob": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+      "baselineOriginalArchiveMatch": false
+    },
+    {
+      "path": "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1989-1990-taichung/evidence.json?proof=20261227-1900",
+      "status": 200,
+      "bytes": 31721,
+      "blob": "b1421febb786eda8135147eebfa6479a5ae93f09",
+      "baselineOriginalArchiveMatch": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json?proof=20261227-1900",
+      "status": 200,
+      "bytes": 10278,
+      "blob": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+      "baselineOriginalArchiveMatch": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json?proof=20261227-1900",
+      "status": 200,
+      "bytes": 2937,
+      "blob": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+      "baselineOriginalArchiveMatch": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json?proof=20261227-1900",
+      "status": 200,
+      "bytes": 16436,
+      "blob": "ac4308897df1560d70650604a29fcfefa10aeac6",
+      "baselineOriginalArchiveMatch": true
+    },
+    {
+      "path": "sources/history-expansion/research/1994-hualien-council-roster-check/reconciliation.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1994-hualien-council-roster-check/reconciliation.json?proof=20261227-1900",
+      "status": 200,
+      "bytes": 18765,
+      "blob": "a313f02e237af88b33e74a4798c2185b68cffd6b",
+      "baselineOriginalArchiveMatch": true
+    }
+  ],
+  "limits": [
+    "23/23 project original research files already present exact, 37/42 direct official originals exact; no new visual transcription implied.",
+    "All8 actual public files exactly match the previously deployed 06ba7ef3 fixed commit. Eight old/new early display/evidence scope objects deep equal; #62 old/new32 checks, exact 33 row mapping and conflict entry deep equal. #1410 new main candidate still awaiting latest Pages, no claim new release deployed.",
+    "Do not treat term lists or local chronicle as official full candidate results, infer formal party or vote cells, count research archive alone as formal completion, or close active tasks."
+  ],
+  "adoption": [
+    {
+      "pr": 49,
+      "scope": "existing actual archive rendering; no formal full result",
+      "actualRuntime": {
+        "nantou": {
+          "kind": "nantou",
+          "data": {
+            "schema_version": 1,
+            "county": "南投縣",
+            "date": "1990-01-20",
+            "office": "council",
+            "term": 12,
+            "vote_day_source": "https://web.cec.gov.tw/central/article/18789",
+            "archive": {
+              "volume": "018c-12-01",
+              "catalog_url": "https://ntcc.digital.th.gov.tw/query.php?act=opendata",
+              "scan_prefix": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-",
+              "oath": {
+                "print_page": 3,
+                "scan": "0010.jpg",
+                "sha256": "30615c22708c127a7f818af490f87fa3aa567b0ca2bf1188ee11b09a457d1ec3",
+                "members_sworn_in_recorded_ceremony": 18
+              },
+              "classification": {
+                "print_page": 7,
+                "scan": "0014.jpg",
+                "sha256": "4e158f97f6402ae112ec63a8ea717a6249164806b099b2d8aa8da611bf538a5a"
+              },
+              "district_roll": {
+                "print_page": 8,
+                "scan": "0015.jpg",
+                "sha256": "b0eafd0fcce84120c9f7180ceb106844e14bf740fa2a3d1ff8492eeb95109b06"
+              }
+            },
+            "aggregate_as_printed": {
+              "members": 37,
+              "male": 29,
+              "female": 8,
+              "newly_elected": 20,
+              "reelected": 17
+            },
+            "districts": [
+              {
+                "number": 1,
+                "places_as_printed": "南投市、名間鄉",
+                "names_as_printed": [
+                  "鄭永禧",
+                  "許孟映",
+                  "賴英芳",
+                  "簡端端",
+                  "曾芳春",
+                  "林俊梧",
+                  "張金娥",
+                  "莊文斌",
+                  "邱憲照"
+                ]
+              },
+              {
+                "number": 2,
+                "places_as_printed": "草屯鎮、中寮鄉",
+                "names_as_printed": [
+                  "李洲忠",
+                  "賴忠政",
+                  "陳耀崇",
+                  "李合元",
+                  "張文霙",
+                  "吳瑞耀",
+                  "洪錦華"
+                ]
+              },
+              {
+                "number": 3,
+                "places_as_printed": "集集鎮、水里鄉、魚池鄉、信義鄉",
+                "names_as_printed": [
+                  "熊俊平",
+                  "賴錦坤",
+                  "楊明山",
+                  "張玉青",
+                  "陳舜岳"
+                ]
+              },
+              {
+                "number": 4,
+                "places_as_printed": "竹山鎮、鹿谷鄉",
+                "names_as_printed": [
+                  "陳採鳳",
+                  "劉迺倉",
+                  "鄭印清",
+                  "林漢梁",
+                  "林國棟",
+                  "許文欽"
+                ]
+              },
+              {
+                "number": 5,
+                "places_as_printed": "埔里鎮、國姓鄉",
+                "names_as_printed": [
+                  "余武龍",
+                  "吳水來",
+                  "莊顏金鶯",
+                  "潘注林",
+                  "童誌誠",
+                  "粘國西",
+                  "黃金龍",
+                  "蔡煌瑯"
+                ]
+              },
+              {
+                "number": 6,
+                "places_as_printed": "信義鄉",
+                "names_as_printed": [
+                  "松秋明"
+                ]
+              },
+              {
+                "number": 7,
+                "places_as_printed": "仁愛鄉",
+                "names_as_printed": [
+                  "孔文博"
+                ]
+              }
+            ],
+            "members": [
+              {
+                "printed_page": 9,
+                "scan": "0018.jpg",
+                "name": "余武龍",
+                "printed_sex": "男",
+                "sha256": "bb2905f2025a52e81ba84779e7d2c975cb166fe0ad3d37329441182285700b63"
+              },
+              {
+                "printed_page": 10,
+                "scan": "0019.jpg",
+                "name": "林國棟",
+                "printed_sex": "男",
+                "sha256": "9ab3abbc570a4947333978024e248cca96a4c4b3aa074c19546b77ecc73181e1"
+              },
+              {
+                "printed_page": 11,
+                "scan": "0020.jpg",
+                "name": "鄭永禧",
+                "printed_sex": "女",
+                "sha256": "7446518169a6e44350639a0f3ebd0c352f8c96adf1e14dde25d1107fd1b989c3"
+              },
+              {
+                "printed_page": 11,
+                "scan": "0020.jpg",
+                "name": "許孟映",
+                "printed_sex": "男",
+                "sha256": "7446518169a6e44350639a0f3ebd0c352f8c96adf1e14dde25d1107fd1b989c3"
+              },
+              {
+                "printed_page": 12,
+                "scan": "0021.jpg",
+                "name": "賴英芳",
+                "printed_sex": "男",
+                "sha256": "fe6ffff929f234a970e9fbf08898d310cf79db4a05b336acb7ca22725e8db636"
+              },
+              {
+                "printed_page": 12,
+                "scan": "0021.jpg",
+                "name": "簡端端",
+                "printed_sex": "女",
+                "sha256": "fe6ffff929f234a970e9fbf08898d310cf79db4a05b336acb7ca22725e8db636"
+              },
+              {
+                "printed_page": 13,
+                "scan": "0022.jpg",
+                "name": "曾芳春",
+                "printed_sex": "男",
+                "sha256": "4fa9633ee70864ca537f51692378cbed5d325c12f27e76d2f7738b5044252cff"
+              },
+              {
+                "printed_page": 13,
+                "scan": "0022.jpg",
+                "name": "林俊梧",
+                "printed_sex": "男",
+                "sha256": "4fa9633ee70864ca537f51692378cbed5d325c12f27e76d2f7738b5044252cff"
+              },
+              {
+                "printed_page": 14,
+                "scan": "0023.jpg",
+                "name": "張金娥",
+                "printed_sex": "女",
+                "sha256": "3583404adb80ae959d1809146cc7af0caa6597f17cfd34fed9edf4412f7c88ee"
+              },
+              {
+                "printed_page": 14,
+                "scan": "0023.jpg",
+                "name": "莊文斌",
+                "printed_sex": "男",
+                "sha256": "3583404adb80ae959d1809146cc7af0caa6597f17cfd34fed9edf4412f7c88ee"
+              },
+              {
+                "printed_page": 15,
+                "scan": "0024.jpg",
+                "name": "邱憲照",
+                "printed_sex": "男",
+                "sha256": "cc2e83c1a4cadc0d10c6319c976f68052a6f9eba482b47a2ef6aebe2eef7b1a5"
+              },
+              {
+                "printed_page": 15,
+                "scan": "0024.jpg",
+                "name": "李洲忠",
+                "printed_sex": "男",
+                "sha256": "cc2e83c1a4cadc0d10c6319c976f68052a6f9eba482b47a2ef6aebe2eef7b1a5"
+              },
+              {
+                "printed_page": 16,
+                "scan": "0025.jpg",
+                "name": "賴忠政",
+                "printed_sex": "男",
+                "sha256": "3eb6ec502b3cb3efbfdb896a9f88722925e536a7f7d1e0b5150a59234bcd3265"
+              },
+              {
+                "printed_page": 16,
+                "scan": "0025.jpg",
+                "name": "陳耀崇",
+                "printed_sex": "男",
+                "sha256": "3eb6ec502b3cb3efbfdb896a9f88722925e536a7f7d1e0b5150a59234bcd3265"
+              },
+              {
+                "printed_page": 17,
+                "scan": "0026.jpg",
+                "name": "李合元",
+                "printed_sex": "男",
+                "sha256": "4f8a3565c296e7c88fca4e06055a8ee523718d6cf7001aed91034349df8169e1"
+              },
+              {
+                "printed_page": 17,
+                "scan": "0026.jpg",
+                "name": "張文霙",
+                "printed_sex": "女",
+                "sha256": "4f8a3565c296e7c88fca4e06055a8ee523718d6cf7001aed91034349df8169e1"
+              },
+              {
+                "printed_page": 18,
+                "scan": "0027.jpg",
+                "name": "吳瑞耀",
+                "printed_sex": "男",
+                "sha256": "e8c53a0c5c7132cc725d2cf45c6985287c89c9f2d002d45a1b622cfa0cae9704"
+              },
+              {
+                "printed_page": 18,
+                "scan": "0027.jpg",
+                "name": "洪錦華",
+                "printed_sex": "女",
+                "sha256": "e8c53a0c5c7132cc725d2cf45c6985287c89c9f2d002d45a1b622cfa0cae9704"
+              },
+              {
+                "printed_page": 19,
+                "scan": "0028.jpg",
+                "name": "熊俊平",
+                "printed_sex": "男",
+                "sha256": "89a7caa36d41a77660c6f1fd15f5b9f0d6ca2cc289876e7105e61e1b02100ec1"
+              },
+              {
+                "printed_page": 19,
+                "scan": "0028.jpg",
+                "name": "賴錦坤",
+                "printed_sex": "男",
+                "sha256": "89a7caa36d41a77660c6f1fd15f5b9f0d6ca2cc289876e7105e61e1b02100ec1"
+              },
+              {
+                "printed_page": 20,
+                "scan": "0029.jpg",
+                "name": "楊明山",
+                "printed_sex": "男",
+                "sha256": "4d097d73335bab27dd61b0f6f88eff481dd8716aa92cfac1407178e1a08a0e25"
+              },
+              {
+                "printed_page": 20,
+                "scan": "0029.jpg",
+                "name": "張玉青",
+                "printed_sex": "女",
+                "sha256": "4d097d73335bab27dd61b0f6f88eff481dd8716aa92cfac1407178e1a08a0e25"
+              },
+              {
+                "printed_page": 21,
+                "scan": "0030.jpg",
+                "name": "劉迺倉",
+                "printed_sex": "男",
+                "sha256": "b5bcf95c94c8ff9cb3f2ae32bd1fd4ab3720f9888c882f7e79d968dc03851505"
+              },
+              {
+                "printed_page": 21,
+                "scan": "0030.jpg",
+                "name": "鄭印清",
+                "printed_sex": "男",
+                "sha256": "b5bcf95c94c8ff9cb3f2ae32bd1fd4ab3720f9888c882f7e79d968dc03851505"
+              },
+              {
+                "printed_page": 22,
+                "scan": "0031.jpg",
+                "name": "陳舜岳",
+                "printed_sex": "男",
+                "sha256": "4806aa6953505ed347f7e10b28a26f9854a49a02029cc72566f01e04ee7f3d24"
+              },
+              {
+                "printed_page": 22,
+                "scan": "0031.jpg",
+                "name": "陳採鳳",
+                "printed_sex": "女",
+                "sha256": "4806aa6953505ed347f7e10b28a26f9854a49a02029cc72566f01e04ee7f3d24"
+              },
+              {
+                "printed_page": 23,
+                "scan": "0032.jpg",
+                "name": "林漢梁",
+                "printed_sex": "男",
+                "sha256": "c87d52504848ebe55717fa5321d3fa03626267057ab8f141ddfb62c30af80186"
+              },
+              {
+                "printed_page": 23,
+                "scan": "0032.jpg",
+                "name": "許文欽",
+                "printed_sex": "男",
+                "sha256": "c87d52504848ebe55717fa5321d3fa03626267057ab8f141ddfb62c30af80186"
+              },
+              {
+                "printed_page": 24,
+                "scan": "0033.jpg",
+                "name": "吳水來",
+                "printed_sex": "男",
+                "sha256": "2b0f5dc20f6e6799cbb306ee0a06c9ef728dbf0ddf06e057c745ee38e7c123f1"
+              },
+              {
+                "printed_page": 24,
+                "scan": "0033.jpg",
+                "name": "莊顏金鶯",
+                "printed_sex": "女",
+                "sha256": "2b0f5dc20f6e6799cbb306ee0a06c9ef728dbf0ddf06e057c745ee38e7c123f1"
+              },
+              {
+                "printed_page": 25,
+                "scan": "0034.jpg",
+                "name": "潘注林",
+                "printed_sex": "男",
+                "sha256": "3982fa09a9736b9035c01ccd106550fe62b2167dfec5eb21fb7a811b976ea889"
+              },
+              {
+                "printed_page": 25,
+                "scan": "0034.jpg",
+                "name": "童誌誠",
+                "printed_sex": "男",
+                "sha256": "3982fa09a9736b9035c01ccd106550fe62b2167dfec5eb21fb7a811b976ea889"
+              },
+              {
+                "printed_page": 26,
+                "scan": "0035.jpg",
+                "name": "粘國西",
+                "printed_sex": "男",
+                "sha256": "eb5fa5a48bed3635e102caec0a30456f3af1ad1850acce7b310ae2e0df634157"
+              },
+              {
+                "printed_page": 26,
+                "scan": "0035.jpg",
+                "name": "黃金龍",
+                "printed_sex": "男",
+                "sha256": "eb5fa5a48bed3635e102caec0a30456f3af1ad1850acce7b310ae2e0df634157"
+              },
+              {
+                "printed_page": 27,
+                "scan": "0036.jpg",
+                "name": "蔡煌瑯",
+                "printed_sex": "男",
+                "sha256": "f1973c7963f8c480a4254a0aadc6cb9c49ddb2d2738b0cf92b7ee216d99f50c3"
+              },
+              {
+                "printed_page": 27,
+                "scan": "0036.jpg",
+                "name": "松秋明",
+                "printed_sex": "男",
+                "sha256": "f1973c7963f8c480a4254a0aadc6cb9c49ddb2d2738b0cf92b7ee216d99f50c3"
+              },
+              {
+                "printed_page": 28,
+                "scan": "0037.jpg",
+                "name": "孔文博",
+                "printed_sex": "男",
+                "sha256": "0a45a55ddb806ab0fe16a31fd3f0232171197ef8c95d6a372490d9742aff38b6"
+              }
+            ],
+            "evidence_scope": "term_roster_not_candidate_returns"
+          }
+        },
+        "yunlin": {
+          "kind": "yunlin",
+          "data": {
+            "county": "雲林縣",
+            "date": "1990-01-20",
+            "date_source": "https://web.cec.gov.tw/central/article/18789",
+            "council": {
+              "term": 12,
+              "archive": "https://ylcc.digital.th.gov.tw/query.php?act=opendata",
+              "volume": "019z-12-01",
+              "seating_names": [
+                "張榮味",
+                "陳國益",
+                "林錫華",
+                "林澄華",
+                "林振財",
+                "劉奇訓",
+                "劉淑卿",
+                "侯惠仙",
+                "張春連",
+                "王清貴",
+                "李壽全",
+                "丁金水",
+                "王麗萍",
+                "楊國寬",
+                "許水車",
+                "吳博忠",
+                "鍾任湶",
+                "陳憲中",
+                "蘇洪雪",
+                "林中西",
+                "陳清秀",
+                "王老榮",
+                "林文鴻",
+                "李日貴",
+                "曾誌文",
+                "林再添",
+                "謝俊煌",
+                "鍾淑娟",
+                "陳國松",
+                "黃良行",
+                "許清鎌",
+                "洪森陵",
+                "呂寶猜",
+                "蔡玉霜",
+                "丁深河",
+                "陳秀月",
+                "許石井",
+                "林慧如",
+                "林明義",
+                "黃淑媛",
+                "曾永裕",
+                "李俊昌",
+                "許振明"
+              ],
+              "officers": [
+                "張榮味",
+                "陳國益"
+              ],
+              "members_as_printed": 43,
+              "reelected_as_printed": 19,
+              "newly_elected_as_printed": 24,
+              "pages": [
+                {
+                  "printed_page": 6,
+                  "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+                  "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5"
+                },
+                {
+                  "printed_page": 7,
+                  "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-01/019z-12-01-0015.jpg",
+                  "sha256": "619aeb165906cdd0347543109922840b8e0c4de9cfa74902cd2c5d64b7785e22"
+                },
+                {
+                  "printed_page": 8,
+                  "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-01/019z-12-01-0016.jpg",
+                  "sha256": "e835ba6d9796dbfff88e3295d3108c538e85f650d534793bdb8dea7ba62ec836"
+                }
+              ],
+              "evidence_scope": "term_roster_not_candidate_returns"
+            },
+            "kouhu": {
+              "town": "口湖鄉",
+              "term": 11,
+              "yearbook": "https://ws.yunlin.gov.tw/Download.ashx?n=MTEz5bm057Wx6KiI5bm05aCxKOS4jeWQq%2BWwgeiDjCkxMTQxMjA1MDEucGRm&u=LzAwMS9VcGxvYWQvNjA5L3JlbGZpbGUvMC8zNDI4Mi9jYWEzZDBjYi0xMmU4LTQ3NmMtYTNmZC1mNWY4ZjA2ZTNjY2MucGRm",
+              "printed_pages": [
+                44,
+                45
+              ],
+              "pdf_pages": [
+                67,
+                68
+              ],
+              "table": "3-6",
+              "registered_voters": 22761,
+              "ballots_cast": 14715,
+              "valid_votes": 14409,
+              "invalid_votes": 306,
+              "turnout_as_printed": "64.65",
+              "winner": "楊保雄",
+              "candidate_count": 3,
+              "candidate_male_count": 3,
+              "evidence_scope": "one_township_profile_not_county_total",
+              "winner_source_crosscheck": "口湖鄉志表3-2-6；项目 sources/history-1994-township.json 已记前任任期",
+              "source_access": "官方 PDF 网页可读；未取得可校验的文件 SHA-256"
+            },
+            "schema_version": 1
+          }
+        },
+        "kouhu": {
+          "kind": "kouhu",
+          "data": {
+            "county": "雲林縣",
+            "date": "1990-01-20",
+            "date_source": "https://web.cec.gov.tw/central/article/18789",
+            "council": {
+              "term": 12,
+              "archive": "https://ylcc.digital.th.gov.tw/query.php?act=opendata",
+              "volume": "019z-12-01",
+              "seating_names": [
+                "張榮味",
+                "陳國益",
+                "林錫華",
+                "林澄華",
+                "林振財",
+                "劉奇訓",
+                "劉淑卿",
+                "侯惠仙",
+                "張春連",
+                "王清貴",
+                "李壽全",
+                "丁金水",
+                "王麗萍",
+                "楊國寬",
+                "許水車",
+                "吳博忠",
+                "鍾任湶",
+                "陳憲中",
+                "蘇洪雪",
+                "林中西",
+                "陳清秀",
+                "王老榮",
+                "林文鴻",
+                "李日貴",
+                "曾誌文",
+                "林再添",
+                "謝俊煌",
+                "鍾淑娟",
+                "陳國松",
+                "黃良行",
+                "許清鎌",
+                "洪森陵",
+                "呂寶猜",
+                "蔡玉霜",
+                "丁深河",
+                "陳秀月",
+                "許石井",
+                "林慧如",
+                "林明義",
+                "黃淑媛",
+                "曾永裕",
+                "李俊昌",
+                "許振明"
+              ],
+              "officers": [
+                "張榮味",
+                "陳國益"
+              ],
+              "members_as_printed": 43,
+              "reelected_as_printed": 19,
+              "newly_elected_as_printed": 24,
+              "pages": [
+                {
+                  "printed_page": 6,
+                  "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+                  "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5"
+                },
+                {
+                  "printed_page": 7,
+                  "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-01/019z-12-01-0015.jpg",
+                  "sha256": "619aeb165906cdd0347543109922840b8e0c4de9cfa74902cd2c5d64b7785e22"
+                },
+                {
+                  "printed_page": 8,
+                  "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-01/019z-12-01-0016.jpg",
+                  "sha256": "e835ba6d9796dbfff88e3295d3108c538e85f650d534793bdb8dea7ba62ec836"
+                }
+              ],
+              "evidence_scope": "term_roster_not_candidate_returns"
+            },
+            "kouhu": {
+              "town": "口湖鄉",
+              "term": 11,
+              "yearbook": "https://ws.yunlin.gov.tw/Download.ashx?n=MTEz5bm057Wx6KiI5bm05aCxKOS4jeWQq%2BWwgeiDjCkxMTQxMjA1MDEucGRm&u=LzAwMS9VcGxvYWQvNjA5L3JlbGZpbGUvMC8zNDI4Mi9jYWEzZDBjYi0xMmU4LTQ3NmMtYTNmZC1mNWY4ZjA2ZTNjY2MucGRm",
+              "printed_pages": [
+                44,
+                45
+              ],
+              "pdf_pages": [
+                67,
+                68
+              ],
+              "table": "3-6",
+              "registered_voters": 22761,
+              "ballots_cast": 14715,
+              "valid_votes": 14409,
+              "invalid_votes": 306,
+              "turnout_as_printed": "64.65",
+              "winner": "楊保雄",
+              "candidate_count": 3,
+              "candidate_male_count": 3,
+              "evidence_scope": "one_township_profile_not_county_total",
+              "winner_source_crosscheck": "口湖鄉志表3-2-6；项目 sources/history-1994-township.json 已记前任任期",
+              "source_access": "官方 PDF 网页可读；未取得可校验的文件 SHA-256"
+            },
+            "schema_version": 1
+          }
+        },
+        "countyStatuses": [
+          "conflict",
+          "partial_verified"
+        ]
+      },
+      "exclusions": [
+        "37 term councillors, 7 district labels and sex, 43 Yunlin term names not signed original full candidate roster. 18 oath attendance distinct from 37 full terms, officer names not duplicate. Four Kouhu statistics 22761/14715/14409/306 and local winner Yang Baoxiong existing; original PDF still403, not promoted. Applicability archive not credited to runtime unless exact separate consumer established. Nantou conflict remains."
+      ],
+      "retainedTasks": [
+        {
+          "taskId": "e0a2cbaffe013d094aeac281",
+          "year": 1990,
+          "office": "council",
+          "county": "南投县",
+          "district": "",
+          "field": "source_conflict",
+          "status": "conflict"
+        },
+        {
+          "taskId": "c6f7b7cd81d6db9167c88da5",
+          "year": 1990,
+          "office": "township",
+          "county": "云林县",
+          "district": "",
+          "field": "town_turnout",
+          "status": "unverified"
+        },
+        {
+          "taskId": "04e4217092659d5ec536ef5a",
+          "year": 1990,
+          "office": "council",
+          "county": "云林县",
+          "district": "",
+          "field": "source_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "411693c7480a32a734332623",
+          "year": 1990,
+          "office": "council",
+          "county": "云林县",
+          "district": "",
+          "field": "boundary_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "588571a117c7ddfb2ae473d9",
+          "year": 1990,
+          "office": "council",
+          "county": "南投县",
+          "district": "",
+          "field": "boundary_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "82607cccc212eeb500eb2385",
+          "year": 1990,
+          "office": "council",
+          "county": "南投县",
+          "district": "",
+          "field": "independent_roster",
+          "status": "unverified"
+        },
+        {
+          "taskId": "82a437feaf6936854957ad06",
+          "year": 1990,
+          "office": "council",
+          "county": "南投县",
+          "district": "",
+          "field": "geography_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "e23d30e84e19021fd1fd1d77",
+          "year": 1990,
+          "office": "council",
+          "county": "云林县",
+          "district": "",
+          "field": "geography_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "e518234fa971a39f1d92f9d8",
+          "year": 1990,
+          "office": "council",
+          "county": "云林县",
+          "district": "",
+          "field": "independent_roster",
+          "status": "unverified"
+        },
+        {
+          "taskId": "e797951f8a7565425fb69b4c",
+          "year": 1990,
+          "office": "council",
+          "county": "南投县",
+          "district": "",
+          "field": "source_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "771d8130bb3ff29df4b27abe",
+          "year": 1990,
+          "office": "township",
+          "county": "云林县",
+          "district": "",
+          "field": "independent_roster",
+          "status": "unverified"
+        },
+        {
+          "taskId": "83ba7f0aaba63a5e524cb222",
+          "year": 1990,
+          "office": "township",
+          "county": "云林县",
+          "district": "",
+          "field": "candidate_results",
+          "status": "unverified"
+        },
+        {
+          "taskId": "9122c4c321ad7de9b1338941",
+          "year": 1990,
+          "office": "township",
+          "county": "云林县",
+          "district": "",
+          "field": "boundary_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "d25e28fae57721281108b982",
+          "year": 1990,
+          "office": "township",
+          "county": "云林县",
+          "district": "",
+          "field": "geography_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "e74737a34ef0603cd780599a",
+          "year": 1990,
+          "office": "township",
+          "county": "云林县",
+          "district": "",
+          "field": "source_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "ef5033f179d33270bcc38e64",
+          "year": 1990,
+          "office": "township",
+          "county": "云林县",
+          "district": "",
+          "field": "party",
+          "status": "unverified"
+        },
+        {
+          "taskId": "89344e1c11a09e16a0ba4caf",
+          "year": 1990,
+          "office": "township",
+          "county": "云林县",
+          "district": "",
+          "field": "gender",
+          "status": "unverified"
+        },
+        {
+          "taskId": "c10609e149b901169d340a19",
+          "year": 1990,
+          "office": "township",
+          "county": "云林县",
+          "district": "",
+          "field": "incumbent_at_election",
+          "status": "unverified"
+        }
+      ]
+    },
+    {
+      "pr": 56,
+      "scope": "existing actual area archive display, not official full results",
+      "actualRuntime": {
+        "mayor": [
+          {
+            "title": "查看原台中县年报统计",
+            "headers": [
+              "项目",
+              "数值"
+            ],
+            "rows": [
+              [
+                "选举人数",
+                733876
+              ],
+              [
+                "投票人数",
+                609061
+              ],
+              [
+                "有效票",
+                588319
+              ],
+              [
+                "无效票",
+                20742
+              ],
+              [
+                "候选人数",
+                2
+              ],
+              [
+                "当选人数",
+                1
+              ]
+            ],
+            "links": [
+              [
+                "91年统计要览",
+                "https://www.dbas.taichung.gov.tw/media/296525/91%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf"
+              ],
+              [
+                "92年统计要览",
+                "https://www.dbas.taichung.gov.tw/media/296526/92%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf"
+              ],
+              [
+                "95年统计要览",
+                "https://www.dbas.taichung.gov.tw/media/296502/95%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf"
+              ]
+            ]
+          }
+        ],
+        "council": [
+          {
+            "title": "查看原台中县年报统计",
+            "headers": [
+              "项目",
+              "数值"
+            ],
+            "rows": [
+              [
+                "选举人数",
+                736454
+              ],
+              [
+                "投票人数",
+                599625
+              ],
+              [
+                "有效票",
+                583767
+              ],
+              [
+                "无效票",
+                15858
+              ],
+              [
+                "候选人数",
+                122
+              ],
+              [
+                "当选人数",
+                55
+              ]
+            ],
+            "links": [
+              [
+                "91年统计要览",
+                "https://www.dbas.taichung.gov.tw/media/296525/91%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf"
+              ],
+              [
+                "92年统计要览",
+                "https://www.dbas.taichung.gov.tw/media/296526/92%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf"
+              ],
+              [
+                "95年统计要览",
+                "https://www.dbas.taichung.gov.tw/media/296502/95%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf"
+              ]
+            ]
+          },
+          {
+            "title": "原台中县届期名册",
+            "headers": [
+              "姓名"
+            ],
+            "rows": [
+              [
+                "林敏霖"
+              ],
+              [
+                "何泗聪"
+              ],
+              [
+                "林丰喜"
+              ],
+              [
+                "刘剑成"
+              ],
+              [
+                "张富田"
+              ],
+              [
+                "张瀞分"
+              ],
+              [
+                "陈丽懿"
+              ],
+              [
+                "张庆垣"
+              ],
+              [
+                "刘松梧"
+              ],
+              [
+                "张朝旺"
+              ],
+              [
+                "赖茂雄"
+              ],
+              [
+                "张立杰"
+              ],
+              [
+                "林森田"
+              ],
+              [
+                "赖镇元"
+              ],
+              [
+                "张献能"
+              ],
+              [
+                "林清标"
+              ],
+              [
+                "王荣贤"
+              ],
+              [
+                "李素贞"
+              ],
+              [
+                "李光铭"
+              ],
+              [
+                "陈清祥"
+              ],
+              [
+                "谢震颖"
+              ],
+              [
+                "林刘碧霞"
+              ],
+              [
+                "李月梅"
+              ],
+              [
+                "叶石头"
+              ],
+              [
+                "杨永昌"
+              ],
+              [
+                "张瑞义"
+              ],
+              [
+                "陈世邦"
+              ],
+              [
+                "林素真"
+              ],
+              [
+                "吴文卿"
+              ],
+              [
+                "吴钦赐"
+              ],
+              [
+                "王戴春满"
+              ],
+              [
+                "尤世景"
+              ],
+              [
+                "纪蔡月仙"
+              ],
+              [
+                "杨紫宗"
+              ],
+              [
+                "陈敏政"
+              ],
+              [
+                "许赐雄"
+              ],
+              [
+                "刘进旺"
+              ],
+              [
+                "谢苍海"
+              ],
+              [
+                "魏健三"
+              ],
+              [
+                "张胜雄"
+              ],
+              [
+                "蓝绣凤"
+              ],
+              [
+                "廖淑琬"
+              ],
+              [
+                "卢冠甫"
+              ],
+              [
+                "黄裕洋"
+              ],
+              [
+                "陈玉雪"
+              ],
+              [
+                "丛树林"
+              ],
+              [
+                "江胜雄"
+              ],
+              [
+                "曾镜融"
+              ],
+              [
+                "戴万福"
+              ],
+              [
+                "谢祖恩"
+              ],
+              [
+                "林耀钦"
+              ],
+              [
+                "陈俊哲"
+              ],
+              [
+                "林亲民"
+              ],
+              [
+                "陈文书"
+              ],
+              [
+                "陈和贵"
+              ]
+            ],
+            "links": [
+              [
+                "议会名录",
+                "https://www.tccc.gov.tw/wb_history02.asp?cno=152&zno=160"
+              ],
+              [
+                "议会回顾专辑",
+                "https://www.tccc.gov.tw/ebook/tcv02/mobile/index.html"
+              ]
+            ]
+          }
+        ],
+        "city": [
+          {
+            "title": "原台中市届期名册",
+            "headers": [
+              "姓名"
+            ],
+            "rows": [
+              [
+                "张宏年"
+              ],
+              [
+                "林清华"
+              ],
+              [
+                "李明宪"
+              ],
+              [
+                "江宗杜"
+              ],
+              [
+                "庄乃慧"
+              ],
+              [
+                "张德荣"
+              ],
+              [
+                "张雪惠"
+              ],
+              [
+                "林永安"
+              ],
+              [
+                "赖国华"
+              ],
+              [
+                "廖述嘉"
+              ],
+              [
+                "陈有江"
+              ],
+              [
+                "郭晏生"
+              ],
+              [
+                "蓝澄雄"
+              ],
+              [
+                "赖登铜"
+              ],
+              [
+                "纪岳杉"
+              ],
+              [
+                "陈天汶"
+              ],
+              [
+                "高慧"
+              ],
+              [
+                "刘清庚"
+              ],
+              [
+                "林仁德"
+              ],
+              [
+                "林长生"
+              ],
+              [
+                "王世勋"
+              ],
+              [
+                "林张久美"
+              ],
+              [
+                "周赐斌"
+              ],
+              [
+                "柯隆鹏"
+              ],
+              [
+                "颜英男"
+              ],
+              [
+                "张廖贵专"
+              ],
+              [
+                "廖松柏"
+              ],
+              [
+                "陈阿水"
+              ],
+              [
+                "廖学澍"
+              ],
+              [
+                "张国辉"
+              ],
+              [
+                "刘文庆"
+              ],
+              [
+                "刘水元"
+              ],
+              [
+                "陈三井"
+              ],
+              [
+                "曾坤炳"
+              ],
+              [
+                "王素端"
+              ],
+              [
+                "赖俊铭"
+              ],
+              [
+                "陈武雄"
+              ],
+              [
+                "赖荣园"
+              ],
+              [
+                "赖天龙"
+              ],
+              [
+                "刘春财"
+              ],
+              [
+                "林永能"
+              ],
+              [
+                "何时雄"
+              ],
+              [
+                "朱蕙兰"
+              ]
+            ],
+            "links": [
+              [
+                "议会名录",
+                "https://www.tccc.gov.tw/wb_history02.asp?cno=152&zno=161"
+              ]
+            ]
+          }
+        ],
+        "township": [
+          {
+            "title": "查看原台中县年报统计",
+            "headers": [
+              "项目",
+              "数值"
+            ],
+            "rows": [
+              [
+                "选举人数",
+                728178
+              ],
+              [
+                "投票人数",
+                594868
+              ],
+              [
+                "有效票",
+                573014
+              ],
+              [
+                "无效票",
+                21854
+              ],
+              [
+                "候选人数",
+                55
+              ],
+              [
+                "当选人数",
+                null
+              ]
+            ],
+            "links": [
+              [
+                "91年统计要览",
+                "https://www.dbas.taichung.gov.tw/media/296525/91%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf"
+              ],
+              [
+                "92年统计要览",
+                "https://www.dbas.taichung.gov.tw/media/296526/92%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf"
+              ],
+              [
+                "95年统计要览",
+                "https://www.dbas.taichung.gov.tw/media/296502/95%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf"
+              ]
+            ]
+          },
+          {
+            "title": "原台中县乡镇长资料",
+            "headers": [
+              "乡镇",
+              "当选线索",
+              "票数",
+              "地方志候选姓名"
+            ],
+            "rows": [
+              [
+                "清水镇",
+                "吴金生",
+                20218,
+                "杨勇男、高育鸿、吴金生、蔡政郎、杨丁财"
+              ],
+              [
+                "龙井乡",
+                "刘瑞龙",
+                null,
+                null
+              ],
+              [
+                "大里乡",
+                "周芳村",
+                null,
+                null
+              ]
+            ],
+            "links": [
+              [
+                "清水镇",
+                "https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307"
+              ],
+              [
+                "龙井乡",
+                "https://www.taichung.gov.tw/media/267771/661416535671.pdf#page=258"
+              ],
+              [
+                "大里乡",
+                "https://www.taichung.gov.tw/media/267665/3351701771.pdf#page=29"
+              ]
+            ]
+          }
+        ]
+      },
+      "exclusions": [
+        "Three county four-stat groups + county and city term rosters55/43 + three local winners and local five-name roster/existing 20218. County and city not mixed; no votes inferred, no legal boundary. Qingshui 5 new partial tenure witnesses are separate unpublished candidate and not counted here. Original yearbook PDFs unavailable anew and historical text corroboration remains narrower."
+      ],
+      "retainedTasks": [
+        {
+          "taskId": "5f343254025a6de59845698e",
+          "year": 1989,
+          "office": "mayor",
+          "county": "原台中县",
+          "district": "",
+          "field": "town_turnout",
+          "status": "unverified"
+        },
+        {
+          "taskId": "89f7209d3f17d25f77c7647f",
+          "year": 1989,
+          "office": "mayor",
+          "county": "原台中县",
+          "district": "",
+          "field": "town_returns",
+          "status": "unverified"
+        },
+        {
+          "taskId": "1fdcd79db63444f4f37bb317",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "town_returns",
+          "status": "unverified"
+        },
+        {
+          "taskId": "297ed8fdab4ab7a8548f2437",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "ballots_cast",
+          "status": "unverified"
+        },
+        {
+          "taskId": "b079b7c349c41d2ac53796e8",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "town_returns",
+          "status": "unverified"
+        },
+        {
+          "taskId": "b9a6e3afdf0a26af1b242869",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "valid_votes",
+          "status": "unverified"
+        },
+        {
+          "taskId": "fa8b9eb8ec717a26d363ed1d",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "invalid_votes",
+          "status": "unverified"
+        },
+        {
+          "taskId": "fdb2943eed55b3513b1dff64",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "registered_voters",
+          "status": "unverified"
+        },
+        {
+          "taskId": "aef5b6277ec6e7709f901a2a",
+          "year": 1990,
+          "office": "township",
+          "county": "原台中县",
+          "district": "",
+          "field": "town_turnout",
+          "status": "unverified"
+        },
+        {
+          "taskId": "18712eb721b6541c21923ad2",
+          "year": 1989,
+          "office": "mayor",
+          "county": "原台中县",
+          "district": "",
+          "field": "source_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "9ccb8b99c05c8b71839dab07",
+          "year": 1989,
+          "office": "mayor",
+          "county": "原台中县",
+          "district": "",
+          "field": "geography_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "e70a74a21ea4023a6b666acc",
+          "year": 1989,
+          "office": "mayor",
+          "county": "原台中县",
+          "district": "",
+          "field": "boundary_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "02a6a662242f421b8e42c164",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "source_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "070ac8cb32d0da316de2bf13",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "reserved_seats",
+          "status": "unverified"
+        },
+        {
+          "taskId": "0d38b1dc56bc8dd45445386f",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "independent_roster",
+          "status": "unverified"
+        },
+        {
+          "taskId": "1a36c516f7449c55fa07f496",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "party",
+          "status": "unverified"
+        },
+        {
+          "taskId": "1b46bdcb43e6544ac7de5e19",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "candidate_results",
+          "status": "unverified"
+        },
+        {
+          "taskId": "321903fb5f85f9e68731b8d2",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "district_scope",
+          "status": "unverified"
+        },
+        {
+          "taskId": "45cbaca82893504400cdc81a",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "elected",
+          "status": "unverified"
+        },
+        {
+          "taskId": "52f5ebe53fb2e7fc5493a753",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "party",
+          "status": "unverified"
+        },
+        {
+          "taskId": "54c67c3074e74ff632a3be7a",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "elected",
+          "status": "unverified"
+        },
+        {
+          "taskId": "6f57931fbea4e54fa8ddc054",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "geography_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "92e8a12d5a59857f05715486",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "candidate_results",
+          "status": "unverified"
+        },
+        {
+          "taskId": "9b2e05c248db8c34c51709bd",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "geography_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "adee677da7318011570a9d3c",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "ballot_number",
+          "status": "unverified"
+        },
+        {
+          "taskId": "b1ec45092d179103c52e8574",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "reserved_seats",
+          "status": "unverified"
+        },
+        {
+          "taskId": "c0ec0654a31f1268596cb3a8",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "boundary_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "c1b8ded51618f35fdac8b529",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "district_scope",
+          "status": "unverified"
+        },
+        {
+          "taskId": "ce63a9655b92a15aa5f7d980",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "independent_roster",
+          "status": "unverified"
+        },
+        {
+          "taskId": "e0114c4671983c031efe76c7",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "source_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "e2cf033036e076ba29208f6f",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "ballot_number",
+          "status": "unverified"
+        },
+        {
+          "taskId": "f9865ea2244fb2fd8eafc60b",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "boundary_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "209dea10f1ca17f5544b5ee8",
+          "year": 1990,
+          "office": "township",
+          "county": "原台中县",
+          "district": "",
+          "field": "candidate_results",
+          "status": "unverified"
+        },
+        {
+          "taskId": "46ac94a02cb0be1ab59c3b30",
+          "year": 1990,
+          "office": "township",
+          "county": "原台中县",
+          "district": "",
+          "field": "independent_roster",
+          "status": "unverified"
+        },
+        {
+          "taskId": "73bed443423264a77f0921ea",
+          "year": 1990,
+          "office": "township",
+          "county": "原台中县",
+          "district": "",
+          "field": "source_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "9bdd664593b307a16809774a",
+          "year": 1990,
+          "office": "township",
+          "county": "原台中县",
+          "district": "",
+          "field": "geography_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "be324c958f98ca9a8b7825b0",
+          "year": 1990,
+          "office": "township",
+          "county": "原台中县",
+          "district": "",
+          "field": "party",
+          "status": "unverified"
+        },
+        {
+          "taskId": "e5bd4b0b70a240fc36485f01",
+          "year": 1990,
+          "office": "township",
+          "county": "原台中县",
+          "district": "",
+          "field": "boundary_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "67ab5fd8b9e9d4cca96ba1e7",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "gender",
+          "status": "unverified"
+        },
+        {
+          "taskId": "7cc185c940ba5cf757c8a00d",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中县",
+          "district": "",
+          "field": "incumbent_at_election",
+          "status": "unverified"
+        },
+        {
+          "taskId": "8fea287393877c12086e1f9f",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "gender",
+          "status": "unverified"
+        },
+        {
+          "taskId": "96adabd2affbbbe888cf9d89",
+          "year": 1990,
+          "office": "council",
+          "county": "原台中市",
+          "district": "",
+          "field": "incumbent_at_election",
+          "status": "unverified"
+        },
+        {
+          "taskId": "187688f60f9a018ceb386f6a",
+          "year": 1990,
+          "office": "township",
+          "county": "原台中县",
+          "district": "",
+          "field": "incumbent_at_election",
+          "status": "unverified"
+        },
+        {
+          "taskId": "f00f5ac2dce0619989d4047e",
+          "year": 1990,
+          "office": "township",
+          "county": "原台中县",
+          "district": "",
+          "field": "gender",
+          "status": "unverified"
+        }
+      ]
+    },
+    {
+      "pr": 61,
+      "scope": "actual archive table of original signed winners",
+      "actualRuntime": {
+        "section": {
+          "title": "花莲县正式当选人名册",
+          "headers": [
+            "选区",
+            "姓名",
+            "性别",
+            "明确推荐",
+            "原印页"
+          ],
+          "rows": [
+            [
+              1,
+              "魏东河",
+              "男",
+              "待核",
+              49
+            ],
+            [
+              1,
+              "杨清风",
+              "男",
+              "中国国民党",
+              49
+            ],
+            [
+              1,
+              "杨文值",
+              "男",
+              "待核",
+              49
+            ],
+            [
+              1,
+              "俞传旺",
+              "男",
+              "中国国民党",
+              49
+            ],
+            [
+              1,
+              "蔡文景",
+              "男",
+              "中国国民党",
+              49
+            ],
+            [
+              1,
+              "蒋顺荣",
+              "男",
+              "中国国民党",
+              49
+            ],
+            [
+              1,
+              "卢博基",
+              "男",
+              "民主进步党",
+              50
+            ],
+            [
+              1,
+              "林仁德",
+              "男",
+              "待核",
+              50
+            ],
+            [
+              1,
+              "陈秀芬",
+              "女",
+              "待核",
+              50
+            ],
+            [
+              2,
+              "郭顺雄",
+              "男",
+              "待核",
+              50
+            ],
+            [
+              3,
+              "徐松海",
+              "男",
+              "中国国民党",
+              50
+            ],
+            [
+              3,
+              "李传芳",
+              "男",
+              "中国国民党",
+              50
+            ],
+            [
+              3,
+              "庄茂荣",
+              "男",
+              "待核",
+              50
+            ],
+            [
+              3,
+              "吴胜复",
+              "男",
+              "待核",
+              50
+            ],
+            [
+              3,
+              "邵金凤",
+              "女",
+              "中国国民党",
+              51
+            ],
+            [
+              3,
+              "傅素娇",
+              "女",
+              "中国国民党",
+              51
+            ],
+            [
+              3,
+              "张怀文",
+              "女",
+              "待核",
+              51
+            ],
+            [
+              3,
+              "徐光荣",
+              "男",
+              "中国国民党",
+              51
+            ],
+            [
+              4,
+              "林信成",
+              "男",
+              "中国国民党",
+              51
+            ],
+            [
+              4,
+              "阎廷相",
+              "男",
+              "中国国民党",
+              51
+            ],
+            [
+              4,
+              "邱创瑞",
+              "男",
+              "待核",
+              51
+            ],
+            [
+              4,
+              "涂丁财",
+              "男",
+              "中国国民党",
+              51
+            ],
+            [
+              4,
+              "高淑惠",
+              "女",
+              "待核",
+              52
+            ],
+            [
+              5,
+              "林德华",
+              "男",
+              "待核",
+              52
+            ],
+            [
+              5,
+              "曾玉霞",
+              "女",
+              "待核",
+              52
+            ],
+            [
+              6,
+              "周广辉",
+              "男",
+              "中国国民党",
+              52
+            ],
+            [
+              6,
+              "高金万",
+              "男",
+              "待核",
+              52
+            ],
+            [
+              6,
+              "张政治",
+              "男",
+              "待核",
+              52
+            ],
+            [
+              7,
+              "周福生",
+              "男",
+              "待核",
+              52
+            ],
+            [
+              7,
+              "林文贤",
+              "男",
+              "中国国民党",
+              52
+            ],
+            [
+              8,
+              "潘文山",
+              "男",
+              "中国国民党",
+              53
+            ],
+            [
+              9,
+              "温木水",
+              "男",
+              "待核",
+              53
+            ],
+            [
+              10,
+              "金弘谦",
+              "男",
+              "中国国民党",
+              53
+            ]
+          ],
+          "links": [
+            [
+              "议事录当选人名册",
+              "https://hlcc.digital.th.gov.tw/query.php?act=search&Query_Field=kw&Query_String=%E7%95%B6%E9%81%B8%E4%BA%BA"
+            ],
+            [
+              "112年统计年报",
+              "https://as.hl.gov.tw/Detail_sp/992240f521334429a2a90c1c6c78b35d"
+            ]
+          ]
+        },
+        "metrics": [
+          {
+            "group": "identity",
+            "label": "花莲县正式当选名册姓名、性别",
+            "complete": 33,
+            "total": 33
+          },
+          {
+            "group": "identity",
+            "label": "花莲县原印明确正式推荐",
+            "complete": 17,
+            "total": 33
+          }
+        ],
+        "status": "partial_verified"
+      },
+      "exclusions": [
+        "All33 current table rows across10 districts, 27 male6 female and17 explicit printed recommendations present. All38 nonwinner identities, full candidate votes, numbers, election-day incumbency, unprinted recommendation and legal boundary still unresolved."
+      ],
+      "retainedTasks": [
+        {
+          "taskId": "817327469e4a2ad93c9cb7a6",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "district_turnout",
+          "status": "unverified"
+        },
+        {
+          "taskId": "dde388b9e6eff1c51a6cc976",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "town_returns",
+          "status": "unverified"
+        },
+        {
+          "taskId": "098b6af120f9d4e4f6941993",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "independent_roster",
+          "status": "unverified"
+        },
+        {
+          "taskId": "4b19df602cc51dd2eb22ff41",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "reserved_seats",
+          "status": "unverified"
+        },
+        {
+          "taskId": "74cade4ba1367a10a8a7633d",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "district_scope",
+          "status": "unverified"
+        },
+        {
+          "taskId": "84bac37ad779dcdf05d92fa4",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "boundary_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "9ef833c71b1537227e95e731",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "geography_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "adcfc0001e03776b212be208",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "ballot_number",
+          "status": "unverified"
+        },
+        {
+          "taskId": "d3db2e2190cb91ae006a8f16",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "party",
+          "status": "unverified"
+        },
+        {
+          "taskId": "e25196ee77a09afc40b70493",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "source_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "fe98ede6754786eb94499612",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "candidate_results",
+          "status": "unverified"
+        },
+        {
+          "taskId": "589fcfe7c5b3d97e83245ab6",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "gender",
+          "status": "unverified"
+        },
+        {
+          "taskId": "818e31b89c1ff9a5fe6558a2",
+          "year": 1990,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "incumbent_at_election",
+          "status": "unverified"
+        }
+      ]
+    },
+    {
+      "pr": 62,
+      "scope": "actual 32 exact original elected identity checks, one unresolved name variant",
+      "actualRuntime": {
+        "checks": 32,
+        "entry": {
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "sourceConflict": true,
+          "sourceConflictReference": "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-13-01/024c-13-01-0033.jpg",
+          "conflictNote": "1994花莲县正式当选名册33人，32人姓名、选区、性别及当选身份与现档相符；第5区印19页曾玉蘭／现档2号曾玉霞异文待当届选委会原票表裁定。不替换姓名、不增席，不据党籍推正式推荐。",
+          "rosterVerificationReport": "sources/history-expansion/research/1994-hualien-council-roster-check/reconciliation.json"
+        },
+        "rows": [
+          {
+            "original": "魏東河",
+            "sourceDistrict": 1,
+            "actualName": "魏東河",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "11",
+            "actualIncumbent": true,
+            "votes": 4777
+          },
+          {
+            "original": "盧博基",
+            "sourceDistrict": 1,
+            "actualName": "盧博基",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "18",
+            "actualIncumbent": true,
+            "votes": 3934
+          },
+          {
+            "original": "蔡文景",
+            "sourceDistrict": 1,
+            "actualName": "蔡文景",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "5",
+            "actualIncumbent": true,
+            "votes": 3866
+          },
+          {
+            "original": "林鳳旋",
+            "sourceDistrict": 1,
+            "actualName": "林鳳旋",
+            "actualGender": "女",
+            "actualElected": true,
+            "sourceGender": "女",
+            "sourceElected": true,
+            "ballot": "21",
+            "actualIncumbent": null,
+            "votes": 3239
+          },
+          {
+            "original": "林連明",
+            "sourceDistrict": 1,
+            "actualName": "林連明",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "8",
+            "actualIncumbent": false,
+            "votes": 2885
+          },
+          {
+            "original": "黃照平",
+            "sourceDistrict": 1,
+            "actualName": "黃照平",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "1",
+            "actualIncumbent": null,
+            "votes": 2764
+          },
+          {
+            "original": "陳俊華",
+            "sourceDistrict": 1,
+            "actualName": "陳俊華",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "24",
+            "actualIncumbent": null,
+            "votes": 2724
+          },
+          {
+            "original": "蔣順榮",
+            "sourceDistrict": 1,
+            "actualName": "蔣順榮",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "13",
+            "actualIncumbent": true,
+            "votes": 2286
+          },
+          {
+            "original": "林仁德",
+            "sourceDistrict": 1,
+            "actualName": "林仁德",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "2",
+            "actualIncumbent": true,
+            "votes": 2145
+          },
+          {
+            "original": "郭順雄",
+            "sourceDistrict": 2,
+            "actualName": "郭順雄",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "3",
+            "actualIncumbent": true,
+            "votes": 2045
+          },
+          {
+            "original": "林榮亮",
+            "sourceDistrict": 2,
+            "actualName": "林榮亮",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "5",
+            "actualIncumbent": null,
+            "votes": 1970
+          },
+          {
+            "original": "張懷文",
+            "sourceDistrict": 3,
+            "actualName": "張懷文",
+            "actualGender": "女",
+            "actualElected": true,
+            "sourceGender": "女",
+            "sourceElected": true,
+            "ballot": "8",
+            "actualIncumbent": true,
+            "votes": 4729
+          },
+          {
+            "original": "徐永滿",
+            "sourceDistrict": 3,
+            "actualName": "徐永滿",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "10",
+            "actualIncumbent": false,
+            "votes": 4465
+          },
+          {
+            "original": "田智宣",
+            "sourceDistrict": 3,
+            "actualName": "田智宣",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "5",
+            "actualIncumbent": false,
+            "votes": 4296
+          },
+          {
+            "original": "饒瑞銅",
+            "sourceDistrict": 3,
+            "actualName": "饒瑞銅",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "3",
+            "actualIncumbent": null,
+            "votes": 3983
+          },
+          {
+            "original": "張德騫",
+            "sourceDistrict": 3,
+            "actualName": "張德騫",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "9",
+            "actualIncumbent": null,
+            "votes": 3929
+          },
+          {
+            "original": "吳勝復",
+            "sourceDistrict": 3,
+            "actualName": "吳勝復",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "13",
+            "actualIncumbent": true,
+            "votes": 3885
+          },
+          {
+            "original": "徐光榮",
+            "sourceDistrict": 3,
+            "actualName": "徐光榮",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "14",
+            "actualIncumbent": true,
+            "votes": 3572
+          },
+          {
+            "original": "邵金鳳",
+            "sourceDistrict": 3,
+            "actualName": "邵金鳳",
+            "actualGender": "女",
+            "actualElected": true,
+            "sourceGender": "女",
+            "sourceElected": true,
+            "ballot": "1",
+            "actualIncumbent": true,
+            "votes": 3438
+          },
+          {
+            "original": "閻廷相",
+            "sourceDistrict": 4,
+            "actualName": "閻廷相",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "2",
+            "actualIncumbent": true,
+            "votes": 4056
+          },
+          {
+            "original": "鄧國祥",
+            "sourceDistrict": 4,
+            "actualName": "鄧國祥",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "4",
+            "actualIncumbent": null,
+            "votes": 3743
+          },
+          {
+            "original": "高淑惠",
+            "sourceDistrict": 4,
+            "actualName": "高淑惠",
+            "actualGender": "女",
+            "actualElected": true,
+            "sourceGender": "女",
+            "sourceElected": true,
+            "ballot": "7",
+            "actualIncumbent": true,
+            "votes": 3388
+          },
+          {
+            "original": "林信成",
+            "sourceDistrict": 4,
+            "actualName": "林信成",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "8",
+            "actualIncumbent": true,
+            "votes": 3167
+          },
+          {
+            "original": "曾玉蘭",
+            "sourceDistrict": 5,
+            "actualName": "曾玉霞",
+            "actualGender": "女",
+            "actualElected": true,
+            "sourceGender": "女",
+            "sourceElected": true,
+            "ballot": "2",
+            "actualIncumbent": true,
+            "votes": 1618
+          },
+          {
+            "original": "林德華",
+            "sourceDistrict": 5,
+            "actualName": "林德華",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "5",
+            "actualIncumbent": true,
+            "votes": 1335
+          },
+          {
+            "original": "張政治",
+            "sourceDistrict": 6,
+            "actualName": "張政治",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "3",
+            "actualIncumbent": true,
+            "votes": 1254
+          },
+          {
+            "original": "孫永昌",
+            "sourceDistrict": 6,
+            "actualName": "孫永昌",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "1",
+            "actualIncumbent": false,
+            "votes": 1176
+          },
+          {
+            "original": "楊德金",
+            "sourceDistrict": 6,
+            "actualName": "楊德金",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "4",
+            "actualIncumbent": false,
+            "votes": 1119
+          },
+          {
+            "original": "葉志生",
+            "sourceDistrict": 7,
+            "actualName": "葉志生",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "3",
+            "actualIncumbent": null,
+            "votes": 1284
+          },
+          {
+            "original": "陳慶福",
+            "sourceDistrict": 7,
+            "actualName": "陳慶福",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "2",
+            "actualIncumbent": null,
+            "votes": 1104
+          },
+          {
+            "original": "游炳龍",
+            "sourceDistrict": 8,
+            "actualName": "游炳龍",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "1",
+            "actualIncumbent": null,
+            "votes": 1596
+          },
+          {
+            "original": "林榮輝",
+            "sourceDistrict": 9,
+            "actualName": "林榮輝",
+            "actualGender": "男",
+            "actualElected": true,
+            "sourceGender": "男",
+            "sourceElected": true,
+            "ballot": "2",
+            "actualIncumbent": null,
+            "votes": 1372
+          },
+          {
+            "original": "柯真珠",
+            "sourceDistrict": 10,
+            "actualName": "柯真珠",
+            "actualGender": "女",
+            "actualElected": true,
+            "sourceGender": "女",
+            "sourceElected": true,
+            "ballot": "3",
+            "actualIncumbent": null,
+            "votes": 893
+          }
+        ],
+        "allExact32": 32,
+        "variant": [
+          {
+            "original": "曾玉蘭",
+            "sourceDistrict": 5,
+            "actualName": "曾玉霞",
+            "actualGender": "女",
+            "actualElected": true,
+            "sourceGender": "女",
+            "sourceElected": true,
+            "ballot": "2",
+            "actualIncumbent": true,
+            "votes": 1618
+          }
+        ]
+      },
+      "exclusions": [
+        "Original roster 33, actual32 same names, gender, district and elected; source D5 曾玉蘭 vs actual 曾玉霞 #2 1618 female elected true, incumbent true existing independent proof. Name conflict remains sourceConflict true, no second person or party/ballot inference, formal signed original result needed."
+      ],
+      "retainedTasks": [
+        {
+          "taskId": "018bce079facfde9d173fbe0",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第5选举区",
+          "field": "council_town_returns",
+          "status": "missing"
+        },
+        {
+          "taskId": "285320634c37180835ce9655",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第8选举区",
+          "field": "council_town_returns",
+          "status": "missing"
+        },
+        {
+          "taskId": "2be947c5a27105cf0df08647",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "boundary_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "31fa912da575c546906adafd",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第4选举区",
+          "field": "council_town_returns",
+          "status": "missing"
+        },
+        {
+          "taskId": "4e142f1a5667e6716774f2c8",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第3选举区",
+          "field": "council_town_returns",
+          "status": "missing"
+        },
+        {
+          "taskId": "517aa059d43e3e911c1482a0",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第7选举区",
+          "field": "council_town_returns",
+          "status": "missing"
+        },
+        {
+          "taskId": "5797310460246b8417d4768d",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第9选举区",
+          "field": "council_town_returns",
+          "status": "missing"
+        },
+        {
+          "taskId": "8d7a62e8bfaaca02ba246cc7",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第2选举区",
+          "field": "council_town_returns",
+          "status": "missing"
+        },
+        {
+          "taskId": "b4ccbdc8144cfa60cbb25868",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "independent_roster",
+          "status": "unverified"
+        },
+        {
+          "taskId": "d8a501b360cbb9066b5da692",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "source_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "df3db4b8259acaca276793da",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "source_conflict",
+          "status": "conflict"
+        },
+        {
+          "taskId": "e7dcb562093c1fac6dbb68b1",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第10选举区",
+          "field": "council_town_returns",
+          "status": "missing"
+        },
+        {
+          "taskId": "fcc8e3485c6a0f794b85d39e",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第6选举区",
+          "field": "council_town_returns",
+          "status": "missing"
+        },
+        {
+          "taskId": "fd6461d9fcddf0eb6dc3fa01",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "",
+          "field": "geography_verification",
+          "status": "unverified"
+        },
+        {
+          "taskId": "06194ebf36e206cd4857d422",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "09eea6d731d63ade9f51ab7b",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第5选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "0e75fd3f0fc096cb62939199",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第6选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "0ee5955a31bc8418cd643330",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第10选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "10ecbd40477448642e751071",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第10选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "115cbc1b21e8a198866631fb",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第7选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "16891eaf8edbe72c4117dda9",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "19bf3c2755d593e2a2dd515c",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第6选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "2600d9d9313b8261b7261a8d",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第10选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "276295c4323617a3779e181f",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第3选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "3002f716767b678febe80a17",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "3156be3076118cc0b9269ec6",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第2选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "3644182f08a9a944a1547d80",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第8选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "3e4fe769a3129a57a34e2292",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第3选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "3f7807c4483e337e0f92f79f",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第5选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "42ccf96bc586efd6fac28dc0",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第4选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "46897d3c43fb540a8474c814",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "4a5d6e077e5fe94a5251e680",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "4a75d5472b4f694a692d50fb",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第5选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "4b0acfad1e1833a22f530f9b",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "5188e0c5d9dbbbd5e1bf6122",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第3选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "53fdcb5e02b2321a4a78b754",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第2选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "59ceb1a454947650f17768ab",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第2选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "5e2c0b0344676a7369c9fab5",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第2选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "614f3b4400958bf41eb84c1b",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第6选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "642e09f300f7856b9889fa69",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "65a4163d4af41af88cabf9ea",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "6777b0b8f89f660f8eab32df",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第5选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "71f5b11e71c123f07808ff22",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第3选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "7ce3f7af1b163aa3c3400a3c",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第3选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "85b822c50acfe77c7627d591",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第10选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "866b129fd6c005f1a723b995",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第8选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "885d5654161b357f83c33015",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第3选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "88d13d75d3d265c43fe89e3c",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第4选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "9bf74522951f37c25802aeae",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第8选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "a009edc092006ac28856b62a",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第4选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "a1ed0221105912fbd6505de9",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "a7c9fd053f794d8cd02b988a",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第8选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "a818bc4d150e5fba7c964ce7",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第3选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "aedca5ac4f7c9fde8d3a0465",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第6选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "bc9ce87aba0587983c44abfd",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "c4a368fc67a6397beb6a9b7f",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "cc8057c8f9c1d70ed2f60b7a",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第8选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "ce79b18a99517d692e38123a",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第3选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "cf30b16f267387944c5f8a52",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第2选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "d17e3e479f1690e9ee659ac9",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "dcfa79ed075c0df0663c8714",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "e07568e47d0ad1165bb4bdbb",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第7选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "ed50a907faec3d1571f21959",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "f25ad76d21d45fd726a8d821",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "f33da57dff6f1275f04e8ab1",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第9选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "f5c0cd20258f9fc0f80466de",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第4选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "f5c9505383c15b11309740f7",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第7选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "f7629c2befe37120d0054e1a",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第8选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        },
+        {
+          "taskId": "f84e5cd0789dd09bb2063f2e",
+          "year": 1994,
+          "office": "council",
+          "county": "花莲县",
+          "district": "第1选举区",
+          "field": "incumbent_at_election",
+          "status": "missing"
+        }
+      ]
+    }
+  ],
+  "open460": {
+    "head": "d9d658babbfd1d9f7ff4e5181c97d348d7f139e5",
+    "files": [
+      {
+        "path": "reports/research-handoffs/1994-yunlin-nomination-identity.md",
+        "originalBlob": "b9ca173e4be6d49e7a9f0b648256590a18dc060a",
+        "baselineBlob": null
+      },
+      {
+        "path": "sources/history-expansion/research/1994-yunlin-nomination-identity/evidence.json",
+        "originalBlob": "40378858f9db347c32b7366b6c77369efe8545d3",
+        "baselineBlob": null
+      },
+      {
+        "path": "sources/history-expansion/research/1994-yunlin-nomination-identity/verify.py",
+        "originalBlob": "d402512b16e9c31b641f2dc53cc37b2b0e736ffe",
+        "baselineBlob": null
+      }
+    ],
+    "originalReplay": [
+      {
+        "url": "https://alumnusntue.ntue.edu.tw/p/405-1020-11066,c1992.php?Lang=zh-tw",
+        "sha": "98812366366e1805759a2bb59b45f9f57ff254802431d3977a957cec268fdbb1",
+        "status": 200,
+        "bytes": 27455,
+        "shaActual": "9190a0e2139b4bcd510af59c008460957771637c87f4b963b13bfa8a30b76fe4",
+        "exact": false,
+        "text": "ent; margin: 0px; padding: 0px; outline: 0px; vertical-align: top;\">經十個月後適逢鎮長選舉,被民進黨徵召參選第十二屆西螺鎮長,當選任職迄今</b></p>\n</div>\n<p>&nbsp;</p>\n</div>\n\t\n\t\n\t\n</div>\n\n\n\n\n\n\t\t</div>\n\t</section>\n\t"
+      },
+      {
+        "url": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E4%BA%8C%E5%B4%99%E9%84%89/1118%E4%BA%8C%E5%B4%99-%E6%9D%91%E9%95%B7%20%E5%85%AC%E5%A0%B1.pdf",
+        "sha": "85b33b08fd6564cacfa12abf5325c9a2aae5cd8a7411c4964eb29d408c862c71",
+        "status": 200,
+        "bytes": 42834892,
+        "shaActual": "85b33b08fd6564cacfa12abf5325c9a2aae5cd8a7411c4964eb29d408c862c71",
+        "exact": true,
+        "text": "\f"
+      }
+    ],
+    "actualWinner": [
+      {
+        "town": "西螺鎮",
+        "name": "林中禮",
+        "gender": "男",
+        "incumbent_at_election": false,
+        "incumbent_method": "official_election_summary_secondary_term_roster",
+        "previous_term_holder": "程錦崙",
+        "votes": null,
+        "ballot_number": null,
+        "party_recommendation": null,
+        "source_url": "https://www.hsilo.gov.tw/class1/%E7%B5%B1%E8%A8%88%E5%B0%88%E5%8D%80/02_%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E5%85%AC%E6%89%80%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1/%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE111%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1%20%281130918%E4%BF%AE%E6%AD%A3%29.pdf",
+        "incumbent_source_url": "https://www.hsilo.gov.tw/class1/%E7%B5%B1%E8%A8%88%E5%B0%88%E5%8D%80/02_%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E5%85%AC%E6%89%80%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1/%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE111%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1%20%281130918%E4%BF%AE%E6%AD%A3%29.pdf",
+        "incumbent_source_locator": "既有公所統計年報前屆當選程錦崙，歷任首長表第10、11屆程錦崙、第12屆林中禮。",
+        "incumbent_limitation": "依相鄰任期、公開履歷或前次當選記錄核對，並非逐日任免證明；若有代理、停職或補選資料須再核。",
+        "incumbent_corroboration_url": "https://zh.wikipedia.org/wiki/西螺鎮"
+      },
+      {
+        "town": "二崙鄉",
+        "name": "鍾合郎",
+        "gender": "男",
+        "incumbent_at_election": null,
+        "votes": null,
+        "ballot_number": null,
+        "party_recommendation": null,
+        "birth_year": 1962,
+        "birth_year_source_url": "https://votetw.com/data/candidate/鍾合郎",
+        "birth_year_source_locator": "1998/2002/2005 same-town candidate records agree; 2026 official village bulletin also lists ROC 51 and former 12th township mayor. PDF text readable; screenshot unavailable.",
+        "birth_year_method": "cross_record_identity_year_only"
+      }
+    ],
+    "remainingOriginalTaskKeys": [
+      "8cad5a27f78ab6403a025796",
+      "4b2dbeaafc156fd2b47da18d"
+    ],
+    "reason": "Original 3 files absent main; direct first-person same-election claimed solicitation matches but formal recommendation null; later 2026 PDF bytes exact and previously used for name continuity/sex and birth year, no 1994 votes/number recommendation or incumbent inferred. Not fully original delivery adopted, no closure."
+  },
+  "netNewFormalFields": 0,
+  "netNewMaps": 0,
+  "netTaskDelta": 0,
+  "closureApproved": false,
+  "actualFormalBaseline": {
+    "commit": "62150ca40eb12524377ec979899539ae60676186",
+    "tree": "1778ee655d9881919ea63ed31645ae11510e08cd",
+    "releasePR": 1410,
+    "deployStatus": "pending at observed check"
+  },
+  "actualPublicBaseline": {
+    "commit": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+    "all8PublicFilesExact": true,
+    "priorRuntimePins": [
+      {
+        "path": "history-local.js",
+        "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+        "actualPublicBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+        "exact": true
+      },
+      {
+        "path": "history-coverage.js",
+        "blob": "6743540398131eba167bb7f1c22f74012648c086",
+        "actualPublicBlob": "6743540398131eba167bb7f1c22f74012648c086",
+        "exact": true
+      },
+      {
+        "path": "assets/history-local-1994-council.json",
+        "blob": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+        "actualPublicBlob": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+        "exact": true
+      }
+    ],
+    "actualV8OldScopeComparison": [
+      {
+        "office": "mayor",
+        "county": "原台中县",
+        "field": "centralEarlySections",
+        "oldActualExactToCurrent": true,
+        "oldPresent": true,
+        "currentPresent": true
+      },
+      {
+        "office": "council",
+        "county": "南投县",
+        "field": "earlyResearch",
+        "oldActualExactToCurrent": true,
+        "oldPresent": true,
+        "currentPresent": true
+      },
+      {
+        "office": "council",
+        "county": "云林县",
+        "field": "earlyResearch",
+        "oldActualExactToCurrent": true,
+        "oldPresent": true,
+        "currentPresent": true
+      },
+      {
+        "office": "township",
+        "county": "云林县",
+        "field": "earlyResearch",
+        "oldActualExactToCurrent": true,
+        "oldPresent": true,
+        "currentPresent": true
+      },
+      {
+        "office": "council",
+        "county": "原台中县",
+        "field": "centralEarlySections",
+        "oldActualExactToCurrent": true,
+        "oldPresent": true,
+        "currentPresent": true
+      },
+      {
+        "office": "council",
+        "county": "原台中市",
+        "field": "centralEarlySections",
+        "oldActualExactToCurrent": true,
+        "oldPresent": true,
+        "currentPresent": true
+      },
+      {
+        "office": "township",
+        "county": "原台中县",
+        "field": "centralEarlySections",
+        "oldActualExactToCurrent": true,
+        "oldPresent": true,
+        "currentPresent": true
+      },
+      {
+        "office": "council",
+        "county": "花莲县",
+        "field": "centralEarlySections",
+        "oldActualExactToCurrent": true,
+        "oldPresent": true,
+        "currentPresent": true
+      }
+    ],
+    "actualV8OldHualien1994": {
+      "checks": 32,
+      "oldRowsExact": true,
+      "oldEntryExact": true,
+      "oldVariant": [
+        {
+          "original": "曾玉蘭",
+          "sourceDistrict": 5,
+          "actualName": "曾玉霞",
+          "actualGender": "女",
+          "actualElected": true,
+          "sourceGender": "女",
+          "sourceElected": true,
+          "ballot": "2",
+          "actualIncumbent": true,
+          "votes": 1618
+        }
+      ]
+    }
+  }
+}

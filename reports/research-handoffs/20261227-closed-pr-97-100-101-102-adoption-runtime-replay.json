@@ -1,0 +1,1896 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "62150ca40eb12524377ec979899539ae60676186",
+  "verifiedAt": "2026-12-27",
+  "scope": "Existing actual adoption only. New 1990 incumbent 17 separate no-ref candidate not credited.",
+  "originalFixedHeads": [
+    {
+      "n": 97,
+      "head": "f6a872d4aade6b18e58a94f87b444b5e2c0a7778",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1992-1995-legislative-hsinchu-city.md",
+          "old": "c35ed4d79fb8a79e18b7d3849e40f3e9ce233331",
+          "new": "c35ed4d79fb8a79e18b7d3849e40f3e9ce233331",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/candidate-evidence.csv",
+          "old": "6e50cb603f4607cbf69bbe3f86ea3138dbccdb4f",
+          "new": "6e50cb603f4607cbf69bbe3f86ea3138dbccdb4f",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/compare.py",
+          "old": "5c1eb9a81a125a1bd978560f8680d1c858e149ee",
+          "new": "5c1eb9a81a125a1bd978560f8680d1c858e149ee",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/source-evidence.json",
+          "old": "2d49c24a3c04b15b72acbc19e6342dffc82d72ae",
+          "new": "2d49c24a3c04b15b72acbc19e6342dffc82d72ae",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/statistics-comparison.csv",
+          "old": "0e4f7b38385291c5dffda58c2371e65573a4d255",
+          "new": "0e4f7b38385291c5dffda58c2371e65573a4d255",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/vote-comparison.csv",
+          "old": "592d2dc9cd062657aebfd9077cb0dfc66fc75517",
+          "new": "592d2dc9cd062657aebfd9077cb0dfc66fc75517",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 100,
+      "head": "fcd072e54a0345c3edc3c6e98d0cb266d7d06907",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1989-1993-mayor-hsinchu-city.md",
+          "old": "2a8d5e5922d26c454e0d67142526d576d060c72f",
+          "new": "2a8d5e5922d26c454e0d67142526d576d060c72f",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/candidate-evidence.csv",
+          "old": "4d318f72f08c771570c6177f670f4620d4c21219",
+          "new": "4d318f72f08c771570c6177f670f4620d4c21219",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/city-statistics.csv",
+          "old": "3c44b3acadd2dc9256aac2047d6bfc430048d9d3",
+          "new": "3c44b3acadd2dc9256aac2047d6bfc430048d9d3",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/extract.py",
+          "old": "924e8852b009a362ef559b03c78d0b721ff20ac6",
+          "new": "924e8852b009a362ef559b03c78d0b721ff20ac6",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/source-evidence.json",
+          "old": "38ff9052ae9ca618a2381564522b45be2ecbd65e",
+          "new": "38ff9052ae9ca618a2381564522b45be2ecbd65e",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 101,
+      "head": "8d10abaa185f55c47c563de5ba9971d32c337ee7",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1990-hsinchu-city-council-returns.md",
+          "old": "584b07d948bfc7cb24b2e9513f8ee8af2f5f4012",
+          "new": "584b07d948bfc7cb24b2e9513f8ee8af2f5f4012",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/check.py",
+          "old": "73e43bbee43311ded487765ae299c1ac9c720115",
+          "new": "73e43bbee43311ded487765ae299c1ac9c720115",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/raw-candidate-rows.tsv",
+          "old": "d13e1f52c1af7710605a15314a4771b12f0fe06d",
+          "new": "d13e1f52c1af7710605a15314a4771b12f0fe06d",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json",
+          "old": "d7b673f9e945c3c445998512939bf32afaf62887",
+          "new": "d7b673f9e945c3c445998512939bf32afaf62887",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json",
+          "old": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420",
+          "new": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 102,
+      "head": "233cc27729556b31924c4d92aa2805c0ecb74f7f",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1994-hsinchu-city-council-scope-incumbents.md",
+          "old": "8b89f15318df928d6bb25bacea95d34185bfebf0",
+          "new": "8b89f15318df928d6bb25bacea95d34185bfebf0",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/check.py",
+          "old": "e1b924ec42efccd8e498203993f8494a04a7c506",
+          "new": "e1b924ec42efccd8e498203993f8494a04a7c506",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/incumbent-evidence.json",
+          "old": "f6e91ce532a70b348c6e53e3c64ac1d16d3e8e9c",
+          "new": "f6e91ce532a70b348c6e53e3c64ac1d16d3e8e9c",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/scope-and-checks.json",
+          "old": "945627652bbb93e453536e519f26ab87921e780d",
+          "new": "945627652bbb93e453536e519f26ab87921e780d",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/source-evidence.json",
+          "old": "2899115c2d03f5c44bb155874e6df763eff7fe1a",
+          "new": "2899115c2d03f5c44bb155874e6df763eff7fe1a",
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "sourceChecks": [
+    {
+      "n": 97,
+      "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/source-evidence.json",
+      "scans": [
+        {
+          "printed_page": 822,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/cccb1b04-dfb3-4d40-b65d-65db69e3300e/ca3fef31-2f51-417e-9dd0-76fc50d044e5.jpg",
+          "sha256": "f83832606c85d8bb633fb78d3b6b38c344660e7b930faaae8f40e8d58a52c61b",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 823,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/e3bc2ca2-d36e-4c40-a08f-b137764c425d/d1931d3a-e58a-44b6-8f1d-8115a3b1f9f0.jpg",
+          "sha256": "c09b86241c6e0d8531511e2af4b5511d28489462946a02cb31f45a24f8fe2e74",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 824,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/fc37788c-9d99-4ff9-b7a9-9f42ea4facf3/7cb9bbe7-836f-40fc-b8a1-c3f27ad57286.jpg",
+          "sha256": "23fc16450a6b6420769b79bc74d358e2c4fb1d1a13c389cbf779da4b21f138fd",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 825,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/5c7aa888-730a-482e-a587-54470ba5f723/2117d86c-b699-4dc4-9112-d3c022aa9672.jpg",
+          "sha256": "30ffac883ed3687abc11580deafaedad81a151734a61603e7a3de7fd6c4e56e8",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 826,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/ba863d79-82ca-40fd-8a9b-f7feed1f7658/82db27bc-8076-45b8-afa6-05053b60e33b.jpg",
+          "sha256": "fed392178259070f486d2b0789721145c7e7911897022d1fbcc15b2c01fba0ad",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 828,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/f7e0b097-8774-4d80-a58f-27dfad4f7a7e/c97dffde-fe2c-42a0-bc65-8ee9bd0976d0.jpg",
+          "sha256": "0458aa4553f345025fd4d67d25cc96fe570db7797d80eb56613c79404d85a9b5",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 829,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/1219fa18-9532-4194-8adb-1eea4298613a/659e9763-5405-4c3f-bd83-73fc35184a2b.jpg",
+          "sha256": "471dc16e5d598eb72ce2fd623c4c12f1a791a274691625c202aa5870a76da9c7",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 830,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/fdb03827-60f4-40cf-bdc8-a531ac872969/38d82ed8-2379-4dcf-8b82-54925e05aff9.jpg",
+          "sha256": "6c3559e34ed74372f0426a160212e4c5c74675d3d7f3dc60984c9cdb21574b63",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 831,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/7f830961-73d3-47e3-86e9-735b880b0a70/616caadf-dc9d-403a-9ebc-2923eb4b5148.jpg",
+          "sha256": "b823860baeabd752280270ba683c1ed33a6da6784b18acb06d953c26962269c2",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 832,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/6228b023-3073-4a31-b02f-b6669f50b2cc/e5500194-4604-42c9-b74e-dfeb52010bf9.jpg",
+          "sha256": "2251b08ce47602fae1b9282c778507d1dd70c3c5c5a7722ff42393ec2bdc763d",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 833,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/781ff03d-bafe-4021-aa53-da79dea9f6b5/784ef3d7-7947-4fc1-a65f-26f01d20c5f1.jpg",
+          "sha256": "4c2c2c4600e009ad7d6bc641ef41191da38eef274aa89eff90edca3c3fd1db2c",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 835,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/eb0fe717-806a-4363-bc5c-6916a7110962/37b4a724-a7ad-4fbf-9b36-3b85402c68de.jpg",
+          "sha256": "625bebf07b13178010921ba4ca96fb6601c01d0166b0dd26445b8ab0f6164fe7",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 837,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/1f5e3710-524f-4167-98d1-94853ffc7b81/940f5035-706b-4786-811e-030e4ebdff66.jpg",
+          "sha256": "cac46cf2de55ad2310c42b17501b3187aea721e9bf272568bb85936f509a090a",
+          "verifiedExact": true,
+          "http": 200
+        }
+      ]
+    },
+    {
+      "n": 100,
+      "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/source-evidence.json",
+      "scans": [
+        {
+          "printed_page": 876,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/bf7c695e-e7c9-4c67-9dfe-484894533392/3bc16411-b7e7-4cbc-8080-9f5fe3a96ec1.jpg",
+          "sha256": "04d9166e5835f62a883478c829a28984c91f38bb8ebb282931ea88d29b3881ae",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 877,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/6e23b4d6-644e-4ae2-90b3-083eaab55393/aad225d4-4b85-4c6b-a8d4-afa6c4ba06a8.jpg",
+          "sha256": "80def44d2375acaf288115b9b29cd5d2570db7b358ea5f6ae1f13c0c8b992a78",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 878,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/406cf5a8-9991-49f1-9dde-c8eb1907c9fd/9be0a838-5827-4b5a-b80a-7878eacfd9e9.jpg",
+          "sha256": "0ed29fb2057f7d9622d69875e3d83492912196a1cd60295698cca0dd426e664a",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 879,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/852286dd-4c51-4fac-bc65-5d0d81a66dc8/2a0f12f5-e7f8-44dd-8cb9-016a639639f4.jpg",
+          "sha256": "041fcea9b8678727779db59cc787d1afb369575e5bd3336a8cd8289d6c0491f9",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 880,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/431a9f8b-0db7-431d-8018-463535e8b507/7cdfca50-556a-4bba-a89d-ea2490adc67a.jpg",
+          "sha256": "f5fbfb702b20af57114d9cb6ed7f41eda18990d1f9abdc2d20c3a5471c0d162f",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 881,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/8059c63c-83f3-4c7f-ac47-4d188f743c37/3b3e13d4-6254-478a-b1fe-efff9457d799.jpg",
+          "sha256": "86a3bf91968cf283713b97d75175cc4e5e25818f0ca691135708df0cefdfcb51",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 882,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/04783f2f-ad99-4398-b562-c2e5945581ec/21c99e2a-157a-4dfb-a48c-bf6a3ce0431f.jpg",
+          "sha256": "c4e2c7934be2c023571148e7863000bef9a2c544db1af8ff935b1c07ccef54e5",
+          "verifiedExact": true,
+          "http": 200
+        }
+      ]
+    },
+    {
+      "n": 101,
+      "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json",
+      "scans": [
+        {
+          "printed_page": 884,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/86596652-254a-4d22-bb3b-aa2c3f2bf521/d9472fa3-979a-4ca3-af6d-e1041c8df519.jpg",
+          "sha256": "d0b130c61e7cf32e1fc6e52c7af8ae04da31f166bd36c88a43aab1ecb1c6264e",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 891,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/e1d98a3f-ac55-41db-80fa-677607413372/e4a92bc5-bc88-456a-8454-2af2248f45fc.jpg",
+          "sha256": "1b6e387104b5a1fe4f0c25b9db640ad9e4c49ca4e8db6ac167a3c7e9d4d04906",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 892,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/d502548c-0620-4141-9109-f5666f1dd972/62c7c5cb-d634-449a-8a2d-2320d166800d.jpg",
+          "sha256": "6b1546c45350f736914fdb2765fc01f1cb586a3fe3a7c30b00e0bb3955cc4189",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 893,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/52c0009a-fdf8-4ee3-9293-308997e1d740/a62c53ab-7aac-4474-be1b-1f13cbdb530c.jpg",
+          "sha256": "4834faa5203948b751a3c4e9c7a947f5c2dc32d2ea71e56afd5b9026a70ad866",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 894,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/4d12d1a8-de34-4a1e-84ad-28730bb2129d/f5264052-0ca7-4bea-acfe-1b2b71fc8034.jpg",
+          "sha256": "57c80f503426b22a5b40966b7a7639eb4b610f85b2eeb37d7eff1103c2b050e3",
+          "verifiedExact": true,
+          "http": 200
+        }
+      ]
+    },
+    {
+      "n": 102,
+      "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/source-evidence.json",
+      "scans": [
+        {
+          "printed_page": 895,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/069cf396-5b46-463d-9b7c-ed8e661e2c6d/84e7118c-6f05-43db-b411-3b76ff4e869e.jpg",
+          "sha256": "8a0e5d92a97190cd177e221a4c65dfa742a0c7b96946772dde257240c9fc1221",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 896,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/c72916cd-b56a-45ab-b8fa-35c773506453/a8e86c79-8eb7-4138-b0e6-c8b91ce8fd54.jpg",
+          "sha256": "3d56534b7cde91f2e0ea0a023a60c1dd8bbb943ab62c588ded319b47f9fc06e1",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 897,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/2aefb6d9-5459-461d-93d2-794391d419d8/2f3facaa-e250-4575-a217-34dea37c1f4b.jpg",
+          "sha256": "37555f7752b2880bac06a29e89956241f2972528e6247add39b94642e2818851",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 898,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/0648ccb6-69c5-4b1f-af7a-85cac4b3d9e7/a0f2fa94-22bb-423e-bc51-84e6d585df40.jpg",
+          "sha256": "2853e0ba759b840bea224345d4cb898d63dd4780236f19231b8b9a61796f01df",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 899,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/986e9436-715b-4445-9359-f56d674ad429/8f03f661-79ff-4fbc-81c8-2b2a26755954.jpg",
+          "sha256": "ed0e80970e514e4edb5698befe8f974678d8a660ac3188d47b9a60fca908eb41",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 902,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/19a48676-5d36-434f-aa7d-03ece32ac10a/19dc6767-91d8-415d-9a46-c8939fc5d199.jpg",
+          "sha256": "abcb212e5866b44dfc67d10f3696ef26bf0096ead2d46c37dfadaaef7fcd5e1e",
+          "verifiedExact": true,
+          "http": 200
+        },
+        {
+          "printed_page": 903,
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/d2902d66-f4fd-422e-8f4d-e727257b952b/c231a9df-cdd7-4d0a-ad9d-7ce8930d03a4.jpg",
+          "sha256": "23ceff09f078957cea8550e67659ffa3b3a49f0245f86dc4d22070cd3b9e8ab9",
+          "verifiedExact": true,
+          "http": 200
+        }
+      ]
+    }
+  ],
+  "livePublic": [
+    {
+      "path": "history-legislative.js",
+      "status": 200,
+      "bytes": 78086,
+      "gitBlob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+    },
+    {
+      "path": "history-legislative-turnout.js",
+      "status": 200,
+      "bytes": 8912,
+      "gitBlob": "ec2bcd773e673d67ca9caae2e23ef1ba893e3239"
+    },
+    {
+      "path": "assets/history-legislative-1992.json",
+      "status": 200,
+      "bytes": 403192,
+      "gitBlob": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e"
+    },
+    {
+      "path": "assets/history-legislative-1995.json",
+      "status": 200,
+      "bytes": 3889485,
+      "gitBlob": "7e6803b0a0f16fe267a67a245500f96ae1b4820e"
+    },
+    {
+      "path": "assets/history-legislative-1992-local.json",
+      "status": 200,
+      "bytes": 113149,
+      "gitBlob": "8213099b14b8381f8547a75319a14a5ad727775d"
+    },
+    {
+      "path": "assets/history-legislative-candidates.js",
+      "status": 200,
+      "bytes": 402323,
+      "gitBlob": "f6815c1834737a36dd535781680af6d9c54bf596"
+    },
+    {
+      "path": "assets/history-legislative-turnout-1995.json",
+      "status": 200,
+      "bytes": 36893,
+      "gitBlob": "ab2a5fdec5cc503bc8b07f8c9e44d9fa793e6259"
+    },
+    {
+      "path": "history-local.js",
+      "status": 200,
+      "bytes": 148547,
+      "gitBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+    },
+    {
+      "path": "assets/history-local-1993.json",
+      "status": 200,
+      "bytes": 419442,
+      "gitBlob": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742"
+    },
+    {
+      "path": "assets/history-local-1994-council.json",
+      "status": 200,
+      "bytes": 1602764,
+      "gitBlob": "91661ff210cf7955acc1ef71ca3ab70b9634fc25"
+    },
+    {
+      "path": "history-coverage.js",
+      "status": 200,
+      "bytes": 939495,
+      "gitBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json",
+      "status": 200,
+      "bytes": 24490,
+      "gitBlob": "d7b673f9e945c3c445998512939bf32afaf62887"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json",
+      "status": 200,
+      "bytes": 4548,
+      "gitBlob": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/scope-and-checks.json",
+      "status": 200,
+      "bytes": 8299,
+      "gitBlob": "945627652bbb93e453536e519f26ab87921e780d"
+    }
+  ],
+  "scopeResults": {
+    "97": {
+      "year": [
+        1992,
+        1995
+      ],
+      "office": "legislative",
+      "county": "新竹市",
+      "runtime": "HistoryLegislative.load 1992/1995 and HistoryLegislativeTurnout.load 1995 + candidate metadata; original printed town votes, statistics, candidate gender and explicit positive incumbent cross-check",
+      "candidateTownVoteCells": 150,
+      "printedStats": 48,
+      "gender": 50,
+      "positiveIncumbent": 8,
+      "excluded": "No new field. 1992 plains #3 vote printed 張仁香 vs roster 章仁香 retained; 1995 minority cast/invalid not printed in city chronicle; 3 reporting districts not distinct election contests."
+    },
+    "100": {
+      "year": [
+        1989,
+        1993
+      ],
+      "office": "mayor",
+      "county": "新竹市",
+      "runtime": "HistoryCoverage earlyMayor1989 and HistoryLocal.load(1993)",
+      "actual1989": [
+        [
+          1,
+          "施性融",
+          42897,
+          "男",
+          "民主進步黨",
+          false
+        ],
+        [
+          2,
+          "施姬美",
+          12744,
+          "女",
+          null,
+          false
+        ],
+        [
+          3,
+          "林聖崇",
+          2973,
+          "男",
+          null,
+          false
+        ],
+        [
+          4,
+          "童勝男",
+          76456,
+          "男",
+          "中國國民黨",
+          true
+        ]
+      ],
+      "stats1989": [
+        198937,
+        139340,
+        135070,
+        4270
+      ],
+      "actual1993": [
+        {
+          "candidacy_id": "1993-mayor:新竹市:regional:新竹市:1",
+          "contest_id": "1993-mayor:新竹市:regional:新竹市",
+          "ballot_number": "1",
+          "candidate_name": "童胜男",
+          "candidate_name_official": "童勝男",
+          "gender": "男",
+          "incumbent_at_election": true,
+          "party_name": "中国国民党",
+          "party_name_official": "中國國民黨",
+          "votes": 82883,
+          "vote_share": 55.132571,
+          "elected_official": true,
+          "elected_mark": "*",
+          "birth_year": 1943,
+          "incumbent_source_variant": false,
+          "incumbent_source": {
+            "method": "contemporaneous_registration_and_term_crosscheck",
+            "source_url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/431a9f8b-0db7-431d-8018-463535e8b507/7cdfca50-556a-4bba-a89d-ea2490adc67a.jpg",
+            "source_page": 880,
+            "sha256": "f5fbfb702b20af57114d9cb6ed7f41eda18990d1f9abdc2d20c3a5471c0d162f",
+            "corroboration_url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/114341/1/15%281%29%28001-018%29.pdf#page=14",
+            "source_date": "1993-11-13",
+            "original_source_value": false,
+            "note": "p879 记1989-12-20就任及第三届任期到1993-12-20，p880 1993-11-13候选人登记表职业明列市长，1993-11-27投票日在此任期内；另有政大典藏附录确认寻求连任。",
+            "verification_record": "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json"
+          }
+        },
+        {
+          "candidacy_id": "1993-mayor:新竹市:regional:新竹市:2",
+          "contest_id": "1993-mayor:新竹市:regional:新竹市",
+          "ballot_number": "2",
+          "candidate_name": "吴秋谷",
+          "candidate_name_official": "吳秋穀",
+          "gender": "男",
+          "incumbent_at_election": false,
+          "party_name": "民主进步党",
+          "party_name_official": "民主進步黨",
+          "votes": 40407,
+          "vote_share": 26.878151,
+          "elected_official": false,
+          "elected_mark": "",
+          "birth_year": 1950
+        },
+        {
+          "candidacy_id": "1993-mayor:新竹市:regional:新竹市:3",
+          "contest_id": "1993-mayor:新竹市:regional:新竹市",
+          "ballot_number": "3",
+          "candidate_name": "谢启大",
+          "candidate_name_official": "謝啟大",
+          "gender": "女",
+          "incumbent_at_election": false,
+          "party_name": "新党",
+          "party_name_official": "新黨",
+          "votes": 15125,
+          "vote_share": 10.060931,
+          "elected_official": false,
+          "elected_mark": "",
+          "birth_year": 1948
+        },
+        {
+          "candidacy_id": "1993-mayor:新竹市:regional:新竹市:4",
+          "contest_id": "1993-mayor:新竹市:regional:新竹市",
+          "ballot_number": "4",
+          "candidate_name": "任富勇",
+          "candidate_name_official": "任富勇",
+          "gender": "男",
+          "incumbent_at_election": false,
+          "party_name": "无党籍",
+          "party_name_official": "無黨籍及未經政黨推薦",
+          "votes": 11919,
+          "vote_share": 7.928346,
+          "elected_official": false,
+          "elected_mark": "",
+          "birth_year": 1941
+        }
+      ],
+      "contest1993": {
+        "contest_id": "1993-mayor:新竹市:regional:新竹市",
+        "election_id": "1993-mayor",
+        "county_id": "新竹市",
+        "county_name": "新竹市",
+        "county_name_official": "新竹市",
+        "district_id": "1993-mayor:新竹市:regional:新竹市",
+        "district_name": "新竹市",
+        "district_name_official": "新竹市",
+        "electorate": "regional",
+        "election_date": "1993-11-27",
+        "valid_votes": 150334,
+        "seats": 1,
+        "reserved_seats": 0,
+        "scope_names": [],
+        "district_number": 0,
+        "registered_voters": 215536,
+        "ballots_cast": 152670,
+        "invalid_votes": 2336
+      },
+      "excluded": "Historical original blank party records preserved; existing later non-party decisions not newly adopted. Only explicit incumbent 童勝男."
+    },
+    "101": {
+      "year": 1990,
+      "office": "council",
+      "county": "新竹市",
+      "runtime": "HistoryCoverage.loadEarlyLocalCoverage council/1990 actual hsinchu1990Returns and centralEarlySections",
+      "districts": 5,
+      "candidates": 49,
+      "positiveRec": 23,
+      "knownIncumbentsAtLive": 0,
+      "stats": [
+        199271,
+        138803,
+        135786,
+        3017
+      ],
+      "elected": 25,
+      "printedConflict": "鄭萬信 D4#11 original marked winner but current false per dedicated 25-seat roster and district seats; printed voter typo preserved.",
+      "excluded": "17 new incumbent witness candidate preserved independently, not counted as current live; no maps or full legal geometry claim."
+    },
+    "102": {
+      "year": 1994,
+      "office": "council",
+      "county": "新竹市",
+      "runtime": "HistoryLocal.loadCycle(1994,council)",
+      "candidateCount": 49,
+      "knownIncumbency": 49,
+      "originalPositiveFive": [
+        {
+          "source": {
+            "district": 2,
+            "number": 3,
+            "name": "許文河",
+            "votes_in_existing_archive": 3260,
+            "incumbent_as_before": null,
+            "incumbent_supported": true,
+            "source_occupation": "市議員",
+            "printed_page": 897,
+            "registration_record_date": "1994-01-15",
+            "status": "new_direct_evidence"
+          },
+          "actual": {
+            "incumbent": true,
+            "id": "1994-council-counties:新竹市:regional:第2选举区:3",
+            "name": "許文河",
+            "votes": 3260
+          }
+        },
+        {
+          "source": {
+            "district": 2,
+            "number": 5,
+            "name": "黃鴻銘",
+            "votes_in_existing_archive": 2452,
+            "incumbent_as_before": null,
+            "incumbent_supported": true,
+            "source_occupation": "市議員",
+            "printed_page": 898,
+            "registration_record_date": "1994-01-15",
+            "status": "new_direct_evidence"
+          },
+          "actual": {
+            "incumbent": true,
+            "id": "1994-council-counties:新竹市:regional:第2选举区:5",
+            "name": "黃鴻銘",
+            "votes": 2452
+          }
+        },
+        {
+          "source": {
+            "district": 4,
+            "number": 2,
+            "name": "方應臣",
+            "votes_in_existing_archive": 3390,
+            "incumbent_as_before": null,
+            "incumbent_supported": true,
+            "source_occupation": "市議員",
+            "printed_page": 898,
+            "registration_record_date": "1994-01-15",
+            "status": "new_direct_evidence"
+          },
+          "actual": {
+            "incumbent": true,
+            "id": "1994-council-counties:新竹市:regional:第4选举区:2",
+            "name": "方應臣",
+            "votes": 3390
+          }
+        },
+        {
+          "source": {
+            "district": 4,
+            "number": 10,
+            "name": "李黃錦燕",
+            "votes_in_existing_archive": 4380,
+            "incumbent_as_before": true,
+            "incumbent_supported": true,
+            "source_occupation": "市議員",
+            "printed_page": 899,
+            "registration_record_date": "1994-01-15",
+            "status": "already_verified"
+          },
+          "actual": {
+            "incumbent": true,
+            "id": "1994-council-counties:新竹市:regional:第4选举区:10",
+            "name": "李黃錦燕",
+            "votes": 4380
+          }
+        },
+        {
+          "source": {
+            "district": 5,
+            "number": 3,
+            "name": "何明輝",
+            "votes_in_existing_archive": 3419,
+            "incumbent_as_before": null,
+            "incumbent_supported": true,
+            "source_occupation": "市議員",
+            "printed_page": 899,
+            "registration_record_date": "1994-01-15",
+            "status": "new_direct_evidence"
+          },
+          "actual": {
+            "incumbent": true,
+            "id": "1994-council-counties:新竹市:regional:第5选举区:3",
+            "name": "何明輝",
+            "votes": 3419
+          }
+        }
+      ],
+      "scope": [
+        {
+          "district": 1,
+          "printed": [
+            "東門里",
+            "榮光里",
+            "成功里",
+            "育賢里",
+            "中正里",
+            "親仁里",
+            "文華里",
+            "復中里",
+            "三民里",
+            "公園里",
+            "東園里",
+            "東山里",
+            "東勢里",
+            "光復里",
+            "前溪里",
+            "水源里",
+            "千甲里",
+            "綠水里",
+            "埔頂里",
+            "仙宮里",
+            "龍山里",
+            "新莊里",
+            "仙水里",
+            "金山里",
+            "建功里",
+            "光明里",
+            "立功里",
+            "偉功里",
+            "軍功里",
+            "武功里",
+            "豐功里",
+            "科園里",
+            "關東里"
+          ],
+          "expected": [
+            "東門里",
+            "榮光里",
+            "成功里",
+            "育賢里",
+            "中正里",
+            "親仁里",
+            "文華里",
+            "復中里",
+            "三民里",
+            "公園里",
+            "東園里",
+            "東山里",
+            "東勢里",
+            "光復里",
+            "前溪里",
+            "水源里",
+            "千甲里",
+            "綠水里",
+            "埔頂里",
+            "仙宮里",
+            "龍山里",
+            "新莊里",
+            "仙水里",
+            "金山里",
+            "建功里",
+            "光明里",
+            "立功里",
+            "偉功里",
+            "軍功里",
+            "武功里",
+            "豐功里",
+            "科園里",
+            "關東里"
+          ],
+          "matched": true,
+          "seats": 9,
+          "quota": 1,
+          "expectedSeats": 9,
+          "expectedQuota": 1
+        },
+        {
+          "district": 2,
+          "printed": [
+            "南門里",
+            "關帝里",
+            "南市里",
+            "福德里",
+            "振興里",
+            "新興里",
+            "竹蓮里",
+            "南大里",
+            "寺前里",
+            "下竹里",
+            "頂竹里",
+            "光鎮里",
+            "高峰里",
+            "柴橋里"
+          ],
+          "expected": [
+            "南門里",
+            "關帝里",
+            "南市里",
+            "福德里",
+            "振興里",
+            "新興里",
+            "竹蓮里",
+            "南大里",
+            "寺前里",
+            "下竹里",
+            "頂竹里",
+            "光鎮里",
+            "高峰里",
+            "柴橋里"
+          ],
+          "matched": true,
+          "seats": 4,
+          "quota": 0,
+          "expectedSeats": 4,
+          "expectedQuota": 0
+        },
+        {
+          "district": 3,
+          "printed": [
+            "客雅里",
+            "育英里",
+            "曲溪里",
+            "西雅里",
+            "南勢里",
+            "大鵬里",
+            "西門里",
+            "仁德里",
+            "潛園里",
+            "中央里",
+            "崇禮里",
+            "石坊里"
+          ],
+          "expected": [
+            "客雅里",
+            "育英里",
+            "曲溪里",
+            "西雅里",
+            "南勢里",
+            "大鵬里",
+            "西門里",
+            "仁德里",
+            "潛園里",
+            "中央里",
+            "崇禮里",
+            "石坊里"
+          ],
+          "matched": true,
+          "seats": 3,
+          "quota": 0,
+          "expectedSeats": 3,
+          "expectedQuota": 0
+        },
+        {
+          "district": 4,
+          "printed": [
+            "北門里",
+            "中興里",
+            "大同里",
+            "中山里",
+            "長和里",
+            "新民里",
+            "民富里",
+            "水田里",
+            "文雅里",
+            "光田里",
+            "士林里",
+            "福林里",
+            "古賢里",
+            "湳雅里",
+            "舊社里",
+            "武陵里",
+            "南寮里",
+            "舊港里",
+            "康樂里",
+            "港北里",
+            "中寮里",
+            "海濱里",
+            "磐石里",
+            "新雅里",
+            "光華里",
+            "金華里",
+            "境福里"
+          ],
+          "expected": [
+            "北門里",
+            "中興里",
+            "大同里",
+            "中山里",
+            "長和里",
+            "新民里",
+            "民富里",
+            "水田里",
+            "文雅里",
+            "光田里",
+            "士林里",
+            "福林里",
+            "古賢里",
+            "湳雅里",
+            "舊社里",
+            "武陵里",
+            "南寮里",
+            "舊港里",
+            "康樂里",
+            "港北里",
+            "中寮里",
+            "海濱里",
+            "磐石里",
+            "新雅里",
+            "光華里",
+            "金華里",
+            "境福里"
+          ],
+          "matched": true,
+          "seats": 6,
+          "quota": 1,
+          "expectedSeats": 6,
+          "expectedQuota": 1
+        },
+        {
+          "district": 5,
+          "printed": [
+            "頂埔里",
+            "中埔里",
+            "埔前里",
+            "牛埔里",
+            "樹下里",
+            "浸水里",
+            "虎林里",
+            "虎山里",
+            "港南里",
+            "香山里",
+            "大庄里",
+            "美山里",
+            "朝山里",
+            "東香里",
+            "香村里",
+            "海山里",
+            "鹽水里",
+            "內湖里",
+            "南港里",
+            "中隘里",
+            "南隘里",
+            "大湖里",
+            "茄苳里"
+          ],
+          "expected": [
+            "頂埔里",
+            "中埔里",
+            "埔前里",
+            "牛埔里",
+            "樹下里",
+            "浸水里",
+            "虎林里",
+            "虎山里",
+            "港南里",
+            "香山里",
+            "大庄里",
+            "美山里",
+            "朝山里",
+            "東香里",
+            "香村里",
+            "海山里",
+            "鹽水里",
+            "內湖里",
+            "南港里",
+            "中隘里",
+            "南隘里",
+            "大湖里",
+            "茄苳里"
+          ],
+          "matched": true,
+          "seats": 4,
+          "quota": 0,
+          "expectedSeats": 4,
+          "expectedQuota": 0
+        }
+      ],
+      "originalWinners": [
+        {
+          "source": {
+            "district": 1,
+            "number": 14,
+            "votes_printed": 6354,
+            "printed_page": 902
+          },
+          "actual": [
+            14,
+            "羅文熾",
+            6354,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 1,
+            "number": 3,
+            "votes_printed": 4524,
+            "printed_page": 902
+          },
+          "actual": [
+            3,
+            "鄭萬德",
+            4524,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 1,
+            "number": 17,
+            "votes_printed": 4448,
+            "printed_page": 902
+          },
+          "actual": [
+            17,
+            "余泉霖",
+            4448,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 1,
+            "number": 1,
+            "votes_printed": 3837,
+            "printed_page": 902
+          },
+          "actual": [
+            1,
+            "鄭貴元",
+            3837,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 1,
+            "number": 10,
+            "votes_printed": 3614,
+            "printed_page": 902
+          },
+          "actual": [
+            10,
+            "張淇𬈥",
+            3614,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 1,
+            "number": 16,
+            "votes_printed": 3482,
+            "printed_page": 903
+          },
+          "actual": [
+            16,
+            "郭霖炭",
+            3482,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 1,
+            "number": 2,
+            "votes_printed": 3477,
+            "printed_page": 903
+          },
+          "actual": [
+            2,
+            "王兩旺",
+            3477,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 1,
+            "number": 15,
+            "votes_printed": 3132,
+            "printed_page": 903
+          },
+          "actual": [
+            15,
+            "鍾淑英",
+            3132,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 1,
+            "number": 7,
+            "votes_printed": 2655,
+            "printed_page": 903
+          },
+          "actual": [
+            7,
+            "謝治",
+            2655,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 2,
+            "number": 1,
+            "votes_printed": 5594,
+            "printed_page": 903
+          },
+          "actual": [
+            1,
+            "曾義豐",
+            5594,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 2,
+            "number": 6,
+            "votes_printed": 3878,
+            "printed_page": 903
+          },
+          "actual": [
+            6,
+            "宋金海",
+            3878,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 2,
+            "number": 3,
+            "votes_printed": 3260,
+            "printed_page": 903
+          },
+          "actual": [
+            3,
+            "許文河",
+            3260,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 2,
+            "number": 4,
+            "votes_printed": 3117,
+            "printed_page": 903
+          },
+          "actual": [
+            4,
+            "徐信芳",
+            3117,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 3,
+            "number": 6,
+            "votes_printed": 4929,
+            "printed_page": 903
+          },
+          "actual": [
+            6,
+            "駱克銘",
+            4929,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 3,
+            "number": 4,
+            "votes_printed": 3066,
+            "printed_page": 903
+          },
+          "actual": [
+            4,
+            "陳憲聰",
+            3066,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 3,
+            "number": 5,
+            "votes_printed": 2877,
+            "printed_page": 903
+          },
+          "actual": [
+            5,
+            "鄭正宗",
+            2877,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 4,
+            "number": 11,
+            "votes_printed": 4723,
+            "printed_page": 903
+          },
+          "actual": [
+            11,
+            "彭昆耀",
+            4723,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 4,
+            "number": 4,
+            "votes_printed": 4644,
+            "printed_page": 903
+          },
+          "actual": [
+            4,
+            "蕭志潔",
+            4644,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 4,
+            "number": 10,
+            "votes_printed": 4380,
+            "printed_page": 903
+          },
+          "actual": [
+            10,
+            "李黃錦燕",
+            4380,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 4,
+            "number": 1,
+            "votes_printed": 4285,
+            "printed_page": 903
+          },
+          "actual": [
+            1,
+            "楊金木",
+            4285,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 4,
+            "number": 3,
+            "votes_printed": 3932,
+            "printed_page": 903
+          },
+          "actual": [
+            3,
+            "謝嘉興",
+            3932,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 4,
+            "number": 5,
+            "votes_printed": 3717,
+            "printed_page": 903
+          },
+          "actual": [
+            5,
+            "謝文進",
+            3717,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 5,
+            "number": 5,
+            "votes_printed": 4377,
+            "printed_page": 903
+          },
+          "actual": [
+            5,
+            "王明魁",
+            4377,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 5,
+            "number": 4,
+            "votes_printed": 4189,
+            "printed_page": 903
+          },
+          "actual": [
+            4,
+            "鄭成光",
+            4189,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 5,
+            "number": 3,
+            "votes_printed": 3419,
+            "printed_page": 903
+          },
+          "actual": [
+            3,
+            "何明輝",
+            3419,
+            true
+          ],
+          "match": true
+        },
+        {
+          "source": {
+            "district": 5,
+            "number": 6,
+            "votes_printed": 3247,
+            "printed_page": 903
+          },
+          "actual": [
+            6,
+            "林漢淇",
+            3247,
+            true
+          ],
+          "match": true
+        }
+      ],
+      "cityStats": {
+        "registered_voters": [
+          215724,
+          215724
+        ],
+        "ballots_cast": [
+          146139,
+          146139
+        ],
+        "valid_votes": [
+          143247,
+          143247
+        ],
+        "invalid_votes": [
+          2892,
+          2892
+        ]
+      },
+      "excluded": "109 names textual legal scope only, not actual geometries or village votes; 3 towns derived administrative stats not printed independent return."
+    }
+  },
+  "retainedCoreTasks": {
+    "97": [
+      "9ee73164966557b515b59a44",
+      "ddffaa8ccf60fdbfb9951bcc",
+      "f928065716f7d65a22747c04",
+      "6ea882972ce07a72d889fd97",
+      "9db7723ea44c90217dde7c8e",
+      "b0c8dc6d393b5aa07190fc20"
+    ],
+    "100": [
+      "458138d41107466d1cc13e5c",
+      "84be3f256bfa8e33cf1e31f2",
+      "c14fdbab6b60d48e6ef7743b"
+    ],
+    "101": [
+      "1bca282eec9cd9b83b265144",
+      "39d4f6d974021b61db493e7c",
+      "4485a14990b574a34f16c984",
+      "5746a3f88ed7faaab5147111",
+      "6b4ec3ce3f1464eca6f5e381",
+      "9688eb2f723c163a4168a9c1",
+      "dfaa3e40ba56429520d34df8",
+      "49ef35c5803ff3ca7a6d41a4"
+    ],
+    "102": [
+      "13552c649e8c1afc98045ca7",
+      "26d00d3801ceb2c7c9a8adbe",
+      "27a0afde239591b310c60f1a",
+      "2cde7c931ac2a070f7d81cda",
+      "448c2dff552da1fb5c078ef4",
+      "49d9418f70e83b89f853215d",
+      "52c93997c489e7c7850eda72",
+      "5c3a559774b0fee588977df6",
+      "9a301095f67834624d30ba6d",
+      "a68dc8ad5414b5677bb10fa2",
+      "ae7974f647d1c8f95a0b8ef7",
+      "c9d6e662accf5a4c82a3212b"
+    ]
+  },
+  "open414": {
+    "head": "855465b675fd84f58c1f13413b61fd1dea6d5d52",
+    "fourOriginalResearchFilesExact": true,
+    "runtime": "HistoryCore.index + HistoryWorkspace.overviewRegionData exact four 1994 township county aggregate statistics",
+    "countyRows": [
+      [
+        "桃园",
+        891365,
+        646373,
+        612280,
+        34093,
+        29
+      ],
+      [
+        "苗栗",
+        363697,
+        295196,
+        284990,
+        10206,
+        44
+      ],
+      [
+        "彰化",
+        804094,
+        643674,
+        614539,
+        29135,
+        55
+      ],
+      [
+        "原台南县",
+        703292,
+        564270,
+        552266,
+        12004,
+        86
+      ]
+    ],
+    "retainedSpecializedTaskKeys": [
+      [
+        "桃園縣",
+        "桃園市"
+      ],
+      [
+        "桃園縣",
+        "中壢市"
+      ],
+      [
+        "桃園縣",
+        "平鎮市"
+      ],
+      [
+        "桃園縣",
+        "大溪鎮"
+      ],
+      [
+        "桃園縣",
+        "楊梅鎮"
+      ],
+      [
+        "桃園縣",
+        "蘆竹鄉"
+      ],
+      [
+        "桃園縣",
+        "大園鄉"
+      ],
+      [
+        "桃園縣",
+        "龜山鄉"
+      ],
+      [
+        "桃園縣",
+        "八德鄉"
+      ],
+      [
+        "桃園縣",
+        "龍潭鄉"
+      ],
+      [
+        "桃園縣",
+        "新屋鄉"
+      ],
+      [
+        "桃園縣",
+        "觀音鄉"
+      ],
+      [
+        "桃園縣",
+        "復興鄉"
+      ],
+      [
+        "苗栗縣",
+        "苗栗市"
+      ],
+      [
+        "苗栗縣",
+        "苑裡鎮"
+      ],
+      [
+        "苗栗縣",
+        "通霄鎮"
+      ],
+      [
+        "苗栗縣",
+        "竹南鎮"
+      ],
+      [
+        "苗栗縣",
+        "頭份鎮"
+      ],
+      [
+        "苗栗縣",
+        "後龍鎮"
+      ],
+      [
+        "苗栗縣",
+        "卓蘭鎮"
+      ],
+      [
+        "苗栗縣",
+        "大湖鄉"
+      ],
+      [
+        "苗栗縣",
+        "公館鄉"
+      ],
+      [
+        "苗栗縣",
+        "銅鑼鄉"
+      ],
+      [
+        "苗栗縣",
+        "南庄鄉"
+      ],
+      [
+        "苗栗縣",
+        "頭屋鄉"
+      ],
+      [
+        "苗栗縣",
+        "三義鄉"
+      ],
+      [
+        "苗栗縣",
+        "西湖鄉"
+      ],
+      [
+        "苗栗縣",
+        "造橋鄉"
+      ],
+      [
+        "苗栗縣",
+        "三灣鄉"
+      ],
+      [
+        "苗栗縣",
+        "獅潭鄉"
+      ],
+      [
+        "苗栗縣",
+        "泰安鄉"
+      ],
+      [
+        "彰化縣",
+        "彰化市"
+      ],
+      [
+        "彰化縣",
+        "鹿港鎮"
+      ],
+      [
+        "彰化縣",
+        "和美鎮"
+      ],
+      [
+        "彰化縣",
+        "線西鄉"
+      ],
+      [
+        "彰化縣",
+        "福興鄉"
+      ],
+      [
+        "彰化縣",
+        "秀水鄉"
+      ],
+      [
+        "彰化縣",
+        "花壇鄉"
+      ],
+      [
+        "彰化縣",
+        "員林鎮"
+      ],
+      [
+        "彰化縣",
+        "溪湖鎮"
+      ],
+      [
+        "彰化縣",
+        "大村鄉"
+      ],
+      [
+        "彰化縣",
+        "永靖鄉"
+      ],
+      [
+        "彰化縣",
+        "二水鄉"
+      ],
+      [
+        "彰化縣",
+        "北斗鎮"
+      ],
+      [
+        "彰化縣",
+        "二林鎮"
+      ],
+      [
+        "彰化縣",
+        "田尾鄉"
+      ],
+      [
+        "彰化縣",
+        "埤頭鄉"
+      ],
+      [
+        "彰化縣",
+        "芳苑鄉"
+      ],
+      [
+        "彰化縣",
+        "大城鄉"
+      ],
+      [
+        "彰化縣",
+        "竹塘鄉"
+      ],
+      [
+        "彰化縣",
+        "溪州鄉"
+      ],
+      [
+        "臺南縣",
+        "新營市"
+      ],
+      [
+        "臺南縣",
+        "鹽水鎮"
+      ],
+      [
+        "臺南縣",
+        "白河鎮"
+      ],
+      [
+        "臺南縣",
+        "柳營鄉"
+      ],
+      [
+        "臺南縣",
+        "後壁鄉"
+      ],
+      [
+        "臺南縣",
+        "東山鄉"
+      ],
+      [
+        "臺南縣",
+        "麻豆鎮"
+      ],
+      [
+        "臺南縣",
+        "下營鄉"
+      ],
+      [
+        "臺南縣",
+        "六甲鄉"
+      ],
+      [
+        "臺南縣",
+        "官田鄉"
+      ],
+      [
+        "臺南縣",
+        "大內鄉"
+      ],
+      [
+        "臺南縣",
+        "佳里鎮"
+      ],
+      [
+        "臺南縣",
+        "學甲鎮"
+      ],
+      [
+        "臺南縣",
+        "西港鄉"
+      ],
+      [
+        "臺南縣",
+        "七股鄉"
+      ],
+      [
+        "臺南縣",
+        "將軍鄉"
+      ],
+      [
+        "臺南縣",
+        "北門鄉"
+      ],
+      [
+        "臺南縣",
+        "新化鎮"
+      ],
+      [
+        "臺南縣",
+        "善化鎮"
+      ],
+      [
+        "臺南縣",
+        "新市鄉"
+      ],
+      [
+        "臺南縣",
+        "安定鄉"
+      ],
+      [
+        "臺南縣",
+        "山上鄉"
+      ],
+      [
+        "臺南縣",
+        "玉井鄉"
+      ],
+      [
+        "臺南縣",
+        "楠西鄉"
+      ],
+      [
+        "臺南縣",
+        "南化鄉"
+      ],
+      [
+        "臺南縣",
+        "左鎮鄉"
+      ],
+      [
+        "臺南縣",
+        "仁德鄉"
+      ],
+      [
+        "臺南縣",
+        "歸仁鄉"
+      ],
+      [
+        "臺南縣",
+        "關廟鄉"
+      ],
+      [
+        "臺南縣",
+        "龍崎鄉"
+      ],
+      [
+        "臺南縣",
+        "永康市"
+      ]
+    ],
+    "closureApproved": false,
+    "hold": "Only county aggregate actual usage. Taoyuan/Changhua original PDFs exact, Miaoli and Tainan original HTTP503; five alternate official paths 503. Indexed text insufficient to overturn missing original binary; no closure."
+  },
+  "counts": {
+    "existingHistoricalPRs": 4,
+    "originalFiles": 21,
+    "sourceScans": 32,
+    "actualFormalDataNet": 0,
+    "taskCount": 29,
+    "mapNet": 0
+  }
+}

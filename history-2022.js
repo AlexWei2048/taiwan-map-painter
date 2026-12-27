@@ -135,12 +135,35 @@
   return chosen;
  }
 
+ function verified2026SharedQuota(snapshot,metadata,contest){
+  if(snapshot?.year!==2026||contest?.election_id!=='2026-council')return null;
+  const group=contest.reserved_seats_group,ids=group?.contestIds,numberList=formalSharedQuotaDistricts(group);
+  if(!numberList||!ids.includes(contest.contest_id)||!Number.isInteger(group.reserved)||group.reserved<0||typeof group.id!=='string'||!group.id||typeof group.source!=='string'||!/^https:\/\//.test(group.source)||group.method!=='official'||!['mountain','plains'].includes(group.electorate))return null;
+  if(group.county!==contest.county_name||group.electorate!==contest.electorate)return null;
+  const contests=snapshot.contests||[],members=ids.map(id=>contests.filter(c=>c.contest_id===id&&c.election_id==='2026-council'));
+  if(members.some(x=>x.length!==1))return null;
+  if(members.some(([x])=>{
+   const g=x.reserved_seats_group,d=metadata.filter(m=>m.id===x.contest_id&&m.type==='council'),memberNumber=Number(x.contest_id.split(':')[2]);
+   return !g||g.id!==group.id||g.county!==group.county||g.electorate!==group.electorate||g.reserved!==group.reserved||g.method!==group.method||g.source!==group.source||JSON.stringify(g.contestIds)!==JSON.stringify(ids)||x.county_name!==group.county||x.electorate!==group.electorate||x.reserved_seats!==(group.reserved===0?0:null)||!Number.isInteger(x.seats)||x.seats<1||d.length!==1||norm(d[0].county)!==norm(x.county_name)||HistoryCore.identity(d[0].electorate)!==x.electorate||Number(d[0].number||HistoryCore.districtNumber(d[0].name)||d[0].id.split(':').at(-1))!==memberNumber||d[0].seats!==x.seats;
+  })||group.reserved>members.reduce((n,[x])=>n+x.seats,0))return null;
+  return {...group};
+ }
  function year2026DistrictMetadata(){
-  return (candidateDatabase?.districts||[]).filter(d=>d.type==='council').map(d=>({
-   ...d,county:norm(d.county),name:norm(d.name),scope:norm(d.scope),
-   scopeTowns:[],number:Number(d.number||HistoryCore.districtNumber(d.name)||d.id.split(':').at(-1)),
-   electorate:HistoryCore.identity(d.electorate)
-  }));
+  const metadata=(candidateDatabase?.districts||[]).filter(d=>d.type==='council');
+  return metadata.map(d=>{
+   const row={...d,county:norm(d.county),name:norm(d.name),scope:norm(d.scope),
+    scopeTowns:[],number:Number(d.number||HistoryCore.districtNumber(d.name)||d.id.split(':').at(-1)),
+    electorate:HistoryCore.identity(d.electorate)};
+   const contest=(snapshotData?.contests||[]).find(c=>c.election_id==='2026-council'&&c.contest_id===d.id);
+   if(contest?.reserved_seats_group){
+    const group=verified2026SharedQuota(snapshotData,metadata,contest);
+    // A grouped quota must never be shown as an individual district entitlement.
+    return {...row,womenReserved:group?contest.reserved_seats:null,womenReservedGroup:group,womenReservedMethod:group?'official_shared_group':null};
+   }
+   // A metadata-only collective label without a validated official group is pending.
+   if(/合計|合计|共享/.test(String(d.womenReservedNote||d.womenReservedLabel||'')))return {...row,womenReserved:null,womenReservedGroup:null};
+   return row;
+  });
  }
  // Bound the fetch AND response body read; rejected requests remain retryable.
  async function fetchOfficial2026(url,cache,format,timeout){
@@ -1208,9 +1231,27 @@
   updateHistoryPager(rows.length,groupedPages.length);
  }
  function sharedWomenText(group){
-  if(!group||!Array.isArray(group.districts)||!Number.isInteger(group.reserved))return '';
+  if(!group||!Number.isInteger(group.reserved)||group.reserved<0)return '';
+  // Legacy official/statutory group objects keep their existing district-number representation.
+  let districts=Array.isArray(group.districts)?group.districts:null,formal=false;
+  if(!districts){
+   districts=formalSharedQuotaDistricts(group);formal=true;
+   if(!districts)return '';
+  }
   if(group.reserved===0)return '0席';
-  return '第'+group.districts[0]+'—'+group.districts[group.districts.length-1]+'选区共享'+group.reserved+'席'+(group.verification_status==='pending_original_notice'?'（按旧制推算，待核）':'');
+  if(formal){
+   const continuous=districts.every((n,i)=>i===0||n===districts[i-1]+1);
+   const label=continuous?districts[0]+'—'+districts[districts.length-1]:districts.join('、');
+   return '第'+label+'选区共享'+group.reserved+'席'+(group.verification_status==='pending_original_notice'?'（按旧制推算，待核）':'');
+  }
+  return '第'+districts[0]+'—'+districts[districts.length-1]+'选区共享'+group.reserved+'席'+(group.verification_status==='pending_original_notice'?'（按旧制推算，待核）':'');
+ }
+ function formalSharedQuotaDistricts(group){
+  const ids=group?.contestIds;
+  if(!Array.isArray(ids)||ids.length<2||new Set(ids).size!==ids.length||!ids.every(id=>typeof id==='string'&&/^council:[0-9]{5}:[0-9]{2}$/.test(id)))return null;
+  const code=ids[0].split(':')[1];if(ids.some(id=>id.split(':')[1]!==code))return null;
+  const districts=ids.map(id=>Number(id.split(':')[2])).sort((a,b)=>a-b);
+  return districts.every(n=>Number.isInteger(n)&&n>0)?districts:null;
  }
  let historyReferenceCache=null;
  function renderHistoryDistrictReference(){

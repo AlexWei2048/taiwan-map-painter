@@ -1,0 +1,909 @@
+{
+  "schemaVersion": 1,
+  "scope": "Original #162 partial adoption and supplemental culture asset actual use; no new data field, map, task resolution or PR closure until deployed",
+  "fixedHead": "b73f6110c4d1254e4222833812f8138743c9eb61",
+  "baseCandidate": "aab1fa3dc023ac2470f0ee0a6af93f2f48aa8da3",
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/1990-taoyuan-and-1992-2001-hsinchu-evidence.md",
+      "old": "b2038b573c1fbdb688561225076c0fc1041ee317",
+      "new": "b2038b573c1fbdb688561225076c0fc1041ee317",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/evidence.json",
+      "old": "c167acbee8854d9d85e060015ca8bf77a183a7f1",
+      "new": "c167acbee8854d9d85e060015ca8bf77a183a7f1",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/hsinchu-regional.csv",
+      "old": "d1f68238761440b92b57ada935b9a110631b0392",
+      "new": "d1f68238761440b92b57ada935b9a110631b0392",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/raw/yangmei.ods",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/remaining.json",
+      "old": "86122fece27c81d48c8b6eda7011fdfaec2bdd83",
+      "new": "86122fece27c81d48c8b6eda7011fdfaec2bdd83",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/replay-yangmei-intake.py",
+      "old": "a60459de0e72aa36c5785774006c065009662ab0",
+      "new": "a60459de0e72aa36c5785774006c065009662ab0",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/research-package.json",
+      "old": "4b9ff604bf210616a9f26d3c7e1d5e1dff7a494e",
+      "new": "4b9ff604bf210616a9f26d3c7e1d5e1dff7a494e",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/source-current.json",
+      "old": "23c0fdc6c98626f61ed5fd04c94ef6a864a585d8",
+      "new": "23c0fdc6c98626f61ed5fd04c94ef6a864a585d8",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/yangmei-intake.json",
+      "old": "d0f5e441712a268d53ccdccf82f80b4cf410bd29",
+      "new": "d0f5e441712a268d53ccdccf82f80b4cf410bd29",
+      "exact": true
+    }
+  ],
+  "freshSources": [
+    {
+      "key": "yangmei",
+      "status": 200,
+      "bytes": 28517,
+      "actual": "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa",
+      "expected": "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa",
+      "exact": true
+    },
+    {
+      "key": "hsinchu",
+      "status": 200,
+      "bytes": 24366758,
+      "actual": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3",
+      "expected": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3",
+      "exact": true
+    },
+    {
+      "key": "longtanWinner",
+      "status": 200,
+      "bytes": 5075047,
+      "actual": "2286c94f212139dd8e96b7dc2d72f883b7c38c8fc1156d71176d0d53be2c7c32",
+      "expected": "2286c94f212139dd8e96b7dc2d72f883b7c38c8fc1156d71176d0d53be2c7c32",
+      "exact": true
+    },
+    {
+      "key": "longtanTerm",
+      "status": 200,
+      "bytes": 11614780,
+      "actual": "5a78b59f51883b586d048bd3d4bcc523f39c46e20cf352605114dc1fad1b890b",
+      "expected": "5a78b59f51883b586d048bd3d4bcc523f39c46e20cf352605114dc1fad1b890b",
+      "exact": true
+    },
+    {
+      "key": "daxiMuseum",
+      "status": 200,
+      "bytes": 3526555,
+      "actual": "bf2f59557d66829e65ec2e0f2632c99e2ada2f5ce760daccd13a0961109dbee4",
+      "expected": "bf2f59557d66829e65ec2e0f2632c99e2ada2f5ce760daccd13a0961109dbee4",
+      "exact": true
+    }
+  ],
+  "yangmei": {
+    "x": [
+      {
+        "office": "mayor",
+        "county": "桃园县",
+        "town": "杨梅镇",
+        "valid_votes": 44648,
+        "registered_voters": 64298,
+        "ballots_cast": 45706,
+        "invalid_votes": 1058,
+        "issued_not_cast": 6,
+        "ballot_accounting_source_url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvODIvUmVsRmlsZS8xMjY4OS84NzQ5NjcvMTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d&n=MTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d",
+        "ballot_accounting_source_locator": "《103年楊梅區統計年報》市長選舉概況!L8，印26–27，表3-5"
+      }
+    ],
+    "paths": {
+      "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "assets/history-local-1993.json": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742"
+    }
+  },
+  "yangmeiOriginalCell": {
+    "page": "印26–27 L8",
+    "value": 6,
+    "fourStats": [
+      64298,
+      45706,
+      44648,
+      1058
+    ],
+    "internalOnly": true
+  },
+  "hsinchu": {
+    "rows": [
+      {
+        "source": {
+          "year": 1992,
+          "number": 1,
+          "name": "張宗明",
+          "gender": "男",
+          "votes": 677,
+          "elected": false,
+          "incumbent": null
+        },
+        "actual": {
+          "name": "张宗明",
+          "gender": "男",
+          "votes": 677,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": null
+        }
+      },
+      {
+        "source": {
+          "year": 1992,
+          "number": 2,
+          "name": "徐益權",
+          "gender": "男",
+          "votes": 42835,
+          "elected": false,
+          "incumbent": null
+        },
+        "actual": {
+          "name": "徐益权",
+          "gender": "男",
+          "votes": 42835,
+          "elected": false,
+          "incumbent": true
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": null
+        }
+      },
+      {
+        "source": {
+          "year": 1992,
+          "number": 3,
+          "name": "林光華",
+          "gender": "男",
+          "votes": 70731,
+          "elected": true,
+          "incumbent": null
+        },
+        "actual": {
+          "name": "林光华",
+          "gender": "男",
+          "votes": 70731,
+          "elected": true,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": null
+        }
+      },
+      {
+        "source": {
+          "year": 1992,
+          "number": 4,
+          "name": "羅美文",
+          "gender": "男",
+          "votes": 9661,
+          "elected": false,
+          "incumbent": null
+        },
+        "actual": {
+          "name": "罗美文",
+          "gender": "男",
+          "votes": 9661,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": null
+        }
+      },
+      {
+        "source": {
+          "year": 1992,
+          "number": 5,
+          "name": "彭賢璋",
+          "gender": "男",
+          "votes": 1720,
+          "elected": false,
+          "incumbent": null
+        },
+        "actual": {
+          "name": "彭贤璋",
+          "gender": "男",
+          "votes": 1720,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": null
+        }
+      },
+      {
+        "source": {
+          "year": 1992,
+          "number": 6,
+          "name": "陳欽鴻",
+          "gender": "男",
+          "votes": 2226,
+          "elected": false,
+          "incumbent": null
+        },
+        "actual": {
+          "name": "陈钦鸿",
+          "gender": "男",
+          "votes": 2226,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": null
+        }
+      },
+      {
+        "source": {
+          "year": 1992,
+          "number": 7,
+          "name": "吳東昇",
+          "gender": "男",
+          "votes": 57231,
+          "elected": true,
+          "incumbent": null
+        },
+        "actual": {
+          "name": "吴东升",
+          "gender": "男",
+          "votes": 57231,
+          "elected": true,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": null
+        }
+      },
+      {
+        "source": {
+          "year": 1995,
+          "number": 1,
+          "name": "鄭永金",
+          "gender": "男",
+          "votes": 63254,
+          "elected": true,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "郑永金",
+          "gender": "男",
+          "votes": 63254,
+          "elected": true,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 1995,
+          "number": 2,
+          "name": "林光華",
+          "gender": "男",
+          "votes": 60249,
+          "elected": true,
+          "incumbent": true
+        },
+        "actual": {
+          "name": "林光华",
+          "gender": "男",
+          "votes": 60249,
+          "elected": true,
+          "incumbent": true
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 1995,
+          "number": 3,
+          "name": "徐益權",
+          "gender": "男",
+          "votes": 24859,
+          "elected": false,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "徐益权",
+          "gender": "男",
+          "votes": 24859,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 1995,
+          "number": 4,
+          "name": "彭鳳貞",
+          "gender": "女",
+          "votes": 21351,
+          "elected": false,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "彭凤贞",
+          "gender": "女",
+          "votes": 21351,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 1998,
+          "number": 1,
+          "name": "鄭永金",
+          "gender": "男",
+          "votes": 46176,
+          "elected": true,
+          "incumbent": true
+        },
+        "actual": {
+          "name": "郑永金",
+          "gender": "男",
+          "votes": 46176,
+          "elected": true,
+          "incumbent": true
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 1998,
+          "number": 2,
+          "name": "田昭容",
+          "gender": "女",
+          "votes": 13121,
+          "elected": false,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "田昭容",
+          "gender": "女",
+          "votes": 13121,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 1998,
+          "number": 3,
+          "name": "葉國全",
+          "gender": "男",
+          "votes": 882,
+          "elected": false,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "叶国全",
+          "gender": "男",
+          "votes": 882,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 1998,
+          "number": 4,
+          "name": "張學舜",
+          "gender": "男",
+          "votes": 47172,
+          "elected": true,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "张学舜",
+          "gender": "男",
+          "votes": 47172,
+          "elected": true,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 1998,
+          "number": 5,
+          "name": "邱鏡淳",
+          "gender": "男",
+          "votes": 49688,
+          "elected": true,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "邱镜淳",
+          "gender": "男",
+          "votes": 49688,
+          "elected": true,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 1998,
+          "number": 6,
+          "name": "羅世洞",
+          "gender": "男",
+          "votes": 9282,
+          "elected": false,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "罗世洞",
+          "gender": "男",
+          "votes": 9282,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 1998,
+          "number": 7,
+          "name": "徐能安",
+          "gender": "男",
+          "votes": 430,
+          "elected": false,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "徐能安",
+          "gender": "男",
+          "votes": 430,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 2001,
+          "number": 1,
+          "name": "邱鏡淳",
+          "gender": "男",
+          "votes": 64673,
+          "elected": true,
+          "incumbent": true
+        },
+        "actual": {
+          "name": "邱镜淳",
+          "gender": "男",
+          "votes": 64673,
+          "elected": true,
+          "incumbent": true
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 2001,
+          "number": 2,
+          "name": "張學舜",
+          "gender": "男",
+          "votes": 52175,
+          "elected": true,
+          "incumbent": true
+        },
+        "actual": {
+          "name": "张学舜",
+          "gender": "男",
+          "votes": 52175,
+          "elected": true,
+          "incumbent": true
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 2001,
+          "number": 3,
+          "name": "田昭容",
+          "gender": "女",
+          "votes": 20376,
+          "elected": false,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "田昭容",
+          "gender": "女",
+          "votes": 20376,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 2001,
+          "number": 4,
+          "name": "黃煥吉",
+          "gender": "男",
+          "votes": 23307,
+          "elected": false,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "黄焕吉",
+          "gender": "男",
+          "votes": 23307,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 2001,
+          "number": 5,
+          "name": "陳進興",
+          "gender": "男",
+          "votes": 40842,
+          "elected": true,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "陈进兴",
+          "gender": "男",
+          "votes": 40842,
+          "elected": true,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      },
+      {
+        "source": {
+          "year": 2001,
+          "number": 6,
+          "name": "潘懷宗",
+          "gender": "男",
+          "votes": 2734,
+          "elected": false,
+          "incumbent": false
+        },
+        "actual": {
+          "name": "潘怀宗",
+          "gender": "男",
+          "votes": 2734,
+          "elected": false,
+          "incumbent": false
+        },
+        "match": {
+          "name": true,
+          "gender": true,
+          "votes": true,
+          "elected": true,
+          "incumbent": true
+        }
+      }
+    ],
+    "hashes": {
+      "assets/history-legislative-1992.json": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e",
+      "assets/history-legislative-1992-local.json": "8213099b14b8381f8547a75319a14a5ad727775d",
+      "assets/history-legislative-1995.json": "7e6803b0a0f16fe267a67a245500f96ae1b4820e",
+      "assets/history-legislative-1998.json": "0271246eda49bf9448249ecfd5877be89326eaa6",
+      "assets/history-legislative-2001-local.json": "4c1bb771b87d582fc37430813ca74047022ae52d",
+      "assets/history-legislative-2001.json": "cba535785d1ab2b5e6b5ab66a6377714adb70721"
+    }
+  },
+  "nativeDaxi": {
+    "targetDiff": [
+      "桃园市／桃园县"
+    ],
+    "otherCountyObjectsExact": 13,
+    "diffKeys": [
+      "coverageNotes",
+      "verificationReports",
+      "centralEarlySections"
+    ],
+    "rowsExact": true,
+    "metricsExact": true,
+    "oldLinks": [
+      [
+        "龙潭县志原文",
+        "https://ws.tycg.gov.tw/Download.ashx?n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA5Lq654mp5b%2BXLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY3OC81NGRhZGQ2MS0xMjI1LTQ3MjctOWQzOS0xMWFiOGQ4Njk1ZGEucGRm#page=150"
+      ],
+      [
+        "龙潭历届任期文献",
+        "https://ws.tycg.gov.tw/Download.ashx?n=MjEu5qGD5ZyS5paH5427LeesrDIx5pyfLeaXj%2Be%2BpOiIh%2BWkmuWFg%2BaWh%2BWMll9jb21wcmVzc2VkLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjQvMTYxNDgxNC80NzU4MWY3Ni0zNDBhLTQxZTAtYjU1Yi1iY2E5NzQzY2I2MjAucGRm#page=115"
+      ],
+      [
+        "大溪校友纪述",
+        "https://alumnusntue.ntue.edu.tw/p/405-1020-21351%2Cc1881.php?Lang=zh-tw"
+      ],
+      [
+        "文化部履历报道",
+        "https://www.cna.com.tw/news/acul/202406070095.aspx"
+      ]
+    ],
+    "newLinks": [
+      [
+        "龙潭县志原文",
+        "https://ws.tycg.gov.tw/Download.ashx?n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA5Lq654mp5b%2BXLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY3OC81NGRhZGQ2MS0xMjI1LTQ3MjctOWQzOS0xMWFiOGQ4Njk1ZGEucGRm#page=150"
+      ],
+      [
+        "龙潭历届任期文献",
+        "https://ws.tycg.gov.tw/Download.ashx?n=MjEu5qGD5ZyS5paH5427LeesrDIx5pyfLeaXj%2Be%2BpOiIh%2BWkmuWFg%2BaWh%2BWMll9jb21wcmVzc2VkLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjQvMTYxNDgxNC80NzU4MWY3Ni0zNDBhLTQxZTAtYjU1Yi1iY2E5NzQzY2I2MjAucGRm#page=115"
+      ],
+      [
+        "大溪校友纪述",
+        "https://alumnusntue.ntue.edu.tw/p/405-1020-21351%2Cc1881.php?Lang=zh-tw"
+      ],
+      [
+        "文化部履历报道",
+        "https://www.cna.com.tw/news/acul/202406070095.aspx"
+      ],
+      [
+        "大溪文化资产调查原文",
+        "https://data.boch.gov.tw/old_upload/_upload/Assets_advanced/case_essay_file/43214/file/f972609a-f89d-4433-8a07-8a12288a43ba.pdf#page=15"
+      ]
+    ],
+    "newNotes": [
+      "龙潭游日正第十一届当选见县志，桃园文献印114页明载投票日徐春国第十届任内及游日正第十一届投票后就职；仅部分同职位非现任依据。大溪林熺达第十一届当选见校友纪述、中央社转述文化部履历及重新直取并实读的文化资产调查报告印2-15页；后出记述不是当届正式公告，投票日现任仍待核。两地均非当届正式名录或票表，不推票数、号次、推荐或完整名录。"
+    ],
+    "negative": [
+      {
+        "variant": "badHash",
+        "unchanged": true
+      },
+      {
+        "variant": "wrongIdentity",
+        "unchanged": true
+      },
+      {
+        "variant": "inventIncumbent",
+        "unchanged": true
+      },
+      {
+        "variant": "missing",
+        "unchanged": true
+      }
+    ],
+    "sourceHashes": {
+      "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json": "0c005678d4dfa1be3b0403855b2e239ba24c9e34",
+      "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json": "b5c9ab5d46ba6cda801961d428d9751b44f035bb",
+      "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json": "eb94b7692c88b7ba9499c217e0764db6978f8728",
+      "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json": "ac4308897df1560d70650604a29fcfefa10aeac6",
+      "sources/history-expansion/research/1989-1990-taichung/evidence.json": "b1421febb786eda8135147eebfa6479a5ae93f09",
+      "sources/history-expansion/research/1989-1990-taoyuan/evidence.json": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f",
+      "sources/history-expansion/taitung-1990-local-winners-review.json": "19792b25943a0dcabaf32017babb09d307af7f58",
+      "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+      "sources/history-expansion/township-yilan-1990-official.json": "933b182bebe683412088bfd2bc960600b0b2d7fa",
+      "sources/history-expansion/penghu-1990-review.json": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0",
+      "sources/history-expansion/miaoli-1989-1990-primary-records.json": "efa1893414f769a6213baaba93a601eef0cfef93",
+      "sources/history-expansion/changhua-1989-1990-yearbook-review.json": "f48b94ed3b71c9c9e20a0b08f4e305e192c70125",
+      "sources/history-expansion/township-taipei-1990-official.json": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+      "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json": "013e5a16b2f8f112bca47b85f5532a418228f367",
+      "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json": "73f297c97e14a1e8b9dee4dba8a2fb518b378149",
+      "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd",
+      "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9",
+      "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json": "24d1f51c08754b2b5ac695c6cbee26a17ff8b311",
+      "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json": "2d26ae0d0ed13999b65565e697588fc79eb370e1",
+      "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json": "2862f913195b4f42350ae283700e25b0fc81d249",
+      "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json": "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+      "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json": "a542605d24bd1197e7799709bcb0deb4d83742ac",
+      "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json": "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+      "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json": "f526b8f6029d58a867e49bc88f0d178e3c529fe8",
+      "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json": "f13a96977b9ee25a603451049e121806ada6aa61",
+      "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json": "e7b92e00669ebea1af2be17da93e3642521b7d23",
+      "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json": "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+      "sources/history-expansion/township-kaohsiung-1990-official.json": "edd23c3847543978daf5778e4ff89dfe279f95fc",
+      "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-longtan-daxi-reviewed-profile-20261227.json": "dab10bec00dd611c820ce81518f8ff4a27f6fafb",
+      "sources/history-expansion/research/1990-qingshui-term-incumbency/evidence.json": "62151482a4907fbf2952226ae13a8b13eb5f46be"
+    }
+  },
+  "daxiProof": "d4ad1e777d91a1d752dcd688d762e806fcce292e",
+  "livePublicPrior": [
+    {
+      "path": "history-coverage.js",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "path": "assets/history-local-1993.json",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "path": "history-local.js",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "path": "history-legislative.js",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "path": "assets/history-legislative-candidates.js",
+      "status": 200,
+      "size": 402323,
+      "sha": "f6815c1834737a36dd535781680af6d9c54bf596"
+    },
+    {
+      "path": "assets/history-legislative-1992.json",
+      "status": 200,
+      "size": 403192,
+      "sha": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e"
+    },
+    {
+      "path": "assets/history-legislative-1995.json",
+      "status": 200,
+      "size": 3889485,
+      "sha": "7e6803b0a0f16fe267a67a245500f96ae1b4820e"
+    },
+    {
+      "path": "assets/history-legislative-1998.json",
+      "status": 200,
+      "size": 4049664,
+      "sha": "0271246eda49bf9448249ecfd5877be89326eaa6"
+    },
+    {
+      "path": "assets/history-legislative-2001.json",
+      "status": 200,
+      "size": 4797375,
+      "sha": "cba535785d1ab2b5e6b5ab66a6377714adb70721"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-longtan-daxi-reviewed-profile-20261227.json",
+      "status": 200,
+      "size": 3120,
+      "sha": "dab10bec00dd611c820ce81518f8ff4a27f6fafb"
+    }
+  ],
+  "remainingCoreOriginalTask": "f01a13d7a761a99a7c2f0119",
+  "remaining": "1990 complete formal candidate roster/votes/number/recommendation/gender/winners; Daxi incumbent at poll unresolved; 1993 Longtan by-election formal date/candidates/votes/agent tenure and 1994 election-day identity unresolved; broad source/geography/boundary tasks remain."
+}

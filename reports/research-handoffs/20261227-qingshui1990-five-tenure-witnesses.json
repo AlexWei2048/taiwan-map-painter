@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "baseline": "6a40f70378559fe508deaa121389d298f6a13cc3",
+  "source": {
+    "schemaVersion": 1,
+    "office": "township",
+    "nature": "regular",
+    "date": "1990-01-20",
+    "county": "臺中縣",
+    "town": "清水鎮",
+    "source": {
+      "title": "重修清水鎮志",
+      "url": "https://www.taichung.gov.tw/media/270401/551110255171.pdf",
+      "pdfPages": [
+        306,
+        307
+      ],
+      "printedPages": [
+        302,
+        303
+      ],
+      "bytes": 40125537,
+      "sha256": "920ce0ae324eecba0f71f457da5f6a4a455e7960edf217c3122b8a0c93855e69",
+      "evidenceScope": "government-published chronicle, not contemporaneous original candidate register or vote table"
+    },
+    "priorOffice": {
+      "name": "許賜雄",
+      "term9Start": "1982-03-01",
+      "term9End": "1986-02-28",
+      "term10Start": "1986-03-01",
+      "term10End": "1990-02-28"
+    },
+    "nextOffice": {
+      "name": "吳金生",
+      "term11Start": "1990-03-01",
+      "term11End": "1994-02-28"
+    },
+    "records": [
+      {
+        "name": "楊勇男",
+        "incumbentAtElection": false,
+        "ballotNumber": null,
+        "votes": null,
+        "nomination": null,
+        "gender": null,
+        "winnerLead": null
+      },
+      {
+        "name": "高育鴻",
+        "incumbentAtElection": false,
+        "ballotNumber": null,
+        "votes": null,
+        "nomination": null,
+        "gender": null,
+        "winnerLead": null
+      },
+      {
+        "name": "吳金生",
+        "incumbentAtElection": false,
+        "ballotNumber": null,
+        "votes": 20218,
+        "nomination": null,
+        "gender": null,
+        "winnerLead": true
+      },
+      {
+        "name": "蔡政郎",
+        "incumbentAtElection": false,
+        "ballotNumber": null,
+        "votes": null,
+        "nomination": null,
+        "gender": null,
+        "winnerLead": null
+      },
+      {
+        "name": "楊丁財",
+        "incumbentAtElection": false,
+        "ballotNumber": null,
+        "votes": null,
+        "nomination": null,
+        "gender": null,
+        "winnerLead": null
+      }
+    ],
+    "scope": "Five local-history named candidates confirmed not to hold the office on election day. Prior printed winner 20,218 retained, not newly counted. No formal nomination, official all-candidate returns or ballot numbers inferred."
+  },
+  "priorResearch": {
+    "number": 56,
+    "head": "e502cf453c22f57dd9d439f85fb970784d4785d0",
+    "sourceFile": "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+    "retainedOriginal": true
+  },
+  "sourceReplay": {
+    "http": 200,
+    "bytes": 40125537,
+    "sha256": "920ce0ae324eecba0f71f457da5f6a4a455e7960edf217c3122b8a0c93855e69",
+    "archiveFingerprintEqual": true,
+    "actualPdfTextPages": [
+      306,
+      307
+    ],
+    "actualPrintedPages": [
+      302,
+      303
+    ],
+    "findings": "印302第九十届许赐雄及确切连续任期，第十一十二届吴金生及1990-01-20全五名候选、1990-03-01才就职；印303既有吴金生20218。文字层实读，未新渲染所取PDF图像。"
+  },
+  "nativeV8": {
+    "changed": [
+      "原台中县"
+    ],
+    "newRow": {
+      "title": "1990清水镇乡志现任旁证（非当届正式名册）",
+      "headers": [
+        "乡志记载候选姓名",
+        "选举时现任（乡志旁证）",
+        "既有乡志得票",
+        "当选"
+      ],
+      "rows": [
+        [
+          "杨勇男",
+          "否",
+          "待核",
+          "待核"
+        ],
+        [
+          "高育鸿",
+          "否",
+          "待核",
+          "待核"
+        ],
+        [
+          "吴金生",
+          "否",
+          20218,
+          "乡志当选线索"
+        ],
+        [
+          "蔡政郎",
+          "否",
+          "待核",
+          "待核"
+        ],
+        [
+          "杨丁财",
+          "否",
+          "待核",
+          "待核"
+        ]
+      ],
+      "links": [
+        [
+          "重修清水镇志印302页",
+          "https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=306"
+        ],
+        [
+          "同志印303页票数",
+          "https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307"
+        ]
+      ]
+    },
+    "allDiff": [
+      "verificationReports"
+    ],
+    "changedCountyFields": [
+      "coverageNotes",
+      "verificationReports",
+      "centralEarlySections"
+    ],
+    "oldSectionsExact": true,
+    "allOtherCountyObjectsExact": 13,
+    "otherEarlierScopes": [
+      [
+        "mayor",
+        1989,
+        true
+      ],
+      [
+        "council",
+        1990,
+        true
+      ]
+    ],
+    "negative": [
+      [
+        "wrongName",
+        true,
+        "Error: 1990清水镇长任期旁证不符"
+      ],
+      [
+        "wrongStatus",
+        true,
+        "Error: 1990清水镇长任期旁证不符"
+      ],
+      [
+        "wrongTerm",
+        true,
+        "Error: 1990清水镇长任期旁证不符"
+      ],
+      [
+        "wrongHash",
+        true,
+        "Error: 1990清水镇长任期旁证不符"
+      ],
+      [
+        "wrongVotes",
+        true,
+        "Error: 1990清水镇长任期旁证不符"
+      ],
+      [
+        "fakeParty",
+        true,
+        "Error: 1990清水镇长任期旁证不符"
+      ]
+    ]
+  },
+  "retainedTasks": [
+    {
+      "taskId": "aef5b6277ec6e7709f901a2a",
+      "field": "town_turnout",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "209dea10f1ca17f5544b5ee8",
+      "field": "candidate_results",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "46ac94a02cb0be1ab59c3b30",
+      "field": "independent_roster",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "73bed443423264a77f0921ea",
+      "field": "source_verification",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "9bdd664593b307a16809774a",
+      "field": "geography_verification",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "be324c958f98ca9a8b7825b0",
+      "field": "party",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "e5bd4b0b70a240fc36485f01",
+      "field": "boundary_verification",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "187688f60f9a018ceb386f6a",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified"
+    },
+    {
+      "taskId": "f00f5ac2dce0619989d4047e",
+      "field": "gender",
+      "auditStatus": "unverified"
+    }
+  ],
+  "netNewPartialIncumbencyWitnessRows": 5,
+  "formalIncumbencyFields": 0,
+  "netNewVotes": 0,
+  "netTaskReduction": 0,
+  "newMaps": 0,
+  "limitations": [
+    "地方志候选人共五名，但非正式选务登记表；表中不新增号次、党籍、性别、其他候选人票数、正式票表或当选裁定。",
+    "No legal geometry, no queue mutation, no actual deployment. Existing source archival files unchanged. Candidate requires rebase/cache and release by root."
+  ],
+  "rebase": {
+    "base": "4eb46682067dbed9125beea5167e8c542e3c46d1",
+    "tree": "dec385dd6d5b8990b43295fb3dbb046d44f1ecf1",
+    "oldCoverage": "aaa7d0972017bca82c98563121af3498cb1b58fd",
+    "scope": "Exact narrow insertion of helper and one township hook. Exact reverse restores prior file byte-for-byte; all other previous 2010, 2026, 1994 changes preserved."
+  },
+  "cacheV8": {
+    "requests": 37,
+    "diff": [
+      [
+        "history-coverage.js?v=20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kaohsiung1989-initial-vote-correction-v1-jianshi1998-final-partial-v1-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1-kh96-term-v1-assembly1996-nangan-partial-v1-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-taoyuan1990-longtan-daxi-reviewed-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-mayor2026-20-source-replay-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-chiayi2026-source-replay-v1",
+        "history-coverage.js?v=20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kaohsiung1989-initial-vote-correction-v1-jianshi1998-final-partial-v1-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1-kh96-term-v1-assembly1996-nangan-partial-v1-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-taoyuan1990-longtan-daxi-reviewed-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-mayor2026-20-source-replay-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-chiayi2026-source-replay-v1-qingshui1990-tenure5-v1"
+      ]
+    ],
+    "otherPathsExact": 36,
+    "html": [
+      {
+        "p": "index.html",
+        "old": "history-loader.js?v=20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1-chiayi2006-hold-v1-hualien2009-groups-v1-pingtung2009-groups-v1-hsinchu-city2009-group-v1-changhua-gender-v1-pingtung2008-2012-groups-v1-chiayi-nomination-v1-indigenous2016-groups-v1-president2004-judgment-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-indigenous2016-region2-v1-penghu2016-groups-v1-pingtung2016-groups-v1-runtime-filter-v1-legislative2020-groups-v1-pr96-incumbent-nominations-v1-legislative2016-regional-party-groups-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-taoyuan1989-gender-v1-dongyin1994-gender-v1-matsu1992-group-v1-matsu1998-group-v1-keelung1994-gender-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-taipei1989-tenure-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-penghu1989-station92-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-lanyu-partial-count-v1-assembly96-taichung-county-first-candidacy-v1-township-unknown-candidate-v1-assembly96-pingtung-first-candidacy-v1-pingtung-by-winners-v1-kaohsiung1989-initial-vote-correction-v1-pr168-southeast-v1-pr291-chen-incumbent-v1-jianshi1998-final-partial-v1-taitung-lugu-winners-v1-dialog-null-v2-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-hsinchu1994-bridged-tenure6-v1-pr414-partial-township-count-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-keelung1994-nonincumbent2-v1-pingtung1998-2002-council-town-replay-v1-township1994-overview-scope-v1-kh96-term-v1-assembly1996-nangan-partial-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-2012-yunlin-glyph25-v1-tainan1994-four-biographies-v1-penghu1993-pingtung1999-source-replay-v1-2008-metro-glyph60-v1-legislative1989-march-notice-link-v1-assembly96-yunlin-first-candidacy-v1-2009-central-glyph43-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-2012-south-central-glyph25-v1-assembly96-nantou-single-term-v1-2008-central-glyph45-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-taoyuan1990-longtan-daxi-reviewed-v1-dongshi-single-candidate-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-quota-provenance-v8-later-service-witness-v1-mayor2026-20-source-replay-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-chiayi2026-source-replay-v1",
+        "new": "history-loader.js?v=20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1-chiayi2006-hold-v1-hualien2009-groups-v1-pingtung2009-groups-v1-hsinchu-city2009-group-v1-changhua-gender-v1-pingtung2008-2012-groups-v1-chiayi-nomination-v1-indigenous2016-groups-v1-president2004-judgment-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-indigenous2016-region2-v1-penghu2016-groups-v1-pingtung2016-groups-v1-runtime-filter-v1-legislative2020-groups-v1-pr96-incumbent-nominations-v1-legislative2016-regional-party-groups-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-taoyuan1989-gender-v1-dongyin1994-gender-v1-matsu1992-group-v1-matsu1998-group-v1-keelung1994-gender-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-taipei1989-tenure-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-penghu1989-station92-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-lanyu-partial-count-v1-assembly96-taichung-county-first-candidacy-v1-township-unknown-candidate-v1-assembly96-pingtung-first-candidacy-v1-pingtung-by-winners-v1-kaohsiung1989-initial-vote-correction-v1-pr168-southeast-v1-pr291-chen-incumbent-v1-jianshi1998-final-partial-v1-taitung-lugu-winners-v1-dialog-null-v2-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-hsinchu1994-bridged-tenure6-v1-pr414-partial-township-count-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-keelung1994-nonincumbent2-v1-pingtung1998-2002-council-town-replay-v1-township1994-overview-scope-v1-kh96-term-v1-assembly1996-nangan-partial-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-2012-yunlin-glyph25-v1-tainan1994-four-biographies-v1-penghu1993-pingtung1999-source-replay-v1-2008-metro-glyph60-v1-legislative1989-march-notice-link-v1-assembly96-yunlin-first-candidacy-v1-2009-central-glyph43-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-2012-south-central-glyph25-v1-assembly96-nantou-single-term-v1-2008-central-glyph45-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-taoyuan1990-longtan-daxi-reviewed-v1-dongshi-single-candidate-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-quota-provenance-v8-later-service-witness-v1-mayor2026-20-source-replay-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-chiayi2026-source-replay-v1-qingshui1990-tenure5-v1"
+      },
+      {
+        "p": "map-v60.html",
+        "old": "history-loader.js?v=20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1-chiayi2006-hold-v1-hualien2009-groups-v1-pingtung2009-groups-v1-hsinchu-city2009-group-v1-changhua-gender-v1-pingtung2008-2012-groups-v1-chiayi-nomination-v1-indigenous2016-groups-v1-president2004-judgment-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-indigenous2016-region2-v1-penghu2016-groups-v1-pingtung2016-groups-v1-runtime-filter-v1-legislative2020-groups-v1-pr96-incumbent-nominations-v1-legislative2016-regional-party-groups-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-taoyuan1989-gender-v1-dongyin1994-gender-v1-matsu1992-group-v1-matsu1998-group-v1-keelung1994-gender-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-taipei1989-tenure-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-penghu1989-station92-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-lanyu-partial-count-v1-assembly96-taichung-county-first-candidacy-v1-township-unknown-candidate-v1-assembly96-pingtung-first-candidacy-v1-pingtung-by-winners-v1-kaohsiung1989-initial-vote-correction-v1-pr168-southeast-v1-pr291-chen-incumbent-v1-jianshi1998-final-partial-v1-taitung-lugu-winners-v1-dialog-null-v2-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-hsinchu1994-bridged-tenure6-v1-pr414-partial-township-count-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-keelung1994-nonincumbent2-v1-pingtung1998-2002-council-town-replay-v1-township1994-overview-scope-v1-kh96-term-v1-assembly1996-nangan-partial-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-2012-yunlin-glyph25-v1-tainan1994-four-biographies-v1-penghu1993-pingtung1999-source-replay-v1-2008-metro-glyph60-v1-legislative1989-march-notice-link-v1-assembly96-yunlin-first-candidacy-v1-2009-central-glyph43-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-2012-south-central-glyph25-v1-assembly96-nantou-single-term-v1-2008-central-glyph45-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-taoyuan1990-longtan-daxi-reviewed-v1-dongshi-single-candidate-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-quota-provenance-v8-later-service-witness-v1-mayor2026-20-source-replay-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-chiayi2026-source-replay-v1",
+        "new": "history-loader.js?v=20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1-chiayi2006-hold-v1-hualien2009-groups-v1-pingtung2009-groups-v1-hsinchu-city2009-group-v1-changhua-gender-v1-pingtung2008-2012-groups-v1-chiayi-nomination-v1-indigenous2016-groups-v1-president2004-judgment-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-indigenous2016-region2-v1-penghu2016-groups-v1-pingtung2016-groups-v1-runtime-filter-v1-legislative2020-groups-v1-pr96-incumbent-nominations-v1-legislative2016-regional-party-groups-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-taoyuan1989-gender-v1-dongyin1994-gender-v1-matsu1992-group-v1-matsu1998-group-v1-keelung1994-gender-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-taipei1989-tenure-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-penghu1989-station92-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-lanyu-partial-count-v1-assembly96-taichung-county-first-candidacy-v1-township-unknown-candidate-v1-assembly96-pingtung-first-candidacy-v1-pingtung-by-winners-v1-kaohsiung1989-initial-vote-correction-v1-pr168-southeast-v1-pr291-chen-incumbent-v1-jianshi1998-final-partial-v1-taitung-lugu-winners-v1-dialog-null-v2-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-hsinchu1994-bridged-tenure6-v1-pr414-partial-township-count-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-keelung1994-nonincumbent2-v1-pingtung1998-2002-council-town-replay-v1-township1994-overview-scope-v1-kh96-term-v1-assembly1996-nangan-partial-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-2012-yunlin-glyph25-v1-tainan1994-four-biographies-v1-penghu1993-pingtung1999-source-replay-v1-2008-metro-glyph60-v1-legislative1989-march-notice-link-v1-assembly96-yunlin-first-candidacy-v1-2009-central-glyph43-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-2012-south-central-glyph25-v1-assembly96-nantou-single-term-v1-2008-central-glyph45-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-taoyuan1990-longtan-daxi-reviewed-v1-dongshi-single-candidate-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-quota-provenance-v8-later-service-witness-v1-mayor2026-20-source-replay-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-chiayi2026-source-replay-v1-qingshui1990-tenure5-v1"
+      }
+    ]
+  },
+  "cacheSuffix": "-qingshui1990-tenure5-v1",
+  "nativeRepoTest": "tests/history-qingshui1990-five-tenure-witnesses.test.cjs",
+  "nativeRepoTestStatus": "Equivalent actual V8 replay passed 3 formal scopes and 6 negative cases; repository test file added for CI."
+}

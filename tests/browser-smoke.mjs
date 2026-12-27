@@ -4944,7 +4944,9 @@ test('Historical coverage distinguishes Hsinchu City 1990 term roster from newly
  assert.equal(await disputed.count(),1);
  assert.match(await disputed.textContent(),/2,263/);
  assert.equal(await disputed.locator('td').last().textContent(),'');
- assert.equal(await ballotPanel.locator('tbody tr').filter({hasText:'待核'}).count(),49);
+ assert.equal(await ballotPanel.locator('tbody tr').filter({hasText:'待核'}).count(),35);
+ const incumbentCells=await ballotPanel.locator('tbody tr td:nth-child(7)').allTextContents();assert.equal(incumbentCells.filter(v=>v==='是').length,17);assert.equal(incumbentCells.filter(v=>v==='待核').length,32);assert.equal(incumbentCells.length,49);
+ const nominationCells=await ballotPanel.locator('tbody tr td:nth-child(5)').allTextContents();assert.equal(nominationCells.filter(v=>v==='待核').length,26);
 });
 
 test('Historical coverage links the early Chiayi council member missing from the current council website',async t=>{

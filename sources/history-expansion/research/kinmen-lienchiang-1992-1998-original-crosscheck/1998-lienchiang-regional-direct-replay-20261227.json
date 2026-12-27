@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "year": 1998,
+  "office": "legislative",
+  "electorate": "regional",
+  "county": "连江县",
+  "pollingDate": "1998-12-05",
+  "source": {
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1998_12.pdf#page=11",
+    "sha256": "b6dc039a8be45f89079763b6420d3155768657dd7dfca4e0ced88115676878d7",
+    "bytes": 46319171,
+    "httpStatus": 200,
+    "printedPage": 2,
+    "pdfPage": 11,
+    "publisherAsPrinted": "連江縣選委會 製表",
+    "recheckedOn": "2026-12-27",
+    "visualRead": {
+      "header": "第四屆立法委員選舉福建省連江縣投開票結果統計表（87.12.05）",
+      "validColumn": "有效票數／區域／中國國民黨推薦 ① 曹爾忠",
+      "footer": "連江縣選委會：製表",
+      "stationCount": 8,
+      "printedTotals": "選舉人4734、投票2755、有效區域2443、無效312、已領未投0",
+      "allEightStationRowsVisuallyMatched": true,
+      "reader": "fresh high-resolution crop, printed page 2/PDF 11",
+      "countyScope": "regional only; no minority ballot column"
+    }
+  },
+  "historicalEvidencePath": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/evidence.json",
+  "historicalEvidenceBlob": "64039fe58586090545a22e8fdde8ec206dae6d51",
+  "candidate": {
+    "id": "legislative:1998:regional:连江县:连江县选举区:1:曹尔忠",
+    "contestId": "legislative:1998:regional:连江县:连江县选举区",
+    "namePrinted": "曹爾忠",
+    "nameRuntime": "曹尔忠",
+    "ballot": 1,
+    "votes": 2443,
+    "elected": true
+  },
+  "stations": [
+    {
+      "station": 1,
+      "town": "南竿乡",
+      "regionalCandidateVotes": [
+        568
+      ],
+      "invalidPrinted": 63,
+      "ballots": 631,
+      "electorate": 996,
+      "unused": 365,
+      "issuedNotCast": 0
+    },
+    {
+      "station": 2,
+      "town": "南竿乡",
+      "regionalCandidateVotes": [
+        477
+      ],
+      "invalidPrinted": 35,
+      "ballots": 512,
+      "electorate": 790,
+      "unused": 278,
+      "issuedNotCast": 0
+    },
+    {
+      "station": 3,
+      "town": "南竿乡",
+      "regionalCandidateVotes": [
+        443
+      ],
+      "invalidPrinted": 52,
+      "ballots": 495,
+      "electorate": 852,
+      "unused": 357,
+      "issuedNotCast": 0
+    },
+    {
+      "station": 4,
+      "town": "北竿乡",
+      "regionalCandidateVotes": [
+        277
+      ],
+      "invalidPrinted": 76,
+      "ballots": 353,
+      "electorate": 666,
+      "unused": 313,
+      "issuedNotCast": 0
+    },
+    {
+      "station": 5,
+      "town": "北竿乡",
+      "regionalCandidateVotes": [
+        122
+      ],
+      "invalidPrinted": 28,
+      "ballots": 150,
+      "electorate": 263,
+      "unused": 113,
+      "issuedNotCast": 0
+    },
+    {
+      "station": 6,
+      "town": "莒光乡",
+      "regionalCandidateVotes": [
+        140
+      ],
+      "invalidPrinted": 19,
+      "ballots": 159,
+      "electorate": 426,
+      "unused": 267,
+      "issuedNotCast": 0
+    },
+    {
+      "station": 7,
+      "town": "莒光乡",
+      "regionalCandidateVotes": [
+        113
+      ],
+      "invalidPrinted": 9,
+      "ballots": 122,
+      "electorate": 226,
+      "unused": 104,
+      "issuedNotCast": 0
+    },
+    {
+      "station": 8,
+      "town": "东引乡",
+      "regionalCandidateVotes": [
+        303
+      ],
+      "invalidPrinted": 30,
+      "ballots": 333,
+      "electorate": 515,
+      "unused": 182,
+      "issuedNotCast": 0
+    }
+  ],
+  "townStats": {
+    "南竿乡": [
+      2638,
+      1638,
+      1488,
+      150
+    ],
+    "北竿乡": [
+      929,
+      503,
+      399,
+      104
+    ],
+    "莒光乡": [
+      652,
+      281,
+      253,
+      28
+    ],
+    "东引乡": [
+      515,
+      333,
+      303,
+      30
+    ]
+  },
+  "countyStats": [
+    4734,
+    2755,
+    2443,
+    312
+  ],
+  "scopeLimit": "Only 1998 Lienchiang regional member legal contest and its 4 township aggregate vote/statistical fields, using contemporary county election commission printed table; candidate roster/number separately existing CEC original; no source verification of other ballots, election-day geometry, 1995 plains or 1992 station discrepancy. Polling-station data remains internal."
+}

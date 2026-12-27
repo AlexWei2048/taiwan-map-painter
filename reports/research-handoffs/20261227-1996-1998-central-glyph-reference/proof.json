@@ -1,0 +1,3186 @@
+{
+  "schemaVersion": 1,
+  "exactElectionDayBoundary": false,
+  "sourceBasis": "Original election-day names and complete CEC vote/stat rows, precomputer RIS official codes and pinned 2007/08 RIS/2011 geometry; historical reference only, not legal election-day boundary.",
+  "base": "da1e545cad7e78e2d5d68e30a580b7584af7e0d5",
+  "directCEC": [
+    {
+      "p": "assets/village-elections/1996-president-regional/10007.json",
+      "docs": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/L/10_007_00_000_0000.json",
+          "sha256": "de6d0ec42a16d81b25dcc71280cfc7da92042b753ddd499f145546a6cc0c8038",
+          "access": "record",
+          "delivery": "official_direct_original_scope",
+          "bytes": 2323589
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/L/10_007_00_000_0000.json",
+          "sha256": "6cfe132a1ff455decd058b1732f3972d7c48d5b3d517ba00be7c2968fff495fb",
+          "access": "record",
+          "delivery": "official_direct_original_scope",
+          "bytes": 317900
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/D/10_007_00_000_0000.json",
+          "sha256": "c0f4192ec577cc476068704f133c87a38681923ff024b9941079b0eab0dea8a6",
+          "access": "record",
+          "delivery": "official_direct_original_scope",
+          "bytes": 14319
+        }
+      ],
+      "rows": [
+        {
+          "unitId": "10:007:00:150:0358",
+          "geoId": "10007150013",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              39,
+              "陳履安"
+            ],
+            [
+              2,
+              348,
+              "李登輝"
+            ],
+            [
+              3,
+              85,
+              "彭明敏"
+            ],
+            [
+              4,
+              44,
+              "林洋港"
+            ]
+          ],
+          "originalName": "南館村",
+          "profile": {
+            "registered_voters": 712,
+            "ballots_cast": 523,
+            "valid_votes": 516,
+            "invalid_votes": 7
+          },
+          "town": {
+            "name": "埔心鄉",
+            "stats": {
+              "registered_voters": 22546,
+              "ballots_cast": 17355,
+              "valid_votes": 17135,
+              "invalid_votes": 220
+            },
+            "scopeRows": 20,
+            "sum": {
+              "registered_voters": 22546,
+              "ballots_cast": 17355,
+              "valid_votes": 17135,
+              "invalid_votes": 220
+            }
+          },
+          "sourceKey": "10_007_00_150_0000",
+          "originalKey": "10:007:00:150:0358"
+        },
+        {
+          "unitId": "10:007:00:150:0365",
+          "geoId": "10007150020",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              47,
+              "陳履安"
+            ],
+            [
+              2,
+              468,
+              "李登輝"
+            ],
+            [
+              3,
+              122,
+              "彭明敏"
+            ],
+            [
+              4,
+              23,
+              "林洋港"
+            ]
+          ],
+          "originalName": "埤腳村",
+          "profile": {
+            "registered_voters": 833,
+            "ballots_cast": 668,
+            "valid_votes": 660,
+            "invalid_votes": 8
+          },
+          "town": {
+            "name": "埔心鄉",
+            "stats": {
+              "registered_voters": 22546,
+              "ballots_cast": 17355,
+              "valid_votes": 17135,
+              "invalid_votes": 220
+            },
+            "scopeRows": 20,
+            "sum": {
+              "registered_voters": 22546,
+              "ballots_cast": 17355,
+              "valid_votes": 17135,
+              "invalid_votes": 220
+            }
+          },
+          "sourceKey": "10_007_00_150_0000",
+          "originalKey": "10:007:00:150:0365"
+        },
+        {
+          "unitId": "10:007:00:150:0359",
+          "geoId": "10007150014",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              33,
+              "陳履安"
+            ],
+            [
+              2,
+              385,
+              "李登輝"
+            ],
+            [
+              3,
+              123,
+              "彭明敏"
+            ],
+            [
+              4,
+              35,
+              "林洋港"
+            ]
+          ],
+          "originalName": "新館村",
+          "profile": {
+            "registered_voters": 770,
+            "ballots_cast": 586,
+            "valid_votes": 576,
+            "invalid_votes": 10
+          },
+          "town": {
+            "name": "埔心鄉",
+            "stats": {
+              "registered_voters": 22546,
+              "ballots_cast": 17355,
+              "valid_votes": 17135,
+              "invalid_votes": 220
+            },
+            "scopeRows": 20,
+            "sum": {
+              "registered_voters": 22546,
+              "ballots_cast": 17355,
+              "valid_votes": 17135,
+              "invalid_votes": 220
+            }
+          },
+          "sourceKey": "10_007_00_150_0000",
+          "originalKey": "10:007:00:150:0359"
+        },
+        {
+          "unitId": "10:007:00:150:0357",
+          "geoId": "10007150012",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              68,
+              "陳履安"
+            ],
+            [
+              2,
+              387,
+              "李登輝"
+            ],
+            [
+              3,
+              182,
+              "彭明敏"
+            ],
+            [
+              4,
+              75,
+              "林洋港"
+            ]
+          ],
+          "originalName": "舊館村",
+          "profile": {
+            "registered_voters": 942,
+            "ballots_cast": 722,
+            "valid_votes": 712,
+            "invalid_votes": 10
+          },
+          "town": {
+            "name": "埔心鄉",
+            "stats": {
+              "registered_voters": 22546,
+              "ballots_cast": 17355,
+              "valid_votes": 17135,
+              "invalid_votes": 220
+            },
+            "scopeRows": 20,
+            "sum": {
+              "registered_voters": 22546,
+              "ballots_cast": 17355,
+              "valid_votes": 17135,
+              "invalid_votes": 220
+            }
+          },
+          "sourceKey": "10_007_00_150_0000",
+          "originalKey": "10:007:00:150:0357"
+        },
+        {
+          "unitId": "10:007:00:240:0550",
+          "geoId": "10007240011",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              37,
+              "陳履安"
+            ],
+            [
+              2,
+              487,
+              "李登輝"
+            ],
+            [
+              3,
+              76,
+              "彭明敏"
+            ],
+            [
+              4,
+              39,
+              "林洋港"
+            ]
+          ],
+          "originalName": "台西村",
+          "profile": {
+            "registered_voters": 1045,
+            "ballots_cast": 651,
+            "valid_votes": 639,
+            "invalid_votes": 12
+          },
+          "town": {
+            "name": "大城鄉",
+            "stats": {
+              "registered_voters": 16399,
+              "ballots_cast": 10564,
+              "valid_votes": 10429,
+              "invalid_votes": 135
+            },
+            "scopeRows": 15,
+            "sum": {
+              "registered_voters": 16399,
+              "ballots_cast": 10564,
+              "valid_votes": 10429,
+              "invalid_votes": 135
+            }
+          },
+          "sourceKey": "10_007_00_240_0000",
+          "originalKey": "10:007:00:240:0550"
+        }
+      ]
+    },
+    {
+      "p": "assets/village-elections/1996-president-regional/10009.json",
+      "docs": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/L/10_009_00_000_0000.json",
+          "sha256": "5a4a83e3a88d441340988b6a23989b83fd3fcf92be8c06e21ac388fe63cc025c",
+          "access": "record",
+          "delivery": "official_direct_original_scope",
+          "bytes": 1529960
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/L/10_009_00_000_0000.json",
+          "sha256": "37e5adc77362bf64247aa73be353a604892daf48583de421d7eaaadf67f50809",
+          "access": "record",
+          "delivery": "official_direct_original_scope",
+          "bytes": 209268
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/D/10_009_00_000_0000.json",
+          "sha256": "d479729e36535acc37f3d8bd634be06850ff80be2b42aad3a5502be7a1f4361f",
+          "access": "record",
+          "delivery": "official_direct_original_scope",
+          "bytes": 11016
+        }
+      ],
+      "rows": [
+        {
+          "unitId": "10:009:00:180:0335",
+          "geoId": "10009180016",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              38,
+              "陳履安"
+            ],
+            [
+              2,
+              278,
+              "李登輝"
+            ],
+            [
+              3,
+              180,
+              "彭明敏"
+            ],
+            [
+              4,
+              40,
+              "林洋港"
+            ]
+          ],
+          "originalName": "箔子村",
+          "profile": {
+            "registered_voters": 1055,
+            "ballots_cast": 540,
+            "valid_votes": 536,
+            "invalid_votes": 4
+          },
+          "town": {
+            "name": "四湖鄉",
+            "stats": {
+              "registered_voters": 23843,
+              "ballots_cast": 13388,
+              "valid_votes": 13183,
+              "invalid_votes": 205
+            },
+            "scopeRows": 21,
+            "sum": {
+              "registered_voters": 23843,
+              "ballots_cast": 13388,
+              "valid_votes": 13183,
+              "invalid_votes": 205
+            }
+          },
+          "sourceKey": "10_009_00_180_0000",
+          "originalKey": "10:009:00:180:0335"
+        },
+        {
+          "unitId": "10:009:00:180:0336",
+          "geoId": "10009180021",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              59,
+              "陳履安"
+            ],
+            [
+              2,
+              328,
+              "李登輝"
+            ],
+            [
+              3,
+              169,
+              "彭明敏"
+            ],
+            [
+              4,
+              27,
+              "林洋港"
+            ]
+          ],
+          "originalName": "箔東村",
+          "profile": {
+            "registered_voters": 1176,
+            "ballots_cast": 595,
+            "valid_votes": 583,
+            "invalid_votes": 12
+          },
+          "town": {
+            "name": "四湖鄉",
+            "stats": {
+              "registered_voters": 23843,
+              "ballots_cast": 13388,
+              "valid_votes": 13183,
+              "invalid_votes": 205
+            },
+            "scopeRows": 21,
+            "sum": {
+              "registered_voters": 23843,
+              "ballots_cast": 13388,
+              "valid_votes": 13183,
+              "invalid_votes": 205
+            }
+          },
+          "sourceKey": "10_009_00_180_0000",
+          "originalKey": "10:009:00:180:0336"
+        }
+      ]
+    },
+    {
+      "p": "assets/village-elections/1998-legislative-regional/10007.json",
+      "docs": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/L/03_007_00_000_0000.json",
+          "sha256": "d5cf5b184775ce09f39210c15afb7b9d5ba69cb7caba9c4d6cf76416642d356f",
+          "access": "record",
+          "delivery": "official_direct_village_town",
+          "bytes": 5897825
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/L/03_007_00_000_0000.json",
+          "sha256": "50c2a04add6420f487277438f2dd0b1990fe829f2d7db8795a352f7f6fe949ab",
+          "access": "record",
+          "delivery": "official_direct_village_town",
+          "bytes": 321386
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/D/03_007_00_000_0000.json",
+          "sha256": "3e572539ed2cd903f9b1e34c5cf41d8803e6762105b31aee78117d60f864b7ba",
+          "access": "record",
+          "delivery": "official_direct_village_town",
+          "bytes": 14399
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/D/03_007_00_000_0000.json",
+          "sha256": "f280fe9be4edac1c2c944332b3c7d52be93d652c1419eab298bd946618a6ad22",
+          "access": "record",
+          "delivery": "official_direct_village_town",
+          "bytes": 262383
+        }
+      ],
+      "rows": [
+        {
+          "unitId": "03:007:01:015:0363",
+          "geoId": "10007150013",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              2,
+              "楊天錫"
+            ],
+            [
+              2,
+              1,
+              "謝啟光"
+            ],
+            [
+              3,
+              30,
+              "謝章捷"
+            ],
+            [
+              4,
+              7,
+              "李炳南"
+            ],
+            [
+              5,
+              47,
+              "邱創進"
+            ],
+            [
+              6,
+              21,
+              "陳進丁"
+            ],
+            [
+              7,
+              32,
+              "林進春"
+            ],
+            [
+              8,
+              53,
+              "翁金珠"
+            ],
+            [
+              9,
+              19,
+              "姚嘉文"
+            ],
+            [
+              10,
+              0,
+              "陳明秋"
+            ],
+            [
+              11,
+              19,
+              "林錫山"
+            ],
+            [
+              12,
+              23,
+              "洪性榮"
+            ],
+            [
+              13,
+              146,
+              "謝言信"
+            ],
+            [
+              14,
+              10,
+              "黃明和"
+            ],
+            [
+              15,
+              10,
+              "陳振雄"
+            ],
+            [
+              16,
+              40,
+              "游月霞"
+            ],
+            [
+              17,
+              7,
+              "謝聰敏"
+            ],
+            [
+              18,
+              2,
+              "洪錦松"
+            ],
+            [
+              19,
+              37,
+              "陳朝容"
+            ],
+            [
+              20,
+              13,
+              "黃偉峰"
+            ]
+          ],
+          "originalName": "南館村",
+          "profile": {
+            "registered_voters": 689,
+            "ballots_cast": 530,
+            "valid_votes": 519,
+            "invalid_votes": 11
+          },
+          "town": {
+            "name": "埔心鄉",
+            "stats": {
+              "registered_voters": 23434,
+              "ballots_cast": 18256,
+              "valid_votes": 17953,
+              "invalid_votes": 303
+            },
+            "scopeRows": 20,
+            "sum": {
+              "registered_voters": 23434,
+              "ballots_cast": 18256,
+              "valid_votes": 17953,
+              "invalid_votes": 303
+            }
+          },
+          "sourceKey": "03_007_01_015_0000",
+          "originalKey": "03:007:01:015:0363"
+        },
+        {
+          "unitId": "03:007:01:015:0370",
+          "geoId": "10007150020",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              4,
+              "楊天錫"
+            ],
+            [
+              2,
+              4,
+              "謝啟光"
+            ],
+            [
+              3,
+              19,
+              "謝章捷"
+            ],
+            [
+              4,
+              10,
+              "李炳南"
+            ],
+            [
+              5,
+              22,
+              "邱創進"
+            ],
+            [
+              6,
+              23,
+              "陳進丁"
+            ],
+            [
+              7,
+              36,
+              "林進春"
+            ],
+            [
+              8,
+              62,
+              "翁金珠"
+            ],
+            [
+              9,
+              18,
+              "姚嘉文"
+            ],
+            [
+              10,
+              2,
+              "陳明秋"
+            ],
+            [
+              11,
+              105,
+              "林錫山"
+            ],
+            [
+              12,
+              47,
+              "洪性榮"
+            ],
+            [
+              13,
+              30,
+              "謝言信"
+            ],
+            [
+              14,
+              62,
+              "黃明和"
+            ],
+            [
+              15,
+              21,
+              "陳振雄"
+            ],
+            [
+              16,
+              79,
+              "游月霞"
+            ],
+            [
+              17,
+              14,
+              "謝聰敏"
+            ],
+            [
+              18,
+              3,
+              "洪錦松"
+            ],
+            [
+              19,
+              91,
+              "陳朝容"
+            ],
+            [
+              20,
+              16,
+              "黃偉峰"
+            ]
+          ],
+          "originalName": "埤腳村",
+          "profile": {
+            "registered_voters": 842,
+            "ballots_cast": 688,
+            "valid_votes": 668,
+            "invalid_votes": 20
+          },
+          "town": {
+            "name": "埔心鄉",
+            "stats": {
+              "registered_voters": 23434,
+              "ballots_cast": 18256,
+              "valid_votes": 17953,
+              "invalid_votes": 303
+            },
+            "scopeRows": 20,
+            "sum": {
+              "registered_voters": 23434,
+              "ballots_cast": 18256,
+              "valid_votes": 17953,
+              "invalid_votes": 303
+            }
+          },
+          "sourceKey": "03_007_01_015_0000",
+          "originalKey": "03:007:01:015:0370"
+        },
+        {
+          "unitId": "03:007:01:015:0364",
+          "geoId": "10007150014",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              3,
+              "楊天錫"
+            ],
+            [
+              2,
+              2,
+              "謝啟光"
+            ],
+            [
+              3,
+              41,
+              "謝章捷"
+            ],
+            [
+              4,
+              15,
+              "李炳南"
+            ],
+            [
+              5,
+              24,
+              "邱創進"
+            ],
+            [
+              6,
+              43,
+              "陳進丁"
+            ],
+            [
+              7,
+              25,
+              "林進春"
+            ],
+            [
+              8,
+              38,
+              "翁金珠"
+            ],
+            [
+              9,
+              12,
+              "姚嘉文"
+            ],
+            [
+              10,
+              3,
+              "陳明秋"
+            ],
+            [
+              11,
+              53,
+              "林錫山"
+            ],
+            [
+              12,
+              83,
+              "洪性榮"
+            ],
+            [
+              13,
+              113,
+              "謝言信"
+            ],
+            [
+              14,
+              33,
+              "黃明和"
+            ],
+            [
+              15,
+              26,
+              "陳振雄"
+            ],
+            [
+              16,
+              39,
+              "游月霞"
+            ],
+            [
+              17,
+              9,
+              "謝聰敏"
+            ],
+            [
+              18,
+              0,
+              "洪錦松"
+            ],
+            [
+              19,
+              38,
+              "陳朝容"
+            ],
+            [
+              20,
+              8,
+              "黃偉峰"
+            ]
+          ],
+          "originalName": "新館村",
+          "profile": {
+            "registered_voters": 782,
+            "ballots_cast": 618,
+            "valid_votes": 608,
+            "invalid_votes": 10
+          },
+          "town": {
+            "name": "埔心鄉",
+            "stats": {
+              "registered_voters": 23434,
+              "ballots_cast": 18256,
+              "valid_votes": 17953,
+              "invalid_votes": 303
+            },
+            "scopeRows": 20,
+            "sum": {
+              "registered_voters": 23434,
+              "ballots_cast": 18256,
+              "valid_votes": 17953,
+              "invalid_votes": 303
+            }
+          },
+          "sourceKey": "03_007_01_015_0000",
+          "originalKey": "03:007:01:015:0364"
+        },
+        {
+          "unitId": "03:007:01:015:0362",
+          "geoId": "10007150012",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              3,
+              "楊天錫"
+            ],
+            [
+              2,
+              3,
+              "謝啟光"
+            ],
+            [
+              3,
+              108,
+              "謝章捷"
+            ],
+            [
+              4,
+              9,
+              "李炳南"
+            ],
+            [
+              5,
+              46,
+              "邱創進"
+            ],
+            [
+              6,
+              39,
+              "陳進丁"
+            ],
+            [
+              7,
+              29,
+              "林進春"
+            ],
+            [
+              8,
+              83,
+              "翁金珠"
+            ],
+            [
+              9,
+              101,
+              "姚嘉文"
+            ],
+            [
+              10,
+              0,
+              "陳明秋"
+            ],
+            [
+              11,
+              18,
+              "林錫山"
+            ],
+            [
+              12,
+              40,
+              "洪性榮"
+            ],
+            [
+              13,
+              43,
+              "謝言信"
+            ],
+            [
+              14,
+              35,
+              "黃明和"
+            ],
+            [
+              15,
+              24,
+              "陳振雄"
+            ],
+            [
+              16,
+              102,
+              "游月霞"
+            ],
+            [
+              17,
+              11,
+              "謝聰敏"
+            ],
+            [
+              18,
+              1,
+              "洪錦松"
+            ],
+            [
+              19,
+              34,
+              "陳朝容"
+            ],
+            [
+              20,
+              48,
+              "黃偉峰"
+            ]
+          ],
+          "originalName": "舊館村",
+          "profile": {
+            "registered_voters": 1025,
+            "ballots_cast": 793,
+            "valid_votes": 777,
+            "invalid_votes": 16
+          },
+          "town": {
+            "name": "埔心鄉",
+            "stats": {
+              "registered_voters": 23434,
+              "ballots_cast": 18256,
+              "valid_votes": 17953,
+              "invalid_votes": 303
+            },
+            "scopeRows": 20,
+            "sum": {
+              "registered_voters": 23434,
+              "ballots_cast": 18256,
+              "valid_votes": 17953,
+              "invalid_votes": 303
+            }
+          },
+          "sourceKey": "03_007_01_015_0000",
+          "originalKey": "03:007:01:015:0362"
+        },
+        {
+          "unitId": "03:007:01:025:0572",
+          "geoId": "10007240011",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              1,
+              "楊天錫"
+            ],
+            [
+              2,
+              1,
+              "謝啟光"
+            ],
+            [
+              3,
+              42,
+              "謝章捷"
+            ],
+            [
+              4,
+              5,
+              "李炳南"
+            ],
+            [
+              5,
+              9,
+              "邱創進"
+            ],
+            [
+              6,
+              18,
+              "陳進丁"
+            ],
+            [
+              7,
+              202,
+              "林進春"
+            ],
+            [
+              8,
+              26,
+              "翁金珠"
+            ],
+            [
+              9,
+              6,
+              "姚嘉文"
+            ],
+            [
+              10,
+              4,
+              "陳明秋"
+            ],
+            [
+              11,
+              115,
+              "林錫山"
+            ],
+            [
+              12,
+              27,
+              "洪性榮"
+            ],
+            [
+              13,
+              49,
+              "謝言信"
+            ],
+            [
+              14,
+              53,
+              "黃明和"
+            ],
+            [
+              15,
+              15,
+              "陳振雄"
+            ],
+            [
+              16,
+              31,
+              "游月霞"
+            ],
+            [
+              17,
+              11,
+              "謝聰敏"
+            ],
+            [
+              18,
+              1,
+              "洪錦松"
+            ],
+            [
+              19,
+              45,
+              "陳朝容"
+            ],
+            [
+              20,
+              6,
+              "黃偉峰"
+            ]
+          ],
+          "originalName": "台西村",
+          "profile": {
+            "registered_voters": 1049,
+            "ballots_cast": 675,
+            "valid_votes": 667,
+            "invalid_votes": 8
+          },
+          "town": {
+            "name": "大城鄉",
+            "stats": {
+              "registered_voters": 16530,
+              "ballots_cast": 11364,
+              "valid_votes": 11213,
+              "invalid_votes": 151
+            },
+            "scopeRows": 15,
+            "sum": {
+              "registered_voters": 16530,
+              "ballots_cast": 11364,
+              "valid_votes": 11213,
+              "invalid_votes": 151
+            }
+          },
+          "sourceKey": "03_007_01_025_0000",
+          "originalKey": "03:007:01:025:0572"
+        }
+      ]
+    },
+    {
+      "p": "assets/village-elections/1998-legislative-regional/10009.json",
+      "docs": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/L/03_009_00_000_0000.json",
+          "sha256": "28817a3e00b10404c3ac18c9e5bf6775e5a0824ca1b1caa458a3f3cadfa1edf7",
+          "access": "record",
+          "delivery": "official_direct_village_town",
+          "bytes": 2313315
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/L/03_009_00_000_0000.json",
+          "sha256": "354f71e7d4e43d3f2bda0c9cc9027dcd59155e365441620009085599a46e4f2b",
+          "access": "record",
+          "delivery": "official_direct_village_town",
+          "bytes": 210447
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/D/03_009_00_000_0000.json",
+          "sha256": "feb365d13e647a9a977bc2792cc64204cb963710dbd46ad49c6f68d9a9a9e546",
+          "access": "record",
+          "delivery": "official_direct_village_town",
+          "bytes": 11078
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/D/03_009_00_000_0000.json",
+          "sha256": "54c4649791e877fcc7b1e5af820c314822ff86bda968335b6887b6a5811a22fc",
+          "access": "record",
+          "delivery": "official_direct_village_town",
+          "bytes": 120822
+        }
+      ],
+      "rows": [
+        {
+          "unitId": "03:009:01:018:0335",
+          "geoId": "10009180016",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              38,
+              "侯惠仙"
+            ],
+            [
+              2,
+              126,
+              "許舒博"
+            ],
+            [
+              3,
+              77,
+              "高孟定"
+            ],
+            [
+              4,
+              95,
+              "曾蔡美佐"
+            ],
+            [
+              5,
+              36,
+              "林國華"
+            ],
+            [
+              6,
+              61,
+              "蘇治洋"
+            ],
+            [
+              7,
+              25,
+              "廖大林"
+            ],
+            [
+              8,
+              0,
+              "王俊傑"
+            ],
+            [
+              9,
+              27,
+              "廖福本"
+            ],
+            [
+              10,
+              30,
+              "林明義"
+            ],
+            [
+              11,
+              2,
+              "楊鳳珠"
+            ],
+            [
+              12,
+              2,
+              "廖中浩"
+            ]
+          ],
+          "originalName": "箔子村",
+          "profile": {
+            "registered_voters": 1023,
+            "ballots_cast": 529,
+            "valid_votes": 519,
+            "invalid_votes": 10
+          },
+          "town": {
+            "name": "四湖鄉",
+            "stats": {
+              "registered_voters": 23509,
+              "ballots_cast": 13341,
+              "valid_votes": 13146,
+              "invalid_votes": 195
+            },
+            "scopeRows": 21,
+            "sum": {
+              "registered_voters": 23509,
+              "ballots_cast": 13341,
+              "valid_votes": 13146,
+              "invalid_votes": 195
+            }
+          },
+          "sourceKey": "03_009_01_018_0000",
+          "originalKey": "03:009:01:018:0335"
+        },
+        {
+          "unitId": "03:009:01:018:0336",
+          "geoId": "10009180021",
+          "ok": true,
+          "tickets": [
+            [
+              1,
+              37,
+              "侯惠仙"
+            ],
+            [
+              2,
+              168,
+              "許舒博"
+            ],
+            [
+              3,
+              58,
+              "高孟定"
+            ],
+            [
+              4,
+              142,
+              "曾蔡美佐"
+            ],
+            [
+              5,
+              44,
+              "林國華"
+            ],
+            [
+              6,
+              24,
+              "蘇治洋"
+            ],
+            [
+              7,
+              49,
+              "廖大林"
+            ],
+            [
+              8,
+              0,
+              "王俊傑"
+            ],
+            [
+              9,
+              28,
+              "廖福本"
+            ],
+            [
+              10,
+              82,
+              "林明義"
+            ],
+            [
+              11,
+              2,
+              "楊鳳珠"
+            ],
+            [
+              12,
+              1,
+              "廖中浩"
+            ]
+          ],
+          "originalName": "箔東村",
+          "profile": {
+            "registered_voters": 1165,
+            "ballots_cast": 647,
+            "valid_votes": 635,
+            "invalid_votes": 12
+          },
+          "town": {
+            "name": "四湖鄉",
+            "stats": {
+              "registered_voters": 23509,
+              "ballots_cast": 13341,
+              "valid_votes": 13146,
+              "invalid_votes": 195
+            },
+            "scopeRows": 21,
+            "sum": {
+              "registered_voters": 23509,
+              "ballots_cast": 13341,
+              "valid_votes": 13146,
+              "invalid_votes": 195
+            }
+          },
+          "sourceKey": "03_009_01_018_0000",
+          "originalKey": "03:009:01:018:0336"
+        }
+      ]
+    }
+  ],
+  "preComputerRIS": [
+    {
+      "cc": "10007",
+      "url": "https://www.ris.gov.tw/documents/data/8/1/a27f1550-8db7-45d9-969c-6c498c8cc1c4.pdf",
+      "sha": "96212740319064e418a10826d2b1d834f0c402e007b7884628237ec97d520b27",
+      "length": 841561,
+      "text_length": 13393,
+      "hits": [
+        "10007   150    1 東門村",
+        "10007   150    2 埔心村",
+        "10007   150    3 義民村",
+        "10007   150    4 油車村",
+        "10007   150    5 瓦北村",
+        "10007   150    6 瓦中村",
+        "10007   150    7 瓦南村",
+        "10007   150    8 太平村",
+        "10007   150    9 經口村",
+        "10007   150   10 大華村",
+        "10007   150   11 仁里村",
+        "10007   150   12 舊 村",
+        "10007   150   13 南 村",
+        "10007   150   14 新 村",
+        "10007   150   15 羅厝村",
+        "10007   150   16 芎蕉村",
+        "10007   150   17 二重村",
+        "10007   150   18 梧鳳村",
+        "10007   150   19 埤霞村",
+        "10007   150    20 埤 村",
+        "10007   150   901 中羅村",
+        "10007   240     1 潭墘村",
+        "10007   240     2 上山村",
+        "10007   240     3 東城村",
+        "10007   240    4 西城村",
+        "10007   240    5 大城村",
+        "10007   240    6 菜寮村",
+        "10007   240    7 山腳村",
+        "10007   240    8 永和村",
+        "10007   240    9 頂庄村",
+        "10007   240   10 公館村",
+        "10007   240   11 臺西村",
+        "10007   240   12 東港村",
+        "10007   240   13 西港村",
+        "10007   240   14 豐美村",
+        "10007   240   15 三豐村"
+      ]
+    },
+    {
+      "cc": "10009",
+      "url": "https://www.ris.gov.tw/documents/data/8/1/bab79c37-d6a9-4fb2-b342-2e5390ab902a.pdf",
+      "sha": "5f45fad3414b08fff76cc9ae42a01020386feebca93f618a14bfc3c253ae954e",
+      "length": 548381,
+      "text_length": 8042,
+      "hits": [
+        "10009   180    1 四湖村",
+        "10009   180   2 新庄村",
+        "10009   180   3 溪底村",
+        "10009   180   4 鹿場村",
+        "10009   180   5 湖西村",
+        "10009   180   6 施湖村",
+        "10009   180    7 湖寮村",
+        "10009   180    8 蔡厝村",
+        "10009   180    9 飛沙村",
+        "10009   180   10 三姓村",
+        "10009   180   11 內湖村",
+        "10009   180   12 羊調村",
+        "10009   180   13 崙北村",
+        "10009   180   14 崙南村",
+        "10009   180   15 廣溝村",
+        "10009   180   16 子村",
+        "10009   180   17 林厝村",
+        "10009   180   18 林東村",
+        "10009   180   19 溪尾村",
+        "10009   180   20 飛東村",
+        "10009   180   21 東村"
+      ]
+    }
+  ],
+  "historicalRISArchive": {
+    "full": [
+      {
+        "date": "2007-12",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/f25d172e-b5f0-4d63-be45-3d5e4ecbd72b.zip",
+        "sha": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae",
+        "inner": "vill9612b",
+        "innerSHA": "cf223e5389b9d8c722175c9e2d1691d03281208f480fb7b6e080dc98edb2b881",
+        "rows": [
+          {
+            "code": "10007150013",
+            "hex": "31303030373135303031332cab6e8146a7f8a140",
+            "decoded": "10007150013,南�F村　"
+          },
+          {
+            "code": "10007150020",
+            "hex": "31303030373135303032302cb0f197a3a7f8a140",
+            "decoded": "10007150020,埤�ㄖ齱@"
+          },
+          {
+            "code": "10007150014",
+            "hex": "31303030373135303031342cb7738146a7f8a140",
+            "decoded": "10007150014,新�F村　"
+          },
+          {
+            "code": "10007150012",
+            "hex": "31303030373135303031322cc2c28146a7f8a140",
+            "decoded": "10007150012,舊�F村　"
+          },
+          {
+            "code": "10009180016",
+            "hex": "31303030393138303031362ca1bda46ca7f8a140",
+            "decoded": "10009180016,■子村　"
+          },
+          {
+            "code": "10009180021",
+            "hex": "31303030393138303032312ca1bdaa46a7f8a140",
+            "decoded": "10009180021,■東村　"
+          },
+          {
+            "code": "10007010030",
+            "hex": "31303030373031303033302cbf6aa1bda8bda140",
+            "decoded": "10007010030,磚■里　"
+          },
+          {
+            "code": "10007240011",
+            "hex": "31303030373234303031312cbb4fa6e8a7f8a140",
+            "decoded": "10007240011,臺西村　"
+          },
+          {
+            "code": "10008040005",
+            "hex": "31303030383034303030352ca1bda1bda8bda140",
+            "decoded": "10008040005,■■里　"
+          },
+          {
+            "code": "10013170001",
+            "hex": "31303031333137303030312ca5cba1bda7f8a140",
+            "decoded": "10013170001,瓦■村　"
+          }
+        ]
+      },
+      {
+        "date": "2008-03",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/941f1517-b45d-4813-bbe4-204db3112cc2.zip",
+        "sha": "a080af0925c5cc98052ecdbfc655a9d84f339f78ed1cd56b6950084389fecc7b",
+        "inner": "vill9703b",
+        "innerSHA": "7aa2898652adc5b38a4fd25f08ec4d502deea5cbf3919487250317bdf2ba8b39",
+        "rows": [
+          {
+            "code": "10007150013",
+            "hex": "31303030373135303031332cab6e8146a7f8a1402c",
+            "decoded": "10007150013,南�F村　,"
+          },
+          {
+            "code": "10007150020",
+            "hex": "31303030373135303032302cb0f197a3a7f8a1402c",
+            "decoded": "10007150020,埤�ㄖ齱@,"
+          },
+          {
+            "code": "10007150014",
+            "hex": "31303030373135303031342cb7738146a7f8a1402c",
+            "decoded": "10007150014,新�F村　,"
+          },
+          {
+            "code": "10007150012",
+            "hex": "31303030373135303031322cc2c28146a7f8a1402c",
+            "decoded": "10007150012,舊�F村　,"
+          },
+          {
+            "code": "10009180016",
+            "hex": "31303030393138303031362ca1bda46ca7f8a1402c",
+            "decoded": "10009180016,■子村　,"
+          },
+          {
+            "code": "10009180021",
+            "hex": "31303030393138303032312ca1bdaa46a7f8a1402c",
+            "decoded": "10009180021,■東村　,"
+          },
+          {
+            "code": "10007010030",
+            "hex": "31303030373031303033302cbf6aa1bda8bda1402c",
+            "decoded": "10007010030,磚■里　,"
+          },
+          {
+            "code": "10007240011",
+            "hex": "31303030373234303031312cbb4fa6e8a7f8a1402c",
+            "decoded": "10007240011,臺西村　,"
+          },
+          {
+            "code": "10008040005",
+            "hex": "31303030383034303030352ca1bda1bda8bda1402c",
+            "decoded": "10008040005,■■里　,"
+          },
+          {
+            "code": "10013170001",
+            "hex": "31303031333137303030312ca5cba1bda7f8a1402c",
+            "decoded": "10013170001,瓦■村　,"
+          }
+        ]
+      },
+      {
+        "date": "2008-12",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+        "sha": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c",
+        "inner": "vill9712b",
+        "innerSHA": "aca213fecc8dee38f990377496ebc2ab4f7503b9db696ec290011c25006f1c1c",
+        "rows": [
+          {
+            "code": "10007150013",
+            "hex": "31303030373135303031332cab6e8146a7f8a1402c",
+            "decoded": "10007150013,南�F村　,"
+          },
+          {
+            "code": "10007150020",
+            "hex": "31303030373135303032302cb0f197a3a7f8a1402c",
+            "decoded": "10007150020,埤�ㄖ齱@,"
+          },
+          {
+            "code": "10007150014",
+            "hex": "31303030373135303031342cb7738146a7f8a1402c",
+            "decoded": "10007150014,新�F村　,"
+          },
+          {
+            "code": "10007150012",
+            "hex": "31303030373135303031322cc2c28146a7f8a1402c",
+            "decoded": "10007150012,舊�F村　,"
+          },
+          {
+            "code": "10009180016",
+            "hex": "31303030393138303031362ca1bda46ca7f8a1402c",
+            "decoded": "10009180016,■子村　,"
+          },
+          {
+            "code": "10009180021",
+            "hex": "31303030393138303032312ca1bdaa46a7f8a1402c",
+            "decoded": "10009180021,■東村　,"
+          },
+          {
+            "code": "10007010030",
+            "hex": "31303030373031303033302cbf6aa1bda8bda1402c",
+            "decoded": "10007010030,磚■里　,"
+          },
+          {
+            "code": "10007240011",
+            "hex": "31303030373234303031312cbb4fa6e8a7f8a1402c",
+            "decoded": "10007240011,臺西村　,"
+          },
+          {
+            "code": "10008040005",
+            "hex": "31303030383034303030352ca1bda1bda8bda1402c",
+            "decoded": "10008040005,■■里　,"
+          },
+          {
+            "code": "10013170001",
+            "hex": "31303031333137303030312ca5cba1bda7f8a1402c",
+            "decoded": "10013170001,瓦■村　,"
+          }
+        ]
+      }
+    ],
+    "addDelete": [
+      {
+        "date": "09712版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/0599fc49-1318-4477-b291-54457f4969da.txt",
+        "sha256": "544163162577729bde936059c913c299f5d1834677357b41aa112b85557c8291",
+        "bytes": 160,
+        "lines": 5,
+        "first": "10004100010  新竹縣寶山鄉雙新村\n10004060014  新竹縣新豐鄉忠孝村\n10004060015  新竹縣新豐鄉山崎村\n10004060016  新竹縣新豐鄉松柏村\n10004060017  新竹縣新豐鄉崎頂村\n",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09503版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/4b7afaca-1ad2-448e-b67c-d82c21ac2baf.txt",
+        "sha256": "ea1a4368c19e06412b7154ed9c0c4541bdc980ace3c06fc23a37820c7990c209",
+        "bytes": 100,
+        "lines": 3,
+        "first": "y10017070020   基隆市信義區孝忠里\n10017060025   基隆市安樂區壯觀里\n10017020020   基隆市七堵區長安里\n",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09412版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/fb526541-8c8b-49d2-a224-7b7674b29b7e.txt",
+        "sha256": "ab407058e7f31fc689458999dd0b93c136d08bb018de3a11c62e2958b7470d9a",
+        "bytes": 1215,
+        "lines": 38,
+        "first": "10001150020  臺北縣五股鄉福德村\n10001160016  臺北縣泰山鄉福興村\n10001160017  臺北縣泰山鄉全興村\n10002020026  宜蘭縣羅東鎮國華里\n10002020027  宜蘭縣羅東鎮維揚里\n10002020028  宜蘭縣羅東鎮開明里\n10002020029  宜蘭縣羅東鎮中山里\n10002020030  宜蘭縣羅東鎮仁和里\n10003010070  桃園縣桃園市中聖里\n10003010071  桃園縣桃園市龍壽里\n10003010072  桃園縣桃園市同德里\n10003010073  桃園縣桃園市明德里\n10003010074  桃園縣桃園市寶安里\n10003010075  桃園縣桃園市瑞慶里\n10003010076  桃園縣桃園市三元里\n10003080044  桃園縣八德市廣德里\n10003080045  桃園縣八德市龍友里\n10003080046  桃園縣八德市陸光里\n10005010028  苗栗縣苗栗市文聖里\n10005030024  ",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09409版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/ee45e305-2c69-4303-81d3-2ee62061d2ad.txt",
+        "sha256": "3960c32ec0e945f3c4447b619a25a32a4f9495edd1b53fe0742857a85b8481b4",
+        "bytes": 417,
+        "lines": 22,
+        "first": "10003020080 興平里\n10003020081 中興里\n10006190020 永成里\n10006190021 永平里\n10006190022 成功里\n10006190023 東和里\n10006190024 中政里\n10006190025 平安里\n10006190026 建興里\n10006190027 新興里\n10006190028 新高里\n10006190029 新吉里\n10006190030 新城里\n10006190031 宜佳里\n10006190032 宜昌里\n10006190033 光明里\n10006190034 豐年里\n10006190035 大興里\n10006190036 勤益里\n10006190037 聖和里\n10006190038 福隆里\n10006190039 永隆里",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09407版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/3a2cf023-97b4-4827-99b0-4ffa5bad56e2.txt",
+        "sha256": "a522391db5274e2818d6d84a5c8af99215fad03a00bd23c26986f057e2ea8c55",
+        "bytes": 18,
+        "lines": 1,
+        "first": "10013010081崇武里\n",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09406版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/a2eb2778-d96e-4629-a3cf-b8a60cf8d924.txt",
+        "sha256": "90a24ca27c9f302732f5ff284970bbec000d5f9ff2dbf8f2c156bfe0a2928671",
+        "bytes": 18,
+        "lines": 1,
+        "first": "10001270015金美村\n",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09401版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/fc155c7e-a1fc-48b3-9b28-b1179f33aec3.txt",
+        "sha256": "ec70dd311257a37a00c430faa788e7bf2cecb9fb5415f7d964b9617d35e4e9bd",
+        "bytes": 17,
+        "lines": 1,
+        "first": "10012080036仁義里",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09109版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/297f45ff-6bda-4ce1-8a4a-3f7e781a0dac.txt",
+        "sha256": "2be30bc363e7a6a478179eccd0ed52204e5fb60897cbd8a50126ae893027485b",
+        "bytes": 334,
+        "lines": 17,
+        "first": "63000030057學府里 \n63000040041金泰里 \n63000040042北安里 \n63000081038忠順里 \n63000081039萬美里 \n63000090019仁福里 \n63000100031安湖里　\n63000100032秀湖里　\n63000100033安泰里　\n63000100034金湖里　\n63000100035康寧里　\n63000100036明湖里　\n63000100037蘆洲里　\n63000100038麗山里　\n63000110051臨溪里　\n63000120041大屯里　\n63000120042湖田里　\n",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09102版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/311a4a51-ff05-4f09-82c6-4ee42f396703.txt",
+        "sha256": "eff7efe645119d1a9041b1bbbefc8771a8003782544b5b200d94f8e769c3087b",
+        "bytes": 3555,
+        "lines": 197,
+        "first": "10000106068達觀里\n10000106069華城里\n10001060068達觀里 \n10001060069華城里 \n10001130041中正里\n10001130042學士里\n10001130043明德里\n10001130044廣興里\n10001130045青山里\n10001130046金城里\n10001130047延祿里\n10001170015仁愛村\n10001170016麗林村\n10001170017麗園村\n10002040024龜山里\n10002060014古結村\n10003020075仁和里\n10003020076華愛里\n10003020077莊敬里\n10003020078自治里\n10003020079健行里\n10003070027大湖村\n10003070028大華村\n10003070029長庚村\n10003070030新興村\n10003080040瑞興里\n10003080041大愛里\n10003080042大宏里\n10003080043大漢里\n10003090020永興",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09101版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/0495249b-bb28-40f1-9948-dea9d46fecc5.txt",
+        "sha256": "f2b4919044746b2180f694607b7b5e25b49f9a9aa3680c79a56016046592d916",
+        "bytes": 20,
+        "lines": 1,
+        "first": "10012090018三德村　\n",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09010版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/7849d159-d3fa-42b2-b69d-243dd01f79de.txt",
+        "sha256": "be0ac34e62ef305f92aa52731494d00ab4cc30d0a2e97e1b8dc826e0b4577f45",
+        "bytes": 285,
+        "lines": 15,
+        "first": "10001130041中正里 \n10001130042學士里 \n10001130043明德里 \n10001130044廣興里 \n10001130045青山里 \n10001130046金城里 \n10001130047延祿里 \n10004010024北崙里 \n10004010025新崙里 \n10004010026福德里 \n10004050017信義村 \n10004050018中正村 \n10004050019東興村 \n10004050020勝利村 \n10008130015翠華村 \n",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09712版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/d00eb3e1-55f6-4ea4-9860-d0424c077834.txt",
+        "sha256": "1ad95ad3f08d4b26cf67cdbcfa73d3ec7a06243482d8450bcbdaaab04ee90b16",
+        "bytes": 64,
+        "lines": 2,
+        "first": "10012080014  高雄縣岡山鎮仁愛里\n10012080019  高雄縣岡山鎮四維里\n",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09706版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/c7744466-404d-42c3-8313-4f3424b8f096.txt",
+        "sha256": "4772118bc1cb3a23e15860d1cb1b50ce0cf3819068a74047a124e0e0161d1fba",
+        "bytes": 31,
+        "lines": 1,
+        "first": "63000100004  臺北市內湖區洲子里",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09512版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/10636b3a-f663-4310-8d57-54f4149dc696.txt",
+        "sha256": "9b2ef189ea29c567c3b4af40aae7759dc7ec54b92f13f8dcbb2c38aadde408ed",
+        "bytes": 29,
+        "lines": 1,
+        "first": "10018010034  新竹市東區偉功里",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09506版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/0fed679f-95de-4a23-8d6a-cde3b74d3805.txt",
+        "sha256": "bb53fd2a48250f36df3f7cf01485bda8062e036bfd56be94517ddb1d8ee66a96",
+        "bytes": 32,
+        "lines": 1,
+        "first": "10003060009   桃園縣大園鄉建華村",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09503版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/0ca125c5-f171-4aab-83cd-9c42ca799ed0.txt",
+        "sha256": "7818ed4aac1f94ad8c83b7e6967b6e12ce5b85b742de5ad88fed2093e15ecc28",
+        "bytes": 1121,
+        "lines": 35,
+        "first": "10011130001   臺南縣學甲鎮一秀里\n10011130002   臺南縣學甲鎮西明里\n10011130003   臺南縣學甲鎮宜民里\n10011130004   臺南縣學甲鎮煥昌里\n10011130005   臺南縣學甲鎮慈生里\n10011130007   臺南縣學甲鎮新生里\n10011130008   臺南縣學甲鎮百福里\n10011130010   臺南縣學甲鎮文化里\n10011130011   臺南縣學甲鎮大安里\n10011130012   臺南縣學甲鎮美豐里\n10011130013   臺南縣學甲鎮美和里\n10011130014   臺南縣學甲鎮達明里\n10011130015   臺南縣學甲鎮光明里\n10011130016   臺南縣學甲鎮民吉里\n10011130017   臺南縣學甲鎮西進里\n10011130018   臺南縣學甲鎮白渚里\n10011130020   臺南縣學甲鎮頭港里\n10011130022   臺南縣學甲鎮平東里\n10011130023   臺南縣學",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09412版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/aeae4d5e-1a21-4531-9f35-2182dbc89017.txt",
+        "sha256": "75719c852efb45350f86ba69d1eaae30ddf1befbe7a0cf521faf499739fb10a0",
+        "bytes": 259,
+        "lines": 8,
+        "first": "10002020001  宜蘭縣羅東鎮開羅里\n10002020002  宜蘭縣羅東鎮開元里\n10002020003  宜蘭縣羅東鎮東明里\n10002020012  宜蘭縣羅東鎮居仁里\n10002020013  宜蘭縣羅東鎮義和里\n10002020014  宜蘭縣羅東鎮羅東里\n10002020015  宜蘭縣羅東鎮浮崙里\n10012011021  高雄縣鳳山市第一美齡里",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09409版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/7f0cc103-372b-4a50-9cc0-9167a52db2d8.txt",
+        "sha256": "2007c0031cea01a8cbf508ab57da564361219f1559d19dc95897bcce75932e02",
+        "bytes": 18,
+        "lines": 1,
+        "first": "10003090005 干城村",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09407版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/14cc627a-f544-4936-8b6b-987d91c31392.txt",
+        "sha256": "a9bfe27b855947e81b5a05f7c933b4477efeca6680a74973aa7d4edcd34e9038",
+        "bytes": 18,
+        "lines": 1,
+        "first": "10013010072大鵬里\n",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09401版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/ef916fc9-160e-48ae-bbbe-c183345f1bb6.txt",
+        "sha256": "422c8cf9da01e30b8d95b84670a5ad3728fa57d861b2a2db5d354191776fb27f",
+        "bytes": 36,
+        "lines": 2,
+        "first": "10013010052崇武里\n63000030024萬龍里\n",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09109版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/af1290ef-c8b8-4f5b-aff1-395f1cc11f89.txt",
+        "sha256": "6f0142cf11ec3242fd556afd3652fc9fbe54ec2b47bf345b1272e53d3d256b1f",
+        "bytes": 54,
+        "lines": 3,
+        "first": "63000030042農場里\n63000030045青峰里\n63000060023文昌里\n",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      },
+      {
+        "date": "09102版",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/b84f4d6e-f938-4036-b1cc-61f94cefdc7e.txt",
+        "sha256": "e509de9827ada94ea320f6e28be8cf10cd5539482989b197e9c4d01f7cff44ce",
+        "bytes": 2888,
+        "lines": 152,
+        "first": "10006070015樂業村 \n10011050016烏林村 \n10019010001中山里 \n10019010002建國里 \n10019010003南京里 \n10019010004繼榮里 \n10019010006自由里 \n10019010007重慶里 \n10019010008錦上里 \n10019010009錦添里 \n10019010010錦花里 \n10019010012中墩里 \n10019010013東墩里 \n10019010014柳岸里 \n10019010015柳堤里 \n10019010016柳原里 \n10019010017正音里 \n10019010018中音里 \n10019010019光音里 \n10019010020青松里 \n10019010021博松里 \n10019010022愛松里 \n10019010023中功里 \n10019010024中榮里 \n10019010025中政里 \n10019020002立德里 \n10019020003朱文里 \n10019020004翰第里 \n10",
+        "exactCodeHits": {},
+        "targetTownHits": {}
+      }
+    ],
+    "priorIndependentProof": "reports/research-handoffs/20261227-2001-2002-central-glyph-reference/proof.json",
+    "priorProofSHA256": "e3562911c062514dbe795a0e6a4372ff0a955911579faa0d77b59c8308f5487e"
+  },
+  "topology": {
+    "10007": {
+      "10007150013": {
+        "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+        "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+        "targetArea": 2.3161080810029966,
+        "valid": true,
+        "oldShapeExists": true,
+        "oldPathExact": true,
+        "oldSymDiff": 0,
+        "oldFeatures": 545,
+        "oldRings": 547,
+        "invalid": [],
+        "positiveOverlap": [],
+        "maxOverlap": 0,
+        "verifiedSameBaseAndPath": true
+      },
+      "10007150020": {
+        "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+        "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+        "targetArea": 1.7359920721539808,
+        "valid": true,
+        "oldShapeExists": true,
+        "oldPathExact": true,
+        "oldSymDiff": 0,
+        "oldFeatures": 545,
+        "oldRings": 547,
+        "invalid": [],
+        "positiveOverlap": [],
+        "maxOverlap": 0,
+        "verifiedSameBaseAndPath": true
+      },
+      "10007150014": {
+        "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+        "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+        "targetArea": 1.9228669033394952,
+        "valid": true,
+        "oldShapeExists": true,
+        "oldPathExact": true,
+        "oldSymDiff": 0,
+        "oldFeatures": 545,
+        "oldRings": 547,
+        "invalid": [],
+        "positiveOverlap": [],
+        "maxOverlap": 0,
+        "verifiedSameBaseAndPath": true
+      },
+      "10007150012": {
+        "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+        "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+        "targetArea": 4.212421924228998,
+        "valid": true,
+        "oldShapeExists": true,
+        "oldPathExact": true,
+        "oldSymDiff": 0,
+        "oldFeatures": 545,
+        "oldRings": 547,
+        "invalid": [],
+        "positiveOverlap": [],
+        "maxOverlap": 0,
+        "verifiedSameBaseAndPath": true
+      },
+      "10007240011": {
+        "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+        "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+        "targetArea": 49.951739530512555,
+        "valid": true,
+        "oldShapeExists": false,
+        "oldPathExact": null,
+        "oldSymDiff": null,
+        "oldFeatures": 545,
+        "oldRings": 547,
+        "invalid": [],
+        "positiveOverlap": [],
+        "maxOverlap": 0,
+        "verifiedSameBaseAndPath": true
+      }
+    },
+    "10009": {
+      "10009180016": {
+        "sourceFile": "assets/village-history/2011-01-01/10009-2009-verified-glyph-reference.json",
+        "sourceSHA256": "43078d7cd3362f9a0a22c427ec9e208638f9f250956d16dcb30d50f84ac7816d",
+        "targetArea": 5.303880328641505,
+        "valid": true,
+        "oldShapeExists": false,
+        "oldPathExact": null,
+        "oldSymDiff": null,
+        "oldFeatures": 380,
+        "oldRings": 389,
+        "invalid": [],
+        "positiveOverlap": [],
+        "maxOverlap": 0,
+        "verifiedSameBaseAndPath": true
+      },
+      "10009180021": {
+        "sourceFile": "assets/village-history/2011-01-01/10009-2009-verified-glyph-reference.json",
+        "sourceSHA256": "43078d7cd3362f9a0a22c427ec9e208638f9f250956d16dcb30d50f84ac7816d",
+        "targetArea": 1.1970225158279884,
+        "valid": true,
+        "oldShapeExists": false,
+        "oldPathExact": null,
+        "oldSymDiff": null,
+        "oldFeatures": 380,
+        "oldRings": 389,
+        "invalid": [],
+        "positiveOverlap": [],
+        "maxOverlap": 0,
+        "verifiedSameBaseAndPath": true
+      }
+    }
+  },
+  "shards": {
+    "10007:1996-president-regional": {
+      "file": "assets/village-elections/1996-president-regional/10007.json",
+      "electionDate": "1996-03-23",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1996-president-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1996年选举历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10007-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldSingles": 297,
+      "oldGroups": 0,
+      "extraFile": "assets/village-history/2011-01-01/10007-1996-1998-glyph-reference-1.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "10:007:00:150:0358",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "townCode": "10007150",
+            "name": "南馆村",
+            "nameOfficial": "南館村",
+            "sourceCode": null,
+            "originalReportingCode": "0358",
+            "originalReportingKey": "10:007:00:150:0358",
+            "archiveReportingKey": "03:007:00:015:0358",
+            "districtCode": "00",
+            "contestId": "president:1996:彰化县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 712,
+              "ballots_cast": 523,
+              "valid_votes": 516,
+              "invalid_votes": 7
+            },
+            "votes": [
+              [
+                "president:1996:彰化县:1:陈履安",
+                39
+              ],
+              [
+                "president:1996:彰化县:2:李登辉",
+                348
+              ],
+              [
+                "president:1996:彰化县:3:彭明敏",
+                85
+              ],
+              [
+                "president:1996:彰化县:4:林洋港",
+                44
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007150013",
+          "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+          "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+          "oldShapeExists": true
+        },
+        {
+          "unit": {
+            "id": "10:007:00:150:0365",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "townCode": "10007150",
+            "name": "埤脚村",
+            "nameOfficial": "埤腳村",
+            "sourceCode": null,
+            "originalReportingCode": "0365",
+            "originalReportingKey": "10:007:00:150:0365",
+            "archiveReportingKey": "03:007:00:015:0365",
+            "districtCode": "00",
+            "contestId": "president:1996:彰化县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 833,
+              "ballots_cast": 668,
+              "valid_votes": 660,
+              "invalid_votes": 8
+            },
+            "votes": [
+              [
+                "president:1996:彰化县:1:陈履安",
+                47
+              ],
+              [
+                "president:1996:彰化县:2:李登辉",
+                468
+              ],
+              [
+                "president:1996:彰化县:3:彭明敏",
+                122
+              ],
+              [
+                "president:1996:彰化县:4:林洋港",
+                23
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007150020",
+          "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+          "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+          "oldShapeExists": true
+        },
+        {
+          "unit": {
+            "id": "10:007:00:150:0359",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "townCode": "10007150",
+            "name": "新馆村",
+            "nameOfficial": "新館村",
+            "sourceCode": null,
+            "originalReportingCode": "0359",
+            "originalReportingKey": "10:007:00:150:0359",
+            "archiveReportingKey": "03:007:00:015:0359",
+            "districtCode": "00",
+            "contestId": "president:1996:彰化县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 770,
+              "ballots_cast": 586,
+              "valid_votes": 576,
+              "invalid_votes": 10
+            },
+            "votes": [
+              [
+                "president:1996:彰化县:1:陈履安",
+                33
+              ],
+              [
+                "president:1996:彰化县:2:李登辉",
+                385
+              ],
+              [
+                "president:1996:彰化县:3:彭明敏",
+                123
+              ],
+              [
+                "president:1996:彰化县:4:林洋港",
+                35
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007150014",
+          "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+          "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+          "oldShapeExists": true
+        },
+        {
+          "unit": {
+            "id": "10:007:00:150:0357",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "townCode": "10007150",
+            "name": "旧馆村",
+            "nameOfficial": "舊館村",
+            "sourceCode": null,
+            "originalReportingCode": "0357",
+            "originalReportingKey": "10:007:00:150:0357",
+            "archiveReportingKey": "03:007:00:015:0357",
+            "districtCode": "00",
+            "contestId": "president:1996:彰化县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 942,
+              "ballots_cast": 722,
+              "valid_votes": 712,
+              "invalid_votes": 10
+            },
+            "votes": [
+              [
+                "president:1996:彰化县:1:陈履安",
+                68
+              ],
+              [
+                "president:1996:彰化县:2:李登辉",
+                387
+              ],
+              [
+                "president:1996:彰化县:3:彭明敏",
+                182
+              ],
+              [
+                "president:1996:彰化县:4:林洋港",
+                75
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007150012",
+          "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+          "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+          "oldShapeExists": true
+        },
+        {
+          "unit": {
+            "id": "10:007:00:240:0550",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "大城乡",
+            "townOfficial": "大城鄉",
+            "townCode": "10007240",
+            "name": "台西村",
+            "nameOfficial": "台西村",
+            "sourceCode": null,
+            "originalReportingCode": "0550",
+            "originalReportingKey": "10:007:00:240:0550",
+            "archiveReportingKey": "03:007:00:024:0550",
+            "districtCode": "00",
+            "contestId": "president:1996:彰化县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1045,
+              "ballots_cast": 651,
+              "valid_votes": 639,
+              "invalid_votes": 12
+            },
+            "votes": [
+              [
+                "president:1996:彰化县:1:陈履安",
+                37
+              ],
+              [
+                "president:1996:彰化县:2:李登辉",
+                487
+              ],
+              [
+                "president:1996:彰化县:3:彭明敏",
+                76
+              ],
+              [
+                "president:1996:彰化县:4:林洋港",
+                39
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007240011",
+          "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+          "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+          "oldShapeExists": false
+        }
+      ],
+      "extraSHA256": "6ea5e6410ac1a85b36c3bbb9e2626e49a9f00bb4ed9f6202d21617b5982a042e"
+    },
+    "10009:1996-president-regional": {
+      "file": "assets/village-elections/1996-president-regional/10009.json",
+      "electionDate": "1996-03-23",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1996-president-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1996年选举历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10009-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldSingles": 215,
+      "oldGroups": 0,
+      "extraFile": "assets/village-history/2011-01-01/10009-2004-2005-glyph-reference-2.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "10:009:00:180:0335",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "四湖乡",
+            "townOfficial": "四湖鄉",
+            "townCode": "10009180",
+            "name": "箔子村",
+            "nameOfficial": "箔子村",
+            "sourceCode": null,
+            "originalReportingCode": "0335",
+            "originalReportingKey": "10:009:00:180:0335",
+            "archiveReportingKey": "03:009:00:018:0335",
+            "districtCode": "00",
+            "contestId": "president:1996:云林县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1055,
+              "ballots_cast": 540,
+              "valid_votes": 536,
+              "invalid_votes": 4
+            },
+            "votes": [
+              [
+                "president:1996:云林县:1:陈履安",
+                38
+              ],
+              [
+                "president:1996:云林县:2:李登辉",
+                278
+              ],
+              [
+                "president:1996:云林县:3:彭明敏",
+                180
+              ],
+              [
+                "president:1996:云林县:4:林洋港",
+                40
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10009180016",
+          "sourceFile": "assets/village-history/2011-01-01/10009-2009-verified-glyph-reference.json",
+          "sourceSHA256": "43078d7cd3362f9a0a22c427ec9e208638f9f250956d16dcb30d50f84ac7816d",
+          "oldShapeExists": false
+        },
+        {
+          "unit": {
+            "id": "10:009:00:180:0336",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "四湖乡",
+            "townOfficial": "四湖鄉",
+            "townCode": "10009180",
+            "name": "箔东村",
+            "nameOfficial": "箔東村",
+            "sourceCode": null,
+            "originalReportingCode": "0336",
+            "originalReportingKey": "10:009:00:180:0336",
+            "archiveReportingKey": "03:009:00:018:0336",
+            "districtCode": "00",
+            "contestId": "president:1996:云林县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1176,
+              "ballots_cast": 595,
+              "valid_votes": 583,
+              "invalid_votes": 12
+            },
+            "votes": [
+              [
+                "president:1996:云林县:1:陈履安",
+                59
+              ],
+              [
+                "president:1996:云林县:2:李登辉",
+                328
+              ],
+              [
+                "president:1996:云林县:3:彭明敏",
+                169
+              ],
+              [
+                "president:1996:云林县:4:林洋港",
+                27
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10009180021",
+          "sourceFile": "assets/village-history/2011-01-01/10009-2009-verified-glyph-reference.json",
+          "sourceSHA256": "43078d7cd3362f9a0a22c427ec9e208638f9f250956d16dcb30d50f84ac7816d",
+          "oldShapeExists": false
+        }
+      ],
+      "extraSHA256": "611886053617bfdb48568dca907c5d860304e21a6592870c369615afaa343034"
+    },
+    "10007:1998-legislative-regional": {
+      "file": "assets/village-elections/1998-legislative-regional/10007.json",
+      "electionDate": "1998-12-05",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1998-legislative-regional-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1998区域民代历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10007-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldSingles": 326,
+      "oldGroups": 0,
+      "extraFile": "assets/village-history/2011-01-01/10007-1996-1998-glyph-reference-1.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:007:01:015:0363",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "townCode": "10007150",
+            "name": "南馆村",
+            "nameOfficial": "南館村",
+            "sourceCode": null,
+            "originalReportingCode": "0363",
+            "originalReportingKey": "03:007:01:015:0363",
+            "districtCode": "01",
+            "contestId": "legislative:1998:regional:彰化县:彰化县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 689,
+              "ballots_cast": 530,
+              "valid_votes": 519,
+              "invalid_votes": 11
+            },
+            "votes": [
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:1:杨天锡",
+                2
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:2:谢启光",
+                1
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:3:谢章捷",
+                30
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:4:李炳南",
+                7
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:5:邱创进",
+                47
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:6:陈进丁",
+                21
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:7:林进春",
+                32
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:8:翁金珠",
+                53
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:9:姚嘉文",
+                19
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:10:陈明秋",
+                0
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:11:林锡山",
+                19
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:12:洪性荣",
+                23
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:13:谢言信",
+                146
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:14:黄明和",
+                10
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:15:陈振雄",
+                10
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:16:游月霞",
+                40
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:17:谢聪敏",
+                7
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:18:洪锦松",
+                2
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:19:陈朝容",
+                37
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:20:黄伟峰",
+                13
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007150013",
+          "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+          "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+          "oldShapeExists": true
+        },
+        {
+          "unit": {
+            "id": "03:007:01:015:0370",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "townCode": "10007150",
+            "name": "埤脚村",
+            "nameOfficial": "埤腳村",
+            "sourceCode": null,
+            "originalReportingCode": "0370",
+            "originalReportingKey": "03:007:01:015:0370",
+            "districtCode": "01",
+            "contestId": "legislative:1998:regional:彰化县:彰化县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 842,
+              "ballots_cast": 688,
+              "valid_votes": 668,
+              "invalid_votes": 20
+            },
+            "votes": [
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:1:杨天锡",
+                4
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:2:谢启光",
+                4
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:3:谢章捷",
+                19
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:4:李炳南",
+                10
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:5:邱创进",
+                22
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:6:陈进丁",
+                23
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:7:林进春",
+                36
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:8:翁金珠",
+                62
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:9:姚嘉文",
+                18
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:10:陈明秋",
+                2
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:11:林锡山",
+                105
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:12:洪性荣",
+                47
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:13:谢言信",
+                30
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:14:黄明和",
+                62
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:15:陈振雄",
+                21
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:16:游月霞",
+                79
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:17:谢聪敏",
+                14
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:18:洪锦松",
+                3
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:19:陈朝容",
+                91
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:20:黄伟峰",
+                16
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007150020",
+          "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+          "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+          "oldShapeExists": true
+        },
+        {
+          "unit": {
+            "id": "03:007:01:015:0364",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "townCode": "10007150",
+            "name": "新馆村",
+            "nameOfficial": "新館村",
+            "sourceCode": null,
+            "originalReportingCode": "0364",
+            "originalReportingKey": "03:007:01:015:0364",
+            "districtCode": "01",
+            "contestId": "legislative:1998:regional:彰化县:彰化县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 782,
+              "ballots_cast": 618,
+              "valid_votes": 608,
+              "invalid_votes": 10
+            },
+            "votes": [
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:1:杨天锡",
+                3
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:2:谢启光",
+                2
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:3:谢章捷",
+                41
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:4:李炳南",
+                15
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:5:邱创进",
+                24
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:6:陈进丁",
+                43
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:7:林进春",
+                25
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:8:翁金珠",
+                38
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:9:姚嘉文",
+                12
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:10:陈明秋",
+                3
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:11:林锡山",
+                53
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:12:洪性荣",
+                83
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:13:谢言信",
+                113
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:14:黄明和",
+                33
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:15:陈振雄",
+                26
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:16:游月霞",
+                39
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:17:谢聪敏",
+                9
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:18:洪锦松",
+                0
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:19:陈朝容",
+                38
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:20:黄伟峰",
+                8
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007150014",
+          "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+          "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+          "oldShapeExists": true
+        },
+        {
+          "unit": {
+            "id": "03:007:01:015:0362",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "townCode": "10007150",
+            "name": "旧馆村",
+            "nameOfficial": "舊館村",
+            "sourceCode": null,
+            "originalReportingCode": "0362",
+            "originalReportingKey": "03:007:01:015:0362",
+            "districtCode": "01",
+            "contestId": "legislative:1998:regional:彰化县:彰化县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1025,
+              "ballots_cast": 793,
+              "valid_votes": 777,
+              "invalid_votes": 16
+            },
+            "votes": [
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:1:杨天锡",
+                3
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:2:谢启光",
+                3
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:3:谢章捷",
+                108
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:4:李炳南",
+                9
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:5:邱创进",
+                46
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:6:陈进丁",
+                39
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:7:林进春",
+                29
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:8:翁金珠",
+                83
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:9:姚嘉文",
+                101
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:10:陈明秋",
+                0
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:11:林锡山",
+                18
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:12:洪性荣",
+                40
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:13:谢言信",
+                43
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:14:黄明和",
+                35
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:15:陈振雄",
+                24
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:16:游月霞",
+                102
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:17:谢聪敏",
+                11
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:18:洪锦松",
+                1
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:19:陈朝容",
+                34
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:20:黄伟峰",
+                48
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007150012",
+          "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+          "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+          "oldShapeExists": true
+        },
+        {
+          "unit": {
+            "id": "03:007:01:025:0572",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "大城乡",
+            "townOfficial": "大城鄉",
+            "townCode": "10007240",
+            "name": "台西村",
+            "nameOfficial": "台西村",
+            "sourceCode": null,
+            "originalReportingCode": "0572",
+            "originalReportingKey": "03:007:01:025:0572",
+            "districtCode": "01",
+            "contestId": "legislative:1998:regional:彰化县:彰化县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1049,
+              "ballots_cast": 675,
+              "valid_votes": 667,
+              "invalid_votes": 8
+            },
+            "votes": [
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:1:杨天锡",
+                1
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:2:谢启光",
+                1
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:3:谢章捷",
+                42
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:4:李炳南",
+                5
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:5:邱创进",
+                9
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:6:陈进丁",
+                18
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:7:林进春",
+                202
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:8:翁金珠",
+                26
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:9:姚嘉文",
+                6
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:10:陈明秋",
+                4
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:11:林锡山",
+                115
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:12:洪性荣",
+                27
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:13:谢言信",
+                49
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:14:黄明和",
+                53
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:15:陈振雄",
+                15
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:16:游月霞",
+                31
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:17:谢聪敏",
+                11
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:18:洪锦松",
+                1
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:19:陈朝容",
+                45
+              ],
+              [
+                "legislative:1998:regional:彰化县:彰化县选举区:20:黄伟峰",
+                6
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007240011",
+          "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+          "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+          "oldShapeExists": false
+        }
+      ],
+      "extraSHA256": "6ea5e6410ac1a85b36c3bbb9e2626e49a9f00bb4ed9f6202d21617b5982a042e"
+    },
+    "10009:1998-legislative-regional": {
+      "file": "assets/village-elections/1998-legislative-regional/10009.json",
+      "electionDate": "1998-12-05",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1998-legislative-regional-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1998区域民代历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10009-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldSingles": 201,
+      "oldGroups": 0,
+      "extraFile": "assets/village-history/2011-01-01/10009-2004-2005-glyph-reference-2.json",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:009:01:018:0335",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "四湖乡",
+            "townOfficial": "四湖鄉",
+            "townCode": "10009180",
+            "name": "箔子村",
+            "nameOfficial": "箔子村",
+            "sourceCode": null,
+            "originalReportingCode": "0335",
+            "originalReportingKey": "03:009:01:018:0335",
+            "districtCode": "01",
+            "contestId": "legislative:1998:regional:云林县:云林县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1023,
+              "ballots_cast": 529,
+              "valid_votes": 519,
+              "invalid_votes": 10
+            },
+            "votes": [
+              [
+                "legislative:1998:regional:云林县:云林县选举区:1:侯惠仙",
+                38
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:2:许舒博",
+                126
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:3:高孟定",
+                77
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:4:曾蔡美佐",
+                95
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:5:林国华",
+                36
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:6:苏治洋",
+                61
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:7:廖大林",
+                25
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:8:王俊杰",
+                0
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:9:廖福本",
+                27
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:10:林明义",
+                30
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:11:杨凤珠",
+                2
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:12:廖中浩",
+                2
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10009180016",
+          "sourceFile": "assets/village-history/2011-01-01/10009-2009-verified-glyph-reference.json",
+          "sourceSHA256": "43078d7cd3362f9a0a22c427ec9e208638f9f250956d16dcb30d50f84ac7816d",
+          "oldShapeExists": false
+        },
+        {
+          "unit": {
+            "id": "03:009:01:018:0336",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "四湖乡",
+            "townOfficial": "四湖鄉",
+            "townCode": "10009180",
+            "name": "箔东村",
+            "nameOfficial": "箔東村",
+            "sourceCode": null,
+            "originalReportingCode": "0336",
+            "originalReportingKey": "03:009:01:018:0336",
+            "districtCode": "01",
+            "contestId": "legislative:1998:regional:云林县:云林县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1165,
+              "ballots_cast": 647,
+              "valid_votes": 635,
+              "invalid_votes": 12
+            },
+            "votes": [
+              [
+                "legislative:1998:regional:云林县:云林县选举区:1:侯惠仙",
+                37
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:2:许舒博",
+                168
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:3:高孟定",
+                58
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:4:曾蔡美佐",
+                142
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:5:林国华",
+                44
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:6:苏治洋",
+                24
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:7:廖大林",
+                49
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:8:王俊杰",
+                0
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:9:廖福本",
+                28
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:10:林明义",
+                82
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:11:杨凤珠",
+                2
+              ],
+              [
+                "legislative:1998:regional:云林县:云林县选举区:12:廖中浩",
+                1
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10009180021",
+          "sourceFile": "assets/village-history/2011-01-01/10009-2009-verified-glyph-reference.json",
+          "sourceSHA256": "43078d7cd3362f9a0a22c427ec9e208638f9f250956d16dcb30d50f84ac7816d",
+          "oldShapeExists": false
+        }
+      ],
+      "extraSHA256": "611886053617bfdb48568dca907c5d860304e21a6592870c369615afaa343034"
+    }
+  },
+  "holds": [
+    {
+      "file": "assets/village-elections/1996-national-assembly-regional/10007.json",
+      "unitId": "03:007:02:012:3760b781ae434c",
+      "name": "南館村",
+      "reason": "NCCU source grain; direct CEC and parent scope not yet independently replayed"
+    },
+    {
+      "file": "assets/village-elections/1996-national-assembly-regional/10007.json",
+      "unitId": "03:007:02:012:65d1ad28bab0c7",
+      "name": "埤腳村",
+      "reason": "NCCU source grain; direct CEC and parent scope not yet independently replayed"
+    },
+    {
+      "file": "assets/village-elections/1996-national-assembly-regional/10007.json",
+      "unitId": "03:007:02:012:b1cf954b9cab94",
+      "name": "新館村",
+      "reason": "NCCU source grain; direct CEC and parent scope not yet independently replayed"
+    },
+    {
+      "file": "assets/village-elections/1996-national-assembly-regional/10007.json",
+      "unitId": "03:007:02:012:22e3c45418985d",
+      "name": "舊館村",
+      "reason": "NCCU source grain; direct CEC and parent scope not yet independently replayed"
+    },
+    {
+      "file": "assets/village-elections/1996-national-assembly-regional/10009.json",
+      "unitId": "03:009:02:018:a7170b1c0d25be",
+      "name": "箔子村",
+      "reason": "NCCU source grain; direct CEC and parent scope not yet independently replayed"
+    },
+    {
+      "file": "assets/village-elections/1996-national-assembly-regional/10009.json",
+      "unitId": "03:009:02:018:b724b179f5a6d9",
+      "name": "箔東村",
+      "reason": "NCCU source grain; direct CEC and parent scope not yet independently replayed"
+    }
+  ]
+}

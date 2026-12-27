@@ -1,0 +1,26 @@
+'use strict';
+const test=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),core=require('../history-by-election-core.js');
+const manifest=JSON.parse(fs.readFileSync(path.join(root,'assets/history-by-elections.json'),'utf8'));
+const id='by:township:2003-06-28:金门县:金湖鎮';
+test('2003 Kinhu contemporary notice evidence does not claim an exact date or cure original-return holds',()=>{
+ const c=manifest.contests.find(c=>c.id===id),w=c.winnerAnnouncement;
+ a.equal(w.date,null);a.equal(w.documentNumber,null);
+ a.equal(w.reportedPlanDate,'2003-07-05');a.equal(w.publicationBefore,'2003-07-09');
+ a.deepEqual(core.winnerAnnouncementLink(c),{label:'当选公告同期报道（7月5日拟公告，7月9日前已公告；原件待核）',source:'https://www.matsu-news.gov.tw/news/article/165148'});
+ a.deepEqual(c.candidates.map(x=>x.votes),[1657,1246,1403]);a.deepEqual(c.candidates.map(x=>x.elected),[true,false,false]);
+ a.equal(c.turnout,null);a.equal(c.geometry,null);
+ a.deepEqual([c.partial_turnout.electorate,c.partial_turnout.ballots,c.partial_turnout.valid,c.partial_turnout.invalid],[9342,4372,null,null]);
+ a.equal(c.research_evidence.source_record.precinctConflict.difference,10);
+ a.equal(c.research_evidence.source_record.precinctConflict.disposition,'withhold_precinct_dataset');
+ const old=structuredClone(manifest);delete old.contests.find(c=>c.id===id).winnerAnnouncement;
+ a.equal(core.winnerAnnouncementLink(old.contests.find(c=>c.id===id)),null);
+ a.deepEqual(core.completeness(manifest),core.completeness(old));
+ a.deepEqual(core.completeness(manifest).tasks.filter(x=>x.id===id).map(x=>x.field).sort(),['party','primary-source','turnout']);
+ for(const bad of [{date:'2003-07-05'},{documentNumber:'fake'},{reportedPlanSource:'https://evil.example/'},{reportedPlanDate:null},{publicationBefore:'2003-07-04'},{reportDate:null},{source:'https://evil.example/'}])a.equal(core.winnerAnnouncementLink({...c,winnerAnnouncement:{...w,...bad}}),null);
+ a.equal(core.winnerAnnouncementLink({...c,id:'by:township:2003-06-28:金门县:金沙鎮'}),null);
+ const ui=fs.readFileSync(path.join(root,'history-by-election-ui.js'),'utf8'),loader=fs.readFileSync(path.join(root,'history-loader.js'),'utf8');
+ a.ok(ui.includes('const announcement=core.winnerAnnouncementLink(c);if(announcement)source.append'));
+ a.match(loader,/assets\/history-by-elections\.json\?v=[^']+kinhu2003-notice-report-v1/);
+ for(const f of ['index.html','map-v60.html'])a.match(fs.readFileSync(path.join(root,f),'utf8'),/history-loader\.js\?v=[^"']+kinhu2003-notice-report-v1/);
+});

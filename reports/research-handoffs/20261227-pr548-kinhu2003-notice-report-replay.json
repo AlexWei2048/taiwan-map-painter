@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "scope": "one existing 2003 Kinhu township by-election source annotation; no formal notice date, document number, returns, election outcomes or other contests changed",
+  "base": "73b132655d8d197936dfb4b42135d1f350d2dbdc",
+  "baseMain": "1c2db183a73a7797f769293f5d359a7f9bfb8f68",
+  "sourcePR": {
+    "number": 548,
+    "head": "40abdb9051b95c045777a7585f83c14db4c8d24d",
+    "priorPR": 419
+  },
+  "sourceReviews": [
+    {
+      "url": "https://kmfinance.kinmen.gov.tw/news.aspx?PageSize=20&n=952CB9373DDFC708&page=22783&sms=4FEFD09995C4BB81",
+      "date": "2003-07-05",
+      "retrieval": "search-index observed article title, dated row 92-07-05 and text saying planned that morning; direct open unavailable",
+      "limitation": "same URL already present as candidate identity evidence in nested research_evidence from PR419; no direct original notice, date of actual publication not established"
+    },
+    {
+      "url": "https://www.matsu-news.gov.tw/news/article/165148",
+      "date": "2003-07-09",
+      "retrieval": "actual full directly opened page, article headline and lines 46-50; CNA reports previous public announcement and certificate delivery that day",
+      "limitation": "source is contemporary report only"
+    }
+  ],
+  "existingRuntime": {
+    "file": "history-by-election-ui.js",
+    "blob": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+    "consumer": "winnerAnnouncementLink(c) adds labelled link to public result source row"
+  },
+  "baseManifestBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+  "baseCoreBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+  "checks": {
+    "oldLink": null,
+    "newLink": {
+      "label": "当选公告同期报道（7月5日拟公告，7月9日前已公告；原件待核）",
+      "source": "https://www.matsu-news.gov.tw/news/article/165148"
+    },
+    "wholeCompletenessExact": true,
+    "allOtherLinksExact": true,
+    "allOtherContestsEqual": true,
+    "targetOnlyNewMetadata": true,
+    "negatives": [
+      {
+        "v": {
+          "date": "2003-07-05"
+        },
+        "link": null
+      },
+      {
+        "v": {
+          "documentNumber": "fake"
+        },
+        "link": null
+      },
+      {
+        "v": {
+          "reportedPlanSource": "https://evil.example/"
+        },
+        "link": null
+      },
+      {
+        "v": {
+          "reportedPlanDate": null
+        },
+        "link": null
+      },
+      {
+        "v": {
+          "publicationBefore": "2003-07-04"
+        },
+        "link": null
+      },
+      {
+        "v": {
+          "reportDate": null
+        },
+        "link": null
+      },
+      {
+        "v": {
+          "source": "https://evil.example/"
+        },
+        "link": null
+      }
+    ],
+    "taskRows": [
+      {
+        "id": "by:township:2003-06-28:金门县:金湖鎮",
+        "office": "township",
+        "date": "2003-06-28",
+        "county": "金门县",
+        "district": "金湖鎮",
+        "field": "primary-source",
+        "priority": 2,
+        "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt"
+      },
+      {
+        "id": "by:township:2003-06-28:金门县:金湖鎮",
+        "office": "township",
+        "date": "2003-06-28",
+        "county": "金门县",
+        "district": "金湖鎮",
+        "field": "turnout",
+        "priority": 2,
+        "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt"
+      },
+      {
+        "id": "by:township:2003-06-28:金门县:金湖鎮",
+        "office": "township",
+        "date": "2003-06-28",
+        "county": "金门县",
+        "district": "金湖鎮",
+        "field": "party",
+        "priority": 4,
+        "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt"
+      }
+    ],
+    "negativeOtherContest": null
+  },
+  "reviewedAt": "2026-12-27",
+  "status": "candidate-only; no release/deployment credit"
+}

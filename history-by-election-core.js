@@ -629,6 +629,8 @@
   const a=c?.winnerAnnouncement,level=a?.evidenceLevel;
   const gov=url=>{try{const u=new URL(url);return u.protocol==='https:'&&/(^|\.)gov\.tw$/.test(u.hostname)}catch{return false}};
   const direct=['original-notice','sealed-original-notice','official-text-checked','gazette-notice','gazetted-original-notice'];
+  // Historical report confirms prior publication, not an original notice or exact issue date.
+  if(c?.id==="by:township:2003-06-28:金门县:金湖鎮"&&level==="contemporary-reporting-original-notice-pending"&&a.date===null&&a.documentNumber===null&&a.source==="https://www.matsu-news.gov.tw/news/article/165148"&&a.reportedPlanSource==="https://kmfinance.kinmen.gov.tw/news.aspx?PageSize=20&n=952CB9373DDFC708&page=22783&sms=4FEFD09995C4BB81"&&a.reportedPlanDate==='2003-07-05'&&a.publicationBefore==='2003-07-09'&&a.reportDate==='2003-07-09')return {label:'当选公告同期报道（7月5日拟公告，7月9日前已公告；原件待核）',source:a.source};
   if(a&&gov(a.source)){
    if(level==='planned-publication-only')return {label:'当选公告计划（未核实）',source:a.source};
    if(level==='publication-confirmed-by-minutes')return {label:'当选公告发布记录（会议纪要）',source:a.source};

@@ -1,0 +1,2418 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "3432ea3d",
+  "candidate": "f05707415942960e57a9cb3f28eeec1315e0ea27",
+  "status": "draft-only; no release/online claim, no generated queue pin renewal, do not write refs",
+  "proof": {
+    "path": "reports/research-handoffs/20261227-1412-future-114-exact-receipt-runtime-scope-compatibility.json",
+    "blob": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10"
+  },
+  "originalProofs": [
+    {
+      "path": "reports/research-handoffs/20261227-closed-pr-49-56-61-62-adoption-runtime-replay.json",
+      "blob": "fb30fc73f904503d3a7f7cd112ad7e354ea4f920"
+    },
+    {
+      "path": "reports/research-handoffs/20261227-closed-pr-97-100-101-102-adoption-runtime-replay.json",
+      "blob": "65da35a08b0237a0eefd22db75974eb71a2770a4"
+    }
+  ],
+  "fixedHeads": [
+    {
+      "number": 49,
+      "match": true,
+      "state": "closed",
+      "merged": false,
+      "sha": "539d10b2744749aee5176c27bcb34b3ef1d80001"
+    },
+    {
+      "number": 56,
+      "match": true,
+      "state": "closed",
+      "merged": false,
+      "sha": "e502cf453c22f57dd9d439f85fb970784d4785d0"
+    },
+    {
+      "number": 61,
+      "match": true,
+      "state": "closed",
+      "merged": false,
+      "sha": "1e219eebc97d408ae04395c58a7bcb55b1fce9dc"
+    },
+    {
+      "number": 62,
+      "match": true,
+      "state": "closed",
+      "merged": false,
+      "sha": "abbb430354019b0171dcb9764663c5ff447b914a"
+    },
+    {
+      "number": 97,
+      "match": true,
+      "state": "closed",
+      "merged": false,
+      "sha": "f6a872d4aade6b18e58a94f87b444b5e2c0a7778"
+    },
+    {
+      "number": 100,
+      "match": true,
+      "state": "closed",
+      "merged": false,
+      "sha": "fcd072e54a0345c3edc3c6e98d0cb266d7d06907"
+    },
+    {
+      "number": 101,
+      "match": true,
+      "state": "closed",
+      "merged": false,
+      "sha": "8d10abaa185f55c47c563de5ba9971d32c337ee7"
+    },
+    {
+      "number": 102,
+      "match": true,
+      "state": "closed",
+      "merged": false,
+      "sha": "233cc27729556b31924c4d92aa2805c0ecb74f7f"
+    }
+  ],
+  "currentOriginalEvidenceFilesExact": 44,
+  "allRetainedDistinctCoreTasks": 173,
+  "receiptDrafts": [
+    {
+      "number": 49,
+      "head": "539d10b2744749aee5176c27bcb34b3ef1d80001",
+      "reviewId": "20261227-closed-49-original-adoption-scope-review",
+      "githubStateAtReview": "Closed",
+      "scope": "data",
+      "disposition": "verified",
+      "classification": "previously_adopted_original_narrow_scope_current_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:49:original-delivery"
+      ],
+      "remaining": [
+        "e0a2cbaffe013d094aeac281",
+        "c6f7b7cd81d6db9167c88da5",
+        "04e4217092659d5ec536ef5a",
+        "411693c7480a32a734332623",
+        "588571a117c7ddfb2ae473d9",
+        "82607cccc212eeb500eb2385",
+        "82a437feaf6936854957ad06",
+        "e23d30e84e19021fd1fd1d77",
+        "e518234fa971a39f1d92f9d8",
+        "e797951f8a7565425fb69b4c",
+        "771d8130bb3ff29df4b27abe",
+        "83ba7f0aaba63a5e524cb222",
+        "9122c4c321ad7de9b1338941",
+        "d25e28fae57721281108b982",
+        "e74737a34ef0603cd780599a",
+        "ef5033f179d33270bcc38e64",
+        "89344e1c11a09e16a0ba4caf",
+        "c10609e149b901169d340a19"
+      ],
+      "retainedTaskKeys": [
+        "e0a2cbaffe013d094aeac281",
+        "c6f7b7cd81d6db9167c88da5",
+        "04e4217092659d5ec536ef5a",
+        "411693c7480a32a734332623",
+        "588571a117c7ddfb2ae473d9",
+        "82607cccc212eeb500eb2385",
+        "82a437feaf6936854957ad06",
+        "e23d30e84e19021fd1fd1d77",
+        "e518234fa971a39f1d92f9d8",
+        "e797951f8a7565425fb69b4c",
+        "771d8130bb3ff29df4b27abe",
+        "83ba7f0aaba63a5e524cb222",
+        "9122c4c321ad7de9b1338941",
+        "d25e28fae57721281108b982",
+        "e74737a34ef0603cd780599a",
+        "ef5033f179d33270bcc38e64",
+        "89344e1c11a09e16a0ba4caf",
+        "c10609e149b901169d340a19"
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-49-56-61-62-adoption-runtime-replay.json",
+      "exclusions": [
+        "37 term councillors, 7 district labels and sex, 43 Yunlin term names not signed original full candidate roster. 18 oath attendance distinct from 37 full terms, officer names not duplicate. Four Kouhu statistics 22761/14715/14409/306 and local winner Yang Baoxiong existing; original PDF still403, not promoted. Applicability archive not credited to runtime unless exact separate consumer established. Nantou conflict remains."
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "actualOriginalSourceDirectCount": 26,
+        "actualLiveOldMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "actualCurrentMain": "62150ca40eb12524377ec979899539ae60676186",
+        "actualLiveOldCurrentScopeExact": true,
+        "doNotRefreshPendingQueuePins": true,
+        "scope": "existing actual archive rendering; no formal full result",
+        "currentScopeReplay": "prior accepted source fields remain exact in current combined detached candidate; no new adoption count",
+        "candidate": "f05707415942960e57a9cb3f28eeec1315e0ea27"
+      },
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewedAtMain": "3432ea3d",
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/1990-nantou-yunlin.md",
+          "blob": "017666067de0978b89966c18b6f09e959173c54c",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/check_and_export.py",
+          "blob": "787c376b1745feb179afc93283d929ef6a5e57c8",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/council-1990-applicability.json",
+          "blob": "6f82638133341b335a06a365e4cd95c5b6d13841",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/kouhu-1990-township.csv",
+          "blob": "b537fffb39213c1335c3366677d5cc7ad761c118",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.csv",
+          "blob": "cb4c2d3912b1453fe30ffacce689b2f702875c5e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+          "blob": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+          "blob": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council.csv",
+          "blob": "5bddec3e656ddf7c8a67b223010a630d055035d9",
+          "kind": "evidence"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7929a0d7626f11bece6fc164817990be1040431d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-49-56-61-62-adoption-runtime-replay.json",
+          "blob": "fb30fc73f904503d3a7f7cd112ad7e354ea4f920"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-1412-future-114-exact-receipt-runtime-scope-compatibility.json",
+          "blob": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "head": "e502cf453c22f57dd9d439f85fb970784d4785d0",
+      "reviewId": "20261227-closed-56-original-adoption-scope-review",
+      "githubStateAtReview": "Closed",
+      "scope": "data",
+      "disposition": "verified",
+      "classification": "previously_adopted_original_narrow_scope_current_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:56:original-delivery"
+      ],
+      "remaining": [
+        "5f343254025a6de59845698e",
+        "89f7209d3f17d25f77c7647f",
+        "1fdcd79db63444f4f37bb317",
+        "297ed8fdab4ab7a8548f2437",
+        "b079b7c349c41d2ac53796e8",
+        "b9a6e3afdf0a26af1b242869",
+        "fa8b9eb8ec717a26d363ed1d",
+        "fdb2943eed55b3513b1dff64",
+        "aef5b6277ec6e7709f901a2a",
+        "18712eb721b6541c21923ad2",
+        "9ccb8b99c05c8b71839dab07",
+        "e70a74a21ea4023a6b666acc",
+        "02a6a662242f421b8e42c164",
+        "070ac8cb32d0da316de2bf13",
+        "0d38b1dc56bc8dd45445386f",
+        "1a36c516f7449c55fa07f496",
+        "1b46bdcb43e6544ac7de5e19",
+        "321903fb5f85f9e68731b8d2",
+        "45cbaca82893504400cdc81a",
+        "52f5ebe53fb2e7fc5493a753",
+        "54c67c3074e74ff632a3be7a",
+        "6f57931fbea4e54fa8ddc054",
+        "92e8a12d5a59857f05715486",
+        "9b2e05c248db8c34c51709bd",
+        "adee677da7318011570a9d3c",
+        "b1ec45092d179103c52e8574",
+        "c0ec0654a31f1268596cb3a8",
+        "c1b8ded51618f35fdac8b529",
+        "ce63a9655b92a15aa5f7d980",
+        "e0114c4671983c031efe76c7",
+        "e2cf033036e076ba29208f6f",
+        "f9865ea2244fb2fd8eafc60b",
+        "209dea10f1ca17f5544b5ee8",
+        "46ac94a02cb0be1ab59c3b30",
+        "73bed443423264a77f0921ea",
+        "9bdd664593b307a16809774a",
+        "be324c958f98ca9a8b7825b0",
+        "e5bd4b0b70a240fc36485f01",
+        "67ab5fd8b9e9d4cca96ba1e7",
+        "7cc185c940ba5cf757c8a00d",
+        "8fea287393877c12086e1f9f",
+        "96adabd2affbbbe888cf9d89",
+        "187688f60f9a018ceb386f6a",
+        "f00f5ac2dce0619989d4047e"
+      ],
+      "retainedTaskKeys": [
+        "5f343254025a6de59845698e",
+        "89f7209d3f17d25f77c7647f",
+        "1fdcd79db63444f4f37bb317",
+        "297ed8fdab4ab7a8548f2437",
+        "b079b7c349c41d2ac53796e8",
+        "b9a6e3afdf0a26af1b242869",
+        "fa8b9eb8ec717a26d363ed1d",
+        "fdb2943eed55b3513b1dff64",
+        "aef5b6277ec6e7709f901a2a",
+        "18712eb721b6541c21923ad2",
+        "9ccb8b99c05c8b71839dab07",
+        "e70a74a21ea4023a6b666acc",
+        "02a6a662242f421b8e42c164",
+        "070ac8cb32d0da316de2bf13",
+        "0d38b1dc56bc8dd45445386f",
+        "1a36c516f7449c55fa07f496",
+        "1b46bdcb43e6544ac7de5e19",
+        "321903fb5f85f9e68731b8d2",
+        "45cbaca82893504400cdc81a",
+        "52f5ebe53fb2e7fc5493a753",
+        "54c67c3074e74ff632a3be7a",
+        "6f57931fbea4e54fa8ddc054",
+        "92e8a12d5a59857f05715486",
+        "9b2e05c248db8c34c51709bd",
+        "adee677da7318011570a9d3c",
+        "b1ec45092d179103c52e8574",
+        "c0ec0654a31f1268596cb3a8",
+        "c1b8ded51618f35fdac8b529",
+        "ce63a9655b92a15aa5f7d980",
+        "e0114c4671983c031efe76c7",
+        "e2cf033036e076ba29208f6f",
+        "f9865ea2244fb2fd8eafc60b",
+        "209dea10f1ca17f5544b5ee8",
+        "46ac94a02cb0be1ab59c3b30",
+        "73bed443423264a77f0921ea",
+        "9bdd664593b307a16809774a",
+        "be324c958f98ca9a8b7825b0",
+        "e5bd4b0b70a240fc36485f01",
+        "67ab5fd8b9e9d4cca96ba1e7",
+        "7cc185c940ba5cf757c8a00d",
+        "8fea287393877c12086e1f9f",
+        "96adabd2affbbbe888cf9d89",
+        "187688f60f9a018ceb386f6a",
+        "f00f5ac2dce0619989d4047e"
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-49-56-61-62-adoption-runtime-replay.json",
+      "exclusions": [
+        "Three county four-stat groups + county and city term rosters55/43 + three local winners and local five-name roster/existing 20218. County and city not mixed; no votes inferred, no legal boundary. Qingshui 5 new partial tenure witnesses are separate unpublished candidate and not counted here. Original yearbook PDFs unavailable anew and historical text corroboration remains narrower."
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "actualOriginalSourceDirectCount": 2,
+        "actualLiveOldMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "actualCurrentMain": "62150ca40eb12524377ec979899539ae60676186",
+        "actualLiveOldCurrentScopeExact": true,
+        "doNotRefreshPendingQueuePins": true,
+        "scope": "existing actual area archive display, not official full results",
+        "currentScopeReplay": "prior accepted source fields remain exact in current combined detached candidate; no new adoption count",
+        "candidate": "f05707415942960e57a9cb3f28eeec1315e0ea27"
+      },
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewedAtMain": "3432ea3d",
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/1989-1990-taichung.md",
+          "blob": "775dbdf1ee837e71a752667074054ddcc3b2e8d1",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/city-council-term-roster.csv",
+          "blob": "6fead407bf3e925aa86bdf84552171cc47c68ffa",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/county-council-term-roster.csv",
+          "blob": "11ead44572959a1d68cec2f0601e20619a7b83f1",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/county-portrait-labels.tsv",
+          "blob": "3c11d8d1600b6f49db2e2b664a53886537a9bc42",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+          "blob": "b1421febb786eda8135147eebfa6479a5ae93f09",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/taichung-county-profiles.csv",
+          "blob": "317af9c2d99c76fe716ad894e5215a4d13e245d7",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taichung/verify_and_export.py",
+          "blob": "7808bf563fd806fbe1c8d9394321dbd928c4f2c3",
+          "kind": "evidence"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7929a0d7626f11bece6fc164817990be1040431d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-49-56-61-62-adoption-runtime-replay.json",
+          "blob": "fb30fc73f904503d3a7f7cd112ad7e354ea4f920"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-1412-future-114-exact-receipt-runtime-scope-compatibility.json",
+          "blob": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10"
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "head": "1e219eebc97d408ae04395c58a7bcb55b1fce9dc",
+      "reviewId": "20261227-closed-61-original-adoption-scope-review",
+      "githubStateAtReview": "Closed",
+      "scope": "data",
+      "disposition": "verified",
+      "classification": "previously_adopted_original_narrow_scope_current_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:61:original-delivery"
+      ],
+      "remaining": [
+        "817327469e4a2ad93c9cb7a6",
+        "dde388b9e6eff1c51a6cc976",
+        "098b6af120f9d4e4f6941993",
+        "4b19df602cc51dd2eb22ff41",
+        "74cade4ba1367a10a8a7633d",
+        "84bac37ad779dcdf05d92fa4",
+        "9ef833c71b1537227e95e731",
+        "adcfc0001e03776b212be208",
+        "d3db2e2190cb91ae006a8f16",
+        "e25196ee77a09afc40b70493",
+        "fe98ede6754786eb94499612",
+        "589fcfe7c5b3d97e83245ab6",
+        "818e31b89c1ff9a5fe6558a2"
+      ],
+      "retainedTaskKeys": [
+        "817327469e4a2ad93c9cb7a6",
+        "dde388b9e6eff1c51a6cc976",
+        "098b6af120f9d4e4f6941993",
+        "4b19df602cc51dd2eb22ff41",
+        "74cade4ba1367a10a8a7633d",
+        "84bac37ad779dcdf05d92fa4",
+        "9ef833c71b1537227e95e731",
+        "adcfc0001e03776b212be208",
+        "d3db2e2190cb91ae006a8f16",
+        "e25196ee77a09afc40b70493",
+        "fe98ede6754786eb94499612",
+        "589fcfe7c5b3d97e83245ab6",
+        "818e31b89c1ff9a5fe6558a2"
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-49-56-61-62-adoption-runtime-replay.json",
+      "exclusions": [
+        "All33 current table rows across10 districts, 27 male6 female and17 explicit printed recommendations present. All38 nonwinner identities, full candidate votes, numbers, election-day incumbency, unprinted recommendation and legal boundary still unresolved."
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "actualOriginalSourceDirectCount": 5,
+        "actualLiveOldMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "actualCurrentMain": "62150ca40eb12524377ec979899539ae60676186",
+        "actualLiveOldCurrentScopeExact": true,
+        "doNotRefreshPendingQueuePins": true,
+        "scope": "actual archive table of original signed winners",
+        "currentScopeReplay": "prior accepted source fields remain exact in current combined detached candidate; no new adoption count",
+        "candidate": "f05707415942960e57a9cb3f28eeec1315e0ea27"
+      },
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewedAtMain": "3432ea3d",
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/1990-hualien-council-elected.md",
+          "blob": "0116e935aa874c5b0b49049628db6670089d0e3f",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hualien-council-elected/build.py",
+          "blob": "1e7855d3c912bed52e4b7d4491a4bfb1b6f6f7af",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+          "blob": "ac4308897df1560d70650604a29fcfefa10aeac6",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hualien-council-elected/transcription.tsv",
+          "blob": "0489e0b06dfe771d859cbfc33c74db70700f8ba5",
+          "kind": "evidence"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7929a0d7626f11bece6fc164817990be1040431d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-49-56-61-62-adoption-runtime-replay.json",
+          "blob": "fb30fc73f904503d3a7f7cd112ad7e354ea4f920"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-1412-future-114-exact-receipt-runtime-scope-compatibility.json",
+          "blob": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "head": "abbb430354019b0171dcb9764663c5ff447b914a",
+      "reviewId": "20261227-closed-62-original-adoption-scope-review",
+      "githubStateAtReview": "Closed",
+      "scope": "data",
+      "disposition": "verified",
+      "classification": "previously_adopted_original_narrow_scope_current_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:62:original-delivery"
+      ],
+      "remaining": [
+        "018bce079facfde9d173fbe0",
+        "285320634c37180835ce9655",
+        "2be947c5a27105cf0df08647",
+        "31fa912da575c546906adafd",
+        "4e142f1a5667e6716774f2c8",
+        "517aa059d43e3e911c1482a0",
+        "5797310460246b8417d4768d",
+        "8d7a62e8bfaaca02ba246cc7",
+        "b4ccbdc8144cfa60cbb25868",
+        "d8a501b360cbb9066b5da692",
+        "df3db4b8259acaca276793da",
+        "e7dcb562093c1fac6dbb68b1",
+        "fcc8e3485c6a0f794b85d39e",
+        "fd6461d9fcddf0eb6dc3fa01",
+        "06194ebf36e206cd4857d422",
+        "09eea6d731d63ade9f51ab7b",
+        "0e75fd3f0fc096cb62939199",
+        "0ee5955a31bc8418cd643330",
+        "10ecbd40477448642e751071",
+        "115cbc1b21e8a198866631fb",
+        "16891eaf8edbe72c4117dda9",
+        "19bf3c2755d593e2a2dd515c",
+        "2600d9d9313b8261b7261a8d",
+        "276295c4323617a3779e181f",
+        "3002f716767b678febe80a17",
+        "3156be3076118cc0b9269ec6",
+        "3644182f08a9a944a1547d80",
+        "3e4fe769a3129a57a34e2292",
+        "3f7807c4483e337e0f92f79f",
+        "42ccf96bc586efd6fac28dc0",
+        "46897d3c43fb540a8474c814",
+        "4a5d6e077e5fe94a5251e680",
+        "4a75d5472b4f694a692d50fb",
+        "4b0acfad1e1833a22f530f9b",
+        "5188e0c5d9dbbbd5e1bf6122",
+        "53fdcb5e02b2321a4a78b754",
+        "59ceb1a454947650f17768ab",
+        "5e2c0b0344676a7369c9fab5",
+        "614f3b4400958bf41eb84c1b",
+        "642e09f300f7856b9889fa69",
+        "65a4163d4af41af88cabf9ea",
+        "6777b0b8f89f660f8eab32df",
+        "71f5b11e71c123f07808ff22",
+        "7ce3f7af1b163aa3c3400a3c",
+        "85b822c50acfe77c7627d591",
+        "866b129fd6c005f1a723b995",
+        "885d5654161b357f83c33015",
+        "88d13d75d3d265c43fe89e3c",
+        "9bf74522951f37c25802aeae",
+        "a009edc092006ac28856b62a",
+        "a1ed0221105912fbd6505de9",
+        "a7c9fd053f794d8cd02b988a",
+        "a818bc4d150e5fba7c964ce7",
+        "aedca5ac4f7c9fde8d3a0465",
+        "bc9ce87aba0587983c44abfd",
+        "c4a368fc67a6397beb6a9b7f",
+        "cc8057c8f9c1d70ed2f60b7a",
+        "ce79b18a99517d692e38123a",
+        "cf30b16f267387944c5f8a52",
+        "d17e3e479f1690e9ee659ac9",
+        "dcfa79ed075c0df0663c8714",
+        "e07568e47d0ad1165bb4bdbb",
+        "ed50a907faec3d1571f21959",
+        "f25ad76d21d45fd726a8d821",
+        "f33da57dff6f1275f04e8ab1",
+        "f5c0cd20258f9fc0f80466de",
+        "f5c9505383c15b11309740f7",
+        "f7629c2befe37120d0054e1a",
+        "f84e5cd0789dd09bb2063f2e"
+      ],
+      "retainedTaskKeys": [
+        "018bce079facfde9d173fbe0",
+        "285320634c37180835ce9655",
+        "2be947c5a27105cf0df08647",
+        "31fa912da575c546906adafd",
+        "4e142f1a5667e6716774f2c8",
+        "517aa059d43e3e911c1482a0",
+        "5797310460246b8417d4768d",
+        "8d7a62e8bfaaca02ba246cc7",
+        "b4ccbdc8144cfa60cbb25868",
+        "d8a501b360cbb9066b5da692",
+        "df3db4b8259acaca276793da",
+        "e7dcb562093c1fac6dbb68b1",
+        "fcc8e3485c6a0f794b85d39e",
+        "fd6461d9fcddf0eb6dc3fa01",
+        "06194ebf36e206cd4857d422",
+        "09eea6d731d63ade9f51ab7b",
+        "0e75fd3f0fc096cb62939199",
+        "0ee5955a31bc8418cd643330",
+        "10ecbd40477448642e751071",
+        "115cbc1b21e8a198866631fb",
+        "16891eaf8edbe72c4117dda9",
+        "19bf3c2755d593e2a2dd515c",
+        "2600d9d9313b8261b7261a8d",
+        "276295c4323617a3779e181f",
+        "3002f716767b678febe80a17",
+        "3156be3076118cc0b9269ec6",
+        "3644182f08a9a944a1547d80",
+        "3e4fe769a3129a57a34e2292",
+        "3f7807c4483e337e0f92f79f",
+        "42ccf96bc586efd6fac28dc0",
+        "46897d3c43fb540a8474c814",
+        "4a5d6e077e5fe94a5251e680",
+        "4a75d5472b4f694a692d50fb",
+        "4b0acfad1e1833a22f530f9b",
+        "5188e0c5d9dbbbd5e1bf6122",
+        "53fdcb5e02b2321a4a78b754",
+        "59ceb1a454947650f17768ab",
+        "5e2c0b0344676a7369c9fab5",
+        "614f3b4400958bf41eb84c1b",
+        "642e09f300f7856b9889fa69",
+        "65a4163d4af41af88cabf9ea",
+        "6777b0b8f89f660f8eab32df",
+        "71f5b11e71c123f07808ff22",
+        "7ce3f7af1b163aa3c3400a3c",
+        "85b822c50acfe77c7627d591",
+        "866b129fd6c005f1a723b995",
+        "885d5654161b357f83c33015",
+        "88d13d75d3d265c43fe89e3c",
+        "9bf74522951f37c25802aeae",
+        "a009edc092006ac28856b62a",
+        "a1ed0221105912fbd6505de9",
+        "a7c9fd053f794d8cd02b988a",
+        "a818bc4d150e5fba7c964ce7",
+        "aedca5ac4f7c9fde8d3a0465",
+        "bc9ce87aba0587983c44abfd",
+        "c4a368fc67a6397beb6a9b7f",
+        "cc8057c8f9c1d70ed2f60b7a",
+        "ce79b18a99517d692e38123a",
+        "cf30b16f267387944c5f8a52",
+        "d17e3e479f1690e9ee659ac9",
+        "dcfa79ed075c0df0663c8714",
+        "e07568e47d0ad1165bb4bdbb",
+        "ed50a907faec3d1571f21959",
+        "f25ad76d21d45fd726a8d821",
+        "f33da57dff6f1275f04e8ab1",
+        "f5c0cd20258f9fc0f80466de",
+        "f5c9505383c15b11309740f7",
+        "f7629c2befe37120d0054e1a",
+        "f84e5cd0789dd09bb2063f2e"
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-49-56-61-62-adoption-runtime-replay.json",
+      "exclusions": [
+        "Original roster 33, actual32 same names, gender, district and elected; source D5 曾玉蘭 vs actual 曾玉霞 #2 1618 female elected true, incumbent true existing independent proof. Name conflict remains sourceConflict true, no second person or party/ballot inference, formal signed original result needed."
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "actualOriginalSourceDirectCount": 4,
+        "actualLiveOldMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "actualCurrentMain": "62150ca40eb12524377ec979899539ae60676186",
+        "actualLiveOldCurrentScopeExact": true,
+        "doNotRefreshPendingQueuePins": true,
+        "scope": "actual 32 exact original elected identity checks, one unresolved name variant",
+        "currentScopeReplay": "prior accepted source fields remain exact in current combined detached candidate; no new adoption count",
+        "candidate": "f05707415942960e57a9cb3f28eeec1315e0ea27"
+      },
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewedAtMain": "3432ea3d",
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/1994-hualien-council-roster-check.md",
+          "blob": "5353e1ea21ee80579cb321ac9324151cded38219",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-roster-check/reconciliation.json",
+          "blob": "a313f02e237af88b33e74a4798c2185b68cffd6b",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-roster-check/roster.tsv",
+          "blob": "39245cf0107de7adcc58913d319ef20626c33144",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-roster-check/verify.py",
+          "blob": "13fee11ec76191131c11e97a699995e9f2e693f5",
+          "kind": "evidence"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7929a0d7626f11bece6fc164817990be1040431d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-49-56-61-62-adoption-runtime-replay.json",
+          "blob": "fb30fc73f904503d3a7f7cd112ad7e354ea4f920"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-1412-future-114-exact-receipt-runtime-scope-compatibility.json",
+          "blob": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994-council.json",
+          "blob": "91661ff210cf7955acc1ef71ca3ab70b9634fc25"
+        }
+      ]
+    },
+    {
+      "number": 97,
+      "head": "f6a872d4aade6b18e58a94f87b444b5e2c0a7778",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-97-actual-hsinchu-adoption-replay",
+      "reviewedAtMain": "3432ea3d",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:97:original-delivery"
+      ],
+      "remaining": [
+        "9ee73164966557b515b59a44",
+        "ddffaa8ccf60fdbfb9951bcc",
+        "f928065716f7d65a22747c04",
+        "6ea882972ce07a72d889fd97",
+        "9db7723ea44c90217dde7c8e",
+        "b0c8dc6d393b5aa07190fc20"
+      ],
+      "retainedTaskKeys": [
+        "9ee73164966557b515b59a44",
+        "ddffaa8ccf60fdbfb9951bcc",
+        "f928065716f7d65a22747c04",
+        "6ea882972ce07a72d889fd97",
+        "9db7723ea44c90217dde7c8e",
+        "b0c8dc6d393b5aa07190fc20"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/1992-1995-legislative-hsinchu-city.md",
+          "blob": "c35ed4d79fb8a79e18b7d3849e40f3e9ce233331",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/candidate-evidence.csv",
+          "blob": "6e50cb603f4607cbf69bbe3f86ea3138dbccdb4f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/compare.py",
+          "blob": "5c1eb9a81a125a1bd978560f8680d1c858e149ee",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/source-evidence.json",
+          "blob": "2d49c24a3c04b15b72acbc19e6342dffc82d72ae",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/statistics-comparison.csv",
+          "blob": "0e4f7b38385291c5dffda58c2371e65573a4d255",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/vote-comparison.csv",
+          "blob": "592d2dc9cd062657aebfd9077cb0dfc66fc75517",
+          "kind": "evidence"
+        },
+        {
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-legislative-turnout.js",
+          "blob": "ec2bcd773e673d67ca9caae2e23ef1ba893e3239",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-legislative-1992.json",
+          "blob": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-legislative-1995.json",
+          "blob": "7e6803b0a0f16fe267a67a245500f96ae1b4820e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-legislative-1992-local.json",
+          "blob": "8213099b14b8381f8547a75319a14a5ad727775d",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-legislative-candidates.js",
+          "blob": "f6815c1834737a36dd535781680af6d9c54bf596",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-legislative-turnout-1995.json",
+          "blob": "ab2a5fdec5cc503bc8b07f8c9e44d9fa793e6259",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-97-100-101-102-adoption-runtime-replay.json",
+          "blob": "65da35a08b0237a0eefd22db75974eb71a2770a4",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-1412-future-114-exact-receipt-runtime-scope-compatibility.json",
+          "blob": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-97-100-101-102-adoption-runtime-replay.json",
+      "exclusions": [
+        "No new field. 1992 plains #3 vote printed 張仁香 vs roster 章仁香 retained; 1995 minority cast/invalid not printed in city chronicle; 3 reporting districts not distinct election contests.",
+        "No new data, maps, or task reduction from existing adoption replay."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": {
+          "year": [
+            1992,
+            1995
+          ],
+          "office": "legislative",
+          "county": "新竹市",
+          "runtime": "HistoryLegislative.load 1992/1995 and HistoryLegislativeTurnout.load 1995 + candidate metadata; original printed town votes, statistics, candidate gender and explicit positive incumbent cross-check",
+          "candidateTownVoteCells": 150,
+          "printedStats": 48,
+          "gender": 50,
+          "positiveIncumbent": 8,
+          "excluded": "No new field. 1992 plains #3 vote printed 張仁香 vs roster 章仁香 retained; 1995 minority cast/invalid not printed in city chronicle; 3 reporting districts not distinct election contests."
+        },
+        "taskDelta": 0,
+        "currentScopeReplay": {
+          "candidate": "f05707415942960e57a9cb3f28eeec1315e0ea27",
+          "priorScopeExact": true,
+          "netNew": 0
+        }
+      }
+    },
+    {
+      "number": 100,
+      "head": "fcd072e54a0345c3edc3c6e98d0cb266d7d06907",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-100-actual-hsinchu-adoption-replay",
+      "reviewedAtMain": "3432ea3d",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:100:original-delivery"
+      ],
+      "remaining": [
+        "458138d41107466d1cc13e5c",
+        "84be3f256bfa8e33cf1e31f2",
+        "c14fdbab6b60d48e6ef7743b"
+      ],
+      "retainedTaskKeys": [
+        "458138d41107466d1cc13e5c",
+        "84be3f256bfa8e33cf1e31f2",
+        "c14fdbab6b60d48e6ef7743b"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/1989-1993-mayor-hsinchu-city.md",
+          "blob": "2a8d5e5922d26c454e0d67142526d576d060c72f",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/candidate-evidence.csv",
+          "blob": "4d318f72f08c771570c6177f670f4620d4c21219",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/city-statistics.csv",
+          "blob": "3c44b3acadd2dc9256aac2047d6bfc430048d9d3",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/extract.py",
+          "blob": "924e8852b009a362ef559b03c78d0b721ff20ac6",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/source-evidence.json",
+          "blob": "38ff9052ae9ca618a2381564522b45be2ecbd65e",
+          "kind": "evidence"
+        },
+        {
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "7929a0d7626f11bece6fc164817990be1040431d",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-local-1993.json",
+          "blob": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-97-100-101-102-adoption-runtime-replay.json",
+          "blob": "65da35a08b0237a0eefd22db75974eb71a2770a4",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-1412-future-114-exact-receipt-runtime-scope-compatibility.json",
+          "blob": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/mayor-1989-secondary-staging.json",
+          "blob": "03201094735275203fc75d92bd50715240f3b6bf"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json",
+          "blob": "2412e27e096c198a08dac1a8aea205d022ce3734"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-97-100-101-102-adoption-runtime-replay.json",
+      "exclusions": [
+        "Historical original blank party records preserved; existing later non-party decisions not newly adopted. Only explicit incumbent 童勝男.",
+        "No new data, maps, or task reduction from existing adoption replay."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": {
+          "year": [
+            1989,
+            1993
+          ],
+          "office": "mayor",
+          "county": "新竹市",
+          "runtime": "HistoryCoverage earlyMayor1989 and HistoryLocal.load(1993)",
+          "actual1989": [
+            [
+              1,
+              "施性融",
+              42897,
+              "男",
+              "民主進步黨",
+              false
+            ],
+            [
+              2,
+              "施姬美",
+              12744,
+              "女",
+              null,
+              false
+            ],
+            [
+              3,
+              "林聖崇",
+              2973,
+              "男",
+              null,
+              false
+            ],
+            [
+              4,
+              "童勝男",
+              76456,
+              "男",
+              "中國國民黨",
+              true
+            ]
+          ],
+          "stats1989": [
+            198937,
+            139340,
+            135070,
+            4270
+          ],
+          "actual1993": [
+            {
+              "candidacy_id": "1993-mayor:新竹市:regional:新竹市:1",
+              "contest_id": "1993-mayor:新竹市:regional:新竹市",
+              "ballot_number": "1",
+              "candidate_name": "童胜男",
+              "candidate_name_official": "童勝男",
+              "gender": "男",
+              "incumbent_at_election": true,
+              "party_name": "中国国民党",
+              "party_name_official": "中國國民黨",
+              "votes": 82883,
+              "vote_share": 55.132571,
+              "elected_official": true,
+              "elected_mark": "*",
+              "birth_year": 1943,
+              "incumbent_source_variant": false,
+              "incumbent_source": {
+                "method": "contemporaneous_registration_and_term_crosscheck",
+                "source_url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/431a9f8b-0db7-431d-8018-463535e8b507/7cdfca50-556a-4bba-a89d-ea2490adc67a.jpg",
+                "source_page": 880,
+                "sha256": "f5fbfb702b20af57114d9cb6ed7f41eda18990d1f9abdc2d20c3a5471c0d162f",
+                "corroboration_url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/114341/1/15%281%29%28001-018%29.pdf#page=14",
+                "source_date": "1993-11-13",
+                "original_source_value": false,
+                "note": "p879 记1989-12-20就任及第三届任期到1993-12-20，p880 1993-11-13候选人登记表职业明列市长，1993-11-27投票日在此任期内；另有政大典藏附录确认寻求连任。",
+                "verification_record": "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json"
+              }
+            },
+            {
+              "candidacy_id": "1993-mayor:新竹市:regional:新竹市:2",
+              "contest_id": "1993-mayor:新竹市:regional:新竹市",
+              "ballot_number": "2",
+              "candidate_name": "吴秋谷",
+              "candidate_name_official": "吳秋穀",
+              "gender": "男",
+              "incumbent_at_election": false,
+              "party_name": "民主进步党",
+              "party_name_official": "民主進步黨",
+              "votes": 40407,
+              "vote_share": 26.878151,
+              "elected_official": false,
+              "elected_mark": "",
+              "birth_year": 1950
+            },
+            {
+              "candidacy_id": "1993-mayor:新竹市:regional:新竹市:3",
+              "contest_id": "1993-mayor:新竹市:regional:新竹市",
+              "ballot_number": "3",
+              "candidate_name": "谢启大",
+              "candidate_name_official": "謝啟大",
+              "gender": "女",
+              "incumbent_at_election": false,
+              "party_name": "新党",
+              "party_name_official": "新黨",
+              "votes": 15125,
+              "vote_share": 10.060931,
+              "elected_official": false,
+              "elected_mark": "",
+              "birth_year": 1948
+            },
+            {
+              "candidacy_id": "1993-mayor:新竹市:regional:新竹市:4",
+              "contest_id": "1993-mayor:新竹市:regional:新竹市",
+              "ballot_number": "4",
+              "candidate_name": "任富勇",
+              "candidate_name_official": "任富勇",
+              "gender": "男",
+              "incumbent_at_election": false,
+              "party_name": "无党籍",
+              "party_name_official": "無黨籍及未經政黨推薦",
+              "votes": 11919,
+              "vote_share": 7.928346,
+              "elected_official": false,
+              "elected_mark": "",
+              "birth_year": 1941
+            }
+          ],
+          "contest1993": {
+            "contest_id": "1993-mayor:新竹市:regional:新竹市",
+            "election_id": "1993-mayor",
+            "county_id": "新竹市",
+            "county_name": "新竹市",
+            "county_name_official": "新竹市",
+            "district_id": "1993-mayor:新竹市:regional:新竹市",
+            "district_name": "新竹市",
+            "district_name_official": "新竹市",
+            "electorate": "regional",
+            "election_date": "1993-11-27",
+            "valid_votes": 150334,
+            "seats": 1,
+            "reserved_seats": 0,
+            "scope_names": [],
+            "district_number": 0,
+            "registered_voters": 215536,
+            "ballots_cast": 152670,
+            "invalid_votes": 2336
+          },
+          "excluded": "Historical original blank party records preserved; existing later non-party decisions not newly adopted. Only explicit incumbent 童勝男."
+        },
+        "taskDelta": 0,
+        "currentScopeReplay": {
+          "candidate": "f05707415942960e57a9cb3f28eeec1315e0ea27",
+          "priorScopeExact": true,
+          "netNew": 0
+        }
+      }
+    },
+    {
+      "number": 101,
+      "head": "8d10abaa185f55c47c563de5ba9971d32c337ee7",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-101-actual-hsinchu-adoption-replay",
+      "reviewedAtMain": "3432ea3d",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:101:original-delivery"
+      ],
+      "remaining": [
+        "1bca282eec9cd9b83b265144",
+        "39d4f6d974021b61db493e7c",
+        "4485a14990b574a34f16c984",
+        "5746a3f88ed7faaab5147111",
+        "6b4ec3ce3f1464eca6f5e381",
+        "9688eb2f723c163a4168a9c1",
+        "dfaa3e40ba56429520d34df8",
+        "49ef35c5803ff3ca7a6d41a4"
+      ],
+      "retainedTaskKeys": [
+        "1bca282eec9cd9b83b265144",
+        "39d4f6d974021b61db493e7c",
+        "4485a14990b574a34f16c984",
+        "5746a3f88ed7faaab5147111",
+        "6b4ec3ce3f1464eca6f5e381",
+        "9688eb2f723c163a4168a9c1",
+        "dfaa3e40ba56429520d34df8",
+        "49ef35c5803ff3ca7a6d41a4"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/1990-hsinchu-city-council-returns.md",
+          "blob": "584b07d948bfc7cb24b2e9513f8ee8af2f5f4012",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/check.py",
+          "blob": "73e43bbee43311ded487765ae299c1ac9c720115",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/raw-candidate-rows.tsv",
+          "blob": "d13e1f52c1af7710605a15314a4771b12f0fe06d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json",
+          "blob": "d7b673f9e945c3c445998512939bf32afaf62887",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json",
+          "blob": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420",
+          "kind": "evidence"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "7929a0d7626f11bece6fc164817990be1040431d",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-97-100-101-102-adoption-runtime-replay.json",
+          "blob": "65da35a08b0237a0eefd22db75974eb71a2770a4",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-1412-future-114-exact-receipt-runtime-scope-compatibility.json",
+          "blob": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/incumbency-official-term2-20261227.json",
+          "blob": "86ad3a9b5d69bac33a898fa7baf16144491b59cd"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-hsinchu1990-official-term2-roster-replay.json",
+          "blob": "c56f7c76870bf024ec8cb377401298e84236cde6"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-97-100-101-102-adoption-runtime-replay.json",
+      "exclusions": [
+        "17 new incumbent witness candidate preserved independently, not counted as current live; no maps or full legal geometry claim.",
+        "No new data, maps, or task reduction from existing adoption replay."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": {
+          "year": 1990,
+          "office": "council",
+          "county": "新竹市",
+          "runtime": "HistoryCoverage.loadEarlyLocalCoverage council/1990 actual hsinchu1990Returns and centralEarlySections",
+          "districts": 5,
+          "candidates": 49,
+          "positiveRec": 23,
+          "knownIncumbentsAtLive": 0,
+          "stats": [
+            199271,
+            138803,
+            135786,
+            3017
+          ],
+          "elected": 25,
+          "printedConflict": "鄭萬信 D4#11 original marked winner but current false per dedicated 25-seat roster and district seats; printed voter typo preserved.",
+          "excluded": "17 new incumbent witness candidate preserved independently, not counted as current live; no maps or full legal geometry claim."
+        },
+        "taskDelta": 0,
+        "currentScopeReplay": {
+          "candidate": "f05707415942960e57a9cb3f28eeec1315e0ea27",
+          "priorScopeExact": true,
+          "netNew": 0,
+          "currentCandidateKnownIncumbency": 17,
+          "currentCandidateUnresolvedIncumbency": 32,
+          "priorLiveKnownIncumbency": 0,
+          "source": "new independent second-term register, not PR101 original acceptance"
+        }
+      }
+    },
+    {
+      "number": 102,
+      "head": "233cc27729556b31924c4d92aa2805c0ecb74f7f",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-102-actual-hsinchu-adoption-replay",
+      "reviewedAtMain": "3432ea3d",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:102:original-delivery"
+      ],
+      "remaining": [
+        "13552c649e8c1afc98045ca7",
+        "26d00d3801ceb2c7c9a8adbe",
+        "27a0afde239591b310c60f1a",
+        "2cde7c931ac2a070f7d81cda",
+        "448c2dff552da1fb5c078ef4",
+        "49d9418f70e83b89f853215d",
+        "52c93997c489e7c7850eda72",
+        "5c3a559774b0fee588977df6",
+        "9a301095f67834624d30ba6d",
+        "a68dc8ad5414b5677bb10fa2",
+        "ae7974f647d1c8f95a0b8ef7",
+        "c9d6e662accf5a4c82a3212b"
+      ],
+      "retainedTaskKeys": [
+        "13552c649e8c1afc98045ca7",
+        "26d00d3801ceb2c7c9a8adbe",
+        "27a0afde239591b310c60f1a",
+        "2cde7c931ac2a070f7d81cda",
+        "448c2dff552da1fb5c078ef4",
+        "49d9418f70e83b89f853215d",
+        "52c93997c489e7c7850eda72",
+        "5c3a559774b0fee588977df6",
+        "9a301095f67834624d30ba6d",
+        "a68dc8ad5414b5677bb10fa2",
+        "ae7974f647d1c8f95a0b8ef7",
+        "c9d6e662accf5a4c82a3212b"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/1994-hsinchu-city-council-scope-incumbents.md",
+          "blob": "8b89f15318df928d6bb25bacea95d34185bfebf0",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/check.py",
+          "blob": "e1b924ec42efccd8e498203993f8494a04a7c506",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/incumbent-evidence.json",
+          "blob": "f6e91ce532a70b348c6e53e3c64ac1d16d3e8e9c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/scope-and-checks.json",
+          "blob": "945627652bbb93e453536e519f26ab87921e780d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/source-evidence.json",
+          "blob": "2899115c2d03f5c44bb155874e6df763eff7fe1a",
+          "kind": "evidence"
+        },
+        {
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-local-1994-council.json",
+          "blob": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-97-100-101-102-adoption-runtime-replay.json",
+          "blob": "65da35a08b0237a0eefd22db75974eb71a2770a4",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-1412-future-114-exact-receipt-runtime-scope-compatibility.json",
+          "blob": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-97-100-101-102-adoption-runtime-replay.json",
+      "exclusions": [
+        "109 names textual legal scope only, not actual geometries or village votes; 3 towns derived administrative stats not printed independent return.",
+        "No new data, maps, or task reduction from existing adoption replay."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": {
+          "year": 1994,
+          "office": "council",
+          "county": "新竹市",
+          "runtime": "HistoryLocal.loadCycle(1994,council)",
+          "candidateCount": 49,
+          "knownIncumbency": 49,
+          "originalPositiveFive": [
+            {
+              "source": {
+                "district": 2,
+                "number": 3,
+                "name": "許文河",
+                "votes_in_existing_archive": 3260,
+                "incumbent_as_before": null,
+                "incumbent_supported": true,
+                "source_occupation": "市議員",
+                "printed_page": 897,
+                "registration_record_date": "1994-01-15",
+                "status": "new_direct_evidence"
+              },
+              "actual": {
+                "incumbent": true,
+                "id": "1994-council-counties:新竹市:regional:第2选举区:3",
+                "name": "許文河",
+                "votes": 3260
+              }
+            },
+            {
+              "source": {
+                "district": 2,
+                "number": 5,
+                "name": "黃鴻銘",
+                "votes_in_existing_archive": 2452,
+                "incumbent_as_before": null,
+                "incumbent_supported": true,
+                "source_occupation": "市議員",
+                "printed_page": 898,
+                "registration_record_date": "1994-01-15",
+                "status": "new_direct_evidence"
+              },
+              "actual": {
+                "incumbent": true,
+                "id": "1994-council-counties:新竹市:regional:第2选举区:5",
+                "name": "黃鴻銘",
+                "votes": 2452
+              }
+            },
+            {
+              "source": {
+                "district": 4,
+                "number": 2,
+                "name": "方應臣",
+                "votes_in_existing_archive": 3390,
+                "incumbent_as_before": null,
+                "incumbent_supported": true,
+                "source_occupation": "市議員",
+                "printed_page": 898,
+                "registration_record_date": "1994-01-15",
+                "status": "new_direct_evidence"
+              },
+              "actual": {
+                "incumbent": true,
+                "id": "1994-council-counties:新竹市:regional:第4选举区:2",
+                "name": "方應臣",
+                "votes": 3390
+              }
+            },
+            {
+              "source": {
+                "district": 4,
+                "number": 10,
+                "name": "李黃錦燕",
+                "votes_in_existing_archive": 4380,
+                "incumbent_as_before": true,
+                "incumbent_supported": true,
+                "source_occupation": "市議員",
+                "printed_page": 899,
+                "registration_record_date": "1994-01-15",
+                "status": "already_verified"
+              },
+              "actual": {
+                "incumbent": true,
+                "id": "1994-council-counties:新竹市:regional:第4选举区:10",
+                "name": "李黃錦燕",
+                "votes": 4380
+              }
+            },
+            {
+              "source": {
+                "district": 5,
+                "number": 3,
+                "name": "何明輝",
+                "votes_in_existing_archive": 3419,
+                "incumbent_as_before": null,
+                "incumbent_supported": true,
+                "source_occupation": "市議員",
+                "printed_page": 899,
+                "registration_record_date": "1994-01-15",
+                "status": "new_direct_evidence"
+              },
+              "actual": {
+                "incumbent": true,
+                "id": "1994-council-counties:新竹市:regional:第5选举区:3",
+                "name": "何明輝",
+                "votes": 3419
+              }
+            }
+          ],
+          "scope": [
+            {
+              "district": 1,
+              "printed": [
+                "東門里",
+                "榮光里",
+                "成功里",
+                "育賢里",
+                "中正里",
+                "親仁里",
+                "文華里",
+                "復中里",
+                "三民里",
+                "公園里",
+                "東園里",
+                "東山里",
+                "東勢里",
+                "光復里",
+                "前溪里",
+                "水源里",
+                "千甲里",
+                "綠水里",
+                "埔頂里",
+                "仙宮里",
+                "龍山里",
+                "新莊里",
+                "仙水里",
+                "金山里",
+                "建功里",
+                "光明里",
+                "立功里",
+                "偉功里",
+                "軍功里",
+                "武功里",
+                "豐功里",
+                "科園里",
+                "關東里"
+              ],
+              "expected": [
+                "東門里",
+                "榮光里",
+                "成功里",
+                "育賢里",
+                "中正里",
+                "親仁里",
+                "文華里",
+                "復中里",
+                "三民里",
+                "公園里",
+                "東園里",
+                "東山里",
+                "東勢里",
+                "光復里",
+                "前溪里",
+                "水源里",
+                "千甲里",
+                "綠水里",
+                "埔頂里",
+                "仙宮里",
+                "龍山里",
+                "新莊里",
+                "仙水里",
+                "金山里",
+                "建功里",
+                "光明里",
+                "立功里",
+                "偉功里",
+                "軍功里",
+                "武功里",
+                "豐功里",
+                "科園里",
+                "關東里"
+              ],
+              "matched": true,
+              "seats": 9,
+              "quota": 1,
+              "expectedSeats": 9,
+              "expectedQuota": 1
+            },
+            {
+              "district": 2,
+              "printed": [
+                "南門里",
+                "關帝里",
+                "南市里",
+                "福德里",
+                "振興里",
+                "新興里",
+                "竹蓮里",
+                "南大里",
+                "寺前里",
+                "下竹里",
+                "頂竹里",
+                "光鎮里",
+                "高峰里",
+                "柴橋里"
+              ],
+              "expected": [
+                "南門里",
+                "關帝里",
+                "南市里",
+                "福德里",
+                "振興里",
+                "新興里",
+                "竹蓮里",
+                "南大里",
+                "寺前里",
+                "下竹里",
+                "頂竹里",
+                "光鎮里",
+                "高峰里",
+                "柴橋里"
+              ],
+              "matched": true,
+              "seats": 4,
+              "quota": 0,
+              "expectedSeats": 4,
+              "expectedQuota": 0
+            },
+            {
+              "district": 3,
+              "printed": [
+                "客雅里",
+                "育英里",
+                "曲溪里",
+                "西雅里",
+                "南勢里",
+                "大鵬里",
+                "西門里",
+                "仁德里",
+                "潛園里",
+                "中央里",
+                "崇禮里",
+                "石坊里"
+              ],
+              "expected": [
+                "客雅里",
+                "育英里",
+                "曲溪里",
+                "西雅里",
+                "南勢里",
+                "大鵬里",
+                "西門里",
+                "仁德里",
+                "潛園里",
+                "中央里",
+                "崇禮里",
+                "石坊里"
+              ],
+              "matched": true,
+              "seats": 3,
+              "quota": 0,
+              "expectedSeats": 3,
+              "expectedQuota": 0
+            },
+            {
+              "district": 4,
+              "printed": [
+                "北門里",
+                "中興里",
+                "大同里",
+                "中山里",
+                "長和里",
+                "新民里",
+                "民富里",
+                "水田里",
+                "文雅里",
+                "光田里",
+                "士林里",
+                "福林里",
+                "古賢里",
+                "湳雅里",
+                "舊社里",
+                "武陵里",
+                "南寮里",
+                "舊港里",
+                "康樂里",
+                "港北里",
+                "中寮里",
+                "海濱里",
+                "磐石里",
+                "新雅里",
+                "光華里",
+                "金華里",
+                "境福里"
+              ],
+              "expected": [
+                "北門里",
+                "中興里",
+                "大同里",
+                "中山里",
+                "長和里",
+                "新民里",
+                "民富里",
+                "水田里",
+                "文雅里",
+                "光田里",
+                "士林里",
+                "福林里",
+                "古賢里",
+                "湳雅里",
+                "舊社里",
+                "武陵里",
+                "南寮里",
+                "舊港里",
+                "康樂里",
+                "港北里",
+                "中寮里",
+                "海濱里",
+                "磐石里",
+                "新雅里",
+                "光華里",
+                "金華里",
+                "境福里"
+              ],
+              "matched": true,
+              "seats": 6,
+              "quota": 1,
+              "expectedSeats": 6,
+              "expectedQuota": 1
+            },
+            {
+              "district": 5,
+              "printed": [
+                "頂埔里",
+                "中埔里",
+                "埔前里",
+                "牛埔里",
+                "樹下里",
+                "浸水里",
+                "虎林里",
+                "虎山里",
+                "港南里",
+                "香山里",
+                "大庄里",
+                "美山里",
+                "朝山里",
+                "東香里",
+                "香村里",
+                "海山里",
+                "鹽水里",
+                "內湖里",
+                "南港里",
+                "中隘里",
+                "南隘里",
+                "大湖里",
+                "茄苳里"
+              ],
+              "expected": [
+                "頂埔里",
+                "中埔里",
+                "埔前里",
+                "牛埔里",
+                "樹下里",
+                "浸水里",
+                "虎林里",
+                "虎山里",
+                "港南里",
+                "香山里",
+                "大庄里",
+                "美山里",
+                "朝山里",
+                "東香里",
+                "香村里",
+                "海山里",
+                "鹽水里",
+                "內湖里",
+                "南港里",
+                "中隘里",
+                "南隘里",
+                "大湖里",
+                "茄苳里"
+              ],
+              "matched": true,
+              "seats": 4,
+              "quota": 0,
+              "expectedSeats": 4,
+              "expectedQuota": 0
+            }
+          ],
+          "originalWinners": [
+            {
+              "source": {
+                "district": 1,
+                "number": 14,
+                "votes_printed": 6354,
+                "printed_page": 902
+              },
+              "actual": [
+                14,
+                "羅文熾",
+                6354,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 1,
+                "number": 3,
+                "votes_printed": 4524,
+                "printed_page": 902
+              },
+              "actual": [
+                3,
+                "鄭萬德",
+                4524,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 1,
+                "number": 17,
+                "votes_printed": 4448,
+                "printed_page": 902
+              },
+              "actual": [
+                17,
+                "余泉霖",
+                4448,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 1,
+                "number": 1,
+                "votes_printed": 3837,
+                "printed_page": 902
+              },
+              "actual": [
+                1,
+                "鄭貴元",
+                3837,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 1,
+                "number": 10,
+                "votes_printed": 3614,
+                "printed_page": 902
+              },
+              "actual": [
+                10,
+                "張淇𬈥",
+                3614,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 1,
+                "number": 16,
+                "votes_printed": 3482,
+                "printed_page": 903
+              },
+              "actual": [
+                16,
+                "郭霖炭",
+                3482,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 1,
+                "number": 2,
+                "votes_printed": 3477,
+                "printed_page": 903
+              },
+              "actual": [
+                2,
+                "王兩旺",
+                3477,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 1,
+                "number": 15,
+                "votes_printed": 3132,
+                "printed_page": 903
+              },
+              "actual": [
+                15,
+                "鍾淑英",
+                3132,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 1,
+                "number": 7,
+                "votes_printed": 2655,
+                "printed_page": 903
+              },
+              "actual": [
+                7,
+                "謝治",
+                2655,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 2,
+                "number": 1,
+                "votes_printed": 5594,
+                "printed_page": 903
+              },
+              "actual": [
+                1,
+                "曾義豐",
+                5594,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 2,
+                "number": 6,
+                "votes_printed": 3878,
+                "printed_page": 903
+              },
+              "actual": [
+                6,
+                "宋金海",
+                3878,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 2,
+                "number": 3,
+                "votes_printed": 3260,
+                "printed_page": 903
+              },
+              "actual": [
+                3,
+                "許文河",
+                3260,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 2,
+                "number": 4,
+                "votes_printed": 3117,
+                "printed_page": 903
+              },
+              "actual": [
+                4,
+                "徐信芳",
+                3117,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 3,
+                "number": 6,
+                "votes_printed": 4929,
+                "printed_page": 903
+              },
+              "actual": [
+                6,
+                "駱克銘",
+                4929,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 3,
+                "number": 4,
+                "votes_printed": 3066,
+                "printed_page": 903
+              },
+              "actual": [
+                4,
+                "陳憲聰",
+                3066,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 3,
+                "number": 5,
+                "votes_printed": 2877,
+                "printed_page": 903
+              },
+              "actual": [
+                5,
+                "鄭正宗",
+                2877,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 4,
+                "number": 11,
+                "votes_printed": 4723,
+                "printed_page": 903
+              },
+              "actual": [
+                11,
+                "彭昆耀",
+                4723,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 4,
+                "number": 4,
+                "votes_printed": 4644,
+                "printed_page": 903
+              },
+              "actual": [
+                4,
+                "蕭志潔",
+                4644,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 4,
+                "number": 10,
+                "votes_printed": 4380,
+                "printed_page": 903
+              },
+              "actual": [
+                10,
+                "李黃錦燕",
+                4380,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 4,
+                "number": 1,
+                "votes_printed": 4285,
+                "printed_page": 903
+              },
+              "actual": [
+                1,
+                "楊金木",
+                4285,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 4,
+                "number": 3,
+                "votes_printed": 3932,
+                "printed_page": 903
+              },
+              "actual": [
+                3,
+                "謝嘉興",
+                3932,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 4,
+                "number": 5,
+                "votes_printed": 3717,
+                "printed_page": 903
+              },
+              "actual": [
+                5,
+                "謝文進",
+                3717,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 5,
+                "number": 5,
+                "votes_printed": 4377,
+                "printed_page": 903
+              },
+              "actual": [
+                5,
+                "王明魁",
+                4377,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 5,
+                "number": 4,
+                "votes_printed": 4189,
+                "printed_page": 903
+              },
+              "actual": [
+                4,
+                "鄭成光",
+                4189,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 5,
+                "number": 3,
+                "votes_printed": 3419,
+                "printed_page": 903
+              },
+              "actual": [
+                3,
+                "何明輝",
+                3419,
+                true
+              ],
+              "match": true
+            },
+            {
+              "source": {
+                "district": 5,
+                "number": 6,
+                "votes_printed": 3247,
+                "printed_page": 903
+              },
+              "actual": [
+                6,
+                "林漢淇",
+                3247,
+                true
+              ],
+              "match": true
+            }
+          ],
+          "cityStats": {
+            "registered_voters": [
+              215724,
+              215724
+            ],
+            "ballots_cast": [
+              146139,
+              146139
+            ],
+            "valid_votes": [
+              143247,
+              143247
+            ],
+            "invalid_votes": [
+              2892,
+              2892
+            ]
+          },
+          "excluded": "109 names textual legal scope only, not actual geometries or village votes; 3 towns derived administrative stats not printed independent return."
+        },
+        "taskDelta": 0,
+        "currentScopeReplay": {
+          "candidate": "f05707415942960e57a9cb3f28eeec1315e0ea27",
+          "priorScopeExact": true,
+          "netNew": 0
+        }
+      }
+    }
+  ],
+  "integrationNotes": "Append only after serial formal candidate generator, verify 173 exact remaining against newest queue. Set release metadata to actually completed prior online scope/actual release as appropriate; if future coverage changes, rerun pins against final tree; do not count candidate as online. Original old PR scoped adoption credited zero new votes/maps/fields. #101 17 new separately source-supported; #56 five Qingshui partial witness separately not formal incumbent candidate fields."
+}

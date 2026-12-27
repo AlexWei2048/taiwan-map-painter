@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "baseCandidate": "faba041ff73b6d09c10971540c66ada8810f28a8",
+  "fixedPr": 118,
+  "fixedPrHead": "b02211aa6b7b4221ecc127586b5946a18aebf37f",
+  "candidateSourceProof": {
+    "path": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/1998-lienchiang-regional-direct-replay-20261227.json",
+    "blob": "ce035b3cdc088be253083f5d7014e2e78c0dd671"
+  },
+  "freshSourceReplay": [
+    {
+      "key": "m1995",
+      "status": 200,
+      "bytes": 50402548,
+      "actual": "13fec2ee9cc967fac1d8e103a92b82d980c0a17004f2ec598a9a66d59d74b27c",
+      "expected": "13fec2ee9cc967fac1d8e103a92b82d980c0a17004f2ec598a9a66d59d74b27c",
+      "exact": true
+    },
+    {
+      "key": "m1998",
+      "status": 200,
+      "bytes": 46319171,
+      "actual": "b6dc039a8be45f89079763b6420d3155768657dd7dfca4e0ced88115676878d7",
+      "expected": "b6dc039a8be45f89079763b6420d3155768657dd7dfca4e0ced88115676878d7",
+      "exact": true
+    },
+    {
+      "key": "kin",
+      "status": 200,
+      "bytes": 6032454,
+      "actual": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "expected": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "exact": true
+    },
+    {
+      "key": "srda",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/kinmen-lienchiang-1992-1998-original-crosscheck.md",
+      "old": "2a4c09de890155bc596a14cc7c9e4fc81c71a4c4",
+      "new": "2a4c09de890155bc596a14cc7c9e4fc81c71a4c4",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/evidence.json",
+      "old": "64039fe58586090545a22e8fdde8ec206dae6d51",
+      "new": "64039fe58586090545a22e8fdde8ec206dae6d51",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/printed-station-evidence.csv",
+      "old": "fa7096659b2c5e62c54a1efae1cc017d832f1127",
+      "new": "fa7096659b2c5e62c54a1efae1cc017d832f1127",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/verify.py",
+      "old": "cededcd4ec7500c59df099f4e58458fa77200d5a",
+      "new": "cededcd4ec7500c59df099f4e58458fa77200d5a",
+      "exact": true
+    }
+  ],
+  "native": {
+    "delta": [
+      "连江县"
+    ],
+    "othersExact": 24,
+    "before": {
+      "status": "core",
+      "source": "partial_verified",
+      "verification": "partial",
+      "roster": true,
+      "checks": [
+        {
+          "year": 1998,
+          "office": "legislative",
+          "county": "连江县",
+          "kind": "regional_candidates",
+          "label": "区域民代候选人数",
+          "expected": 1,
+          "source": "https://vote.nccu.edu.tw/cec/B1998005.PDF；https://vote.nccu.edu.tw/cec/B1998006.PDF",
+          "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+          "actual": 1,
+          "passed": true
+        },
+        {
+          "year": 1998,
+          "office": "legislative",
+          "county": "连江县",
+          "kind": "regional_elected",
+          "label": "区域民代当选人数",
+          "expected": 1,
+          "source": "https://vote.nccu.edu.tw/cec/B1998005.PDF；https://vote.nccu.edu.tw/cec/B1998006.PDF",
+          "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+          "actual": 1,
+          "passed": true
+        },
+        {
+          "year": 1998,
+          "office": "legislative",
+          "county": "连江县",
+          "kind": "regional_votes",
+          "label": "区域民代有效票",
+          "expected": 2443,
+          "source": "https://vote.nccu.edu.tw/cec/B1998005.PDF；https://vote.nccu.edu.tw/cec/B1998006.PDF",
+          "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+          "actual": 2443,
+          "passed": true
+        }
+      ]
+    },
+    "after": {
+      "status": "core",
+      "source": "verified",
+      "verification": "partial",
+      "roster": true,
+      "checks": [
+        {
+          "year": 1998,
+          "office": "legislative",
+          "county": "连江县",
+          "electorate": "regional",
+          "source": "https://client.matsu.idv.tw/literature/matsunews/1998_12.pdf#page=11",
+          "report": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/1998-lienchiang-regional-direct-replay-20261227.json",
+          "note": "1998-12-06《马祖日报》印页2/PDF 11刊连江县选委会制表的第四届区域民代投开票结果统计表，现已直取原PDF并逐列复阅；唯一法定区域选区四乡候选票格和四项统计逐键核对，县级4734/2755/2443/312精确。仅区域候选名录和票统计来源核验，不认证少数民族地方票、历史行政边界、其他年或全台来源；1995平地一票及1992两所疑对调仍保留。",
+          "kind": "regional_profile",
+          "label": "连江县区域县级选委会原表四项统计复核",
+          "expected": [
+            4734,
+            2755,
+            2443,
+            312
+          ],
+          "actual": [
+            4734,
+            2755,
+            2443,
+            312
+          ],
+          "passed": true
+        },
+        {
+          "year": 1998,
+          "office": "legislative",
+          "county": "连江县",
+          "electorate": "regional",
+          "source": "https://client.matsu.idv.tw/literature/matsunews/1998_12.pdf#page=11",
+          "report": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/1998-lienchiang-regional-direct-replay-20261227.json",
+          "note": "1998-12-06《马祖日报》印页2/PDF 11刊连江县选委会制表的第四届区域民代投开票结果统计表，现已直取原PDF并逐列复阅；唯一法定区域选区四乡候选票格和四项统计逐键核对，县级4734/2755/2443/312精确。仅区域候选名录和票统计来源核验，不认证少数民族地方票、历史行政边界、其他年或全台来源；1995平地一票及1992两所疑对调仍保留。",
+          "kind": "regional_town_vote_cells",
+          "label": "连江县区域四乡选委会原表4候选票格复核",
+          "expected": [
+            [
+              "东引乡",
+              1,
+              303
+            ],
+            [
+              "北竿乡",
+              1,
+              399
+            ],
+            [
+              "南竿乡",
+              1,
+              1488
+            ],
+            [
+              "莒光乡",
+              1,
+              253
+            ]
+          ],
+          "actual": [
+            [
+              "东引乡",
+              1,
+              303
+            ],
+            [
+              "北竿乡",
+              1,
+              399
+            ],
+            [
+              "南竿乡",
+              1,
+              1488
+            ],
+            [
+              "莒光乡",
+              1,
+              253
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "year": 1998,
+          "office": "legislative",
+          "county": "连江县",
+          "electorate": "regional",
+          "source": "https://client.matsu.idv.tw/literature/matsunews/1998_12.pdf#page=11",
+          "report": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/1998-lienchiang-regional-direct-replay-20261227.json",
+          "note": "1998-12-06《马祖日报》印页2/PDF 11刊连江县选委会制表的第四届区域民代投开票结果统计表，现已直取原PDF并逐列复阅；唯一法定区域选区四乡候选票格和四项统计逐键核对，县级4734/2755/2443/312精确。仅区域候选名录和票统计来源核验，不认证少数民族地方票、历史行政边界、其他年或全台来源；1995平地一票及1992两所疑对调仍保留。",
+          "kind": "ballot_town_profiles",
+          "label": "连江县区域四乡选委会原表16项投票统计复核",
+          "expected": [
+            [
+              "东引乡",
+              515,
+              333,
+              303,
+              30
+            ],
+            [
+              "北竿乡",
+              929,
+              503,
+              399,
+              104
+            ],
+            [
+              "南竿乡",
+              2638,
+              1638,
+              1488,
+              150
+            ],
+            [
+              "莒光乡",
+              652,
+              281,
+              253,
+              28
+            ]
+          ],
+          "actual": [
+            [
+              "东引乡",
+              515,
+              333,
+              303,
+              30
+            ],
+            [
+              "北竿乡",
+              929,
+              503,
+              399,
+              104
+            ],
+            [
+              "南竿乡",
+              2638,
+              1638,
+              1488,
+              150
+            ],
+            [
+              "莒光乡",
+              652,
+              281,
+              253,
+              28
+            ]
+          ],
+          "passed": true
+        }
+      ]
+    },
+    "fieldCounts": [
+      {
+        "kind": "regional_profile",
+        "count": 4,
+        "passed": true
+      },
+      {
+        "kind": "regional_town_vote_cells",
+        "count": 4,
+        "passed": true
+      },
+      {
+        "kind": "ballot_town_profiles",
+        "count": 4,
+        "passed": true
+      }
+    ],
+    "allScopeCandidaciesUnchanged": true,
+    "sourceHashes": {
+      "assets/history-legislative-1998.json": "0271246eda49bf9448249ecfd5877be89326eaa6",
+      "assets/history-legislative-turnout-1998.json": "24734541d60fcfcc98f8d157a0c2d537d4d83c6f",
+      "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json": "0c005678d4dfa1be3b0403855b2e239ba24c9e34",
+      "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/evidence.json": "64039fe58586090545a22e8fdde8ec206dae6d51"
+    }
+  },
+  "negative": [
+    {
+      "variant": "bad-source-sha",
+      "sourcePromoted": false,
+      "newChecks": 0,
+      "pass": true
+    },
+    {
+      "variant": "bad-station-vote",
+      "sourcePromoted": false,
+      "newChecks": 0,
+      "pass": true
+    },
+    {
+      "variant": "wrong-candidate",
+      "sourcePromoted": false,
+      "newChecks": 0,
+      "pass": true
+    },
+    {
+      "variant": "original-missing",
+      "sourcePromoted": false,
+      "newChecks": 0,
+      "pass": true
+    },
+    {
+      "variant": "original-altered",
+      "sourcePromoted": false,
+      "newChecks": 0,
+      "pass": true
+    },
+    {
+      "variant": "turnout-mismatch",
+      "sourcePromoted": false,
+      "newChecks": 0,
+      "pass": true
+    },
+    {
+      "variant": "snapshot-town-mismatch",
+      "sourcePromoted": false,
+      "newChecks": 0,
+      "pass": true
+    },
+    {
+      "variant": "proof-unavailable",
+      "sourcePromoted": false,
+      "newChecks": 0,
+      "pass": true
+    }
+  ],
+  "actualPreviouslyAdoptedScope": {
+    "regional1995CandidateTownCells": 16,
+    "regional1995TownStats": 16,
+    "regional1998CandidateTownCells": 4,
+    "regional1998TownStats": 16,
+    "kinmen1992to1998CountyCandidateVoteCells": 5,
+    "bounded": "Existing actual public runtime rows; not new vote count."
+  },
+  "newCandidate": {
+    "sourceVerificationPotentialKey": "3ed320abbec6dcfbfe70fae3",
+    "sourceState": "partial_verified→verified",
+    "verificationStatus": "partial unchanged",
+    "candidateVoteCells": 0,
+    "newStatistics": 0,
+    "sourceChecks": 3,
+    "newGeometry": 0
+  },
+  "retained": [
+    {
+      "key": "44941d877766d4c102256035",
+      "scope": "1992 Lienchiang source_conflict"
+    },
+    {
+      "key": "ae462dc8eb7b2501f7ee2fc4",
+      "scope": "1992 Lienchiang regional_town_candidate_transposition"
+    },
+    {
+      "key": "ff9e6c4592b924697b9d4eb6",
+      "scope": "1995 Lienchiang source_verification"
+    },
+    {
+      "key": "4fe8c12bf344b51b1c5e33d9",
+      "scope": "1998 Lienchiang geography_verification"
+    },
+    {
+      "key": "debe7427adeb98aaa2c2507f",
+      "scope": "1998 Lienchiang boundary_verification"
+    }
+  ],
+  "openHold": "Do not close PR118: 1992 Tangqi/Houwu 33 vote transposition and 1995 plains sole vote printed ④莊金生 vs stored 1章仁香 remain unresolved; original SRDA PDF currently 503. New regional source flag is not minority/geometry certification or direct release."
+}

@@ -1,0 +1,4202 @@
+{
+  "schemaVersion": 1,
+  "scope": "Actual website rendering repair: 2026 official statutory positive shared women's quota labels, not data modification",
+  "base": {
+    "commit": "7fd8f5d8c7cafd7ddc82508ea6bf7a22859c7095",
+    "tree": "e9c504c5b9a69d2dde77be7cb7dc43686030b66d"
+  },
+  "originalProblem": "Formal 2026 quota groups use contestIds, while pre-fix sharedWomenText only accepts districts arrays. The 2026 reference table instead used independent candidate-database numeric group totals for each district and dialogs showed positive shared groups as unknown.",
+  "fixedDataPins": [
+    {
+      "path": "reports/2026-council-district-notice.json",
+      "blob": "682345b1d00a77721fb6ccab929763695e7e96ec"
+    },
+    {
+      "path": "history-core.js",
+      "blob": "6824266beaf11809980e7a1bf161f3a95c156f29"
+    },
+    {
+      "path": "assets/opencc.js",
+      "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+    },
+    {
+      "path": "assets/election-2026.js",
+      "blob": "64090f0dfb60fe88c6a9c714f4842f483598caa4"
+    },
+    {
+      "path": "assets/history-2026.json",
+      "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+    }
+  ],
+  "actualDataScope": {
+    "districts": 221,
+    "seats": 919,
+    "womenReservedDeduplicated": 162,
+    "sharedGroups": 10,
+    "members": 35,
+    "positiveGroups": 4,
+    "positiveMembers": 21,
+    "zeroMembers": 14,
+    "originalDataUnchanged": true
+  },
+  "nativeMetadata": {
+    "districts": 221,
+    "positiveShared": [
+      {
+        "id": "council:10013:09",
+        "county": "屏东县",
+        "district": 9,
+        "oldLabel": "2席",
+        "newLabel": "第9—16选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10013:10",
+        "county": "屏东县",
+        "district": 10,
+        "oldLabel": "2席",
+        "newLabel": "第9—16选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10013:11",
+        "county": "屏东县",
+        "district": 11,
+        "oldLabel": "2席",
+        "newLabel": "第9—16选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10013:12",
+        "county": "屏东县",
+        "district": 12,
+        "oldLabel": "2席",
+        "newLabel": "第9—16选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10013:13",
+        "county": "屏东县",
+        "district": 13,
+        "oldLabel": "2席",
+        "newLabel": "第9—16选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10013:14",
+        "county": "屏东县",
+        "district": 14,
+        "oldLabel": "2席",
+        "newLabel": "第9—16选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10013:15",
+        "county": "屏东县",
+        "district": 15,
+        "oldLabel": "2席",
+        "newLabel": "第9—16选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10013:16",
+        "county": "屏东县",
+        "district": 16,
+        "oldLabel": "2席",
+        "newLabel": "第9—16选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10015:05",
+        "county": "花莲县",
+        "district": 5,
+        "oldLabel": "1席",
+        "newLabel": "第5—7选区共享1席",
+        "hasGroup": true,
+        "reserved": 1,
+        "oldSeats": 4,
+        "newSeats": 4,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10015:06",
+        "county": "花莲县",
+        "district": 6,
+        "oldLabel": "1席",
+        "newLabel": "第5—7选区共享1席",
+        "hasGroup": true,
+        "reserved": 1,
+        "oldSeats": 2,
+        "newSeats": 2,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10015:07",
+        "county": "花莲县",
+        "district": 7,
+        "oldLabel": "1席",
+        "newLabel": "第5—7选区共享1席",
+        "hasGroup": true,
+        "reserved": 1,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10014:07",
+        "county": "台东县",
+        "district": 7,
+        "oldLabel": "2席",
+        "newLabel": "第7—11选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 3,
+        "newSeats": 3,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10014:08",
+        "county": "台东县",
+        "district": 8,
+        "oldLabel": "2席",
+        "newLabel": "第7—11选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10014:09",
+        "county": "台东县",
+        "district": 9,
+        "oldLabel": "2席",
+        "newLabel": "第7—11选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10014:10",
+        "county": "台东县",
+        "district": 10,
+        "oldLabel": "2席",
+        "newLabel": "第7—11选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10014:11",
+        "county": "台东县",
+        "district": 11,
+        "oldLabel": "2席",
+        "newLabel": "第7—11选区共享2席",
+        "hasGroup": true,
+        "reserved": 2,
+        "oldSeats": 2,
+        "newSeats": 2,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10014:12",
+        "county": "台东县",
+        "district": 12,
+        "oldLabel": "1席",
+        "newLabel": "第12—16选区共享1席",
+        "hasGroup": true,
+        "reserved": 1,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10014:13",
+        "county": "台东县",
+        "district": 13,
+        "oldLabel": "1席",
+        "newLabel": "第12—16选区共享1席",
+        "hasGroup": true,
+        "reserved": 1,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10014:14",
+        "county": "台东县",
+        "district": 14,
+        "oldLabel": "1席",
+        "newLabel": "第12—16选区共享1席",
+        "hasGroup": true,
+        "reserved": 1,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10014:15",
+        "county": "台东县",
+        "district": 15,
+        "oldLabel": "1席",
+        "newLabel": "第12—16选区共享1席",
+        "hasGroup": true,
+        "reserved": 1,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10014:16",
+        "county": "台东县",
+        "district": 16,
+        "oldLabel": "1席",
+        "newLabel": "第12—16选区共享1席",
+        "hasGroup": true,
+        "reserved": 1,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      }
+    ],
+    "zeroShared": [
+      {
+        "id": "council:66000:16",
+        "county": "台中市",
+        "district": 16,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:66000:17",
+        "county": "台中市",
+        "district": 17,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:64000:13",
+        "county": "高雄市",
+        "district": 13,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:64000:14",
+        "county": "高雄市",
+        "district": 14,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:64000:15",
+        "county": "高雄市",
+        "district": 15,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10004:13",
+        "county": "新竹县",
+        "district": 13,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10004:14",
+        "county": "新竹县",
+        "district": 14,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10008:07",
+        "county": "南投县",
+        "district": 7,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10008:08",
+        "county": "南投县",
+        "district": 8,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10002:12",
+        "county": "宜兰县",
+        "district": 12,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10002:13",
+        "county": "宜兰县",
+        "district": 13,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10015:08",
+        "county": "花莲县",
+        "district": 8,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10015:09",
+        "county": "花莲县",
+        "district": 9,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      },
+      {
+        "id": "council:10015:10",
+        "county": "花莲县",
+        "district": 10,
+        "oldLabel": "0席",
+        "newLabel": "0席",
+        "hasGroup": true,
+        "reserved": 0,
+        "oldSeats": 1,
+        "newSeats": 1,
+        "otherFieldsExact": true
+      }
+    ],
+    "nonGroup": 186,
+    "nonGroupDeepExact": true,
+    "allSeats": 919,
+    "allOtherFieldsSame": true,
+    "legacyExamples": [
+      {
+        "g": {
+          "districts": [
+            1,
+            2,
+            3
+          ],
+          "reserved": 2
+        },
+        "old": "第1—3选区共享2席",
+        "new": "第1—3选区共享2席"
+      },
+      {
+        "g": {
+          "districts": [
+            3,
+            4
+          ],
+          "reserved": 0
+        },
+        "old": "0席",
+        "new": "0席"
+      },
+      {
+        "g": {
+          "districts": [
+            1,
+            3
+          ],
+          "reserved": 1,
+          "verification_status": "pending_original_notice"
+        },
+        "old": "第1—3选区共享1席（按旧制推算，待核）",
+        "new": "第1—3选区共享1席（按旧制推算，待核）"
+      }
+    ]
+  },
+  "nativeActualRender": {
+    "method": "Extract and execute the actual unchanged renderHistoryDistrictReference source against candidate's pure scope functions and deterministic minimal DOM (not a real browser). Evaluate 1200/430 CSS client widths; actual render function emits the same text in both. Final live real browser verification pending.",
+    "desktop": {
+      "width": 1200,
+      "summary": "221个历史选区 · 919个应选席次",
+      "rows": [
+        [
+          "台北市第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "台北市第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第5选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第6选举区",
+          "3席",
+          null
+        ],
+        [
+          "台北市第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "台北市第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "新北市第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "新北市第5选举区",
+          "2席",
+          null
+        ],
+        [
+          "新北市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "新北市第8选举区",
+          "2席",
+          null
+        ],
+        [
+          "新北市第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "新北市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第12选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第13选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "桃园市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第7选举区",
+          "2席",
+          null
+        ],
+        [
+          "桃园市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第11选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第13选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第14选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第1选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第12选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第13选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第14选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第15选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第16选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台中市第17选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台南市第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "台南市第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "台南市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第10选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "台南市第13选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第1选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "高雄市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第7选举区",
+          "2席",
+          null
+        ],
+        [
+          "高雄市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第9选举区",
+          "2席",
+          null
+        ],
+        [
+          "高雄市第10选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第13选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "高雄市第14选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "高雄市第15选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "基隆市第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "基隆市第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "基隆市第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "基隆市第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹市第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "新竹市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹市第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "新竹市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹市第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹市第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "新竹县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹县第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第11选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第13选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "新竹县第14选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "苗栗县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "苗栗县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "苗栗县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "苗栗县第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "苗栗县第5选举区",
+          "2席",
+          null
+        ],
+        [
+          "苗栗县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "苗栗县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "苗栗县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "彰化县第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "彰化县第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "彰化县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "彰化县第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "南投县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "南投县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "南投县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "南投县第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "南投县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "南投县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "南投县第7选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "南投县第8选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "云林县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "云林县第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "云林县第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "云林县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "嘉义市第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "嘉义市第2选举区",
+          "3席",
+          null
+        ],
+        [
+          "嘉义县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "嘉义县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "嘉义县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "嘉义县第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "嘉义县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "嘉义县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "嘉义县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "屏东县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "屏东县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第9选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第10选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第11选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第12选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第13选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第14选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第15选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第16选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "澎湖县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "澎湖县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "宜兰县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "宜兰县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "宜兰县第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第11选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第12选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "宜兰县第13选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "花莲县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "花莲县第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "花莲县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "花莲县第5选举区",
+          "第5—7选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第6选举区",
+          "第5—7选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第7选举区",
+          "第5—7选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第8选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第9选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第10选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "台东县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第7选举区",
+          "第7—11选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第8选举区",
+          "第7—11选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第9选举区",
+          "第7—11选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第10选举区",
+          "第7—11选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第11选举区",
+          "第7—11选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第12选举区",
+          "第12—16选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第13选举区",
+          "第12—16选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第14选举区",
+          "第12—16选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第15选举区",
+          "第12—16选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第16选举区",
+          "第12—16选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "金门县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "金门县第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "金门县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "连江县第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "连江县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "连江县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "连江县第4选举区",
+          "0席",
+          null
+        ]
+      ],
+      "detail": [
+        [
+          "council:10013:09",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:10",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:11",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:12",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:13",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:14",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:15",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:16",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10015:05",
+          "第5—7选区共享1席"
+        ],
+        [
+          "council:10015:06",
+          "第5—7选区共享1席"
+        ],
+        [
+          "council:10015:07",
+          "第5—7选区共享1席"
+        ],
+        [
+          "council:10014:07",
+          "第7—11选区共享2席"
+        ],
+        [
+          "council:10014:08",
+          "第7—11选区共享2席"
+        ],
+        [
+          "council:10014:09",
+          "第7—11选区共享2席"
+        ],
+        [
+          "council:10014:10",
+          "第7—11选区共享2席"
+        ],
+        [
+          "council:10014:11",
+          "第7—11选区共享2席"
+        ],
+        [
+          "council:10014:12",
+          "第12—16选区共享1席"
+        ],
+        [
+          "council:10014:13",
+          "第12—16选区共享1席"
+        ],
+        [
+          "council:10014:14",
+          "第12—16选区共享1席"
+        ],
+        [
+          "council:10014:15",
+          "第12—16选区共享1席"
+        ],
+        [
+          "council:10014:16",
+          "第12—16选区共享1席"
+        ]
+      ]
+    },
+    "mobile": {
+      "width": 430,
+      "summary": "221个历史选区 · 919个应选席次",
+      "rows": [
+        [
+          "台北市第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "台北市第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第5选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第6选举区",
+          "3席",
+          null
+        ],
+        [
+          "台北市第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "台北市第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "新北市第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "新北市第5选举区",
+          "2席",
+          null
+        ],
+        [
+          "新北市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "新北市第8选举区",
+          "2席",
+          null
+        ],
+        [
+          "新北市第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "新北市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第12选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第13选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "桃园市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第7选举区",
+          "2席",
+          null
+        ],
+        [
+          "桃园市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第11选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第13选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第14选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第1选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第12选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第13选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第14选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第15选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第16选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台中市第17选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台南市第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "台南市第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "台南市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第10选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "台南市第13选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第1选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "高雄市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第7选举区",
+          "2席",
+          null
+        ],
+        [
+          "高雄市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第9选举区",
+          "2席",
+          null
+        ],
+        [
+          "高雄市第10选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第13选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "高雄市第14选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "高雄市第15选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "基隆市第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "基隆市第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "基隆市第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "基隆市第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹市第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "新竹市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹市第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "新竹市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹市第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹市第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "新竹县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹县第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第11选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第13选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "新竹县第14选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "苗栗县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "苗栗县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "苗栗县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "苗栗县第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "苗栗县第5选举区",
+          "2席",
+          null
+        ],
+        [
+          "苗栗县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "苗栗县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "苗栗县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "彰化县第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "彰化县第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "彰化县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "彰化县第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "南投县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "南投县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "南投县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "南投县第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "南投县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "南投县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "南投县第7选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "南投县第8选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "云林县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "云林县第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "云林县第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "云林县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "嘉义市第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "嘉义市第2选举区",
+          "3席",
+          null
+        ],
+        [
+          "嘉义县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "嘉义县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "嘉义县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "嘉义县第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "嘉义县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "嘉义县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "嘉义县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "屏东县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "屏东县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第9选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第10选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第11选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第12选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第13选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第14选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第15选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "屏东县第16选举区",
+          "第9—16选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "澎湖县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "澎湖县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "宜兰县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "宜兰县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "宜兰县第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第11选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第12选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "宜兰县第13选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "花莲县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "花莲县第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "花莲县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "花莲县第5选举区",
+          "第5—7选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第6选举区",
+          "第5—7选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第7选举区",
+          "第5—7选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第8选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第9选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "花莲县第10选举区",
+          "0席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "台东县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第7选举区",
+          "第7—11选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第8选举区",
+          "第7—11选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第9选举区",
+          "第7—11选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第10选举区",
+          "第7—11选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第11选举区",
+          "第7—11选区共享2席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第12选举区",
+          "第12—16选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第13选举区",
+          "第12—16选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第14选举区",
+          "第12—16选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第15选举区",
+          "第12—16选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "台东县第16选举区",
+          "第12—16选区共享1席",
+          "当届官方公告：保障名额按同类选区合计，不是各选区分别享有"
+        ],
+        [
+          "金门县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "金门县第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "金门县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "连江县第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "连江县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "连江县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "连江县第4选举区",
+          "0席",
+          null
+        ]
+      ],
+      "detail": [
+        [
+          "council:10013:09",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:10",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:11",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:12",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:13",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:14",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:15",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10013:16",
+          "第9—16选区共享2席"
+        ],
+        [
+          "council:10015:05",
+          "第5—7选区共享1席"
+        ],
+        [
+          "council:10015:06",
+          "第5—7选区共享1席"
+        ],
+        [
+          "council:10015:07",
+          "第5—7选区共享1席"
+        ],
+        [
+          "council:10014:07",
+          "第7—11选区共享2席"
+        ],
+        [
+          "council:10014:08",
+          "第7—11选区共享2席"
+        ],
+        [
+          "council:10014:09",
+          "第7—11选区共享2席"
+        ],
+        [
+          "council:10014:10",
+          "第7—11选区共享2席"
+        ],
+        [
+          "council:10014:11",
+          "第7—11选区共享2席"
+        ],
+        [
+          "council:10014:12",
+          "第12—16选区共享1席"
+        ],
+        [
+          "council:10014:13",
+          "第12—16选区共享1席"
+        ],
+        [
+          "council:10014:14",
+          "第12—16选区共享1席"
+        ],
+        [
+          "council:10014:15",
+          "第12—16选区共享1席"
+        ],
+        [
+          "council:10014:16",
+          "第12—16选区共享1席"
+        ]
+      ]
+    },
+    "before": {
+      "width": 1200,
+      "summary": "221个历史选区 · 919个应选席次",
+      "rows": [
+        [
+          "台北市第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "台北市第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第5选举区",
+          "2席",
+          null
+        ],
+        [
+          "台北市第6选举区",
+          "3席",
+          null
+        ],
+        [
+          "台北市第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "台北市第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "新北市第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "新北市第5选举区",
+          "2席",
+          null
+        ],
+        [
+          "新北市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "新北市第8选举区",
+          "2席",
+          null
+        ],
+        [
+          "新北市第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "新北市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第12选举区",
+          "1席",
+          null
+        ],
+        [
+          "新北市第13选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "桃园市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第7选举区",
+          "2席",
+          null
+        ],
+        [
+          "桃园市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第11选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "桃园市第13选举区",
+          "1席",
+          null
+        ],
+        [
+          "桃园市第14选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第1选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第12选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第13选举区",
+          "1席",
+          null
+        ],
+        [
+          "台中市第14选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第15选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第16选举区",
+          "0席",
+          null
+        ],
+        [
+          "台中市第17选举区",
+          "0席",
+          null
+        ],
+        [
+          "台南市第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "台南市第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "台南市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第10选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "台南市第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "台南市第13选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第1选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "高雄市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第7选举区",
+          "2席",
+          null
+        ],
+        [
+          "高雄市第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第9选举区",
+          "2席",
+          null
+        ],
+        [
+          "高雄市第10选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第11选举区",
+          "1席",
+          null
+        ],
+        [
+          "高雄市第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第13选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第14选举区",
+          "0席",
+          null
+        ],
+        [
+          "高雄市第15选举区",
+          "0席",
+          null
+        ],
+        [
+          "基隆市第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "基隆市第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "基隆市第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "基隆市第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "基隆市第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹市第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "新竹市第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹市第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹市第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "新竹市第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹市第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹市第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "新竹县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第9选举区",
+          "1席",
+          null
+        ],
+        [
+          "新竹县第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第11选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第13选举区",
+          "0席",
+          null
+        ],
+        [
+          "新竹县第14选举区",
+          "0席",
+          null
+        ],
+        [
+          "苗栗县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "苗栗县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "苗栗县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "苗栗县第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "苗栗县第5选举区",
+          "2席",
+          null
+        ],
+        [
+          "苗栗县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "苗栗县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "苗栗县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "彰化县第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "彰化县第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "彰化县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "彰化县第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "彰化县第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "南投县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "南投县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "南投县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "南投县第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "南投县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "南投县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "南投县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "南投县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "云林县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "云林县第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "云林县第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "云林县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "云林县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "嘉义市第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "嘉义市第2选举区",
+          "3席",
+          null
+        ],
+        [
+          "嘉义县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "嘉义县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "嘉义县第3选举区",
+          "1席",
+          null
+        ],
+        [
+          "嘉义县第4选举区",
+          "1席",
+          null
+        ],
+        [
+          "嘉义县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "嘉义县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "嘉义县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第1选举区",
+          "3席",
+          null
+        ],
+        [
+          "屏东县第2选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第4选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "屏东县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "屏东县第9选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第10选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第11选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第12选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第13选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第14选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第15选举区",
+          "2席",
+          null
+        ],
+        [
+          "屏东县第16选举区",
+          "2席",
+          null
+        ],
+        [
+          "澎湖县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "澎湖县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "澎湖县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "宜兰县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "宜兰县第7选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第8选举区",
+          "1席",
+          null
+        ],
+        [
+          "宜兰县第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第11选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第12选举区",
+          "0席",
+          null
+        ],
+        [
+          "宜兰县第13选举区",
+          "0席",
+          null
+        ],
+        [
+          "花莲县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "花莲县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "花莲县第3选举区",
+          "2席",
+          null
+        ],
+        [
+          "花莲县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "花莲县第5选举区",
+          "1席",
+          null
+        ],
+        [
+          "花莲县第6选举区",
+          "1席",
+          null
+        ],
+        [
+          "花莲县第7选举区",
+          "1席",
+          null
+        ],
+        [
+          "花莲县第8选举区",
+          "0席",
+          null
+        ],
+        [
+          "花莲县第9选举区",
+          "0席",
+          null
+        ],
+        [
+          "花莲县第10选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "台东县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第4选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第5选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第6选举区",
+          "0席",
+          null
+        ],
+        [
+          "台东县第7选举区",
+          "2席",
+          null
+        ],
+        [
+          "台东县第8选举区",
+          "2席",
+          null
+        ],
+        [
+          "台东县第9选举区",
+          "2席",
+          null
+        ],
+        [
+          "台东县第10选举区",
+          "2席",
+          null
+        ],
+        [
+          "台东县第11选举区",
+          "2席",
+          null
+        ],
+        [
+          "台东县第12选举区",
+          "1席",
+          null
+        ],
+        [
+          "台东县第13选举区",
+          "1席",
+          null
+        ],
+        [
+          "台东县第14选举区",
+          "1席",
+          null
+        ],
+        [
+          "台东县第15选举区",
+          "1席",
+          null
+        ],
+        [
+          "台东县第16选举区",
+          "1席",
+          null
+        ],
+        [
+          "金门县第1选举区",
+          "2席",
+          null
+        ],
+        [
+          "金门县第2选举区",
+          "1席",
+          null
+        ],
+        [
+          "金门县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "连江县第1选举区",
+          "1席",
+          null
+        ],
+        [
+          "连江县第2选举区",
+          "0席",
+          null
+        ],
+        [
+          "连江县第3选举区",
+          "0席",
+          null
+        ],
+        [
+          "连江县第4选举区",
+          "0席",
+          null
+        ]
+      ],
+      "detail": [
+        [
+          "council:10013:09",
+          "暂无资料"
+        ],
+        [
+          "council:10013:10",
+          "暂无资料"
+        ],
+        [
+          "council:10013:11",
+          "暂无资料"
+        ],
+        [
+          "council:10013:12",
+          "暂无资料"
+        ],
+        [
+          "council:10013:13",
+          "暂无资料"
+        ],
+        [
+          "council:10013:14",
+          "暂无资料"
+        ],
+        [
+          "council:10013:15",
+          "暂无资料"
+        ],
+        [
+          "council:10013:16",
+          "暂无资料"
+        ],
+        [
+          "council:10015:05",
+          "暂无资料"
+        ],
+        [
+          "council:10015:06",
+          "暂无资料"
+        ],
+        [
+          "council:10015:07",
+          "暂无资料"
+        ],
+        [
+          "council:10014:07",
+          "暂无资料"
+        ],
+        [
+          "council:10014:08",
+          "暂无资料"
+        ],
+        [
+          "council:10014:09",
+          "暂无资料"
+        ],
+        [
+          "council:10014:10",
+          "暂无资料"
+        ],
+        [
+          "council:10014:11",
+          "暂无资料"
+        ],
+        [
+          "council:10014:12",
+          "暂无资料"
+        ],
+        [
+          "council:10014:13",
+          "暂无资料"
+        ],
+        [
+          "council:10014:14",
+          "暂无资料"
+        ],
+        [
+          "council:10014:15",
+          "暂无资料"
+        ],
+        [
+          "council:10014:16",
+          "暂无资料"
+        ]
+      ]
+    },
+    "detailChanged": 21
+  },
+  "negative": {
+    "negative": [
+      {
+        "name": "duplicate",
+        "refused": true
+      },
+      {
+        "name": "crossCounty",
+        "refused": true
+      },
+      {
+        "name": "missingMember",
+        "refused": true
+      },
+      {
+        "name": "wrongReserved",
+        "refused": true
+      },
+      {
+        "name": "wrongElectorate",
+        "refused": true
+      },
+      {
+        "name": "missingSource",
+        "refused": true
+      },
+      {
+        "name": "perDistrictQuota",
+        "refused": true
+      },
+      {
+        "name": "missingFormalGroup",
+        "refused": true
+      },
+      {
+        "name": "metadataSeatConflict",
+        "refused": true
+      }
+    ],
+    "parserNegative": [
+      {
+        "name": "duplicate",
+        "refused": true
+      },
+      {
+        "name": "wrongCounty",
+        "refused": true
+      },
+      {
+        "name": "malformed",
+        "refused": true
+      }
+    ],
+    "legacyOfficialGroups": 19,
+    "legacyOfficialGroupsExact": true,
+    "nonContiguous": "第9、11选区共享1席"
+  },
+  "cacheReplay": {
+    "requests": 37,
+    "diff": [
+      [
+        "history-2022.js?v=20261225-pingtung1994-derived-partial-v1-jianshi1998-final-partial-v1-dialog-null-v2-pr414-partial-township-count-v1",
+        "history-2022.js?v=20261225-pingtung1994-derived-partial-v1-jianshi1998-final-partial-v1-dialog-null-v2-pr414-partial-township-count-v1-2026-shared-quota-label-v1"
+      ]
+    ],
+    "html": [
+      {
+        "path": "index.html",
+        "old": "history-loader.js?v=20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1-chiayi2006-hold-v1-hualien2009-groups-v1-pingtung2009-groups-v1-hsinchu-city2009-group-v1-changhua-gender-v1-pingtung2008-2012-groups-v1-chiayi-nomination-v1-indigenous2016-groups-v1-president2004-judgment-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-indigenous2016-region2-v1-penghu2016-groups-v1-pingtung2016-groups-v1-runtime-filter-v1-legislative2020-groups-v1-pr96-incumbent-nominations-v1-legislative2016-regional-party-groups-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-taoyuan1989-gender-v1-dongyin1994-gender-v1-matsu1992-group-v1-matsu1998-group-v1-keelung1994-gender-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-taipei1989-tenure-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-penghu1989-station92-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-lanyu-partial-count-v1-assembly96-taichung-county-first-candidacy-v1-township-unknown-candidate-v1-assembly96-pingtung-first-candidacy-v1-pingtung-by-winners-v1-kaohsiung1989-initial-vote-correction-v1-pr168-southeast-v1-pr291-chen-incumbent-v1-jianshi1998-final-partial-v1-taitung-lugu-winners-v1-dialog-null-v2-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-hsinchu1994-bridged-tenure6-v1-pr414-partial-township-count-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-keelung1994-nonincumbent2-v1-pingtung1998-2002-council-town-replay-v1-township1994-overview-scope-v1-kh96-term-v1-assembly1996-nangan-partial-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-2012-yunlin-glyph25-v1-tainan1994-four-biographies-v1-penghu1993-pingtung1999-source-replay-v1-2008-metro-glyph60-v1-legislative1989-march-notice-link-v1-assembly96-yunlin-first-candidacy-v1-2009-central-glyph43-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-2012-south-central-glyph25-v1-assembly96-nantou-single-term-v1-2008-central-glyph45-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-taoyuan1990-longtan-daxi-reviewed-v1-dongshi-single-candidate-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-quota-provenance-v8-later-service-witness-v1-mayor2026-20-source-replay-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-chiayi2026-source-replay-v1-qingshui1990-tenure5-v1",
+        "new": "history-loader.js?v=20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1-chiayi2006-hold-v1-hualien2009-groups-v1-pingtung2009-groups-v1-hsinchu-city2009-group-v1-changhua-gender-v1-pingtung2008-2012-groups-v1-chiayi-nomination-v1-indigenous2016-groups-v1-president2004-judgment-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-indigenous2016-region2-v1-penghu2016-groups-v1-pingtung2016-groups-v1-runtime-filter-v1-legislative2020-groups-v1-pr96-incumbent-nominations-v1-legislative2016-regional-party-groups-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-taoyuan1989-gender-v1-dongyin1994-gender-v1-matsu1992-group-v1-matsu1998-group-v1-keelung1994-gender-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-taipei1989-tenure-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-penghu1989-station92-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-lanyu-partial-count-v1-assembly96-taichung-county-first-candidacy-v1-township-unknown-candidate-v1-assembly96-pingtung-first-candidacy-v1-pingtung-by-winners-v1-kaohsiung1989-initial-vote-correction-v1-pr168-southeast-v1-pr291-chen-incumbent-v1-jianshi1998-final-partial-v1-taitung-lugu-winners-v1-dialog-null-v2-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-hsinchu1994-bridged-tenure6-v1-pr414-partial-township-count-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-keelung1994-nonincumbent2-v1-pingtung1998-2002-council-town-replay-v1-township1994-overview-scope-v1-kh96-term-v1-assembly1996-nangan-partial-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-2012-yunlin-glyph25-v1-tainan1994-four-biographies-v1-penghu1993-pingtung1999-source-replay-v1-2008-metro-glyph60-v1-legislative1989-march-notice-link-v1-assembly96-yunlin-first-candidacy-v1-2009-central-glyph43-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-2012-south-central-glyph25-v1-assembly96-nantou-single-term-v1-2008-central-glyph45-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-taoyuan1990-longtan-daxi-reviewed-v1-dongshi-single-candidate-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-quota-provenance-v8-later-service-witness-v1-mayor2026-20-source-replay-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-chiayi2026-source-replay-v1-qingshui1990-tenure5-v1-2026-shared-quota-label-v1"
+      },
+      {
+        "path": "map-v60.html",
+        "old": "history-loader.js?v=20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1-chiayi2006-hold-v1-hualien2009-groups-v1-pingtung2009-groups-v1-hsinchu-city2009-group-v1-changhua-gender-v1-pingtung2008-2012-groups-v1-chiayi-nomination-v1-indigenous2016-groups-v1-president2004-judgment-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-indigenous2016-region2-v1-penghu2016-groups-v1-pingtung2016-groups-v1-runtime-filter-v1-legislative2020-groups-v1-pr96-incumbent-nominations-v1-legislative2016-regional-party-groups-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-taoyuan1989-gender-v1-dongyin1994-gender-v1-matsu1992-group-v1-matsu1998-group-v1-keelung1994-gender-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-taipei1989-tenure-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-penghu1989-station92-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-lanyu-partial-count-v1-assembly96-taichung-county-first-candidacy-v1-township-unknown-candidate-v1-assembly96-pingtung-first-candidacy-v1-pingtung-by-winners-v1-kaohsiung1989-initial-vote-correction-v1-pr168-southeast-v1-pr291-chen-incumbent-v1-jianshi1998-final-partial-v1-taitung-lugu-winners-v1-dialog-null-v2-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-hsinchu1994-bridged-tenure6-v1-pr414-partial-township-count-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-keelung1994-nonincumbent2-v1-pingtung1998-2002-council-town-replay-v1-township1994-overview-scope-v1-kh96-term-v1-assembly1996-nangan-partial-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-2012-yunlin-glyph25-v1-tainan1994-four-biographies-v1-penghu1993-pingtung1999-source-replay-v1-2008-metro-glyph60-v1-legislative1989-march-notice-link-v1-assembly96-yunlin-first-candidacy-v1-2009-central-glyph43-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-2012-south-central-glyph25-v1-assembly96-nantou-single-term-v1-2008-central-glyph45-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-taoyuan1990-longtan-daxi-reviewed-v1-dongshi-single-candidate-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-quota-provenance-v8-later-service-witness-v1-mayor2026-20-source-replay-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-chiayi2026-source-replay-v1-qingshui1990-tenure5-v1",
+        "new": "history-loader.js?v=20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1-chiayi2006-hold-v1-hualien2009-groups-v1-pingtung2009-groups-v1-hsinchu-city2009-group-v1-changhua-gender-v1-pingtung2008-2012-groups-v1-chiayi-nomination-v1-indigenous2016-groups-v1-president2004-judgment-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-indigenous2016-region2-v1-penghu2016-groups-v1-pingtung2016-groups-v1-runtime-filter-v1-legislative2020-groups-v1-pr96-incumbent-nominations-v1-legislative2016-regional-party-groups-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-taoyuan1989-gender-v1-dongyin1994-gender-v1-matsu1992-group-v1-matsu1998-group-v1-keelung1994-gender-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-taipei1989-tenure-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-penghu1989-station92-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-lanyu-partial-count-v1-assembly96-taichung-county-first-candidacy-v1-township-unknown-candidate-v1-assembly96-pingtung-first-candidacy-v1-pingtung-by-winners-v1-kaohsiung1989-initial-vote-correction-v1-pr168-southeast-v1-pr291-chen-incumbent-v1-jianshi1998-final-partial-v1-taitung-lugu-winners-v1-dialog-null-v2-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-hsinchu1994-bridged-tenure6-v1-pr414-partial-township-count-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-keelung1994-nonincumbent2-v1-pingtung1998-2002-council-town-replay-v1-township1994-overview-scope-v1-kh96-term-v1-assembly1996-nangan-partial-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-2012-yunlin-glyph25-v1-tainan1994-four-biographies-v1-penghu1993-pingtung1999-source-replay-v1-2008-metro-glyph60-v1-legislative1989-march-notice-link-v1-assembly96-yunlin-first-candidacy-v1-2009-central-glyph43-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-2012-south-central-glyph25-v1-assembly96-nantou-single-term-v1-2008-central-glyph45-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-taoyuan1990-longtan-daxi-reviewed-v1-dongshi-single-candidate-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-quota-provenance-v8-later-service-witness-v1-mayor2026-20-source-replay-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-chiayi2026-source-replay-v1-qingshui1990-tenure5-v1-2026-shared-quota-label-v1"
+      }
+    ]
+  },
+  "nativeTestSource": "tests/history-2026-shared-quota-labels.test.cjs",
+  "nativeTestExecution": [
+    {
+      "name": "actual published 2026 formal shared quota groups render accurately in district references and result dialogs; old district representation remains intact",
+      "passed": true
+    },
+    {
+      "name": "refuse malformed or inconsistent formal group, rather than treating shared quota as individual entitlement",
+      "passed": true
+    }
+  ],
+  "check": "Exact reverse of two replaced function blocks restores entire base history-2022.js byte-for-byte. Legacy districts path and existing 2014/2018 group labels preserved. All unchanged candidate and formal production source files referenced by exact blob.",
+  "limitations": [
+    "Desktop/mobile are native render-function DOM simulation, not browser screenshots; root will independently verify after release.",
+    "No official seat counts, quotas, candidate votes, maps, publication status, tasks, or closure changed. This is not yet live."
+  ],
+  "netNewFormalData": 0,
+  "netNewMap": 0,
+  "netTaskDelta": 0
+}
