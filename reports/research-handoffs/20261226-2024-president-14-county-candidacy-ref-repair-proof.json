@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "scope": "Only 14 county candidate-reference corrections in 2024 presidential village results; no source-status promotion, vote or statistics changes, map or boundaries untouched. Other six counties are handled separately.",
+  "officialArchiveSHA256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+  "officialOriginalCSVHashes": {
+    "elbase": "67d26d62901415e8dba539effa75d46486f0df171a2bb48052ae07ee0806b85c",
+    "elctks": "c11d93e1deed66fb91e87af234a58aabb72cab527ad0735c850da45d01196a25",
+    "elprof": "7f6bf9c8be0b32ff54b0b46c4835f23d382194f0f97e9e6c0e1cfe82477c5525"
+  },
+  "counties": [
+    {
+      "code": "10002",
+      "county": "宜兰县",
+      "units": 233,
+      "voteCells": 699,
+      "statCells": 932,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:宜兰县:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:宜兰县:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:宜兰县:3:侯友宜"
+        ]
+      ],
+      "originalGit": "106b21e4f9534f3e1193e45dcdba09cec0dd92be",
+      "newGit": "6e3d7e6574d35d073cb119e4af08bf94b4abdf66"
+    },
+    {
+      "code": "10004",
+      "county": "新竹县",
+      "units": 192,
+      "voteCells": 576,
+      "statCells": 768,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:新竹县:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:新竹县:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:新竹县:3:侯友宜"
+        ]
+      ],
+      "originalGit": "c2bbd40f564d642ded54bffc651e845e87056e46",
+      "newGit": "1fc5acc9c344f0b7ae2e45ea2131b56aae104b3e"
+    },
+    {
+      "code": "10005",
+      "county": "苗栗县",
+      "units": 275,
+      "voteCells": 825,
+      "statCells": 1100,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:苗栗县:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:苗栗县:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:苗栗县:3:侯友宜"
+        ]
+      ],
+      "originalGit": "5ef93b23d5e90ec8094a79d558451e58db9c1dac",
+      "newGit": "aefacbcff74c7398c669b5fbbac131771e38ba27"
+    },
+    {
+      "code": "10007",
+      "county": "彰化县",
+      "units": 591,
+      "voteCells": 1773,
+      "statCells": 2364,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:彰化县:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:彰化县:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:彰化县:3:侯友宜"
+        ]
+      ],
+      "originalGit": "ecfbd8b86bc8014c643a67141e31a5ab2a627a97",
+      "newGit": "ba2df0e449f83e8d1f17a816c726de23d7b3ac4c"
+    },
+    {
+      "code": "10009",
+      "county": "云林县",
+      "units": 392,
+      "voteCells": 1176,
+      "statCells": 1568,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:云林县:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:云林县:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:云林县:3:侯友宜"
+        ]
+      ],
+      "originalGit": "dd096c624ab04bd747afef994678a6169026434a",
+      "newGit": "5e03b35fdc477d35e0bfed8e27ec8b621c5d61bd"
+    },
+    {
+      "code": "10010",
+      "county": "嘉义县",
+      "units": 357,
+      "voteCells": 1071,
+      "statCells": 1428,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:嘉义县:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:嘉义县:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:嘉义县:3:侯友宜"
+        ]
+      ],
+      "originalGit": "6ebeee53bda1dfdfede26033d010c0de1403e058",
+      "newGit": "db2ebd7aa10f25a96298395610bd51e4fbfdd060"
+    },
+    {
+      "code": "10013",
+      "county": "屏东县",
+      "units": 443,
+      "voteCells": 1329,
+      "statCells": 1772,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:屏东县:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:屏东县:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:屏东县:3:侯友宜"
+        ]
+      ],
+      "originalGit": "e8b832b9bd6da41177a91cb9db8d18d2686e7062",
+      "newGit": "0a21c1a4f333317e73fe675361ddf2d8c695c286"
+    },
+    {
+      "code": "10015",
+      "county": "花莲县",
+      "units": 177,
+      "voteCells": 531,
+      "statCells": 708,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:花莲县:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:花莲县:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:花莲县:3:侯友宜"
+        ]
+      ],
+      "originalGit": "dc3dfccf201d3955d3f1bc15c6b2f875f103cd12",
+      "newGit": "638d0a3bac382dc27a67bdf7a643333fb08a4440"
+    },
+    {
+      "code": "63000",
+      "county": "台北市",
+      "units": 456,
+      "voteCells": 1368,
+      "statCells": 1824,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:台北市:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:台北市:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:台北市:3:侯友宜"
+        ]
+      ],
+      "originalGit": "880beed37c4e8a974643449a1f1bacd1dd26f272",
+      "newGit": "f45a1edc8dbd65047d8c2e3cba7e6b3d155ca0bd"
+    },
+    {
+      "code": "64000",
+      "county": "高雄市",
+      "units": 890,
+      "voteCells": 2670,
+      "statCells": 3560,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:高雄市:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:高雄市:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:高雄市:3:侯友宜"
+        ]
+      ],
+      "originalGit": "3d158524bc2d0835b0bc9d27eea45cde36f479c8",
+      "newGit": "1efcdd4dda2ca267c71421499338183090e3afaa"
+    },
+    {
+      "code": "65000",
+      "county": "新北市",
+      "units": 1032,
+      "voteCells": 3096,
+      "statCells": 4128,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:新北市:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:新北市:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:新北市:3:侯友宜"
+        ]
+      ],
+      "originalGit": "b035d385978d323571cb9586de0cc1a67d529214",
+      "newGit": "8b45932106ffd7216a3e29721b3ec7b6e5c5a9e4"
+    },
+    {
+      "code": "66000",
+      "county": "台中市",
+      "units": 625,
+      "voteCells": 1875,
+      "statCells": 2500,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:台中市:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:台中市:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:台中市:3:侯友宜"
+        ]
+      ],
+      "originalGit": "fea1a78f58527f1851cb579e2ffc8cfe4c7c04f9",
+      "newGit": "ecbf97abd6979f729dcbfb94a3dd4cd7dd52b132"
+    },
+    {
+      "code": "67000",
+      "county": "台南市",
+      "units": 649,
+      "voteCells": 1947,
+      "statCells": 2596,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:台南市:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:台南市:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:台南市:3:侯友宜"
+        ]
+      ],
+      "originalGit": "5ecd1fb0ad67deeb774d6b585d1340086ad6d821",
+      "newGit": "e925d5f6224826366c90348043208b7593d012a6"
+    },
+    {
+      "code": "68000",
+      "county": "桃园市",
+      "units": 516,
+      "voteCells": 1548,
+      "statCells": 2064,
+      "correctedRefs": [
+        [
+          "president:2024:南投县:1:柯文哲",
+          "president:2024:桃园市:1:柯文哲"
+        ],
+        [
+          "president:2024:南投县:2:赖清德",
+          "president:2024:桃园市:2:赖清德"
+        ],
+        [
+          "president:2024:南投县:3:侯友宜",
+          "president:2024:桃园市:3:侯友宜"
+        ]
+      ],
+      "originalGit": "c2e733edaee07e288c42adba32abe5cea3345aef",
+      "newGit": "eef4fc933169d90b4fcdd762bfc5973ee69d633b"
+    }
+  ],
+  "total": {
+    "units": 6828,
+    "voteCells": 20484,
+    "statCells": 27312
+  },
+  "correctedRefs": 42,
+  "actualNewVotes": 0,
+  "actualNewStats": 0,
+  "actualNewMaps": 0,
+  "base": "38f711b58091d487a5a012639ef5f9dfbbc0179d",
+  "formalCandidacyPath": "assets/history-president-2024.json",
+  "formalCandidacyBlob": "18279d099db45bca21828d6d9fa2b513423abc02",
+  "actualFixedCandidateBlobCount": 14,
+  "runtimeReplay": {
+    "countyScope": 14,
+    "allValidated": true,
+    "formalCountyCandidateTotalsAllExact": true,
+    "allOldUnitObjectsExact": true,
+    "oldGeometryPlanAllExact": true,
+    "oldSourceStatusAllExact": true,
+    "negativeMutationsRejected": 70,
+    "scriptSha256": "3d29ff470bb7a2dbeb5dee888a40cd7996584be617dfce661bdac2db0403a633",
+    "cecReplayScriptSha256": "38998c953ec469c033942f3c5242b2b619da61fcd79f1d3e3d93ec69cb22d656"
+  },
+  "originalArchiveUrl": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+  "originalArchiveRootDirectPreviouslyObtainedBytes": 110316470
+}

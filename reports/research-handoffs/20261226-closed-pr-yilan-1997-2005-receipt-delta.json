@@ -1,0 +1,763 @@
+{
+  "schemaVersion": 1,
+  "scope": "append-only narrow existing adopted proof",
+  "receipts": [
+    {
+      "number": 197,
+      "head": "3fbf7f8ae4fe7eb55cf647a76aa5ed4b8e5a36ba",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（实际原件复取及运行范围核验）",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-197",
+      "reviewedAtMain": "ea8c29a4f1f7063a999f70cafff97de45a60a944",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:197:original-delivery"
+      ],
+      "remaining": [
+        "04c05819b5233da3994fef68",
+        "13ff77e2239eab9f4cf67df5",
+        "5592f282d8fb9f180be8d78f"
+      ],
+      "retainedTaskKeys": [
+        "04c05819b5233da3994fef68",
+        "13ff77e2239eab9f4cf67df5",
+        "5592f282d8fb9f180be8d78f"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1998-yilan-council-register.md",
+          "blob": "981067dd69b134efb1d7a6527e20725fb2a1243e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-yilan-council-register/compare.py",
+          "blob": "e282ae7ea63b2998303e782bb1ac4af33c417f8d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-yilan-council-register/reconciliation.json",
+          "blob": "7ea70f2a5087a1499f24e53c2e3a2f9bb7c84138"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-yilan-council-register/register.csv",
+          "blob": "476f88448071a4567ebb84bf9c55c788e6c79d74"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-yilan-council-register/replay-official-register.py",
+          "blob": "03314cdbb590c760c625fccbfa1f239cc2c840d4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1997.json",
+          "blob": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2001.json",
+          "blob": "c42ef0f94e72303b3f5e6da4b0017247441ba2e8"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2002.json",
+          "blob": "9c25813d230886641d87b3914c833bc3b3d6869b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "2aa599d5713ab1689eb3a8bc729da7940c39bf97"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "43ae743bac05154186a817acfbc8908bfa3a7860"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "452091c40f5124f3091f416faa41b8aa4534fc2f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json",
+          "blob": "3621715ebbed7d4424103799a895dc16310acff4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-yilan-1997-2005-original-scope-reuse.json",
+          "blob": "e78e984f5efb548392248c44e446e130c5bf4f64"
+        }
+      ],
+      "release": {
+        "releasePR": 1396,
+        "releaseHead": "d42bc3e136cf31c2f1faeb7ce20b08ed4ac7f2f0",
+        "mergeSha": "ea8c29a4f1f7063a999f70cafff97de45a60a944",
+        "regressionRun": 51958200739,
+        "visualRun": 51958200817,
+        "pagesRun": 51960585602,
+        "verifyLiveRun": 51960587122,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-yilan-1997-2005-original-scope-reuse.json",
+      "exclusions": [
+        "69 original candidates 12 districts, 34 initial winners and 51 explicit recommendations match, 18 original blanks retained. D10 original/NCCU reversed marks preserved; source remains pending.",
+        "No new data, maps or closure; no full newly read per-page original, no infer unknown votes, no legal boundary or personal tenure promotion."
+      ]
+    },
+    {
+      "number": 253,
+      "head": "99e88dea24cd83a0890e0c1aec2fb8c9263db458",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（实际原件复取及运行范围核验）",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-253",
+      "reviewedAtMain": "ea8c29a4f1f7063a999f70cafff97de45a60a944",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:253:original-delivery"
+      ],
+      "remaining": [
+        "beef405403121a8037b553a7",
+        "f776c8d8f09c7f78958a0d6f"
+      ],
+      "retainedTaskKeys": [
+        "beef405403121a8037b553a7",
+        "f776c8d8f09c7f78958a0d6f"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-yilan-council-official.md",
+          "blob": "085b553ef37dc4fb87cee2451067fb63c9b72294"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-yilan-council-official/candidate-returns.csv",
+          "blob": "3723b54a3bbe5a8e157fd5759c7e33e6d2cb999e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-yilan-council-official/evidence.json",
+          "blob": "10b18c748b0eaa587f640c7bb89a6f59cdb135cc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-yilan-council-official/verify.py",
+          "blob": "0ca01132fcc432fcdd2dddeb1010a8030b78fa64"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1997.json",
+          "blob": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2001.json",
+          "blob": "c42ef0f94e72303b3f5e6da4b0017247441ba2e8"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2002.json",
+          "blob": "9c25813d230886641d87b3914c833bc3b3d6869b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "2aa599d5713ab1689eb3a8bc729da7940c39bf97"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "43ae743bac05154186a817acfbc8908bfa3a7860"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "452091c40f5124f3091f416faa41b8aa4534fc2f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json",
+          "blob": "3621715ebbed7d4424103799a895dc16310acff4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-yilan-1997-2005-original-scope-reuse.json",
+          "blob": "e78e984f5efb548392248c44e446e130c5bf4f64"
+        }
+      ],
+      "release": {
+        "releasePR": 1396,
+        "releaseHead": "d42bc3e136cf31c2f1faeb7ce20b08ed4ac7f2f0",
+        "mergeSha": "ea8c29a4f1f7063a999f70cafff97de45a60a944",
+        "regressionRun": 51958200739,
+        "visualRun": 51958200817,
+        "pagesRun": 51960585602,
+        "verifyLiveRun": 51960587122,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-yilan-1997-2005-original-scope-reuse.json",
+      "exclusions": [
+        "57 original candidates,34 initial winners,43 explicit recommendation; 12 legal textual scopes exact and no geometric promotion. #255 replacement original PDF byte revalidated, old redirected link not used; D8 later invalidation and replacement are separate, not initial results.",
+        "No new data, maps or closure; no full newly read per-page original, no infer unknown votes, no legal boundary or personal tenure promotion."
+      ]
+    },
+    {
+      "number": 255,
+      "head": "998d5305cb702d272cad389fc768d6bd1b22667f",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（实际原件复取及运行范围核验）",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-255",
+      "reviewedAtMain": "ea8c29a4f1f7063a999f70cafff97de45a60a944",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:255:original-delivery"
+      ],
+      "remaining": [
+        "0eab88e9fc5300a0504230ad",
+        "56c34366f2a29e6a91abfb92",
+        "beef405403121a8037b553a7",
+        "f776c8d8f09c7f78958a0d6f",
+        "0059f1b91509e064536b174f",
+        "b1dd7f0080aa811fe452b0b0"
+      ],
+      "retainedTaskKeys": [
+        "0eab88e9fc5300a0504230ad",
+        "56c34366f2a29e6a91abfb92",
+        "beef405403121a8037b553a7",
+        "f776c8d8f09c7f78958a0d6f",
+        "0059f1b91509e064536b174f",
+        "b1dd7f0080aa811fe452b0b0"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-2005-yilan-executive-returns.md",
+          "blob": "683a601196e1713ec0f9d7078c98e74958f25d7c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-yilan-executive-returns/candidate-returns.csv",
+          "blob": "e7fe2085b217c18740e98f68519229eeae98b7e8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-yilan-executive-returns/extract-and-verify.py",
+          "blob": "0f5e94c721675257b7d47c659c5da890639dec23"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-yilan-executive-returns/mayor-town-votes.csv",
+          "blob": "77b9af7b4cee3a309ddedd2018516636389f0f60"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-yilan-executive-returns/sources.json",
+          "blob": "ce5b9c6d0dc6b820c2b38534769a448c268ed39e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1997.json",
+          "blob": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2001.json",
+          "blob": "c42ef0f94e72303b3f5e6da4b0017247441ba2e8"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2002.json",
+          "blob": "9c25813d230886641d87b3914c833bc3b3d6869b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "2aa599d5713ab1689eb3a8bc729da7940c39bf97"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "43ae743bac05154186a817acfbc8908bfa3a7860"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "452091c40f5124f3091f416faa41b8aa4534fc2f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json",
+          "blob": "3621715ebbed7d4424103799a895dc16310acff4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-yilan-1997-2005-original-scope-reuse.json",
+          "blob": "e78e984f5efb548392248c44e446e130c5bf4f64"
+        }
+      ],
+      "release": {
+        "releasePR": 1396,
+        "releaseHead": "d42bc3e136cf31c2f1faeb7ce20b08ed4ac7f2f0",
+        "mergeSha": "ea8c29a4f1f7063a999f70cafff97de45a60a944",
+        "regressionRun": 51958200739,
+        "visualRun": 51958200817,
+        "pagesRun": 51960585602,
+        "verifyLiveRun": 51960587122,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-yilan-1997-2005-original-scope-reuse.json",
+      "exclusions": [
+        "33 executive candidates, 36 township mayor vote cells and successor PDF for #253 candidate roster; source true currently, geometry/independent four stats still pending.",
+        "No new data, maps or closure; no full newly read per-page original, no infer unknown votes, no legal boundary or personal tenure promotion."
+      ]
+    },
+    {
+      "number": 257,
+      "head": "2f47593472233cd7682c7a34e3f799895f68e009",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（实际原件复取及运行范围核验）",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-257",
+      "reviewedAtMain": "ea8c29a4f1f7063a999f70cafff97de45a60a944",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "existing_formal_scope_reverified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:257:original-delivery"
+      ],
+      "remaining": [
+        "04c05819b5233da3994fef68",
+        "13ff77e2239eab9f4cf67df5",
+        "5592f282d8fb9f180be8d78f",
+        "4304898d30ebfd333f12c646",
+        "e109cbf88156db5d0653a56f",
+        "082099c7808a182476f98326",
+        "556cd9d25c1c6fedc6dedb8e",
+        "39056d31fe11da384a2e74ab",
+        "723d0935798601b1556a0da8"
+      ],
+      "retainedTaskKeys": [
+        "04c05819b5233da3994fef68",
+        "13ff77e2239eab9f4cf67df5",
+        "5592f282d8fb9f180be8d78f",
+        "4304898d30ebfd333f12c646",
+        "e109cbf88156db5d0653a56f",
+        "082099c7808a182476f98326",
+        "556cd9d25c1c6fedc6dedb8e",
+        "39056d31fe11da384a2e74ab",
+        "723d0935798601b1556a0da8"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-1997-2001-yilan-local-returns.md",
+          "blob": "4815f11744c136e0c7aa57aaee3ede3bab48d9b2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-2001-yilan-local-returns/1998-council-scope.csv",
+          "blob": "cb7fdc46143605303ffdc55f3f3efde2aa04e10a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-2001-yilan-local-returns/candidate-returns.csv",
+          "blob": "8db7a54706bdcdbb7c03ba98eb94742869800489"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-2001-yilan-local-returns/differences.json",
+          "blob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-2001-yilan-local-returns/mayor-town-votes.csv",
+          "blob": "8968d8b9a01febb52e9077177608ef4306f427ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-2001-yilan-local-returns/sources.json",
+          "blob": "cd7f34ddec4e0ce442d847bf8f645397bf4b94f4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-2001-yilan-local-returns/verify.py",
+          "blob": "be18bde1bcbb2060d0c46e06f0465bd9c11f536a"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1997.json",
+          "blob": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2001.json",
+          "blob": "c42ef0f94e72303b3f5e6da4b0017247441ba2e8"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2002.json",
+          "blob": "9c25813d230886641d87b3914c833bc3b3d6869b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2006.json",
+          "blob": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "2aa599d5713ab1689eb3a8bc729da7940c39bf97"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "43ae743bac05154186a817acfbc8908bfa3a7860"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "452091c40f5124f3091f416faa41b8aa4534fc2f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json",
+          "blob": "3621715ebbed7d4424103799a895dc16310acff4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261226-closed-pr-yilan-1997-2005-original-scope-reuse.json",
+          "blob": "e78e984f5efb548392248c44e446e130c5bf4f64"
+        }
+      ],
+      "release": {
+        "releasePR": 1396,
+        "releaseHead": "d42bc3e136cf31c2f1faeb7ce20b08ed4ac7f2f0",
+        "mergeSha": "ea8c29a4f1f7063a999f70cafff97de45a60a944",
+        "regressionRun": 51958200739,
+        "visualRun": 51958200817,
+        "pagesRun": 51960585602,
+        "verifyLiveRun": 51960587122,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261226-closed-pr-yilan-1997-2005-original-scope-reuse.json",
+      "exclusions": [
+        "106 original candidate rows (69 overlap #197), 72 mayor township vote cells, 12 district textual scopes. Exact initial results and row-level fields; separate 1998 council source unknown and other genuine geography/boundary pending.",
+        "No new data, maps or closure; no full newly read per-page original, no infer unknown votes, no legal boundary or personal tenure promotion."
+      ]
+    }
+  ]
+}

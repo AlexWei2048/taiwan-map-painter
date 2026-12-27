@@ -1,0 +1,1285 @@
+{
+  "schemaVersion": 1,
+  "scope": "Actual 22 county old/new formal 2024 presidential village shard nationwide replay. All prior published original bytes restored by reversing reference and expressly scoped source metadata only.",
+  "oldHead": "89e144a95893df9281ca3a677fed14775af7abe3",
+  "candidate": "1a8e345d3dce7ba4a2658eabc707247da7113e8d",
+  "manifest": "5df8325a7496a3b60a4075caf00fea4bdb840dd9",
+  "formal": "18279d099db45bca21828d6d9fa2b513423abc02",
+  "core": "65d3270601bbbfe661a3ea90681dd7201aa6e100",
+  "summary": {
+    "counties": 22,
+    "changedCounties": 20,
+    "unchangedCounties": [
+      "10008",
+      "10017"
+    ],
+    "units": 7738,
+    "combined": 11,
+    "votes": 23214,
+    "statistics": 30952,
+    "checks": 2730,
+    "refCorrections": 60,
+    "formalCandidateReferences": 66,
+    "newVotes": 0,
+    "newStatistics": 0,
+    "newMaps": 0,
+    "allPriorByteRestored": true,
+    "allFormalParentChecksExact": true,
+    "allOriginalUnitArraysExact": true,
+    "allCandidateOtherFieldsExact": true
+  },
+  "nationalStatistics": {
+    "registered_voters": 19548531,
+    "ballots_cast": 14048311,
+    "valid_votes": 13947506,
+    "invalid_votes": 100805
+  },
+  "nationalCandidateVotes": [
+    3690466,
+    5586019,
+    4671021
+  ],
+  "details": [
+    {
+      "code": "09007",
+      "county": "连江县",
+      "oldSha": "dd0c884f89222c56186157b45d5727029ad8a5ea",
+      "newSha": "566cb0ec8be17070c686858770ae14feb00cc39d",
+      "changed": [
+        "candidates",
+        "verification"
+      ],
+      "units": 9,
+      "combined": 8,
+      "votes": 27,
+      "statistics": 36,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "record",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:连江县:1:柯文哲",
+          "formalVotes": 1651,
+          "sum": 1651,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:连江县:2:赖清德",
+          "formalVotes": 648,
+          "sum": 648,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:连江县:3:侯友宜",
+          "formalVotes": 3860,
+          "sum": 3860,
+          "exact": true
+        }
+      ],
+      "checks": 35,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 12083,
+        "ballots_cast": 6201,
+        "valid_votes": 6159,
+        "invalid_votes": 42
+      },
+      "candidateVotes": [
+        1651,
+        648,
+        3860
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "09020",
+      "county": "金门县",
+      "oldSha": "dc8e6a5dd275480c88e9c2e285362836a5724e31",
+      "newSha": "b5b9a3e56a41079c916dcdf856c9608e5535b73d",
+      "changed": [
+        "candidates",
+        "verification"
+      ],
+      "units": 37,
+      "combined": 0,
+      "votes": 111,
+      "statistics": 148,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "record",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:金门县:1:柯文哲",
+          "formalVotes": 13038,
+          "sum": 13038,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:金门县:2:赖清德",
+          "formalVotes": 4569,
+          "sum": 4569,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:金门县:3:侯友宜",
+          "formalVotes": 28005,
+          "sum": 28005,
+          "exact": true
+        }
+      ],
+      "checks": 49,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 126422,
+        "ballots_cast": 45981,
+        "valid_votes": 45612,
+        "invalid_votes": 369
+      },
+      "candidateVotes": [
+        13038,
+        4569,
+        28005
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10002",
+      "county": "宜兰县",
+      "oldSha": "106b21e4f9534f3e1193e45dcdba09cec0dd92be",
+      "newSha": "6e3d7e6574d35d073cb119e4af08bf94b4abdf66",
+      "changed": [
+        "candidates"
+      ],
+      "units": 233,
+      "combined": 0,
+      "votes": 699,
+      "statistics": 932,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:宜兰县:1:柯文哲",
+          "formalVotes": 70171,
+          "sum": 70171,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:宜兰县:2:赖清德",
+          "formalVotes": 119517,
+          "sum": 119517,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:宜兰县:3:侯友宜",
+          "formalVotes": 77441,
+          "sum": 77441,
+          "exact": true
+        }
+      ],
+      "checks": 91,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 379026,
+        "ballots_cast": 269054,
+        "valid_votes": 267129,
+        "invalid_votes": 1925
+      },
+      "candidateVotes": [
+        70171,
+        119517,
+        77441
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10004",
+      "county": "新竹县",
+      "oldSha": "c2bbd40f564d642ded54bffc651e845e87056e46",
+      "newSha": "1fc5acc9c344f0b7ae2e45ea2131b56aae104b3e",
+      "changed": [
+        "candidates"
+      ],
+      "units": 192,
+      "combined": 0,
+      "votes": 576,
+      "statistics": 768,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:新竹县:1:柯文哲",
+          "formalVotes": 120985,
+          "sum": 120985,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:新竹县:2:赖清德",
+          "formalVotes": 93309,
+          "sum": 93309,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:新竹县:3:侯友宜",
+          "formalVotes": 126016,
+          "sum": 126016,
+          "exact": true
+        }
+      ],
+      "checks": 98,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 466558,
+        "ballots_cast": 342752,
+        "valid_votes": 340310,
+        "invalid_votes": 2442
+      },
+      "candidateVotes": [
+        120985,
+        93309,
+        126016
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10005",
+      "county": "苗栗县",
+      "oldSha": "5ef93b23d5e90ec8094a79d558451e58db9c1dac",
+      "newSha": "aefacbcff74c7398c669b5fbbac131771e38ba27",
+      "changed": [
+        "candidates"
+      ],
+      "units": 275,
+      "combined": 0,
+      "votes": 825,
+      "statistics": 1100,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:苗栗县:1:柯文哲",
+          "formalVotes": 95637,
+          "sum": 95637,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:苗栗县:2:赖清德",
+          "formalVotes": 91798,
+          "sum": 91798,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:苗栗县:3:侯友宜",
+          "formalVotes": 131230,
+          "sum": 131230,
+          "exact": true
+        }
+      ],
+      "checks": 133,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 447767,
+        "ballots_cast": 320991,
+        "valid_votes": 318665,
+        "invalid_votes": 2326
+      },
+      "candidateVotes": [
+        95637,
+        91798,
+        131230
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10007",
+      "county": "彰化县",
+      "oldSha": "ecfbd8b86bc8014c643a67141e31a5ab2a627a97",
+      "newSha": "ba2df0e449f83e8d1f17a816c726de23d7b3ac4c",
+      "changed": [
+        "candidates"
+      ],
+      "units": 591,
+      "combined": 0,
+      "votes": 1773,
+      "statistics": 2364,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:彰化县:1:柯文哲",
+          "formalVotes": 214714,
+          "sum": 214714,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:彰化县:2:赖清德",
+          "formalVotes": 282514,
+          "sum": 282514,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:彰化县:3:侯友宜",
+          "formalVotes": 244140,
+          "sum": 244140,
+          "exact": true
+        }
+      ],
+      "checks": 189,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 1032636,
+        "ballots_cast": 747757,
+        "valid_votes": 741368,
+        "invalid_votes": 6389
+      },
+      "candidateVotes": [
+        214714,
+        282514,
+        244140
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10008",
+      "county": "南投县",
+      "oldSha": "38e9ab4c1630622ffda6ab8b1cc70323aa4e2cc5",
+      "newSha": "38e9ab4c1630622ffda6ab8b1cc70323aa4e2cc5",
+      "changed": [],
+      "units": 264,
+      "combined": 1,
+      "votes": 792,
+      "statistics": 1056,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 0,
+      "refs": [
+        {
+          "ref": "president:2024:南投县:1:柯文哲",
+          "formalVotes": 74854,
+          "sum": 74854,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:南投县:2:赖清德",
+          "formalVotes": 103279,
+          "sum": 103279,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:南投县:3:侯友宜",
+          "formalVotes": 109163,
+          "sum": 109163,
+          "exact": true
+        }
+      ],
+      "checks": 98,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 407149,
+        "ballots_cast": 289514,
+        "valid_votes": 287296,
+        "invalid_votes": 2218
+      },
+      "candidateVotes": [
+        74854,
+        103279,
+        109163
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10009",
+      "county": "云林县",
+      "oldSha": "dd096c624ab04bd747afef994678a6169026434a",
+      "newSha": "5e03b35fdc477d35e0bfed8e27ec8b621c5d61bd",
+      "changed": [
+        "candidates"
+      ],
+      "units": 392,
+      "combined": 0,
+      "votes": 1176,
+      "statistics": 1568,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:云林县:1:柯文哲",
+          "formalVotes": 99470,
+          "sum": 99470,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:云林县:2:赖清德",
+          "formalVotes": 169516,
+          "sum": 169516,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:云林县:3:侯友宜",
+          "formalVotes": 111633,
+          "sum": 111633,
+          "exact": true
+        }
+      ],
+      "checks": 147,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 560296,
+        "ballots_cast": 384037,
+        "valid_votes": 380619,
+        "invalid_votes": 3418
+      },
+      "candidateVotes": [
+        99470,
+        169516,
+        111633
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10010",
+      "county": "嘉义县",
+      "oldSha": "6ebeee53bda1dfdfede26033d010c0de1403e058",
+      "newSha": "db2ebd7aa10f25a96298395610bd51e4fbfdd060",
+      "changed": [
+        "candidates"
+      ],
+      "units": 357,
+      "combined": 0,
+      "votes": 1071,
+      "statistics": 1428,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:嘉义县:1:柯文哲",
+          "formalVotes": 67382,
+          "sum": 67382,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:嘉义县:2:赖清德",
+          "formalVotes": 139510,
+          "sum": 139510,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:嘉义县:3:侯友宜",
+          "formalVotes": 85642,
+          "sum": 85642,
+          "exact": true
+        }
+      ],
+      "checks": 133,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 423199,
+        "ballots_cast": 294998,
+        "valid_votes": 292534,
+        "invalid_votes": 2464
+      },
+      "candidateVotes": [
+        67382,
+        139510,
+        85642
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10013",
+      "county": "屏东县",
+      "oldSha": "e8b832b9bd6da41177a91cb9db8d18d2686e7062",
+      "newSha": "0a21c1a4f333317e73fe675361ddf2d8c695c286",
+      "changed": [
+        "candidates"
+      ],
+      "units": 443,
+      "combined": 0,
+      "votes": 1329,
+      "statistics": 1772,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:屏东县:1:柯文哲",
+          "formalVotes": 103028,
+          "sum": 103028,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:屏东县:2:赖清德",
+          "formalVotes": 226110,
+          "sum": 226110,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:屏东县:3:侯友宜",
+          "formalVotes": 146789,
+          "sum": 146789,
+          "exact": true
+        }
+      ],
+      "checks": 238,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 681631,
+        "ballots_cast": 479379,
+        "valid_votes": 475927,
+        "invalid_votes": 3452
+      },
+      "candidateVotes": [
+        103028,
+        226110,
+        146789
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10014",
+      "county": "台东县",
+      "oldSha": "59b85e0a3939f44c70914804bd36d34a6d4c8826",
+      "newSha": "7558fa315aee96c5ac26ba31aa71a96c95c4ee77",
+      "changed": [
+        "candidates",
+        "verification"
+      ],
+      "units": 139,
+      "combined": 0,
+      "votes": 417,
+      "statistics": 556,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "record",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:台东县:1:柯文哲",
+          "formalVotes": 25590,
+          "sum": 25590,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:台东县:2:赖清德",
+          "formalVotes": 30131,
+          "sum": 30131,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:台东县:3:侯友宜",
+          "formalVotes": 54220,
+          "sum": 54220,
+          "exact": true
+        }
+      ],
+      "checks": 119,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 178728,
+        "ballots_cast": 110836,
+        "valid_votes": 109941,
+        "invalid_votes": 895
+      },
+      "candidateVotes": [
+        25590,
+        30131,
+        54220
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10015",
+      "county": "花莲县",
+      "oldSha": "dc3dfccf201d3955d3f1bc15c6b2f875f103cd12",
+      "newSha": "638d0a3bac382dc27a67bdf7a643333fb08a4440",
+      "changed": [
+        "candidates"
+      ],
+      "units": 177,
+      "combined": 0,
+      "votes": 531,
+      "statistics": 708,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:花莲县:1:柯文哲",
+          "formalVotes": 43047,
+          "sum": 43047,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:花莲县:2:赖清德",
+          "formalVotes": 43157,
+          "sum": 43157,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:花莲县:3:侯友宜",
+          "formalVotes": 87953,
+          "sum": 87953,
+          "exact": true
+        }
+      ],
+      "checks": 98,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 267824,
+        "ballots_cast": 176018,
+        "valid_votes": 174157,
+        "invalid_votes": 1861
+      },
+      "candidateVotes": [
+        43047,
+        43157,
+        87953
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10016",
+      "county": "澎湖县",
+      "oldSha": "cd3681d6fc69c34605e6c9cb51f1700dbc1cd447",
+      "newSha": "6cf7c7777e4a4b1ee207fb31d3f0943c39475699",
+      "changed": [
+        "candidates",
+        "verification"
+      ],
+      "units": 96,
+      "combined": 0,
+      "votes": 288,
+      "statistics": 384,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": false,
+      "oldSource": "unchecked",
+      "newSource": "record",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:澎湖县:1:柯文哲",
+          "formalVotes": 12202,
+          "sum": 12202,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:澎湖县:2:赖清德",
+          "formalVotes": 19023,
+          "sum": 19023,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:澎湖县:3:侯友宜",
+          "formalVotes": 18052,
+          "sum": 18052,
+          "exact": true
+        }
+      ],
+      "checks": 49,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 92642,
+        "ballots_cast": 49750,
+        "valid_votes": 49277,
+        "invalid_votes": 473
+      },
+      "candidateVotes": [
+        12202,
+        19023,
+        18052
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": {
+        "c": "10016",
+        "d": [
+          "nccu",
+          "decision"
+        ],
+        "oldDecision": "采用中选会原始格式的明确村里小计；已核候选人有效票和及乡镇/县市四项统计。公开镜像与独立来源未等同；三源独立核验仍待。",
+        "newDecision": "采用中选会原始格式的明确村里小计；已核候选人有效票和及乡镇/县市四项统计。公开镜像与独立来源未等同；三源独立核验仍待。 本次另取得政大96村里及0原合报统计及县市候选党票；独立村里候选原表核验仍待。"
+      }
+    },
+    {
+      "code": "10017",
+      "county": "基隆市",
+      "oldSha": "d8821290cb41917dc3c2d3a1777418a95492abe6",
+      "newSha": "d8821290cb41917dc3c2d3a1777418a95492abe6",
+      "changed": [],
+      "units": 157,
+      "combined": 0,
+      "votes": 471,
+      "statistics": 628,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "record",
+      "newSource": "record",
+      "refCorrections": 0,
+      "refs": [
+        {
+          "ref": "president:2024:基隆市:1:柯文哲",
+          "formalVotes": 58195,
+          "sum": 58195,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:基隆市:2:赖清德",
+          "formalVotes": 76079,
+          "sum": 76079,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:基隆市:3:侯友宜",
+          "formalVotes": 84507,
+          "sum": 84507,
+          "exact": true
+        }
+      ],
+      "checks": 56,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 312207,
+        "ballots_cast": 220365,
+        "valid_votes": 218781,
+        "invalid_votes": 1584
+      },
+      "candidateVotes": [
+        58195,
+        76079,
+        84507
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "10018",
+      "county": "新竹市",
+      "oldSha": "7c10bc0ff18033ba6a8bfc31c52b238e3ce1a191",
+      "newSha": "9334ddbfb16213a11af9522146904843863ddbc1",
+      "changed": [
+        "candidates",
+        "verification"
+      ],
+      "units": 122,
+      "combined": 0,
+      "votes": 366,
+      "statistics": 488,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": false,
+      "oldSource": "unchecked",
+      "newSource": "record",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:新竹市:1:柯文哲",
+          "formalVotes": 91384,
+          "sum": 91384,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:新竹市:2:赖清德",
+          "formalVotes": 92679,
+          "sum": 92679,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:新竹市:3:侯友宜",
+          "formalVotes": 82326,
+          "sum": 82326,
+          "exact": true
+        }
+      ],
+      "checks": 28,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 359465,
+        "ballots_cast": 268127,
+        "valid_votes": 266389,
+        "invalid_votes": 1738
+      },
+      "candidateVotes": [
+        91384,
+        92679,
+        82326
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": {
+        "c": "10018",
+        "d": [
+          "nccu",
+          "decision"
+        ],
+        "oldDecision": "采用中选会原始格式的明确村里小计；已核候选人有效票和及乡镇/县市四项统计。公开镜像与独立来源未等同；三源独立核验仍待。",
+        "newDecision": "采用中选会原始格式的明确村里小计；已核候选人有效票和及乡镇/县市四项统计。公开镜像与独立来源未等同；三源独立核验仍待。 本次另取得政大122村里及0原合报统计及县市候选党票；独立村里候选原表核验仍待。"
+      }
+    },
+    {
+      "code": "10020",
+      "county": "嘉义市",
+      "oldSha": "ccedf663b218d8ccadcdef9f71fba728b69f3450",
+      "newSha": "335a358ad637ecc9199c1df7fa6ff803520b3b16",
+      "changed": [
+        "candidates",
+        "verification"
+      ],
+      "units": 86,
+      "combined": 2,
+      "votes": 258,
+      "statistics": 344,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": false,
+      "oldSource": "unchecked",
+      "newSource": "record",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:嘉义市:1:柯文哲",
+          "formalVotes": 39950,
+          "sum": 39950,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:嘉义市:2:赖清德",
+          "formalVotes": 68199,
+          "sum": 68199,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:嘉义市:3:侯友宜",
+          "formalVotes": 49507,
+          "sum": 49507,
+          "exact": true
+        }
+      ],
+      "checks": 21,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 217549,
+        "ballots_cast": 158595,
+        "valid_votes": 157656,
+        "invalid_votes": 939
+      },
+      "candidateVotes": [
+        39950,
+        68199,
+        49507
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": {
+        "c": "10020",
+        "d": [
+          "nccu",
+          "decision"
+        ],
+        "oldDecision": "采用中选会原始格式的明确村里小计；已核候选人有效票和及乡镇/县市四项统计。公开镜像与独立来源未等同；三源独立核验仍待。",
+        "newDecision": "采用中选会原始格式的明确村里小计；已核候选人有效票和及乡镇/县市四项统计。公开镜像与独立来源未等同；三源独立核验仍待。 本次另取得政大84村里及2原合报统计及县市候选党票；独立村里候选原表核验仍待。"
+      }
+    },
+    {
+      "code": "63000",
+      "county": "台北市",
+      "oldSha": "880beed37c4e8a974643449a1f1bacd1dd26f272",
+      "newSha": "f45a1edc8dbd65047d8c2e3cba7e6b3d155ca0bd",
+      "changed": [
+        "candidates"
+      ],
+      "units": 456,
+      "combined": 0,
+      "votes": 1368,
+      "statistics": 1824,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:台北市:1:柯文哲",
+          "formalVotes": 366854,
+          "sum": 366854,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:台北市:2:赖清德",
+          "formalVotes": 587899,
+          "sum": 587899,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:台北市:3:侯友宜",
+          "formalVotes": 587258,
+          "sum": 587258,
+          "exact": true
+        }
+      ],
+      "checks": 91,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 2090062,
+        "ballots_cast": 1552592,
+        "valid_votes": 1542011,
+        "invalid_votes": 10581
+      },
+      "candidateVotes": [
+        366854,
+        587899,
+        587258
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "64000",
+      "county": "高雄市",
+      "oldSha": "3d158524bc2d0835b0bc9d27eea45cde36f479c8",
+      "newSha": "1efcdd4dda2ca267c71421499338183090e3afaa",
+      "changed": [
+        "candidates"
+      ],
+      "units": 890,
+      "combined": 0,
+      "votes": 2670,
+      "statistics": 3560,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:高雄市:1:柯文哲",
+          "formalVotes": 358096,
+          "sum": 358096,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:高雄市:2:赖清德",
+          "formalVotes": 800390,
+          "sum": 800390,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:高雄市:3:侯友宜",
+          "formalVotes": 478476,
+          "sum": 478476,
+          "exact": true
+        }
+      ],
+      "checks": 273,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 2312303,
+        "ballots_cast": 1647466,
+        "valid_votes": 1636962,
+        "invalid_votes": 10504
+      },
+      "candidateVotes": [
+        358096,
+        800390,
+        478476
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "65000",
+      "county": "新北市",
+      "oldSha": "b035d385978d323571cb9586de0cc1a67d529214",
+      "newSha": "8b45932106ffd7216a3e29721b3ec7b6e5c5a9e4",
+      "changed": [
+        "candidates"
+      ],
+      "units": 1032,
+      "combined": 0,
+      "votes": 3096,
+      "statistics": 4128,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:新北市:1:柯文哲",
+          "formalVotes": 645105,
+          "sum": 645105,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:新北市:2:赖清德",
+          "formalVotes": 948818,
+          "sum": 948818,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:新北市:3:侯友宜",
+          "formalVotes": 864557,
+          "sum": 864557,
+          "exact": true
+        }
+      ],
+      "checks": 210,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 3402064,
+        "ballots_cast": 2476077,
+        "valid_votes": 2458480,
+        "invalid_votes": 17597
+      },
+      "candidateVotes": [
+        645105,
+        948818,
+        864557
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "66000",
+      "county": "台中市",
+      "oldSha": "fea1a78f58527f1851cb579e2ffc8cfe4c7c04f9",
+      "newSha": "ecbf97abd6979f729dcbfb94a3dd4cd7dd52b132",
+      "changed": [
+        "candidates"
+      ],
+      "units": 625,
+      "combined": 0,
+      "votes": 1875,
+      "statistics": 2500,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:台中市:1:柯文哲",
+          "formalVotes": 513025,
+          "sum": 513025,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:台中市:2:赖清德",
+          "formalVotes": 641622,
+          "sum": 641622,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:台中市:3:侯友宜",
+          "formalVotes": 552556,
+          "sum": 552556,
+          "exact": true
+        }
+      ],
+      "checks": 210,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 2328896,
+        "ballots_cast": 1719917,
+        "valid_votes": 1707203,
+        "invalid_votes": 12714
+      },
+      "candidateVotes": [
+        513025,
+        641622,
+        552556
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "67000",
+      "county": "台南市",
+      "oldSha": "5ecd1fb0ad67deeb774d6b585d1340086ad6d821",
+      "newSha": "e925d5f6224826366c90348043208b7593d012a6",
+      "changed": [
+        "candidates"
+      ],
+      "units": 649,
+      "combined": 0,
+      "votes": 1947,
+      "statistics": 2596,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:台南市:1:柯文哲",
+          "formalVotes": 262560,
+          "sum": 262560,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:台南市:2:赖清德",
+          "formalVotes": 570811,
+          "sum": 570811,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:台南市:3:侯友宜",
+          "formalVotes": 286867,
+          "sum": 286867,
+          "exact": true
+        }
+      ],
+      "checks": 266,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 1567432,
+        "ballots_cast": 1128215,
+        "valid_votes": 1120238,
+        "invalid_votes": 7977
+      },
+      "candidateVotes": [
+        262560,
+        570811,
+        286867
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    },
+    {
+      "code": "68000",
+      "county": "桃园市",
+      "oldSha": "c2e733edaee07e288c42adba32abe5cea3345aef",
+      "newSha": "eef4fc933169d90b4fcdd762bfc5973ee69d633b",
+      "changed": [
+        "candidates"
+      ],
+      "units": 516,
+      "combined": 0,
+      "votes": 1548,
+      "statistics": 2064,
+      "unitExact": true,
+      "otherCandidateFieldsExact": true,
+      "otherVerificationFieldsExact": true,
+      "oldSource": "unchecked",
+      "newSource": "unchecked",
+      "refCorrections": 3,
+      "refs": [
+        {
+          "ref": "president:2024:桃园市:1:柯文哲",
+          "formalVotes": 413528,
+          "sum": 413528,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:桃园市:2:赖清德",
+          "formalVotes": 476441,
+          "sum": 476441,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:桃园市:3:侯友宜",
+          "formalVotes": 460823,
+          "sum": 460823,
+          "exact": true
+        }
+      ],
+      "checks": 98,
+      "diff": [],
+      "validate": [],
+      "stats": {
+        "registered_voters": 1882592,
+        "ballots_cast": 1359689,
+        "valid_votes": 1350792,
+        "invalid_votes": 8897
+      },
+      "candidateVotes": [
+        413528,
+        476441,
+        460823
+      ],
+      "originalByteRestored": true,
+      "allowedDecisionAppend": null
+    }
+  ],
+  "limits": [
+    "Three source families remain separate; newly reached NCCU records verify reporting statistics and county candidate aggregates but not independent village candidate vote originals.",
+    "No new candidate vote cells, reporting statistics, legal boundaries, map association or task closure. 11 whole reporting groups unchanged; do not split.",
+    "Old already-correct Nantou and previously repaired Keelung unchanged byte for byte."
+  ]
+}

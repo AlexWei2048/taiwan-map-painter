@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "office": "council",
+  "date": "2005-12-03",
+  "auditYear": 2006,
+  "county": "宜兰县",
+  "district": 8,
+  "source": {
+    "kind": "official-cec-meeting-minutes",
+    "meeting": 375,
+    "date": "2008-02-01",
+    "url": "https://web.cec.gov.tw/api/file/9db403a2-8f94-4ae6-8c39-3d2c3439485d.pdf",
+    "pages": [
+      2,
+      3,
+      4
+    ],
+    "sha256": "3614e13bec295a2f697e4c8f7831319398776c66100e7458a93ddd06faf0c4c6",
+    "bytes": 441354,
+    "reopenedByRoot": true
+  },
+  "announcement": {
+    "date": "2008-01-29",
+    "document": "中選一字第0973100042號",
+    "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014023/ch02/type3/gov15/num7/OEg.pdf",
+    "access": "public indexed text; direct HTTP521, bytes not retrieved",
+    "verifiedByMeetingPage": 4
+  },
+  "court": {
+    "firstInstance": "臺灣宜蘭地方法院95年度選字第3號",
+    "appeal": "臺灣高等法院95年度選上字第10號",
+    "directCourtJudgmentsRetrieved": false,
+    "finalDate": "2007-12-31"
+  },
+  "originalCandidates": [
+    {
+      "number": 1,
+      "name": "游祥德",
+      "votes": 7515,
+      "initialElected": true
+    },
+    {
+      "number": 4,
+      "name": "劉石純",
+      "votes": 7498,
+      "initialElected": true
+    },
+    {
+      "number": 2,
+      "name": "張春煌",
+      "votes": 4686,
+      "initialElected": true
+    },
+    {
+      "number": 3,
+      "name": "楊政誠",
+      "votes": 4470,
+      "initialElected": false
+    },
+    {
+      "number": 5,
+      "name": "陳慧珠",
+      "votes": 2416,
+      "initialElected": false
+    }
+  ],
+  "events": [
+    {
+      "date": "2007-12-31",
+      "number": 4,
+      "name": "劉石純",
+      "kind": "invalidation_final",
+      "initialElected": true
+    },
+    {
+      "date": "2008-01-29",
+      "number": 3,
+      "name": "楊政誠",
+      "kind": "replacement_announced",
+      "initialElected": false
+    }
+  ],
+  "limits": "Only post-election event annotation. Preserve votes, original certified election-day elected flags, candidate recommendations, seats, maps, and all genuine remaining tasks. No direct judgment or gazette PDF receipt."
+}

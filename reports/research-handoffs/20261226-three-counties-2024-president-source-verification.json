@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "scope": "2024 presidential election three counties: Hsinchu City, Chiayi City, Penghu County",
+  "baseMain": "ea8c29a4f1f7063a999f70cafff97de45a60a944",
+  "baseTree": "207f336d0f3d60e2809c979c61a41a5999d588cb",
+  "cecArchive": {
+    "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+    "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+    "bytes": 110316470
+  },
+  "nccuCityTotals": {
+    "url": "https://vote.nccu.edu.tw/cec/A2024005.PDF",
+    "sha256": "7e2d5404b9ded98e8da0e59fda0323e118281f13f700341c3dbebc6d003e2bfd",
+    "bytes": 114628
+  },
+  "nccuNationalTable": {
+    "url": "https://vote.nccu.edu.tw/cec/vote212.asp?pass1=I%3A8%3A%3CIAA88888888",
+    "sha256": "1bc7add04e3826c88236f91a33aa26fcdcf2d1e87f5c1b964e3af4a091413025",
+    "bytes": 6238
+  },
+  "countyResults": [
+    {
+      "code": "10018",
+      "county": "新竹市",
+      "base": {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ea8c29a4/assets/village-elections/2024-president-regional/10018.json",
+        "sha256": "c7befb0ea2a6526323eb99785f876f775796d4e37cb881913ca31aa67d67827e",
+        "bytes": 75321
+      },
+      "newAsset": {
+        "url": "assets/village-elections/2024-president-regional/10018.json",
+        "sha256": "2bd4ae1f2d7c0fc0680677e66bd4735679c422b2ce214bfd51c6f37ce2245bea",
+        "bytes": 76243
+      },
+      "countyCandidateReferenceCorrections": [
+        {
+          "number": "1",
+          "old": "president:2024:南投县:1:柯文哲",
+          "new": "president:2024:新竹市:1:柯文哲"
+        },
+        {
+          "number": "2",
+          "old": "president:2024:南投县:2:赖清德",
+          "new": "president:2024:新竹市:2:赖清德"
+        },
+        {
+          "number": "3",
+          "old": "president:2024:南投县:3:侯友宜",
+          "new": "president:2024:新竹市:3:侯友宜"
+        }
+      ],
+      "cityTotal": [
+        91384,
+        92679,
+        82326,
+        359465,
+        268127,
+        266389,
+        1738
+      ],
+      "cecVoteCells": 366,
+      "cecStatisticCells": 488,
+      "taiwanVotes": {
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%BD%E7%B5%B1_2024_%E6%96%B0%E7%AB%B9%E5%B8%82.csv",
+        "sha256": "b502de615080b4194ccfac8012275aac15e93565f34f3b44057a7169e29c2473",
+        "bytes": 45924
+      },
+      "taiwanVotesCells": 366,
+      "taiwanVotesPreviouslyVerified": true,
+      "taiwanVotesArchive": {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ea8c29a4f1f7063a999f70cafff97de45a60a944/sources/villages/taiwanvotes/2024/10018.csv.gz",
+        "sha256": "4a0a983aba38c8f659d568ff8269dc21bc58ec0c76d1535068e0816bfdfb2355",
+        "bytes": 3026
+      },
+      "taiwanVotesDelivery": "repository original retained, direct www and non-www 403",
+      "nccuCounty": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=I:8:<IAA9@888888",
+        "sha256": "531a43d54546102c624a8eccf27e2918d7f0f7217e3d8c09b08eacdfbe7282b5",
+        "bytes": 1821
+      },
+      "nccuTownTables": [
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I:8:<IAA9@889@89",
+          "sha256": "bc40f09d62fbbd9b13b0705794ef3e9645c9684bd3519ddee0d180927d9adda7",
+          "bytes": 15490
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I:8:<IAA9@889@8:",
+          "sha256": "c57874c648744e23acb92e913474945756232d14a26fdce22a245cc9edde8265",
+          "bytes": 13295
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I:8:<IAA9@889@8;",
+          "sha256": "f2041a0fc4178937b470f478367ec0fe6ec97aed4238bd00b6d62c86f5d5dc9e",
+          "bytes": 7781
+        }
+      ],
+      "nccuDirectReportingStatistics": 486,
+      "nccuDirectVillageStatistics": 486,
+      "nccuVillageStatsDerivedFromCastEqualValidAndCecZero": [
+        "新竹市東區竹蓮里",
+        "新竹市北區大鵬里"
+      ],
+      "nccuCountyVotesOnly": true,
+      "sourceReportingUnits": 122,
+      "actualVillages": 122,
+      "wholeCombinedUnits": 0,
+      "exactSourceAliasMatches": {},
+      "newVoteCells": 0,
+      "newStatisticCells": 0,
+      "newMapLinks": 0
+    },
+    {
+      "code": "10020",
+      "county": "嘉义市",
+      "base": {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ea8c29a4/assets/village-elections/2024-president-regional/10020.json",
+        "sha256": "48265be902a976bb9ab79c6915943b080b7599f37791dde4d11ce9d3426af331",
+        "bytes": 54263
+      },
+      "newAsset": {
+        "url": "assets/village-elections/2024-president-regional/10020.json",
+        "sha256": "a2de8e3f24eec8d935fb4bee81cddd5b5d3080b9b90ad6bb646aa8c1fbf2e6d1",
+        "bytes": 55182
+      },
+      "countyCandidateReferenceCorrections": [
+        {
+          "number": "1",
+          "old": "president:2024:南投县:1:柯文哲",
+          "new": "president:2024:嘉义市:1:柯文哲"
+        },
+        {
+          "number": "2",
+          "old": "president:2024:南投县:2:赖清德",
+          "new": "president:2024:嘉义市:2:赖清德"
+        },
+        {
+          "number": "3",
+          "old": "president:2024:南投县:3:侯友宜",
+          "new": "president:2024:嘉义市:3:侯友宜"
+        }
+      ],
+      "cityTotal": [
+        39950,
+        68199,
+        49507,
+        217549,
+        158595,
+        157656,
+        939
+      ],
+      "cecVoteCells": 258,
+      "cecStatisticCells": 344,
+      "taiwanVotes": {
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%BD%E7%B5%B1_2024_%E5%98%89%E7%BE%A9%E5%B8%82.csv",
+        "sha256": "a57873bfc6ef73b187a7019e1001f11c60c05f73529fdc30fdb088582a44462d",
+        "bytes": 32340
+      },
+      "taiwanVotesCells": 258,
+      "taiwanVotesPreviouslyVerified": true,
+      "taiwanVotesArchive": {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ea8c29a4f1f7063a999f70cafff97de45a60a944/sources/villages/taiwanvotes/2024/10020.csv.gz",
+        "sha256": "1d5ac46f99bd14d24e45b8bd4575acb1cbae45322fb94a5a72fba77b86b02b19",
+        "bytes": 2251
+      },
+      "taiwanVotesDelivery": "repository original retained, direct www and non-www 403",
+      "nccuCounty": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=I:8:<IAA:8888888",
+        "sha256": "e053abb1d11583ebde7290863e0641d6625c07ffe4a275fcce81b958420aad44",
+        "bytes": 1565
+      },
+      "nccuTownTables": [
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I:8:<IAA:888:889",
+          "sha256": "038cf60e8165511896d397c0f2d96d7e8c13d612e9b961cf107f3c241f63af18",
+          "bytes": 12019
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I:8:<IAA:888:88:",
+          "sha256": "efe35e89e3449824f4c349cc18071e9ca2c278e596d32543408c3868cddeb60d",
+          "bytes": 13632
+        }
+      ],
+      "nccuDirectReportingStatistics": 342,
+      "nccuDirectVillageStatistics": 335,
+      "nccuVillageStatsDerivedFromCastEqualValidAndCecZero": [
+        "嘉義市西區香湖里",
+        "嘉義市西區各里平地、山地原住民"
+      ],
+      "nccuCountyVotesOnly": true,
+      "sourceReportingUnits": 86,
+      "actualVillages": 84,
+      "wholeCombinedUnits": 2,
+      "exactSourceAliasMatches": {
+        "嘉義市東區東區原住民": "嘉義市東區各里平地、山地原住民",
+        "嘉義市西區磚窯里": "嘉義市西區磚磘里",
+        "嘉義市西區西區原住民": "嘉義市西區各里平地、山地原住民"
+      },
+      "newVoteCells": 0,
+      "newStatisticCells": 0,
+      "newMapLinks": 0
+    },
+    {
+      "code": "10016",
+      "county": "澎湖县",
+      "base": {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ea8c29a4/assets/village-elections/2024-president-regional/10016.json",
+        "sha256": "e9991c1b9f81420fb4948186c998c839c3d2e592e6a599aeee343e83a5e5408a",
+        "bytes": 60158
+      },
+      "newAsset": {
+        "url": "assets/village-elections/2024-president-regional/10016.json",
+        "sha256": "2fc0970c9b4d3a35afa50981887ec4a06b63fb77770d6e3a84c6ecf7b2435f5c",
+        "bytes": 61080
+      },
+      "countyCandidateReferenceCorrections": [
+        {
+          "number": "1",
+          "old": "president:2024:南投县:1:柯文哲",
+          "new": "president:2024:澎湖县:1:柯文哲"
+        },
+        {
+          "number": "2",
+          "old": "president:2024:南投县:2:赖清德",
+          "new": "president:2024:澎湖县:2:赖清德"
+        },
+        {
+          "number": "3",
+          "old": "president:2024:南投县:3:侯友宜",
+          "new": "president:2024:澎湖县:3:侯友宜"
+        }
+      ],
+      "cityTotal": [
+        12202,
+        19023,
+        18052,
+        92642,
+        49750,
+        49277,
+        473
+      ],
+      "cecVoteCells": 288,
+      "cecStatisticCells": 384,
+      "taiwanVotes": {
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%BD%E7%B5%B1_2024_%E6%BE%8E%E6%B9%96%E7%B8%A3.csv",
+        "sha256": "513970edc220b0846b86d3cf7d5ab085deb54554b621a0df728e91e1d0b1be8c",
+        "bytes": 36637
+      },
+      "taiwanVotesCells": 288,
+      "taiwanVotesPreviouslyVerified": true,
+      "taiwanVotesArchive": {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ea8c29a4f1f7063a999f70cafff97de45a60a944/sources/villages/taiwanvotes/2024/10016.csv.gz",
+        "sha256": "7c6d894a5de7f85395fdbb6dc79fb5ca3858799f2a83466c64a33f1e39990f3f",
+        "bytes": 2397
+      },
+      "taiwanVotesDelivery": "repository original retained, direct www and non-www 403",
+      "nccuCounty": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=I:8:<IAA9>888888",
+        "sha256": "77b6b4cfa3aa0847204fba540e258c6953bba2af755ccef9a09a53de0ca16da0",
+        "bytes": 2614
+      },
+      "nccuTownTables": [
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I:8:<IAA9>889>89",
+          "sha256": "06816a10efbfae7297c18d09c9ffb9a629e966b3a5c687dd1e7cb19abf252245",
+          "bytes": 10549
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I:8:<IAA9>889>8:",
+          "sha256": "d03fa45d08f52284e8662bd14fc32a4ebee8fa9f0a98f403a4ce33cc3683abf7",
+          "bytes": 7358
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I:8:<IAA9>889>8;",
+          "sha256": "1ab70baf6fa0b895a496aef953914b7b2dfd083ed767e90884455a912882020d",
+          "bytes": 5358
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I:8:<IAA9>889>8<",
+          "sha256": "5cbccb42c821f77f6fb3b3abe8c7f814b02d8630776e4e4b12b354e8ec206f64",
+          "bytes": 4282
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I:8:<IAA9>889>8=",
+          "sha256": "04021cde05ec509a068ef5bfffd6053912dee63a295368f6707006eeea6ecaef",
+          "bytes": 3641
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I:8:<IAA9>889>8>",
+          "sha256": "f2b774133e17239be5bfa43e8b8c3108cdb1a203e75ff2b8f6a42dcf0971a156",
+          "bytes": 2824
+        }
+      ],
+      "nccuDirectReportingStatistics": 370,
+      "nccuDirectVillageStatistics": 370,
+      "nccuVillageStatsDerivedFromCastEqualValidAndCecZero": [
+        "澎湖縣馬公市桶盤里",
+        "澎湖縣湖西鄉青螺村",
+        "澎湖縣湖西鄉白坑村",
+        "澎湖縣湖西鄉東石村",
+        "澎湖縣白沙鄉中屯村",
+        "澎湖縣白沙鄉鎮海村",
+        "澎湖縣白沙鄉岐頭村",
+        "澎湖縣白沙鄉瓦硐村",
+        "澎湖縣白沙鄉大倉村",
+        "澎湖縣西嶼鄉二崁村",
+        "澎湖縣望安鄉中社村",
+        "澎湖縣望安鄉水垵村",
+        "澎湖縣望安鄉東坪村",
+        "澎湖縣望安鄉西坪村"
+      ],
+      "nccuCountyVotesOnly": true,
+      "sourceReportingUnits": 96,
+      "actualVillages": 96,
+      "wholeCombinedUnits": 0,
+      "exactSourceAliasMatches": {
+        "澎湖縣馬公市時裡里": "澎湖縣馬公市嵵裡里",
+        "澎湖縣湖西鄉果葉村": "澎湖縣湖西鄉菓葉村"
+      },
+      "newVoteCells": 0,
+      "newStatisticCells": 0,
+      "newMapLinks": 0
+    }
+  ]
+}

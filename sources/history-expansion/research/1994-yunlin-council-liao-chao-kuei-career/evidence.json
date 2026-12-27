@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "scope": "1994-01-29 雲林縣第四選區縣議員",
+  "rawBlob": "1851e506156246e3378605ea2524cb2736165f3e",
+  "candidate": [
+    6,
+    "廖朝魁",
+    7027,
+    "中國國民黨",
+    "男",
+    true
+  ],
+  "prior": null,
+  "decision": false,
+  "official": {
+    "url": "https://eebulletin.cec.gov.tw/103/12%E9%9B%B2%E6%9E%97%E7%B8%A3/%E7%B8%A3%E8%AD%B0%E5%93%A1/%E7%AC%AC4%E9%81%B8%E5%8D%80.pdf",
+    "bytes": 847602,
+    "sha256": "939506aef5ac3775a93758bcecf3eddad65aad47faa3708f28359f0853a3b590",
+    "page": 1,
+    "number": 1,
+    "exactCareer": "雲林縣第13、14、15屆縣議員",
+    "subsequent": "雲林縣二崙鄉第15、16屆鄉長",
+    "access": "direct HTTP200, pdftotext -layout actual original p1"
+  },
+  "secondary": {
+    "url": "https://news.tnn.tw/news.html?c=2&id=91141",
+    "observed": "省府林政則主席公開表揚時指出曾擔任三屆雲林縣議會議員、兩任鄉長",
+    "access": "public search indexed full text; direct HTTP403, no current raw hash"
+  },
+  "crosschecks": [
+    {
+      "year": 1998,
+      "path": "assets/history-local-1998.json",
+      "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "candidateId": "1998-council:云林县:regional:第4选举区:6",
+      "party": "中國國民黨",
+      "votes": 7205,
+      "elected": true,
+      "incumbent": true,
+      "nccu": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA%408%3E%3A8A888888iii%28%28"
+    },
+    {
+      "year": 2002,
+      "path": "assets/history-local-2002.json",
+      "blob": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "candidateId": "2002-council:云林县:regional:第4选举区:2",
+      "party": "中國國民黨",
+      "votes": 9270,
+      "elected": true,
+      "incumbent": true
+    }
+  ],
+  "limitations": [
+    "1994 第13屆原公報未取得；此次狹義以後屆官方候選履歷明列13、14、15三屆，獨立公開表揚同一三屆總數及後續同名同區候選得票/勝負核對。",
+    "1998/2002舊鏡像出生年與2014官方出生年月有一年異文，保留且不新增、修改出生字段；跨屆對應來自同縣同選區、獨特姓名、政黨及連續任職明證。",
+    "1994其他39人仍待核，不能由會期資料未出現或選舉結果倒推。"
+  ]
+}

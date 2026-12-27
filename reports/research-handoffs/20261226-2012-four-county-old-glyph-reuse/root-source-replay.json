@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "scope": "Independent root direct source replay of the historical reference maps; exact source files and targeted original vote/statistics match, not election-day legal boundary",
+  "originalCandidate": "ae00491d9dba0c8f7fb0c016f897340f5d92cae8",
+  "underlyingProof": "reports/research-handoffs/20261226-2012-four-county-old-glyph-reuse/proof.json",
+  "files": [
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 3165444,
+      "sha256": "c160bf2a0af26761be94ef83737979a30dda53355afad3a50fc08bd002af0e6c",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 564244,
+      "sha256": "c2035307a561f7befe7a00a1bedff5e334484c41dd02f01ad530b906f0d76d7a",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/D/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 16186,
+      "sha256": "c0fe479b0dab8654dac4106e75ac47ba45d32d4de3a03dd2fadf37b9b46b6bdb",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 2010506,
+      "sha256": "7b1df51f5846db5ffd8b570bf824554320b97d45b3f6a085d838f44e761001a3",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 563657,
+      "sha256": "5a250f543bec5918a3cf46491f7e5474d14569eca3fbfc7ff12683c434ebccb8",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/D/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 18463,
+      "sha256": "959b6e7b24977033c5950641d592ba458f5a7b3a3b5bc4972364fe2ed52aea9f",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 4617907,
+      "sha256": "e77c4f8c8a9fbee0795dd012704f6428a7dffe98f7fbe11cc3e6adb400fb8290",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 568644,
+      "sha256": "7fd4c522ed80db4a471161e0107cce16f926e8c0d658fddedfc5b350252a4eca",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/D/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 16317,
+      "sha256": "be3b84ee82e3ad99314df3defcf1ceea0031fb8b5e6c22534bb39bd094a0fc56",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 5348068,
+      "sha256": "b77fb860305703c3cf4393f1b1a9bbcec12af038c815d9e8d0cadb4fd6422a66",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 555783,
+      "sha256": "6951c9fbef217862db2bf46c362b98df676c5cde685598afed2cbbf0cb14673c",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/D/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 15879,
+      "sha256": "d0eb7ec1c9d22983279451b954c62ea96427cc0db1c0502072137e2c4a2ed7cf",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 3176494,
+      "sha256": "9cc4ec471ed253cbab8c5b9d23392cd28d3c7b95486431128a49b90d34deeaf9",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 553730,
+      "sha256": "13895882792755b822364e8f0c3c25dd070207bd1b816f0d93227f7a59917bf9",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/D/02_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 15805,
+      "sha256": "1b8a61129e1faddfb5d80d50d2e6f00d59e5e57fe271c550db85479ea679103e",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 1917577,
+      "sha256": "150db1d60db6fda4ea6ade726508573fc5668979c55656e2fa785d5a2b5884f8",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 342085,
+      "sha256": "47184386f6c4a9f3ab3bded6ed77539abeb1ff4de6f94d050711a25bf861c0a4",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/D/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 16176,
+      "sha256": "2a278342a8b0dd940e467eff29bc9ea5ba6a34cc818b67d8e2ea7f690da8028c",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 1216735,
+      "sha256": "ed67e8a62e89e14e9a5b3bfea6737622876fef3b73f7f5394acaa1d14add1910",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 341976,
+      "sha256": "ad15a7a6714c90975615e8ecb7b0b953b9d2171839d9ec210d931abb9be875f0",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/D/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 16704,
+      "sha256": "f9ce0b833dd74c99ee3278c42f9e7bae6a7613ef0194b4300a37b6d22c420bcf",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 2797333,
+      "sha256": "31f7e9062b00844ff8d1ea18765153e3aef0c7a2115b1f7b197168af309f8026",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 344791,
+      "sha256": "6130194bfc5e83c8e1c826c8d48a555ccb47e963f7f7e4bee3f37ed14fa9bca8",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/D/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 16307,
+      "sha256": "c9d68c06e9cce0819bdfe8660b7c3a451bdf54675f2da50cbfa0a11f6f25e193",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 3238254,
+      "sha256": "c49fd0370c12c1b228734f49950dbe7f70138e9d1ec8ef1f46ff28c3edf53973",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 336473,
+      "sha256": "83302879e3ccf5385cd2107e3d79fbe80bffcd04168af96ace4207826a472866",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/D/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 15826,
+      "sha256": "cf7720bebd3932b75bdada165c216203af4babbae373ce3f5e2d1b4249f8ac6a",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 1924656,
+      "sha256": "094f944be1c6afe314733f4b2f20bfdd27b087f6c7976f09a93c98ff156ea169",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 336030,
+      "sha256": "0bffb06c0effb7b4b22b56950bd794020daff46be813ac53c918c45efc5e94aa",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/D/03_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 15815,
+      "sha256": "d622967d5c115f8a15f4f5cc27f614f2588ade56c6513d6a184e16e82e4465cc",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 2302723,
+      "sha256": "fa7bacc3e9271b924d3e04d18df9884f8728d5fea88ff752484fc0f3517232c5",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 410325,
+      "sha256": "b839ac52041986a52112f9b38b6a727282e8de8d41e7857d703fc2f42a9f52a3",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/D/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 20598,
+      "sha256": "d70f64d3b8b62e92da14f3b1fd19d32b8b506f6ea596e802344021e7b7efdd4c",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 1197949,
+      "sha256": "30410ecbfbc9c5f968ce0a2705188886a802826c77ba7c83a7d26a2ba2da08c2",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 410301,
+      "sha256": "a6a1ec7c8d33aadf66a4007c24957a75dd3887e6fb4a1e5423778d56d3793c6e",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/D/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 20470,
+      "sha256": "ba392ca7050a9e2afdd6ac904c2083e8585d7533627cb17fcd33d7e8c4db6c50",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 3359157,
+      "sha256": "28c301eeb2466978f7b4e0d3f74928bb74ff124c1c25a4ce5a7ef90adddf8299",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 413676,
+      "sha256": "f8d04f406de25122b532f62bd17dc068962e309b38be9d78625fb08b56220e3b",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/D/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 20759,
+      "sha256": "60fc535143c8d1daa019e7f030e368035a75c49824359a794f9c5e819868c349",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 3889307,
+      "sha256": "67419cd46390a4101d38ec6d5060f83e9cd45d6db871470757511e773b6884ab",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 403390,
+      "sha256": "ad4ad03b1729b63543d84ba7bd653d41a130bb9e83afdb64c883261980538dc9",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/D/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 20055,
+      "sha256": "78dc9de79f0bb6390637ea9826ac2b887bbcaf7951f3a6b913aac5c8cc5c9c43",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 2310681,
+      "sha256": "b967ec4012085edbd11ec1e5605f90527a7fa29e080ecf789b39f9c5a1f1c030",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 402660,
+      "sha256": "f0c23921408c93fadf2bb0a58129728d6d82e47766d0c7e7b7a47f5fcaabb511",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/D/04_000_00_000_0000.json",
+      "status": 200,
+      "bytes": 20036,
+      "sha256": "1c924a3ec3896b7219ec49037fa3a4f28bb3646a45ddd31a4cd290b195f74855",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 294112,
+      "sha256": "da0394e1a136e784e6199a94ba89d487251120c294c773e4de21f6809adf3cb4",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 52298,
+      "sha256": "80e1d468048d2930fa2c74c5049029b9adb7ad6408a577504591e3c43ecf5fcd",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/D/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 3343,
+      "sha256": "135fc5ccfba21195486a71dfc628cd5102b1583cbcf4becb01370e213228082f",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 97294,
+      "sha256": "7830f8b7edb5d0840ae5b0b0a62b48fb3a71f08765dbe5350c7e622cfea613eb",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 52217,
+      "sha256": "1fd8fda5c6dbdf15e4df0f8d63aff5f527a230c35ca0fa372fbe4560bad85efd",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/D/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 3305,
+      "sha256": "36d5606a8f11c00cf825fe687fd154b599611a02589d33481a71a4699cc3dc0c",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 428855,
+      "sha256": "f247ee35a066de2a08350c24592dd2d01d407a2d40f33c797a4d5fdec14f4889",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 52725,
+      "sha256": "e936f0034b760f7e886799d076730f2b9be66e8143a85a20325a47eb04976066",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/D/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 3369,
+      "sha256": "3c8da10c8b0ef2fa672bf546448b411d93d11c38c2c77a5cbae452aa6bb3d235",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 497084,
+      "sha256": "61a7359618096eea6385c9a86cb2ac177c651bb577ba35a64bf652a4d49cd86c",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 51527,
+      "sha256": "57aee1a0bff3c83b9a2c73210c41b820685ae73160027b78ed35d3391aaabd1f",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/D/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 3261,
+      "sha256": "1055571c22ae87045ab7b17c5bd2d713e3a907e7e3cfea51db6bdf3676a6a7f6",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 295287,
+      "sha256": "6267cfcd661ff6a1d9bd5cd686b5be6c67d536166e8bac828ff29326e16c570a",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 51431,
+      "sha256": "8a5356511bec74c79974861117aae762083f7ac13a17c638369adcc68ea816d5",
+      "exact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/D/06_012_00_000_0000.json",
+      "status": 200,
+      "bytes": 3259,
+      "sha256": "a266089b5446a7f9f343948aa36450c754a7be520a79d99c2c7b04490e6e7216",
+      "exact": true
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/8/4/7f5f218e-53f0-464c-b648-019a6f7d2018.pdf",
+      "status": 200,
+      "bytes": 1067357,
+      "sha256": "a611a072803155233b54fbe63a4a70be47d0ce8a1252dde1219fe680d60b13a2",
+      "exact": true
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/8/4/e257354b-782e-4981-810d-7256c26e3d80.pdf",
+      "status": 200,
+      "bytes": 638280,
+      "sha256": "fdf78aa9949ffcef7f17ea71df26dbe99b2709f680523b7c0302548c2be9944c",
+      "exact": true
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/8/4/8eb1a621-aeaa-43e2-bdcc-d9b902f5fa34.pdf",
+      "status": 200,
+      "bytes": 766484,
+      "sha256": "6f4b360697b8718dddf188cbb8fe582a23b39471c8c2c9f841e9cd01462a76ac",
+      "exact": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/89e144a95893df9281ca3a677fed14775af7abe3/sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+      "status": 200,
+      "bytes": 383656,
+      "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+      "exact": true
+    }
+  ],
+  "totals": {
+    "originalFiles": 64,
+    "exact": 64,
+    "referenceAssociations": 65,
+    "positive": 55,
+    "trueZero": 10,
+    "originalVoteCellsExact": 440,
+    "originalStatisticsCellsExact": 260,
+    "newVoteCells": 0,
+    "newStatisticsCells": 0,
+    "newLegalBoundaries": 0
+  }
+}
