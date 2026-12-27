@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "e0081c683e8660af36534c4fff83ee4093827171",
+  "revision": "6a9653852945bb17902d7b87367b43a9995829f1",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -46,7 +46,7 @@
         {
           "group": "identity",
           "label": "推荐政党",
-          "complete": 55,
+          "complete": 60,
           "total": 69
         },
         {
@@ -96,10 +96,6 @@
       "geographicConflicts": [],
       "countyBlockers": [
         {
-          "county": "新北市／台北县",
-          "status": "partial_verified"
-        },
-        {
           "county": "桃园市／桃园县",
           "status": "partial_verified"
         },
@@ -145,10 +141,6 @@
         },
         {
           "county": "台东县",
-          "status": "partial_verified"
-        },
-        {
-          "county": "新竹市",
           "status": "partial_verified"
         },
         {
