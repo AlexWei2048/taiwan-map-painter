@@ -5163,7 +5163,10 @@ function appendKhTown(out,proof,norm){
      if(x.number!==n||x.votes!==votes[n-1]||x.elected!==(n===winner)||
         x.pdf_page!==page+Number(i===19&&n===2)||x.gender!==(i===0&&n===2?'女':'男')||
         ((i===6||i===24)&&n===1?x.name!==null:!x.name))fail();
-     return {...x,name:x.name&&norm(x.name),affiliation_as_printed:x.affiliation_as_printed&&norm(x.affiliation_as_printed)};
+     const raw=x.affiliation_as_printed;
+     const nomination=['中國國民黨推薦','民主進步黨推薦'].includes(raw)?norm(raw.slice(0,-2)):null;
+     return {...x,name:x.name&&norm(x.name),originalColumn:raw&&norm(raw),
+       affiliation_as_printed:null,nomination_as_printed:nomination};
    })};
  });
  const rows=archiveTownships.flatMap(t=>t.candidates);
@@ -5177,7 +5180,7 @@ function appendKhTown(out,proof,norm){
  out.counties.push({county,status:'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'partial_verified',
    rosterVerified:false,rosterCountVerified:false,contests:27,candidates:57,towns:0,townRows:0,
    metrics,coverageNotes:[note],verificationReports:[khTownProofPath],archiveTownships,archiveSource:proof.source.url,
-   archiveSecondarySource:proof.source.index,archiveDisplay:{title:'查看原高雄县逐选区候选人结果',secondary:'查看原高雄县选委会清册目录',party:'原表党籍及推荐标记',partyField:'affiliation_as_printed',printedOffset:557}});
+   archiveSecondarySource:proof.source.index,archiveDisplay:{title:'查看原高雄县逐选区候选人结果',secondary:'查看原高雄县选委会清册目录',party:'原表党籍及推荐标记',partyField:'originalColumn',printedOffset:557}});
  out.all.contests+=27;out.all.candidates+=57;
  out.all.metrics.push(...metrics);out.all.coverageNotes.push(note);out.all.verificationReports.push(khTownProofPath);
  return out;
