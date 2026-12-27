@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "scope": {
+    "office": "mayor",
+    "nature": "regular",
+    "date": "1989-12-02",
+    "county": "南投縣",
+    "level": "county"
+  },
+  "baselineMain": "df4b6905ef16d57d662f11009136387bd2101942",
+  "checkedCombinedCandidate": "e8415b8046194672873456259608832013036e30",
+  "status": "hold_gender_aggregate_conflict",
+  "decision": "完整三人票数与有效票、原公告当选人严格相符；原年鉴候选性别汇总男2女1与同期论文逐人全为男性冲突，签章候选登记原件仍缺，保留既有资料且不可将完整性状态升级。先前无ref候选1e9399须暂缓使用。推荐栏空白不作为无党籍的新证据。",
+  "sources": {
+    "nccuResearch": {
+      "author": "何金銘",
+      "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/1994%20%E4%BD%95%E9%87%91%E9%8A%98%E3%80%88%E5%80%99%E9%81%B8%E4%BA%BA%E5%8B%9D%E9%81%B8%E5%9B%A0%E7%B4%A0%E5%88%86%E6%9E%90%E6%A8%A1%E5%9E%8B%E5%88%9D%E6%8E%A2%EF%BC%9A%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%B8%A3%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E7%9A%84%E5%80%8B%E6%A1%88%E7%A0%94%E7%A9%B6%E3%80%89.pdf",
+      "sha256": "26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f",
+      "table_pdf_pages": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "printed_pages": [
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "method_pdf_page": 13,
+      "penghu_provenance": "澎湖縣選舉委員會《台灣省澎湖縣第十一屆縣長補選實錄》，經學術論文轉錄，非實錄原件",
+      "scope": "表1原页复阅、方法页说明数据自选务实录及报章杂志参校；研究资料不是签章原件。",
+      "replay": "2026-12-27独立HTTP取回PDF并复读第9页（印119），SHA256与既有档案一致。当前回放未重取其他所有原件。",
+      "raw_table_rows": [
+        {
+          "number": 1,
+          "name": "陳啓吉",
+          "gender": "男",
+          "recommendation_printed": null,
+          "votes": 131444,
+          "elected": false
+        },
+        {
+          "number": 2,
+          "name": "林源朗",
+          "gender": "男",
+          "recommendation_printed": "國民（原表简称）",
+          "votes": 135743,
+          "elected": true,
+          "recommendation_normalized": "中國國民黨"
+        },
+        {
+          "number": 3,
+          "name": "楊國平",
+          "gender": "男",
+          "recommendation_printed": null,
+          "votes": 2130,
+          "elected": false
+        }
+      ],
+      "formalEvidence": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json"
+    },
+    "countyYearbook": {
+      "formalEvidence": "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json",
+      "source_index": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+      "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+      "archive_sha256": "b2e35ae198d922e3cb1a09c6d4515689d82f68a4f0151a316644f46f2153726d",
+      "member": {
+        "member": "110年/03行政組織/3-8.xls",
+        "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+        "sheet": "3-8",
+        "published_title": " 3-8    南投縣縣長選舉概況",
+        "source_credit_row": 43,
+        "source_credit_as_printed": "資料來源：民國69年起根據本縣選舉委員會提供資料編製。"
+      },
+      "record": {
+        "table": "3-8",
+        "row": 22,
+        "raw_cells": [
+          "第11屆",
+          "                 The 11th Term",
+          78,
+          12,
+          2,
+          343186,
+          3,
+          2,
+          1,
+          275278,
+          269317,
+          5961,
+          "林源朗",
+          80.21247953005076,
+          ""
+        ],
+        "office": "mayor",
+        "nature": "regular",
+        "level": "county",
+        "election_date": "1989-12-02",
+        "town": null,
+        "statistics": {
+          "registered_voters": 343186,
+          "ballots_cast": 275278,
+          "valid_votes": 269317,
+          "invalid_votes": 5961
+        },
+        "verification": "new_official_county_profile_candidate_votes_and_winner_corroborated",
+        "candidate_counts_as_printed": {
+          "total": 3,
+          "male": 2,
+          "female": 1
+        },
+        "winner_name_as_printed": "林源朗"
+      },
+      "replay": "本轮复查既有已验收机器原格转录及成员哈希，不声称重新下载原始RAR。"
+    },
+    "identityAlias": {
+      "formalEvidence": "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json",
+      "record": {
+        "county": "南投縣",
+        "name": "陳啟吉",
+        "printedName": "陳啓吉",
+        "votes": 131444,
+        "priorNumber": 1,
+        "number": 1,
+        "pdfPage": 9,
+        "printedPage": 119,
+        "gender": "男",
+        "incumbent": false,
+        "elected": false,
+        "printedCurrentOffice": "省議員",
+        "holder": "吳敦義",
+        "identitySources": [
+          [
+            "https://aa.archives.gov.tw/ELK/SearchDetailed?SystemID=MDAwNTY2MjYzOA%3D%3D",
+            "Official archival provincial council proposal metadata contains both name forms."
+          ],
+          [
+            "https://aa.archives.gov.tw/ELK/SearchDetailed?SystemID=MDAwNTYzNjg2MQ%3D%3D",
+            "Another official archived proposal contains both name forms."
+          ],
+          [
+            "https://dict.variants.moe.edu.tw/dictView.jsp?ID=18696&q=1",
+            "MOE variant dictionary confirms character relation; not a general rename."
+          ],
+          [
+            "https://ah.lib.nccu.edu.tw/bitstream/140.119/2893/1/21century.pdf#page=15",
+            "Independent NCCU publication identifies the 1989 election opponent Chen."
+          ]
+        ],
+        "tenureSources": [
+          [
+            "https://www.nantou.gov.tw/big5/introduction-history_magistrate.php",
+            "Official full county chief list, actual term 1985-12-20–1989-12-20, including acting holders."
+          ]
+        ],
+        "existingTenureProof": "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json"
+      }
+    },
+    "officialWinner": {
+      "formalEvidence": "sources/history-expansion/mayor-1989-provincial-winners-p411.json",
+      "source": {
+        "url": "https://web.cec.gov.tw/api/file/6eec22c6-99c4-482b-94b5-7ee51e52cd41.pdf",
+        "catalog": "https://web.cec.gov.tw/tpcec/article/16539",
+        "announcement_date": "1989-12-09",
+        "printed_page": 411,
+        "pdf_page": 1,
+        "sha256": "992d741ed229789225bd34a0a953533d88f28658e05b1317810725e03432fca8",
+        "partial_edition": true
+      },
+      "row": {
+        "county": "南投縣",
+        "name": "林源朗",
+        "gender": "男",
+        "votes": 135743
+      }
+    },
+    "tenure": {
+      "formalEvidence": "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json",
+      "record": {
+        "county": "南投縣",
+        "rosterCount": 3,
+        "rosterVoteSum": 269317,
+        "tenure": {
+          "holder": "吳敦義",
+          "from": "1985-12-20",
+          "until": "1989-12-20",
+          "sources": [
+            [
+              "https://www.nantou.gov.tw/big5/introduction-history_magistrate.php",
+              "縣府歷任縣長第十屆吳敦義；完整列代理及提前卸任"
+            ]
+          ]
+        },
+        "rows": [
+          {
+            "name": "林源朗",
+            "votes": 135743,
+            "number": 2,
+            "value": false,
+            "pdfPage": 9,
+            "printedPage": 119,
+            "printedCurrentOffice": "立法委員"
+          },
+          {
+            "name": "楊國平",
+            "votes": 2130,
+            "number": 3,
+            "value": false,
+            "pdfPage": 9,
+            "printedPage": 119,
+            "printedCurrentOffice": null
+          }
+        ]
+      }
+    }
+  },
+  "formal": {
+    "runtime": "history-coverage.js",
+    "archive": "sources/history-expansion/mayor-1989-secondary-staging.json",
+    "scope": {
+      "county": "南投縣",
+      "candidates": [
+        {
+          "name": "陳啟吉",
+          "votes": 131444,
+          "number": 1,
+          "party": "無黨籍",
+          "gender": "男",
+          "incumbent": false,
+          "elected": false,
+          "secondaryVoteAgreement": true,
+          "publishedStudyFields": {
+            "gender": {
+              "pdfPage": 9,
+              "printedPage": 119,
+              "source": "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json"
+            },
+            "elected": {
+              "pdfPage": 9,
+              "printedPage": 119,
+              "source": "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json"
+            }
+          },
+          "incumbentEvidence": {
+            "source": "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json",
+            "officeHolder": "吳敦義",
+            "decision": "姓名身份独立档案相互印证；投票日同一法定职位另有实际在任者。"
+          }
+        },
+        {
+          "name": "林源朗",
+          "votes": 135743,
+          "number": 2,
+          "party": "中國國民黨",
+          "gender": "男",
+          "incumbent": false,
+          "elected": true,
+          "secondaryVoteAgreement": true,
+          "incumbentEvidence": {
+            "source": "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json",
+            "officeHolder": "吳敦義",
+            "decision": "同一法定职位实际在任任期覆盖投票日；当届候选号次、姓名、票数逐键对照。并非以现职空白或上届当选记录推定。"
+          }
+        },
+        {
+          "name": "楊國平",
+          "votes": 2130,
+          "number": 3,
+          "party": "無黨籍",
+          "gender": "男",
+          "incumbent": false,
+          "elected": false,
+          "secondaryVoteAgreement": true,
+          "publishedStudyFields": {
+            "gender": {
+              "pdfPage": 9,
+              "printedPage": 119,
+              "source": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json"
+            },
+            "elected": {
+              "pdfPage": 9,
+              "printedPage": 119,
+              "source": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json"
+            }
+          },
+          "incumbentEvidence": {
+            "source": "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json",
+            "officeHolder": "吳敦義",
+            "decision": "同一法定职位实际在任任期覆盖投票日；当届候选号次、姓名、票数逐键对照。并非以现职空白或上届当选记录推定。"
+          }
+        }
+      ],
+      "sourceVoteSum": 269317,
+      "registered_voters": 343186,
+      "ballots_cast": 275278,
+      "valid_votes": 269317,
+      "invalid_votes": 5961,
+      "countyStatisticsSource": {
+        "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+        "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+        "locator": "3-8.xls 第22行",
+        "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621"
+      }
+    }
+  },
+  "checks": {
+    "candidate_count": {
+      "study": 3,
+      "yearbook": 3,
+      "formal": 3
+    },
+    "valid_votes": {
+      "sum_study": 269317,
+      "sum_formal": 269317,
+      "yearbook": 269317
+    },
+    "ballot_identity": "269317+5961=275278<=343186",
+    "winner": {
+      "study": "林源朗",
+      "official": "林源朗",
+      "yearbook": "林源朗",
+      "votes": 135743
+    },
+    "genderConflict": {
+      "publishedStudy": {
+        "male": 3,
+        "female": 0
+      },
+      "yearbookAsPrinted": {
+        "male": 2,
+        "female": 1
+      },
+      "formal": {
+        "male": 3,
+        "female": 0
+      },
+      "decision": null,
+      "resolution": "核查当届原候选登记或签章选举公报，确认县统计要览原格是否誤植或候选逐人性别差异。禁止从姓名推断性别。"
+    },
+    "runtimeCandidateFieldCompare": "V8 OpenCC读取30份固定源，试验对比仅南投状态/核验记录变化且所有候选及票务原值不变、全国全对象不变；现回溯发现额外未闭合性别汇总，撤回状态提升。"
+  },
+  "net": {
+    "votes": 0,
+    "candidates": 0,
+    "statistics": 0,
+    "coreStatusChanges": 0,
+    "mapLinks": 0
+  },
+  "next": "未结候选性别汇总矛盾需原始资料核查。"
+}

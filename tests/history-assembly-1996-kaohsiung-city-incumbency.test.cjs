@@ -34,14 +34,15 @@ test('#88: the official current-term evidence changes only three effective field
 });
 test('#88: stale vote or wrong candidate identity is rejected instead of applied',async()=>{
  const b=await load(); const proof=b.incumbentEvidence;
- assert.equal(proof.length,11);
- assert.equal(A.incumbentEvidencePaths.length,11);
+ assert.equal(proof.length,12);
+ assert.equal(A.incumbentEvidencePaths.length,12);
  assert.equal(A.incumbentEvidencePaths[5],'reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json');
  assert.equal(A.incumbentEvidencePaths[6],'reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json');
  assert.equal(A.incumbentEvidencePaths[7],'reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json');
  assert.equal(A.incumbentEvidencePaths[8],'reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json');
  assert.equal(A.incumbentEvidencePaths[9],'reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json');
  assert.equal(A.incumbentEvidencePaths[10],'reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json');
+ assert.equal(A.incumbentEvidencePaths[11],'reports/research-handoffs/20261227-assembly96-nantou-single-term.json');
  for(const [field,value] of [['votes',0],['name','同名异人']]){
   const bad=structuredClone(proof);bad[3].candidateChanges[0][field]=value;
   assert.throws(()=>A.incumbentAdjudications(b.regional,bad),/高雄市现任逐人裁定不符/);

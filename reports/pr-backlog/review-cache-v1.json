@@ -8780,7 +8780,7 @@
       "reviewedAtMain": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
       "disposition": "verified",
       "closureApproved": true,
-      "freezeApproved": false,
+      "freezeApproved": true,
       "number": 347,
       "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
       "reviewId": "20261227-pr347-original-march-source-link-online-narrow-closure",
@@ -8906,7 +8906,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -8927,6 +8927,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-pr347-adopted-original-online-closure-scope.json",
           "blob": "beb413c395bf583435c346dd83adb695038c89d6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-pr347-guarded-freeze-precondition.json",
+          "blob": "c374a3a639d68359e42ff211b8a506000e073dd3"
         }
       ],
       "review": {
@@ -8987,7 +8992,15 @@
           "e58ee4e8826503045c2352c1",
           "e8d39cb57d970084faff5da4"
         ],
-        "taskDelta": 0
+        "taskDelta": 0,
+        "narrowFreezeApproval": {
+          "scope": "Freeze only original fully adopted March textual-district source research branch after guarded preflight; all 23 legal geometry tasks retained independently, no task or result change.",
+          "fixedBranch": "research/20261207-legislative1989-march-scope-notice",
+          "fixedHead": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
+          "observedProtected": false,
+          "requiredCurrentLiveVerification": true,
+          "controller": "existing pr_dispatch.py freeze job and pr_close_batch.py"
+        }
       },
       "exclusions": [
         "No fresh direct judicial PDFs, 503 both; actual exact officially-originated archived PDF visually reread, and fixed September comparison bytes matched existing official extraction.",
@@ -15512,7 +15525,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -18505,7 +18518,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -21013,7 +21026,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+          "blob": "f782f2932b5314cde91890c735fce2d47ed03e70",
           "kind": "runtime"
         },
         {
@@ -21028,7 +21041,7 @@
         },
         {
           "path": "history-village-core.js",
-          "blob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+          "blob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
           "kind": "runtime"
         },
         {
@@ -21480,7 +21493,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+          "blob": "f782f2932b5314cde91890c735fce2d47ed03e70",
           "kind": "runtime"
         },
         {
@@ -21495,7 +21508,7 @@
         },
         {
           "path": "history-village-core.js",
-          "blob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+          "blob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
           "kind": "runtime"
         },
         {
@@ -21949,7 +21962,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+          "blob": "f782f2932b5314cde91890c735fce2d47ed03e70",
           "kind": "runtime"
         },
         {
@@ -21964,7 +21977,7 @@
         },
         {
           "path": "history-village-core.js",
-          "blob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+          "blob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
           "kind": "runtime"
         },
         {
@@ -22447,7 +22460,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+          "blob": "f782f2932b5314cde91890c735fce2d47ed03e70",
           "kind": "runtime"
         },
         {
@@ -22462,7 +22475,7 @@
         },
         {
           "path": "history-village-core.js",
-          "blob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+          "blob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
           "kind": "runtime"
         },
         {
@@ -32526,7 +32539,7 @@
         {
           "path": "history-coverage.js",
           "kind": "runtime",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "path": "history-early-seat-map.js",
@@ -33297,7 +33310,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -33612,7 +33625,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -33841,7 +33854,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -34063,7 +34076,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -34268,7 +34281,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -34585,7 +34598,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -35133,7 +35146,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -35536,7 +35549,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -35905,7 +35918,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -36252,7 +36265,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -36597,7 +36610,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -36950,7 +36963,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -37293,7 +37306,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -37570,12 +37583,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -37927,12 +37940,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -38262,12 +38275,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -38584,12 +38597,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -38888,12 +38901,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -39204,12 +39217,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -39506,12 +39519,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -39808,12 +39821,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -40115,7 +40128,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -40382,7 +40395,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -40707,7 +40720,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -41098,7 +41111,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -41365,7 +41378,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -41625,7 +41638,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -41889,7 +41902,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -42151,7 +42164,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -42415,7 +42428,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -42675,7 +42688,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -42930,7 +42943,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -43192,7 +43205,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -43447,7 +43460,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -43702,7 +43715,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -43959,7 +43972,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -44235,7 +44248,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -44436,7 +44449,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -44694,7 +44707,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -44892,7 +44905,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -45260,7 +45273,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -45440,7 +45453,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -45621,7 +45634,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -46167,7 +46180,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -46382,7 +46395,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -46598,7 +46611,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -46973,12 +46986,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -47186,12 +47199,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -47429,12 +47442,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -47636,12 +47649,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -47886,12 +47899,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+          "blob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -48114,7 +48127,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -48347,7 +48360,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -48854,7 +48867,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -49167,7 +49180,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -49480,7 +49493,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -49793,7 +49806,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -50106,7 +50119,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -50419,7 +50432,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -50732,7 +50745,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -50957,7 +50970,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -51180,7 +51193,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -51406,7 +51419,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -51623,7 +51636,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -51863,7 +51876,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -52113,7 +52126,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -52358,7 +52371,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -52608,7 +52621,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -52853,7 +52866,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -53112,7 +53125,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -53377,7 +53390,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -53637,7 +53650,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -53904,7 +53917,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -54174,7 +54187,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -54388,7 +54401,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -54619,7 +54632,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -54836,7 +54849,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -55066,7 +55079,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -55312,7 +55325,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
         },
         {
           "kind": "audit",
@@ -55499,7 +55512,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -55644,7 +55657,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -56186,7 +56199,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
           "kind": "runtime"
         },
         {
@@ -56218,6 +56231,478 @@
       "proof": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
       "exclusions": [
         "#357 signed visual variants both preserved; companion PDF and official registration & gazettes corroborate current official names, no administrative correction claimed. Additional 2024 Taichung single-page PDF fresh retrieval timed out, retain village task. Broad Taipei source verification remains open."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 313,
+      "head": "7cc4f55920b451400b265d1c36c3478274c6cef5",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-313-actual-adoption-replay",
+      "reviewedAtMain": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:313:original-delivery"
+      ],
+      "remaining": [
+        "village:by:legislative:2010-01-09:桃園县:2",
+        "village:by:legislative:2010-01-09:台中县:3",
+        "village:by:legislative:2010-01-09:台东县:all"
+      ],
+      "retainedTaskKeys": [
+        "village:by:legislative:2010-01-09:桃園县:2",
+        "village:by:legislative:2010-01-09:台中县:3",
+        "village:by:legislative:2010-01-09:台东县:all"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-legislative-by-election-20100109-acceptance.json",
+          "blob": "9553d64948760205eb1c8f28f0a0ea7079276532",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/by-election-village-reference/2011-10012/10014.json",
+          "blob": "873cdd191c3a3abe4d78eea07c5faf443cfd2234",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2010-01-09-taitung-village-results.json",
+          "blob": "203a96e1d3e45b0df8a58edf7185bcf7630e39c5",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+          "blob": "00e4f51410db837f798e85cd72377256ce5fb00a",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1403,
+        "releaseHead": "f80164251b4e5ef1e133d1bd2d22c0dadb2e9879",
+        "mergeSha": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+        "regressionRun": 52054170393,
+        "visualRun": 52054170412,
+        "pagesRun": 52056477083,
+        "verifyLiveRun": 52056479058,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+      "exclusions": [
+        "#313 original registration sex split, issue-control data not claimed formally used; no source scope inferred beyond explicit notice; legal election-day geometry unverified.",
+        "14 original source stations and 37 unmapped historical reference villages remain held."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 319,
+      "head": "3c9085fa6ad2fe94ae7184a22415ebea02580b66",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-319-actual-adoption-replay",
+      "reviewedAtMain": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Merged",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:319:original-delivery"
+      ],
+      "remaining": [
+        "village:by:legislative:2010-02-27:花蓮县:all",
+        "village:by:legislative:2010-02-27:桃園县:3",
+        "village:by:legislative:2010-02-27:新竹县:all"
+      ],
+      "retainedTaskKeys": [
+        "village:by:legislative:2010-02-27:花蓮县:all",
+        "village:by:legislative:2010-02-27:桃園县:3",
+        "village:by:legislative:2010-02-27:新竹县:all"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/by-election-combined-village-returns.json",
+          "blob": "b13d06c7b3a490741824993cfaecdec590b15a44",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2011-10012/10015-2010-hualien-groups.json",
+          "blob": "551747e1c951db7aa13fb9541f942c9fa3be7b88",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2011-10012/10015.json",
+          "blob": "a2d61fbd0b2cb46df11cabaf924e4c861e7cf2c8",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2010-hualien-village-results.json",
+          "blob": "bee12d5f4159d7b80fe1e3e41403084496aca94f",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-2010-hualien-precincts-sex-turnout.md",
+          "blob": "5420216e14f0f3e8e5e00b3f07c7fd078280c263",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/extract.py",
+          "blob": "77e44091280125ca631451733a6f0718f1514984",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/hualien-stations-001-093.json",
+          "blob": "b2f9ebf785ed2bd3b7f69547f7ca5d4892a34d38",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/hualien-stations-094-186.json",
+          "blob": "23e6619be861cc35666c52df0b1bd15b4a0b31b4",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/hualien-stations-187-277.json",
+          "blob": "6283db3c3a612c9244ae6eac752d517d62072c85",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/hualien-village-groups.json",
+          "blob": "dac9c66eaa92b298a24e821fb32587cd25d1a6ef",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/research.json",
+          "blob": "f2e209509ba612aefc07dab86d5e478fad2d7885",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+          "blob": "00e4f51410db837f798e85cd72377256ce5fb00a",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1403,
+        "releaseHead": "f80164251b4e5ef1e133d1bd2d22c0dadb2e9879",
+        "mergeSha": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+        "regressionRun": 52054170393,
+        "visualRun": 52054170412,
+        "pagesRun": 52056477083,
+        "verifyLiveRun": 52056479058,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+      "exclusions": [
+        "#319 separate sex-turnout actual voter values 30 cells remain unadopted; no duplicate credit for prior #314 registration. Hualien and Chiayi gender actual turnout remains evidence gap.",
+        "Three cross-village groups only; no split."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 320,
+      "head": "98792c0789962b0ae017668387364a11c204ab91",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-320-actual-adoption-replay",
+      "reviewedAtMain": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Merged",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:320:original-delivery"
+      ],
+      "remaining": [
+        "village:by:legislative:2010-02-27:新竹县:all",
+        "village:by:legislative:2010-02-27:嘉義县:2"
+      ],
+      "retainedTaskKeys": [
+        "village:by:legislative:2010-02-27:新竹县:all",
+        "village:by:legislative:2010-02-27:嘉義县:2"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/by-election-village-reference/2011-10012/10004.json",
+          "blob": "ebec49d9f9031bf9422d5e8a5c3bc4f73b6bbb50",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2011-10012/10010.json",
+          "blob": "dbb9d75d08888849aab03aa25ffccd204a77bd79",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2010-hsinchu-county-village-results.json",
+          "blob": "4d3e62c219457ff816c2287387514ba617ac1fa7",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2010-chiayi-d2-village-results.json",
+          "blob": "57ec56ed0f9f2676fe83983f75955fa3174e6d28",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-2010-hsinchu-chiayi-precincts.md",
+          "blob": "0051917a414a6984a06668ecd30f64f5cefe84ae",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/cy2-stations.json",
+          "blob": "5b1ca40e2263829e076215febaafbfa177f31c24",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/cy2-villages.json",
+          "blob": "17d20de8da42c1049fc0e7f26315fc43cd76c625",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/extract.py",
+          "blob": "baa6c8770f30b45e00ce7f6a10f67af7b5b4420f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/hs-stations.json",
+          "blob": "0001443efd4e832852763220702d87dcf729eb67",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/hs-villages.json",
+          "blob": "42982b1e04264d7e722ca162785ebcd170f70f24",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/research.json",
+          "blob": "4ee15e617d7ff499c1e32b0245d5a893d04e0955",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+          "blob": "00e4f51410db837f798e85cd72377256ce5fb00a",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1403,
+        "releaseHead": "f80164251b4e5ef1e133d1bd2d22c0dadb2e9879",
+        "mergeSha": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+        "regressionRun": 52054170393,
+        "visualRun": 52054170412,
+        "pagesRun": 52056477083,
+        "verifyLiveRun": 52056479058,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+      "exclusions": [
+        "#320 three Hsinchu printed glyph holds/10 stations; maintain separate issued-ballot control, not core stats."
       ],
       "review": {
         "netNew": 0,
