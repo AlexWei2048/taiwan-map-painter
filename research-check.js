@@ -21,7 +21,7 @@
   };
  }
  try{
-  const res=await fetch('./assets/research-checks.json?v=5',{cache:'no-cache'});
+  const res=await fetch('./assets/research-checks.json?v=6',{cache:'no-cache'});
   if(!res.ok)throw Error('read');
   const {base,items,tables,batches}=await res.json();
   const entries=Object.entries(items),sets=Object.values(tables);
@@ -35,7 +35,7 @@
   let group=params.has('pr')?'all':'compared',page=0;
   $('query').value=params.get('pr')?'#'+params.get('pr'):'';
   const fold=v=>v.normalize('NFKC').toLowerCase().replace(/臺/g,'台').replace(/縣/g,'县').replace(/鄉/g,'乡').replace(/鎮/g,'镇').replace(/東/g,'东').replace(/蘭/g,'兰').replace(/義/g,'义');
-  const search=new Map(entries.map(([n,v])=>[n,fold(v.title+' '+v.note+' '+(v.references||[]).flatMap(t=>t.rows.flat()).join(' ')+' '+(batches[n]||[]).map(g=>g.title+' '+g.labels.join(' ')+' '+g.rows.flat(2).join(' ')).join(' ')+' '+(tables[n]?.votes||[]).map(r=>r.slice(0,-2).join(' ')).join(' '))]));
+  const search=new Map(entries.map(([n,v])=>[n,fold(v.title+' '+(v.use||'')+' '+v.note+' '+(v.references||[]).flatMap(t=>t.rows.flat()).join(' ')+' '+(batches[n]||[]).map(g=>g.title+' '+g.labels.join(' ')+' '+g.rows.flat(2).join(' ')).join(' ')+' '+(tables[n]?.votes||[]).map(r=>r.slice(0,-2).join(' ')).join(' '))]));
   function render(){
    const term=fold($('query').value.trim());
    const rows=entries.filter(([n,v])=>(group==='all'||v.kind===group)&&(!term||term==='#'+n||term===n||(!term.startsWith('#')&&search.get(n).includes(term))));
@@ -77,6 +77,11 @@
      const aPDF=el('a','查看公报原件');aPDF.href=v.document;aPDF.target='_blank';aPDF.rel='noopener noreferrer';links.append(aPDF);
     }
     for(const t of v.references||[])table(a,'补充资料 · '+t.title,t.headers,t.rows);
+    if(v.use)a.append(el('p',v.use+'。未决字段仍待核。'));
+    for(const [label,url]of v.sources||[]){
+     if(!/^https:\/\/(?:[a-z0-9-]+\.)*gov\.tw\//i.test(url)&&url!=='https://news.tvbs.com.tw/life/402843')continue;
+     const source=el('a',label);source.href=url;source.target='_blank';source.rel='noopener noreferrer';links.append(source);
+    }
     if(v.inputs?.length){
      const box=el('details');box.append(el('summary','可复查的研究文件 · '+v.inputs.length+' 份'));
      const refs=el('div');refs.className='links';box.append(refs);

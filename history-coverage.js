@@ -5346,6 +5346,21 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    for(const k of ['选区','号次','姓名','表列政党','正式推荐','性别','现任','得票','表列当选'])hr.append(element('th',k));head.append(hr);t.append(head,body);
    for(const c of entry.earlyLegislative1989)for(const p of [...c.candidates].sort((a,b)=>b.votes-a.votes)){const tr=element('tr');for(const v of [norm(c.district),p.number??'待核',norm(p.name),p.party_as_listed?norm(p.party_as_listed):'待核',p.nomination?norm(p.nomination):'待核',p.gender??'待核',p.incumbent===true?'是':p.incumbent===false?'否':'待核',valid(p.votes)?p.votes.toLocaleString('zh-CN'):'待核',p.initialElectedVerified===true?'初次公告当选':p.elected_as_listed===true?'表列当选':p.elected_as_listed===false?'—':'待核'])tr.append(element('td',String(v)));body.append(tr)}
    wrap.append(t);panel.append(wrap);detail.append(panel);
+   if(entry.county==='全部地区'){
+    const seats=[["東北亞地區",2],["港澳地區",5],["亞洲其他地區",6],["北美洲地區",6],["中南美洲地區",1],["歐洲地區",2],["非洲地區",1],["大洋洲地區",1],["不分區",5]];
+    const box=element('details',undefined,'region-trend-disclosure');
+    box.append(element('summary','海外遴选名额 · 29 席'),element('p','按当届遴选办法附表单列，不计入区域投票或政党票。名单中两处姓名写法仍待遴选公告确认。','data-help'));
+    const table=element('table',undefined,'history-candidate-table');
+    for(const [area,count]of [['范围','名额'],...seats]){
+     const tr=element('tr'),tag=typeof count==='number'?'td':'th';
+     tr.append(element(tag,norm(area)),element(tag,String(count)));table.append(tr);
+    }
+    box.append(table);
+    for(const [label,path]of [['遴选办法及附表','https://www.president.gov.tw/Page/294/37040'],['名单异文及核对依据','./research.html?pr=299']]){
+     const a=element('a',label);a.href=path;a.target='_blank';a.rel='noopener noreferrer';box.append(a,' ');
+    }
+    detail.append(box);
+   }
    const local=entry.legislative1989LocalResearch;
    if(local?.townGroups.length||local?.localStats.length||local?.countyGroups?.length){
     const d=element('details',undefined,'region-trend-disclosure');d.append(element('summary','查看1989年新增地方档案（部分覆盖）'),element('p','分乡票只列已取得的绝对票数；地方团体票统计不作为全域票或新增席次。','data-help'));

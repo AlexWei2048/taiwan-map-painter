@@ -639,5 +639,33 @@
   }
   return c?.winner_source?{label:c.result_source_status==='official-election-register-reprint'?'当选公告记录（市志）':'当选公告',source:c.winner_source}:null;
  }
- return {scopeStart,inScope,activeManifest,winnerAnnouncementLink,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows,villageReferencePanels,combinedVillageCount,combinedVillageCase,combinedVillageReferenceRows,legacyVillageReportReference,legacyVillageReport,legacyVillageMapReference,legacyVillageMapRows};
+ // These references explain scope only. They never supply district returns or create contests.
+ const calibratedCatalogIds=new Set([
+  "by:council:2015-11-14:桃園市:12",
+  "by:council:2015-09-05:宜兰县:2",
+  "by:township:2015-07-11:桃園市:復興區",
+  "by:township:2015-03-28:彰化县:永靖鄉",
+  "by:township:2015-12-27:屏东县:鹽埔鄉",
+  "by:township:2015-09-19:屏东县:琉球鄉",
+  "by:township:2015-11-14:花莲县:秀林鄉",
+  "by:council:2016-06-25:屏东县:9",
+  "by:council:2016-01-16:台东县:12",
+  "by:township:2016-03-05:苗栗县:獅潭鄉",
+  "by:township:2016-05-28:屏东县:里港鄉",
+  "by:township:2016-04-09:屏东县:三地門鄉"
+ ]);
+ function historicalContext(id){
+  if(calibratedCatalogIds.has(id)){
+   const first=id.includes(':2015-');
+   const total=first?'2015 年议员补选 2 场、乡镇市区长补选 5 场':'2016 年上半年议员补选 2 场、乡镇市区长补选 3 场';
+   return [108,'同期补选目录核对',total+'。按县市和职务核对后，本站场次与官方汇总相符。汇总表未列逐场日期。','官方分类统计','https://web.cec.gov.tw/api/file/2d3e23ce-3e83-488f-9a50-d2c5df38e321.pdf#page='+(first?1:2)];
+  }
+  if(id==='by:township:1996-04-21:宜兰县:宜蘭市')return [108,'同期补选人数','1996 年上半年台湾省各县市共补选乡镇市长 4 人。宜兰市长是同期已知场次，另 3 人仍待定位。统计表未列姓名或日期。','第 225 次会议记录','https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf'];
+  if(/^by:council:2004-07-17:高雄市:(2|3|4|5|indigenous)$/.test(id))return [547,'全市补选统计 · 五个选区合计','选举人数 980,178 人，投票 314,318 人，投票率 32.07%。共 47 人参选，18 人当选。各区共用同一份全市统计，不能相加或据此分配各区票数。','市府统计表第 16 表','https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221667/158fe76d-9471-474b-926e-011b14c301f7.pdf#page=39'];
+  if(id==='by:township:2003-06-28:金门县:金湖鎮')return [548,'投票与送证日期','2003 年 6 月 28 日投票，李成义当选。同期报道记载 7 月 9 日送交证书，当选公告日期仍待核实。','镇公所历届镇长','https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B'];
+  if(id==='by:council:2004-02-21:宜兰县:2')return [548,'投票与就职日期','头城镇于 2004 年 2 月 21 日投票，曹乾舜当选。报道记载 3 月 5 日宣誓就职，当选公告日期仍待核实。','补选结果清册','https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1'];
+  if(['by:township:2007-04-15:彰化县:線西鄉','by:township:2000-03-18:彰化县:線西鄉'].includes(id))return [550,'同乡其他届次 · 2003 年线索','2003 年 9 月已有黄弘耀担任线西乡长的报道。当年上半年会议统计未列乡名。第 14 届补选日期、票数仍待原件，未并入本场。','第 316 次会议记录','https://web.cec.gov.tw/api/file/2d3cd323-44fa-43a8-97bc-acac9232654c.pdf#page=23'];
+  return null;
+ }
+ return {historicalContext,scopeStart,inScope,activeManifest,winnerAnnouncementLink,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows,villageReferencePanels,combinedVillageCount,combinedVillageCase,combinedVillageReferenceRows,legacyVillageReportReference,legacyVillageReport,legacyVillageMapReference,legacyVillageMapRows};
 });
