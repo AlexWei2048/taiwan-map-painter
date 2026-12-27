@@ -4808,9 +4808,14 @@ async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
     }
     add(e,'incumbent_at_election','区域候选人现任（含逐人证据裁定）',complete,cs.length,'identity',state);
     const metric=e.metrics.find(m=>m.key==='incumbent_at_election');if(metric)Object.assign(metric,{complete,total:cs.length,auditState:state,label:'区域候选人现任（含逐人证据裁定）'});
+    if(e.county===key('南投縣')&&nonIncumbents.has('03|008|02:3')){
+     const meta=nonIncumbents.get('03|008|02:3');
+     if(nonIncumbents.size!==7||complete!==2||cs.length!==11)throw Error('1996南投非现任覆盖范围错误');
+     for(const target of [e,result.all])addArchiveReview(target,[{group:'identity',label:'任期逐人证据裁定（南投县）',complete:1,total:1}],'当届公报、本人及同次选举对手独立回述仅任一届、立法院第三届履历与政大N确认湯火聖非现任；其余现任及来源冲突保留。',[A.incumbentEvidencePaths[11]],{title:'1996年南投县非现任逐人裁定',headers:['选区','号次','姓名','原镜像','裁定','证据'],rows:[[norm('南投縣第二選區'),3,norm('湯火聖'),'否','否',meta.incumbent_evidence]],links:[['本人任期回述',meta.incumbent_source],['同次选举对手回述',meta.incumbent_additional_source]]});
+    }
     if(e.county===key('雲林縣')&&nonIncumbents.has('03|009|02:1')){
      const meta=nonIncumbents.get('03|009|02:1');
-     if(nonIncumbents.size!==6||complete!==2||cs.length!==16)throw Error('1996云林非现任覆盖范围错误');
+     if(![6,7].includes(nonIncumbents.size)||complete!==2||cs.length!==16)throw Error('1996云林非现任覆盖范围错误');
      for(const target of [e,result.all])addArchiveReview(target,[{group:'identity',label:'首次从政逐人证据裁定（云林县）',complete:1,total:1}],
       '当届公报、同期报道、地方志及独立从政经历回述与政大逐人N交叉核实，蔡永常非现任；出生年异文及其余现任冲突保留。',[A.incumbentEvidencePaths[10]],{title:'1996年云林县非现任逐人裁定',headers:['选区','号次','姓名','原镜像','裁定','证据'],
       rows:[[norm('雲林縣第二選區'),1,norm('蔡永常'),'否','否',meta.incumbent_evidence]],links:[['从政经历回述',meta.incumbent_source],['官方地方志',meta.incumbent_additional_source]]});

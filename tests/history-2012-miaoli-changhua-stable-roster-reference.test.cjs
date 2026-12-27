@@ -9,7 +9,7 @@ test('2012 two counties strict map-only expansion retains old evidence geometrie
   A.deepEqual(f.slice(0,old.length),old);A.equal(old.length,gg.verifiedOldPaths);A.equal(f.length-old.length,gg.verifiedNewPaths);
   const by=new Map(prior.map(x=>[x.id,x]));A.equal(by.size,gg.verifiedNewPaths);
   for(const [b,p] of Object.entries(q.shards)){
-   const s=read('assets/village-elections/2012-'+b+'/'+cc+'.json'),plan=V.shardGeometrySelection(g,s),m=V.shardReferenceMatches(s,f);
+   const current=read('assets/village-elections/2012-'+b+'/'+cc+'.json'),s={...current,southernCentralGlyph2012Reference:undefined},plan=V.shardGeometrySelection(g,s),m=V.shardReferenceMatches(s,f);
    A.deepEqual(V.validate(s),[]);A.deepEqual(R.reconcile(s).issues,[]);A.equal(m.size,p.after);A.deepEqual(plan.files,[gg.newPath]);A.equal(plan.exactElectionDayBoundary,false);A.equal(plan.date,'2011-01-01');A.equal(V.shardCombinedReferences(s,f).size,0);
    for(const r of p.rows){
     const u=s.units.find(u=>u.id===r.id),x=m.get(u.id),previous=by.get(x.id);

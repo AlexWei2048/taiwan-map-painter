@@ -1,0 +1,4112 @@
+{
+  "schemaVersion": 1,
+  "scope": "Ledger migration proposal only; no runtime pin refresh executed, no main or ref change, no new gain claimed.",
+  "actualMain": "df4b6905ef16d57d662f11009136387bd2101942",
+  "base1404": "25c09ce9ee96f38664a4bdd1ffe23206a1df3ca2",
+  "heldCandidate": "6ae9bdd3daf500ccb6f3eb31d629152e038b0d18",
+  "ledgerBaseBlob": "7fe21c916da3faea48096b3fc731a581ccc420aa",
+  "closedActualHeads": [
+    {
+      "number": 313,
+      "state": "closed",
+      "merged": false,
+      "head": "7cc4f55920b451400b265d1c36c3478274c6cef5"
+    },
+    {
+      "number": 319,
+      "state": "closed",
+      "merged": true,
+      "head": "3c9085fa6ad2fe94ae7184a22415ebea02580b66"
+    },
+    {
+      "number": 320,
+      "state": "closed",
+      "merged": true,
+      "head": "98792c0789962b0ae017668387364a11c204ab91"
+    }
+  ],
+  "pr347": {
+    "state": "open",
+    "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
+    "retained23": [
+      "17d4ab40f7a7b4e62a36c0f8",
+      "1aeb45ca3509cca7b965dd25",
+      "22f179eb168224e08d1d1432",
+      "2f591360b6b11bc283960542",
+      "3298057d17ecead11ab2642c",
+      "46e27e49f73d5c383eae9800",
+      "48446bc0c3ce64762d875c09",
+      "5030117d796e612d214b329b",
+      "56cbf56fb1dbf5c56e6a3f9b",
+      "6bf14157ff456006ceb08ef2",
+      "76f18cae415dd544d2379582",
+      "9b00342bc5347b73ffd513eb",
+      "b3b221b8569221083a51167d",
+      "be6c51f9503a03faa812bbd4",
+      "bf21cbe876b3b3a5f94064d5",
+      "bf6fa5bf8c0f8ac8dc0979d2",
+      "bfb613cfcad9fe97796f02c8",
+      "cb7888435417f7232c8571f3",
+      "cf14adba07a873152dedb594",
+      "d6160cea80444f28ad350e19",
+      "dcb270c75bdccf282567d36a",
+      "e58ee4e8826503045c2352c1",
+      "e8d39cb57d970084faff5da4"
+    ],
+    "all23DeepEqual1404To1406": true,
+    "oldRuntimePinKept": true,
+    "guardedFreezeApprovalOnly": true
+  },
+  "dependencyRecheck": [
+    {
+      "pr": 347,
+      "path": "AGENTS.md",
+      "expected": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "actual": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+    },
+    {
+      "pr": 347,
+      "path": "docs/election-data-standard.md",
+      "expected": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "actual": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+    },
+    {
+      "pr": 347,
+      "path": "config/election-data-requirements.json",
+      "expected": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "actual": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+    },
+    {
+      "pr": 347,
+      "path": "docs/collaboration-v2.md",
+      "expected": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "actual": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+    },
+    {
+      "pr": 347,
+      "path": "docs/release-process.md",
+      "expected": "5c25a32088775c46af8451c880e0115337442b66",
+      "actual": "5c25a32088775c46af8451c880e0115337442b66"
+    },
+    {
+      "pr": 347,
+      "path": "docs/village-elections.md",
+      "expected": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "actual": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+    },
+    {
+      "pr": 347,
+      "path": "scripts/pr_review_cache.py",
+      "expected": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "actual": "bd7abec3b4459480c092edca564b7e8db839beeb"
+    },
+    {
+      "pr": 347,
+      "path": "reports/research-handoffs/20261207-legislative-1989-march-scope-notice.md",
+      "expected": "f25d738bccef0b960b39da1027f14c6c5f33b7e5",
+      "actual": "f25d738bccef0b960b39da1027f14c6c5f33b7e5"
+    },
+    {
+      "pr": 347,
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/raw/march-notice.pdf",
+      "expected": "07818322024ce3f8f8112c33f223930a349fe43d",
+      "actual": "07818322024ce3f8f8112c33f223930a349fe43d"
+    },
+    {
+      "pr": 347,
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/regions.csv",
+      "expected": "5fd769f50e7a0c6d29ec0b9b63176a831eac8a64",
+      "actual": "5fd769f50e7a0c6d29ec0b9b63176a831eac8a64"
+    },
+    {
+      "pr": 347,
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/remaining.json",
+      "expected": "56007c6ceaf3edbbc70228d17feff3c0d787075b",
+      "actual": "56007c6ceaf3edbbc70228d17feff3c0d787075b"
+    },
+    {
+      "pr": 347,
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/research-package.json",
+      "expected": "3c9faee1474b066108be1b7ea5d2e56376ea8724",
+      "actual": "3c9faee1474b066108be1b7ea5d2e56376ea8724"
+    },
+    {
+      "pr": 347,
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/scope-archive.json",
+      "expected": "cbc26ede09bfcb572b924658c72d374dfa708f44",
+      "actual": "cbc26ede09bfcb572b924658c72d374dfa708f44"
+    },
+    {
+      "pr": 347,
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/september-fixed-comparison.csv",
+      "expected": "a8373e5e1fef076530bf30a120dab037729da567",
+      "actual": "a8373e5e1fef076530bf30a120dab037729da567"
+    },
+    {
+      "pr": 347,
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/source.json",
+      "expected": "3fa26cd4fa556d9c65141988ffaf6b3fe3b58312",
+      "actual": "3fa26cd4fa556d9c65141988ffaf6b3fe3b58312"
+    },
+    {
+      "pr": 347,
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/verify.py",
+      "expected": "07de3a945f6947306d5896c8c5596614bd31d72b",
+      "actual": "07de3a945f6947306d5896c8c5596614bd31d72b"
+    },
+    {
+      "pr": 347,
+      "path": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json",
+      "expected": "98052d0867ba1212cf71dffa83b1729e43d27b7c",
+      "actual": "98052d0867ba1212cf71dffa83b1729e43d27b7c"
+    },
+    {
+      "pr": 347,
+      "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+      "expected": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354",
+      "actual": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354"
+    },
+    {
+      "pr": 347,
+      "path": "history-coverage.js",
+      "expected": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "actual": "24170d8b02ff87c511ab4968134c5255a8d281e4"
+    },
+    {
+      "pr": 347,
+      "path": "reports/research-handoffs/20261227-pr347-march-original-deliverable-narrow-proof.json",
+      "expected": "d292f0927bae5a8cd836a63974dbdbacc7d0420d",
+      "actual": "d292f0927bae5a8cd836a63974dbdbacc7d0420d"
+    },
+    {
+      "pr": 347,
+      "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+      "expected": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+      "actual": "b919f2b350d6c71414e47fcf167a7c70eb112a59"
+    },
+    {
+      "pr": 347,
+      "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+      "expected": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+      "actual": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97"
+    },
+    {
+      "pr": 347,
+      "path": "reports/research-handoffs/20261227-pr347-adopted-original-online-closure-scope.json",
+      "expected": "beb413c395bf583435c346dd83adb695038c89d6",
+      "actual": "beb413c395bf583435c346dd83adb695038c89d6"
+    },
+    {
+      "pr": 347,
+      "path": "reports/research-handoffs/20261227-pr347-guarded-freeze-precondition.json",
+      "expected": "c374a3a639d68359e42ff211b8a506000e073dd3",
+      "actual": null
+    },
+    {
+      "pr": 313,
+      "path": "AGENTS.md",
+      "expected": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "actual": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+    },
+    {
+      "pr": 313,
+      "path": "docs/election-data-standard.md",
+      "expected": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "actual": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+    },
+    {
+      "pr": 313,
+      "path": "config/election-data-requirements.json",
+      "expected": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "actual": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+    },
+    {
+      "pr": 313,
+      "path": "docs/collaboration-v2.md",
+      "expected": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "actual": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+    },
+    {
+      "pr": 313,
+      "path": "docs/release-process.md",
+      "expected": "5c25a32088775c46af8451c880e0115337442b66",
+      "actual": "5c25a32088775c46af8451c880e0115337442b66"
+    },
+    {
+      "pr": 313,
+      "path": "docs/village-elections.md",
+      "expected": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "actual": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+    },
+    {
+      "pr": 313,
+      "path": "scripts/pr_review_cache.py",
+      "expected": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "actual": "bd7abec3b4459480c092edca564b7e8db839beeb"
+    },
+    {
+      "pr": 313,
+      "path": "history-by-election-core.js",
+      "expected": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "actual": "d7606b6a61b5c2fef4f8174929d04eca3acc5601"
+    },
+    {
+      "pr": 313,
+      "path": "history-by-election-ui.js",
+      "expected": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "actual": "31f1a752d232d7e72b5ab6c56f033790691c50f6"
+    },
+    {
+      "pr": 313,
+      "path": "assets/history-by-elections.json",
+      "expected": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "actual": "518a56729fc7b67518ad329ba40dffb0ec97760a"
+    },
+    {
+      "pr": 313,
+      "path": "reports/village-by-election-queue.json",
+      "expected": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "actual": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+    },
+    {
+      "pr": 313,
+      "path": "reports/by-election-backfill-queue.json",
+      "expected": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "actual": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+    },
+    {
+      "pr": 313,
+      "path": "reports/research-handoffs/20261207-legislative-by-election-20100109-acceptance.json",
+      "expected": "9553d64948760205eb1c8f28f0a0ea7079276532",
+      "actual": "9553d64948760205eb1c8f28f0a0ea7079276532"
+    },
+    {
+      "pr": 313,
+      "path": "sources/history-by-election-gazette-returns.json",
+      "expected": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+      "actual": "6dfb8ea3d981c2af837bd20b8b795b98448310e1"
+    },
+    {
+      "pr": 313,
+      "path": "assets/by-election-village-reference/2011-10012/10014.json",
+      "expected": "873cdd191c3a3abe4d78eea07c5faf443cfd2234",
+      "actual": "873cdd191c3a3abe4d78eea07c5faf443cfd2234"
+    },
+    {
+      "pr": 313,
+      "path": "assets/historical-by-election-returns/2010-01-09-taitung-village-results.json",
+      "expected": "203a96e1d3e45b0df8a58edf7185bcf7630e39c5",
+      "actual": "203a96e1d3e45b0df8a58edf7185bcf7630e39c5"
+    },
+    {
+      "pr": 313,
+      "path": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+      "expected": "00e4f51410db837f798e85cd72377256ce5fb00a",
+      "actual": null
+    },
+    {
+      "pr": 319,
+      "path": "AGENTS.md",
+      "expected": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "actual": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+    },
+    {
+      "pr": 319,
+      "path": "docs/election-data-standard.md",
+      "expected": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "actual": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+    },
+    {
+      "pr": 319,
+      "path": "config/election-data-requirements.json",
+      "expected": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "actual": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+    },
+    {
+      "pr": 319,
+      "path": "docs/collaboration-v2.md",
+      "expected": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "actual": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+    },
+    {
+      "pr": 319,
+      "path": "docs/release-process.md",
+      "expected": "5c25a32088775c46af8451c880e0115337442b66",
+      "actual": "5c25a32088775c46af8451c880e0115337442b66"
+    },
+    {
+      "pr": 319,
+      "path": "docs/village-elections.md",
+      "expected": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "actual": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+    },
+    {
+      "pr": 319,
+      "path": "scripts/pr_review_cache.py",
+      "expected": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "actual": "bd7abec3b4459480c092edca564b7e8db839beeb"
+    },
+    {
+      "pr": 319,
+      "path": "history-by-election-core.js",
+      "expected": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "actual": "d7606b6a61b5c2fef4f8174929d04eca3acc5601"
+    },
+    {
+      "pr": 319,
+      "path": "history-by-election-ui.js",
+      "expected": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "actual": "31f1a752d232d7e72b5ab6c56f033790691c50f6"
+    },
+    {
+      "pr": 319,
+      "path": "assets/history-by-elections.json",
+      "expected": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "actual": "518a56729fc7b67518ad329ba40dffb0ec97760a"
+    },
+    {
+      "pr": 319,
+      "path": "reports/village-by-election-queue.json",
+      "expected": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "actual": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+    },
+    {
+      "pr": 319,
+      "path": "reports/by-election-backfill-queue.json",
+      "expected": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "actual": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+    },
+    {
+      "pr": 319,
+      "path": "assets/by-election-combined-village-returns.json",
+      "expected": "b13d06c7b3a490741824993cfaecdec590b15a44",
+      "actual": "b13d06c7b3a490741824993cfaecdec590b15a44"
+    },
+    {
+      "pr": 319,
+      "path": "assets/by-election-village-reference/2011-10012/10015-2010-hualien-groups.json",
+      "expected": "551747e1c951db7aa13fb9541f942c9fa3be7b88",
+      "actual": "551747e1c951db7aa13fb9541f942c9fa3be7b88"
+    },
+    {
+      "pr": 319,
+      "path": "assets/by-election-village-reference/2011-10012/10015.json",
+      "expected": "a2d61fbd0b2cb46df11cabaf924e4c861e7cf2c8",
+      "actual": "a2d61fbd0b2cb46df11cabaf924e4c861e7cf2c8"
+    },
+    {
+      "pr": 319,
+      "path": "assets/historical-by-election-returns/2010-hualien-village-results.json",
+      "expected": "bee12d5f4159d7b80fe1e3e41403084496aca94f",
+      "actual": "bee12d5f4159d7b80fe1e3e41403084496aca94f"
+    },
+    {
+      "pr": 319,
+      "path": "reports/research-handoffs/20261207-2010-hualien-precincts-sex-turnout.md",
+      "expected": "5420216e14f0f3e8e5e00b3f07c7fd078280c263",
+      "actual": "5420216e14f0f3e8e5e00b3f07c7fd078280c263"
+    },
+    {
+      "pr": 319,
+      "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/extract.py",
+      "expected": "77e44091280125ca631451733a6f0718f1514984",
+      "actual": "77e44091280125ca631451733a6f0718f1514984"
+    },
+    {
+      "pr": 319,
+      "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/hualien-stations-001-093.json",
+      "expected": "b2f9ebf785ed2bd3b7f69547f7ca5d4892a34d38",
+      "actual": "b2f9ebf785ed2bd3b7f69547f7ca5d4892a34d38"
+    },
+    {
+      "pr": 319,
+      "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/hualien-stations-094-186.json",
+      "expected": "23e6619be861cc35666c52df0b1bd15b4a0b31b4",
+      "actual": "23e6619be861cc35666c52df0b1bd15b4a0b31b4"
+    },
+    {
+      "pr": 319,
+      "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/hualien-stations-187-277.json",
+      "expected": "6283db3c3a612c9244ae6eac752d517d62072c85",
+      "actual": "6283db3c3a612c9244ae6eac752d517d62072c85"
+    },
+    {
+      "pr": 319,
+      "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/hualien-village-groups.json",
+      "expected": "dac9c66eaa92b298a24e821fb32587cd25d1a6ef",
+      "actual": "dac9c66eaa92b298a24e821fb32587cd25d1a6ef"
+    },
+    {
+      "pr": 319,
+      "path": "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/research.json",
+      "expected": "f2e209509ba612aefc07dab86d5e478fad2d7885",
+      "actual": "f2e209509ba612aefc07dab86d5e478fad2d7885"
+    },
+    {
+      "pr": 319,
+      "path": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+      "expected": "00e4f51410db837f798e85cd72377256ce5fb00a",
+      "actual": null
+    },
+    {
+      "pr": 320,
+      "path": "AGENTS.md",
+      "expected": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "actual": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+    },
+    {
+      "pr": 320,
+      "path": "docs/election-data-standard.md",
+      "expected": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "actual": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+    },
+    {
+      "pr": 320,
+      "path": "config/election-data-requirements.json",
+      "expected": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "actual": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+    },
+    {
+      "pr": 320,
+      "path": "docs/collaboration-v2.md",
+      "expected": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "actual": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+    },
+    {
+      "pr": 320,
+      "path": "docs/release-process.md",
+      "expected": "5c25a32088775c46af8451c880e0115337442b66",
+      "actual": "5c25a32088775c46af8451c880e0115337442b66"
+    },
+    {
+      "pr": 320,
+      "path": "docs/village-elections.md",
+      "expected": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "actual": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+    },
+    {
+      "pr": 320,
+      "path": "scripts/pr_review_cache.py",
+      "expected": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "actual": "bd7abec3b4459480c092edca564b7e8db839beeb"
+    },
+    {
+      "pr": 320,
+      "path": "history-by-election-core.js",
+      "expected": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "actual": "d7606b6a61b5c2fef4f8174929d04eca3acc5601"
+    },
+    {
+      "pr": 320,
+      "path": "history-by-election-ui.js",
+      "expected": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "actual": "31f1a752d232d7e72b5ab6c56f033790691c50f6"
+    },
+    {
+      "pr": 320,
+      "path": "assets/history-by-elections.json",
+      "expected": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "actual": "518a56729fc7b67518ad329ba40dffb0ec97760a"
+    },
+    {
+      "pr": 320,
+      "path": "reports/village-by-election-queue.json",
+      "expected": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "actual": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+    },
+    {
+      "pr": 320,
+      "path": "reports/by-election-backfill-queue.json",
+      "expected": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "actual": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+    },
+    {
+      "pr": 320,
+      "path": "assets/by-election-village-reference/2011-10012/10004.json",
+      "expected": "ebec49d9f9031bf9422d5e8a5c3bc4f73b6bbb50",
+      "actual": "ebec49d9f9031bf9422d5e8a5c3bc4f73b6bbb50"
+    },
+    {
+      "pr": 320,
+      "path": "assets/by-election-village-reference/2011-10012/10010.json",
+      "expected": "dbb9d75d08888849aab03aa25ffccd204a77bd79",
+      "actual": "dbb9d75d08888849aab03aa25ffccd204a77bd79"
+    },
+    {
+      "pr": 320,
+      "path": "assets/historical-by-election-returns/2010-hsinchu-county-village-results.json",
+      "expected": "4d3e62c219457ff816c2287387514ba617ac1fa7",
+      "actual": "4d3e62c219457ff816c2287387514ba617ac1fa7"
+    },
+    {
+      "pr": 320,
+      "path": "assets/historical-by-election-returns/2010-chiayi-d2-village-results.json",
+      "expected": "57ec56ed0f9f2676fe83983f75955fa3174e6d28",
+      "actual": "57ec56ed0f9f2676fe83983f75955fa3174e6d28"
+    },
+    {
+      "pr": 320,
+      "path": "reports/research-handoffs/20261207-2010-hsinchu-chiayi-precincts.md",
+      "expected": "0051917a414a6984a06668ecd30f64f5cefe84ae",
+      "actual": "0051917a414a6984a06668ecd30f64f5cefe84ae"
+    },
+    {
+      "pr": 320,
+      "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/cy2-stations.json",
+      "expected": "5b1ca40e2263829e076215febaafbfa177f31c24",
+      "actual": "5b1ca40e2263829e076215febaafbfa177f31c24"
+    },
+    {
+      "pr": 320,
+      "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/cy2-villages.json",
+      "expected": "17d20de8da42c1049fc0e7f26315fc43cd76c625",
+      "actual": "17d20de8da42c1049fc0e7f26315fc43cd76c625"
+    },
+    {
+      "pr": 320,
+      "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/extract.py",
+      "expected": "baa6c8770f30b45e00ce7f6a10f67af7b5b4420f",
+      "actual": "baa6c8770f30b45e00ce7f6a10f67af7b5b4420f"
+    },
+    {
+      "pr": 320,
+      "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/hs-stations.json",
+      "expected": "0001443efd4e832852763220702d87dcf729eb67",
+      "actual": "0001443efd4e832852763220702d87dcf729eb67"
+    },
+    {
+      "pr": 320,
+      "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/hs-villages.json",
+      "expected": "42982b1e04264d7e722ca162785ebcd170f70f24",
+      "actual": "42982b1e04264d7e722ca162785ebcd170f70f24"
+    },
+    {
+      "pr": 320,
+      "path": "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/research.json",
+      "expected": "4ee15e617d7ff499c1e32b0245d5a893d04e0955",
+      "actual": "4ee15e617d7ff499c1e32b0245d5a893d04e0955"
+    },
+    {
+      "pr": 320,
+      "path": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+      "expected": "00e4f51410db837f798e85cd72377256ce5fb00a",
+      "actual": null
+    }
+  ],
+  "allCurrentTasks": {
+    "previous": 5461,
+    "current": 5454,
+    "actualUniqueReferenced": 1018,
+    "actualReferencedOccurrences": 1906,
+    "noReferencedRemovedOrChanged": true,
+    "removedIds": [
+      "1700f5cc08b6a42c1d40d1f1",
+      "1a72730b4c766b4de1db8363",
+      "3ed38d08fb6be8eeae2ecd64",
+      "6ba421e7f01a9724d2121bc3",
+      "c7bcd56da85f339fbcb88bb0",
+      "2352f3f3cc58b1095a229cb1",
+      "c277d388a9cb80b016b7747b"
+    ],
+    "perReceipt": [
+      {
+        "number": 86,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 87,
+        "gone": [],
+        "changed": [],
+        "keys": 3
+      },
+      {
+        "number": 88,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 108,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 112,
+        "gone": [],
+        "changed": [],
+        "keys": 39
+      },
+      {
+        "number": 121,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 124,
+        "gone": [],
+        "changed": [],
+        "keys": 41
+      },
+      {
+        "number": 125,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 127,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 131,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 147,
+        "gone": [],
+        "changed": [],
+        "keys": 4
+      },
+      {
+        "number": 154,
+        "gone": [],
+        "changed": [],
+        "keys": 10
+      },
+      {
+        "number": 159,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 161,
+        "gone": [],
+        "changed": [],
+        "keys": 8
+      },
+      {
+        "number": 164,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 165,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 166,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 167,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 169,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 170,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 171,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 172,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 173,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 174,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 175,
+        "gone": [],
+        "changed": [],
+        "keys": 13
+      },
+      {
+        "number": 176,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 177,
+        "gone": [],
+        "changed": [],
+        "keys": 27
+      },
+      {
+        "number": 182,
+        "gone": [],
+        "changed": [],
+        "keys": 19
+      },
+      {
+        "number": 184,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 189,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 190,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 192,
+        "gone": [],
+        "changed": [],
+        "keys": 5
+      },
+      {
+        "number": 199,
+        "gone": [],
+        "changed": [],
+        "keys": 6
+      },
+      {
+        "number": 286,
+        "gone": [],
+        "changed": [],
+        "keys": 4
+      },
+      {
+        "number": 293,
+        "gone": [],
+        "changed": [],
+        "keys": 14
+      },
+      {
+        "number": 294,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 297,
+        "gone": [],
+        "changed": [],
+        "keys": 27
+      },
+      {
+        "number": 298,
+        "gone": [],
+        "changed": [],
+        "keys": 15
+      },
+      {
+        "number": 301,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 310,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 314,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 323,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 335,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 337,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 338,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 339,
+        "gone": [],
+        "changed": [],
+        "keys": 5
+      },
+      {
+        "number": 343,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 344,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 345,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 347,
+        "gone": [],
+        "changed": [],
+        "keys": 23
+      },
+      {
+        "number": 362,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 365,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 371,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 377,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 379,
+        "gone": [],
+        "changed": [],
+        "keys": 4
+      },
+      {
+        "number": 383,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 389,
+        "gone": [],
+        "changed": [],
+        "keys": 55
+      },
+      {
+        "number": 390,
+        "gone": [],
+        "changed": [],
+        "keys": 55
+      },
+      {
+        "number": 391,
+        "gone": [],
+        "changed": [],
+        "keys": 55
+      },
+      {
+        "number": 396,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 400,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 403,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 406,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 409,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 410,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 411,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 413,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 414,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 418,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 419,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 436,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 453,
+        "gone": [],
+        "changed": [],
+        "keys": 12
+      },
+      {
+        "number": 454,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 456,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 459,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 461,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 463,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 474,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 476,
+        "gone": [],
+        "changed": [],
+        "keys": 11
+      },
+      {
+        "number": 483,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 484,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 490,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 497,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 515,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 551,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 552,
+        "gone": [],
+        "changed": [],
+        "keys": 18
+      },
+      {
+        "number": 553,
+        "gone": [],
+        "changed": [],
+        "keys": 18
+      },
+      {
+        "number": 557,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 560,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 564,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 569,
+        "gone": [],
+        "changed": [],
+        "keys": 6
+      },
+      {
+        "number": 570,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 571,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 572,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 576,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 604,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 605,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 606,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 614,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 615,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 619,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 620,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 622,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 624,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 627,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 632,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 637,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 638,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 639,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 641,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 642,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 655,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 761,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 777,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 786,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 790,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 798,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 803,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 806,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 811,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 814,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 815,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 816,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 817,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 820,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 822,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 824,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 825,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 826,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 828,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 829,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 830,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 831,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 832,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 833,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 834,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 835,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 836,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 837,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 838,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 841,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 842,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 843,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 844,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 845,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 847,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 848,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 850,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 851,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 852,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 853,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 854,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 855,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 856,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 857,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 858,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 859,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 860,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 861,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 864,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 865,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 868,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 869,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 871,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 873,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 882,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 883,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 887,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 889,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 899,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 303,
+        "gone": [],
+        "changed": [],
+        "keys": 4
+      },
+      {
+        "number": 306,
+        "gone": [],
+        "changed": [],
+        "keys": 21
+      },
+      {
+        "number": 346,
+        "gone": [],
+        "changed": [],
+        "keys": 26
+      },
+      {
+        "number": 350,
+        "gone": [],
+        "changed": [],
+        "keys": 26
+      },
+      {
+        "number": 352,
+        "gone": [],
+        "changed": [],
+        "keys": 6
+      },
+      {
+        "number": 168,
+        "gone": [],
+        "changed": [],
+        "keys": 12
+      },
+      {
+        "number": 518,
+        "gone": [],
+        "changed": [],
+        "keys": 10
+      },
+      {
+        "number": 522,
+        "gone": [],
+        "changed": [],
+        "keys": 10
+      },
+      {
+        "number": 530,
+        "gone": [],
+        "changed": [],
+        "keys": 4
+      },
+      {
+        "number": 563,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 568,
+        "gone": [],
+        "changed": [],
+        "keys": 4
+      },
+      {
+        "number": 600,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 73,
+        "gone": [],
+        "changed": [],
+        "keys": 60
+      },
+      {
+        "number": 74,
+        "gone": [],
+        "changed": [],
+        "keys": 49
+      },
+      {
+        "number": 75,
+        "gone": [],
+        "changed": [],
+        "keys": 32
+      },
+      {
+        "number": 77,
+        "gone": [],
+        "changed": [],
+        "keys": 21
+      },
+      {
+        "number": 79,
+        "gone": [],
+        "changed": [],
+        "keys": 20
+      },
+      {
+        "number": 81,
+        "gone": [],
+        "changed": [],
+        "keys": 24
+      },
+      {
+        "number": 82,
+        "gone": [],
+        "changed": [],
+        "keys": 19
+      },
+      {
+        "number": 181,
+        "gone": [],
+        "changed": [],
+        "keys": 6
+      },
+      {
+        "number": 285,
+        "gone": [],
+        "changed": [],
+        "keys": 31
+      },
+      {
+        "number": 287,
+        "gone": [],
+        "changed": [],
+        "keys": 20
+      },
+      {
+        "number": 288,
+        "gone": [],
+        "changed": [],
+        "keys": 16
+      },
+      {
+        "number": 290,
+        "gone": [],
+        "changed": [],
+        "keys": 7
+      },
+      {
+        "number": 106,
+        "gone": [],
+        "changed": [],
+        "keys": 13
+      },
+      {
+        "number": 185,
+        "gone": [],
+        "changed": [],
+        "keys": 6
+      },
+      {
+        "number": 279,
+        "gone": [],
+        "changed": [],
+        "keys": 6
+      },
+      {
+        "number": 217,
+        "gone": [],
+        "changed": [],
+        "keys": 36
+      },
+      {
+        "number": 218,
+        "gone": [],
+        "changed": [],
+        "keys": 7
+      },
+      {
+        "number": 219,
+        "gone": [],
+        "changed": [],
+        "keys": 36
+      },
+      {
+        "number": 220,
+        "gone": [],
+        "changed": [],
+        "keys": 64
+      },
+      {
+        "number": 222,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 223,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 224,
+        "gone": [],
+        "changed": [],
+        "keys": 3
+      },
+      {
+        "number": 226,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 227,
+        "gone": [],
+        "changed": [],
+        "keys": 3
+      },
+      {
+        "number": 228,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 229,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 230,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 233,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 234,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 235,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 51,
+        "gone": [],
+        "changed": [],
+        "keys": 4
+      },
+      {
+        "number": 53,
+        "gone": [],
+        "changed": [],
+        "keys": 4
+      },
+      {
+        "number": 54,
+        "gone": [],
+        "changed": [],
+        "keys": 35
+      },
+      {
+        "number": 84,
+        "gone": [],
+        "changed": [],
+        "keys": 10
+      },
+      {
+        "number": 104,
+        "gone": [],
+        "changed": [],
+        "keys": 4
+      },
+      {
+        "number": 107,
+        "gone": [],
+        "changed": [],
+        "keys": 7
+      },
+      {
+        "number": 110,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 148,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 203,
+        "gone": [],
+        "changed": [],
+        "keys": 78
+      },
+      {
+        "number": 274,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 275,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 277,
+        "gone": [],
+        "changed": [],
+        "keys": 4
+      },
+      {
+        "number": 278,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 280,
+        "gone": [],
+        "changed": [],
+        "keys": 16
+      },
+      {
+        "number": 281,
+        "gone": [],
+        "changed": [],
+        "keys": 10
+      },
+      {
+        "number": 282,
+        "gone": [],
+        "changed": [],
+        "keys": 25
+      },
+      {
+        "number": 283,
+        "gone": [],
+        "changed": [],
+        "keys": 7
+      },
+      {
+        "number": 284,
+        "gone": [],
+        "changed": [],
+        "keys": 26
+      },
+      {
+        "number": 291,
+        "gone": [],
+        "changed": [],
+        "keys": 15
+      },
+      {
+        "number": 292,
+        "gone": [],
+        "changed": [],
+        "keys": 15
+      },
+      {
+        "number": 582,
+        "gone": [],
+        "changed": [],
+        "keys": 10
+      },
+      {
+        "number": 134,
+        "gone": [],
+        "changed": [],
+        "keys": 55
+      },
+      {
+        "number": 136,
+        "gone": [],
+        "changed": [],
+        "keys": 55
+      },
+      {
+        "number": 138,
+        "gone": [],
+        "changed": [],
+        "keys": 55
+      },
+      {
+        "number": 140,
+        "gone": [],
+        "changed": [],
+        "keys": 55
+      },
+      {
+        "number": 141,
+        "gone": [],
+        "changed": [],
+        "keys": 55
+      },
+      {
+        "number": 143,
+        "gone": [],
+        "changed": [],
+        "keys": 55
+      },
+      {
+        "number": 145,
+        "gone": [],
+        "changed": [],
+        "keys": 55
+      },
+      {
+        "number": 146,
+        "gone": [],
+        "changed": [],
+        "keys": 11
+      },
+      {
+        "number": 150,
+        "gone": [],
+        "changed": [],
+        "keys": 9
+      },
+      {
+        "number": 151,
+        "gone": [],
+        "changed": [],
+        "keys": 9
+      },
+      {
+        "number": 152,
+        "gone": [],
+        "changed": [],
+        "keys": 7
+      },
+      {
+        "number": 240,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 241,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 244,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 245,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 246,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 268,
+        "gone": [],
+        "changed": [],
+        "keys": 3
+      },
+      {
+        "number": 270,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 271,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 272,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 273,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      },
+      {
+        "number": 153,
+        "gone": [],
+        "changed": [],
+        "keys": 10
+      },
+      {
+        "number": 197,
+        "gone": [],
+        "changed": [],
+        "keys": 3
+      },
+      {
+        "number": 253,
+        "gone": [],
+        "changed": [],
+        "keys": 2
+      },
+      {
+        "number": 255,
+        "gone": [],
+        "changed": [],
+        "keys": 6
+      },
+      {
+        "number": 257,
+        "gone": [],
+        "changed": [],
+        "keys": 9
+      },
+      {
+        "number": 236,
+        "gone": [],
+        "changed": [],
+        "keys": 10
+      },
+      {
+        "number": 238,
+        "gone": [],
+        "changed": [],
+        "keys": 9
+      },
+      {
+        "number": 249,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 308,
+        "gone": [],
+        "changed": [],
+        "keys": 3
+      },
+      {
+        "number": 336,
+        "gone": [],
+        "changed": [],
+        "keys": 0
+      },
+      {
+        "number": 357,
+        "gone": [],
+        "changed": [],
+        "keys": 1
+      }
+    ]
+  },
+  "runtimePinProposal": [
+    {
+      "number": 347,
+      "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
+      "reviewId": "20261227-pr347-original-march-source-link-online-narrow-closure",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 564,
+      "head": "d2360d809b6e86d2f05c45d89e44256bf28e7525",
+      "reviewId": "20261226-priority47-part2-564",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 642,
+      "head": "ffa9b254f112ff39d663c45d3fc024ea31738484",
+      "reviewId": "20261226-closed-scope-reuse-642",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "reviewId": "20261219-814-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "heldCandidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "reviewId": "20261219-814-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "heldCandidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "reviewId": "20261219-815-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "heldCandidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "reviewId": "20261219-815-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "heldCandidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "reviewId": "20261219-816-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "heldCandidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "reviewId": "20261219-816-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "heldCandidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "reviewId": "20261219-817-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "heldCandidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "reviewId": "20261219-817-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "heldCandidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 346,
+      "head": "055078b39865e7137268eb913affff30144c7862",
+      "reviewId": "20261226-priority47-part4-346",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 168,
+      "head": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+      "reviewId": "20261226-168-original-delivery-acceptance",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 518,
+      "head": "b5f0d961a703077a6ad9539c67c97f5ac8386183",
+      "reviewId": "20261226-priority47-part5-518",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 522,
+      "head": "937fe17b87724a3f0870e514f0870355a70745e4",
+      "reviewId": "20261226-priority47-part5-522",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 530,
+      "head": "17a1d43e5c9cd95aee9ba6b241a00cec0afb57d6",
+      "reviewId": "20261226-priority47-part5-530",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 563,
+      "head": "4ec034235549522bcc5d43126000244e5c255476",
+      "reviewId": "20261226-priority47-part5-563",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 568,
+      "head": "e03cb1d1f8587ed4838a98e0016a039150a81bd6",
+      "reviewId": "20261226-priority47-part5-568",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 73,
+      "head": "74369867f73ad7c66305768c5593264e36504613",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-73",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 74,
+      "head": "8339f4482c5f5a7e9f2ad8733a62f480ba986075",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-74",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 75,
+      "head": "5d57a899ab4fa65a76849c1d1de202f6ceb1fdd8",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-75",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 77,
+      "head": "32c50c44447a35b0d6e8810fdae8dad33625b887",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-77",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 79,
+      "head": "75836e068e2e3d043b5b8f25c24bf2b5e2da3acd",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-79",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 81,
+      "head": "77623179bd7305bfd1a65b4c7e46497caedc64b7",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-81",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 82,
+      "head": "8828383a3c75db15fe7882a925d7ddf444cbbef6",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-82",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 285,
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 285,
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 287,
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 287,
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 288,
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 288,
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 290,
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 290,
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 106,
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 106,
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 185,
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 185,
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 217,
+      "head": "f108895de7c3a2280b32866726331fea28f508fb",
+      "reviewId": "20261226-closed-2009-2010-original-scope-217",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 218,
+      "head": "003d23308af4881762b9ef4be0dac92edddab103",
+      "reviewId": "20261226-closed-2009-2010-original-scope-218",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 219,
+      "head": "467a0387eb70b91f639918ea857364fade5f1996",
+      "reviewId": "20261226-closed-2009-2010-original-scope-219",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 220,
+      "head": "c92711d133859c68be6c54416db3c33ec6f70a92",
+      "reviewId": "20261226-closed-2009-2010-original-scope-220",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 222,
+      "head": "30bdbc9df8f68b6cb0dc56f78e128a181a059593",
+      "reviewId": "20261226-closed-2009-2010-original-scope-222",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 223,
+      "head": "7ba16f9c24b732aa19ce7d157dd413e77bc34fac",
+      "reviewId": "20261226-closed-2009-2010-original-scope-223",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 224,
+      "head": "da59e6ed8560ac558ceb4fd18e1ff1a2746dcb0d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-224",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 226,
+      "head": "3c086d989c42051f65ccad763363405bd13025c2",
+      "reviewId": "20261226-closed-2009-2010-original-scope-226",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 227,
+      "head": "d0a77f63afbbde2fbbfd58fb542de3835af2aea5",
+      "reviewId": "20261226-closed-2009-2010-original-scope-227",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 228,
+      "head": "1fe2b907fa597e9bc6c3716b53f94d2aae667300",
+      "reviewId": "20261226-closed-2009-2010-original-scope-228",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 229,
+      "head": "c6e8b64134a4e4b3bf3ef6bf168f5f0bcaa28e38",
+      "reviewId": "20261226-closed-2009-2010-original-scope-229",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 230,
+      "head": "e6669a13378749ed1672e3609c96db96cfa1a676",
+      "reviewId": "20261226-closed-2009-2010-original-scope-230",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 233,
+      "head": "e8f425810344ccf0f609ebebd0ae9f3091d37c9d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-233",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 234,
+      "head": "8b0a7e2bf4642e765b75a6ff9ba02271c186d173",
+      "reviewId": "20261226-closed-2009-2010-original-scope-234",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 235,
+      "head": "9d7a61c654cf0642275181b147ada7411e934838",
+      "reviewId": "20261226-closed-2009-2010-original-scope-235",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 51,
+      "head": "f6c234a3b312351921b925ba1fa8169da964cc9d",
+      "reviewId": "20261226-priority47-remaining-scope-51",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 53,
+      "head": "4da4a0326b63561fd0e7b7e4f4bc8c019cf0c414",
+      "reviewId": "20261226-priority47-remaining-scope-53",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 54,
+      "head": "2f26cc57c90deaf41faabecbedfa5321efa6d63a",
+      "reviewId": "20261226-priority47-remaining-scope-54",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 84,
+      "head": "468a5b5651654e13c377c052003c86769ce19466",
+      "reviewId": "20261226-priority47-remaining-scope-84",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 107,
+      "head": "d5ba85fca71737af4b2d23d27be5d2406b802925",
+      "reviewId": "20261226-priority47-remaining-scope-107",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 110,
+      "head": "02a01878a237c25abf8a6782e14dbbe4ca85170e",
+      "reviewId": "20261226-priority47-remaining-scope-110",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 148,
+      "head": "2fc675b61d940800446d684c5fc4b1d21e6d58e6",
+      "reviewId": "20261226-priority47-remaining-scope-148",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 274,
+      "head": "16b67c32a11c3dd97e52d48f2bc015857d8dc9c7",
+      "reviewId": "20261226-priority47-remaining-scope-274",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 275,
+      "head": "64171d248013bdb7300573ff2c0bba3718240115",
+      "reviewId": "20261226-priority47-remaining-scope-275",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 277,
+      "head": "b6e2eca235103fc4c716ee912b54855aa7e50ead",
+      "reviewId": "20261226-priority47-remaining-scope-277",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 280,
+      "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 280,
+      "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 281,
+      "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 281,
+      "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 282,
+      "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 282,
+      "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 283,
+      "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 283,
+      "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 284,
+      "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "heldCandidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 284,
+      "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 291,
+      "head": "ac7bb56e960e1466e39229c12ab4f602cc8486d6",
+      "reviewId": "20261226-priority47-remaining-scope-291",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 292,
+      "head": "81fa6008e1ca81564196dc23dbe7440a644a99e6",
+      "reviewId": "20261226-priority47-remaining-scope-292",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 134,
+      "head": "c543797ce1fc02faa6cf407b9cf54cb29bb30ca0",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-134",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 136,
+      "head": "ce1f742126a015e94e4fc14574bebb685e75e23a",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-136",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 138,
+      "head": "2cd26fe59aa82b553a0517e59cf3fdb5893a0e0f",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-138",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 140,
+      "head": "b84c230d4f965c9fa229e04a37b35c11d5047be5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-140",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 141,
+      "head": "dd659e7a06937db5b9e6f633c9c7be227d46356e",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-141",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 143,
+      "head": "6ef99432997954fc8f3326bd0f062c26f092fc23",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-143",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 145,
+      "head": "ee91727324d2fba726a9639d80f5cde6e444ca77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-145",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 146,
+      "head": "379b9fc9e7376837307cce5684bd4036ce095878",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-146",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 150,
+      "head": "ac6382cc1cb5d4de19b1e26f8d3d0291438423a5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-150",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 151,
+      "head": "48bf5d0679f7f8fd5c634fbbf0b70d0946bd4bd9",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-151",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 152,
+      "head": "07c8df6b290b634a7f0458c407f4b40ce1df5d77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-152",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 240,
+      "head": "a58608ad34a45a09ebec26f7d2a4395a93bbe20d",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-240",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 241,
+      "head": "d41d9eed7b4599f75c9768a5f6c0002869577990",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-241",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 244,
+      "head": "10e24fddaf508a63cf572bf479fc1bfc42f18b7e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-244",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 245,
+      "head": "cc78ac2ed76e6f3c28c9ea28025595566175d034",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-245",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 246,
+      "head": "5602ed9e225e7b2fbc52b876f773b5659df943ed",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-246",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 268,
+      "head": "bff8ec53f03ce9e924a97f30fe6e2c11e424d09b",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-268",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 270,
+      "head": "aae7a9cf1eff26d291628bf4791630b31dbbb34e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-270",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 271,
+      "head": "72b266292ca2d505a009fd45d2fb2277671a5cef",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-271",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 272,
+      "head": "176c9fd8c66bcb7a5902fb594620416f9ae03924",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-272",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 273,
+      "head": "a46bebbde27f9b39b9c9be439ed2ea801983c0e1",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-273",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 153,
+      "head": "25e6dde6494195642583d67293cb6000a7562a4e",
+      "reviewId": "20261226-153-partial-adoption-archive-restoration",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "hold until explicit affected mayor scope replay"
+    },
+    {
+      "number": 197,
+      "head": "3fbf7f8ae4fe7eb55cf647a76aa5ed4b8e5a36ba",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-197",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 253,
+      "head": "99e88dea24cd83a0890e0c1aec2fb8c9263db458",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-253",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 255,
+      "head": "998d5305cb702d272cad389fc768d6bd1b22667f",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-255",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 257,
+      "head": "2f47593472233cd7682c7a34e3f799895f68e009",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-257",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 236,
+      "head": "6da22fb429fc7f7bdf0adf0f8b77a76dc1d1d7f6",
+      "reviewId": "20261227-closed-236-actual-adoption-replay",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 238,
+      "head": "b457b4f3f75821ace9a1570ec6ead3e22ff5ebc2",
+      "reviewId": "20261227-closed-238-actual-adoption-replay",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    },
+    {
+      "number": 357,
+      "head": "4099dc10e6b94709cec446619d5dd9836754f3d5",
+      "reviewId": "20261227-closed-357-actual-adoption-replay",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "heldCandidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa",
+      "action": "await actual combined runtime path / same exact old pin"
+    }
+  ],
+  "queuePinProposal": [
+    {
+      "number": 164,
+      "head": "4900e9fb51c922409f597675c7373d51aec31682",
+      "reviewId": "20261225-pr164-original-city-scope",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "9049474251446335cb72ee1d7ede63d688a1c68e",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "old stale hold"
+    },
+    {
+      "number": 297,
+      "head": "53c28e1ae20ec9be27f3e177214a65649671c679",
+      "reviewId": "20261226-pr297-1989-regional-nomination-aggregate-narrow",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "13c93f490b96cb929f4cdbaeb0bc3ad3a92321ed",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "old stale hold"
+    },
+    {
+      "number": 310,
+      "head": "115c5ef404a8ef16ecca2f3d22f56d49947747b5",
+      "reviewId": "20261226-priority47-part3-310",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 390,
+      "head": "3daaa3a0af2d5f5589284dfd027f1535b5efe0dc",
+      "reviewId": "20261226-pr390-assembly2005-original-ocr-scope-narrow",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "f3e50407352f54f6baa0a1b2f132df269e79f123",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "old stale hold"
+    },
+    {
+      "number": 391,
+      "head": "5bc04f1f8a9ca11de2609964ad64677d18677dab",
+      "reviewId": "20261226-pr391-assembly2005-original-ocr-scope-narrow",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "f3e50407352f54f6baa0a1b2f132df269e79f123",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "old stale hold"
+    },
+    {
+      "number": 459,
+      "head": "f8559f1e44ff67b214ce2338f460140202d823d7",
+      "reviewId": "20261225-pr459-original-lienchiang-scope",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "9049474251446335cb72ee1d7ede63d688a1c68e",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "old stale hold"
+    },
+    {
+      "number": 551,
+      "head": "98613c04706e0934e53cb7dcfa88a1e78165f119",
+      "reviewId": "20261226-priority47-part2-551",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 552,
+      "head": "e80080e8fb98d83ba50490bcf95623a34699caaa",
+      "reviewId": "20261226-priority47-part2-552",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 553,
+      "head": "61fef02533befe582e3b06903d9d280139338d49",
+      "reviewId": "20261226-priority47-part2-553",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 560,
+      "head": "a40332eb30bdd968b876adaed6d8f0301de00e1b",
+      "reviewId": "20261224-pr560-post1354-narrow-scope",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "1f1a24ee81e0384b44ba9815290bb9362c9e2fe0",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "old stale hold"
+    },
+    {
+      "number": 620,
+      "head": "4e5de6b5770451a29ea0246aa4679258c3351148",
+      "reviewId": "20261226-closed-scope-reuse-620",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 641,
+      "head": "3b1ef5996474e1ff30f2baf897538122db015358",
+      "reviewId": "20261226-closed-scope-reuse-641",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 642,
+      "head": "ffa9b254f112ff39d663c45d3fc024ea31738484",
+      "reviewId": "20261226-closed-scope-reuse-642",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 303,
+      "head": "b0f86dee8a9d13d4f9fadc9cc8c60912aaadded3",
+      "reviewId": "20261226-priority47-part3-303",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 306,
+      "head": "893528ce50ac5847ee230d4f011aa3528de36981",
+      "reviewId": "20261226-priority47-part3-306",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 346,
+      "head": "055078b39865e7137268eb913affff30144c7862",
+      "reviewId": "20261226-priority47-part4-346",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 350,
+      "head": "f5c92b3330317898e8c5afbd2d651236b9bf7fda",
+      "reviewId": "20261226-priority47-part4-350",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 352,
+      "head": "da46319d2d69a19e98de3fca324ad0a2f1391966",
+      "reviewId": "20261226-priority47-part4-352",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 168,
+      "head": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+      "reviewId": "20261226-168-original-delivery-acceptance",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 518,
+      "head": "b5f0d961a703077a6ad9539c67c97f5ac8386183",
+      "reviewId": "20261226-priority47-part5-518",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 522,
+      "head": "937fe17b87724a3f0870e514f0870355a70745e4",
+      "reviewId": "20261226-priority47-part5-522",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 530,
+      "head": "17a1d43e5c9cd95aee9ba6b241a00cec0afb57d6",
+      "reviewId": "20261226-priority47-part5-530",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 568,
+      "head": "e03cb1d1f8587ed4838a98e0016a039150a81bd6",
+      "reviewId": "20261226-priority47-part5-568",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 73,
+      "head": "74369867f73ad7c66305768c5593264e36504613",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-73",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 74,
+      "head": "8339f4482c5f5a7e9f2ad8733a62f480ba986075",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-74",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 75,
+      "head": "5d57a899ab4fa65a76849c1d1de202f6ceb1fdd8",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-75",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 77,
+      "head": "32c50c44447a35b0d6e8810fdae8dad33625b887",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-77",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 79,
+      "head": "75836e068e2e3d043b5b8f25c24bf2b5e2da3acd",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-79",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 81,
+      "head": "77623179bd7305bfd1a65b4c7e46497caedc64b7",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-81",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 82,
+      "head": "8828383a3c75db15fe7882a925d7ddf444cbbef6",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-82",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 285,
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 287,
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 288,
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 290,
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 106,
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 185,
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 217,
+      "head": "f108895de7c3a2280b32866726331fea28f508fb",
+      "reviewId": "20261226-closed-2009-2010-original-scope-217",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 218,
+      "head": "003d23308af4881762b9ef4be0dac92edddab103",
+      "reviewId": "20261226-closed-2009-2010-original-scope-218",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 219,
+      "head": "467a0387eb70b91f639918ea857364fade5f1996",
+      "reviewId": "20261226-closed-2009-2010-original-scope-219",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 220,
+      "head": "c92711d133859c68be6c54416db3c33ec6f70a92",
+      "reviewId": "20261226-closed-2009-2010-original-scope-220",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 222,
+      "head": "30bdbc9df8f68b6cb0dc56f78e128a181a059593",
+      "reviewId": "20261226-closed-2009-2010-original-scope-222",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 223,
+      "head": "7ba16f9c24b732aa19ce7d157dd413e77bc34fac",
+      "reviewId": "20261226-closed-2009-2010-original-scope-223",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 224,
+      "head": "da59e6ed8560ac558ceb4fd18e1ff1a2746dcb0d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-224",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 226,
+      "head": "3c086d989c42051f65ccad763363405bd13025c2",
+      "reviewId": "20261226-closed-2009-2010-original-scope-226",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 227,
+      "head": "d0a77f63afbbde2fbbfd58fb542de3835af2aea5",
+      "reviewId": "20261226-closed-2009-2010-original-scope-227",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 228,
+      "head": "1fe2b907fa597e9bc6c3716b53f94d2aae667300",
+      "reviewId": "20261226-closed-2009-2010-original-scope-228",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 229,
+      "head": "c6e8b64134a4e4b3bf3ef6bf168f5f0bcaa28e38",
+      "reviewId": "20261226-closed-2009-2010-original-scope-229",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 230,
+      "head": "e6669a13378749ed1672e3609c96db96cfa1a676",
+      "reviewId": "20261226-closed-2009-2010-original-scope-230",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 233,
+      "head": "e8f425810344ccf0f609ebebd0ae9f3091d37c9d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-233",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 234,
+      "head": "8b0a7e2bf4642e765b75a6ff9ba02271c186d173",
+      "reviewId": "20261226-closed-2009-2010-original-scope-234",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 235,
+      "head": "9d7a61c654cf0642275181b147ada7411e934838",
+      "reviewId": "20261226-closed-2009-2010-original-scope-235",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 51,
+      "head": "f6c234a3b312351921b925ba1fa8169da964cc9d",
+      "reviewId": "20261226-priority47-remaining-scope-51",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 53,
+      "head": "4da4a0326b63561fd0e7b7e4f4bc8c019cf0c414",
+      "reviewId": "20261226-priority47-remaining-scope-53",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 54,
+      "head": "2f26cc57c90deaf41faabecbedfa5321efa6d63a",
+      "reviewId": "20261226-priority47-remaining-scope-54",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 84,
+      "head": "468a5b5651654e13c377c052003c86769ce19466",
+      "reviewId": "20261226-priority47-remaining-scope-84",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 104,
+      "head": "780ca5ef6796ab9696bef8ecc13171190f228d84",
+      "reviewId": "20261226-priority47-remaining-scope-104",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 107,
+      "head": "d5ba85fca71737af4b2d23d27be5d2406b802925",
+      "reviewId": "20261226-priority47-remaining-scope-107",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 110,
+      "head": "02a01878a237c25abf8a6782e14dbbe4ca85170e",
+      "reviewId": "20261226-priority47-remaining-scope-110",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 148,
+      "head": "2fc675b61d940800446d684c5fc4b1d21e6d58e6",
+      "reviewId": "20261226-priority47-remaining-scope-148",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 203,
+      "head": "1f914eaaf8aa2b993819596642f9193229274a7d",
+      "reviewId": "20261226-priority47-remaining-scope-203",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 274,
+      "head": "16b67c32a11c3dd97e52d48f2bc015857d8dc9c7",
+      "reviewId": "20261226-priority47-remaining-scope-274",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 275,
+      "head": "64171d248013bdb7300573ff2c0bba3718240115",
+      "reviewId": "20261226-priority47-remaining-scope-275",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 277,
+      "head": "b6e2eca235103fc4c716ee912b54855aa7e50ead",
+      "reviewId": "20261226-priority47-remaining-scope-277",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 278,
+      "head": "33361591f0415732992dac2b7edbe5322caa6533",
+      "reviewId": "20261226-priority47-remaining-scope-278",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 280,
+      "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 281,
+      "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 282,
+      "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 283,
+      "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 284,
+      "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 291,
+      "head": "ac7bb56e960e1466e39229c12ab4f602cc8486d6",
+      "reviewId": "20261226-priority47-remaining-scope-291",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 292,
+      "head": "81fa6008e1ca81564196dc23dbe7440a644a99e6",
+      "reviewId": "20261226-priority47-remaining-scope-292",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 582,
+      "head": "982ae576919559e0c94e1eadb7bca124914b307c",
+      "reviewId": "20261226-priority47-remaining-scope-582",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 134,
+      "head": "c543797ce1fc02faa6cf407b9cf54cb29bb30ca0",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-134",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 136,
+      "head": "ce1f742126a015e94e4fc14574bebb685e75e23a",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-136",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 138,
+      "head": "2cd26fe59aa82b553a0517e59cf3fdb5893a0e0f",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-138",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 140,
+      "head": "b84c230d4f965c9fa229e04a37b35c11d5047be5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-140",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 141,
+      "head": "dd659e7a06937db5b9e6f633c9c7be227d46356e",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-141",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 143,
+      "head": "6ef99432997954fc8f3326bd0f062c26f092fc23",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-143",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 145,
+      "head": "ee91727324d2fba726a9639d80f5cde6e444ca77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-145",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 146,
+      "head": "379b9fc9e7376837307cce5684bd4036ce095878",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-146",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 150,
+      "head": "ac6382cc1cb5d4de19b1e26f8d3d0291438423a5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-150",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 151,
+      "head": "48bf5d0679f7f8fd5c634fbbf0b70d0946bd4bd9",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-151",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 152,
+      "head": "07c8df6b290b634a7f0458c407f4b40ce1df5d77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-152",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 240,
+      "head": "a58608ad34a45a09ebec26f7d2a4395a93bbe20d",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-240",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 241,
+      "head": "d41d9eed7b4599f75c9768a5f6c0002869577990",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-241",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 244,
+      "head": "10e24fddaf508a63cf572bf479fc1bfc42f18b7e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-244",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 245,
+      "head": "cc78ac2ed76e6f3c28c9ea28025595566175d034",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-245",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 246,
+      "head": "5602ed9e225e7b2fbc52b876f773b5659df943ed",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-246",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 268,
+      "head": "bff8ec53f03ce9e924a97f30fe6e2c11e424d09b",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-268",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 270,
+      "head": "aae7a9cf1eff26d291628bf4791630b31dbbb34e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-270",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 271,
+      "head": "72b266292ca2d505a009fd45d2fb2277671a5cef",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-271",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 272,
+      "head": "176c9fd8c66bcb7a5902fb594620416f9ae03924",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-272",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 273,
+      "head": "a46bebbde27f9b39b9c9be439ed2ea801983c0e1",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-273",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 153,
+      "head": "25e6dde6494195642583d67293cb6000a7562a4e",
+      "reviewId": "20261226-153-partial-adoption-archive-restoration",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 197,
+      "head": "3fbf7f8ae4fe7eb55cf647a76aa5ed4b8e5a36ba",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-197",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 253,
+      "head": "99e88dea24cd83a0890e0c1aec2fb8c9263db458",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-253",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 255,
+      "head": "998d5305cb702d272cad389fc768d6bd1b22667f",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-255",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 257,
+      "head": "2f47593472233cd7682c7a34e3f799895f68e009",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-257",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 236,
+      "head": "6da22fb429fc7f7bdf0adf0f8b77a76dc1d1d7f6",
+      "reviewId": "20261227-closed-236-actual-adoption-replay",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 238,
+      "head": "b457b4f3f75821ace9a1570ec6ead3e22ff5ebc2",
+      "reviewId": "20261227-closed-238-actual-adoption-replay",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 308,
+      "head": "1cd1690626fb46048a0148dbd8bcbedf6f323150",
+      "reviewId": "20261227-closed-308-actual-adoption-replay",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    },
+    {
+      "number": 357,
+      "head": "4099dc10e6b94709cec446619d5dd9836754f3d5",
+      "reviewId": "20261227-closed-357-actual-adoption-replay",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "action": "current-at-1404 and retained exact at 1406; await final generated library and exact task scope check"
+    }
+  ],
+  "limitations": [
+    "New combined runtime blobs must be independently checked before applying pin proposal. #1406 coverage diff only guarded 1989 mayor 4 counties; prior receipts #153 and #568 mention same election class. #153 broad 75-field source matrix overlaps changed county status, so withhold until projected scope exact. #568 limited Miaoli case is outside target, but root should compare actual county scope before renewing.",
+    "6 queue pins already stale at #1404 stay stale. Final generated queue may change 1996 aggregate notes, no task removal inferred; verify exact records after regeneration.",
+    "Prior scope proof remains a fixed historical artifact, not a declaration that old blob is live."
+  ]
+}

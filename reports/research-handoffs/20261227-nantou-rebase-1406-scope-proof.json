@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "kind": "same-scope detached rebase verification",
+  "reviewedBase": "df4b6905ef16d57d662f11009136387bd2101942",
+  "candidate": "20d3b4dfb151baec3460f27deb31e5cd3569e49c",
+  "oldNantouCandidate": "edaee8d3ba23890dba6385085209157d6912fe71",
+  "scope": "1996 Nantou regional National Assembly District 2 #3 Tang Huosheng, original evidence-only verified nonincumbency; no vote, statistics, legal boundary or overall core completeness change",
+  "changedOfficialData": {
+    "candidate": "national-assembly:1996:regional:03|008|02:3",
+    "originalName": "湯火聖",
+    "party": "民主進步黨",
+    "votes": 38501,
+    "elected": true,
+    "gender": "男",
+    "incumbentBefore": null,
+    "incumbentAfter": false
+  },
+  "productionDependency": {
+    "assembly": {
+      "base": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "candidate": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    "coverage": {
+      "base": "24170d8b02ff87c511ab4968134c5255a8d281e4",
+      "candidate": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
+    }
+  },
+  "comparison": {
+    "method": "Version-pinned actual V8 runtime with original Git files, one exact uniquely matching 3-line hunk replaced by prior 8-line Nantou/Yunlin scope block; all other #1406 source retained.",
+    "oldCandidacies": 432,
+    "changedCandidacies": 1,
+    "oldRows": 3161,
+    "changedRows": 7,
+    "reverseNewAdjudicationRestoresOriginalSnapshot": true,
+    "validationErrors": [],
+    "tamperNegativeAssertions": 5,
+    "nantouMetric": {
+      "complete": 2,
+      "total": 11,
+      "state": "conflict"
+    },
+    "other1996CountiesExact": 24,
+    "mayor1989": {
+      "counties": 25,
+      "checks": [
+        [
+          "原台中县",
+          "core",
+          true,
+          588319
+        ],
+        [
+          "屏东县",
+          "core",
+          true,
+          420961
+        ],
+        [
+          "基隆市",
+          "core",
+          true,
+          156944
+        ],
+        [
+          "原台南市",
+          "core",
+          true,
+          302371
+        ]
+      ],
+      "nationalStatus": "conflict",
+      "chiayiStatus": "conflict",
+      "files": 30
+    }
+  },
+  "baseTaskLibraryBlob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+  "baseTaskCount": 5454,
+  "retainedTaskIds": [
+    "833b10d06954187f952d88d9",
+    "1c4a954dd6f79d4ffcc65bac",
+    "57099cda56e25fac35382cd2",
+    "c9aec0fdf75167cc897b9a08",
+    "f3072c0ad9c7288ae849ad91",
+    "da8d9f96f6fa0081330ebc61"
+  ],
+  "notes": [
+    "All 6 task keys confirmed actually present in latest main before candidate. The candidate changes no generator, queue files, ledger, history-loader, index.html or map-v60.html. Core status remains conflict; no task removal or claimed online gain.",
+    "Integrate only after exact #1406 deployed/main verification. To avoid conflict with simultaneous map rebase, cache suffices left for unified merge; add -assembly96-nantou-single-term-v1 to both history-assembly-1996.js and history-coverage.js runtime versions, preserve -mayor1989-rosters4-v1 and append corresponding loader suffix to both HTML with exact fixture checks."
+  ]
+}
