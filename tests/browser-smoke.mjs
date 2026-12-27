@@ -6269,9 +6269,9 @@ test('Yilan 2005 post-election events remain visible with official evidence on d
   await cell.waitFor({timeout:120000});await cell.click();
   const detail=page.locator('#historyCoverageDetail');await detail.getByText(/任内异动（不改变初次选举结果）/).waitFor();
   const shown=await detail.innerText();for(const wanted of ['刘石纯','7,498','2007-12-31','杨政诚','4,470','2008-01-29'])assert.ok(shown.includes(wanted),wanted);
-  const source=detail.getByRole('link',{name:'中选会第375次会议原件（第2–4页）'});assert.equal(await source.count(),1);assert.equal(await source.getAttribute('href'),'https://web.cec.gov.tw/api/file/9db403a2-8f94-4ae6-8c39-3d2c3439485d.pdf#page=2');assert.ok(await source.isVisible());
+  const source=detail.getByRole('link',{name:'台湾地区选举事务主管机构第375次会议原件（第2–4页）',exact:true});assert.equal(await source.count(),1);assert.equal(await source.getAttribute('href'),'https://web.cec.gov.tw/api/file/9db403a2-8f94-4ae6-8c39-3d2c3439485d.pdf#page=2');assert.ok(await source.isVisible());
   const initial=await page.evaluate(async()=>{const s=await HistoryLocal.loadCycle(2006,'council');return s.candidacies.filter(c=>c.contest_id==='2005-council:宜兰县:regional:第8选举区'&&['3','4'].includes(c.ballot_number)).map(c=>[c.ballot_number,c.votes,c.elected_official]).sort((a,b)=>Number(a[0])-Number(b[0]));});assert.deepEqual(initial,[['3',4470,false],['4',7498,true]]);
-  await page.locator('#historyCoverageMatrix button[aria-label^="宜兰县 1998 "]').click();assert.equal(await detail.getByRole('link',{name:'中选会第375次会议原件（第2–4页）'}).count(),0);assert.doesNotMatch(await detail.innerText(),/2007-12-31.*2008-01-29/);
-  await page.locator('#historyCoverageMatrix button[aria-label^="花莲县 2005/2006 "]').click();assert.equal(await detail.getByRole('link',{name:'中选会第375次会议原件（第2–4页）'}).count(),0);
+  await page.locator('#historyCoverageMatrix button[aria-label^="宜兰县 1998 "]').click();assert.equal(await detail.getByRole('link',{name:'台湾地区选举事务主管机构第375次会议原件（第2–4页）',exact:true}).count(),0);assert.doesNotMatch(await detail.innerText(),/2007-12-31.*2008-01-29/);
+  await page.locator('#historyCoverageMatrix button[aria-label^="花莲县 2005/2006 "]').click();assert.equal(await detail.getByRole('link',{name:'台湾地区选举事务主管机构第375次会议原件（第2–4页）',exact:true}).count(),0);
  }
 });

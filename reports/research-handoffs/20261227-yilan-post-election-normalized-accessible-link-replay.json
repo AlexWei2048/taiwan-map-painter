@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "parent": "4306906f752cf154438a4a56a597cd633e1bf1b2",
+  "scope": "Yilan 2005 D8 browser source accessible label only; production coverage and cache untouched",
+  "coverageBlob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+  "filesFetched": [
+    "assets/history-local-2005.json",
+    "assets/history-local-council-supplement.json",
+    "assets/history-local-2006.json",
+    "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json",
+    "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json",
+    "sources/history-expansion/research/2005-yilan-council-official/post-election-event-official-meeting-review.json",
+    "reports/research-handoffs/20261206-2005-chiayi-verification.json",
+    "assets/history-council-town-2006.json",
+    "sources/history-council-town-profiles-2006.json",
+    "assets/history-council-town-2005.json",
+    "sources/history-council-town-profiles-2005.json",
+    "sources/history-2005-indigenous-town-code-reconciliation.json"
+  ],
+  "realEntry": {
+    "county": "宜兰县",
+    "events": [
+      {
+        "date": "2007-12-31",
+        "number": 4,
+        "name": "劉石純",
+        "kind": "invalidation_final",
+        "initialElected": true
+      },
+      {
+        "date": "2008-01-29",
+        "number": 3,
+        "name": "楊政誠",
+        "kind": "replacement_announced",
+        "initialElected": false
+      }
+    ],
+    "verificationReports": [
+      "reports/nccu-candidate-roster-verification-20261201.json",
+      "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json",
+      "sources/history-expansion/research/2005-yilan-council-official/post-election-event-official-meeting-review.json"
+    ]
+  },
+  "realVerificationLoopLinks": [
+    {
+      "raw": "查看逐项核验记录与来源",
+      "normalized": "查看逐项核验记录与来源",
+      "href": "reports/nccu-candidate-roster-verification-20261201.json"
+    },
+    {
+      "raw": "查看逐项核验记录与来源",
+      "normalized": "查看逐项核验记录与来源",
+      "href": "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json"
+    },
+    {
+      "raw": "查看逐项核验记录与来源",
+      "normalized": "查看逐项核验记录与来源",
+      "href": "sources/history-expansion/research/2005-yilan-council-official/post-election-event-official-meeting-review.json"
+    },
+    {
+      "raw": "中选会第375次会议原件（第2–4页）",
+      "normalized": "台湾地区选举事务主管机构第375次会议原件（第2–4页）",
+      "href": "https://web.cec.gov.tw/api/file/9db403a2-8f94-4ae6-8c39-3d2c3439485d.pdf#page=2"
+    }
+  ],
+  "actualProductionNormalization": {
+    "input": "中选会第375次会议原件（第2–4页）",
+    "output": "台湾地区选举事务主管机构第375次会议原件（第2–4页）",
+    "reason": "news-wording.js fixNode applies XinhuaWording.normalize to visible text via childList/characterData MutationObserver"
+  },
+  "browserRegression": "three exact role locators corrected to canonical accessible label; positive visible link/href and two negative scope checks kept; actual browser CI rerun required"
+}
