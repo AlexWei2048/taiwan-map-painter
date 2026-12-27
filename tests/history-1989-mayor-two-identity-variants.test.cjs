@@ -32,6 +32,14 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
  }
  // Later county profile integration must reproduce exactly the independently
  // archived Taichung totals, then restore the pre-integration snapshot.
+ const ml=restored.find(x=>x.county==='苗栗縣');
+ for(const [k,v] of Object.entries({registered_voters:347892,ballots_cast:260513,valid_votes:249646,invalid_votes:10867})){assert.equal(ml[k],v);ml[k]=null;}
+ for(const [area,page,n,name,votes,code] of require('../sources/history-expansion/mayor-1989-miaoli-tainan-nominations.json').rows){
+  const x=restored.find(d=>d.county===area).candidates[n-1];
+  assert.deepEqual([x.name,x.number,x.votes,x.party],[name,n,votes,{'':'無黨籍','國提':'中國國民黨','民提':'民主進步黨','自提':'中國自強黨'}[code]]);
+  assert.deepEqual(x.nominationEvidence,{source:'sources/history-expansion/mayor-1989-miaoli-tainan-nominations.json',page,code,definitionPage:123});
+  delete x.nominationEvidence;x.party=null;
+ }
  const tc=restored.find(x=>x.county==='臺中縣');
  const published=require('../sources/history-expansion/research/1989-1990-taichung/evidence.json').yearbook_profiles_county.find(r=>r.office==='mayor');
  const keys=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
@@ -45,7 +53,7 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
   assert.equal(c.incumbentEvidence.source,source);assert.equal(c.incumbentEvidence.officeHolder,r.holder);delete c.incumbentEvidence;delete c.publishedStudyFields;
  }
  assert.equal(changes.length,7);assert.deepEqual(restored,baseline);
- for(const [label,n] of [['号次',69],['性别',68],['现任身份',67],['正式当选人',21],['推荐政党',60]])assert.equal(o.all.metrics.find(m=>m.label===label).complete,n);
+ for(const [label,n] of [['号次',69],['性别',68],['现任身份',67],['正式当选人',21],['推荐政党',66]])assert.equal(o.all.metrics.find(m=>m.label===label).complete,n);
  assert.equal(records.filter(c=>c.elected===true).length,21);assert.equal(records.filter(c=>c.incumbent===false).length,62);
  assert.deepEqual(cs.flatMap(c=>c.candidates.filter(x=>x.incumbent===null).map(x=>[c.county,x.name])),[['桃園縣','曾宗振'],['雲林縣','呂耀旒']]);
 });

@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "122f5f3e7a6bd0f28b3ecaef4ff9ae6e6ae7fa03",
+  "revision": "db3ac06e7059067367cd7b912d875cd833110d04",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5423,
+  "taskCount": 5422,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 193,
-    "P3": 3687,
+    "P3": 3686,
     "P4": 745
   },
   "byYear": {
-    "1989": 626,
+    "1989": 625,
     "1990": 250,
     "1991": 259,
     "1992": 115,
@@ -47,14 +47,14 @@
     "council": 1722,
     "township": 835,
     "national-assembly": 458,
-    "mayor": 657,
+    "mayor": 656,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 48,
     "missing": 1034,
-    "unverified": 4101,
+    "unverified": 4100,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -32583,30 +32583,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "c9ba504fdc80c45847a9bc08",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
