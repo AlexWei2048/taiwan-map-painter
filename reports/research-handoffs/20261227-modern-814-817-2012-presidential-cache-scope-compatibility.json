@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "scope": "Four existing five-city modern mayor receipts only",
+  "priorMain": "77def24380aaa76a40ca069b4cbea23a9ec964b6",
+  "candidate": "2d5919ba817e64bfc8d1c2480016004f63e26ae8",
+  "receipts": [
+    814,
+    815,
+    816,
+    817
+  ],
+  "priorPins": {
+    "core": "65d3270601bbbfe661a3ea90681dd7201aa6e100",
+    "ui": "6e727f6bd8c83ef7d760abf2075a1b9b0ca19f7a"
+  },
+  "newPins": {
+    "core": "8a978be74cc1232f73db1f96a930a04a4da45f39",
+    "ui": "52469b127cacd229e8d6cee6a34d7d7e3949237a"
+  },
+  "unchangedData": [
+    {
+      "path": "assets/village-elections/2026-mayor-regional/63000.json",
+      "blob": "db7fb5884664eca9767fc2313ac05f6f28a320f6"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/64000.json",
+      "blob": "62752ab9e9422121ede337a69136b93d58145505"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/66000.json",
+      "blob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/67000.json",
+      "blob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/68000.json",
+      "blob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e"
+    },
+    {
+      "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+      "blob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8"
+    },
+    {
+      "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+      "blob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73"
+    }
+  ],
+  "unchangedMapAssets": [
+    {
+      "path": "assets/map-villages-current-1.json",
+      "old": "085057159172a52deaf5da7cda71a16e8c3897b4",
+      "new": "085057159172a52deaf5da7cda71a16e8c3897b4"
+    },
+    {
+      "path": "assets/map-villages-current-2.json",
+      "old": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+      "new": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+    },
+    {
+      "path": "assets/map-villages-current-4.json",
+      "old": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+      "new": "83dd55e1784d1bc3206dd314ddd06ccddff309ae"
+    },
+    {
+      "path": "assets/map-villages-current-5.json",
+      "old": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+      "new": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e"
+    },
+    {
+      "path": "assets/village-precincts",
+      "old": "f4cc248f4a3cbca0993f94431f03d97705bfb2e7",
+      "new": "f4cc248f4a3cbca0993f94431f03d97705bfb2e7"
+    }
+  ],
+  "actualRuntime": {
+    "rows": [
+      {
+        "county": "63000",
+        "units": 456,
+        "matched": 456,
+        "votes": 2736,
+        "stats": 1824
+      },
+      {
+        "county": "64000",
+        "units": 893,
+        "matched": 893,
+        "votes": 4465,
+        "stats": 3572
+      },
+      {
+        "county": "66000",
+        "units": 625,
+        "matched": 625,
+        "votes": 1875,
+        "stats": 2500
+      },
+      {
+        "county": "67000",
+        "units": 650,
+        "matched": 650,
+        "votes": 2600,
+        "stats": 2600
+      },
+      {
+        "county": "68000",
+        "units": 529,
+        "matched": 529,
+        "votes": 1058,
+        "stats": 2116
+      }
+    ],
+    "geometrySelectionDeepEqual": true,
+    "allReferenceMatchObjectsDeepEqual": true,
+    "combinedReferenceMatchesDeepEqual": true,
+    "validationArraysDeepEqual": true,
+    "totals": {
+      "units": 3153,
+      "votes": 12734,
+      "stats": 12612
+    }
+  },
+  "uiChangesOnlyExactCacheRouting": {
+    "actualManifestRoutes": 1619,
+    "newPresidentialRoutes": 20,
+    "new2012Routes": 20,
+    "modernMayorShardsUnchanged": true,
+    "keelungUnchanged": true,
+    "oldMatchingObjectsAndSourceDisplayCodeUnchanged": true
+  },
+  "coreOnlyStrict2012OldGlyphGuard": true,
+  "limitations": "Existing receipts scope only; not a new intake or verification promotion. No new source/vote/stat/map fields."
+}

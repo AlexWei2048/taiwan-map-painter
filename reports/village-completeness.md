@@ -52,11 +52,11 @@
 | 2009-council-plains | 2686 | 2686 | 0 | 0 | 7475 | 2628 | 0 |
 | 2009-council-mountain | 2560 | 2560 | 0 | 0 | 6418 | 2500 | 0 |
 | 2009-township-regional | 3677 | 3670 | 7 | 0 | 8262 | 3594 | 0 |
-| 2012-president-regional | 7807 | 7777 | 30 | 0 | 23421 | 7731 | 0 |
-| 2012-legislative-regional | 7807 | 7777 | 28 | 2 | 26736 | 7731 | 0 |
-| 2012-legislative-party | 7807 | 7777 | 30 | 0 | 85877 | 7731 | 0 |
-| 2012-legislative-plains | 7807 | 7777 | 30 | 0 | 78070 | 7731 | 0 |
-| 2012-legislative-mountain | 7807 | 7777 | 30 | 0 | 46842 | 7731 | 0 |
+| 2012-president-regional | 7807 | 7777 | 30 | 0 | 23421 | 7744 | 0 |
+| 2012-legislative-regional | 7807 | 7777 | 28 | 2 | 26736 | 7744 | 0 |
+| 2012-legislative-party | 7807 | 7777 | 30 | 0 | 85877 | 7744 | 0 |
+| 2012-legislative-plains | 7807 | 7777 | 30 | 0 | 78070 | 7744 | 0 |
+| 2012-legislative-mountain | 7807 | 7777 | 30 | 0 | 46842 | 7744 | 0 |
 | 2008-president-regional | 7798 | 7764 | 34 | 0 | 15596 | 7679 | 0 |
 | 2008-legislative-regional | 7807 | 7774 | 33 | 0 | 29008 | 7679 | 0 |
 | 2008-legislative-party | 7810 | 7771 | 33 | 6 | 93720 | 7675 | 0 |

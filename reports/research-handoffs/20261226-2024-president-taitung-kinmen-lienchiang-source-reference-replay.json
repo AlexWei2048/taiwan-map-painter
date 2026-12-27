@@ -1,0 +1,901 @@
+{
+  "schemaVersion": 1,
+  "base": {
+    "sha": "393026cbc66f01887cf2814f5192ef3682438f6a",
+    "tree": "a04139bab02bd203f3f41da69f79c6ec408f7498"
+  },
+  "scope": "2024 presidential regular Taitung 10014, Kinmen 09020, Lienchiang 09007 only; unchanged 185 original reporting units, 555 candidate vote cells, 740 four statistics, historical map scopes and original names; 9 exact erroneous candidate references corrected. No independent three-source village candidate-vote claim.",
+  "cecOfficialArchive": {
+    "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+    "bytes": 110316470,
+    "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a"
+  },
+  "cecRetrievalMethod": "Actual previously direct official archive retained by root, SHA independently checked and actual four member bytes replayed anew; no separate fresh duplicate archive download.",
+  "nccuCountyCandidatePDF": {
+    "url": "https://vote.nccu.edu.tw/cec/A2024005.PDF",
+    "bytes": 114628,
+    "sha256": "7e2d5404b9ded98e8da0e59fda0323e118281f13f700341c3dbebc6d003e2bfd",
+    "method": "Actual previously directly retrieved official NCCU published compilation bytes independently hash checked and pdftotext table re-read, exact county candidate votes for three counties. Original CEC source family, not distinct independent village candidate votes.",
+    "printedOrder": [
+      "Taiwan People's Party",
+      "Kuomintang",
+      "Democratic Progressive Party"
+    ]
+  },
+  "formalRuntime": [
+    {
+      "code": "10014",
+      "count": 139,
+      "votes": 417,
+      "statistics": 556,
+      "checks": 119,
+      "parentDiff": [],
+      "cand": [
+        {
+          "ref": "president:2024:台东县:1:柯文哲",
+          "votes": 25590,
+          "expected": 25590,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:台东县:2:赖清德",
+          "votes": 30131,
+          "expected": 30131,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:台东县:3:侯友宜",
+          "votes": 54220,
+          "expected": 54220,
+          "exact": true
+        }
+      ],
+      "coreErrors": [],
+      "maps": 139,
+      "combined": 0,
+      "display": 0,
+      "geoExact": true,
+      "geoSha": "1b957cec8615d5adf60ef98ab11ae8b9c8b92641"
+    },
+    {
+      "code": "09020",
+      "count": 37,
+      "votes": 111,
+      "statistics": 148,
+      "checks": 49,
+      "parentDiff": [],
+      "cand": [
+        {
+          "ref": "president:2024:金门县:1:柯文哲",
+          "votes": 13038,
+          "expected": 13038,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:金门县:2:赖清德",
+          "votes": 4569,
+          "expected": 4569,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:金门县:3:侯友宜",
+          "votes": 28005,
+          "expected": 28005,
+          "exact": true
+        }
+      ],
+      "coreErrors": [],
+      "maps": 37,
+      "combined": 0,
+      "display": 0,
+      "geoExact": true,
+      "geoSha": "fbd8a15637432b0dd5ec1bd6c15a19bcc4ca2943"
+    },
+    {
+      "code": "09007",
+      "count": 9,
+      "votes": 27,
+      "statistics": 36,
+      "checks": 35,
+      "parentDiff": [],
+      "cand": [
+        {
+          "ref": "president:2024:连江县:1:柯文哲",
+          "votes": 1651,
+          "expected": 1651,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:连江县:2:赖清德",
+          "votes": 648,
+          "expected": 648,
+          "exact": true
+        },
+        {
+          "ref": "president:2024:连江县:3:侯友宜",
+          "votes": 3860,
+          "expected": 3860,
+          "exact": true
+        }
+      ],
+      "coreErrors": [],
+      "maps": 1,
+      "combined": 8,
+      "display": 0,
+      "geoExact": true,
+      "geoSha": "7cba6ffd3fff76863195814c72ebd0d48b474aab"
+    }
+  ],
+  "countyEvidence": {
+    "10014": {
+      "county": "台东县",
+      "oldShard": "59b85e0a3939f44c70914804bd36d34a6d4c8826",
+      "cec": {
+        "archive": {
+          "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+          "bytes": 110316470,
+          "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a"
+        },
+        "members": {
+          "elbase": "67d26d62901415e8dba539effa75d46486f0df171a2bb48052ae07ee0806b85c",
+          "elctks": "c11d93e1deed66fb91e87af234a58aabb72cab527ad0735c850da45d01196a25",
+          "elprof": "7f6bf9c8be0b32ff54b0b46c4835f23d382194f0f97e9e6c0e1cfe82477c5525",
+          "elcand": "30fca9aebe98d9694158a579bd1528ae224954c7abd525a90c0cfa1f56d7dac4"
+        },
+        "candidateVoteCells": 417,
+        "statisticCells": 556,
+        "allExact": true
+      },
+      "taiwanVotes": {
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%BD%E7%B5%B1_2024_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv",
+        "bytes": 53176,
+        "sha256": "47053909fa80ee80e9fcd2f5e4db21446bd8f567a1058efe2c2ff6dabafdaa7c",
+        "directVoteCells": 417,
+        "allExact": true
+      },
+      "nccu": {
+        "nationalTable": {
+          "url": "https://vote.nccu.edu.tw/cec/vote212.asp?pass1=I%3A8%3A%3CIAA88888888",
+          "bytes": 6238,
+          "sha256": "1bc7add04e3826c88236f91a33aa26fcdcf2d1e87f5c1b964e3af4a091413025"
+        },
+        "countyTable": {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=I%3A8%3A%3CIAA9%3C888888",
+          "bytes": 5178,
+          "sha256": "27a544dcc18921c43197f0fb839b1bf72b91e61c7948f20b48e9419babbaeeda"
+        },
+        "wardTables": [
+          {
+            "town": "卑南鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C8%3C",
+            "bytes": 4881,
+            "sha256": "dee04d8b8938f24f831d4687c5cde3adeeb43bbc72b08de3ad6571f1197bbe3b"
+          },
+          {
+            "town": "大武鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C98",
+            "bytes": 2505,
+            "sha256": "d1740886cb1b8387ffbd08ee82aa6b9beecaebc757a0740675dee7447a85fed5"
+          },
+          {
+            "town": "太麻里鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C8A",
+            "bytes": 3727,
+            "sha256": "14ed9300cfee02beecda1958b845793f76d377cae2901debe84269e6dfd4268b"
+          },
+          {
+            "town": "延平鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C9%3B",
+            "bytes": 2502,
+            "sha256": "94a680541b9bc51aac4b77fb8522dd605639a7cf46f5d0e2b89df641a19a7456"
+          },
+          {
+            "town": "成功鎮",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C8%3A",
+            "bytes": 3372,
+            "sha256": "933f4d224255ff1cd8411787352995b332d15b14bc01a37e30e8caf46518fcbf"
+          },
+          {
+            "town": "東河鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C8%3F",
+            "bytes": 3082,
+            "sha256": "2e1e777ca1fd24f8a4661e5c95f4c422d83536ec2465164e27b92589e0d896c3"
+          },
+          {
+            "town": "池上鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C8%3E",
+            "bytes": 3995,
+            "sha256": "a462f97e049af4afa3870ca21952f4f8bacc79ed4ff27873fd6c86f4b0ccaad7"
+          },
+          {
+            "town": "海端鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C9%3A",
+            "bytes": 2791,
+            "sha256": "58a77433537f1ec2cefdca6aff6ed7f1c260173bc0118aa3b98faa82aef2b579"
+          },
+          {
+            "town": "綠島鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C99",
+            "bytes": 1933,
+            "sha256": "8042e6cc5edc7f1466f80f3338946b54f60960d7737648ea76e0b82f175a248a"
+          },
+          {
+            "town": "臺東市",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C89",
+            "bytes": 12073,
+            "sha256": "dc81812016b88377bc0232f16641d5fc9c61a22de311fbd3987bcefb9e803baf"
+          },
+          {
+            "town": "蘭嶼鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C9%3E",
+            "bytes": 2245,
+            "sha256": "edcebdd1209beec7de3bc580c81468ee8cc59c783f7fbc192f5dc607af4adf0e"
+          },
+          {
+            "town": "達仁鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C9=",
+            "bytes": 2791,
+            "sha256": "385403e2d0865dc59cc3719d3ba9c31c8c8604ebb56311e3bd96a770bf666fa0"
+          },
+          {
+            "town": "金峰鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C9%3C",
+            "bytes": 2533,
+            "sha256": "49c18c92b4b545342d2b21d7d9016020399a8c5d68023fcde0c46824fef7c4b9"
+          },
+          {
+            "town": "長濱鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C8%40",
+            "bytes": 2795,
+            "sha256": "2a7e773e5146eee4cf125a3160cac3abe92a9bec618a3c465af9f000e43f3f01"
+          },
+          {
+            "town": "關山鎮",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C8%3B",
+            "bytes": 3079,
+            "sha256": "4eb47612c862376406bbc8e5c6b96e82edd6e27ac3627e9cfe3928ee811e0272"
+          },
+          {
+            "town": "鹿野鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA9%3C889%3C8=",
+            "bytes": 3077,
+            "sha256": "d158793e7f3417e3455f1f69f1b345f4eaee6a21ada706965d64b9de248837a3"
+          }
+        ],
+        "villageRows": 135,
+        "directStatisticCells": 538,
+        "arithmeticallyCorroborated": 2,
+        "invalidNotPrinted": [
+          "臺東縣延平鄉永康村",
+          "臺東縣關山鎮中福里"
+        ],
+        "countyTownStatsExact": true,
+        "nationalCountyStatsExact": true,
+        "allExact": false,
+        "errors": [
+          "('臺東縣綠島鄉公館村', ([1051, 507, 505, 2], False), None)",
+          "('臺東縣達仁鄉台板村', ([577, 376, 372, 4], False), None)",
+          "('臺東縣達仁鄉土板村', ([835, 510, 505, 5], False), None)",
+          "('臺東縣關山鎮里壟里', ([1505, 893, 889, 4], False), None)"
+        ],
+        "missing": [
+          "臺東縣關山鎮里壠里",
+          "臺東縣達仁鄉台坂村",
+          "臺東縣達仁鄉土坂村",
+          "臺東縣綠島鄉公舘村"
+        ],
+        "preAliasLiteralMatchErrors": [
+          "('臺東縣綠島鄉公館村', ([1051, 507, 505, 2], False), None)",
+          "('臺東縣達仁鄉台板村', ([577, 376, 372, 4], False), None)",
+          "('臺東縣達仁鄉土板村', ([835, 510, 505, 5], False), None)",
+          "('臺東縣關山鎮里壟里', ([1505, 893, 889, 4], False), None)"
+        ],
+        "preAliasMissing": [
+          "臺東縣關山鎮里壠里",
+          "臺東縣達仁鄉台坂村",
+          "臺東縣達仁鄉土坂村",
+          "臺東縣綠島鄉公舘村"
+        ],
+        "allExactAfterDocumentedScopedGlyphVariants": true,
+        "literalPrintedStatisticCells": 538,
+        "variantPrintedStatisticCells": 16,
+        "printedStatisticCells": 554,
+        "matchedReportingUnits": 139,
+        "sourceGlyphVariants": [
+          {
+            "nccu": "臺東縣達仁鄉台板村",
+            "cec": "臺東縣達仁鄉台坂村",
+            "sourceCode": "100141500001",
+            "stats": [
+              577,
+              376,
+              372,
+              4
+            ],
+            "sameTownUniqueFourStats": true,
+            "combined": false,
+            "memberSourceCodes": [
+              "100141500001"
+            ],
+            "sourceSpellingRetained": true
+          },
+          {
+            "nccu": "臺東縣達仁鄉土板村",
+            "cec": "臺東縣達仁鄉土坂村",
+            "sourceCode": "100141500002",
+            "stats": [
+              835,
+              510,
+              505,
+              5
+            ],
+            "sameTownUniqueFourStats": true,
+            "combined": false,
+            "memberSourceCodes": [
+              "100141500002"
+            ],
+            "sourceSpellingRetained": true
+          },
+          {
+            "nccu": "臺東縣關山鎮里壟里",
+            "cec": "臺東縣關山鎮里壠里",
+            "sourceCode": "100140300005",
+            "stats": [
+              1505,
+              893,
+              889,
+              4
+            ],
+            "sameTownUniqueFourStats": true,
+            "combined": false,
+            "memberSourceCodes": [
+              "100140300005"
+            ],
+            "sourceSpellingRetained": true
+          },
+          {
+            "nccu": "臺東縣綠島鄉公館村",
+            "cec": "臺東縣綠島鄉公舘村",
+            "sourceCode": "100141100001",
+            "stats": [
+              1051,
+              507,
+              505,
+              2
+            ],
+            "sameTownUniqueFourStats": true,
+            "combined": false,
+            "memberSourceCodes": [
+              "100141100001"
+            ],
+            "sourceSpellingRetained": true
+          }
+        ],
+        "scopeLimit": "Only reporting unit four-stat values plus county vote totals; source glyph variants kept; no vote split, statutory boundary, or independent village candidate-vote verification."
+      },
+      "countyTotals": [
+        25590,
+        30131,
+        54220,
+        178728,
+        110836,
+        109941,
+        895
+      ],
+      "townTotals": {
+        "卑南鄉": [
+          2032,
+          2724,
+          4325,
+          14588,
+          9189,
+          9081,
+          108
+        ],
+        "大武鄉": [
+          587,
+          610,
+          1510,
+          4778,
+          2729,
+          2707,
+          22
+        ],
+        "太麻里鄉": [
+          1123,
+          1591,
+          2889,
+          9346,
+          5654,
+          5603,
+          51
+        ],
+        "延平鄉": [
+          414,
+          236,
+          1172,
+          2853,
+          1836,
+          1822,
+          14
+        ],
+        "成功鎮": [
+          1215,
+          1431,
+          3604,
+          11516,
+          6291,
+          6250,
+          41
+        ],
+        "東河鄉": [
+          753,
+          996,
+          2105,
+          7143,
+          3891,
+          3854,
+          37
+        ],
+        "池上鄉": [
+          902,
+          1192,
+          1818,
+          6871,
+          3948,
+          3912,
+          36
+        ],
+        "海端鄉": [
+          411,
+          211,
+          1213,
+          3284,
+          1858,
+          1835,
+          23
+        ],
+        "綠島鄉": [
+          559,
+          327,
+          873,
+          3827,
+          1775,
+          1759,
+          16
+        ],
+        "臺東市": [
+          14134,
+          16951,
+          25394,
+          84956,
+          56874,
+          56479,
+          395
+        ],
+        "蘭嶼鄉": [
+          395,
+          370,
+          754,
+          4306,
+          1543,
+          1519,
+          24
+        ],
+        "達仁鄉": [
+          377,
+          207,
+          1265,
+          2941,
+          1867,
+          1849,
+          18
+        ],
+        "金峰鄉": [
+          494,
+          169,
+          1435,
+          2983,
+          2106,
+          2098,
+          8
+        ],
+        "長濱鄉": [
+          482,
+          744,
+          1924,
+          5996,
+          3181,
+          3150,
+          31
+        ],
+        "關山鎮": [
+          934,
+          1129,
+          2148,
+          6883,
+          4248,
+          4211,
+          37
+        ],
+        "鹿野鄉": [
+          778,
+          1243,
+          1791,
+          6457,
+          3846,
+          3812,
+          34
+        ]
+      },
+      "oldRefs": [
+        "president:2024:南投县:1:柯文哲",
+        "president:2024:南投县:2:赖清德",
+        "president:2024:南投县:3:侯友宜"
+      ],
+      "newRefs": [
+        "president:2024:台东县:1:柯文哲",
+        "president:2024:台东县:2:赖清德",
+        "president:2024:台东县:3:侯友宜"
+      ]
+    },
+    "09020": {
+      "county": "金门县",
+      "oldShard": "dc8e6a5dd275480c88e9c2e285362836a5724e31",
+      "cec": {
+        "archive": {
+          "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+          "bytes": 110316470,
+          "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a"
+        },
+        "members": {
+          "elbase": "67d26d62901415e8dba539effa75d46486f0df171a2bb48052ae07ee0806b85c",
+          "elctks": "c11d93e1deed66fb91e87af234a58aabb72cab527ad0735c850da45d01196a25",
+          "elprof": "7f6bf9c8be0b32ff54b0b46c4835f23d382194f0f97e9e6c0e1cfe82477c5525",
+          "elcand": "30fca9aebe98d9694158a579bd1528ae224954c7abd525a90c0cfa1f56d7dac4"
+        },
+        "candidateVoteCells": 111,
+        "statisticCells": 148,
+        "allExact": true
+      },
+      "taiwanVotes": {
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%BD%E7%B5%B1_2024_%E9%87%91%E9%96%80%E7%B8%A3.csv",
+        "bytes": 14222,
+        "sha256": "b23e1eeaec44129798d29d20bfe3e6087db6821a7611de1829e01c5e8cd5be5a",
+        "directVoteCells": 111,
+        "allExact": true
+      },
+      "nccu": {
+        "nationalTable": {
+          "url": "https://vote.nccu.edu.tw/cec/vote212.asp?pass1=I%3A8%3A%3CIAA88888888",
+          "bytes": 6238,
+          "sha256": "1bc7add04e3826c88236f91a33aa26fcdcf2d1e87f5c1b964e3af4a091413025"
+        },
+        "countyTable": {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=I%3A8%3A%3CIAA%3A%40888888",
+          "bytes": 2582,
+          "sha256": "f5b4dd8cf7b67396583033773236fa9352d6e7f831900fdac12da95f11706757"
+        },
+        "wardTables": [
+          {
+            "town": "烈嶼鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA%3A%4088%3A%408=",
+            "bytes": 2466,
+            "sha256": "56a0252f28aceed745a94d9cb9c29925bb0d3bc00ca7116ddb127eb74437f9a1"
+          },
+          {
+            "town": "烏坵鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA%3A%4088%3A%408%3E",
+            "bytes": 1637,
+            "sha256": "5c348301e776cdb18122987ebf97782eb403b2e48310f73a0e319787df6113d0"
+          },
+          {
+            "town": "金城鎮",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA%3A%4088%3A%4089",
+            "bytes": 3316,
+            "sha256": "b2f6240bc8288d675b02620131c588f04f64f495e1460d9fd5b2b2554e6b4be8"
+          },
+          {
+            "town": "金寧鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA%3A%4088%3A%408%3C",
+            "bytes": 2792,
+            "sha256": "0ea4d4fd5d8366cb3c43b3691142e494f82a65574b7a0f372a57d14801be0770"
+          },
+          {
+            "town": "金沙鎮",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA%3A%4088%3A%408%3A",
+            "bytes": 3298,
+            "sha256": "d852655ebffcad0ca530c409b7c543ebb0859b0fc3480d04d56f313aac9b41cf"
+          },
+          {
+            "town": "金湖鎮",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA%3A%4088%3A%408%3B",
+            "bytes": 3308,
+            "sha256": "faeed8f1ec7c11cfcc41d6ccc33de95d2c149ee358733b92869a632452f75979"
+          }
+        ],
+        "villageRows": 37,
+        "directStatisticCells": 146,
+        "arithmeticallyCorroborated": 2,
+        "invalidNotPrinted": [
+          "金門縣烏坵鄉大坵村",
+          "金門縣烏坵鄉小坵村"
+        ],
+        "countyTownStatsExact": true,
+        "nationalCountyStatsExact": true,
+        "allExact": true,
+        "errors": [],
+        "missing": [],
+        "preAliasLiteralMatchErrors": [],
+        "preAliasMissing": [],
+        "allExactAfterDocumentedScopedGlyphVariants": true,
+        "literalPrintedStatisticCells": 146,
+        "variantPrintedStatisticCells": 0,
+        "printedStatisticCells": 146,
+        "matchedReportingUnits": 37,
+        "sourceGlyphVariants": [],
+        "scopeLimit": "Only reporting unit four-stat values plus county vote totals; source glyph variants kept; no vote split, statutory boundary, or independent village candidate-vote verification."
+      },
+      "countyTotals": [
+        13038,
+        4569,
+        28005,
+        126422,
+        45981,
+        45612,
+        369
+      ],
+      "townTotals": {
+        "烈嶼鄉": [
+          843,
+          304,
+          2299,
+          11657,
+          3476,
+          3446,
+          30
+        ],
+        "烏坵鄉": [
+          22,
+          14,
+          80,
+          569,
+          116,
+          116,
+          0
+        ],
+        "金城鎮": [
+          3823,
+          1425,
+          8895,
+          37715,
+          14238,
+          14143,
+          95
+        ],
+        "金寧鄉": [
+          3723,
+          1303,
+          6190,
+          30417,
+          11324,
+          11216,
+          108
+        ],
+        "金沙鎮": [
+          1565,
+          491,
+          4337,
+          18826,
+          6450,
+          6393,
+          57
+        ],
+        "金湖鎮": [
+          3062,
+          1032,
+          6204,
+          27238,
+          10377,
+          10298,
+          79
+        ]
+      },
+      "oldRefs": [
+        "president:2024:南投县:1:柯文哲",
+        "president:2024:南投县:2:赖清德",
+        "president:2024:南投县:3:侯友宜"
+      ],
+      "newRefs": [
+        "president:2024:金门县:1:柯文哲",
+        "president:2024:金门县:2:赖清德",
+        "president:2024:金门县:3:侯友宜"
+      ]
+    },
+    "09007": {
+      "county": "连江县",
+      "oldShard": "dd0c884f89222c56186157b45d5727029ad8a5ea",
+      "cec": {
+        "archive": {
+          "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+          "bytes": 110316470,
+          "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a"
+        },
+        "members": {
+          "elbase": "67d26d62901415e8dba539effa75d46486f0df171a2bb48052ae07ee0806b85c",
+          "elctks": "c11d93e1deed66fb91e87af234a58aabb72cab527ad0735c850da45d01196a25",
+          "elprof": "7f6bf9c8be0b32ff54b0b46c4835f23d382194f0f97e9e6c0e1cfe82477c5525",
+          "elcand": "30fca9aebe98d9694158a579bd1528ae224954c7abd525a90c0cfa1f56d7dac4"
+        },
+        "candidateVoteCells": 27,
+        "statisticCells": 36,
+        "allExact": true
+      },
+      "taiwanVotes": {
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%BD%E7%B5%B1_2024_%E9%80%A3%E6%B1%9F%E7%B8%A3.csv",
+        "bytes": 4002,
+        "sha256": "7579d38fed8db0637ba4db7d59bf81448873e8ef38b326c28d160a7e322c6c79",
+        "directVoteCells": 27,
+        "allExact": true
+      },
+      "nccu": {
+        "nationalTable": {
+          "url": "https://vote.nccu.edu.tw/cec/vote212.asp?pass1=I%3A8%3A%3CIAA88888888",
+          "bytes": 6238,
+          "sha256": "1bc7add04e3826c88236f91a33aa26fcdcf2d1e87f5c1b964e3af4a091413025"
+        },
+        "countyTable": {
+          "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=I%3A8%3A%3CIAA%3AA888888",
+          "bytes": 2066,
+          "sha256": "2f75fd94af5656977eece1bc5a53e647f99802c65180d0a8f12d1dcce8a1045b"
+        },
+        "wardTables": [
+          {
+            "town": "北竿鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA%3AA88%3AA8%3A",
+            "bytes": 1757,
+            "sha256": "8767cab0f298bf1a13c3936aaa9b95602fb0fdd2e7f53229f168552657e15732"
+          },
+          {
+            "town": "南竿鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA%3AA88%3AA89",
+            "bytes": 2344,
+            "sha256": "6e741cc2d29367d5391d16077727206da9ef42e7c94be344dcd09c549e5f274e"
+          },
+          {
+            "town": "東引鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA%3AA88%3AA8%3C",
+            "bytes": 1390,
+            "sha256": "63849fc783581e5df0b03030b113286ec43d801050de0d785a31f52b40d61f01"
+          },
+          {
+            "town": "莒光鄉",
+            "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=I%3A8%3A%3CIAA%3AA88%3AA8%3B",
+            "bytes": 1724,
+            "sha256": "d4597ebd621a7f9cd6707ca777d8dea1e3cc6e8deb5e7d584a0877c4c8e995f9"
+          }
+        ],
+        "villageRows": 8,
+        "directStatisticCells": 31,
+        "arithmeticallyCorroborated": 1,
+        "invalidNotPrinted": [
+          "連江縣莒光鄉福正村、大坪村"
+        ],
+        "countyTownStatsExact": true,
+        "nationalCountyStatsExact": true,
+        "allExact": false,
+        "errors": [
+          "('連江縣北竿鄉橋仔村、芹壁村、板里村、白沙村', ([1386, 629, 625, 4], False), None)"
+        ],
+        "missing": [
+          "連江縣北竿鄉橋仔村、芹壁村、坂里村、白沙村"
+        ],
+        "preAliasLiteralMatchErrors": [
+          "('連江縣北竿鄉橋仔村、芹壁村、板里村、白沙村', ([1386, 629, 625, 4], False), None)"
+        ],
+        "preAliasMissing": [
+          "連江縣北竿鄉橋仔村、芹壁村、坂里村、白沙村"
+        ],
+        "allExactAfterDocumentedScopedGlyphVariants": true,
+        "literalPrintedStatisticCells": 31,
+        "variantPrintedStatisticCells": 4,
+        "printedStatisticCells": 35,
+        "matchedReportingUnits": 9,
+        "sourceGlyphVariants": [
+          {
+            "nccu": "連江縣北竿鄉橋仔村、芹壁村、板里村、白沙村",
+            "cec": "連江縣北竿鄉橋仔村、芹壁村、坂里村、白沙村",
+            "sourceCode": "090070200A02",
+            "stats": [
+              1386,
+              629,
+              625,
+              4
+            ],
+            "sameTownUniqueFourStats": true,
+            "combined": true,
+            "memberSourceCodes": [
+              "090070200003",
+              "090070200004",
+              "090070200005",
+              "090070200006"
+            ],
+            "sourceSpellingRetained": true
+          }
+        ],
+        "scopeLimit": "Only reporting unit four-stat values plus county vote totals; source glyph variants kept; no vote split, statutory boundary, or independent village candidate-vote verification."
+      },
+      "countyTotals": [
+        1651,
+        648,
+        3860,
+        12083,
+        6201,
+        6159,
+        42
+      ],
+      "townTotals": {
+        "北竿鄉": [
+          328,
+          135,
+          792,
+          2758,
+          1264,
+          1255,
+          9
+        ],
+        "南竿鄉": [
+          931,
+          392,
+          2331,
+          6593,
+          3680,
+          3654,
+          26
+        ],
+        "東引鄉": [
+          234,
+          63,
+          351,
+          1355,
+          652,
+          648,
+          4
+        ],
+        "莒光鄉": [
+          158,
+          58,
+          386,
+          1377,
+          605,
+          602,
+          3
+        ]
+      },
+      "oldRefs": [
+        "president:2024:南投县:1:柯文哲",
+        "president:2024:南投县:2:赖清德",
+        "president:2024:南投县:3:侯友宜"
+      ],
+      "newRefs": [
+        "president:2024:连江县:1:柯文哲",
+        "president:2024:连江县:2:赖清德",
+        "president:2024:连江县:3:侯友宜"
+      ]
+    }
+  },
+  "totals": {
+    "units": 185,
+    "individualVillages": 177,
+    "combinedReportingUnits": 8,
+    "candidateVoteCells": 555,
+    "statsCells": 740,
+    "nccuLiteralPrintedStatsCells": 715,
+    "nccuGlyphVariantPrintedStatsCells": 20,
+    "nccuArithmeticallyCorroboratedStatsCells": 5,
+    "candidateReferenceCorrections": 9,
+    "newVoteCells": 0,
+    "newStatsCells": 0,
+    "newMaps": 0
+  }
+}
