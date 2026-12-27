@@ -1,0 +1,4227 @@
+{
+  "schemaVersion": 1,
+  "kind": "draft_narrow_historical_pr_adoption_receipts",
+  "baselineMain": "34c3671c0effd89e228353195ea2248f3c4df147",
+  "directFormalAssetsAndRuntimeByteMatches": 5,
+  "sourcePdfMatches": 13,
+  "identicalArchivedFiles": 12,
+  "previousBaseline": "5dacb5126a3314fea9c048cd94595737f93616f3",
+  "sharedCoverageOldNew": {
+    "oldSHA256": "0c4db2bba8fd26b51c53988031bca16085a1da299a0e94b530aa90631d284c5d",
+    "liveSHA256": "71cdb6e7593a01a55e134c82422f4148ad38c120801686d1de8754a911a6159b",
+    "note": "#1408更新共享coverage；对34c3671与5dacb分别执行1994两个整年loadExpansionCoverage，输出完全相等。 共享文件直接重取网络连接超时，未声称整文件新main SHA核对；5个专用正式资产/模块与5dacb直取精确相符且#1408变化文件清单未包含这5项。",
+    "provincial1994": true,
+    "governor1994": true
+  },
+  "records": [
+    {
+      "pr": 340,
+      "prUrl": "https://github.com/AlexWei2048/taiwan-map-painter/pull/340",
+      "head": "ebc8cebec0da30c89e892ad6ff6a321e55705f8f",
+      "closedState": "closed",
+      "merged": false,
+      "formalBaseline": "34c3671c0effd89e228353195ea2248f3c4df147",
+      "initialVerifiedBaseline": "5dacb5126a3314fea9c048cd94595737f93616f3",
+      "historyFiles": [
+        {
+          "path": "reports/research-handoffs/20261207-1994-taipei-governor-official.md",
+          "headBlob": "3e528c84027c6870de4a374789a05c941380f9f8",
+          "mainBlob": "3e528c84027c6870de4a374789a05c941380f9f8",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-taipei-governor-official/check.py",
+          "headBlob": "69ae4b6ad1317719af4694db06e5232771cfb940",
+          "mainBlob": "69ae4b6ad1317719af4694db06e5232771cfb940",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-taipei-governor-official/returns.csv",
+          "headBlob": "76e9f31b58bb3888070f8ea247b5c5f169c2ef85",
+          "mainBlob": "76e9f31b58bb3888070f8ea247b5c5f169c2ef85",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-taipei-governor-official/source-evidence.json",
+          "headBlob": "e63d1a213dd5924c5de9c798380ab64bee39107e",
+          "mainBlob": "e63d1a213dd5924c5de9c798380ab64bee39107e",
+          "contentEqual": true
+        }
+      ],
+      "originalEvidence": [
+        {
+          "index": "https://web.cec.gov.tw/tpcec/article/17316",
+          "url": "https://web.cec.gov.tw/api/file/b5ced640-9d09-4eba-b7ad-1814b1a41c5d.pdf",
+          "sha256": "2f888fd9800bb9b21df4d00149dac3c6412a3d684ec58a4b6d857ebcf7dc148b",
+          "pdfPage": 1,
+          "printedPageMark": "三○三",
+          "verification": "visual inspection of scanned table",
+          "pageTwo": "Printed 304, partial same-document party aggregation; excluded from independent counts.",
+          "key": "tp-gov",
+          "pr": 340,
+          "replay": {
+            "pr": 340,
+            "key": "tp-gov",
+            "http": 200,
+            "bytes": 300680,
+            "sha256": "2f888fd9800bb9b21df4d00149dac3c6412a3d684ec58a4b6d857ebcf7dc148b",
+            "expected": "2f888fd9800bb9b21df4d00149dac3c6412a3d684ec58a4b6d857ebcf7dc148b",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        }
+      ],
+      "formalLive": [
+        {
+          "path": "assets/history-governor-1994.json",
+          "sha256": "fff304dc94a5f4bdea5a8534036767aa3216cbdac83180f1c73d541f4925375f",
+          "bytes": 623098,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-governor-1994.json",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5dacb5126a3314fea9c048cd94595737f93616f3/assets/history-governor-1994.json"
+        },
+        {
+          "path": "history-governor.js",
+          "sha256": "7e7b2b1c3d968f14d9abca0f31db6d9bb5658cd26e06526766a6ae9765f3db72",
+          "bytes": 6009,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/history-governor.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5dacb5126a3314fea9c048cd94595737f93616f3/history-governor.js"
+        }
+      ],
+      "adoptionScope": "narrow_existing_fields_live_verified",
+      "formalNewRecords": 0,
+      "fieldsAdded": 0,
+      "coreScopeChanges": 0,
+      "mapsAdded": 0,
+      "remainingTasks": [
+        "86464cc5797703bdd1a6ffc2",
+        "b3740deac675f4d39c0a89cb"
+      ],
+      "disposition": "原研究材料全部留存且正式字段实际使用已独立核实；不把其余研究成果、候选空栏、非票表字段或未核地图视为正式采用；不修改任务或已上线内容。",
+      "scope": {
+        "office": "governor",
+        "date": "1994-12-03",
+        "county": "臺北縣",
+        "scope": "29 townships and county total"
+      },
+      "exactChecks": {
+        "voteCells": 150,
+        "coreDirect": 119,
+        "coreReconciled": 120,
+        "allCountyTotalColumns": [
+          "votes_1",
+          "votes_2",
+          "votes_3",
+          "votes_4",
+          "votes_5",
+          "valid_votes",
+          "invalid_votes",
+          "ballots_cast",
+          "issued_not_cast",
+          "ballots_issued",
+          "unused_ballots",
+          "registered_voters"
+        ],
+        "rows": [
+          {
+            "name": "板橋市",
+            "source": {
+              "town_printed": "板橋市",
+              "votes_1": 657,
+              "votes_2": 13891,
+              "votes_3": 133542,
+              "votes_4": 386,
+              "votes_5": 107916,
+              "valid_votes": 256392,
+              "invalid_votes": 2943,
+              "ballots_cast": 259335,
+              "issued_not_cast": 1,
+              "ballots_issued": 259336,
+              "unused_ballots": 78733,
+              "registered_voters": 338069,
+              "turnout_pct_printed": "76.71"
+            },
+            "adjusted": {
+              "town_printed": "板橋市",
+              "votes_1": 657,
+              "votes_2": 13891,
+              "votes_3": 133542,
+              "votes_4": 386,
+              "votes_5": 107916,
+              "valid_votes": 256392,
+              "invalid_votes": 2943,
+              "ballots_cast": 259335,
+              "issued_not_cast": 1,
+              "ballots_issued": 259336,
+              "unused_ballots": 78733,
+              "registered_voters": 338069,
+              "turnout_pct_printed": "76.71"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "板橋市",
+              "registered_voters": 338069,
+              "ballots_cast": 259335,
+              "valid_votes": 256392,
+              "invalid_votes": 2943
+            },
+            "votes": [
+              657,
+              13891,
+              133542,
+              386,
+              107916
+            ]
+          },
+          {
+            "name": "三重市",
+            "source": {
+              "town_printed": "三重市",
+              "votes_1": 507,
+              "votes_2": 7613,
+              "votes_3": 89563,
+              "votes_4": 229,
+              "votes_5": 88382,
+              "valid_votes": 186294,
+              "invalid_votes": 2159,
+              "ballots_cast": 188453,
+              "issued_not_cast": 0,
+              "ballots_issued": 188453,
+              "unused_ballots": 56340,
+              "registered_voters": 244793,
+              "turnout_pct_printed": "76.98"
+            },
+            "adjusted": {
+              "town_printed": "三重市",
+              "votes_1": 507,
+              "votes_2": 7613,
+              "votes_3": 89563,
+              "votes_4": 229,
+              "votes_5": 88382,
+              "valid_votes": 186294,
+              "invalid_votes": 2159,
+              "ballots_cast": 188453,
+              "issued_not_cast": 0,
+              "ballots_issued": 188453,
+              "unused_ballots": 56340,
+              "registered_voters": 244793,
+              "turnout_pct_printed": "76.98"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "三重市",
+              "registered_voters": 244793,
+              "ballots_cast": 188453,
+              "valid_votes": 186294,
+              "invalid_votes": 2159
+            },
+            "votes": [
+              507,
+              7613,
+              89563,
+              229,
+              88382
+            ]
+          },
+          {
+            "name": "中和市",
+            "source": {
+              "town_printed": "中和市",
+              "votes_1": 517,
+              "votes_2": 18935,
+              "votes_3": 114574,
+              "votes_4": 236,
+              "votes_5": 60932,
+              "valid_votes": 195194,
+              "invalid_votes": 2305,
+              "ballots_cast": 197499,
+              "issued_not_cast": 2,
+              "ballots_issued": 197501,
+              "unused_ballots": 61377,
+              "registered_voters": 258878,
+              "turnout_pct_printed": "76.29"
+            },
+            "adjusted": {
+              "town_printed": "中和市",
+              "votes_1": 517,
+              "votes_2": 18935,
+              "votes_3": 114574,
+              "votes_4": 236,
+              "votes_5": 60932,
+              "valid_votes": 195194,
+              "invalid_votes": 2305,
+              "ballots_cast": 197499,
+              "issued_not_cast": 2,
+              "ballots_issued": 197501,
+              "unused_ballots": 61377,
+              "registered_voters": 258878,
+              "turnout_pct_printed": "76.29"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "中和市",
+              "registered_voters": 258878,
+              "ballots_cast": 197499,
+              "valid_votes": 195194,
+              "invalid_votes": 2305
+            },
+            "votes": [
+              517,
+              18935,
+              114574,
+              236,
+              60932
+            ]
+          },
+          {
+            "name": "永和市",
+            "source": {
+              "town_printed": "永和市",
+              "votes_1": 295,
+              "votes_2": 16013,
+              "votes_3": 70322,
+              "votes_4": 96,
+              "votes_5": 33375,
+              "valid_votes": 120101,
+              "invalid_votes": 1271,
+              "ballots_cast": 121372,
+              "issued_not_cast": 1,
+              "ballots_issued": 121373,
+              "unused_ballots": 38619,
+              "registered_voters": 159992,
+              "turnout_pct_printed": "75.86"
+            },
+            "adjusted": {
+              "town_printed": "永和市",
+              "votes_1": 295,
+              "votes_2": 16013,
+              "votes_3": 70322,
+              "votes_4": 96,
+              "votes_5": 33375,
+              "valid_votes": 120101,
+              "invalid_votes": 1271,
+              "ballots_cast": 121372,
+              "issued_not_cast": 1,
+              "ballots_issued": 121373,
+              "unused_ballots": 38619,
+              "registered_voters": 159992,
+              "turnout_pct_printed": "75.86"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "永和市",
+              "registered_voters": 159992,
+              "ballots_cast": 121372,
+              "valid_votes": 120101,
+              "invalid_votes": 1271
+            },
+            "votes": [
+              295,
+              16013,
+              70322,
+              96,
+              33375
+            ]
+          },
+          {
+            "name": "新莊市",
+            "source": {
+              "town_printed": "新莊市",
+              "votes_1": 354,
+              "votes_2": 6706,
+              "votes_3": 75400,
+              "votes_4": 177,
+              "votes_5": 61938,
+              "valid_votes": 144575,
+              "invalid_votes": 1616,
+              "ballots_cast": 146191,
+              "issued_not_cast": 2,
+              "ballots_issued": 146193,
+              "unused_ballots": 46808,
+              "registered_voters": 193001,
+              "turnout_pct_printed": "75.75"
+            },
+            "adjusted": {
+              "town_printed": "新莊市",
+              "votes_1": 354,
+              "votes_2": 6706,
+              "votes_3": 75400,
+              "votes_4": 177,
+              "votes_5": 61938,
+              "valid_votes": 144575,
+              "invalid_votes": 1616,
+              "ballots_cast": 146191,
+              "issued_not_cast": 2,
+              "ballots_issued": 146193,
+              "unused_ballots": 46808,
+              "registered_voters": 193001,
+              "turnout_pct_printed": "75.75"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "新莊市",
+              "registered_voters": 193001,
+              "ballots_cast": 146191,
+              "valid_votes": 144575,
+              "invalid_votes": 1616
+            },
+            "votes": [
+              354,
+              6706,
+              75400,
+              177,
+              61938
+            ]
+          },
+          {
+            "name": "新店市",
+            "source": {
+              "town_printed": "新店市",
+              "votes_1": 395,
+              "votes_2": 18047,
+              "votes_3": 71719,
+              "votes_4": 117,
+              "votes_5": 34930,
+              "valid_votes": 125208,
+              "invalid_votes": 1325,
+              "ballots_cast": 126533,
+              "issued_not_cast": 3,
+              "ballots_issued": 126536,
+              "unused_ballots": 46867,
+              "registered_voters": 173403,
+              "turnout_pct_printed": "72.97"
+            },
+            "adjusted": {
+              "town_printed": "新店市",
+              "votes_1": 395,
+              "votes_2": 18047,
+              "votes_3": 71719,
+              "votes_4": 117,
+              "votes_5": 34930,
+              "valid_votes": 125208,
+              "invalid_votes": 1325,
+              "ballots_cast": 126533,
+              "issued_not_cast": 3,
+              "ballots_issued": 126536,
+              "unused_ballots": 46867,
+              "registered_voters": 173403,
+              "turnout_pct_printed": "72.97"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "新店市",
+              "registered_voters": 173403,
+              "ballots_cast": 126533,
+              "valid_votes": 125208,
+              "invalid_votes": 1325
+            },
+            "votes": [
+              395,
+              18047,
+              71719,
+              117,
+              34930
+            ]
+          },
+          {
+            "name": "土城市",
+            "source": {
+              "town_printed": "土城市",
+              "votes_1": 162,
+              "votes_2": 4520,
+              "votes_3": 41015,
+              "votes_4": 114,
+              "votes_5": 31216,
+              "valid_votes": 77027,
+              "invalid_votes": 952,
+              "ballots_cast": 77979,
+              "issued_not_cast": 0,
+              "ballots_issued": 77979,
+              "unused_ballots": 25767,
+              "registered_voters": 103746,
+              "turnout_pct_printed": "75.16"
+            },
+            "adjusted": {
+              "town_printed": "土城市",
+              "votes_1": 162,
+              "votes_2": 4520,
+              "votes_3": 41015,
+              "votes_4": 114,
+              "votes_5": 31216,
+              "valid_votes": 77027,
+              "invalid_votes": 952,
+              "ballots_cast": 77979,
+              "issued_not_cast": 0,
+              "ballots_issued": 77979,
+              "unused_ballots": 25767,
+              "registered_voters": 103746,
+              "turnout_pct_printed": "75.16"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "土城市",
+              "registered_voters": 103746,
+              "ballots_cast": 77979,
+              "valid_votes": 77027,
+              "invalid_votes": 952
+            },
+            "votes": [
+              162,
+              4520,
+              41015,
+              114,
+              31216
+            ]
+          },
+          {
+            "name": "樹林市",
+            "source": {
+              "town_printed": "樹林鎮",
+              "votes_1": 138,
+              "votes_2": 2414,
+              "votes_3": 31253,
+              "votes_4": 91,
+              "votes_5": 24680,
+              "valid_votes": 58576,
+              "invalid_votes": 642,
+              "ballots_cast": 59218,
+              "issued_not_cast": 0,
+              "ballots_issued": 59218,
+              "unused_ballots": 18820,
+              "registered_voters": 78038,
+              "turnout_pct_printed": "75.88"
+            },
+            "adjusted": {
+              "town_printed": "樹林鎮",
+              "votes_1": 138,
+              "votes_2": 2414,
+              "votes_3": 31253,
+              "votes_4": 91,
+              "votes_5": 24680,
+              "valid_votes": 58576,
+              "invalid_votes": 642,
+              "ballots_cast": 59218,
+              "issued_not_cast": 0,
+              "ballots_issued": 59218,
+              "unused_ballots": 18820,
+              "registered_voters": 78038,
+              "turnout_pct_printed": "75.88"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "樹林市",
+              "registered_voters": 78038,
+              "ballots_cast": 59218,
+              "valid_votes": 58576,
+              "invalid_votes": 642
+            },
+            "votes": [
+              138,
+              2414,
+              31253,
+              91,
+              24680
+            ]
+          },
+          {
+            "name": "鶯歌镇",
+            "source": {
+              "town_printed": "鶯歌鎮",
+              "votes_1": 110,
+              "votes_2": 1318,
+              "votes_3": 17718,
+              "votes_4": 91,
+              "votes_5": 13000,
+              "valid_votes": 32237,
+              "invalid_votes": 371,
+              "ballots_cast": 32608,
+              "issued_not_cast": 0,
+              "ballots_issued": 32608,
+              "unused_ballots": 10073,
+              "registered_voters": 42681,
+              "turnout_pct_printed": "76.40"
+            },
+            "adjusted": {
+              "town_printed": "鶯歌鎮",
+              "votes_1": 110,
+              "votes_2": 1318,
+              "votes_3": 17718,
+              "votes_4": 91,
+              "votes_5": 13000,
+              "valid_votes": 32237,
+              "invalid_votes": 371,
+              "ballots_cast": 32608,
+              "issued_not_cast": 0,
+              "ballots_issued": 32608,
+              "unused_ballots": 10073,
+              "registered_voters": 42681,
+              "turnout_pct_printed": "76.40"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "鶯歌镇",
+              "registered_voters": 42681,
+              "ballots_cast": 32608,
+              "valid_votes": 32237,
+              "invalid_votes": 371
+            },
+            "votes": [
+              110,
+              1318,
+              17718,
+              91,
+              13000
+            ]
+          },
+          {
+            "name": "三峽镇",
+            "source": {
+              "town_printed": "三峽鎮",
+              "votes_1": 98,
+              "votes_2": 1167,
+              "votes_3": 16914,
+              "votes_4": 59,
+              "votes_5": 13071,
+              "valid_votes": 31309,
+              "invalid_votes": 380,
+              "ballots_cast": 31689,
+              "issued_not_cast": 1,
+              "ballots_issued": 31690,
+              "unused_ballots": 11219,
+              "registered_voters": 42909,
+              "turnout_pct_printed": "73.85"
+            },
+            "adjusted": {
+              "town_printed": "三峽鎮",
+              "votes_1": 98,
+              "votes_2": 1167,
+              "votes_3": 16914,
+              "votes_4": 59,
+              "votes_5": 13071,
+              "valid_votes": 31309,
+              "invalid_votes": 380,
+              "ballots_cast": 31689,
+              "issued_not_cast": 1,
+              "ballots_issued": 31690,
+              "unused_ballots": 11219,
+              "registered_voters": 42909,
+              "turnout_pct_printed": "73.85"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "三峽镇",
+              "registered_voters": 42909,
+              "ballots_cast": 31689,
+              "valid_votes": 31309,
+              "invalid_votes": 380
+            },
+            "votes": [
+              98,
+              1167,
+              16914,
+              59,
+              13071
+            ]
+          },
+          {
+            "name": "淡水镇",
+            "source": {
+              "town_printed": "淡水鎮",
+              "votes_1": 178,
+              "votes_2": 2433,
+              "votes_3": 27729,
+              "votes_4": 95,
+              "votes_5": 16307,
+              "valid_votes": 46742,
+              "invalid_votes": 525,
+              "ballots_cast": 47267,
+              "issued_not_cast": 0,
+              "ballots_issued": 47267,
+              "unused_ballots": 14397,
+              "registered_voters": 61664,
+              "turnout_pct_printed": "76.65"
+            },
+            "adjusted": {
+              "town_printed": "淡水鎮",
+              "votes_1": 178,
+              "votes_2": 2433,
+              "votes_3": 27729,
+              "votes_4": 95,
+              "votes_5": 16307,
+              "valid_votes": 46742,
+              "invalid_votes": 525,
+              "ballots_cast": 47267,
+              "issued_not_cast": 0,
+              "ballots_issued": 47267,
+              "unused_ballots": 14397,
+              "registered_voters": 61664,
+              "turnout_pct_printed": "76.65"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "淡水镇",
+              "registered_voters": 61664,
+              "ballots_cast": 47267,
+              "valid_votes": 46742,
+              "invalid_votes": 525
+            },
+            "votes": [
+              178,
+              2433,
+              27729,
+              95,
+              16307
+            ]
+          },
+          {
+            "name": "汐止市",
+            "source": {
+              "town_printed": "汐止鎮",
+              "votes_1": 149,
+              "votes_2": 4354,
+              "votes_3": 29789,
+              "votes_4": 81,
+              "votes_5": 20128,
+              "valid_votes": 54501,
+              "invalid_votes": 551,
+              "ballots_cast": 55052,
+              "issued_not_cast": 0,
+              "ballots_issued": 55052,
+              "unused_ballots": 19626,
+              "registered_voters": 74678,
+              "turnout_pct_printed": "73.72"
+            },
+            "adjusted": {
+              "town_printed": "汐止鎮",
+              "votes_1": 149,
+              "votes_2": 4354,
+              "votes_3": 29789,
+              "votes_4": 81,
+              "votes_5": 20128,
+              "valid_votes": 54501,
+              "invalid_votes": 551,
+              "ballots_cast": 55052,
+              "issued_not_cast": 0,
+              "ballots_issued": 55052,
+              "unused_ballots": 19626,
+              "registered_voters": 74678,
+              "turnout_pct_printed": "73.72"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "汐止市",
+              "registered_voters": 74678,
+              "ballots_cast": 55052,
+              "valid_votes": 54501,
+              "invalid_votes": 551
+            },
+            "votes": [
+              149,
+              4354,
+              29789,
+              81,
+              20128
+            ]
+          },
+          {
+            "name": "瑞芳镇",
+            "source": {
+              "town_printed": "瑞芳鎮",
+              "votes_1": 132,
+              "votes_2": 840,
+              "votes_3": 15965,
+              "votes_4": 89,
+              "votes_5": 9580,
+              "valid_votes": 26606,
+              "invalid_votes": 294,
+              "ballots_cast": 26900,
+              "issued_not_cast": 0,
+              "ballots_issued": 26900,
+              "unused_ballots": 10355,
+              "registered_voters": 37255,
+              "turnout_pct_printed": "72.21"
+            },
+            "adjusted": {
+              "town_printed": "瑞芳鎮",
+              "votes_1": 132,
+              "votes_2": 840,
+              "votes_3": 15965,
+              "votes_4": 89,
+              "votes_5": 9580,
+              "valid_votes": 26606,
+              "invalid_votes": 294,
+              "ballots_cast": 26900,
+              "issued_not_cast": 0,
+              "ballots_issued": 26900,
+              "unused_ballots": 10355,
+              "registered_voters": 37255,
+              "turnout_pct_printed": "72.21"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "瑞芳镇",
+              "registered_voters": 37255,
+              "ballots_cast": 26900,
+              "valid_votes": 26606,
+              "invalid_votes": 294
+            },
+            "votes": [
+              132,
+              840,
+              15965,
+              89,
+              9580
+            ]
+          },
+          {
+            "name": "蘆洲市",
+            "source": {
+              "town_printed": "蘆洲鄉",
+              "votes_1": 145,
+              "votes_2": 2317,
+              "votes_3": 28687,
+              "votes_4": 82,
+              "votes_5": 28185,
+              "valid_votes": 59416,
+              "invalid_votes": 677,
+              "ballots_cast": 60093,
+              "issued_not_cast": 1,
+              "ballots_issued": 60094,
+              "unused_ballots": 17912,
+              "registered_voters": 78006,
+              "turnout_pct_printed": "77.04"
+            },
+            "adjusted": {
+              "town_printed": "蘆洲鄉",
+              "votes_1": 145,
+              "votes_2": 2317,
+              "votes_3": 28687,
+              "votes_4": 82,
+              "votes_5": 28185,
+              "valid_votes": 59416,
+              "invalid_votes": 677,
+              "ballots_cast": 60093,
+              "issued_not_cast": 1,
+              "ballots_issued": 60094,
+              "unused_ballots": 17912,
+              "registered_voters": 78006,
+              "turnout_pct_printed": "77.04"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "蘆洲市",
+              "registered_voters": 78006,
+              "ballots_cast": 60093,
+              "valid_votes": 59416,
+              "invalid_votes": 677
+            },
+            "votes": [
+              145,
+              2317,
+              28687,
+              82,
+              28185
+            ]
+          },
+          {
+            "name": "五股乡",
+            "source": {
+              "town_printed": "五股鄉",
+              "votes_1": 60,
+              "votes_2": 1200,
+              "votes_3": 13351,
+              "votes_4": 22,
+              "votes_5": 11041,
+              "valid_votes": 25674,
+              "invalid_votes": 276,
+              "ballots_cast": 25950,
+              "issued_not_cast": 0,
+              "ballots_issued": 25950,
+              "unused_ballots": 7879,
+              "registered_voters": 33829,
+              "turnout_pct_printed": "76.71"
+            },
+            "adjusted": {
+              "town_printed": "五股鄉",
+              "votes_1": 60,
+              "votes_2": 1200,
+              "votes_3": 13351,
+              "votes_4": 22,
+              "votes_5": 11041,
+              "valid_votes": 25674,
+              "invalid_votes": 276,
+              "ballots_cast": 25950,
+              "issued_not_cast": 0,
+              "ballots_issued": 25950,
+              "unused_ballots": 7879,
+              "registered_voters": 33829,
+              "turnout_pct_printed": "76.71"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "五股乡",
+              "registered_voters": 33829,
+              "ballots_cast": 25950,
+              "valid_votes": 25674,
+              "invalid_votes": 276
+            },
+            "votes": [
+              60,
+              1200,
+              13351,
+              22,
+              11041
+            ]
+          },
+          {
+            "name": "泰山乡",
+            "source": {
+              "town_printed": "泰山鄉",
+              "votes_1": 53,
+              "votes_2": 1294,
+              "votes_3": 15532,
+              "votes_4": 51,
+              "votes_5": 10185,
+              "valid_votes": 27115,
+              "invalid_votes": 272,
+              "ballots_cast": 27387,
+              "issued_not_cast": 0,
+              "ballots_issued": 27387,
+              "unused_ballots": 7630,
+              "registered_voters": 35017,
+              "turnout_pct_printed": "78.21"
+            },
+            "adjusted": {
+              "town_printed": "泰山鄉",
+              "votes_1": 53,
+              "votes_2": 1294,
+              "votes_3": 15532,
+              "votes_4": 51,
+              "votes_5": 10185,
+              "valid_votes": 27115,
+              "invalid_votes": 272,
+              "ballots_cast": 27387,
+              "issued_not_cast": 0,
+              "ballots_issued": 27387,
+              "unused_ballots": 7630,
+              "registered_voters": 35017,
+              "turnout_pct_printed": "78.21"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "泰山乡",
+              "registered_voters": 35017,
+              "ballots_cast": 27387,
+              "valid_votes": 27115,
+              "invalid_votes": 272
+            },
+            "votes": [
+              53,
+              1294,
+              15532,
+              51,
+              10185
+            ]
+          },
+          {
+            "name": "林口乡",
+            "source": {
+              "town_printed": "林口鄉",
+              "votes_1": 65,
+              "votes_2": 905,
+              "votes_3": 9663,
+              "votes_4": 32,
+              "votes_5": 7658,
+              "valid_votes": 18323,
+              "invalid_votes": 191,
+              "ballots_cast": 18514,
+              "issued_not_cast": 0,
+              "ballots_issued": 18514,
+              "unused_ballots": 5838,
+              "registered_voters": 25352,
+              "turnout_pct_printed": "76.03"
+            },
+            "adjusted": {
+              "town_printed": "林口鄉",
+              "votes_1": 65,
+              "votes_2": 905,
+              "votes_3": 9663,
+              "votes_4": 32,
+              "votes_5": 7658,
+              "valid_votes": 18323,
+              "invalid_votes": 191,
+              "ballots_cast": 18514,
+              "issued_not_cast": 0,
+              "ballots_issued": 18514,
+              "unused_ballots": 5838,
+              "registered_voters": 24352,
+              "turnout_pct_printed": "76.03"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "林口乡",
+              "registered_voters": 24352,
+              "ballots_cast": 18514,
+              "valid_votes": 18323,
+              "invalid_votes": 191
+            },
+            "votes": [
+              65,
+              905,
+              9663,
+              32,
+              7658
+            ]
+          },
+          {
+            "name": "深坑乡",
+            "source": {
+              "town_printed": "深坑鄉",
+              "votes_1": 24,
+              "votes_2": 606,
+              "votes_3": 4223,
+              "votes_4": 18,
+              "votes_5": 3090,
+              "valid_votes": 7961,
+              "invalid_votes": 89,
+              "ballots_cast": 8050,
+              "issued_not_cast": 0,
+              "ballots_issued": 8505,
+              "unused_ballots": 2346,
+              "registered_voters": 10396,
+              "turnout_pct_printed": "77.43"
+            },
+            "adjusted": {
+              "town_printed": "深坑鄉",
+              "votes_1": 24,
+              "votes_2": 606,
+              "votes_3": 4223,
+              "votes_4": 18,
+              "votes_5": 3090,
+              "valid_votes": 7961,
+              "invalid_votes": 89,
+              "ballots_cast": 8050,
+              "issued_not_cast": 0,
+              "ballots_issued": 8050,
+              "unused_ballots": 2346,
+              "registered_voters": 10396,
+              "turnout_pct_printed": "77.43"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "深坑乡",
+              "registered_voters": 10396,
+              "ballots_cast": 8050,
+              "valid_votes": 7961,
+              "invalid_votes": 89
+            },
+            "votes": [
+              24,
+              606,
+              4223,
+              18,
+              3090
+            ]
+          },
+          {
+            "name": "石碇乡",
+            "source": {
+              "town_printed": "石碇鄉",
+              "votes_1": 21,
+              "votes_2": 123,
+              "votes_3": 2025,
+              "votes_4": 11,
+              "votes_5": 2222,
+              "valid_votes": 4402,
+              "invalid_votes": 44,
+              "ballots_cast": 4446,
+              "issued_not_cast": 0,
+              "ballots_issued": 4446,
+              "unused_ballots": 1573,
+              "registered_voters": 6019,
+              "turnout_pct_printed": "73.87"
+            },
+            "adjusted": {
+              "town_printed": "石碇鄉",
+              "votes_1": 21,
+              "votes_2": 123,
+              "votes_3": 2025,
+              "votes_4": 11,
+              "votes_5": 2222,
+              "valid_votes": 4402,
+              "invalid_votes": 44,
+              "ballots_cast": 4446,
+              "issued_not_cast": 0,
+              "ballots_issued": 4446,
+              "unused_ballots": 1573,
+              "registered_voters": 6019,
+              "turnout_pct_printed": "73.87"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "石碇乡",
+              "registered_voters": 6019,
+              "ballots_cast": 4446,
+              "valid_votes": 4402,
+              "invalid_votes": 44
+            },
+            "votes": [
+              21,
+              123,
+              2025,
+              11,
+              2222
+            ]
+          },
+          {
+            "name": "坪林乡",
+            "source": {
+              "town_printed": "坪林鄉",
+              "votes_1": 5,
+              "votes_2": 41,
+              "votes_3": 1528,
+              "votes_4": 7,
+              "votes_5": 1644,
+              "valid_votes": 3225,
+              "invalid_votes": 35,
+              "ballots_cast": 3260,
+              "issued_not_cast": 0,
+              "ballots_issued": 3260,
+              "unused_ballots": 1454,
+              "registered_voters": 4714,
+              "turnout_pct_printed": "69.16"
+            },
+            "adjusted": {
+              "town_printed": "坪林鄉",
+              "votes_1": 5,
+              "votes_2": 41,
+              "votes_3": 1528,
+              "votes_4": 7,
+              "votes_5": 1644,
+              "valid_votes": 3225,
+              "invalid_votes": 35,
+              "ballots_cast": 3260,
+              "issued_not_cast": 0,
+              "ballots_issued": 3260,
+              "unused_ballots": 1454,
+              "registered_voters": 4714,
+              "turnout_pct_printed": "69.16"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "坪林乡",
+              "registered_voters": 4714,
+              "ballots_cast": 3260,
+              "valid_votes": 3225,
+              "invalid_votes": 35
+            },
+            "votes": [
+              5,
+              41,
+              1528,
+              7,
+              1644
+            ]
+          },
+          {
+            "name": "三芝乡",
+            "source": {
+              "town_printed": "三芝鄉",
+              "votes_1": 50,
+              "votes_2": 211,
+              "votes_3": 6575,
+              "votes_4": 21,
+              "votes_5": 2687,
+              "valid_votes": 9544,
+              "invalid_votes": 121,
+              "ballots_cast": 9665,
+              "issued_not_cast": 0,
+              "ballots_issued": 9665,
+              "unused_ballots": 2724,
+              "registered_voters": 12389,
+              "turnout_pct_printed": "78.01"
+            },
+            "adjusted": {
+              "town_printed": "三芝鄉",
+              "votes_1": 50,
+              "votes_2": 211,
+              "votes_3": 6575,
+              "votes_4": 21,
+              "votes_5": 2687,
+              "valid_votes": 9544,
+              "invalid_votes": 121,
+              "ballots_cast": 9665,
+              "issued_not_cast": 0,
+              "ballots_issued": 9665,
+              "unused_ballots": 2724,
+              "registered_voters": 12389,
+              "turnout_pct_printed": "78.01"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "三芝乡",
+              "registered_voters": 12389,
+              "ballots_cast": 9665,
+              "valid_votes": 9544,
+              "invalid_votes": 121
+            },
+            "votes": [
+              50,
+              211,
+              6575,
+              21,
+              2687
+            ]
+          },
+          {
+            "name": "石門乡",
+            "source": {
+              "town_printed": "石門鄉",
+              "votes_1": 29,
+              "votes_2": 107,
+              "votes_3": 3340,
+              "votes_4": 23,
+              "votes_5": 1731,
+              "valid_votes": 5230,
+              "invalid_votes": 48,
+              "ballots_cast": 5278,
+              "issued_not_cast": 0,
+              "ballots_issued": 5278,
+              "unused_ballots": 1708,
+              "registered_voters": 6986,
+              "turnout_pct_printed": "75.55"
+            },
+            "adjusted": {
+              "town_printed": "石門鄉",
+              "votes_1": 29,
+              "votes_2": 107,
+              "votes_3": 3340,
+              "votes_4": 23,
+              "votes_5": 1731,
+              "valid_votes": 5230,
+              "invalid_votes": 48,
+              "ballots_cast": 5278,
+              "issued_not_cast": 0,
+              "ballots_issued": 5278,
+              "unused_ballots": 1708,
+              "registered_voters": 6986,
+              "turnout_pct_printed": "75.55"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "石門乡",
+              "registered_voters": 6986,
+              "ballots_cast": 5278,
+              "valid_votes": 5230,
+              "invalid_votes": 48
+            },
+            "votes": [
+              29,
+              107,
+              3340,
+              23,
+              1731
+            ]
+          },
+          {
+            "name": "八里乡",
+            "source": {
+              "town_printed": "八里鄉",
+              "votes_1": 28,
+              "votes_2": 398,
+              "votes_3": 5601,
+              "votes_4": 24,
+              "votes_5": 3914,
+              "valid_votes": 9965,
+              "invalid_votes": 143,
+              "ballots_cast": 10108,
+              "issued_not_cast": 0,
+              "ballots_issued": 10108,
+              "unused_ballots": 3126,
+              "registered_voters": 13234,
+              "turnout_pct_printed": "76.38"
+            },
+            "adjusted": {
+              "town_printed": "八里鄉",
+              "votes_1": 28,
+              "votes_2": 398,
+              "votes_3": 5601,
+              "votes_4": 24,
+              "votes_5": 3914,
+              "valid_votes": 9965,
+              "invalid_votes": 143,
+              "ballots_cast": 10108,
+              "issued_not_cast": 0,
+              "ballots_issued": 10108,
+              "unused_ballots": 3126,
+              "registered_voters": 13234,
+              "turnout_pct_printed": "76.38"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "八里乡",
+              "registered_voters": 13234,
+              "ballots_cast": 10108,
+              "valid_votes": 9965,
+              "invalid_votes": 143
+            },
+            "votes": [
+              28,
+              398,
+              5601,
+              24,
+              3914
+            ]
+          },
+          {
+            "name": "平溪乡",
+            "source": {
+              "town_printed": "平溪鄉",
+              "votes_1": 27,
+              "votes_2": 105,
+              "votes_3": 2058,
+              "votes_4": 11,
+              "votes_5": 1603,
+              "valid_votes": 3804,
+              "invalid_votes": 29,
+              "ballots_cast": 3833,
+              "issued_not_cast": 0,
+              "ballots_issued": 3833,
+              "unused_ballots": 1563,
+              "registered_voters": 5396,
+              "turnout_pct_printed": "71.03"
+            },
+            "adjusted": {
+              "town_printed": "平溪鄉",
+              "votes_1": 27,
+              "votes_2": 105,
+              "votes_3": 2058,
+              "votes_4": 11,
+              "votes_5": 1603,
+              "valid_votes": 3804,
+              "invalid_votes": 29,
+              "ballots_cast": 3833,
+              "issued_not_cast": 0,
+              "ballots_issued": 3833,
+              "unused_ballots": 1563,
+              "registered_voters": 5396,
+              "turnout_pct_printed": "71.03"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "平溪乡",
+              "registered_voters": 5396,
+              "ballots_cast": 3833,
+              "valid_votes": 3804,
+              "invalid_votes": 29
+            },
+            "votes": [
+              27,
+              105,
+              2058,
+              11,
+              1603
+            ]
+          },
+          {
+            "name": "雙溪乡",
+            "source": {
+              "town_printed": "雙溪鄉",
+              "votes_1": 19,
+              "votes_2": 142,
+              "votes_3": 3255,
+              "votes_4": 20,
+              "votes_5": 2890,
+              "valid_votes": 6326,
+              "invalid_votes": 54,
+              "ballots_cast": 6380,
+              "issued_not_cast": 0,
+              "ballots_issued": 6380,
+              "unused_ballots": 2249,
+              "registered_voters": 8629,
+              "turnout_pct_printed": "73.94"
+            },
+            "adjusted": {
+              "town_printed": "雙溪鄉",
+              "votes_1": 19,
+              "votes_2": 142,
+              "votes_3": 3255,
+              "votes_4": 20,
+              "votes_5": 2890,
+              "valid_votes": 6326,
+              "invalid_votes": 54,
+              "ballots_cast": 6380,
+              "issued_not_cast": 0,
+              "ballots_issued": 6380,
+              "unused_ballots": 2249,
+              "registered_voters": 8629,
+              "turnout_pct_printed": "73.94"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "雙溪乡",
+              "registered_voters": 8629,
+              "ballots_cast": 6380,
+              "valid_votes": 6326,
+              "invalid_votes": 54
+            },
+            "votes": [
+              19,
+              142,
+              3255,
+              20,
+              2890
+            ]
+          },
+          {
+            "name": "貢寮乡",
+            "source": {
+              "town_printed": "貢寮鄉",
+              "votes_1": 33,
+              "votes_2": 142,
+              "votes_3": 2708,
+              "votes_4": 16,
+              "votes_5": 4436,
+              "valid_votes": 7335,
+              "invalid_votes": 50,
+              "ballots_cast": 7385,
+              "issued_not_cast": 0,
+              "ballots_issued": 7385,
+              "unused_ballots": 3027,
+              "registered_voters": 10412,
+              "turnout_pct_printed": "70.93"
+            },
+            "adjusted": {
+              "town_printed": "貢寮鄉",
+              "votes_1": 33,
+              "votes_2": 142,
+              "votes_3": 2708,
+              "votes_4": 16,
+              "votes_5": 4436,
+              "valid_votes": 7335,
+              "invalid_votes": 50,
+              "ballots_cast": 7385,
+              "issued_not_cast": 0,
+              "ballots_issued": 7385,
+              "unused_ballots": 3027,
+              "registered_voters": 10412,
+              "turnout_pct_printed": "70.93"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "貢寮乡",
+              "registered_voters": 10412,
+              "ballots_cast": 7385,
+              "valid_votes": 7335,
+              "invalid_votes": 50
+            },
+            "votes": [
+              33,
+              142,
+              2708,
+              16,
+              4436
+            ]
+          },
+          {
+            "name": "金山乡",
+            "source": {
+              "town_printed": "金山鄉",
+              "votes_1": 47,
+              "votes_2": 204,
+              "votes_3": 5616,
+              "votes_4": 37,
+              "votes_5": 3649,
+              "valid_votes": 9553,
+              "invalid_votes": 72,
+              "ballots_cast": 9625,
+              "issued_not_cast": 0,
+              "ballots_issued": 9625,
+              "unused_ballots": 3585,
+              "registered_voters": 13210,
+              "turnout_pct_printed": "72.86"
+            },
+            "adjusted": {
+              "town_printed": "金山鄉",
+              "votes_1": 47,
+              "votes_2": 204,
+              "votes_3": 5616,
+              "votes_4": 37,
+              "votes_5": 3649,
+              "valid_votes": 9553,
+              "invalid_votes": 72,
+              "ballots_cast": 9625,
+              "issued_not_cast": 0,
+              "ballots_issued": 9625,
+              "unused_ballots": 3585,
+              "registered_voters": 13210,
+              "turnout_pct_printed": "72.86"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "金山乡",
+              "registered_voters": 13210,
+              "ballots_cast": 9625,
+              "valid_votes": 9553,
+              "invalid_votes": 72
+            },
+            "votes": [
+              47,
+              204,
+              5616,
+              37,
+              3649
+            ]
+          },
+          {
+            "name": "萬里乡",
+            "source": {
+              "town_printed": "萬里鄉",
+              "votes_1": 55,
+              "votes_2": 352,
+              "votes_3": 5850,
+              "votes_4": 28,
+              "votes_5": 3331,
+              "valid_votes": 9616,
+              "invalid_votes": 115,
+              "ballots_cast": 9731,
+              "issued_not_cast": 0,
+              "ballots_issued": 9731,
+              "unused_ballots": 3923,
+              "registered_voters": 13654,
+              "turnout_pct_printed": "71.27"
+            },
+            "adjusted": {
+              "town_printed": "萬里鄉",
+              "votes_1": 55,
+              "votes_2": 352,
+              "votes_3": 5850,
+              "votes_4": 28,
+              "votes_5": 3331,
+              "valid_votes": 9616,
+              "invalid_votes": 115,
+              "ballots_cast": 9731,
+              "issued_not_cast": 0,
+              "ballots_issued": 9731,
+              "unused_ballots": 3923,
+              "registered_voters": 13654,
+              "turnout_pct_printed": "71.27"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "萬里乡",
+              "registered_voters": 13654,
+              "ballots_cast": 9731,
+              "valid_votes": 9616,
+              "invalid_votes": 115
+            },
+            "votes": [
+              55,
+              352,
+              5850,
+              28,
+              3331
+            ]
+          },
+          {
+            "name": "烏來乡",
+            "source": {
+              "town_printed": "烏來鄉",
+              "votes_1": 2,
+              "votes_2": 89,
+              "votes_3": 1190,
+              "votes_4": 6,
+              "votes_5": 493,
+              "valid_votes": 1780,
+              "invalid_votes": 22,
+              "ballots_cast": 1802,
+              "issued_not_cast": 0,
+              "ballots_issued": 1802,
+              "unused_ballots": 661,
+              "registered_voters": 2463,
+              "turnout_pct_printed": "73.16"
+            },
+            "adjusted": {
+              "town_printed": "烏來鄉",
+              "votes_1": 2,
+              "votes_2": 89,
+              "votes_3": 1190,
+              "votes_4": 6,
+              "votes_5": 493,
+              "valid_votes": 1780,
+              "invalid_votes": 22,
+              "ballots_cast": 1802,
+              "issued_not_cast": 0,
+              "ballots_issued": 1802,
+              "unused_ballots": 661,
+              "registered_voters": 2463,
+              "turnout_pct_printed": "73.16"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "town": "烏來乡",
+              "registered_voters": 2463,
+              "ballots_cast": 1802,
+              "valid_votes": 1780,
+              "invalid_votes": 22
+            },
+            "votes": [
+              2,
+              89,
+              1190,
+              6,
+              493
+            ]
+          },
+          {
+            "name": "",
+            "source": {
+              "town_printed": "總計",
+              "votes_1": 4355,
+              "votes_2": 106487,
+              "votes_3": 846705,
+              "votes_4": 2270,
+              "votes_5": 604214,
+              "valid_votes": 1564031,
+              "invalid_votes": 17572,
+              "ballots_cast": 1581603,
+              "issued_not_cast": 11,
+              "ballots_issued": 1581614,
+              "unused_ballots": 506199,
+              "registered_voters": 2087813,
+              "turnout_pct_printed": "75.75"
+            },
+            "adjusted": {
+              "town_printed": "總計",
+              "votes_1": 4355,
+              "votes_2": 106487,
+              "votes_3": 846705,
+              "votes_4": 2270,
+              "votes_5": 604214,
+              "valid_votes": 1564031,
+              "invalid_votes": 17572,
+              "ballots_cast": 1581603,
+              "issued_not_cast": 11,
+              "ballots_issued": 1581614,
+              "unused_ballots": 506199,
+              "registered_voters": 2087813,
+              "turnout_pct_printed": "75.75"
+            },
+            "actual": {
+              "office": "governor",
+              "year": 1994,
+              "county": "台北县",
+              "registered_voters": 2087813,
+              "ballots_cast": 1581603,
+              "valid_votes": 1564031,
+              "invalid_votes": 17572
+            },
+            "votes": [
+              4355,
+              106487,
+              846705,
+              2270,
+              604214
+            ]
+          }
+        ],
+        "governorRuntime": {
+          "exact": true,
+          "national": "core",
+          "counties": [
+            {
+              "county": "新北市／台北县",
+              "status": "core",
+              "rosterVerified": false,
+              "verificationStatus": "partial",
+              "metrics": []
+            }
+          ],
+          "sourceFiles": [
+            "config/election-data-requirements.json",
+            "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json",
+            "sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json",
+            "reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json",
+            "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json",
+            "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json",
+            "reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json",
+            "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+            "sources/history-expansion/research/1994-governor-nccu-direct-and-hsinchu/source-evidence.json",
+            "reports/history-expansion-governor-1994-nccu-direct-integration.json"
+          ]
+        }
+      },
+      "holds": [
+        "林口選舉人数原印25,352、正式及对账24,352，保留原印，无正式勘误；深坑发出票原印8,505、闭合8,050，90辅助账格仅研究未自动接入，保留30原印比例。",
+        "原件不证明历史边界或签章当选公告；第2页同PDF不是第二独立原件。"
+      ]
+    },
+    {
+      "pr": 341,
+      "prUrl": "https://github.com/AlexWei2048/taiwan-map-painter/pull/341",
+      "head": "4e8ed081225d1dd3b8d6d9473f4acd2cfaa87662",
+      "closedState": "closed",
+      "merged": false,
+      "formalBaseline": "34c3671c0effd89e228353195ea2248f3c4df147",
+      "initialVerifiedBaseline": "5dacb5126a3314fea9c048cd94595737f93616f3",
+      "historyFiles": [
+        {
+          "path": "reports/research-handoffs/20261207-1994-provincial-three-regional-rosters.md",
+          "headBlob": "2cc6605113ba95a9fc7ada0193a20bd4fc5545b0",
+          "mainBlob": "2cc6605113ba95a9fc7ada0193a20bd4fc5545b0",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-three-regional-rosters/roster.csv",
+          "headBlob": "0390eef504f98b800cf8c8dedd85cae0e2826f57",
+          "mainBlob": "0390eef504f98b800cf8c8dedd85cae0e2826f57",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-three-regional-rosters/sources.json",
+          "headBlob": "7fa931c2d15bb7ff7f1c55ff28da7525b0d1b5e1",
+          "mainBlob": "7fa931c2d15bb7ff7f1c55ff28da7525b0d1b5e1",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-three-regional-rosters/verify.py",
+          "headBlob": "382b030e0372c8e2ac68cc034779e9b993b00059",
+          "mainBlob": "382b030e0372c8e2ac68cc034779e9b993b00059",
+          "contentEqual": true
+        }
+      ],
+      "originalEvidence": [
+        {
+          "key": "pt",
+          "county": "屏東縣",
+          "districtCode": "01|013",
+          "taskId": "fc40487c6b6be70ff294b252",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/23%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "sha256": "d43f0097c61a116fa0641de2102fa085497cd1d24d20a112dc8189f1e536699b",
+          "pdfPage": 1,
+          "pr": 341,
+          "replay": {
+            "pr": 341,
+            "key": "pt",
+            "http": 200,
+            "bytes": 22587718,
+            "sha256": "d43f0097c61a116fa0641de2102fa085497cd1d24d20a112dc8189f1e536699b",
+            "expected": "d43f0097c61a116fa0641de2102fa085497cd1d24d20a112dc8189f1e536699b",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        },
+        {
+          "key": "cy",
+          "county": "嘉義市",
+          "districtCode": "01|020",
+          "taskId": "231efd51c060b9fa4229c59e",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/18%E5%98%89%E7%BE%A9%E5%B8%82%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "sha256": "8b8cf1aa19410b758324527fed54c288d364d024a5d36c4535aaba1928a7fd1f",
+          "pdfPage": 1,
+          "pr": 341,
+          "replay": {
+            "pr": 341,
+            "key": "cy",
+            "http": 200,
+            "bytes": 28312024,
+            "sha256": "8b8cf1aa19410b758324527fed54c288d364d024a5d36c4535aaba1928a7fd1f",
+            "expected": "8b8cf1aa19410b758324527fed54c288d364d024a5d36c4535aaba1928a7fd1f",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        },
+        {
+          "key": "tn",
+          "county": "臺南市",
+          "districtCode": "01|021",
+          "taskId": "8973ab1b057bd011583f7df4",
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/20%E8%87%BA%E5%8D%97%E5%B8%82%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "sha256": "9ac8b5e83668e928d5855debb2605825bc94c7268418a9bf32731f4a63ddfcea",
+          "pdfPage": 1,
+          "pr": 341,
+          "replay": {
+            "pr": 341,
+            "key": "tn",
+            "http": 200,
+            "bytes": 30906318,
+            "sha256": "9ac8b5e83668e928d5855debb2605825bc94c7268418a9bf32731f4a63ddfcea",
+            "expected": "9ac8b5e83668e928d5855debb2605825bc94c7268418a9bf32731f4a63ddfcea",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        }
+      ],
+      "formalLive": [
+        {
+          "path": "assets/history-provincial-council-1994.json",
+          "sha256": "83ffeb852fc8a2ef827f24bbbcd8777c4408ab352d6e075a151f9bf7a12d4cb3",
+          "bytes": 1400691,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-provincial-council-1994.json",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5dacb5126a3314fea9c048cd94595737f93616f3/assets/history-provincial-council-1994.json"
+        },
+        {
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "sha256": "e1d83e045fba5e5fd677f7acfc6a8789bc774d65a3dbb9fa8c89ba13442ab304",
+          "bytes": 20395,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-provincial-council-1994-adjudications.json",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5dacb5126a3314fea9c048cd94595737f93616f3/assets/history-provincial-council-1994-adjudications.json"
+        },
+        {
+          "path": "history-provincial-council.js",
+          "sha256": "d3af755fc4b20984490c716725a61bbf9f7b2d77062b7808deb7ec9b1d5b31d2",
+          "bytes": 31223,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/history-provincial-council.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5dacb5126a3314fea9c048cd94595737f93616f3/history-provincial-council.js"
+        }
+      ],
+      "adoptionScope": "narrow_existing_fields_live_verified",
+      "formalNewRecords": 0,
+      "fieldsAdded": 0,
+      "coreScopeChanges": 0,
+      "mapsAdded": 0,
+      "remainingTasks": [
+        "fc40487c6b6be70ff294b252",
+        "231efd51c060b9fa4229c59e",
+        "8973ab1b057bd011583f7df4"
+      ],
+      "disposition": "原研究材料全部留存且正式字段实际使用已独立核实；不把其余研究成果、候选空栏、非票表字段或未核地图视为正式采用；不修改任务或已上线内容。",
+      "scope": {
+        "office": "provincial-council",
+        "nature": "regular",
+        "date": "1994-12-03",
+        "electorate": "regional",
+        "counties": [
+          "屏東县",
+          "嘉義市",
+          "台南市"
+        ]
+      },
+      "exactChecks": {
+        "candidateRows": [
+          {
+            "id": "provincial-council:1994:regional:01|013:1",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "1",
+              "name_printed": "林淵熙",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "林淵熙",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 85841
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:2",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "2",
+              "name_printed": "邱茂男",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "邱茂男",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 87928
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:3",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "3",
+              "name_printed": "林素蓮",
+              "gender_printed": "女",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "林素蓮",
+              "party": "无党籍",
+              "gender": "女",
+              "incumbent": false,
+              "votes": 3732
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:4",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "4",
+              "name_printed": "黃昌源",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "黃昌源",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 79220
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:5",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "5",
+              "name_printed": "容滋浩",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "容滋浩",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 33585
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:6",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "6",
+              "name_printed": "余慎",
+              "gender_printed": "女",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "余慎",
+              "party": "中國國民黨",
+              "gender": "女",
+              "incumbent": null,
+              "votes": 32021
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:7",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "7",
+              "name_printed": "鄭錦絨",
+              "gender_printed": "女",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "鄭錦絨",
+              "party": "民主進步黨",
+              "gender": "女",
+              "incumbent": false,
+              "votes": 10606
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:8",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "8",
+              "name_printed": "曹啟鴻",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "曹啟鴻",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 80445
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:9",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "9",
+              "name_printed": "李景雯",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "李景雯",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 11526
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|020:1",
+            "source": {
+              "source_key": "cy",
+              "district_code": "01|020",
+              "number": "1",
+              "name_printed": "黃永欽",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "黃永欽",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": null,
+              "votes": 49361
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 3
+          },
+          {
+            "id": "provincial-council:1994:regional:01|020:2",
+            "source": {
+              "source_key": "cy",
+              "district_code": "01|020",
+              "number": "2",
+              "name_printed": "吳上明",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "吳上明",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 17856
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 3
+          },
+          {
+            "id": "provincial-council:1994:regional:01|020:3",
+            "source": {
+              "source_key": "cy",
+              "district_code": "01|020",
+              "number": "3",
+              "name_printed": "蔡鴻章",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "蔡鴻章",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 49346
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 3
+          },
+          {
+            "id": "provincial-council:1994:regional:01|020:4",
+            "source": {
+              "source_key": "cy",
+              "district_code": "01|020",
+              "number": "4",
+              "name_printed": "羅錦義",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "羅錦義",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 5107
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 3
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:1",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "1",
+              "name_printed": "蔡介雄",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "蔡介雄",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": null,
+              "votes": 68812
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:2",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "2",
+              "name_printed": "陳香蘭",
+              "gender_printed": "女",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "陳香蘭",
+              "party": "民主進步黨",
+              "gender": "女",
+              "incumbent": false,
+              "votes": 2351
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:3",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "3",
+              "name_printed": "陳復輝",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "陳復輝",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 11108
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:4",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "4",
+              "name_printed": "吳仲基",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "吳仲基",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 44509
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:5",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "5",
+              "name_printed": "黃昭凱",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "黃昭凱",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 54960
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:6",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "6",
+              "name_printed": "林南生",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "林南生",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 95818
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:7",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "7",
+              "name_printed": "陳榮盛",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "陳榮盛",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 69661
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 7
+          }
+        ],
+        "candidateRosterExact": true,
+        "countyContestInternalCounts": [
+          {
+            "pr": 341,
+            "contestId": "provincial-council:1994:regional:01|013",
+            "county": "屏東县",
+            "rosterCount": 9,
+            "sourceRosterExact": true,
+            "seats": 4,
+            "formalVoteSum": 424904,
+            "formalValidVotes": 424904,
+            "formalWinnerCount": 4,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 341,
+            "contestId": "provincial-council:1994:regional:01|020",
+            "county": "嘉義市",
+            "rosterCount": 4,
+            "sourceRosterExact": true,
+            "seats": 1,
+            "formalVoteSum": 121670,
+            "formalValidVotes": 121670,
+            "formalWinnerCount": 1,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 341,
+            "contestId": "provincial-council:1994:regional:01|021",
+            "county": "台南市",
+            "rosterCount": 7,
+            "sourceRosterExact": true,
+            "seats": 3,
+            "formalVoteSum": 347219,
+            "formalValidVotes": 347219,
+            "formalWinnerCount": 3,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          }
+        ],
+        "scopeCoverageIdentical": true,
+        "formalScopeCoverage": [
+          {
+            "county": "屏东县",
+            "status": "conflict",
+            "rosterVerified": true,
+            "verificationStatus": "conflict",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 9,
+                "total": 9
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 4,
+                "total": 4
+              }
+            ]
+          },
+          {
+            "county": "嘉义市",
+            "status": "conflict",
+            "rosterVerified": true,
+            "verificationStatus": "conflict",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 4,
+                "total": 4
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 1,
+                "total": 1
+              }
+            ]
+          },
+          {
+            "county": "原台南市",
+            "status": "conflict",
+            "rosterVerified": true,
+            "verificationStatus": "conflict",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 7,
+                "total": 7
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 3,
+                "total": 3
+              }
+            ]
+          }
+        ],
+        "formalRuntime": "V8 HistoryProvincialCouncil.adjudicate() / workspaceSnapshot(), validating existing source asset + seven previously adopted decisions; compared both old and new main shared coverage runtime."
+      },
+      "holds": [
+        "8个原印推荐空栏保留：吳仲基公报空栏、正式/政大KMT，既有原值未动，不从空栏认定无党籍。",
+        "鄭錦絨原镜像性别男→正式既有女已裁定，不重复计；余慎、黃永欽、蔡介雄投票日现任仍source-conflict，不据履历补判。",
+        "正式完整度这三县市仍conflict（与名录完整不矛盾），不以公报名录证明得票、当选、现任、地图或边界。"
+      ]
+    },
+    {
+      "pr": 342,
+      "prUrl": "https://github.com/AlexWei2048/taiwan-map-painter/pull/342",
+      "head": "5cb22e83320a3835deab8bec5bede5b54842e523",
+      "closedState": "closed",
+      "merged": false,
+      "formalBaseline": "34c3671c0effd89e228353195ea2248f3c4df147",
+      "initialVerifiedBaseline": "5dacb5126a3314fea9c048cd94595737f93616f3",
+      "historyFiles": [
+        {
+          "path": "reports/research-handoffs/20261207-1994-provincial-nine-regional-rosters.md",
+          "headBlob": "4fa8f3eb2663026ebfd3adfd7199c9b9259823e2",
+          "mainBlob": "4fa8f3eb2663026ebfd3adfd7199c9b9259823e2",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-nine-regional-rosters/roster.csv",
+          "headBlob": "ccb1d9c8a994391b83ad146c4a2e3960a4d1a260",
+          "mainBlob": "ccb1d9c8a994391b83ad146c4a2e3960a4d1a260",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-nine-regional-rosters/sources.json",
+          "headBlob": "b4b278086b2829ed28de31801baa3716f7d854d7",
+          "mainBlob": "b4b278086b2829ed28de31801baa3716f7d854d7",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-nine-regional-rosters/verify.py",
+          "headBlob": "d7b2afbb3de1bb8f40711c19efedaf56e9bf40fd",
+          "mainBlob": "d7b2afbb3de1bb8f40711c19efedaf56e9bf40fd",
+          "contentEqual": true
+        }
+      ],
+      "originalEvidence": [
+        {
+          "key": "tt",
+          "county": "臺東縣",
+          "districtCode": "01|014",
+          "taskId": "d733b0842411125092de4c5a",
+          "sha256": "b86f5e577608632b4be39658e86ada8fd457ebf42dc6f564c28611da1d9b74e9",
+          "candidateCount": 4,
+          "pdfPage": 1,
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/24%E8%87%BA%E6%9D%B1%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "pr": 342,
+          "replay": {
+            "pr": 342,
+            "key": "tt",
+            "http": 200,
+            "bytes": 23133651,
+            "sha256": "b86f5e577608632b4be39658e86ada8fd457ebf42dc6f564c28611da1d9b74e9",
+            "expected": "b86f5e577608632b4be39658e86ada8fd457ebf42dc6f564c28611da1d9b74e9",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        },
+        {
+          "key": "hl",
+          "county": "花蓮縣",
+          "districtCode": "01|015",
+          "taskId": "8b2d656f2e29d98fd9e4890f",
+          "sha256": "b4e2f438e439c4d60d1ce983eccfae51cd75b1b80113a0595d22fd233b950ceb",
+          "candidateCount": 2,
+          "pdfPage": 1,
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/25%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "pr": 342,
+          "replay": {
+            "pr": 342,
+            "key": "hl",
+            "http": 200,
+            "bytes": 32468837,
+            "sha256": "b4e2f438e439c4d60d1ce983eccfae51cd75b1b80113a0595d22fd233b950ceb",
+            "expected": "b4e2f438e439c4d60d1ce983eccfae51cd75b1b80113a0595d22fd233b950ceb",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        },
+        {
+          "key": "yl",
+          "county": "宜蘭縣",
+          "districtCode": "01|002",
+          "taskId": "8428aa5a7f84bc27d80a62a3",
+          "sha256": "306a47d6c9a068968751ec81cec67113da1378061862acb73ec1c511cf4c6803",
+          "candidateCount": 4,
+          "pdfPage": 1,
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/26%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "pr": 342,
+          "replay": {
+            "pr": 342,
+            "key": "yl",
+            "http": 200,
+            "bytes": 40173398,
+            "sha256": "306a47d6c9a068968751ec81cec67113da1378061862acb73ec1c511cf4c6803",
+            "expected": "306a47d6c9a068968751ec81cec67113da1378061862acb73ec1c511cf4c6803",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        },
+        {
+          "key": "ph",
+          "county": "澎湖縣",
+          "districtCode": "01|016",
+          "taskId": "6f04dac9dac032cd863fde95",
+          "sha256": "18446b44571418cf78d094157dea486ad4cb7bbf7432c0d10e04259cd5fcffb0",
+          "candidateCount": 2,
+          "pdfPage": 1,
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/27%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "pr": 342,
+          "replay": {
+            "pr": 342,
+            "key": "ph",
+            "http": 200,
+            "bytes": 16203937,
+            "sha256": "18446b44571418cf78d094157dea486ad4cb7bbf7432c0d10e04259cd5fcffb0",
+            "expected": "18446b44571418cf78d094157dea486ad4cb7bbf7432c0d10e04259cd5fcffb0",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        },
+        {
+          "key": "hc",
+          "county": "新竹市",
+          "districtCode": "01|018",
+          "taskId": "ba5255301da60955da79160b",
+          "sha256": "901f5dc710d29eae177b79d30f939561939938e1b585cd4b20ce6d8daad0c520",
+          "candidateCount": 2,
+          "pdfPage": 1,
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/10%E6%96%B0%E7%AB%B9%E5%B8%82%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "pr": 342,
+          "replay": {
+            "pr": 342,
+            "key": "hc",
+            "http": 200,
+            "bytes": 27215660,
+            "sha256": "901f5dc710d29eae177b79d30f939561939938e1b585cd4b20ce6d8daad0c520",
+            "expected": "901f5dc710d29eae177b79d30f939561939938e1b585cd4b20ce6d8daad0c520",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        },
+        {
+          "key": "ml",
+          "county": "苗栗縣",
+          "districtCode": "01|005",
+          "taskId": "8636dade4af2fd0eb52bb2b7",
+          "sha256": "26e83c5ed888ad446df7b707354ac1eba0b11c4b6334ec7dd5826eefda46ccec",
+          "candidateCount": 10,
+          "pdfPage": 1,
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/12%E8%8B%97%E6%A0%97%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "pr": 342,
+          "replay": {
+            "pr": 342,
+            "key": "ml",
+            "http": 200,
+            "bytes": 34841415,
+            "sha256": "26e83c5ed888ad446df7b707354ac1eba0b11c4b6334ec7dd5826eefda46ccec",
+            "expected": "26e83c5ed888ad446df7b707354ac1eba0b11c4b6334ec7dd5826eefda46ccec",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        },
+        {
+          "key": "nt",
+          "county": "南投縣",
+          "districtCode": "01|008",
+          "taskId": "5677a92265395a76ad43b580",
+          "sha256": "c8b95e9b379d28d8d1ca4861b76ecb424de5ed084ed0ed4c476b830e7b6bf7f7",
+          "candidateCount": 5,
+          "pdfPage": 1,
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/16%E5%8D%97%E6%8A%95%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "pr": 342,
+          "replay": {
+            "pr": 342,
+            "key": "nt",
+            "http": 200,
+            "bytes": 32578683,
+            "sha256": "c8b95e9b379d28d8d1ca4861b76ecb424de5ed084ed0ed4c476b830e7b6bf7f7",
+            "expected": "c8b95e9b379d28d8d1ca4861b76ecb424de5ed084ed0ed4c476b830e7b6bf7f7",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        },
+        {
+          "key": "cc",
+          "county": "嘉義縣",
+          "districtCode": "01|010",
+          "taskId": "ee08281e511ff3b586306923",
+          "sha256": "65b3454cee91eb8301b9641997c1ae237efd8c54573ef4aac03d8d3999aabc91",
+          "candidateCount": 6,
+          "pdfPage": 1,
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/19%E5%98%89%E7%BE%A9%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "pr": 342,
+          "replay": {
+            "pr": 342,
+            "key": "cc",
+            "http": 200,
+            "bytes": 32816513,
+            "sha256": "65b3454cee91eb8301b9641997c1ae237efd8c54573ef4aac03d8d3999aabc91",
+            "expected": "65b3454cee91eb8301b9641997c1ae237efd8c54573ef4aac03d8d3999aabc91",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        },
+        {
+          "key": "kl",
+          "county": "基隆市",
+          "districtCode": "01|017",
+          "taskId": "b18676b1a75024556c061d5c",
+          "sha256": "4ca8988882f7ad571baf1fee11bf62470b65fdb98e56fa20fd147e4336bed04e",
+          "candidateCount": 10,
+          "pdfPage": 1,
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/08%E5%9F%BA%E9%9A%86%E5%B8%82%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+          "pr": 342,
+          "replay": {
+            "pr": 342,
+            "key": "kl",
+            "http": 200,
+            "bytes": 38451481,
+            "sha256": "4ca8988882f7ad571baf1fee11bf62470b65fdb98e56fa20fd147e4336bed04e",
+            "expected": "4ca8988882f7ad571baf1fee11bf62470b65fdb98e56fa20fd147e4336bed04e",
+            "match": true,
+            "pdf": true
+          },
+          "method": "本轮直接HTTP重取SHA精确匹配此前已目验并逐页转录的原PDF；不声称本轮重复人工逐页目验。"
+        }
+      ],
+      "formalLive": [
+        {
+          "path": "assets/history-provincial-council-1994.json",
+          "sha256": "83ffeb852fc8a2ef827f24bbbcd8777c4408ab352d6e075a151f9bf7a12d4cb3",
+          "bytes": 1400691,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-provincial-council-1994.json",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5dacb5126a3314fea9c048cd94595737f93616f3/assets/history-provincial-council-1994.json"
+        },
+        {
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "sha256": "e1d83e045fba5e5fd677f7acfc6a8789bc774d65a3dbb9fa8c89ba13442ab304",
+          "bytes": 20395,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-provincial-council-1994-adjudications.json",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5dacb5126a3314fea9c048cd94595737f93616f3/assets/history-provincial-council-1994-adjudications.json"
+        },
+        {
+          "path": "history-provincial-council.js",
+          "sha256": "d3af755fc4b20984490c716725a61bbf9f7b2d77062b7808deb7ec9b1d5b31d2",
+          "bytes": 31223,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/history-provincial-council.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5dacb5126a3314fea9c048cd94595737f93616f3/history-provincial-council.js"
+        }
+      ],
+      "adoptionScope": "narrow_existing_fields_live_verified",
+      "formalNewRecords": 0,
+      "fieldsAdded": 0,
+      "coreScopeChanges": 0,
+      "mapsAdded": 0,
+      "remainingTasks": [
+        "d733b0842411125092de4c5a",
+        "8b2d656f2e29d98fd9e4890f",
+        "8428aa5a7f84bc27d80a62a3",
+        "6f04dac9dac032cd863fde95",
+        "ba5255301da60955da79160b",
+        "8636dade4af2fd0eb52bb2b7",
+        "5677a92265395a76ad43b580",
+        "ee08281e511ff3b586306923",
+        "b18676b1a75024556c061d5c"
+      ],
+      "disposition": "原研究材料全部留存且正式字段实际使用已独立核实；不把其余研究成果、候选空栏、非票表字段或未核地图视为正式采用；不修改任务或已上线内容。",
+      "scope": {
+        "office": "provincial-council",
+        "nature": "regular",
+        "date": "1994-12-03",
+        "electorate": "regional",
+        "counties": [
+          "台東县",
+          "花蓮县",
+          "宜蘭县",
+          "澎湖县",
+          "新竹市",
+          "苗栗县",
+          "南投县",
+          "嘉義县",
+          "基隆市"
+        ]
+      },
+      "exactChecks": {
+        "candidateRows": [
+          {
+            "id": "provincial-council:1994:regional:01|014:1",
+            "source": {
+              "source_key": "tt",
+              "district_code": "01|014",
+              "number": "1",
+              "name_printed": "徐慶元",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "徐慶元",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 36078
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 17
+          },
+          {
+            "id": "provincial-council:1994:regional:01|014:2",
+            "source": {
+              "source_key": "tt",
+              "district_code": "01|014",
+              "number": "2",
+              "name_printed": "陳清泉",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "陳清泉",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 14069
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 17
+          },
+          {
+            "id": "provincial-council:1994:regional:01|014:3",
+            "source": {
+              "source_key": "tt",
+              "district_code": "01|014",
+              "number": "3",
+              "name_printed": "張義雄",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "張義雄",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 1920
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 17
+          },
+          {
+            "id": "provincial-council:1994:regional:01|014:4",
+            "source": {
+              "source_key": "tt",
+              "district_code": "01|014",
+              "number": "4",
+              "name_printed": "劉櫂漳",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "劉櫂漳",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 24887
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 17
+          },
+          {
+            "id": "provincial-council:1994:regional:01|015:1",
+            "source": {
+              "source_key": "hl",
+              "district_code": "01|015",
+              "number": "1",
+              "name_printed": "張福興",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "張福興",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 71404
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 14
+          },
+          {
+            "id": "provincial-council:1994:regional:01|015:2",
+            "source": {
+              "source_key": "hl",
+              "district_code": "01|015",
+              "number": "2",
+              "name_printed": "陳瑞麟",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "陳瑞麟",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 44798
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 14
+          },
+          {
+            "id": "provincial-council:1994:regional:01|002:1",
+            "source": {
+              "source_key": "yl",
+              "district_code": "01|002",
+              "number": "1",
+              "name_printed": "陳國賢",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "陳國賢",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 20707
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 13
+          },
+          {
+            "id": "provincial-council:1994:regional:01|002:2",
+            "source": {
+              "source_key": "yl",
+              "district_code": "01|002",
+              "number": "2",
+              "name_printed": "劉守成",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "劉守成",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 116511
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 13
+          },
+          {
+            "id": "provincial-council:1994:regional:01|002:3",
+            "source": {
+              "source_key": "yl",
+              "district_code": "01|002",
+              "number": "3",
+              "name_printed": "盧逸峰",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "盧逸峰",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 90120
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 13
+          },
+          {
+            "id": "provincial-council:1994:regional:01|002:4",
+            "source": {
+              "source_key": "yl",
+              "district_code": "01|002",
+              "number": "4",
+              "name_printed": "廖繼斌",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "廖繼斌",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 5012
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 13
+          },
+          {
+            "id": "provincial-council:1994:regional:01|016:1",
+            "source": {
+              "source_key": "ph",
+              "district_code": "01|016",
+              "number": "1",
+              "name_printed": "許麗音",
+              "gender_printed": "女",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "許麗音",
+              "party": "民主進步黨",
+              "gender": "女",
+              "incumbent": false,
+              "votes": 16896
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|016:2",
+            "source": {
+              "source_key": "ph",
+              "district_code": "01|016",
+              "number": "2",
+              "name_printed": "許素葉",
+              "gender_printed": "女",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "許素葉",
+              "party": "中國國民黨",
+              "gender": "女",
+              "incumbent": true,
+              "votes": 21864
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|018:1",
+            "source": {
+              "source_key": "hc",
+              "district_code": "01|018",
+              "number": "1",
+              "name_printed": "張蔡美",
+              "gender_printed": "女",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "張蔡美",
+              "party": "中國國民黨",
+              "gender": "女",
+              "incumbent": true,
+              "votes": 91276
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 4
+          },
+          {
+            "id": "provincial-council:1994:regional:01|018:2",
+            "source": {
+              "source_key": "hc",
+              "district_code": "01|018",
+              "number": "2",
+              "name_printed": "黃清霖",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "黃清霖",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 62131
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 4
+          },
+          {
+            "id": "provincial-council:1994:regional:01|005:1",
+            "source": {
+              "source_key": "ml",
+              "district_code": "01|005",
+              "number": "1",
+              "name_printed": "傅文政",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "傅文政",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 33544
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|005:2",
+            "source": {
+              "source_key": "ml",
+              "district_code": "01|005",
+              "number": "2",
+              "name_printed": "李森永",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "李森永",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 21433
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|005:3",
+            "source": {
+              "source_key": "ml",
+              "district_code": "01|005",
+              "number": "3",
+              "name_printed": "顏培元",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "顏培元",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 3630
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|005:4",
+            "source": {
+              "source_key": "ml",
+              "district_code": "01|005",
+              "number": "4",
+              "name_printed": "陳秀龍",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "陳秀龍",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 17786
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|005:5",
+            "source": {
+              "source_key": "ml",
+              "district_code": "01|005",
+              "number": "5",
+              "name_printed": "傅學鵬",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "傅學鵬",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 59423
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|005:6",
+            "source": {
+              "source_key": "ml",
+              "district_code": "01|005",
+              "number": "6",
+              "name_printed": "林久翔",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "林久翔",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 43599
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|005:7",
+            "source": {
+              "source_key": "ml",
+              "district_code": "01|005",
+              "number": "7",
+              "name_printed": "羅幸春",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "羅幸春",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 13312
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|005:8",
+            "source": {
+              "source_key": "ml",
+              "district_code": "01|005",
+              "number": "8",
+              "name_printed": "葉武生",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "葉武生",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 1785
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|005:9",
+            "source": {
+              "source_key": "ml",
+              "district_code": "01|005",
+              "number": "9",
+              "name_printed": "杜文卿",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "杜文卿",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 20530
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|005:10",
+            "source": {
+              "source_key": "ml",
+              "district_code": "01|005",
+              "number": "10",
+              "name_printed": "陳超明",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "陳超明",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 69992
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|008:1",
+            "source": {
+              "source_key": "nt",
+              "district_code": "01|008",
+              "number": "1",
+              "name_printed": "余武龍",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "余武龍",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 55242
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 14
+          },
+          {
+            "id": "provincial-council:1994:regional:01|008:2",
+            "source": {
+              "source_key": "nt",
+              "district_code": "01|008",
+              "number": "2",
+              "name_printed": "張明雄",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "張明雄",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 63525
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 14
+          },
+          {
+            "id": "provincial-council:1994:regional:01|008:3",
+            "source": {
+              "source_key": "nt",
+              "district_code": "01|008",
+              "number": "3",
+              "name_printed": "陳啟吉",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "陳啟吉",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 58303
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 14
+          },
+          {
+            "id": "provincial-council:1994:regional:01|008:4",
+            "source": {
+              "source_key": "nt",
+              "district_code": "01|008",
+              "number": "4",
+              "name_printed": "林宗男",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "林宗男",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 74835
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 14
+          },
+          {
+            "id": "provincial-council:1994:regional:01|008:5",
+            "source": {
+              "source_key": "nt",
+              "district_code": "01|008",
+              "number": "5",
+              "name_printed": "鄭光東",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "鄭光東",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 13235
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 14
+          },
+          {
+            "id": "provincial-council:1994:regional:01|010:1",
+            "source": {
+              "source_key": "cc",
+              "district_code": "01|010",
+              "number": "1",
+              "name_printed": "許能通",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "許能通",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 11596
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|010:2",
+            "source": {
+              "source_key": "cc",
+              "district_code": "01|010",
+              "number": "2",
+              "name_printed": "侯海熊",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "侯海熊",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 49566
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|010:3",
+            "source": {
+              "source_key": "cc",
+              "district_code": "01|010",
+              "number": "3",
+              "name_printed": "陳明文",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "陳明文",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 83434
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|010:4",
+            "source": {
+              "source_key": "cc",
+              "district_code": "01|010",
+              "number": "4",
+              "name_printed": "許登宮",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "許登宮",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 73487
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|010:5",
+            "source": {
+              "source_key": "cc",
+              "district_code": "01|010",
+              "number": "5",
+              "name_printed": "黃永聰",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "黃永聰",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 51819
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|010:6",
+            "source": {
+              "source_key": "cc",
+              "district_code": "01|010",
+              "number": "6",
+              "name_printed": "黃朝揚",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "黃朝揚",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 21923
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 19
+          },
+          {
+            "id": "provincial-council:1994:regional:01|017:1",
+            "source": {
+              "source_key": "kl",
+              "district_code": "01|017",
+              "number": "1",
+              "name_printed": "程惠卿",
+              "gender_printed": "女",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "程惠卿",
+              "party": "民主進步黨",
+              "gender": "女",
+              "incumbent": false,
+              "votes": 36757
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 8
+          },
+          {
+            "id": "provincial-council:1994:regional:01|017:2",
+            "source": {
+              "source_key": "kl",
+              "district_code": "01|017",
+              "number": "2",
+              "name_printed": "李信志",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "李信志",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 16567
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 8
+          },
+          {
+            "id": "provincial-council:1994:regional:01|017:3",
+            "source": {
+              "source_key": "kl",
+              "district_code": "01|017",
+              "number": "3",
+              "name_printed": "何忠輝",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "何忠輝",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 2295
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 8
+          },
+          {
+            "id": "provincial-council:1994:regional:01|017:4",
+            "source": {
+              "source_key": "kl",
+              "district_code": "01|017",
+              "number": "4",
+              "name_printed": "李堃南",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "李堃南",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 10896
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 8
+          },
+          {
+            "id": "provincial-council:1994:regional:01|017:5",
+            "source": {
+              "source_key": "kl",
+              "district_code": "01|017",
+              "number": "5",
+              "name_printed": "王翔鐘",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "王翔鐘",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 33185
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 8
+          },
+          {
+            "id": "provincial-council:1994:regional:01|017:6",
+            "source": {
+              "source_key": "kl",
+              "district_code": "01|017",
+              "number": "6",
+              "name_printed": "黃禮恭",
+              "gender_printed": "男",
+              "recommended_party_printed": "新黨"
+            },
+            "official": {
+              "name": "黃禮恭",
+              "party": "新黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 18505
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 8
+          },
+          {
+            "id": "provincial-council:1994:regional:01|017:7",
+            "source": {
+              "source_key": "kl",
+              "district_code": "01|017",
+              "number": "7",
+              "name_printed": "劉文雄",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "劉文雄",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 35903
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 8
+          },
+          {
+            "id": "provincial-council:1994:regional:01|017:8",
+            "source": {
+              "source_key": "kl",
+              "district_code": "01|017",
+              "number": "8",
+              "name_printed": "吳寬曉",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "吳寬曉",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 965
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 8
+          },
+          {
+            "id": "provincial-council:1994:regional:01|017:9",
+            "source": {
+              "source_key": "kl",
+              "district_code": "01|017",
+              "number": "9",
+              "name_printed": "杜卻",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "杜卻",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 21371
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 8
+          },
+          {
+            "id": "provincial-council:1994:regional:01|017:10",
+            "source": {
+              "source_key": "kl",
+              "district_code": "01|017",
+              "number": "10",
+              "name_printed": "楊超敏",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "楊超敏",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 1215
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 8
+          }
+        ],
+        "candidateRosterExact": true,
+        "countyContestInternalCounts": [
+          {
+            "pr": 342,
+            "contestId": "provincial-council:1994:regional:01|014",
+            "county": "台東县",
+            "rosterCount": 4,
+            "sourceRosterExact": true,
+            "seats": 1,
+            "formalVoteSum": 76954,
+            "formalValidVotes": 76954,
+            "formalWinnerCount": 1,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 342,
+            "contestId": "provincial-council:1994:regional:01|015",
+            "county": "花蓮县",
+            "rosterCount": 2,
+            "sourceRosterExact": true,
+            "seats": 1,
+            "formalVoteSum": 116202,
+            "formalValidVotes": 116202,
+            "formalWinnerCount": 1,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 342,
+            "contestId": "provincial-council:1994:regional:01|002",
+            "county": "宜蘭县",
+            "rosterCount": 4,
+            "sourceRosterExact": true,
+            "seats": 2,
+            "formalVoteSum": 232350,
+            "formalValidVotes": 232350,
+            "formalWinnerCount": 2,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 342,
+            "contestId": "provincial-council:1994:regional:01|016",
+            "county": "澎湖县",
+            "rosterCount": 2,
+            "sourceRosterExact": true,
+            "seats": 1,
+            "formalVoteSum": 38760,
+            "formalValidVotes": 38760,
+            "formalWinnerCount": 1,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 342,
+            "contestId": "provincial-council:1994:regional:01|018",
+            "county": "新竹市",
+            "rosterCount": 2,
+            "sourceRosterExact": true,
+            "seats": 1,
+            "formalVoteSum": 153407,
+            "formalValidVotes": 153407,
+            "formalWinnerCount": 1,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 342,
+            "contestId": "provincial-council:1994:regional:01|005",
+            "county": "苗栗县",
+            "rosterCount": 10,
+            "sourceRosterExact": true,
+            "seats": 3,
+            "formalVoteSum": 285034,
+            "formalValidVotes": 285034,
+            "formalWinnerCount": 3,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 342,
+            "contestId": "provincial-council:1994:regional:01|008",
+            "county": "南投县",
+            "rosterCount": 5,
+            "sourceRosterExact": true,
+            "seats": 3,
+            "formalVoteSum": 265140,
+            "formalValidVotes": 265140,
+            "formalWinnerCount": 3,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 342,
+            "contestId": "provincial-council:1994:regional:01|010",
+            "county": "嘉義县",
+            "rosterCount": 6,
+            "sourceRosterExact": true,
+            "seats": 3,
+            "formalVoteSum": 291825,
+            "formalValidVotes": 291825,
+            "formalWinnerCount": 3,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 342,
+            "contestId": "provincial-council:1994:regional:01|017",
+            "county": "基隆市",
+            "rosterCount": 10,
+            "sourceRosterExact": true,
+            "seats": 2,
+            "formalVoteSum": 177659,
+            "formalValidVotes": 177659,
+            "formalWinnerCount": 2,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          }
+        ],
+        "scopeCoverageIdentical": true,
+        "formalScopeCoverage": [
+          {
+            "county": "宜兰县",
+            "status": "core",
+            "rosterVerified": true,
+            "verificationStatus": "partial",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 4,
+                "total": 4
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 2,
+                "total": 2
+              }
+            ]
+          },
+          {
+            "county": "苗栗县",
+            "status": "core",
+            "rosterVerified": true,
+            "verificationStatus": "partial",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 10,
+                "total": 10
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 3,
+                "total": 3
+              }
+            ]
+          },
+          {
+            "county": "南投县",
+            "status": "core",
+            "rosterVerified": true,
+            "verificationStatus": "partial",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 5,
+                "total": 5
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 3,
+                "total": 3
+              }
+            ]
+          },
+          {
+            "county": "嘉义县",
+            "status": "core",
+            "rosterVerified": true,
+            "verificationStatus": "partial",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 6,
+                "total": 6
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 3,
+                "total": 3
+              }
+            ]
+          },
+          {
+            "county": "台东县",
+            "status": "core",
+            "rosterVerified": true,
+            "verificationStatus": "partial",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 4,
+                "total": 4
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 1,
+                "total": 1
+              }
+            ]
+          },
+          {
+            "county": "花莲县",
+            "status": "core",
+            "rosterVerified": true,
+            "verificationStatus": "partial",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 2,
+                "total": 2
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 1,
+                "total": 1
+              }
+            ]
+          },
+          {
+            "county": "澎湖县",
+            "status": "core",
+            "rosterVerified": true,
+            "verificationStatus": "partial",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 2,
+                "total": 2
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "core",
+                "label": "澎湖同期刊物县级候选人得票核验",
+                "complete": 2,
+                "total": 2
+              }
+            ]
+          },
+          {
+            "county": "基隆市",
+            "status": "core",
+            "rosterVerified": true,
+            "verificationStatus": "partial",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 10,
+                "total": 10
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 2,
+                "total": 2
+              }
+            ]
+          },
+          {
+            "county": "新竹市",
+            "status": "core",
+            "rosterVerified": true,
+            "verificationStatus": "partial",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 2,
+                "total": 2
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 1,
+                "total": 1
+              }
+            ]
+          }
+        ],
+        "formalRuntime": "V8 HistoryProvincialCouncil.adjudicate() / workspaceSnapshot(), validating existing source asset + seven previously adopted decisions; compared both old and new main shared coverage runtime."
+      },
+      "holds": [
+        "16个原印推荐空栏保留，现有正式无党籍不由空栏补判。",
+        "九县市均已core且名录已核；未新增候选或其他字段。独立原件未用于核定得票/当选/现任/历史边界。",
+        "两页重复刊载少数民族公报不是独立重复证据；与#341范围不交叠。"
+      ]
+    }
+  ],
+  "net": {
+    "adoptionReceiptsForNarrowPriorUse": 3,
+    "freshOfficialVotes": 0,
+    "freshCandidates": 0,
+    "freshStatistics": 0,
+    "freshFields": 0,
+    "newMapLinks": 0,
+    "coreUpgrades": 0
+  },
+  "limitations": "草案仅供统一流程合并台账与核验记录，原始PR结案未合并并不等于未采用；本轮无正式数据更改，未关闭任务、未修改站点、未部署。"
+}

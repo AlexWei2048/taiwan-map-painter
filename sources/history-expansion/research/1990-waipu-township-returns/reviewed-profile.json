@@ -10,7 +10,7 @@
   "candidate_count": 2,
   "reportedWinner": "姚應龍",
   "reportedWinnerVotes": 7779,
-  "printedTurnout": 87.94,
+  "printedTurnout": 87.46,
   "recomputedTurnout": 87.46,
   "source": {
     "title": "《外埔鄉誌》上冊（五）第六篇政事",
@@ -23,15 +23,42 @@
       391
     ],
     "locator": "第十二屆段落正上方的第十一屆鄉長選舉段",
-    "evidenceTier": "official_local_gazetteer_text",
-    "pdfSha256": null,
+    "evidenceTier": "official_local_gazetteer_original_image_verified",
+    "pdfSha256": "ec38ca57632a471cd21e227a15a0de3b0941289c7afb4f4b8fc540175754f5f7",
     "transcriptionSha256": "710fd6fd852c2e9a5d71d32bf11089bf8a7f7b3085895138adaab98bbefdacdf",
-    "limitation": "公开 PDF 文字可读，下载正本和截图未成功；哈希是本批数值转录的，不是原件。1990 段落尾标註九，页下注十才列 1990 年选务实录，不能宣称已核到原表。"
+    "limitation": "已直接下载政府发布乡志PDF并目验PDF34印391原图；乡志仍非1990当届正式开票表。历史研究转录SHA指向原报告（含87.94误读），不冒称为本次原件SHA。",
+    "pdfBytes": 51454657,
+    "visualInspection": true
   },
   "otherCandidate": null,
   "formalNomination": null,
   "ballotNumber": null,
-  "incumbent": null,
-  "sourceStatus": "local_gazetteer_text_transcription_original_image_unavailable",
-  "researchPR": 415
+  "incumbent": false,
+  "sourceStatus": "local_gazetteer_original_image_verified_partial_candidate_returns",
+  "researchPR": 415,
+  "priorTranscription": {
+    "printedTurnout": 87.94,
+    "transcriptionSha256": "710fd6fd852c2e9a5d71d32bf11089bf8a7f7b3085895138adaab98bbefdacdf",
+    "reason": "原图PDF34印391明确印87.46，既有87.94为历史转录误读；原研究PR415四文件保留。"
+  },
+  "incumbentEvidence": {
+    "scope": "gazetteer_same_office_actual_term_only",
+    "sourceUrl": "https://www.taichung.gov.tw/media/268294/472514495371.pdf#page=9",
+    "pdfPage": 9,
+    "printedPage": 366,
+    "pdfSha256": "ec38ca57632a471cd21e227a15a0de3b0941289c7afb4f4b8fc540175754f5f7",
+    "pdfBytes": 51454657,
+    "table": "表6-7 外埔鄉歷屆鄉長名單",
+    "officeHolder": "吳桂森",
+    "term": 10,
+    "termStart": "1986-03-01",
+    "termEnd": "1990-03-01",
+    "candidate": "姚應龍",
+    "candidateTerm": 11,
+    "candidateTermStart": "1990-03-01",
+    "candidateTermEnd": "1994-03-01",
+    "pollDate": "1990-01-20",
+    "identityCrosscheckPage": 34,
+    "decision": "投票日吳桂森实际在任，姚應龍当届同名当选且其任期开始于投票后；仅乡志层级，不推定正式开票表、其余候选或推荐。"
+  }
 }

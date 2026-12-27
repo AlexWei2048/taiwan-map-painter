@@ -6,7 +6,7 @@ test('2008 Xinyi original five ballot scopes and same-source arc-136 retrace pre
  a.deepEqual(q.retrace,[[73271,18649],[73274,18657],[73271,18649]]);a.equal(q.arcPointsBefore-q.arcPointsAfter,2);a.equal(q.exactElectionDayBoundary,false);
  for(const x of Object.values(q.geometryEvidence)){a.equal(x.symmetricDifferenceDegree2,0);a.equal(x.originalAreaDegree2,x.cleanAreaDegree2);a.equal(x.rawOriginalValid,false);a.equal(x.cleanValid,true);a.deepEqual(x.rawAreaOverlaps,[]);a.deepEqual(x.renderOverlap,[]);a.deepEqual(x.rawInvalidNeighbors,[]);a.deepEqual(x.renderInvalidNeighbors,[]);a.ok(x.renderRelativeDifference<1e-5);}
  for(const [k,p] of Object.entries(proof.cases)){
-  const s=read('assets/village-elections/2008-'+k+'/10008.json'),plan=V.shardGeometrySelection(reg,s);
+  const current=read('assets/village-elections/2008-'+k+'/10008.json'),s={...current,centralGlyph2008Reference:undefined},plan=V.shardGeometrySelection(reg,s);
   a.deepEqual(V.validate(s),[]);a.equal(plan.exactElectionDayBoundary,false);a.equal(plan.date,'2011-01-01');a.deepEqual(plan.files,[q.oldAcceptedFile,q.newAsset]);a.equal(plan.scopedReferenceSHA256,q.newSHA256);
   a.deepEqual(s.units.filter(u=>u.townOfficial==='信義鄉').map(u=>({id:u.id,nameOfficial:u.nameOfficial,geometry:s.historicalReferenceScope.unitCodes[u.id]||null})),p.roster);
   const base=V.shardReferenceMatches(s,old),next=V.shardReferenceMatches(s,f);a.equal(base.size,257);a.equal(next.size,259);a.equal(V.shardCombinedReferences(s,old).size,V.shardCombinedReferences(s,f).size);

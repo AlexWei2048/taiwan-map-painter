@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+  "compatibleNoRef": "fdf2c04cecb0d967957151f5c555058f1b457e8d",
+  "release": {
+    "releasePR": 1403,
+    "releaseHead": "f80164251b4e5ef1e133d1bd2d22c0dadb2e9879",
+    "mergeSha": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+    "regressionRun": 52054170393,
+    "visualRun": 52054170412,
+    "pagesRun": 52056477083,
+    "verifyLiveRun": 52056479058,
+    "status": "success"
+  },
+  "scope": "Previously adopted partial scope only. All core task and formal voting deficiencies retained; no new data credit.",
+  "originals": [
+    {
+      "number": 412,
+      "head": "23077627f62044ee796c03e103287bc5ab41ca27",
+      "merged": false,
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261208-kaohsiung2004-byelection-quota.md",
+          "originalBlob": "a214093275fe4868d39e422032d5720285ecb440",
+          "currentBlob": "a214093275fe4868d39e422032d5720285ecb440"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+          "originalBlob": "7d424cd0abf3a9396c4358efc26aaa2e6c58c148",
+          "currentBlob": "7d424cd0abf3a9396c4358efc26aaa2e6c58c148"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/verify.py",
+          "originalBlob": "1dae8bff696443313cddda5215c019fbdb8ffcc7",
+          "currentBlob": "1dae8bff696443313cddda5215c019fbdb8ffcc7"
+        }
+      ]
+    },
+    {
+      "number": 445,
+      "head": "dda54891c0732744a5e6700b5fd97aa16abe5d61",
+      "merged": false,
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261208-kaohsiung2004-by-election-incumbency.md",
+          "originalBlob": "f0bdaf20eb1b04c554005fd4d1cfce369ef1905e",
+          "currentBlob": "f0bdaf20eb1b04c554005fd4d1cfce369ef1905e"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json",
+          "originalBlob": "5886947cf0e01da475789a76e342735b90dd1583",
+          "currentBlob": "5886947cf0e01da475789a76e342735b90dd1583"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/verify.py",
+          "originalBlob": "a93322b47db936b375232b302f80429a260c5a41",
+          "currentBlob": "a93322b47db936b375232b302f80429a260c5a41"
+        }
+      ]
+    },
+    {
+      "number": 441,
+      "head": "d8b90cb47afc18eaf72e0eba918356630988a65d",
+      "merged": true,
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261208-1999-tainan-d8-council-by-election.md",
+          "originalBlob": "0b5197bc451b33bd2679f825a2730d73e109af80",
+          "currentBlob": "0b5197bc451b33bd2679f825a2730d73e109af80"
+        },
+        {
+          "path": "sources/history-expansion/research/1999-tainan-d8-council-by-election/evidence.json",
+          "originalBlob": "5aae88ec5ea7ce669e467ada193bf66e2ff85a0a",
+          "currentBlob": "5aae88ec5ea7ce669e467ada193bf66e2ff85a0a"
+        },
+        {
+          "path": "sources/history-expansion/research/1999-tainan-d8-council-by-election/verify.py",
+          "originalBlob": "83c01b49e6eeffa998e2565af904e9fbb8038b0a",
+          "currentBlob": "83c01b49e6eeffa998e2565af904e9fbb8038b0a"
+        }
+      ]
+    }
+  ],
+  "officialBinaryReplay": [
+    {
+      "name": "412-amendment",
+      "bytes": 958541,
+      "expected": "34f27329c2bbef400367f9ab0352ee89b7fe6f2d475764f0ad847a38ee7694bd",
+      "actual": "34f27329c2bbef400367f9ab0352ee89b7fe6f2d475764f0ad847a38ee7694bd",
+      "exact": true
+    },
+    {
+      "name": "412-yearbook",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "412-resultApproval",
+      "bytes": 2327212,
+      "expected": "efff16f43dd7de68a87b3bf2b61c0e75ba4c983d32d75a9fd8678bc3e9fda511",
+      "actual": "efff16f43dd7de68a87b3bf2b61c0e75ba4c983d32d75a9fd8678bc3e9fda511",
+      "exact": true
+    },
+    {
+      "name": "445-councilRoster",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "445-vacancySummary",
+      "bytes": 248208,
+      "expected": "a7f8027279ce5b0bf81e9baf341253cec8bb8b5cbe3b6eb1072d055aef2c9310",
+      "actual": "a7f8027279ce5b0bf81e9baf341253cec8bb8b5cbe3b6eb1072d055aef2c9310",
+      "exact": true
+    },
+    {
+      "name": "445-cityHandbook",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "441-0015",
+      "bytes": 135297,
+      "expected": "8818665db6c0f325465b7617bc21bac959c8b4ef3209a0b0e7d44280b04e3536",
+      "actual": "8818665db6c0f325465b7617bc21bac959c8b4ef3209a0b0e7d44280b04e3536",
+      "exact": true
+    },
+    {
+      "name": "441-0016",
+      "bytes": 93822,
+      "expected": "f383018abbd3ea82acf7fcd366c88cf8c191a818d847a2a3333f3c41c34b0bad",
+      "actual": "f383018abbd3ea82acf7fcd366c88cf8c191a818d847a2a3333f3c41c34b0bad",
+      "exact": true
+    },
+    {
+      "name": "441-0017",
+      "bytes": 118624,
+      "expected": "a515c1c0bbec5c7c508ae945551fe2d654c1ff0633447015a77867f14073117d",
+      "actual": "a515c1c0bbec5c7c508ae945551fe2d654c1ff0633447015a77867f14073117d",
+      "exact": true
+    },
+    {
+      "name": "441-1744",
+      "bytes": 148624,
+      "expected": "d64d7fc1a94fe5775608a79fffe178405fa6f656e4af4bca26f0fa7a26a55861",
+      "actual": "d64d7fc1a94fe5775608a79fffe178405fa6f656e4af4bca26f0fa7a26a55861",
+      "exact": true
+    },
+    {
+      "name": "441-timeline",
+      "bytes": 1656557,
+      "expected": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+      "actual": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+      "exact": true
+    },
+    {
+      "name": "441-later",
+      "bytes": 1167301,
+      "expected": "1dde6451c5006f6ce390ef25f58bee6b1019c6da3d346a0d5a495a846f629057",
+      "actual": "1dde6451c5006f6ce390ef25f58bee6b1019c6da3d346a0d5a495a846f629057",
+      "exact": true
+    }
+  ],
+  "officialWebSemantics": [
+    {
+      "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=0933100182&rtype=E",
+      "review": "Official gazette reproduction read: 2004-05-18 No.0933100182 lines 47–67; 2nd district 3 seats including one women's quota; 3rd/4th/5th no quota, indigenous field blank not zero. CEC 2004-05-26 original amendment image page13 changes D3 seats and expense only."
+    },
+    {
+      "url": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+      "review": "Direct readable official sixth term council page; 44 initial names + 18 labeled by-election additions independently parsed; exact matches pinned 2002 CEC results and #445 original roster; raw HTML endpoint 503, no byte replay claim."
+    }
+  ],
+  "officialRosterWeb": {
+    "pre": [
+      "劉少春",
+      "吳林淑敏",
+      "吳益政",
+      "周玲妏",
+      "康裕成",
+      "張清泉",
+      "張省吾",
+      "戴德銘",
+      "曹明輝",
+      "曾長發",
+      "朱安雄",
+      "朱文慶",
+      "李喬如",
+      "李復興",
+      "李昆澤",
+      "李榮宗",
+      "林壽山",
+      "林宛蓉",
+      "林崑山",
+      "楊定國",
+      "楊敏郎",
+      "楊色玉",
+      "江振陸",
+      "王齡嬌",
+      "章玟琇",
+      "童燕珍",
+      "簡金城",
+      "葉津鈴",
+      "蔡慶源",
+      "蔡松雄",
+      "蔡見興",
+      "蔡長根",
+      "藍星木",
+      "許崑源",
+      "詹永龍",
+      "趙天麟",
+      "鄭新助",
+      "陳乃靜",
+      "陳漢昇",
+      "陳雲龍",
+      "高宗英",
+      "黃添財",
+      "黃石龍",
+      "黃芳仁"
+    ],
+    "added": [
+      "俄鄧‧殷艾",
+      "周鍾㴴",
+      "朱挺珊",
+      "李順進",
+      "林國正",
+      "林武忠",
+      "莊啟旺",
+      "蔡武男",
+      "藍健菖",
+      "郭建盟",
+      "鄭光峰",
+      "陳信瑜",
+      "陳玫娟",
+      "陳玲俐",
+      "陳英燦",
+      "陳麗娜",
+      "黃柏霖",
+      "黃淑美"
+    ]
+  },
+  "live": [
+    {
+      "path": "assets/history-by-elections.json",
+      "expected": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "observed": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "bytes": 1138568,
+      "exact": true
+    },
+    {
+      "path": "history-by-election-core.js",
+      "expected": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "observed": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "bytes": 128289,
+      "exact": true
+    },
+    {
+      "path": "history-by-election-ui.js",
+      "expected": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "observed": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "bytes": 131830,
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-2002.json",
+      "expected": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "observed": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "bytes": 2430399,
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-1998.json",
+      "expected": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "observed": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "bytes": 2316629,
+      "exact": true
+    }
+  ],
+  "runtime": {
+    "validateErrors": [],
+    "quota": [
+      {
+        "id": "by:council:2004-07-17:高雄市:2",
+        "seats": 3,
+        "quota": 1,
+        "match": true,
+        "evidence": {
+          "source": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=0933100182&rtype=E",
+          "documentNumber": "中選一字第0933100182號",
+          "documentDate": "2004-05-18",
+          "sourceReport": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+          "method": "official-notice"
+        }
+      },
+      {
+        "id": "by:council:2004-07-17:高雄市:3",
+        "seats": 4,
+        "quota": 0,
+        "match": true,
+        "evidence": {
+          "source": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=0933100182&rtype=E",
+          "documentNumber": "中選一字第0933100182號",
+          "documentDate": "2004-05-18",
+          "sourceReport": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+          "amendmentSource": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
+          "amendmentNumber": "中選一字第0933100197號",
+          "amendmentDate": "2004-05-26",
+          "initialSeats": 3,
+          "finalSeats": 4,
+          "method": "official-notice"
+        }
+      },
+      {
+        "id": "by:council:2004-07-17:高雄市:4",
+        "seats": 3,
+        "quota": 0,
+        "match": true,
+        "evidence": {
+          "source": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=0933100182&rtype=E",
+          "documentNumber": "中選一字第0933100182號",
+          "documentDate": "2004-05-18",
+          "sourceReport": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+          "method": "official-notice"
+        }
+      },
+      {
+        "id": "by:council:2004-07-17:高雄市:5",
+        "seats": 7,
+        "quota": 0,
+        "match": true,
+        "evidence": {
+          "source": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=0933100182&rtype=E",
+          "documentNumber": "中選一字第0933100182號",
+          "documentDate": "2004-05-18",
+          "sourceReport": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+          "method": "official-notice"
+        }
+      },
+      {
+        "id": "by:council:2004-07-17:高雄市:indigenous",
+        "seats": 1,
+        "quota": null,
+        "match": true,
+        "evidence": null
+      }
+    ],
+    "oldRosterExact": true,
+    "rosterLength": 44,
+    "incumbencyDiffs": [
+      {
+        "originalName": "蘇峻照",
+        "formalName": "蘇峯照",
+        "incumbent": false,
+        "officialNameAdjudication": "research #624 official original image corrected OCR, retain current 蘇峯照 and original 蘇峻照; not a new correction"
+      }
+    ],
+    "incumbencyCount": 47,
+    "selectedWinnerCounts": [
+      [
+        "by:council:2004-07-17:高雄市:indigenous",
+        1
+      ],
+      [
+        "by:council:2004-07-17:高雄市:5",
+        7
+      ],
+      [
+        "by:council:2004-07-17:高雄市:4",
+        3
+      ],
+      [
+        "by:council:2004-07-17:高雄市:3",
+        4
+      ],
+      [
+        "by:council:2004-07-17:高雄市:2",
+        3
+      ]
+    ],
+    "tainan": {
+      "id": "by:council:1999-04-17:台南县:8",
+      "scheduled": 1,
+      "partial": [
+        {
+          "number": null,
+          "name": "江仲祥",
+          "gender": "男",
+          "party": null,
+          "votes": null,
+          "elected": true,
+          "incumbent": false,
+          "source": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0015.jpg",
+          "winnerSource": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0016.jpg",
+          "winnerSourceStatus": "contemporaneous-council-oath",
+          "genderSource": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/099%E5%B9%B4/04%E8%87%BA%E5%8D%97%E5%B8%82/%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC8%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+          "genderSourceStatus": "cross-checked-other-records",
+          "incumbentSource": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-1744.jpg",
+          "incumbentSourceStatus": "vacated-seat-contemporaneous-record",
+          "evidenceReport": "sources/history-expansion/research/1999-tainan-d8-council-by-election/evidence.json"
+        }
+      ],
+      "scope": {
+        "scopeNames": [
+          "南化乡",
+          "左镇乡",
+          "楠西乡",
+          "玉井乡"
+        ],
+        "source": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0017.jpg",
+        "secondarySource": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-1744.jpg",
+        "method": "contemporaneous-council-and-budget-records",
+        "geometryVerified": false,
+        "evidenceReport": "sources/history-expansion/research/1999-tainan-d8-council-by-election/evidence.json"
+      },
+      "regularWinners": [
+        "周五六",
+        "王峻潭"
+      ],
+      "match": true
+    },
+    "uiUsesPartialRows": true,
+    "uiUsesQuotas": true,
+    "currentCoreTasks": [
+      "by:council:2004-07-17:高雄市:2#tickets",
+      "by:council:2004-07-17:高雄市:3#tickets",
+      "by:council:2004-07-17:高雄市:4#tickets",
+      "by:council:2004-07-17:高雄市:5#tickets",
+      "by:council:2004-07-17:高雄市:indigenous#tickets",
+      "by:council:1999-04-17:台南县:8#tickets"
+    ]
+  },
+  "reviewedImageLocators": [
+    "#441 original four JPGs viewed: 0015 newly elected/oath 1999-04-30; 0016 oath Jiang, 0017 explicitly 4 town scope; 1744 1 vacant seat due Zhou resignation.",
+    "#441 2010 subsequent official gazette page1 male and tenure14/16, not transferred party or number; chronology official page11 1999-03-07 notice / 1999-04-17 vote.",
+    "#412 amendment original PDF page13 visually checked, district3 4 seats and expense only."
+  ],
+  "pins": [
+    {
+      "path": "assets/history-by-elections.json",
+      "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "mainBlob": "518a56729fc7b67518ad329ba40dffb0ec97760a"
+    },
+    {
+      "path": "sources/history-by-election-gazette-returns.json",
+      "blob": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+      "mainBlob": "6dfb8ea3d981c2af837bd20b8b795b98448310e1"
+    },
+    {
+      "path": "history-by-election-core.js",
+      "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "mainBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601"
+    },
+    {
+      "path": "history-by-election-ui.js",
+      "blob": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "mainBlob": "31f1a752d232d7e72b5ab6c56f033790691c50f6"
+    },
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "mainBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+    },
+    {
+      "path": "assets/history-local-2002.json",
+      "blob": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "mainBlob": "9c25813d230886641d87b3914c833bc3b3d6869b"
+    },
+    {
+      "path": "assets/history-local-1998.json",
+      "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "mainBlob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+    }
+  ],
+  "extraCheck502": {
+    "summary": "Already independent-replay-verified in current staging; not added to receipt delta and no new credit.",
+    "officialPDF": "https://web.cec.gov.tw/api/file/e55806e9-56a4-4447-acf3-f98db9beeb00.pdf",
+    "bytes": 340537,
+    "sha256": "00ff92dab2811c3cf556e8995a1ffaa18dce053e7e794c31a7381b7db51a9109",
+    "readPages": [
+      1,
+      4
+    ],
+    "runtime": [
+      {
+        "group": "coverage",
+        "label": "已收录补选场次",
+        "complete": 1,
+        "total": null
+      },
+      {
+        "group": "core",
+        "label": "已存候选人票表",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "core",
+        "label": "官方得票及当选已核场次",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "identity",
+        "label": "候选人号次",
+        "complete": 2,
+        "total": 2
+      },
+      {
+        "group": "identity",
+        "label": "推荐政党",
+        "complete": 2,
+        "total": 2
+      },
+      {
+        "group": "identity",
+        "label": "候选人性别",
+        "complete": 1,
+        "total": 2
+      },
+      {
+        "group": "identity",
+        "label": "选举时现任",
+        "complete": 0,
+        "total": 2
+      },
+      {
+        "group": "statistics",
+        "label": "完整投票统计",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "geography",
+        "label": "分乡镇候选人票表",
+        "complete": 0,
+        "total": 1
+      },
+      {
+        "group": "statistics",
+        "label": "已核当届妇保制度（仅已取证场次）",
+        "complete": 1,
+        "total": 1
+      }
+    ],
+    "unresolved": "Gender Li and incumbency both null; no new field without complete official same-term membership proof."
+  },
+  "counts": {
+    "closedScopes": 3,
+    "existingQuotaFields": 4,
+    "existingNonIncumbents": 47,
+    "existingTainanPartialCandidate": 1,
+    "netNewVotes": 0,
+    "netNewStats": 0,
+    "netNewFields": 0,
+    "netNewMaps": 0,
+    "taskDelta": 0
+  },
+  "remainingActualTasks": [
+    "by:council:2004-07-17:高雄市:2#tickets",
+    "by:council:2004-07-17:高雄市:3#tickets",
+    "by:council:2004-07-17:高雄市:4#tickets",
+    "by:council:2004-07-17:高雄市:5#tickets",
+    "by:council:2004-07-17:高雄市:indigenous#tickets",
+    "by:council:1999-04-17:台南县:8#tickets"
+  ],
+  "exclusion": [
+    "#412 yearbook binary 503, indigenous quota remains unknown; no current raw vote/candidate/whole-city statistic correction.",
+    "#445 official council readable semantic recheck succeeded, raw HTML 503 and handbook503; no new exact-source status claim; one candidate identity name glyph adjudication explicitly retained.",
+    "#441 all six sources bytes exact, no complete candidate roster/votes/official recommendations/maps or turnout inferred."
+  ]
+}

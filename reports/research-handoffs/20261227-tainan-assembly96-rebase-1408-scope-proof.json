@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "kind": "same-scope detached rebase runtime verification",
+  "base": "07e2b152d4908055ea58c97ebe0cc09e78eff6e3",
+  "baseTree": "ee95521494a92b35c21956cf74f7deedc6a3de0f",
+  "priorCandidate": "b5bb8723712017bba7767a9362e46a57d57069da",
+  "scope": "1996 original Tainan City regional D1 #5 Tang Bi-e; election-day incumbent only; retain other 13 unknowns and audit conflicts; preserve #1408 Kaohsiung/Penghu 1989 and Kaohsiung 1990 town results",
+  "candidate": {
+    "key": "national-assembly:1996:regional:03|021|01:5",
+    "name": "唐碧娥",
+    "votes": 29496,
+    "party": "民主進步黨",
+    "gender": "女",
+    "elected": true,
+    "before": null,
+    "after": true,
+    "sourceRaw": false,
+    "nccuRaw": "N",
+    "scopeProof": "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json"
+  },
+  "dependency": {
+    "assembly": {
+      "before": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "after": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    "coverage": {
+      "before": "975147547498d8375617b07eadc6e9d2a64d0a8f",
+      "after": "3515e2998b59c41187be619f74702a5cf6981e52"
+    }
+  },
+  "runtime": {
+    "method": "Actual V8 using fixed GitHub #1408 head sources and uniquely applied original 3 Tang hunks plus explicit actual coverage evidence panel; fresh JSON parsing for each provider invocation. Native test files staged, actual V8 test functions executed in semantic harness. Shared-cache test deferred to root integration.",
+    "result": {
+      "cand": 432,
+      "candDelta": 1,
+      "rows": 3161,
+      "rowDelta": 5,
+      "countyChanges": [
+        "原台南市"
+      ],
+      "reports": [
+        "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json",
+        "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json"
+      ],
+      "valid": [],
+      "mayor": {
+        "exact": true,
+        "count": 25
+      },
+      "township": {
+        "exact": true,
+        "count": 14
+      }
+    },
+    "rowVotes": [
+      29496,
+      11280,
+      11940,
+      3690,
+      2586
+    ],
+    "coverage": {
+      "counties": 25,
+      "other24Equal": true,
+      "changedCounty": "原台南市",
+      "completeBefore": 1,
+      "completeAfter": 2,
+      "total": 15,
+      "status": "conflict",
+      "national": "conflict",
+      "aggregateReference": 1,
+      "aggregateNowReconciled": true,
+      "nonIncumbentProofs": "all 7 unchanged"
+    },
+    "tests": [
+      {
+        "path": "tests/history-assembly-1996-nantou-single-term.test.cjs",
+        "name": "Nantou 1996 one-term testimony changes only one candidate and seven associated rows",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-nantou-single-term.test.cjs",
+        "name": "Nantou source proof rejects changed testimony, official digest, votes or NCCU variant",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-nantou-single-term.test.cjs",
+        "name": "Nantou full coverage preserves the county conflict while increasing the candidate field count",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-kaohsiung-city-incumbency.test.cjs",
+        "name": "#88: the official current-term evidence changes only three effective fields",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-kaohsiung-city-incumbency.test.cjs",
+        "name": "#88: stale vote or wrong candidate identity is rejected instead of applied",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-kaohsiung-city-incumbency.test.cjs",
+        "name": "#88: the public coverage path counts 5 of 29 without treating a matched aggregate as verified people",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-tainan-first-candidacy.test.cjs",
+        "name": "1996 Tainan first candidacy changes exactly one unknown incumbent to false; old positive evidence retained",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-tainan-first-candidacy.test.cjs",
+        "name": "1996 Tainan negative evidence rejects altered identity, vote, occupation, official bio, interview or affirmative determination",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-tainan-first-candidacy.test.cjs",
+        "name": "1996 Tainan public coverage retains non-incumbent and new incumbent while county conflict remains",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-tainan-current-occupation.test.cjs",
+        "name": "1996 original Tainan city current-occupation proof resolves exactly one candidate and five display rows",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-tainan-current-occupation.test.cjs",
+        "name": "1996 Tang adjudication rejects an altered original hash, candidate occupation, votes, NCCU contradiction, or later biography",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-tainan-current-occupation.test.cjs",
+        "name": "1996 original Tainan public coverage updates one field without converting county or national conflict to core",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-changhua-current-occupation.test.cjs",
+        "name": "1996 Changhua printed current occupation changes one incumbent field only",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-changhua-current-occupation.test.cjs",
+        "name": "1996 Changhua rejects stale vote, identity, occupation or source hash",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-changhua-current-occupation.test.cjs",
+        "name": "1996 Changhua public coverage counts newly confirmed individual",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-tainan-county-first-candidacy.test.cjs",
+        "name": "1996 Tainan County first candidacy changes exactly one unknown incumbent to false; old positive evidence retained",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-tainan-county-first-candidacy.test.cjs",
+        "name": "1996 Tainan County negative evidence rejects altered identity, vote, occupation, official bio, interview or affirmative determination",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-tainan-county-first-candidacy.test.cjs",
+        "name": "1996 Tainan County public coverage reflects one non-incumbent while unresolved aggregate remains unresolved",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-taichung-county-first-candidacy.test.cjs",
+        "name": "1996 Taichung County first candidacy changes exactly one unknown incumbent to false; prior positive and negative findings retained",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-taichung-county-first-candidacy.test.cjs",
+        "name": "1996 Taichung County negative evidence rejects altered identity, vote, retirement claim, source and affirmative determination",
+        "pass": true
+      },
+      {
+        "path": "tests/history-assembly-1996-taichung-county-first-candidacy.test.cjs",
+        "name": "1996 Taichung County coverage reports verified non-incumbent without changing incumbent aggregate",
+        "pass": true
+      }
+    ]
+  },
+  "holds": {
+    "retainedTaskId": "2844a0eae17bbf9b5c4c8155",
+    "countyCandidateUnknowns": 13,
+    "scope": "no task removals; no generated reports, maps, cache, ref or releases touched"
+  },
+  "cacheAdvice": "Append -assembly96-tainan-current-occupation-v1 to shared history-assembly-1996.js / history-coverage.js version loop and both HTML entrance loader suffixes with exact cache tests. Preserve #1408 -kh8990-v1. The modified tests/history-assembly-1996-changhua-current-occupation.test.cjs retains #1408 shared cache assertions for root final merge."
+}

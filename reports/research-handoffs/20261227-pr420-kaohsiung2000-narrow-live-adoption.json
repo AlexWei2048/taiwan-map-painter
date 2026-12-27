@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "34c3671c0effd89e228353195ea2248f3c4df147",
+  "priorLiveMain": "5dacb5126a3314fea9c048cd94595737f93616f3",
+  "number": 420,
+  "head": "ca7ca0d8569f6295ca61af57cacfac4489396a54",
+  "state": "closed-unmerged",
+  "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/20261208-kaohsiung-2000-indigenous-by-election.md",
+      "blob": "3c9ec421a8c7b7ab38046c162f90fcd729d39ca2",
+      "currentOriginalPath": "not present at original current main path"
+    },
+    {
+      "path": "sources/history-expansion/research/kaohsiung-2000-indigenous-by-election/evidence.json",
+      "blob": "7de12885f1436a4182e7cc3a8a0ce58ef8ebbb5f",
+      "currentOriginalPath": "exact"
+    },
+    {
+      "path": "sources/history-expansion/research/kaohsiung-2000-indigenous-by-election/verify.py",
+      "blob": "eef5de76dbe8706d79bef1d1d4d9cdb6c658a1f1",
+      "currentOriginalPath": "not present at original current main path"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
+      "bytes": 1004484,
+      "sha256": "086b1dd7af37afb718430d05fad7f0494aaea7dcff473c6ef3fb2037c994731b",
+      "visual": "right-column beginning and ending separately agree: 曾福三1168 winner, 高玉生899 loser, margin269, reported rate48.79%, 20 polling stations; newspaper reports party recommendations distinct from official notice"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf",
+      "bytes": 125560,
+      "sha256": "22a49ed64983c42cf8b92231f752e3b278553397f6251d3b34c86635db020f54",
+      "visual": "printed 171–172 both names 高玉生、曾福三; actual second page 三 not OCR 二; formal ballot draw and candidate list later"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/881e223c-8bf7-4cc6-90c3-b8e749bff7ce.pdf",
+      "bytes": 240620,
+      "sha256": "8f0428bc569a7064a63155eb7c933b6c4a060a86007b6f7fe289721c50af7f8a",
+      "text": "meeting 283 p2 correction by-election reason invalid election, no individual votes"
+    }
+  ],
+  "originalRelease": {
+    "releasePR": 428,
+    "releaseHead": "10876e6f234ecadd99fa4068a101cee8340f9aa3",
+    "mergeSha": "48a6ca9801fd60bb5f7e89e98fc1e860e8ae10ba",
+    "regressionRun": 47964807099,
+    "visualRun": 47964807108,
+    "pagesRun": 47966135275,
+    "verifyLiveRun": 47966136972,
+    "status": "success"
+  },
+  "formal": {
+    "path": "assets/history-by-elections.json",
+    "contestId": "by:council:2000-11-19:高雄市:indigenous",
+    "rows": [
+      [
+        "曾福三",
+        1168,
+        true,
+        "政党资料缺失",
+        null
+      ],
+      [
+        "高玉生",
+        899,
+        false,
+        "政党资料缺失",
+        null
+      ]
+    ],
+    "validDerived": 2067,
+    "formalTurnout": null,
+    "geometry": null,
+    "reportedTurnout48_79": "research only; no denominator",
+    "noNewData": true
+  },
+  "publicExactPrior": [
+    [
+      "assets/history-by-elections.json",
+      "518a56729fc7b67518ad329ba40dffb0ec97760a"
+    ],
+    [
+      "history-by-election-core.js",
+      "d7606b6a61b5c2fef4f8174929d04eca3acc5601"
+    ],
+    [
+      "history-by-election-ui.js",
+      "31f1a752d232d7e72b5ab6c56f033790691c50f6"
+    ],
+    [
+      "history-loader.js",
+      "ec2aad133d974c44c8ed35fefa54e9573bcd6dce"
+    ],
+    [
+      "sources/history-expansion/research/kaohsiung-2000-indigenous-by-election/evidence.json",
+      "7de12885f1436a4182e7cc3a8a0ce58ef8ebbb5f"
+    ],
+    [
+      "reports/by-election-backfill-queue.json",
+      "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+    ]
+  ],
+  "currentLoaderProof": {
+    "prior": "ec2aad133d974c44c8ed35fefa54e9573bcd6dce",
+    "current": "ec05ec92f3ddad1533c8ff41dd05f99be5cf2152",
+    "byElectionAssetFetchUnchanged": true
+  },
+  "browser": {
+    "priorMain": "5dacb5126a3314fea9c048cd94595737f93616f3",
+    "selection": "县市议员 / 补选 / 2000年 / 2000-11-19 高雄市 少数民族（合设）",
+    "actualRows": [
+      "曾福三 男 政党资料缺失 1,168 56.51% 当选",
+      "高玉生 男 政党资料缺失 899 43.49%"
+    ],
+    "mapButton": "曾福三 1,168票 56.51%",
+    "mapWarning": "行政区轮廓为近似重建，并非当届精确测绘边界",
+    "actualStats": [
+      "选举人数 —",
+      "投票人数 —",
+      "有效票 2,067 (次级候选人票数合计，正式有效票原表待核)",
+      "无效票 —",
+      "投票率 —"
+    ],
+    "sourceLabel": "候选人票表（次级资料，原表待核）"
+  },
+  "retainedTaskKeys": [
+    "by:council:2000-11-19:高雄市:indigenous#primary-source",
+    "by:council:2000-11-19:高雄市:indigenous#turnout",
+    "by:council:2000-11-19:高雄市:indigenous#town",
+    "by:council:2000-11-19:高雄市:indigenous#number",
+    "by:council:2000-11-19:高雄市:indigenous#party"
+  ],
+  "originalTicketsTaskAlreadyAbsent": "by:council:2000-11-19:高雄市:indigenous#tickets",
+  "queuePriorCurrentBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+  "newlyAdoptedFields": 0,
+  "tasksRemoved": 0,
+  "exclusions": [
+    "No formal primary returns, official candidate numbers, recommendation notice, precise boundary, town data or turnout promoted.",
+    "Only evidence file present at original current path; research handoff and verifier were re-read at fixed original head, not claimed retained or separately adopted.",
+    "No re-count of existing two votes or results."
+  ]
+}
