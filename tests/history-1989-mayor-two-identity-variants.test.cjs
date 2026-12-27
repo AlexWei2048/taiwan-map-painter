@@ -8,6 +8,13 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
  const o=await H.loadEarlyLocalCoverage('mayor',1989,norm,read),cs=o.all.earlyMayor1989,records=M.records(cs,norm);
  assert.equal(cs.length,21);assert.equal(records.length,69);
  const restored=JSON.parse(JSON.stringify(cs)),changes=[];
+ // Later county profile integration must reproduce exactly the independently
+ // archived Taichung totals, then restore the pre-integration snapshot.
+ const tc=restored.find(x=>x.county==='臺中縣');
+ const published=require('../sources/history-expansion/research/1989-1990-taichung/evidence.json').yearbook_profiles_county.find(r=>r.office==='mayor');
+ const keys=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+ assert.deepEqual(keys.map(k=>tc[k]),[733876,609061,588319,20742]);
+ for(const k of keys){assert.equal(tc[k],published[k]);tc[k]=null;}
  const taoyuan=restored.find(x=>x.county==='桃園縣').candidates.find(x=>x.name==='曾宗振');assert.equal(taoyuan.gender,'男');assert.match(taoyuan.genderEvidence.source,/taoyuan-gender-exhaustion/);taoyuan.gender=null;delete taoyuan.genderEvidence;
  for(const r of [{county:'南投縣',name:'陳啟吉',fields:{gender:'男',incumbent:false,elected:false},pdfPage:9,holder:'吳敦義'},{county:'臺南縣',name:'李宗藩',fields:{number:2,gender:'男',incumbent:false,elected:false},pdfPage:10,holder:'李雅樵'}]){
   const d=restored.find(x=>x.county===r.county),c=d.candidates.find(x=>x.name===r.name),before=baseline.find(x=>x.county===r.county).candidates.find(x=>x.name===r.name);

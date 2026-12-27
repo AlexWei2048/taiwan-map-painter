@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": "c198f4b283349e015a37491eae148afe6e21ab3d",
+  "revision": "20ff4515ec4bad9753642c9559ecc9488025dc7b",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
   "counts": {
-    "unverified": 805,
+    "unverified": 802,
     "conflict": 50,
     "partial": 239,
     "missing": 848,
@@ -18,14 +18,14 @@
     "ancillary": 16
   },
   "fieldCounts": {
-    "gender": 149,
+    "gender": 148,
     "elected": 56,
     "independent_roster": 78,
     "county_returns": 25,
-    "incumbent_at_election": 600,
+    "incumbent_at_election": 599,
     "town_returns": 75,
     "turnout": 49,
-    "party": 177,
+    "party": 176,
     "source_conflict": 41,
     "town_turnout": 8,
     "source_verification": 121,
@@ -5755,51 +5755,6 @@
       "sources/history-expansion/legislative-1989-secondary-staging.json",
       "选区内部候选人票数对账：28 / 34",
       "core"
-    ],
-    [
-      1989,
-      "mayor",
-      "",
-      "county",
-      "原台中县",
-      "",
-      "gender",
-      "",
-      "unverified",
-      "gender",
-      "sources/history-expansion/research/1989-1990-taichung/evidence.json",
-      "县级统计已收录，不推定分乡票或逐人属性。",
-      ""
-    ],
-    [
-      1989,
-      "mayor",
-      "",
-      "county",
-      "原台中县",
-      "",
-      "incumbent_at_election",
-      "",
-      "unverified",
-      "incumbent_at_election",
-      "sources/history-expansion/research/1989-1990-taichung/evidence.json",
-      "县级统计已收录，不推定分乡票或逐人属性。",
-      ""
-    ],
-    [
-      1989,
-      "mayor",
-      "",
-      "county",
-      "原台中县",
-      "",
-      "party",
-      "",
-      "unverified",
-      "party",
-      "sources/history-expansion/research/1989-1990-taichung/evidence.json",
-      "县级统计已收录，不推定分乡票或逐人属性。",
-      ""
     ],
     [
       1989,

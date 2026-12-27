@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "c198f4b283349e015a37491eae148afe6e21ab3d",
+  "revision": "20ff4515ec4bad9753642c9559ecc9488025dc7b",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5461,
+  "taskCount": 5454,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 195,
-    "P3": 3719,
-    "P4": 749
+    "P3": 3714,
+    "P4": 747
   },
   "byYear": {
-    "1989": 637,
+    "1989": 630,
     "1990": 250,
     "1991": 259,
     "1992": 115,
@@ -47,14 +47,14 @@
     "council": 1725,
     "township": 835,
     "national-assembly": 458,
-    "mayor": 688,
+    "mayor": 681,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 50,
     "missing": 1034,
-    "unverified": 4137,
+    "unverified": 4130,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -31357,30 +31357,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "1700f5cc08b6a42c1d40d1f1",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "181dcf7f9977997103567915",
       "year": 1989,
       "office": "mayor",
@@ -31451,30 +31427,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "1a72730b4c766b4de1db8363",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "party",
-      "name": "",
-      "field": "party",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
-      ],
-      "notes": [
-        "县级统计已收录，不推定分乡票或逐人属性。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "1dc1dd8f3d3510a0ffbb52ca",
@@ -31631,30 +31583,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "3ed38d08fb6be8eeae2ecd64",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -31981,30 +31909,6 @@
       "electorate": "",
       "level": "county",
       "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "6ba421e7f01a9724d2121bc3",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
       "district": "",
       "recordId": "",
       "name": "",
@@ -32801,30 +32705,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "c7bcd56da85f339fbcb88bb0",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -121013,54 +120893,6 @@
       ],
       "notes": [
         "候选人性别：8 / 24"
-      ],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "2352f3f3cc58b1095a229cb1",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "gender",
-      "name": "",
-      "field": "gender",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
-      ],
-      "notes": [
-        "县级统计已收录，不推定分乡票或逐人属性。"
-      ],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "c277d388a9cb80b016b7747b",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "incumbent_at_election",
-      "name": "",
-      "field": "incumbent_at_election",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
-      ],
-      "notes": [
-        "县级统计已收录，不推定分乡票或逐人属性。"
       ],
       "priority": "P4",
       "research": null,
