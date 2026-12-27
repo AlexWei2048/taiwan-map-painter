@@ -1,0 +1,1063 @@
+{
+  "schema": "dated-village-map-reference-proof-v1",
+  "scope": "2008 Pingtung Xinyuan 瓦磘村, five regular ballots",
+  "date": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "geoId": "10013170001",
+  "sourceContinuity": {
+    "file": "reports/research-handoffs/20261227-2012-southern-central-glyph-reference/proof.json",
+    "sha256": "39ad2bde56fe72d1a1bdf7057685bc7dee1e7b4a06f0f27c048edff23caf5a09"
+  },
+  "directCEC": [
+    {
+      "ballot": "president-regional",
+      "unitId": "03:013:00:017:0277",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_013_00_000_0000.json",
+          "sha256": "a93d8913ffc5c4bc9fdbf2b0700deab034771f6b3a75bc07464fdbf67b14e4e0",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_013_00_000_0000.json",
+          "sha256": "38ed5b72e9ae60fa67a0af68ab6ffa128f4b60e9eaeb956ebf7e3f227ec988ff",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/D/03_013_00_000_0000.json",
+          "sha256": "c8850955df8c4cd89c3e78f75bfee084a99068c7539b5b727eccf9b89ab780ee",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            786,
+            "謝長廷",
+            " "
+          ],
+          [
+            1,
+            786,
+            "蘇貞昌",
+            "Y"
+          ],
+          [
+            2,
+            477,
+            "馬英九",
+            " "
+          ],
+          [
+            2,
+            477,
+            "蕭萬長",
+            "Y"
+          ]
+        ],
+        "profile": {
+          "registered_voters": 1652,
+          "ballots_cast": 1268,
+          "valid_votes": 1263,
+          "invalid_votes": 5
+        },
+        "ris": [
+          "10",
+          "013",
+          "170"
+        ],
+        "name": "瓦磘村",
+        "townOfficial": "新園鄉",
+        "townScopeRows": 15,
+        "townProfile": {
+          "registered_voters": 30033,
+          "ballots_cast": 22580,
+          "valid_votes": 22433,
+          "invalid_votes": 147
+        },
+        "sum": {
+          "registered_voters": 30033,
+          "ballots_cast": 22580,
+          "valid_votes": 22433,
+          "invalid_votes": 147
+        }
+      },
+      "existingVotes": [
+        [
+          "00:000:01:1",
+          786
+        ],
+        [
+          "00:000:01:2",
+          477
+        ]
+      ],
+      "sourceCode": null
+    },
+    {
+      "ballot": "legislative-regional",
+      "unitId": "03:013:03:017:0276",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_013_00_000_0000.json",
+          "sha256": "da63876cfb7fb6e007c0eb38685bc7b8dfebe976cc394a04d6e96e255429c012",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_013_00_000_0000.json",
+          "sha256": "ace99d08f73c100306c67e268c64d91258dbc8c1f29d8f3ccfdf7e6132fdc2d9",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/D/03_013_00_000_0000.json",
+          "sha256": "9a3cb01d4340f0412e6cfef949b7fd0fefbf732756dbd2a104b09eb69815edb9",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            524,
+            "潘孟安",
+            " "
+          ],
+          [
+            2,
+            437,
+            "蘇清泉",
+            " "
+          ],
+          [
+            3,
+            39,
+            "周碧雲",
+            " "
+          ]
+        ],
+        "profile": {
+          "registered_voters": 1639,
+          "ballots_cast": 1025,
+          "valid_votes": 1000,
+          "invalid_votes": 25
+        },
+        "ris": [
+          "10",
+          "013",
+          "170"
+        ],
+        "name": "瓦磘村",
+        "townOfficial": "新園鄉",
+        "townScopeRows": 15,
+        "townProfile": {
+          "registered_voters": 29821,
+          "ballots_cast": 18387,
+          "valid_votes": 18143,
+          "invalid_votes": 244
+        },
+        "sum": {
+          "registered_voters": 29821,
+          "ballots_cast": 18387,
+          "valid_votes": 18143,
+          "invalid_votes": 244
+        }
+      },
+      "existingVotes": [
+        [
+          "legislative:2008:regional:屏东县:屏东县第03选区:1:潘孟安",
+          524
+        ],
+        [
+          "legislative:2008:regional:屏东县:屏东县第03选区:2:苏清泉",
+          437
+        ],
+        [
+          "legislative:2008:regional:屏东县:屏东县第03选区:3:周碧云",
+          39
+        ]
+      ],
+      "sourceCode": null
+    },
+    {
+      "ballot": "legislative-party",
+      "unitId": "03:013:00:017:0276",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_013_00_000_0000.json",
+          "sha256": "f4a036a020a9709d5505c21932c938b732aa632a3f86893b9ff1747b96c3f110",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_013_00_000_0000.json",
+          "sha256": "8a6d3a7c63a9f168fa17832ddfc441bb0ffbc57c09242df232417cf0aa424a93",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/D/03_013_00_000_0000.json",
+          "sha256": "4e391adbfaec1e3cf288206553d37135b8447ec6f47927f8d7c900198e81cf36",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            16,
+            null,
+            null
+          ],
+          [
+            2,
+            13,
+            null,
+            null
+          ],
+          [
+            3,
+            48,
+            null,
+            null
+          ],
+          [
+            4,
+            5,
+            null,
+            null
+          ],
+          [
+            5,
+            501,
+            null,
+            null
+          ],
+          [
+            6,
+            3,
+            null,
+            null
+          ],
+          [
+            7,
+            5,
+            null,
+            null
+          ],
+          [
+            8,
+            11,
+            null,
+            null
+          ],
+          [
+            9,
+            4,
+            null,
+            null
+          ],
+          [
+            10,
+            352,
+            null,
+            null
+          ],
+          [
+            11,
+            7,
+            null,
+            null
+          ],
+          [
+            12,
+            3,
+            null,
+            null
+          ]
+        ],
+        "profile": {
+          "registered_voters": 1647,
+          "ballots_cast": 1027,
+          "valid_votes": 968,
+          "invalid_votes": 59
+        },
+        "ris": [
+          "10",
+          "013",
+          "170"
+        ],
+        "name": "瓦磘村",
+        "townOfficial": "新園鄉",
+        "townScopeRows": 15,
+        "townProfile": {
+          "registered_voters": 29975,
+          "ballots_cast": 18444,
+          "valid_votes": 17630,
+          "invalid_votes": 814
+        },
+        "sum": {
+          "registered_voters": 29975,
+          "ballots_cast": 18444,
+          "valid_votes": 17630,
+          "invalid_votes": 814
+        }
+      },
+      "existingVotes": [
+        [
+          "00:000:01:1",
+          16
+        ],
+        [
+          "00:000:01:2",
+          13
+        ],
+        [
+          "00:000:01:3",
+          48
+        ],
+        [
+          "00:000:01:4",
+          5
+        ],
+        [
+          "00:000:01:5",
+          501
+        ],
+        [
+          "00:000:01:6",
+          3
+        ],
+        [
+          "00:000:01:7",
+          5
+        ],
+        [
+          "00:000:01:8",
+          11
+        ],
+        [
+          "00:000:01:9",
+          4
+        ],
+        [
+          "00:000:01:10",
+          352
+        ],
+        [
+          "00:000:01:11",
+          7
+        ],
+        [
+          "00:000:01:12",
+          3
+        ]
+      ],
+      "sourceCode": null
+    },
+    {
+      "ballot": "legislative-plains",
+      "unitId": "03:013:00:017:0276",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_013_00_000_0000.json",
+          "sha256": "feec27b5eae862d37f477a59c9917416f79174348a2da896a007fa90bd292fff",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_013_00_000_0000.json",
+          "sha256": "9a11edc4c04477597468f16cc301c58bbd6bd46d0befe594c84a26b1fedb02d1",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/D/03_013_00_000_0000.json",
+          "sha256": "bc6eae38f214f1afda0a2946db5800fe3b64304934d807b9290ddf102f216aed",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            0,
+            "林正二",
+            " "
+          ],
+          [
+            2,
+            1,
+            "廖國棟",
+            " "
+          ],
+          [
+            3,
+            0,
+            "宋進財",
+            " "
+          ],
+          [
+            4,
+            1,
+            "陳秀惠",
+            " "
+          ],
+          [
+            5,
+            0,
+            "楊仁福",
+            " "
+          ]
+        ],
+        "profile": {
+          "registered_voters": 2,
+          "ballots_cast": 2,
+          "valid_votes": 2,
+          "invalid_votes": 0
+        },
+        "ris": [
+          "10",
+          "013",
+          "170"
+        ],
+        "name": "瓦磘村",
+        "townOfficial": "新園鄉",
+        "townScopeRows": 15,
+        "townProfile": {
+          "registered_voters": 23,
+          "ballots_cast": 12,
+          "valid_votes": 12,
+          "invalid_votes": 0
+        },
+        "sum": {
+          "registered_voters": 23,
+          "ballots_cast": 12,
+          "valid_votes": 12,
+          "invalid_votes": 0
+        }
+      },
+      "existingVotes": [
+        [
+          "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+          0
+        ],
+        [
+          "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+          1
+        ],
+        [
+          "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+          0
+        ],
+        [
+          "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+          1
+        ],
+        [
+          "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+          0
+        ]
+      ],
+      "sourceCode": null
+    },
+    {
+      "ballot": "legislative-mountain",
+      "unitId": "03:013:00:017:0276",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_013_00_000_0000.json",
+          "sha256": "39bb48ca80bd9602a6a410d8fb443e391d89f447fc6652832f2df8285fafb8b6",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_013_00_000_0000.json",
+          "sha256": "d730dbc414edb94a265bf4f57f424a248dbfa427306f2689a46ab40a95ac6c11",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/D/03_013_00_000_0000.json",
+          "sha256": "eb282d41f686f62a20cba847897f1eed066a35861e34bbe062b1973fb935242e",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            0,
+            "薛宜蓁",
+            " "
+          ],
+          [
+            2,
+            0,
+            "孔文吉",
+            " "
+          ],
+          [
+            3,
+            0,
+            "簡東明",
+            " "
+          ],
+          [
+            4,
+            0,
+            "侯金助",
+            " "
+          ],
+          [
+            5,
+            0,
+            "高金素梅",
+            " "
+          ],
+          [
+            6,
+            0,
+            "林春德",
+            " "
+          ],
+          [
+            7,
+            0,
+            "宋仁和",
+            " "
+          ]
+        ],
+        "profile": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "ris": [
+          "10",
+          "013",
+          "170"
+        ],
+        "name": "瓦磘村",
+        "townOfficial": "新園鄉",
+        "townScopeRows": 15,
+        "townProfile": {
+          "registered_voters": 35,
+          "ballots_cast": 15,
+          "valid_votes": 14,
+          "invalid_votes": 1
+        },
+        "sum": {
+          "registered_voters": 35,
+          "ballots_cast": 15,
+          "valid_votes": 14,
+          "invalid_votes": 1
+        }
+      },
+      "existingVotes": [
+        [
+          "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+          0
+        ],
+        [
+          "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+          0
+        ],
+        [
+          "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+          0
+        ],
+        [
+          "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+          0
+        ],
+        [
+          "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+          0
+        ],
+        [
+          "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+          0
+        ],
+        [
+          "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+          0
+        ]
+      ],
+      "sourceCode": null
+    }
+  ],
+  "RIS": [
+    {
+      "date": "2007-12",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/f25d172e-b5f0-4d63-be45-3d5e4ecbd72b.zip",
+      "sha": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae",
+      "inner": "vill9612b",
+      "innerSHA": "cf223e5389b9d8c722175c9e2d1691d03281208f480fb7b6e080dc98edb2b881",
+      "actual": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae",
+      "actualInner": "cf223e5389b9d8c722175c9e2d1691d03281208f480fb7b6e080dc98edb2b881",
+      "rows": [
+        {
+          "hex": "31303031333137303030312ca5cba1bda7f8a140",
+          "decoded": "10013170001,瓦■村　"
+        }
+      ],
+      "member": "vill9612b"
+    },
+    {
+      "date": "2008-03",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/941f1517-b45d-4813-bbe4-204db3112cc2.zip",
+      "sha": "a080af0925c5cc98052ecdbfc655a9d84f339f78ed1cd56b6950084389fecc7b",
+      "inner": "vill9703b",
+      "innerSHA": "7aa2898652adc5b38a4fd25f08ec4d502deea5cbf3919487250317bdf2ba8b39",
+      "actual": "a080af0925c5cc98052ecdbfc655a9d84f339f78ed1cd56b6950084389fecc7b",
+      "actualInner": "7aa2898652adc5b38a4fd25f08ec4d502deea5cbf3919487250317bdf2ba8b39",
+      "rows": [
+        {
+          "hex": "31303031333137303030312ca5cba1bda7f8a1402c",
+          "decoded": "10013170001,瓦■村　,"
+        }
+      ],
+      "member": "vill9703b"
+    },
+    {
+      "date": "2008-06",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/b6f8c366-003e-4e2e-b168-b0cfeb11b482.zip",
+      "sha": "ee3428afbf86633758309c16cc0a23426c90ec7b78e04a903a6d60cf3d2eb1cf",
+      "inner": "vill9706b",
+      "innerSHA": "22c54f3737ff566d9c23a7d498410ae31502215680bc5a5a99bfd5b96d5d42c5",
+      "actual": "ee3428afbf86633758309c16cc0a23426c90ec7b78e04a903a6d60cf3d2eb1cf",
+      "actualInner": "22c54f3737ff566d9c23a7d498410ae31502215680bc5a5a99bfd5b96d5d42c5",
+      "rows": [
+        {
+          "hex": "31303031333137303030312ca5cba1bda7f8a140",
+          "decoded": "10013170001,瓦■村　"
+        }
+      ],
+      "member": "vill9706b"
+    },
+    {
+      "date": "2008-12",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+      "sha": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c",
+      "inner": "vill9712b",
+      "innerSHA": "aca213fecc8dee38f990377496ebc2ab4f7503b9db696ec290011c25006f1c1c",
+      "actual": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c",
+      "actualInner": "aca213fecc8dee38f990377496ebc2ab4f7503b9db696ec290011c25006f1c1c",
+      "rows": [
+        {
+          "hex": "31303031333137303030312ca5cba1bda7f8a1402c",
+          "decoded": "10013170001,瓦■村　,"
+        }
+      ],
+      "member": "vill9712b"
+    }
+  ],
+  "topology": {
+    "targetFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+    "targetSHA": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+    "id": "10013170001",
+    "area": 6.379384262254998,
+    "valid": true,
+    "comparisons": [
+      {
+        "path": "assets/village-history/2011-01-01/10013-2008-president-whole-groups.json",
+        "sha": "90696b6923f2951985cc1e6bcb506c35dc68f02f658a952c28654d12b0c5e1c6",
+        "features": 447,
+        "rings": 450,
+        "invalid": [],
+        "positiveOverlap": [],
+        "failures": [],
+        "maxOverlap": 0
+      },
+      {
+        "path": "assets/village-history/2011-01-01/10013-2008-legislative-whole-groups.json",
+        "sha": "8cb60e0e578b5525fa361ddeb160edea92551c6ff8ad833e633bfa050321b41d",
+        "features": 446,
+        "rings": 449,
+        "invalid": [],
+        "positiveOverlap": [],
+        "failures": [],
+        "maxOverlap": 0
+      }
+    ]
+  },
+  "shards": {
+    "president-regional": {
+      "unit": {
+        "id": "03:013:00:017:0277",
+        "county": "屏东县",
+        "countyOfficial": "屏東縣",
+        "countyCode": "10013",
+        "town": "新园乡",
+        "townOfficial": "新園鄉",
+        "townCode": "10013170",
+        "name": "瓦磘村",
+        "nameOfficial": "瓦磘村",
+        "sourceCode": null,
+        "originalReportingCode": "0277",
+        "originalReportingKey": "03:013:00:017:0277",
+        "districtCode": "00",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 1652,
+          "ballots_cast": 1268,
+          "valid_votes": 1263,
+          "invalid_votes": 5
+        },
+        "votes": [
+          [
+            "00:000:01:1",
+            786
+          ],
+          [
+            "00:000:01:2",
+            477
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2008-national-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2008年大选历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-president-whole-groups.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "90696b6923f2951985cc1e6bcb506c35dc68f02f658a952c28654d12b0c5e1c6",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false,
+        "wholeGroupOnlyReference": true
+      },
+      "oldSingles": 436,
+      "oldGroups": 11,
+      "geoId": "10013170001"
+    },
+    "legislative-regional": {
+      "unit": {
+        "id": "03:013:03:017:0276",
+        "county": "屏东县",
+        "countyOfficial": "屏東縣",
+        "countyCode": "10013",
+        "town": "新园乡",
+        "townOfficial": "新園鄉",
+        "townCode": "10013170",
+        "name": "瓦磘村",
+        "nameOfficial": "瓦磘村",
+        "sourceCode": null,
+        "originalReportingCode": "0276",
+        "originalReportingKey": "03:013:03:017:0276",
+        "districtCode": "03",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 1639,
+          "ballots_cast": 1025,
+          "valid_votes": 1000,
+          "invalid_votes": 25
+        },
+        "votes": [
+          [
+            "legislative:2008:regional:屏东县:屏东县第03选区:1:潘孟安",
+            524
+          ],
+          [
+            "legislative:2008:regional:屏东县:屏东县第03选区:2:苏清泉",
+            437
+          ],
+          [
+            "legislative:2008:regional:屏东县:屏东县第03选区:3:周碧云",
+            39
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified",
+        "contestId": "legislative:2008:regional:屏东县:屏东县第03选区"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2008-national-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2008年大选历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-legislative-whole-groups.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "8cb60e0e578b5525fa361ddeb160edea92551c6ff8ad833e633bfa050321b41d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false,
+        "wholeGroupOnlyReference": true
+      },
+      "oldSingles": 434,
+      "oldGroups": 12,
+      "geoId": "10013170001"
+    },
+    "legislative-party": {
+      "unit": {
+        "id": "03:013:00:017:0276",
+        "county": "屏东县",
+        "countyOfficial": "屏東縣",
+        "countyCode": "10013",
+        "town": "新园乡",
+        "townOfficial": "新園鄉",
+        "townCode": "10013170",
+        "name": "瓦磘村",
+        "nameOfficial": "瓦磘村",
+        "sourceCode": null,
+        "originalReportingCode": "0276",
+        "originalReportingKey": "03:013:00:017:0276",
+        "districtCode": "00",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 1647,
+          "ballots_cast": 1027,
+          "valid_votes": 968,
+          "invalid_votes": 59
+        },
+        "votes": [
+          [
+            "00:000:01:1",
+            16
+          ],
+          [
+            "00:000:01:2",
+            13
+          ],
+          [
+            "00:000:01:3",
+            48
+          ],
+          [
+            "00:000:01:4",
+            5
+          ],
+          [
+            "00:000:01:5",
+            501
+          ],
+          [
+            "00:000:01:6",
+            3
+          ],
+          [
+            "00:000:01:7",
+            5
+          ],
+          [
+            "00:000:01:8",
+            11
+          ],
+          [
+            "00:000:01:9",
+            4
+          ],
+          [
+            "00:000:01:10",
+            352
+          ],
+          [
+            "00:000:01:11",
+            7
+          ],
+          [
+            "00:000:01:12",
+            3
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2008-national-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2008年大选历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-legislative-whole-groups.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "8cb60e0e578b5525fa361ddeb160edea92551c6ff8ad833e633bfa050321b41d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false,
+        "wholeGroupOnlyReference": true
+      },
+      "oldSingles": 434,
+      "oldGroups": 12,
+      "geoId": "10013170001"
+    },
+    "legislative-plains": {
+      "unit": {
+        "id": "03:013:00:017:0276",
+        "county": "屏东县",
+        "countyOfficial": "屏東縣",
+        "countyCode": "10013",
+        "town": "新园乡",
+        "townOfficial": "新園鄉",
+        "townCode": "10013170",
+        "name": "瓦磘村",
+        "nameOfficial": "瓦磘村",
+        "sourceCode": null,
+        "originalReportingCode": "0276",
+        "originalReportingKey": "03:013:00:017:0276",
+        "districtCode": "00",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 2,
+          "ballots_cast": 2,
+          "valid_votes": 2,
+          "invalid_votes": 0
+        },
+        "votes": [
+          [
+            "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+            0
+          ],
+          [
+            "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+            1
+          ],
+          [
+            "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+            0
+          ],
+          [
+            "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+            1
+          ],
+          [
+            "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+            0
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2008-national-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2008年大选历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-legislative-whole-groups.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "8cb60e0e578b5525fa361ddeb160edea92551c6ff8ad833e633bfa050321b41d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false,
+        "wholeGroupOnlyReference": true
+      },
+      "oldSingles": 434,
+      "oldGroups": 12,
+      "geoId": "10013170001"
+    },
+    "legislative-mountain": {
+      "unit": {
+        "id": "03:013:00:017:0276",
+        "county": "屏东县",
+        "countyOfficial": "屏東縣",
+        "countyCode": "10013",
+        "town": "新园乡",
+        "townOfficial": "新園鄉",
+        "townCode": "10013170",
+        "name": "瓦磘村",
+        "nameOfficial": "瓦磘村",
+        "sourceCode": null,
+        "originalReportingCode": "0276",
+        "originalReportingKey": "03:013:00:017:0276",
+        "districtCode": "00",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "votes": [
+          [
+            "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+            0
+          ],
+          [
+            "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+            0
+          ],
+          [
+            "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+            0
+          ],
+          [
+            "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+            0
+          ],
+          [
+            "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+            0
+          ],
+          [
+            "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+            0
+          ],
+          [
+            "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+            0
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2008-national-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2008年大选历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-legislative-whole-groups.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "8cb60e0e578b5525fa361ddeb160edea92551c6ff8ad833e633bfa050321b41d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false,
+        "wholeGroupOnlyReference": true
+      },
+      "oldSingles": 434,
+      "oldGroups": 12,
+      "geoId": "10013170001"
+    }
+  },
+  "result": {
+    "newLinks": 5,
+    "positive": 4,
+    "trueZero": 1,
+    "votesUnchanged": 29,
+    "statisticsUnchanged": 20,
+    "wholeGroupsUnchanged": true,
+    "rawCodesUnchanged": true
+  }
+}
