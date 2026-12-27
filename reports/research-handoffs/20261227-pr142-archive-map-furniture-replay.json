@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 142,
+  "researchHead": "f71a25945e009e8bfe4bc5d05d9d598411d5f5d4",
+  "reviewComment": "https://github.com/AlexWei2048/taiwan-map-painter/pull/142#issuecomment-7724808070",
+  "scope": "Three existing archive map render locations only: early county mayor, early seats/local archive, special provincial/assembly by-election. No election data, records, votes, geometry, legal scope or ordinary map code changed.",
+  "originalFinding": "ArchiveControls exposes SVG, PNG and PDF and checks a connected viewBox but old archive SVGs have no map furniture; ArchiveControls did not use current 20261224 normalizeMapAnnotations/prepared-graph legend layout. The old #142 whole implementation is obsolete and is not restored.",
+  "implementation": "Verified geometry paths only; calibrated projection units, current ElectionCore.niceScaleDistance, existing normalizeMapAnnotations, 1080px reference export canvas and right-aligned legend. North is attached without adding geographic role=button paths. Geography readiness explicit after successful match; failed/unlocatable cross-county records retain CSV only or fail-safe image controls.",
+  "confirmedScopes": [
+    {
+      "office": "provincial-council",
+      "date": "1998-01-24",
+      "county": "宜兰县",
+      "towns": 12,
+      "meaning": "candidate leading reference, not local winners or election-day legal geometry"
+    },
+    {
+      "office": "national-assembly",
+      "date": "1999-03-27",
+      "county": "宜兰县",
+      "towns": 6,
+      "meaning": "first district only, official image reviewed; reference geometry"
+    },
+    {
+      "office": "provincial-council",
+      "date": "1996-05-12",
+      "county": null,
+      "meaning": "cross-county plains legal scope unverified; no map images"
+    }
+  ],
+  "tests": {
+    "nativeVerified": "12/12 at d7ec7cb5b572bc2e25bcdd090e15539f2385acda; 22 pinned files, no errors",
+    "nativeNew": "tests/history-archive-map-furniture.test.cjs",
+    "browserPending": "tests/by-election-browser.mjs actual SVG/PNG/PDF and 1996 no-image scenario; local chromium read-only profile and cloud browser transport prevented execution in this turn. Require protected Chrome and online verify before closure."
+  },
+  "holds": [
+    "Do not infer legal election-day boundaries or local seats. Retain unknown candidature and turnout fields.",
+    "Original PR's optional candidate table in map image and independent legacy special by-election navigation are not restored; current coverage detail provides CSV and the current archive map UI. No claim of entire obsolete PR equivalence before actual browser/online validation."
+  ]
+}

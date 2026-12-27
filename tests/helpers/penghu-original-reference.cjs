@@ -5,7 +5,9 @@ const assert=require('node:assert/strict');
 // all 1190 new links, geometry bytes, old objects, and tamper rejection.
 function originalReferenceMatches(core,shard,features){
  const matches=core.shardReferenceMatches(shard,features);
- const supplements=[];
+ const supplements=[];if(shard.millenniumHistoricalGlyphReference){assert.ok([1995,2000].includes(shard.year));assert.ok(['10001','10007','10008','10009','10011','10013'].includes(shard.countyCode));supplements.push(shard.millenniumHistoricalGlyphReference.unitCodes);}
+ if(shard.preMillenniumMetroGlyphReference){assert.ok([1996,1998].includes(shard.year));assert.ok(['10001','10011'].includes(shard.countyCode));supplements.push(shard.preMillenniumMetroGlyphReference.unitCodes);}
+ if(shard.late1990LocalGlyphReference){assert.ok([1996,1997,1998].includes(shard.year));assert.ok(['10007','10009'].includes(shard.countyCode));supplements.push(shard.late1990LocalGlyphReference.unitCodes);}
  if(shard.preMillenniumCentralGlyphReference){assert.ok([1996,1998].includes(shard.year));assert.ok(['10007','10009'].includes(shard.countyCode));supplements.push(shard.preMillenniumCentralGlyphReference.unitCodes);}
  if(shard.earlierCentralGlyphReference){assert.ok([2001,2002].includes(shard.year));assert.ok(['10007','10008','10009','10013'].includes(shard.countyCode));supplements.push(shard.earlierCentralGlyphReference.unitCodes);}
  if(shard.earlyCentralGlyphReference){assert.ok([2004,2005].includes(shard.year));assert.ok(['10007','10008','10009','10013'].includes(shard.countyCode));supplements.push(shard.earlyCentralGlyphReference.unitCodes);}

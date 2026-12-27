@@ -6277,3 +6277,15 @@ test('Yilan 2005 post-election events remain visible with official evidence on d
   await page.locator('#historyCoverageMatrix button[aria-label^="花莲县 2005/2006 "]').click();assert.equal(await detail.getByRole('link',{name:'台湾地区选举事务主管机构第375次会议原件（第2–4页）',exact:true}).count(),0);
  }
 });
+
+
+test('1991 archive detail displays verified list allocations while independent quota notice remains pending',{timeout:90000},async t=>{
+ const p=await browser.newPage({viewport:{width:1280,height:900}});t.after(()=>p.close());const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/legislative/2026');await p.locator('#historyCoverageOpen').click();await p.locator('#historyCoverageOffice').selectOption('national-assembly');
+ await p.locator('#historyCoverageMatrix button[aria-label^="所有县市 1991"]').click();const d=p.locator('#historyCoverageDetail'),heading=d.getByRole('heading',{name:'不分区及侨选政党席次（非地域票种）'});await heading.waitFor();
+ assert.equal(await d.getByText('名单及妇保汇总暂不可用：',{exact:false}).count(),0);
+ const panel=heading.locator('..'),table=panel.getByRole('table');
+ assert.equal(await table.locator('tbody tr').count(),8);assert.match(await panel.innerText(),/160个提名位置、100席/);assert.match(await panel.innerText(),/不分区妇保8名、侨选2名/);assert.match(await panel.innerText(),/独立配额公告仍待核（0\/4）/);
+ const rows=await table.locator('tbody tr').evaluateAll(rs=>rs.map(r=>Array.from(r.querySelectorAll('td'),x=>x.textContent.trim())));assert.equal(rows.reduce((n,r)=>n+Number(r[2]),0),160);assert.equal(rows.reduce((n,r)=>n+Number(r[3]),0),100);assert.deepEqual(rows.filter(r=>Number(r[3])>0).map(r=>Number(r[4])).sort((a,b)=>a-b),[1,1,2,6]);assert.ok(rows.filter(r=>Number(r[3])===0).every(r=>r[4]==='不适用'));
+ assert.match(await d.innerText(),/表列219席，其中215席当选身份/);assert.match(await d.innerText(),/当届原始选区边界\s*0\/56/);assert.deepEqual(errors,[]);
+});
