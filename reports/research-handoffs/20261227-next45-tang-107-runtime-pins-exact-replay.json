@@ -1,0 +1,2254 @@
+{
+  "schemaVersion": 1,
+  "scope": "Renew only exact currently pinned runtime dependencies proven compatible; three new closed receipts unchanged; no queue or production update",
+  "baseProtected": "fb0e924ae26830f4731c2f473efa268675933385",
+  "combined": "de6624970361a78c26f834f159e267e7430dd087",
+  "baseLedgerBlob": "5fd7bc6b4d98a5b13fc0ee21daca0db628d49e3f",
+  "receipts": 271,
+  "changes": [
+    {
+      "number": 347,
+      "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
+      "reviewId": "20261227-pr347-original-march-source-link-online-narrow-closure",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 564,
+      "head": "d2360d809b6e86d2f05c45d89e44256bf28e7525",
+      "reviewId": "20261226-priority47-part2-564",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 642,
+      "head": "ffa9b254f112ff39d663c45d3fc024ea31738484",
+      "reviewId": "20261226-closed-scope-reuse-642",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 346,
+      "head": "055078b39865e7137268eb913affff30144c7862",
+      "reviewId": "20261226-priority47-part4-346",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 168,
+      "head": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+      "reviewId": "20261226-168-original-delivery-acceptance",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 518,
+      "head": "b5f0d961a703077a6ad9539c67c97f5ac8386183",
+      "reviewId": "20261226-priority47-part5-518",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 522,
+      "head": "937fe17b87724a3f0870e514f0870355a70745e4",
+      "reviewId": "20261226-priority47-part5-522",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 530,
+      "head": "17a1d43e5c9cd95aee9ba6b241a00cec0afb57d6",
+      "reviewId": "20261226-priority47-part5-530",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 563,
+      "head": "4ec034235549522bcc5d43126000244e5c255476",
+      "reviewId": "20261226-priority47-part5-563",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 568,
+      "head": "e03cb1d1f8587ed4838a98e0016a039150a81bd6",
+      "reviewId": "20261226-priority47-part5-568",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 73,
+      "head": "74369867f73ad7c66305768c5593264e36504613",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-73",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 74,
+      "head": "8339f4482c5f5a7e9f2ad8733a62f480ba986075",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-74",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 75,
+      "head": "5d57a899ab4fa65a76849c1d1de202f6ceb1fdd8",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-75",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 77,
+      "head": "32c50c44447a35b0d6e8810fdae8dad33625b887",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-77",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 79,
+      "head": "75836e068e2e3d043b5b8f25c24bf2b5e2da3acd",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-79",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 81,
+      "head": "77623179bd7305bfd1a65b4c7e46497caedc64b7",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-81",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 82,
+      "head": "8828383a3c75db15fe7882a925d7ddf444cbbef6",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-82",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 285,
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 285,
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 287,
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 287,
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 288,
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 288,
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 290,
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 290,
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 106,
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 106,
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 185,
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 185,
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 217,
+      "head": "f108895de7c3a2280b32866726331fea28f508fb",
+      "reviewId": "20261226-closed-2009-2010-original-scope-217",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 218,
+      "head": "003d23308af4881762b9ef4be0dac92edddab103",
+      "reviewId": "20261226-closed-2009-2010-original-scope-218",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 219,
+      "head": "467a0387eb70b91f639918ea857364fade5f1996",
+      "reviewId": "20261226-closed-2009-2010-original-scope-219",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 220,
+      "head": "c92711d133859c68be6c54416db3c33ec6f70a92",
+      "reviewId": "20261226-closed-2009-2010-original-scope-220",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 222,
+      "head": "30bdbc9df8f68b6cb0dc56f78e128a181a059593",
+      "reviewId": "20261226-closed-2009-2010-original-scope-222",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 223,
+      "head": "7ba16f9c24b732aa19ce7d157dd413e77bc34fac",
+      "reviewId": "20261226-closed-2009-2010-original-scope-223",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 224,
+      "head": "da59e6ed8560ac558ceb4fd18e1ff1a2746dcb0d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-224",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 226,
+      "head": "3c086d989c42051f65ccad763363405bd13025c2",
+      "reviewId": "20261226-closed-2009-2010-original-scope-226",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 227,
+      "head": "d0a77f63afbbde2fbbfd58fb542de3835af2aea5",
+      "reviewId": "20261226-closed-2009-2010-original-scope-227",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 228,
+      "head": "1fe2b907fa597e9bc6c3716b53f94d2aae667300",
+      "reviewId": "20261226-closed-2009-2010-original-scope-228",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 229,
+      "head": "c6e8b64134a4e4b3bf3ef6bf168f5f0bcaa28e38",
+      "reviewId": "20261226-closed-2009-2010-original-scope-229",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 230,
+      "head": "e6669a13378749ed1672e3609c96db96cfa1a676",
+      "reviewId": "20261226-closed-2009-2010-original-scope-230",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 233,
+      "head": "e8f425810344ccf0f609ebebd0ae9f3091d37c9d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-233",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 234,
+      "head": "8b0a7e2bf4642e765b75a6ff9ba02271c186d173",
+      "reviewId": "20261226-closed-2009-2010-original-scope-234",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 235,
+      "head": "9d7a61c654cf0642275181b147ada7411e934838",
+      "reviewId": "20261226-closed-2009-2010-original-scope-235",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 51,
+      "head": "f6c234a3b312351921b925ba1fa8169da964cc9d",
+      "reviewId": "20261226-priority47-remaining-scope-51",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 53,
+      "head": "4da4a0326b63561fd0e7b7e4f4bc8c019cf0c414",
+      "reviewId": "20261226-priority47-remaining-scope-53",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 54,
+      "head": "2f26cc57c90deaf41faabecbedfa5321efa6d63a",
+      "reviewId": "20261226-priority47-remaining-scope-54",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 84,
+      "head": "468a5b5651654e13c377c052003c86769ce19466",
+      "reviewId": "20261226-priority47-remaining-scope-84",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 107,
+      "head": "d5ba85fca71737af4b2d23d27be5d2406b802925",
+      "reviewId": "20261226-priority47-remaining-scope-107",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 110,
+      "head": "02a01878a237c25abf8a6782e14dbbe4ca85170e",
+      "reviewId": "20261226-priority47-remaining-scope-110",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 148,
+      "head": "2fc675b61d940800446d684c5fc4b1d21e6d58e6",
+      "reviewId": "20261226-priority47-remaining-scope-148",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 274,
+      "head": "16b67c32a11c3dd97e52d48f2bc015857d8dc9c7",
+      "reviewId": "20261226-priority47-remaining-scope-274",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 275,
+      "head": "64171d248013bdb7300573ff2c0bba3718240115",
+      "reviewId": "20261226-priority47-remaining-scope-275",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 277,
+      "head": "b6e2eca235103fc4c716ee912b54855aa7e50ead",
+      "reviewId": "20261226-priority47-remaining-scope-277",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 280,
+      "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 280,
+      "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 281,
+      "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 281,
+      "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 282,
+      "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 282,
+      "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 283,
+      "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 283,
+      "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 284,
+      "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+      "newBlob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "number": 284,
+      "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 291,
+      "head": "ac7bb56e960e1466e39229c12ab4f602cc8486d6",
+      "reviewId": "20261226-priority47-remaining-scope-291",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 292,
+      "head": "81fa6008e1ca81564196dc23dbe7440a644a99e6",
+      "reviewId": "20261226-priority47-remaining-scope-292",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 134,
+      "head": "c543797ce1fc02faa6cf407b9cf54cb29bb30ca0",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-134",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 136,
+      "head": "ce1f742126a015e94e4fc14574bebb685e75e23a",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-136",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 138,
+      "head": "2cd26fe59aa82b553a0517e59cf3fdb5893a0e0f",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-138",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 140,
+      "head": "b84c230d4f965c9fa229e04a37b35c11d5047be5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-140",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 141,
+      "head": "dd659e7a06937db5b9e6f633c9c7be227d46356e",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-141",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 143,
+      "head": "6ef99432997954fc8f3326bd0f062c26f092fc23",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-143",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 145,
+      "head": "ee91727324d2fba726a9639d80f5cde6e444ca77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-145",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 146,
+      "head": "379b9fc9e7376837307cce5684bd4036ce095878",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-146",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 150,
+      "head": "ac6382cc1cb5d4de19b1e26f8d3d0291438423a5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-150",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 151,
+      "head": "48bf5d0679f7f8fd5c634fbbf0b70d0946bd4bd9",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-151",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 152,
+      "head": "07c8df6b290b634a7f0458c407f4b40ce1df5d77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-152",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 240,
+      "head": "a58608ad34a45a09ebec26f7d2a4395a93bbe20d",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-240",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 241,
+      "head": "d41d9eed7b4599f75c9768a5f6c0002869577990",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-241",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 244,
+      "head": "10e24fddaf508a63cf572bf479fc1bfc42f18b7e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-244",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 245,
+      "head": "cc78ac2ed76e6f3c28c9ea28025595566175d034",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-245",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 246,
+      "head": "5602ed9e225e7b2fbc52b876f773b5659df943ed",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-246",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 268,
+      "head": "bff8ec53f03ce9e924a97f30fe6e2c11e424d09b",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-268",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 270,
+      "head": "aae7a9cf1eff26d291628bf4791630b31dbbb34e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-270",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 271,
+      "head": "72b266292ca2d505a009fd45d2fb2277671a5cef",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-271",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 272,
+      "head": "176c9fd8c66bcb7a5902fb594620416f9ae03924",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-272",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 273,
+      "head": "a46bebbde27f9b39b9c9be439ed2ea801983c0e1",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-273",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 153,
+      "head": "25e6dde6494195642583d67293cb6000a7562a4e",
+      "reviewId": "20261226-153-partial-adoption-archive-restoration",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 197,
+      "head": "3fbf7f8ae4fe7eb55cf647a76aa5ed4b8e5a36ba",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-197",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 253,
+      "head": "99e88dea24cd83a0890e0c1aec2fb8c9263db458",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-253",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 255,
+      "head": "998d5305cb702d272cad389fc768d6bd1b22667f",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-255",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 257,
+      "head": "2f47593472233cd7682c7a34e3f799895f68e009",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-257",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 236,
+      "head": "6da22fb429fc7f7bdf0adf0f8b77a76dc1d1d7f6",
+      "reviewId": "20261227-closed-236-actual-adoption-replay",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 238,
+      "head": "b457b4f3f75821ace9a1570ec6ead3e22ff5ebc2",
+      "reviewId": "20261227-closed-238-actual-adoption-replay",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 357,
+      "head": "4099dc10e6b94709cec446619d5dd9836754f3d5",
+      "reviewId": "20261227-closed-357-actual-adoption-replay",
+      "path": "history-coverage.js",
+      "oldBlob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+      "newBlob": "a80208b1306c61fbc89571f0a00ca20c361625ea"
+    },
+    {
+      "number": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "reviewId": "20261219-814-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+      "newBlob": "d297c681171992dc8cfea3a8295d82a0974fb78e"
+    },
+    {
+      "number": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "reviewId": "20261219-814-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+      "newBlob": "228b1fd7025a51ac0df15d189df1339d9838f908"
+    },
+    {
+      "number": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "reviewId": "20261219-815-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+      "newBlob": "d297c681171992dc8cfea3a8295d82a0974fb78e"
+    },
+    {
+      "number": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "reviewId": "20261219-815-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+      "newBlob": "228b1fd7025a51ac0df15d189df1339d9838f908"
+    },
+    {
+      "number": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "reviewId": "20261219-816-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+      "newBlob": "d297c681171992dc8cfea3a8295d82a0974fb78e"
+    },
+    {
+      "number": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "reviewId": "20261219-816-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+      "newBlob": "228b1fd7025a51ac0df15d189df1339d9838f908"
+    },
+    {
+      "number": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "reviewId": "20261219-817-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+      "newBlob": "d297c681171992dc8cfea3a8295d82a0974fb78e"
+    },
+    {
+      "number": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "reviewId": "20261219-817-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+      "newBlob": "228b1fd7025a51ac0df15d189df1339d9838f908"
+    }
+  ],
+  "pinCounts": {
+    "history-coverage.js": 86,
+    "history-assembly-1996.js": 13,
+    "history-villages.js": 4,
+    "history-village-core.js": 4
+  },
+  "heldOldMapReceipts": 43,
+  "oldOtherStaleUnchanged": true,
+  "allGeneratedPinsUnchanged": true,
+  "scopeAndTaskFieldsUnchanged": true,
+  "actualIndependentV8": {
+    "mayorFullExact": true,
+    "pr153Accepted75Exact": true,
+    "pr568MiaoliExact": true,
+    "pr347LegislativeExact": true,
+    "assemblyModuleOld": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd",
+    "coverageModuleOld": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+    "assemblyFields": 432,
+    "assemblyRows": 3161,
+    "actualChanges": {
+      "candidacies": [
+        {
+          "i": 400,
+          "old": {
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "candidate_name": "唐碧娥",
+            "candidate_name_official": "唐碧娥",
+            "party_name": "民主進步黨",
+            "party_name_official": "民主進步黨",
+            "ballot_number": "5",
+            "votes": 29496,
+            "vote_share": 15.526989040144027,
+            "elected_official": true,
+            "official_marker": "*",
+            "gender": "女",
+            "incumbent_at_election": null,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "source-conflict",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true
+          },
+          "new": {
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "candidate_name": "唐碧娥",
+            "candidate_name_official": "唐碧娥",
+            "party_name": "民主進步黨",
+            "party_name_official": "民主進步黨",
+            "ballot_number": "5",
+            "votes": 29496,
+            "vote_share": 15.526989040144027,
+            "elected_official": true,
+            "official_marker": "*",
+            "gender": "女",
+            "incumbent_at_election": true,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "original-bulletin-adjudicated",
+            "incumbent_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "incumbent_evidence": "当届公报职业栏明确国大代表；立法院、市议会及1991同期新闻证实第二、三届；政大逐人N异文保留。",
+            "incumbent_evidence_path": "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+            "incumbent_additional_source": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=947",
+            "incumbent_nccu_variant": "N",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true
+          }
+        }
+      ],
+      "rows": [
+        {
+          "i": 3032,
+          "old": {
+            "type": "national-assembly",
+            "electorate": "regional",
+            "county": "臺南市",
+            "district": "臺南市第一選區",
+            "number": "5",
+            "name": "唐碧娥",
+            "party": "民主進步黨",
+            "gender": "女",
+            "incumbent": null,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "source-conflict",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true,
+            "elected": true,
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "level": "district",
+            "town": "",
+            "votes": 29496
+          },
+          "new": {
+            "type": "national-assembly",
+            "electorate": "regional",
+            "county": "臺南市",
+            "district": "臺南市第一選區",
+            "number": "5",
+            "name": "唐碧娥",
+            "party": "民主進步黨",
+            "gender": "女",
+            "incumbent": true,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "original-bulletin-adjudicated",
+            "incumbent_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "incumbent_evidence": "当届公报职业栏明确国大代表；立法院、市议会及1991同期新闻证实第二、三届；政大逐人N异文保留。",
+            "incumbent_evidence_path": "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+            "incumbent_additional_source": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=947",
+            "incumbent_nccu_variant": "N",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true,
+            "elected": true,
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "level": "district",
+            "town": "",
+            "votes": 29496
+          }
+        },
+        {
+          "i": 3038,
+          "old": {
+            "type": "national-assembly",
+            "electorate": "regional",
+            "county": "臺南市",
+            "district": "臺南市第一選區",
+            "number": "5",
+            "name": "唐碧娥",
+            "party": "民主進步黨",
+            "gender": "女",
+            "incumbent": null,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "source-conflict",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true,
+            "elected": true,
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "level": "town",
+            "town": "東區",
+            "votes": 11280
+          },
+          "new": {
+            "type": "national-assembly",
+            "electorate": "regional",
+            "county": "臺南市",
+            "district": "臺南市第一選區",
+            "number": "5",
+            "name": "唐碧娥",
+            "party": "民主進步黨",
+            "gender": "女",
+            "incumbent": true,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "original-bulletin-adjudicated",
+            "incumbent_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "incumbent_evidence": "当届公报职业栏明确国大代表；立法院、市议会及1991同期新闻证实第二、三届；政大逐人N异文保留。",
+            "incumbent_evidence_path": "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+            "incumbent_additional_source": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=947",
+            "incumbent_nccu_variant": "N",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true,
+            "elected": true,
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "level": "town",
+            "town": "東區",
+            "votes": 11280
+          }
+        },
+        {
+          "i": 3044,
+          "old": {
+            "type": "national-assembly",
+            "electorate": "regional",
+            "county": "臺南市",
+            "district": "臺南市第一選區",
+            "number": "5",
+            "name": "唐碧娥",
+            "party": "民主進步黨",
+            "gender": "女",
+            "incumbent": null,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "source-conflict",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true,
+            "elected": true,
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "level": "town",
+            "town": "南區",
+            "votes": 11940
+          },
+          "new": {
+            "type": "national-assembly",
+            "electorate": "regional",
+            "county": "臺南市",
+            "district": "臺南市第一選區",
+            "number": "5",
+            "name": "唐碧娥",
+            "party": "民主進步黨",
+            "gender": "女",
+            "incumbent": true,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "original-bulletin-adjudicated",
+            "incumbent_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "incumbent_evidence": "当届公报职业栏明确国大代表；立法院、市议会及1991同期新闻证实第二、三届；政大逐人N异文保留。",
+            "incumbent_evidence_path": "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+            "incumbent_additional_source": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=947",
+            "incumbent_nccu_variant": "N",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true,
+            "elected": true,
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "level": "town",
+            "town": "南區",
+            "votes": 11940
+          }
+        },
+        {
+          "i": 3050,
+          "old": {
+            "type": "national-assembly",
+            "electorate": "regional",
+            "county": "臺南市",
+            "district": "臺南市第一選區",
+            "number": "5",
+            "name": "唐碧娥",
+            "party": "民主進步黨",
+            "gender": "女",
+            "incumbent": null,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "source-conflict",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true,
+            "elected": true,
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "level": "town",
+            "town": "中區",
+            "votes": 3690
+          },
+          "new": {
+            "type": "national-assembly",
+            "electorate": "regional",
+            "county": "臺南市",
+            "district": "臺南市第一選區",
+            "number": "5",
+            "name": "唐碧娥",
+            "party": "民主進步黨",
+            "gender": "女",
+            "incumbent": true,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "original-bulletin-adjudicated",
+            "incumbent_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "incumbent_evidence": "当届公报职业栏明确国大代表；立法院、市议会及1991同期新闻证实第二、三届；政大逐人N异文保留。",
+            "incumbent_evidence_path": "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+            "incumbent_additional_source": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=947",
+            "incumbent_nccu_variant": "N",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true,
+            "elected": true,
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "level": "town",
+            "town": "中區",
+            "votes": 3690
+          }
+        },
+        {
+          "i": 3056,
+          "old": {
+            "type": "national-assembly",
+            "electorate": "regional",
+            "county": "臺南市",
+            "district": "臺南市第一選區",
+            "number": "5",
+            "name": "唐碧娥",
+            "party": "民主進步黨",
+            "gender": "女",
+            "incumbent": null,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "source-conflict",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true,
+            "elected": true,
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "level": "town",
+            "town": "安平區",
+            "votes": 2586
+          },
+          "new": {
+            "type": "national-assembly",
+            "electorate": "regional",
+            "county": "臺南市",
+            "district": "臺南市第一選區",
+            "number": "5",
+            "name": "唐碧娥",
+            "party": "民主進步黨",
+            "gender": "女",
+            "incumbent": true,
+            "incumbent_source_variant": false,
+            "incumbent_verification": "original-bulletin-adjudicated",
+            "incumbent_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "incumbent_evidence": "当届公报职业栏明确国大代表；立法院、市议会及1991同期新闻证实第二、三届；政大逐人N异文保留。",
+            "incumbent_evidence_path": "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+            "incumbent_additional_source": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=947",
+            "incumbent_nccu_variant": "N",
+            "bulletin_name": "唐碧娥",
+            "bulletin_gender": "女",
+            "bulletin_party": "民主進步黨",
+            "bulletin_name_variant": false,
+            "bulletin_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/05%E8%87%BA%E5%8D%97%E5%B8%82/01%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+            "bulletin_evidence_path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+            "nccu_party_variant": null,
+            "bulletin_recommendation_verified": true,
+            "elected": true,
+            "candidacy_id": "national-assembly:1996:regional:03|021|01:5",
+            "contest_id": "national-assembly:1996:regional:03|021|01",
+            "level": "town",
+            "town": "安平區",
+            "votes": 2586
+          }
+        }
+      ],
+      "notes": [
+        {
+          "i": 1,
+          "old": "山地第5号冯宝成性别据当届公报及政大裁定为男，旧镜像女值保留；现任冲突按逐人证据裁定 42 人；台北市另据逐人证据裁定 3 人，六项反向冲突保留待核；旧制名单最终当选公告待核。",
+          "new": "山地第5号冯宝成性别据当届公报及政大裁定为男，旧镜像女值保留；现任冲突按逐人证据裁定 43 人；台北市另据逐人证据裁定 3 人，六项反向冲突保留待核；旧制名单最终当选公告待核。"
+        }
+      ]
+    },
+    "inputs": [
+      [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+        "0c005678d4dfa1be3b0403855b2e239ba24c9e34"
+      ],
+      [
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+        "b5c9ab5d46ba6cda801961d428d9751b44f035bb"
+      ],
+      [
+        "sources/history-expansion/legislative-1989-secondary-staging.json",
+        "4dbcb0df7396b2fe9e9e65c044a71503bb78b354"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+        "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+        "7afcf8902049510f317b4f9b32b1a3c2bd2339b0"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+        "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+      ],
+      [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "6ab93dd92f910000d9481ea68ffa4664bbd270d1"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json",
+        "870e3854a5a476f15fbb78f3da05c218831e5309"
+      ],
+      [
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "e46a160e803661d1d39f954083906623351bb852"
+      ],
+      [
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+      ],
+      [
+        "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+        "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+      ],
+      [
+        "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+        "8614a6bc4e97943aea501330161512c6db4a2f90"
+      ],
+      [
+        "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json",
+        "1711f6a8b12a64515bd47506bbdcefc2452c1d41"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json",
+        "c4f943fe5933717cc3e33a542564b2b99418e896"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json",
+        "840a71ec09b174e8e22ecd3c949e5d23ce9b5956"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json",
+        "1a2f30af0c70d55eef54fcd84396376d1b424879"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json",
+        "709b9f743d3efa1fe69f625d02e6b8d44c7d380a"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json",
+        "5fe5565392d378bf9d66e1ba2b4124bfe02ff644"
+      ],
+      [
+        "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json",
+        "c144b6d0786e69df798f2654d366cf64a61b7338"
+      ],
+      [
+        "reports/research-handoffs/20261227-assembly96-nantou-single-term.json",
+        "b937eea0ad35516173ed9a07a5d182425f771729"
+      ],
+      [
+        "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+        "048b81cc15d7558fb6f34c886a6ef38eea852115"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+        "b1421febb786eda8135147eebfa6479a5ae93f09"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+        "eb94b7692c88b7ba9499c217e0764db6978f8728"
+      ],
+      [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+        "ac4308897df1560d70650604a29fcfefa10aeac6"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-secondary-staging.json",
+        "03201094735275203fc75d92bd50715240f3b6bf"
+      ],
+      [
+        "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json",
+        "8a82e5651d870d657fc940a32de7b75e860c4cd0"
+      ],
+      [
+        "sources/history-expansion/mayor-kaohsiung-1989-official.json",
+        "925358a1330e7b67d0771ddbbf4dc6ab92f5d164"
+      ],
+      [
+        "sources/history-expansion/mayor-yilan-1989-official.json",
+        "42e86031e157a544736cc95470d1e68892e3c383"
+      ],
+      [
+        "sources/history-expansion/mayor-taipei-1989-official.json",
+        "d829bef5d61de26a5758bcab9a76593d33706838"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-provincial-winners-p411.json",
+        "c695f4201895aa2b340370a23ff0bf931ded0dcc"
+      ],
+      [
+        "sources/history-expansion/mayor-pingtung-1989-official.json",
+        "8d305f507dac5451966a109b9226c419252dea1d"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-incumbents-review.json",
+        "677ba68a88e0d996a9afb1696db170868add7f04"
+      ],
+      [
+        "sources/history-expansion/penghu-mayor-1989-and-1993-review.json",
+        "8141566d50f41095659cf15aeb09d451c0268739"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-four-local-winner-evidence.json",
+        "e69df260e3fa23540ae47f3026ea6e047bebc955"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-final-three-winner-evidence.json",
+        "7f21857a72752ecf6e80a432674d2aeaf2c7eec5"
+      ],
+      [
+        "sources/history-expansion/keelung-1989-1990-profiles-review.json",
+        "65e001d7faf456c98f438eaa11301bfd9e2acd4d"
+      ],
+      [
+        "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json",
+        "96e7c38e38e980527d7daf342b04305ff61c71d0"
+      ],
+      [
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+        "f48b94ed3b71c9c9e20a0b08f4e305e192c70125"
+      ],
+      [
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+        "efa1893414f769a6213baaba93a601eef0cfef93"
+      ],
+      [
+        "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json",
+        "2412e27e096c198a08dac1a8aea205d022ce3734"
+      ],
+      [
+        "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json",
+        "4544077064953350dd32e8636c46642f3a4b86f2"
+      ],
+      [
+        "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
+        "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+        "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+      ],
+      [
+        "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json",
+        "24d1808e5fe7d49544393012441ed3f023a14be1"
+      ],
+      [
+        "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+        "6a476a64eae15160be5b83452c6bc543281232e4"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json",
+        "a41cd6c5be4cbaa3978d7a4c691a74d6faa79c37"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json",
+        "5e7b663a92899d7fd2101dd06dd16f45e16f8ad3"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json",
+        "5705ffb6750169eac0f4fa831b6a920dc116c77d"
+      ],
+      [
+        "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json",
+        "a64e7fa7e6750745dd2e2effad72f26dd780ce2d"
+      ]
+    ]
+  },
+  "mapNativeProof": {
+    "path": "reports/research-handoffs/20261227-next45-2008-map-runtime-review-cache-compatibility.json",
+    "existingFiveMayorScope": {
+      "sourceReviewNumbers": [
+        814,
+        815,
+        816,
+        817
+      ],
+      "priorCompatibilityEvidence": "reports/research-handoffs/20261227-next43-2009-map-runtime-review-cache-compatibility.json",
+      "formalBlobPins": [
+        {
+          "path": "assets/map-villages-current-1.json",
+          "baseBlob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+          "candidateBlob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+          "priorExact": true,
+          "actualUnchanged": true
+        },
+        {
+          "path": "assets/map-villages-current-2.json",
+          "baseBlob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+          "candidateBlob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+          "priorExact": true,
+          "actualUnchanged": true
+        },
+        {
+          "path": "assets/map-villages-current-4.json",
+          "baseBlob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+          "candidateBlob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+          "priorExact": true,
+          "actualUnchanged": true
+        },
+        {
+          "path": "assets/map-villages-current-5.json",
+          "baseBlob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "candidateBlob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "priorExact": true,
+          "actualUnchanged": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/63000.json",
+          "baseBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "candidateBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "priorExact": true,
+          "actualUnchanged": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/68000.json",
+          "baseBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "candidateBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "priorExact": true,
+          "actualUnchanged": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/64000.json",
+          "baseBlob": "62752ab9e9422121ede337a69136b93d58145505",
+          "candidateBlob": "62752ab9e9422121ede337a69136b93d58145505",
+          "priorExact": true,
+          "actualUnchanged": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/66000.json",
+          "baseBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "candidateBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "priorExact": true,
+          "actualUnchanged": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/67000.json",
+          "baseBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "candidateBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "priorExact": true,
+          "actualUnchanged": true
+        }
+      ],
+      "evidenceAndProductionPins": [
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/build-taipei-intake.py",
+          "ledgerBlob": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+          "oldBlob": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+          "newBlob": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-intake-manifest.json",
+          "ledgerBlob": "414cea94151dfdc2f8b27429b1f06921dc839088",
+          "oldBlob": "414cea94151dfdc2f8b27429b1f06921dc839088",
+          "newBlob": "414cea94151dfdc2f8b27429b1f06921dc839088",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/TAIPEI-INTAKE.md",
+          "ledgerBlob": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+          "oldBlob": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+          "newBlob": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/TAOYUAN-INTAKE.md",
+          "ledgerBlob": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+          "oldBlob": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+          "newBlob": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/SEVEN-DISTRICT-INTAKE.md",
+          "ledgerBlob": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+          "oldBlob": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+          "newBlob": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+          "ledgerBlob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "oldBlob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "newBlob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/build-taoyuan-intake.py",
+          "ledgerBlob": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+          "oldBlob": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+          "newBlob": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-candidate-votes.csv.gz",
+          "ledgerBlob": "5e682f053bbbaa9738cabbc6f33585672352facd",
+          "oldBlob": "5e682f053bbbaa9738cabbc6f33585672352facd",
+          "newBlob": "5e682f053bbbaa9738cabbc6f33585672352facd",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-intake.json",
+          "ledgerBlob": "8991e1d601682fa9af92c942707586dc4a997b53",
+          "oldBlob": "8991e1d601682fa9af92c942707586dc4a997b53",
+          "newBlob": "8991e1d601682fa9af92c942707586dc4a997b53",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-candidate-votes.csv.gz",
+          "ledgerBlob": "2a9598d7f03ed695648da0937766a393ad54a60a",
+          "oldBlob": "2a9598d7f03ed695648da0937766a393ad54a60a",
+          "newBlob": "2a9598d7f03ed695648da0937766a393ad54a60a",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/build-seven-district-intake.py",
+          "ledgerBlob": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+          "oldBlob": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+          "newBlob": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-station-controls.csv.gz",
+          "ledgerBlob": "8162f286af702b7ced3d67815633074a85009d9d",
+          "oldBlob": "8162f286af702b7ced3d67815633074a85009d9d",
+          "newBlob": "8162f286af702b7ced3d67815633074a85009d9d",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/current-uptake.json",
+          "ledgerBlob": "706ace2e9786eb645aec230293b51ad2d48949c9",
+          "oldBlob": "706ace2e9786eb645aec230293b51ad2d48949c9",
+          "newBlob": "706ace2e9786eb645aec230293b51ad2d48949c9",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-intake-manifest.json",
+          "ledgerBlob": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+          "oldBlob": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+          "newBlob": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-candidate-votes.csv.gz",
+          "ledgerBlob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+          "oldBlob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+          "newBlob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-station-controls.csv.gz",
+          "ledgerBlob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+          "oldBlob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+          "newBlob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/five-mayor-replay.json",
+          "ledgerBlob": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+          "oldBlob": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+          "newBlob": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/PUBLISHED-SCOPE.md",
+          "ledgerBlob": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+          "oldBlob": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+          "newBlob": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-candidate-votes.csv.gz",
+          "ledgerBlob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+          "oldBlob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+          "newBlob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/verify-published.py",
+          "ledgerBlob": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+          "oldBlob": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+          "newBlob": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-candidate-votes.csv.gz",
+          "ledgerBlob": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+          "oldBlob": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+          "newBlob": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/sources.json",
+          "ledgerBlob": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+          "oldBlob": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+          "newBlob": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-candidate-votes.csv.gz",
+          "ledgerBlob": "7d414423ea66b376d6736cd38066bcb930e368fa",
+          "oldBlob": "7d414423ea66b376d6736cd38066bcb930e368fa",
+          "newBlob": "7d414423ea66b376d6736cd38066bcb930e368fa",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/taipei-zhongshan-canonical.csv.gz",
+          "ledgerBlob": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+          "oldBlob": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+          "newBlob": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-station-controls.csv.gz",
+          "ledgerBlob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+          "oldBlob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+          "newBlob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/68000.json",
+          "ledgerBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "oldBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "newBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-station-controls.csv.gz",
+          "ledgerBlob": "beb2ac478b9750bee5036648b61cd799bad6603b",
+          "oldBlob": "beb2ac478b9750bee5036648b61cd799bad6603b",
+          "newBlob": "beb2ac478b9750bee5036648b61cd799bad6603b",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-station-controls.csv.gz",
+          "ledgerBlob": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+          "oldBlob": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+          "newBlob": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-station-controls.csv.gz",
+          "ledgerBlob": "79622e68236a4bff64921eb867c813c37353f3bc",
+          "oldBlob": "79622e68236a4bff64921eb867c813c37353f3bc",
+          "newBlob": "79622e68236a4bff64921eb867c813c37353f3bc",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/64000.json",
+          "ledgerBlob": "62752ab9e9422121ede337a69136b93d58145505",
+          "oldBlob": "62752ab9e9422121ede337a69136b93d58145505",
+          "newBlob": "62752ab9e9422121ede337a69136b93d58145505",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/66000.json",
+          "ledgerBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "oldBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "newBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/63000.json",
+          "ledgerBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "oldBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "newBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/67000.json",
+          "ledgerBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "oldBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "newBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "ledgerBlob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "oldBlob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "newBlob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "oldAndNewExact": true,
+          "unchangedByExactCandidateDiff": true,
+          "currentReceiptExact": true
+        }
+      ],
+      "actualReplay": [
+        {
+          "countyCode": "63000",
+          "county": "台北市",
+          "sourcePath": "assets/village-elections/2026-mayor-regional/63000.json",
+          "towns": 12,
+          "units": 456,
+          "voteCells": 2736,
+          "coreStatistics": 1824,
+          "oldSingle": 456,
+          "newSingle": 456,
+          "oldCombined": 0,
+          "newCombined": 0,
+          "validationIssuesOld": 0,
+          "validationIssuesNew": 0,
+          "allMatchedObjectsEqual": true,
+          "wholeGroupsExactlyEqual": true,
+          "geometryPlanExactlyEqual": true,
+          "plan": [
+            "assets/map-villages-current-1.json",
+            "assets/map-villages-current-2.json"
+          ]
+        },
+        {
+          "countyCode": "68000",
+          "county": "桃园市",
+          "sourcePath": "assets/village-elections/2026-mayor-regional/68000.json",
+          "towns": 13,
+          "units": 529,
+          "voteCells": 1058,
+          "coreStatistics": 2116,
+          "oldSingle": 529,
+          "newSingle": 529,
+          "oldCombined": 0,
+          "newCombined": 0,
+          "validationIssuesOld": 0,
+          "validationIssuesNew": 0,
+          "allMatchedObjectsEqual": true,
+          "wholeGroupsExactlyEqual": true,
+          "geometryPlanExactlyEqual": true,
+          "plan": [
+            "assets/map-villages-current-4.json",
+            "assets/map-villages-current-5.json"
+          ]
+        },
+        {
+          "countyCode": "64000",
+          "county": "高雄市",
+          "sourcePath": "assets/village-elections/2026-mayor-regional/64000.json",
+          "towns": 38,
+          "units": 893,
+          "voteCells": 4465,
+          "coreStatistics": 3572,
+          "oldSingle": 893,
+          "newSingle": 893,
+          "oldCombined": 0,
+          "newCombined": 0,
+          "validationIssuesOld": 0,
+          "validationIssuesNew": 0,
+          "allMatchedObjectsEqual": true,
+          "wholeGroupsExactlyEqual": true,
+          "geometryPlanExactlyEqual": true,
+          "plan": [
+            "assets/map-villages-current-5.json"
+          ]
+        },
+        {
+          "countyCode": "66000",
+          "county": "台中市",
+          "sourcePath": "assets/village-elections/2026-mayor-regional/66000.json",
+          "towns": 29,
+          "units": 625,
+          "voteCells": 1875,
+          "coreStatistics": 2500,
+          "oldSingle": 625,
+          "newSingle": 625,
+          "oldCombined": 0,
+          "newCombined": 0,
+          "validationIssuesOld": 0,
+          "validationIssuesNew": 0,
+          "allMatchedObjectsEqual": true,
+          "wholeGroupsExactlyEqual": true,
+          "geometryPlanExactlyEqual": true,
+          "plan": [
+            "assets/map-villages-current-1.json"
+          ]
+        },
+        {
+          "countyCode": "67000",
+          "county": "台南市",
+          "sourcePath": "assets/village-elections/2026-mayor-regional/67000.json",
+          "towns": 37,
+          "units": 650,
+          "voteCells": 2600,
+          "coreStatistics": 2600,
+          "oldSingle": 650,
+          "newSingle": 650,
+          "oldCombined": 0,
+          "newCombined": 0,
+          "validationIssuesOld": 0,
+          "validationIssuesNew": 0,
+          "allMatchedObjectsEqual": true,
+          "wholeGroupsExactlyEqual": true,
+          "geometryPlanExactlyEqual": true,
+          "plan": [
+            "assets/map-villages-current-2.json"
+          ]
+        }
+      ],
+      "summary": {
+        "cities": 5,
+        "units": 3153,
+        "voteCells": 12734,
+        "coreStatistics": 12612,
+        "townScopes": 129,
+        "oldSingles": 3153,
+        "newSingles": 3153,
+        "oldCombined": 0,
+        "newCombined": 0,
+        "validationIssues": 0,
+        "all34OriginalReceiptEvidenceAndProductionDependenciesExactlyEqual": true
+      }
+    },
+    "actualMapRoutes": {
+      "total": 1619,
+      "unchanged": 1604,
+      "changed": [
+        {
+          "p": "assets/village-elections/2008-president-regional/10007.json",
+          "o": "assets/village-elections/2008-president-regional/10007.json?v=20261226-miaoli-changhua2008-stable90-v1",
+          "n": "assets/village-elections/2008-president-regional/10007.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-president-regional/10008.json",
+          "o": "assets/village-elections/2008-president-regional/10008.json?v=20261222-rebuild1",
+          "n": "assets/village-elections/2008-president-regional/10008.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-president-regional/10009.json",
+          "o": "assets/village-elections/2008-president-regional/10009.json?v=20261226-taidong-taixi2008-glyph-v1",
+          "n": "assets/village-elections/2008-president-regional/10009.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-regional/10007.json",
+          "o": "assets/village-elections/2008-legislative-regional/10007.json?v=20261226-fuxing2008-scope22-v1",
+          "n": "assets/village-elections/2008-legislative-regional/10007.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-regional/10008.json",
+          "o": "assets/village-elections/2008-legislative-regional/10008.json?v=20261222-rebuild1",
+          "n": "assets/village-elections/2008-legislative-regional/10008.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-regional/10009.json",
+          "o": "assets/village-elections/2008-legislative-regional/10009.json?v=20261226-taidong-taixi2008-glyph-v1",
+          "n": "assets/village-elections/2008-legislative-regional/10009.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-party/10007.json",
+          "o": "assets/village-elections/2008-legislative-party/10007.json?v=20261226-fuxing2008-scope22-v1",
+          "n": "assets/village-elections/2008-legislative-party/10007.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-party/10008.json",
+          "o": "assets/village-elections/2008-legislative-party/10008.json?v=20261222-rebuild1",
+          "n": "assets/village-elections/2008-legislative-party/10008.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-party/10009.json",
+          "o": "assets/village-elections/2008-legislative-party/10009.json?v=20261226-taidong-taixi2008-glyph-v1",
+          "n": "assets/village-elections/2008-legislative-party/10009.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-plains/10007.json",
+          "o": "assets/village-elections/2008-legislative-plains/10007.json?v=20261226-fuxing2008-scope22-v1",
+          "n": "assets/village-elections/2008-legislative-plains/10007.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-plains/10008.json",
+          "o": "assets/village-elections/2008-legislative-plains/10008.json?v=20261222-rebuild1",
+          "n": "assets/village-elections/2008-legislative-plains/10008.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-plains/10009.json",
+          "o": "assets/village-elections/2008-legislative-plains/10009.json?v=20261226-taidong-taixi2008-glyph-v1",
+          "n": "assets/village-elections/2008-legislative-plains/10009.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-mountain/10007.json",
+          "o": "assets/village-elections/2008-legislative-mountain/10007.json?v=20261226-fuxing2008-scope22-v1",
+          "n": "assets/village-elections/2008-legislative-mountain/10007.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-mountain/10008.json",
+          "o": "assets/village-elections/2008-legislative-mountain/10008.json?v=20261222-rebuild1",
+          "n": "assets/village-elections/2008-legislative-mountain/10008.json?v=20261227-2008-central-glyph45-v1"
+        },
+        {
+          "p": "assets/village-elections/2008-legislative-mountain/10009.json",
+          "o": "assets/village-elections/2008-legislative-mountain/10009.json?v=20261226-taidong-taixi2008-glyph-v1",
+          "n": "assets/village-elections/2008-legislative-mountain/10009.json?v=20261227-2008-central-glyph45-v1"
+        }
+      ]
+    },
+    "eligible": [
+      {
+        "number": 814,
+        "reviewId": "20261219-814-published-mayor-precinct-scope",
+        "originalHead": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+        "substitutions": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+            "oldBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+            "newBlob": "d297c681171992dc8cfea3a8295d82a0974fb78e"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+            "oldBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+            "newBlob": "228b1fd7025a51ac0df15d189df1339d9838f908"
+          }
+        ],
+        "preserveAllOtherFields": true,
+        "priorDisposition": "verified",
+        "priorClosureApproved": true,
+        "priorFreezeApproved": true,
+        "priorRemaining": []
+      },
+      {
+        "number": 815,
+        "reviewId": "20261219-815-published-mayor-precinct-scope",
+        "originalHead": "0dca3ae49e05860f2f36a09c82200b0387932592",
+        "substitutions": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+            "oldBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+            "newBlob": "d297c681171992dc8cfea3a8295d82a0974fb78e"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+            "oldBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+            "newBlob": "228b1fd7025a51ac0df15d189df1339d9838f908"
+          }
+        ],
+        "preserveAllOtherFields": true,
+        "priorDisposition": "verified",
+        "priorClosureApproved": true,
+        "priorFreezeApproved": true,
+        "priorRemaining": []
+      },
+      {
+        "number": 816,
+        "reviewId": "20261219-816-published-mayor-precinct-scope",
+        "originalHead": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+        "substitutions": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+            "oldBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+            "newBlob": "d297c681171992dc8cfea3a8295d82a0974fb78e"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+            "oldBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+            "newBlob": "228b1fd7025a51ac0df15d189df1339d9838f908"
+          }
+        ],
+        "preserveAllOtherFields": true,
+        "priorDisposition": "verified",
+        "priorClosureApproved": true,
+        "priorFreezeApproved": true,
+        "priorRemaining": []
+      },
+      {
+        "number": 817,
+        "reviewId": "20261219-817-published-mayor-precinct-scope",
+        "originalHead": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+        "substitutions": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+            "oldBlob": "f782f2932b5314cde91890c735fce2d47ed03e70",
+            "newBlob": "d297c681171992dc8cfea3a8295d82a0974fb78e"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+            "oldBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+            "newBlob": "228b1fd7025a51ac0df15d189df1339d9838f908"
+          }
+        ],
+        "preserveAllOtherFields": true,
+        "priorDisposition": "verified",
+        "priorClosureApproved": true,
+        "priorFreezeApproved": true,
+        "priorRemaining": []
+      }
+    ],
+    "all43StaleHeld": true
+  },
+  "candidateNativeProof": {
+    "path": "reports/research-handoffs/20261227-tainan-assembly96-rebase-1407-scope-proof.json",
+    "runtime": {
+      "method": "Actual V8 from version-pinned Git files; three exact unique hunks (other #1407 lines untouched), additional scoped public report handling where actual full coverage reads all evidence. Native node:test files additionally staged; run protections before integration.",
+      "actualCandidates": 432,
+      "candidateDelta": 1,
+      "actualRows": 3161,
+      "rowDelta": 5,
+      "rowVotes": [
+        29496,
+        11280,
+        11940,
+        3690,
+        2586
+      ],
+      "votesStatisticsContestsUnchanged": true,
+      "restoreAdjudicationExact": true,
+      "valid": [],
+      "coverage": {
+        "counties": 25,
+        "other24Equal": true,
+        "changedCounty": "原台南市",
+        "completeBefore": 1,
+        "completeAfter": 2,
+        "total": 15,
+        "status": "conflict",
+        "national": "conflict",
+        "aggregateReference": 1,
+        "aggregateNowReconciled": true,
+        "nonIncumbentProofs": "all 7 unchanged"
+      },
+      "tests": [
+        {
+          "path": "tests/history-assembly-1996-nantou-single-term.test.cjs",
+          "name": "Nantou 1996 one-term testimony changes only one candidate and seven associated rows",
+          "pass": true
+        },
+        {
+          "path": "tests/history-assembly-1996-nantou-single-term.test.cjs",
+          "name": "Nantou source proof rejects changed testimony, official digest, votes or NCCU variant",
+          "pass": true
+        },
+        {
+          "path": "tests/history-assembly-1996-nantou-single-term.test.cjs",
+          "name": "Nantou full coverage preserves the county conflict while increasing the candidate field count",
+          "pass": true
+        },
+        {
+          "path": "tests/history-assembly-1996-kaohsiung-city-incumbency.test.cjs",
+          "name": "#88: the official current-term evidence changes only three effective fields",
+          "pass": true
+        },
+        {
+          "path": "tests/history-assembly-1996-kaohsiung-city-incumbency.test.cjs",
+          "name": "#88: stale vote or wrong candidate identity is rejected instead of applied",
+          "pass": true
+        },
+        {
+          "path": "tests/history-assembly-1996-kaohsiung-city-incumbency.test.cjs",
+          "name": "#88: the public coverage path counts 5 of 29 without treating a matched aggregate as verified people",
+          "pass": true
+        },
+        {
+          "path": "tests/history-assembly-1996-tainan-first-candidacy.test.cjs",
+          "name": "1996 Tainan first candidacy changes exactly one unknown incumbent to false; old positive evidence retained",
+          "pass": true
+        },
+        {
+          "path": "tests/history-assembly-1996-tainan-first-candidacy.test.cjs",
+          "name": "1996 Tainan negative evidence rejects altered identity, vote, occupation, official bio, interview or affirmative determination",
+          "pass": true
+        },
+        {
+          "path": "tests/history-assembly-1996-tainan-first-candidacy.test.cjs",
+          "name": "1996 Tainan public coverage reflects one non-incumbent while unresolved aggregate remains unresolved",
+          "pass": true
+        },
+        {
+          "path": "tests/history-assembly-1996-tainan-current-occupation.test.cjs",
+          "name": "1996 original Tainan city current-occupation proof resolves exactly one candidate and five display rows",
+          "pass": true
+        },
+        {
+          "path": "tests/history-assembly-1996-tainan-current-occupation.test.cjs",
+          "name": "1996 Tang adjudication rejects an altered original hash, candidate occupation, votes, NCCU contradiction, or later biography",
+          "pass": true
+        },
+        {
+          "path": "tests/history-assembly-1996-tainan-current-occupation.test.cjs",
+          "name": "1996 original Tainan public coverage updates one field without converting county or national conflict to core",
+          "pass": true
+        }
+      ]
+    },
+    "holds": {
+      "retainedTaskId": "2844a0eae17bbf9b5c4c8155",
+      "countyCandidateUnknowns": 13,
+      "scope": "no task removals; no generated fields, maps, cache, ref or releases touched",
+      "newHsinchu1998": "hold previous eeeea8d: CEC 240th meeting page 6 proves 2 resigned incumbents, CEC 241st meeting page 3 establishes two registered candidates only. Does not independently prove no incumbent status in another constituency/list nor find a statutory exclusion of such incumbent candidacy. No election-day or complete original-term candidate evidence; retain unknowns pending."
+    }
+  },
+  "limitations": "Only exact already current pins refreshed. 1996 previously accepted registration or individual incumbent fields unchanged. Tang's one newly decided incumbent field is not retroactively attributed to old receipts. Original current maps unaffected, +45 historical reference associations separately scoped; no deployment/online claim."
+}
