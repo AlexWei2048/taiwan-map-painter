@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "curated-source-runtime-sync",
+  "priorSourceBlob": "9f530a2c6587c795b92d719395bd1442d862d8e1",
+  "newSourceBlob": "f8cd674b82aff6535d43b6094fc112d9c973c9d6",
+  "runtimeBlob": "41960b454cea19a88e44326d0690c8b8212ad149",
+  "scope": "1994 臺中縣 東勢鎮 楊明諭 only",
+  "evidence": "sources/history-expansion/research/1994-dongshi-single-candidate-identity/evidence.json",
+  "oldVote": null,
+  "newVote": 28968,
+  "additionalFields": [
+    "votes_method",
+    "votes_source_url",
+    "votes_source_sha256",
+    "votes_evidence_report",
+    "votes_source_locator",
+    "votes_evidence_tier"
+  ],
+  "comparison": "Exact source JSON differs only named winner values; full partial_counties equals partialTownshipReturns; all other source JSON same; authoritative original PDFs and printed variant unchanged. Curated source already supports derivedSingleCandidate in ten records. Restore strict Baihe test unchanged; no standards weakened.",
+  "priorFailureRun": 52094401594
+}
