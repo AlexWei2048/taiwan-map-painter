@@ -1,0 +1,3383 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_only_not_production",
+  "electionDates": {
+    "president-regional": "2008-03-22",
+    "legislative-regional": "2008-01-12",
+    "legislative-party": "2008-01-12",
+    "legislative-plains": "2008-01-12",
+    "legislative-mountain": "2008-01-12"
+  },
+  "referenceDate": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "interpretation": "Dated 2011 SEGIS atlas only, never election-day legal geometry. Nine official stable codes/raw name bytes in four direct 2007-12, 2008-03/06/12 RIS rosters bracket both elections. Distinct 2008 CEC rows directly re-acquired, exact official name, RIS town code, every vote and core statistic. 2009/2010/2012 same-code continuity independently established in existing pinned map evidence. No sourceCode fill, no original data modifications, no whole groups or legal-boundary claims. GEOS reprojection raw exact 585+257+381 old shapes; all 1225 old shapes valid incl two existing retrace; each nine newly selected shapes valid positive area and zero material overlap (>1e-8) with every existing and each other.",
+  "rawOfficialRosters": [
+    {
+      "date": "2007-12",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/f25d172e-b5f0-4d63-be45-3d5e4ecbd72b.zip",
+      "sha256": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae",
+      "inner": "vill9612b",
+      "innerSHA256": "cf223e5389b9d8c722175c9e2d1691d03281208f480fb7b6e080dc98edb2b881",
+      "rows": [
+        {
+          "code": "10007010030",
+          "rawHex": "31303030373031303033302cbf6aa1bda8bda140",
+          "decodedCP950": "10007010030,磚■里　"
+        },
+        {
+          "code": "10007140010",
+          "rawHex": "31303030373134303031302ca5cba1bda7f8a140",
+          "decodedCP950": "10007140010,瓦■村　"
+        },
+        {
+          "code": "10007240011",
+          "rawHex": "31303030373234303031312cbb4fa6e8a7f8a140",
+          "decodedCP950": "10007240011,臺西村　"
+        },
+        {
+          "code": "10008040005",
+          "rawHex": "31303030383034303030352ca1bda1bda8bda140",
+          "decodedCP950": "10008040005,■■里　"
+        },
+        {
+          "code": "10009130003",
+          "rawHex": "31303030393133303030332ca5cba1bda7f8a140",
+          "decodedCP950": "10009130003,瓦■村　"
+        },
+        {
+          "code": "10009170018",
+          "rawHex": "31303030393137303031382ca5cba1bda7f8a140",
+          "decodedCP950": "10009170018,瓦■村　"
+        },
+        {
+          "code": "10009180016",
+          "rawHex": "31303030393138303031362ca1bda46ca7f8a140",
+          "decodedCP950": "10009180016,■子村　"
+        },
+        {
+          "code": "10009180021",
+          "rawHex": "31303030393138303032312ca1bdaa46a7f8a140",
+          "decodedCP950": "10009180021,■東村　"
+        },
+        {
+          "code": "10009200021",
+          "rawHex": "31303030393230303032312ca1bdae48a7f8a140",
+          "decodedCP950": "10009200021,■埔村　"
+        }
+      ]
+    },
+    {
+      "date": "2008-03",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/941f1517-b45d-4813-bbe4-204db3112cc2.zip",
+      "sha256": "a080af0925c5cc98052ecdbfc655a9d84f339f78ed1cd56b6950084389fecc7b",
+      "inner": "vill9703b",
+      "innerSHA256": "7aa2898652adc5b38a4fd25f08ec4d502deea5cbf3919487250317bdf2ba8b39",
+      "rows": [
+        {
+          "code": "10007010030",
+          "rawHex": "31303030373031303033302cbf6aa1bda8bda1402c",
+          "decodedCP950": "10007010030,磚■里　,"
+        },
+        {
+          "code": "10007140010",
+          "rawHex": "31303030373134303031302ca5cba1bda7f8a1402c",
+          "decodedCP950": "10007140010,瓦■村　,"
+        },
+        {
+          "code": "10007240011",
+          "rawHex": "31303030373234303031312cbb4fa6e8a7f8a1402c",
+          "decodedCP950": "10007240011,臺西村　,"
+        },
+        {
+          "code": "10008040005",
+          "rawHex": "31303030383034303030352ca1bda1bda8bda1402c",
+          "decodedCP950": "10008040005,■■里　,"
+        },
+        {
+          "code": "10009130003",
+          "rawHex": "31303030393133303030332ca5cba1bda7f8a1402c",
+          "decodedCP950": "10009130003,瓦■村　,"
+        },
+        {
+          "code": "10009170018",
+          "rawHex": "31303030393137303031382ca5cba1bda7f8a1402c",
+          "decodedCP950": "10009170018,瓦■村　,"
+        },
+        {
+          "code": "10009180016",
+          "rawHex": "31303030393138303031362ca1bda46ca7f8a1402c",
+          "decodedCP950": "10009180016,■子村　,"
+        },
+        {
+          "code": "10009180021",
+          "rawHex": "31303030393138303032312ca1bdaa46a7f8a1402c",
+          "decodedCP950": "10009180021,■東村　,"
+        },
+        {
+          "code": "10009200021",
+          "rawHex": "31303030393230303032312ca1bdae48a7f8a1402c",
+          "decodedCP950": "10009200021,■埔村　,"
+        }
+      ]
+    },
+    {
+      "date": "2008-06",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/b6f8c366-003e-4e2e-b168-b0cfeb11b482.zip",
+      "sha256": "ee3428afbf86633758309c16cc0a23426c90ec7b78e04a903a6d60cf3d2eb1cf",
+      "inner": "vill9706b",
+      "innerSHA256": "22c54f3737ff566d9c23a7d498410ae31502215680bc5a5a99bfd5b96d5d42c5",
+      "rows": [
+        {
+          "code": "10007010030",
+          "rawHex": "31303030373031303033302cbf6aa1bda8bda140",
+          "decodedCP950": "10007010030,磚■里　"
+        },
+        {
+          "code": "10007140010",
+          "rawHex": "31303030373134303031302ca5cba1bda7f8a140",
+          "decodedCP950": "10007140010,瓦■村　"
+        },
+        {
+          "code": "10007240011",
+          "rawHex": "31303030373234303031312cbb4fa6e8a7f8a140",
+          "decodedCP950": "10007240011,臺西村　"
+        },
+        {
+          "code": "10008040005",
+          "rawHex": "31303030383034303030352ca1bda1bda8bda140",
+          "decodedCP950": "10008040005,■■里　"
+        },
+        {
+          "code": "10009130003",
+          "rawHex": "31303030393133303030332ca5cba1bda7f8a140",
+          "decodedCP950": "10009130003,瓦■村　"
+        },
+        {
+          "code": "10009170018",
+          "rawHex": "31303030393137303031382ca5cba1bda7f8a140",
+          "decodedCP950": "10009170018,瓦■村　"
+        },
+        {
+          "code": "10009180016",
+          "rawHex": "31303030393138303031362ca1bda46ca7f8a140",
+          "decodedCP950": "10009180016,■子村　"
+        },
+        {
+          "code": "10009180021",
+          "rawHex": "31303030393138303032312ca1bdaa46a7f8a140",
+          "decodedCP950": "10009180021,■東村　"
+        },
+        {
+          "code": "10009200021",
+          "rawHex": "31303030393230303032312ca1bdae48a7f8a140",
+          "decodedCP950": "10009200021,■埔村　"
+        }
+      ]
+    },
+    {
+      "date": "2008-12",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+      "sha256": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c",
+      "inner": "vill9712b",
+      "innerSHA256": "aca213fecc8dee38f990377496ebc2ab4f7503b9db696ec290011c25006f1c1c",
+      "rows": [
+        {
+          "code": "10007010030",
+          "rawHex": "31303030373031303033302cbf6aa1bda8bda1402c",
+          "decodedCP950": "10007010030,磚■里　,"
+        },
+        {
+          "code": "10007140010",
+          "rawHex": "31303030373134303031302ca5cba1bda7f8a1402c",
+          "decodedCP950": "10007140010,瓦■村　,"
+        },
+        {
+          "code": "10007240011",
+          "rawHex": "31303030373234303031312cbb4fa6e8a7f8a1402c",
+          "decodedCP950": "10007240011,臺西村　,"
+        },
+        {
+          "code": "10008040005",
+          "rawHex": "31303030383034303030352ca1bda1bda8bda1402c",
+          "decodedCP950": "10008040005,■■里　,"
+        },
+        {
+          "code": "10009130003",
+          "rawHex": "31303030393133303030332ca5cba1bda7f8a1402c",
+          "decodedCP950": "10009130003,瓦■村　,"
+        },
+        {
+          "code": "10009170018",
+          "rawHex": "31303030393137303031382ca5cba1bda7f8a1402c",
+          "decodedCP950": "10009170018,瓦■村　,"
+        },
+        {
+          "code": "10009180016",
+          "rawHex": "31303030393138303031362ca1bda46ca7f8a1402c",
+          "decodedCP950": "10009180016,■子村　,"
+        },
+        {
+          "code": "10009180021",
+          "rawHex": "31303030393138303032312ca1bdaa46a7f8a1402c",
+          "decodedCP950": "10009180021,■東村　,"
+        },
+        {
+          "code": "10009200021",
+          "rawHex": "31303030393230303032312ca1bdae48a7f8a1402c",
+          "decodedCP950": "10009200021,■埔村　,"
+        }
+      ]
+    }
+  ],
+  "continuityProofs": [
+    {
+      "path": "reports/research-handoffs/20261227-2009-changhua-yunlin-glyph-reference/proof.json",
+      "blob": "9db309fe6261583d10b92f0f372e1c1d318bd752",
+      "sha256": "1a45706096cb635c6799bf9a4b4a0383fd72d90ba963313a60846509b16a5fe9"
+    },
+    {
+      "path": "reports/research-handoffs/20261227-2012-southern-central-glyph-reference/proof.json",
+      "blob": "6afec6b00c11f03c47e280910a1ae499a148e639",
+      "sha256": "39ad2bde56fe72d1a1bdf7057685bc7dee1e7b4a06f0f27c048edff23caf5a09"
+    }
+  ],
+  "localOfficialNameCorroboration": [
+    "https://www.changhua.gov.tw/Content/11",
+    "https://www.puyan.gov.tw/tour/Details.aspx?Parser=13%2C4%2C37%2C%2C%2C%2C46",
+    "https://www.chcg.gov.tw/TSO/puxin/01local/local03_con.aspx?cate_id=638",
+    "https://www.dgbas.gov.tw/public/data/dgbas03/bs1/%E8%A1%8C%E6%94%BF%E5%8D%80%E5%9F%9F%E5%8F%8A%E6%9D%91%E9%87%8C%E4%BB%A3%E7%A2%BC/%E5%90%84%E7%B8%A3%E5%B8%82%E5%8F%8A%E7%9B%B4%E8%BD%84%E5%B8%82/%E6%9D%91%E9%87%8C-all.pdf#page=108",
+    "https://zuhu.yunlin.gov.tw/cp.aspx?n=5351",
+    "https://web.wra.gov.tw/wrafpc/News_Content.aspx?n=7834&s=41597&sms=12777",
+    "https://web.wra.gov.tw/wrafpc/News_Content.aspx?n=7834&s=41600",
+    "reports/research-handoffs/20261227-2012-yunlin-glyph-reference/proof.json",
+    "https://data.nantou.gov.tw/dataset/b5067e3a-0df8-452c-8aee-66ed9062908a/resource/90309563-1ab7-413d-823a-a03b80b96786/download/557.pdf#page=5",
+    "https://ws.moi.gov.tw/Download.ashx?n=Tlc0NDAyNzcucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9OTFNDL3VwbG9hZGZpbGUvTlc0NDAyNzcucGRm#page=1",
+    "https://ms.schema.gov.tw/gsp/frontstage/resource.download/6da5101b-70ba-4f0a-ab59-3b7fbfa80ef4#page=99",
+    "https://schema.gov.tw/gsp/frontstage/resource.download/0e957059-8fa4-41c1-8908-7c839c7e7e1f#page=112"
+  ],
+  "geometry": {
+    "10007": {
+      "oldFile": "assets/village-history/2011-01-01/10007-2008-stable-roster-reference.json",
+      "oldSHA256": "62df78272468c912bbbf4f82f8a5e0dcaa3d212149924e6a99e4d43d7d98c757",
+      "oldSupplementFile": null,
+      "oldSupplementSHA256": null,
+      "extraFile": "assets/village-history/2011-01-01/10007-2008-central-glyph-reference.json",
+      "extraSHA256": "b2b17a9f9aae6c3a85558f4da5b4f9d19ba91b425f5029ed9da75f2ea206c7ea",
+      "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10007.json",
+      "rawSHA": "1822297ca5d5dc7d298b4768aadbb62b61b89b115bb666a85024b5892f6e6002",
+      "oldShapes": 585,
+      "rawEqual": 585,
+      "sourceMissing": [],
+      "positiveOverlap": 0,
+      "newShapes": [
+        {
+          "id": "10007010030",
+          "name": "磚磘里",
+          "atlasName": "磚瑤里",
+          "box": [
+            200.072814,
+            214.272463,
+            204.829459,
+            217.832828
+          ],
+          "center": [
+            202.6618,
+            216.4408
+          ]
+        },
+        {
+          "id": "10007140010",
+          "name": "瓦磘村",
+          "atlasName": "瓦■村",
+          "box": [
+            194.301136,
+            227.80803,
+            196.868541,
+            229.593618
+          ],
+          "center": [
+            195.5991,
+            228.5733
+          ]
+        },
+        {
+          "id": "10007240011",
+          "name": "台西村",
+          "atlasName": "臺西村",
+          "box": [
+            155.350938,
+            250.217825,
+            166.742679,
+            260.353602
+          ],
+          "center": [
+            160.7894,
+            255.686
+          ]
+        }
+      ]
+    },
+    "10008": {
+      "oldFile": "assets/village-history/2011-01-01/10008-2008-reference.json",
+      "oldSHA256": "3a734b72d8f24e78720c71a22adabb8bc62ec0ccdaa7a2ed4f95500886a1b763",
+      "oldSupplementFile": "assets/village-history/2011-01-01/10008-2008-shared-retrace-reference.json",
+      "oldSupplementSHA256": "39376bf8162d30512ae99947914db16c9b908603851657de51850f6495957f4a",
+      "extraFile": "assets/village-history/2011-01-01/10008-2008-central-glyph-reference.json",
+      "extraSHA256": "7d544ac7962240645ac074c9b5509197b1e27e7bd1e4e3d33b12d8fd8993b851",
+      "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10008.json",
+      "rawSHA": "2fc600636e7cf0dee7859b2634fce182328a413408d9471ef2cd1d81e9130d4f",
+      "oldShapes": 259,
+      "rawEqual": 257,
+      "sourceMissing": [],
+      "positiveOverlap": 0,
+      "newShapes": [
+        {
+          "id": "10008040005",
+          "name": "硘磘里",
+          "atlasName": "洄嗂里",
+          "box": [
+            227.656745,
+            273.055829,
+            229.59981,
+            275.520224
+          ],
+          "center": [
+            228.5328,
+            274.3524
+          ]
+        }
+      ]
+    },
+    "10009": {
+      "oldFile": "assets/village-history/2011-01-01/10009-2008-reference.json",
+      "oldSHA256": "b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b",
+      "oldSupplementFile": "assets/village-history/2011-01-01/10009-2008-taixi-glyph-one-reference.json",
+      "oldSupplementSHA256": "312f46363ae6ad248db47c7e450e3c2dafa9a0fd21478b6966b3e3cee2e6ade7",
+      "extraFile": "assets/village-history/2011-01-01/10009-2008-central-glyph-reference.json",
+      "extraSHA256": "15b96ca9b5313376b7e919b7577b3c396665755869276b7dc323df780582d64d",
+      "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10009.json",
+      "rawSHA": "913346c79044a84658c0fde0be47b3ae396d3951c2fa519e3d0fa62e5103d746",
+      "oldShapes": 381,
+      "rawEqual": 381,
+      "sourceMissing": [],
+      "positiveOverlap": 0,
+      "newShapes": [
+        {
+          "id": "10009130003",
+          "name": "瓦磘村",
+          "atlasName": "瓦■村",
+          "box": [
+            161.323741,
+            270.485588,
+            164.395434,
+            274.687434
+          ],
+          "center": [
+            162.9145,
+            272.6254
+          ]
+        },
+        {
+          "id": "10009170018",
+          "name": "瓦磘村",
+          "atlasName": "瓦■村",
+          "box": [
+            174.978225,
+            290.991461,
+            178.732747,
+            294.813606
+          ],
+          "center": [
+            176.7643,
+            293.0874
+          ]
+        },
+        {
+          "id": "10009180016",
+          "name": "箔子村",
+          "atlasName": "■子村",
+          "box": [
+            141.451653,
+            292.775897,
+            144.495502,
+            296.315337
+          ],
+          "center": [
+            143.2347,
+            294.37
+          ]
+        },
+        {
+          "id": "10009180021",
+          "name": "箔東村",
+          "atlasName": "■東村",
+          "box": [
+            143.86803,
+            293.247244,
+            145.266689,
+            295.170286
+          ],
+          "center": [
+            144.5563,
+            294.1363
+          ]
+        },
+        {
+          "id": "10009200021",
+          "name": "欍埔村",
+          "atlasName": "𣐤埔村",
+          "box": [
+            152.324725,
+            311.877578,
+            155.225104,
+            315.767865
+          ],
+          "center": [
+            153.5831,
+            313.9112
+          ]
+        }
+      ]
+    }
+  },
+  "shards": {
+    "10007:president-regional": {
+      "path": "assets/village-elections/2008-president-regional/10007.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_007_00_000_0000.json",
+          "sha256": "d52f4da2e3c4fa258f58be30bdbde0bb74e4c6cc24a908ffc110ee3bc881f8bd",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_007_00_000_0000.json",
+          "sha256": "f9b664d2538aebe102f959ac437903838d12ebba177a837fbed74135434e7b2c",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/D/03_007_00_000_0000.json",
+          "sha256": "02c682fcc5b949a583b2efdf2042be5d73298d9fa08cfa4d774eb17509c7e4b4",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10007010030",
+          "id": "03:007:00:007:0161",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "彰化市",
+          "townCode": "10007010",
+          "originalReportingCode": "0161",
+          "originalReportingKey": "03:007:00:007:0161",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              904
+            ],
+            [
+              "00:000:01:2",
+              1305
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2947,
+            "ballots_cast": 2238,
+            "valid_votes": 2209,
+            "invalid_votes": 29
+          }
+        },
+        {
+          "geoId": "10007140010",
+          "id": "03:007:00:012:0288",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "埔鹽鄉",
+          "townCode": "10007140",
+          "originalReportingCode": "0288",
+          "originalReportingKey": "03:007:00:012:0288",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              319
+            ],
+            [
+              "00:000:01:2",
+              554
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1201,
+            "ballots_cast": 881,
+            "valid_votes": 873,
+            "invalid_votes": 8
+          }
+        },
+        {
+          "geoId": "10007240011",
+          "id": "03:007:00:015:0360",
+          "nameOfficial": "台西村",
+          "townOfficial": "大城鄉",
+          "townCode": "10007240",
+          "originalReportingCode": "0360",
+          "originalReportingKey": "03:007:00:015:0360",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              324
+            ],
+            [
+              "00:000:01:2",
+              288
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 962,
+            "ballots_cast": 620,
+            "valid_votes": 612,
+            "invalid_votes": 8
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-president-regional/10007.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:007:00:007:0161",
+            "name": "磚磘里",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "010"
+            ],
+            "rawTicketRows": 4
+          },
+          {
+            "id": "03:007:00:012:0288",
+            "name": "瓦磘村",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "140"
+            ],
+            "rawTicketRows": 4
+          },
+          {
+            "id": "03:007:00:015:0360",
+            "name": "台西村",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "240"
+            ],
+            "rawTicketRows": 4
+          }
+        ]
+      }
+    },
+    "10007:legislative-regional": {
+      "path": "assets/village-elections/2008-legislative-regional/10007.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_007_00_000_0000.json",
+          "sha256": "0ff3b865f8b707bab71ae91c8defb3a38485eb0059f3b3f5e465bb48ae171afc",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_007_00_000_0000.json",
+          "sha256": "f04669e7d3a94b9bb397399a6ba6aad40db0ffab74169a7d3ce90dc3d0674c60",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/D/03_007_00_000_0000.json",
+          "sha256": "c96c97d95924472778f2d2ebf942e4f2f80a3dacd59f3bce2b54b8a6572c4bbd",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10007010030",
+          "id": "03:007:02:007:0161",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "彰化市",
+          "townCode": "10007010",
+          "originalReportingCode": "0161",
+          "originalReportingKey": "03:007:02:007:0161",
+          "districtCode": "02",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第02选区:1:邱创进",
+              579
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第02选区:2:林沧敏",
+              888
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第02选区:3:林招膨",
+              55
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2902,
+            "ballots_cast": 1550,
+            "valid_votes": 1522,
+            "invalid_votes": 28
+          }
+        },
+        {
+          "geoId": "10007140010",
+          "id": "03:007:03:012:0288",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "埔鹽鄉",
+          "townCode": "10007140",
+          "originalReportingCode": "0288",
+          "originalReportingKey": "03:007:03:012:0288",
+          "districtCode": "03",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第03选区:1:郑汝芬",
+              152
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第03选区:2:杨宗哲",
+              456
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第03选区:3:林重谟",
+              109
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1192,
+            "ballots_cast": 725,
+            "valid_votes": 717,
+            "invalid_votes": 8
+          }
+        },
+        {
+          "geoId": "10007240011",
+          "id": "03:007:03:015:0360",
+          "nameOfficial": "台西村",
+          "townOfficial": "大城鄉",
+          "townCode": "10007240",
+          "originalReportingCode": "0360",
+          "originalReportingKey": "03:007:03:015:0360",
+          "districtCode": "03",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第03选区:1:郑汝芬",
+              199
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第03选区:2:杨宗哲",
+              44
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第03选区:3:林重谟",
+              199
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 953,
+            "ballots_cast": 447,
+            "valid_votes": 442,
+            "invalid_votes": 5
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-regional/10007.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:007:02:007:0161",
+            "name": "磚磘里",
+            "votes": 3,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "010"
+            ],
+            "rawTicketRows": 3
+          },
+          {
+            "id": "03:007:03:012:0288",
+            "name": "瓦磘村",
+            "votes": 3,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "140"
+            ],
+            "rawTicketRows": 3
+          },
+          {
+            "id": "03:007:03:015:0360",
+            "name": "台西村",
+            "votes": 3,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "240"
+            ],
+            "rawTicketRows": 3
+          }
+        ]
+      }
+    },
+    "10007:legislative-party": {
+      "path": "assets/village-elections/2008-legislative-party/10007.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_007_00_000_0000.json",
+          "sha256": "ce5353a426602b51f401ed0a3eb046730ac1cef795f4710de1fa61163a59e0fc",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_007_00_000_0000.json",
+          "sha256": "8c552781095ec63c0d121aa0746edd22ab68244754faa3f63345b132219a9df6",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/D/03_007_00_000_0000.json",
+          "sha256": "9d9a6d7209b4fcb88550c710734f393c667c12d0fc259f95625f4a958836a4ce",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10007010030",
+          "id": "03:007:00:007:0161",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "彰化市",
+          "townCode": "10007010",
+          "originalReportingCode": "0161",
+          "originalReportingKey": "03:007:00:007:0161",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              13
+            ],
+            [
+              "00:000:01:2",
+              6
+            ],
+            [
+              "00:000:01:3",
+              57
+            ],
+            [
+              "00:000:01:4",
+              9
+            ],
+            [
+              "00:000:01:5",
+              524
+            ],
+            [
+              "00:000:01:6",
+              15
+            ],
+            [
+              "00:000:01:7",
+              13
+            ],
+            [
+              "00:000:01:8",
+              1
+            ],
+            [
+              "00:000:01:9",
+              20
+            ],
+            [
+              "00:000:01:10",
+              831
+            ],
+            [
+              "00:000:01:11",
+              12
+            ],
+            [
+              "00:000:01:12",
+              1
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2913,
+            "ballots_cast": 1552,
+            "valid_votes": 1502,
+            "invalid_votes": 50
+          }
+        },
+        {
+          "geoId": "10007140010",
+          "id": "03:007:00:012:0288",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "埔鹽鄉",
+          "townCode": "10007140",
+          "originalReportingCode": "0288",
+          "originalReportingKey": "03:007:00:012:0288",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              6
+            ],
+            [
+              "00:000:01:2",
+              6
+            ],
+            [
+              "00:000:01:3",
+              21
+            ],
+            [
+              "00:000:01:4",
+              2
+            ],
+            [
+              "00:000:01:5",
+              205
+            ],
+            [
+              "00:000:01:6",
+              11
+            ],
+            [
+              "00:000:01:7",
+              4
+            ],
+            [
+              "00:000:01:8",
+              11
+            ],
+            [
+              "00:000:01:9",
+              20
+            ],
+            [
+              "00:000:01:10",
+              376
+            ],
+            [
+              "00:000:01:11",
+              4
+            ],
+            [
+              "00:000:01:12",
+              1
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1200,
+            "ballots_cast": 724,
+            "valid_votes": 667,
+            "invalid_votes": 57
+          }
+        },
+        {
+          "geoId": "10007240011",
+          "id": "03:007:00:015:0360",
+          "nameOfficial": "台西村",
+          "townOfficial": "大城鄉",
+          "townCode": "10007240",
+          "originalReportingCode": "0360",
+          "originalReportingKey": "03:007:00:015:0360",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              5
+            ],
+            [
+              "00:000:01:2",
+              5
+            ],
+            [
+              "00:000:01:3",
+              22
+            ],
+            [
+              "00:000:01:4",
+              0
+            ],
+            [
+              "00:000:01:5",
+              172
+            ],
+            [
+              "00:000:01:6",
+              2
+            ],
+            [
+              "00:000:01:7",
+              1
+            ],
+            [
+              "00:000:01:8",
+              5
+            ],
+            [
+              "00:000:01:9",
+              4
+            ],
+            [
+              "00:000:01:10",
+              186
+            ],
+            [
+              "00:000:01:11",
+              3
+            ],
+            [
+              "00:000:01:12",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 959,
+            "ballots_cast": 447,
+            "valid_votes": 405,
+            "invalid_votes": 42
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-party/10007.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:007:00:007:0161",
+            "name": "磚磘里",
+            "votes": 12,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "010"
+            ],
+            "rawTicketRows": 12
+          },
+          {
+            "id": "03:007:00:012:0288",
+            "name": "瓦磘村",
+            "votes": 12,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "140"
+            ],
+            "rawTicketRows": 12
+          },
+          {
+            "id": "03:007:00:015:0360",
+            "name": "台西村",
+            "votes": 12,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "240"
+            ],
+            "rawTicketRows": 12
+          }
+        ]
+      }
+    },
+    "10007:legislative-plains": {
+      "path": "assets/village-elections/2008-legislative-plains/10007.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_007_00_000_0000.json",
+          "sha256": "33c59424fa404e602da67c810f151719ec6309fbd260be13407868306c37d2ba",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_007_00_000_0000.json",
+          "sha256": "2ec8cf8dc31ee980ea4919161b2729b2234b66c82332232eb5b0b64c614a8493",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/D/03_007_00_000_0000.json",
+          "sha256": "bab20b0280ba58d1bd93206ce06211c4485af3c20faa81df57dd79bb83b5cb6d",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10007010030",
+          "id": "03:007:00:007:0161",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "彰化市",
+          "townCode": "10007010",
+          "originalReportingCode": "0161",
+          "originalReportingKey": "03:007:00:007:0161",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10007140010",
+          "id": "03:007:00:012:0288",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "埔鹽鄉",
+          "townCode": "10007140",
+          "originalReportingCode": "0288",
+          "originalReportingKey": "03:007:00:012:0288",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              2
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 5,
+            "ballots_cast": 2,
+            "valid_votes": 2,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10007240011",
+          "id": "03:007:00:015:0360",
+          "nameOfficial": "台西村",
+          "townOfficial": "大城鄉",
+          "townCode": "10007240",
+          "originalReportingCode": "0360",
+          "originalReportingKey": "03:007:00:015:0360",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              1
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-plains/10007.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:007:00:007:0161",
+            "name": "磚磘里",
+            "votes": 5,
+            "pos": false,
+            "ris": [
+              "10",
+              "007",
+              "010"
+            ],
+            "rawTicketRows": 5
+          },
+          {
+            "id": "03:007:00:012:0288",
+            "name": "瓦磘村",
+            "votes": 5,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "140"
+            ],
+            "rawTicketRows": 5
+          },
+          {
+            "id": "03:007:00:015:0360",
+            "name": "台西村",
+            "votes": 5,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "240"
+            ],
+            "rawTicketRows": 5
+          }
+        ]
+      }
+    },
+    "10007:legislative-mountain": {
+      "path": "assets/village-elections/2008-legislative-mountain/10007.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_007_00_000_0000.json",
+          "sha256": "0cbc751a7b8dda7abba16648c3c09adf9c6ec8af51de98ad2da181565a64a923",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_007_00_000_0000.json",
+          "sha256": "9179c2127f4d94934c32fbc7d95c09f61391270d6d29136ae0e65ae7a3f6e114",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/D/03_007_00_000_0000.json",
+          "sha256": "967a30fe3bb044d5105d972b7df3a926919d3ee7869a8a4088f02bd8121b9a9d",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10007010030",
+          "id": "03:007:00:007:0161",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "彰化市",
+          "townCode": "10007010",
+          "originalReportingCode": "0161",
+          "originalReportingKey": "03:007:00:007:0161",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10007140010",
+          "id": "03:007:00:012:0288",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "埔鹽鄉",
+          "townCode": "10007140",
+          "originalReportingCode": "0288",
+          "originalReportingKey": "03:007:00:012:0288",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10007240011",
+          "id": "03:007:00:015:0360",
+          "nameOfficial": "台西村",
+          "townOfficial": "大城鄉",
+          "townCode": "10007240",
+          "originalReportingCode": "0360",
+          "originalReportingKey": "03:007:00:015:0360",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-mountain/10007.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:007:00:007:0161",
+            "name": "磚磘里",
+            "votes": 7,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "010"
+            ],
+            "rawTicketRows": 7
+          },
+          {
+            "id": "03:007:00:012:0288",
+            "name": "瓦磘村",
+            "votes": 7,
+            "pos": false,
+            "ris": [
+              "10",
+              "007",
+              "140"
+            ],
+            "rawTicketRows": 7
+          },
+          {
+            "id": "03:007:00:015:0360",
+            "name": "台西村",
+            "votes": 7,
+            "pos": false,
+            "ris": [
+              "10",
+              "007",
+              "240"
+            ],
+            "rawTicketRows": 7
+          }
+        ]
+      }
+    },
+    "10008:president-regional": {
+      "path": "assets/village-elections/2008-president-regional/10008.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_008_00_000_0000.json",
+          "sha256": "a28e028f6346d7c10c6b5ae6183e76e6cbc2301f39b286985a9986b985686224",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_008_00_000_0000.json",
+          "sha256": "d75032c8a585756c3f10d40f0db511066f45b090b0c7c8dd1c1b314327a9ae27",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/D/03_008_00_000_0000.json",
+          "sha256": "59b1a496cca79229e5408866c8e34a7645cb3e724104874dcbb1370789cb4fa4",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10008040005",
+          "id": "03:008:00:010:0210",
+          "nameOfficial": "硘磘里",
+          "townOfficial": "竹山鎮",
+          "townCode": "10008040",
+          "originalReportingCode": "0210",
+          "originalReportingKey": "03:008:00:010:0210",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              510
+            ],
+            [
+              "00:000:01:2",
+              578
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1549,
+            "ballots_cast": 1096,
+            "valid_votes": 1088,
+            "invalid_votes": 8
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-president-regional/10008.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:008:00:010:0210",
+            "name": "硘磘里",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "008",
+              "040"
+            ],
+            "rawTicketRows": 4
+          }
+        ]
+      }
+    },
+    "10008:legislative-regional": {
+      "path": "assets/village-elections/2008-legislative-regional/10008.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_008_00_000_0000.json",
+          "sha256": "c6c44376cf0d0366adcb7af92f4996abb50658784e1339050c746c815d122c90",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_008_00_000_0000.json",
+          "sha256": "bd8848acf44e162249004f502aa78643f1de6c9d472b769eac40727d630c2174",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/D/03_008_00_000_0000.json",
+          "sha256": "c10b0e718f50b0d70071ddaa33eac39197d088acc695205bd0a583455c04ecc1",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10008040005",
+          "id": "03:008:02:010:0210",
+          "nameOfficial": "硘磘里",
+          "townOfficial": "竹山鎮",
+          "townCode": "10008040",
+          "originalReportingCode": "0210",
+          "originalReportingKey": "03:008:02:010:0210",
+          "districtCode": "02",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:regional:南投县:南投县第02选区:1:林明溱",
+              396
+            ],
+            [
+              "legislative:2008:regional:南投县:南投县第02选区:2:汤火圣",
+              381
+            ],
+            [
+              "legislative:2008:regional:南投县:南投县第02选区:3:陈翠容",
+              3
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1543,
+            "ballots_cast": 790,
+            "valid_votes": 780,
+            "invalid_votes": 10
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-regional/10008.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:008:02:010:0210",
+            "name": "硘磘里",
+            "votes": 3,
+            "pos": true,
+            "ris": [
+              "10",
+              "008",
+              "040"
+            ],
+            "rawTicketRows": 3
+          }
+        ]
+      }
+    },
+    "10008:legislative-party": {
+      "path": "assets/village-elections/2008-legislative-party/10008.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_008_00_000_0000.json",
+          "sha256": "ba66720070b674263a77a81739b5a92733431ccc0ffe1ccb28bd5a6602ac76c4",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_008_00_000_0000.json",
+          "sha256": "79475823140b029bb3f988deae0c681267bf7416b2e03d98574e70fca224154a",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/D/03_008_00_000_0000.json",
+          "sha256": "2320e9879e1c47e3a6ffa40afacadce8d205a12899f404d17e5cbc70c1f6c45d",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10008040005",
+          "id": "03:008:00:010:0210",
+          "nameOfficial": "硘磘里",
+          "townOfficial": "竹山鎮",
+          "townCode": "10008040",
+          "originalReportingCode": "0210",
+          "originalReportingKey": "03:008:00:010:0210",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              3
+            ],
+            [
+              "00:000:01:2",
+              7
+            ],
+            [
+              "00:000:01:3",
+              31
+            ],
+            [
+              "00:000:01:4",
+              2
+            ],
+            [
+              "00:000:01:5",
+              318
+            ],
+            [
+              "00:000:01:6",
+              11
+            ],
+            [
+              "00:000:01:7",
+              1
+            ],
+            [
+              "00:000:01:8",
+              12
+            ],
+            [
+              "00:000:01:9",
+              7
+            ],
+            [
+              "00:000:01:10",
+              363
+            ],
+            [
+              "00:000:01:11",
+              7
+            ],
+            [
+              "00:000:01:12",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1549,
+            "ballots_cast": 789,
+            "valid_votes": 762,
+            "invalid_votes": 27
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-party/10008.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:008:00:010:0210",
+            "name": "硘磘里",
+            "votes": 12,
+            "pos": true,
+            "ris": [
+              "10",
+              "008",
+              "040"
+            ],
+            "rawTicketRows": 12
+          }
+        ]
+      }
+    },
+    "10008:legislative-plains": {
+      "path": "assets/village-elections/2008-legislative-plains/10008.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_008_00_000_0000.json",
+          "sha256": "25410146415a29fd13ec2d7945d1857f7d1b15ce3fb1f139bfa5fbaf3c9ed56a",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_008_00_000_0000.json",
+          "sha256": "855f6464bb2de5f8781aa6bcef8dd3c48107963c712269d07cd4f51570f22d78",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/D/03_008_00_000_0000.json",
+          "sha256": "494a689be5dc76e8f23f4534bfce8a043e98b91e8b51260a0738eb499c4aece4",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10008040005",
+          "id": "03:008:00:010:0210",
+          "nameOfficial": "硘磘里",
+          "townOfficial": "竹山鎮",
+          "townCode": "10008040",
+          "originalReportingCode": "0210",
+          "originalReportingKey": "03:008:00:010:0210",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-plains/10008.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:008:00:010:0210",
+            "name": "硘磘里",
+            "votes": 5,
+            "pos": false,
+            "ris": [
+              "10",
+              "008",
+              "040"
+            ],
+            "rawTicketRows": 5
+          }
+        ]
+      }
+    },
+    "10008:legislative-mountain": {
+      "path": "assets/village-elections/2008-legislative-mountain/10008.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_008_00_000_0000.json",
+          "sha256": "2f35e906b0cf6477553cedd032b2c384ba533e0eed4e8d7b27313958008f05e1",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_008_00_000_0000.json",
+          "sha256": "44ce67525d76deb84f4a29df5f049ed9ac4b7288274a06c0d93823c6c74cbfd4",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/D/03_008_00_000_0000.json",
+          "sha256": "19f70998f21d6b3ad6f35c0b508874b798b727ad4e71d6ec58a248afce37ab91",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10008040005",
+          "id": "03:008:00:010:0210",
+          "nameOfficial": "硘磘里",
+          "townOfficial": "竹山鎮",
+          "townCode": "10008040",
+          "originalReportingCode": "0210",
+          "originalReportingKey": "03:008:00:010:0210",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-mountain/10008.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:008:00:010:0210",
+            "name": "硘磘里",
+            "votes": 7,
+            "pos": false,
+            "ris": [
+              "10",
+              "008",
+              "040"
+            ],
+            "rawTicketRows": 7
+          }
+        ]
+      }
+    },
+    "10009:president-regional": {
+      "path": "assets/village-elections/2008-president-regional/10009.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_009_00_000_0000.json",
+          "sha256": "c1aa57489f4f5d6c1574c3b9c96692dd155156595303c8f486d54df2544dbf1b",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_009_00_000_0000.json",
+          "sha256": "42718144723cb2fcb5ddd2f9e64102dd1b7058e04c8ddf8692f24c7a405ff44e",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/D/03_009_00_000_0000.json",
+          "sha256": "e9444cd5c5248f405787c638acd3403f977c65550f07c4cee42d452bbea7be1e",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10009130003",
+          "id": "03:009:00:001:0003",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "麥寮鄉",
+          "townCode": "10009130",
+          "originalReportingCode": "0003",
+          "originalReportingKey": "03:009:00:001:0003",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              416
+            ],
+            [
+              "00:000:01:2",
+              396
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1368,
+            "ballots_cast": 820,
+            "valid_votes": 812,
+            "invalid_votes": 8
+          }
+        },
+        {
+          "geoId": "10009180016",
+          "id": "03:009:00:007:0111",
+          "nameOfficial": "箔子村",
+          "townOfficial": "四湖鄉",
+          "townCode": "10009180",
+          "originalReportingCode": "0111",
+          "originalReportingKey": "03:009:00:007:0111",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              377
+            ],
+            [
+              "00:000:01:2",
+              190
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1008,
+            "ballots_cast": 573,
+            "valid_votes": 567,
+            "invalid_votes": 6
+          }
+        },
+        {
+          "geoId": "10009180021",
+          "id": "03:009:00:007:0112",
+          "nameOfficial": "箔東村",
+          "townOfficial": "四湖鄉",
+          "townCode": "10009180",
+          "originalReportingCode": "0112",
+          "originalReportingKey": "03:009:00:007:0112",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              478
+            ],
+            [
+              "00:000:01:2",
+              154
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1108,
+            "ballots_cast": 636,
+            "valid_votes": 632,
+            "invalid_votes": 4
+          }
+        },
+        {
+          "geoId": "10009170018",
+          "id": "03:009:00:008:0133",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "元長鄉",
+          "townCode": "10009170",
+          "originalReportingCode": "0133",
+          "originalReportingKey": "03:009:00:008:0133",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              599
+            ],
+            [
+              "00:000:01:2",
+              402
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1625,
+            "ballots_cast": 1010,
+            "valid_votes": 1001,
+            "invalid_votes": 9
+          }
+        },
+        {
+          "geoId": "10009200021",
+          "id": "03:009:00:010:0177",
+          "nameOfficial": "欍埔村",
+          "townOfficial": "水林鄉",
+          "townCode": "10009200",
+          "originalReportingCode": "0177",
+          "originalReportingKey": "03:009:00:010:0177",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              389
+            ],
+            [
+              "00:000:01:2",
+              119
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 810,
+            "ballots_cast": 510,
+            "valid_votes": 508,
+            "invalid_votes": 2
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-president-regional/10009.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:009:00:001:0003",
+            "name": "瓦磘村",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "130"
+            ],
+            "rawTicketRows": 4
+          },
+          {
+            "id": "03:009:00:007:0111",
+            "name": "箔子村",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "180"
+            ],
+            "rawTicketRows": 4
+          },
+          {
+            "id": "03:009:00:007:0112",
+            "name": "箔東村",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "180"
+            ],
+            "rawTicketRows": 4
+          },
+          {
+            "id": "03:009:00:008:0133",
+            "name": "瓦磘村",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "170"
+            ],
+            "rawTicketRows": 4
+          },
+          {
+            "id": "03:009:00:010:0177",
+            "name": "欍埔村",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "200"
+            ],
+            "rawTicketRows": 4
+          }
+        ]
+      }
+    },
+    "10009:legislative-regional": {
+      "path": "assets/village-elections/2008-legislative-regional/10009.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_009_00_000_0000.json",
+          "sha256": "200c3a36bdff1f8bffbb52bc07569868e3fc363b2d9f5e015056b7f2ad49132e",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_009_00_000_0000.json",
+          "sha256": "f6a12e6608bd13ef8cde6be441e56730e2e48359cc14cfc372d57d18a9e75802",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/D/03_009_00_000_0000.json",
+          "sha256": "e1da215d3851bd7958d588bb85a299a2d4baf9a3e98f1dbcf358d284b734ba7a",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10009130003",
+          "id": "03:009:01:001:0003",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "麥寮鄉",
+          "townCode": "10009130",
+          "originalReportingCode": "0003",
+          "originalReportingKey": "03:009:01:001:0003",
+          "districtCode": "01",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:1:黄山谷",
+              0
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:2:蔡桓生",
+              4
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:3:张嘉郡",
+              512
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:4:陈宪中",
+              276
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1366,
+            "ballots_cast": 813,
+            "valid_votes": 792,
+            "invalid_votes": 21
+          }
+        },
+        {
+          "geoId": "10009180016",
+          "id": "03:009:01:007:0111",
+          "nameOfficial": "箔子村",
+          "townOfficial": "四湖鄉",
+          "townCode": "10009180",
+          "originalReportingCode": "0111",
+          "originalReportingKey": "03:009:01:007:0111",
+          "districtCode": "01",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:1:黄山谷",
+              1
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:2:蔡桓生",
+              3
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:3:张嘉郡",
+              164
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:4:陈宪中",
+              287
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 989,
+            "ballots_cast": 462,
+            "valid_votes": 455,
+            "invalid_votes": 7
+          }
+        },
+        {
+          "geoId": "10009180021",
+          "id": "03:009:01:007:0112",
+          "nameOfficial": "箔東村",
+          "townOfficial": "四湖鄉",
+          "townCode": "10009180",
+          "originalReportingCode": "0112",
+          "originalReportingKey": "03:009:01:007:0112",
+          "districtCode": "01",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:1:黄山谷",
+              0
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:2:蔡桓生",
+              2
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:3:张嘉郡",
+              140
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:4:陈宪中",
+              351
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1079,
+            "ballots_cast": 501,
+            "valid_votes": 493,
+            "invalid_votes": 8
+          }
+        },
+        {
+          "geoId": "10009170018",
+          "id": "03:009:01:008:0133",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "元長鄉",
+          "townCode": "10009170",
+          "originalReportingCode": "0133",
+          "originalReportingKey": "03:009:01:008:0133",
+          "districtCode": "01",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:1:黄山谷",
+              8
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:2:蔡桓生",
+              8
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:3:张嘉郡",
+              475
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:4:陈宪中",
+              428
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1618,
+            "ballots_cast": 940,
+            "valid_votes": 919,
+            "invalid_votes": 21
+          }
+        },
+        {
+          "geoId": "10009200021",
+          "id": "03:009:01:010:0177",
+          "nameOfficial": "欍埔村",
+          "townOfficial": "水林鄉",
+          "townCode": "10009200",
+          "originalReportingCode": "0177",
+          "originalReportingKey": "03:009:01:010:0177",
+          "districtCode": "01",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:1:黄山谷",
+              0
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:2:蔡桓生",
+              2
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:3:张嘉郡",
+              161
+            ],
+            [
+              "legislative:2008:regional:云林县:云林县第01选区:4:陈宪中",
+              261
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 804,
+            "ballots_cast": 436,
+            "valid_votes": 424,
+            "invalid_votes": 12
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-regional/10009.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:009:01:001:0003",
+            "name": "瓦磘村",
+            "votes": 4,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "130"
+            ],
+            "rawTicketRows": 4
+          },
+          {
+            "id": "03:009:01:007:0111",
+            "name": "箔子村",
+            "votes": 4,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "180"
+            ],
+            "rawTicketRows": 4
+          },
+          {
+            "id": "03:009:01:007:0112",
+            "name": "箔東村",
+            "votes": 4,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "180"
+            ],
+            "rawTicketRows": 4
+          },
+          {
+            "id": "03:009:01:008:0133",
+            "name": "瓦磘村",
+            "votes": 4,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "170"
+            ],
+            "rawTicketRows": 4
+          },
+          {
+            "id": "03:009:01:010:0177",
+            "name": "欍埔村",
+            "votes": 4,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "200"
+            ],
+            "rawTicketRows": 4
+          }
+        ]
+      }
+    },
+    "10009:legislative-party": {
+      "path": "assets/village-elections/2008-legislative-party/10009.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_009_00_000_0000.json",
+          "sha256": "f9c8cb2ef3330325fa4fda45c6ed73cae18f0c580acdf80909ae4800824ab22a",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_009_00_000_0000.json",
+          "sha256": "fcc3b14832338ac0dadc0267b57bb6e1a79cd12de6c53144bea01c4f0f2170c2",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/D/03_009_00_000_0000.json",
+          "sha256": "39a1fd0846585931736a5cd212aee8f9d7a1a4d2277d6fb4daa5e560a687e923",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10009130003",
+          "id": "03:009:00:001:0003",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "麥寮鄉",
+          "townCode": "10009130",
+          "originalReportingCode": "0003",
+          "originalReportingKey": "03:009:00:001:0003",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              0
+            ],
+            [
+              "00:000:01:2",
+              4
+            ],
+            [
+              "00:000:01:3",
+              40
+            ],
+            [
+              "00:000:01:4",
+              10
+            ],
+            [
+              "00:000:01:5",
+              282
+            ],
+            [
+              "00:000:01:6",
+              2
+            ],
+            [
+              "00:000:01:7",
+              0
+            ],
+            [
+              "00:000:01:8",
+              11
+            ],
+            [
+              "00:000:01:9",
+              5
+            ],
+            [
+              "00:000:01:10",
+              415
+            ],
+            [
+              "00:000:01:11",
+              1
+            ],
+            [
+              "00:000:01:12",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1380,
+            "ballots_cast": 818,
+            "valid_votes": 770,
+            "invalid_votes": 48
+          }
+        },
+        {
+          "geoId": "10009180016",
+          "id": "03:009:00:007:0111",
+          "nameOfficial": "箔子村",
+          "townOfficial": "四湖鄉",
+          "townCode": "10009180",
+          "originalReportingCode": "0111",
+          "originalReportingKey": "03:009:00:007:0111",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              1
+            ],
+            [
+              "00:000:01:2",
+              1
+            ],
+            [
+              "00:000:01:3",
+              19
+            ],
+            [
+              "00:000:01:4",
+              7
+            ],
+            [
+              "00:000:01:5",
+              243
+            ],
+            [
+              "00:000:01:6",
+              4
+            ],
+            [
+              "00:000:01:7",
+              0
+            ],
+            [
+              "00:000:01:8",
+              6
+            ],
+            [
+              "00:000:01:9",
+              4
+            ],
+            [
+              "00:000:01:10",
+              135
+            ],
+            [
+              "00:000:01:11",
+              1
+            ],
+            [
+              "00:000:01:12",
+              2
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 998,
+            "ballots_cast": 464,
+            "valid_votes": 423,
+            "invalid_votes": 41
+          }
+        },
+        {
+          "geoId": "10009180021",
+          "id": "03:009:00:007:0112",
+          "nameOfficial": "箔東村",
+          "townOfficial": "四湖鄉",
+          "townCode": "10009180",
+          "originalReportingCode": "0112",
+          "originalReportingKey": "03:009:00:007:0112",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              4
+            ],
+            [
+              "00:000:01:2",
+              4
+            ],
+            [
+              "00:000:01:3",
+              22
+            ],
+            [
+              "00:000:01:4",
+              11
+            ],
+            [
+              "00:000:01:5",
+              315
+            ],
+            [
+              "00:000:01:6",
+              4
+            ],
+            [
+              "00:000:01:7",
+              0
+            ],
+            [
+              "00:000:01:8",
+              3
+            ],
+            [
+              "00:000:01:9",
+              4
+            ],
+            [
+              "00:000:01:10",
+              104
+            ],
+            [
+              "00:000:01:11",
+              0
+            ],
+            [
+              "00:000:01:12",
+              1
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1092,
+            "ballots_cast": 501,
+            "valid_votes": 472,
+            "invalid_votes": 29
+          }
+        },
+        {
+          "geoId": "10009170018",
+          "id": "03:009:00:008:0133",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "元長鄉",
+          "townCode": "10009170",
+          "originalReportingCode": "0133",
+          "originalReportingKey": "03:009:00:008:0133",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              11
+            ],
+            [
+              "00:000:01:2",
+              5
+            ],
+            [
+              "00:000:01:3",
+              40
+            ],
+            [
+              "00:000:01:4",
+              14
+            ],
+            [
+              "00:000:01:5",
+              403
+            ],
+            [
+              "00:000:01:6",
+              3
+            ],
+            [
+              "00:000:01:7",
+              4
+            ],
+            [
+              "00:000:01:8",
+              16
+            ],
+            [
+              "00:000:01:9",
+              11
+            ],
+            [
+              "00:000:01:10",
+              361
+            ],
+            [
+              "00:000:01:11",
+              5
+            ],
+            [
+              "00:000:01:12",
+              3
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1624,
+            "ballots_cast": 941,
+            "valid_votes": 876,
+            "invalid_votes": 65
+          }
+        },
+        {
+          "geoId": "10009200021",
+          "id": "03:009:00:010:0177",
+          "nameOfficial": "欍埔村",
+          "townOfficial": "水林鄉",
+          "townCode": "10009200",
+          "originalReportingCode": "0177",
+          "originalReportingKey": "03:009:00:010:0177",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              5
+            ],
+            [
+              "00:000:01:2",
+              2
+            ],
+            [
+              "00:000:01:3",
+              15
+            ],
+            [
+              "00:000:01:4",
+              9
+            ],
+            [
+              "00:000:01:5",
+              267
+            ],
+            [
+              "00:000:01:6",
+              4
+            ],
+            [
+              "00:000:01:7",
+              3
+            ],
+            [
+              "00:000:01:8",
+              2
+            ],
+            [
+              "00:000:01:9",
+              1
+            ],
+            [
+              "00:000:01:10",
+              90
+            ],
+            [
+              "00:000:01:11",
+              0
+            ],
+            [
+              "00:000:01:12",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 808,
+            "ballots_cast": 436,
+            "valid_votes": 398,
+            "invalid_votes": 38
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-party/10009.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:009:00:001:0003",
+            "name": "瓦磘村",
+            "votes": 12,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "130"
+            ],
+            "rawTicketRows": 12
+          },
+          {
+            "id": "03:009:00:007:0111",
+            "name": "箔子村",
+            "votes": 12,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "180"
+            ],
+            "rawTicketRows": 12
+          },
+          {
+            "id": "03:009:00:007:0112",
+            "name": "箔東村",
+            "votes": 12,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "180"
+            ],
+            "rawTicketRows": 12
+          },
+          {
+            "id": "03:009:00:008:0133",
+            "name": "瓦磘村",
+            "votes": 12,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "170"
+            ],
+            "rawTicketRows": 12
+          },
+          {
+            "id": "03:009:00:010:0177",
+            "name": "欍埔村",
+            "votes": 12,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "200"
+            ],
+            "rawTicketRows": 12
+          }
+        ]
+      }
+    },
+    "10009:legislative-plains": {
+      "path": "assets/village-elections/2008-legislative-plains/10009.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_009_00_000_0000.json",
+          "sha256": "2b0f5f2b6bfb94a7ffdf2317280be3dc4c7664593071877f98e74ded7485585f",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_009_00_000_0000.json",
+          "sha256": "8a766365a31975e95c8b6369882036502f133040d7393191f79712e9b97a44f1",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/D/03_009_00_000_0000.json",
+          "sha256": "83d22ddd5123a2243535d129c43d3002528e523975942a8c528f7eca26d6ad7a",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10009130003",
+          "id": "03:009:00:001:0003",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "麥寮鄉",
+          "townCode": "10009130",
+          "originalReportingCode": "0003",
+          "originalReportingKey": "03:009:00:001:0003",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              1
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              1
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2,
+            "ballots_cast": 2,
+            "valid_votes": 2,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10009180016",
+          "id": "03:009:00:007:0111",
+          "nameOfficial": "箔子村",
+          "townOfficial": "四湖鄉",
+          "townCode": "10009180",
+          "originalReportingCode": "0111",
+          "originalReportingKey": "03:009:00:007:0111",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10009180021",
+          "id": "03:009:00:007:0112",
+          "nameOfficial": "箔東村",
+          "townOfficial": "四湖鄉",
+          "townCode": "10009180",
+          "originalReportingCode": "0112",
+          "originalReportingKey": "03:009:00:007:0112",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10009170018",
+          "id": "03:009:00:008:0133",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "元長鄉",
+          "townCode": "10009170",
+          "originalReportingCode": "0133",
+          "originalReportingKey": "03:009:00:008:0133",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10009200021",
+          "id": "03:009:00:010:0177",
+          "nameOfficial": "欍埔村",
+          "townOfficial": "水林鄉",
+          "townCode": "10009200",
+          "originalReportingCode": "0177",
+          "originalReportingKey": "03:009:00:010:0177",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-plains/10009.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:009:00:001:0003",
+            "name": "瓦磘村",
+            "votes": 5,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "130"
+            ],
+            "rawTicketRows": 5
+          },
+          {
+            "id": "03:009:00:007:0111",
+            "name": "箔子村",
+            "votes": 5,
+            "pos": false,
+            "ris": [
+              "10",
+              "009",
+              "180"
+            ],
+            "rawTicketRows": 5
+          },
+          {
+            "id": "03:009:00:007:0112",
+            "name": "箔東村",
+            "votes": 5,
+            "pos": false,
+            "ris": [
+              "10",
+              "009",
+              "180"
+            ],
+            "rawTicketRows": 5
+          },
+          {
+            "id": "03:009:00:008:0133",
+            "name": "瓦磘村",
+            "votes": 5,
+            "pos": false,
+            "ris": [
+              "10",
+              "009",
+              "170"
+            ],
+            "rawTicketRows": 5
+          },
+          {
+            "id": "03:009:00:010:0177",
+            "name": "欍埔村",
+            "votes": 5,
+            "pos": false,
+            "ris": [
+              "10",
+              "009",
+              "200"
+            ],
+            "rawTicketRows": 5
+          }
+        ]
+      }
+    },
+    "10009:legislative-mountain": {
+      "path": "assets/village-elections/2008-legislative-mountain/10009.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_009_00_000_0000.json",
+          "sha256": "6e788b4db88ca49a63757ef46dad466a1f337355f3a72293f4a3850bb42debbe",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_009_00_000_0000.json",
+          "sha256": "34d5c759e203c93aabb6b5d0464995bc94066168e653d7cdb6c4284a1f204c50",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/D/03_009_00_000_0000.json",
+          "sha256": "26ddbba7f01cfcdf63bf7b33c69a35c9d1bc01dd90cd935e822dface6c03f8fd",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10009130003",
+          "id": "03:009:00:001:0003",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "麥寮鄉",
+          "townCode": "10009130",
+          "originalReportingCode": "0003",
+          "originalReportingKey": "03:009:00:001:0003",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10009180016",
+          "id": "03:009:00:007:0111",
+          "nameOfficial": "箔子村",
+          "townOfficial": "四湖鄉",
+          "townCode": "10009180",
+          "originalReportingCode": "0111",
+          "originalReportingKey": "03:009:00:007:0111",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              1
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10009180021",
+          "id": "03:009:00:007:0112",
+          "nameOfficial": "箔東村",
+          "townOfficial": "四湖鄉",
+          "townCode": "10009180",
+          "originalReportingCode": "0112",
+          "originalReportingKey": "03:009:00:007:0112",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10009170018",
+          "id": "03:009:00:008:0133",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "元長鄉",
+          "townCode": "10009170",
+          "originalReportingCode": "0133",
+          "originalReportingKey": "03:009:00:008:0133",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10009200021",
+          "id": "03:009:00:010:0177",
+          "nameOfficial": "欍埔村",
+          "townOfficial": "水林鄉",
+          "townCode": "10009200",
+          "originalReportingCode": "0177",
+          "originalReportingKey": "03:009:00:010:0177",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2008-legislative-mountain/10009.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "03:009:00:001:0003",
+            "name": "瓦磘村",
+            "votes": 7,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "130"
+            ],
+            "rawTicketRows": 7
+          },
+          {
+            "id": "03:009:00:007:0111",
+            "name": "箔子村",
+            "votes": 7,
+            "pos": true,
+            "ris": [
+              "10",
+              "009",
+              "180"
+            ],
+            "rawTicketRows": 7
+          },
+          {
+            "id": "03:009:00:007:0112",
+            "name": "箔東村",
+            "votes": 7,
+            "pos": false,
+            "ris": [
+              "10",
+              "009",
+              "180"
+            ],
+            "rawTicketRows": 7
+          },
+          {
+            "id": "03:009:00:008:0133",
+            "name": "瓦磘村",
+            "votes": 7,
+            "pos": false,
+            "ris": [
+              "10",
+              "009",
+              "170"
+            ],
+            "rawTicketRows": 7
+          },
+          {
+            "id": "03:009:00:010:0177",
+            "name": "欍埔村",
+            "votes": 7,
+            "pos": false,
+            "ris": [
+              "10",
+              "009",
+              "200"
+            ],
+            "rawTicketRows": 7
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "newReferences": 45,
+    "voteCells": 266,
+    "statistics": 180,
+    "positive": 33,
+    "trueZero": 12,
+    "officialDirectSourceFiles": 45,
+    "sourceCodeChanges": 0,
+    "newVotes": 0,
+    "newStats": 0,
+    "legalBoundaryDelta": 0,
+    "wholeGroupDelta": 0,
+    "held": "All other unmatched units and existing whole groups unchanged; 2008 Pingtung alternate combined plan and Chiayi already admitted held out of this slice."
+  }
+}

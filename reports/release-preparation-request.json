@@ -1,14 +1,16 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261227-kh-penghu-8990-v1",
-  "release": "release/20261227-kh-penghu-8990",
-  "base": "5dacb5126a3314fea9c048cd94595737f93616f3",
+  "reviewRevision": "20261227-next45-tang-waipu-reuse-v1",
+  "release": "release/20261227-next45-tang-waipu-reuse",
+  "base": "34c3671c0effd89e228353195ea2248f3c4df147",
   "acceptedCandidates": [
-    "17418f230f2c3960affb6573a74724e1c99e726f"
+    "e361877dd595e912b387096822407a6b873bcd36"
   ],
   "remaining": [
-    "1989 原高雄县及澎湖县县长按当届明确提名及逐乡得票核对。保留选委会空栏、县志原文、历史边界及其他待核。",
-    "1990 原高雄县乡镇市长27区57栏，仅部分核实。保留大寮1号空白、鸟松与茂林待辨姓名。候选票合计不作有效票。",
-    "node scripts/check-kh8990.cjs and node scripts/check-mayor1989-core.cjs. Keep recount scope and unrelated conflicts unchanged."
+    "45 exact 2008 historical-reference links (33 positive/12 true zero), 9 identified villages × five ballots; all original 266 candidate votes/180 stats unchanged, no election-day legal geometry claim",
+    "1996 Tainan D1#5 唐碧娥 1 verified incumbent identity, five display rows; all other values and #1408 1989/1990 scopes preserved",
+    "1990 Waipu original official gazette image printed 87.46%, correct mistranscribed 87.94%; partial gazetteer nonincumbent evidence only, preserve official-return and candidate gaps",
+    "Closed PR 340/341/342/412/415/416/420/441/445 narrow actual prior adoption evidence; do not count old votes/maps/new task reductions. Ledger exact per-scope replay and generated task retention proof before protected ready.",
+    "#347 actual guarded closure only when every exact current pin and freeze conditions pass; no raw branch protection bypass. All original 23 legal geometry tasks retained."
   ]
 }

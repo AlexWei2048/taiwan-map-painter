@@ -1,0 +1,1172 @@
+{
+  "schemaVersion": 1,
+  "scope": "Narrow actual prior adoption #415/#416 and new official gazetteer image correction, 1990 former Taichung county only; no formal complete ballot table or map promotion",
+  "base": "34c3671c0effd89e228353195ea2248f3c4df147",
+  "earlierActualOnline": "5dacb5126a3314fea9c048cd94595737f93616f3",
+  "priorLiveRuntime": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/history-coverage.js",
+    "http": 200,
+    "bytes": 909970,
+    "blob": "b52844f3346f5bbd973a02a0db1f487ce0be7541",
+    "freshDirectDownload": true,
+    "subsequentParallelLiveReadsTimedOut": true,
+    "notClaimedCandidateOnline": true
+  },
+  "originalClosedPrFiles": [
+    {
+      "path": "reports/research-handoffs/1990-waipu-township-returns.md",
+      "number": 415,
+      "head": "3c0660b0478218ecb876610d18203a5cad603ff4",
+      "original": "f6739e1ac2e4201e335e5f86aa245daa6bfbc004",
+      "current": "f6739e1ac2e4201e335e5f86aa245daa6bfbc004",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-waipu-township-returns/evidence.json",
+      "number": 415,
+      "head": "3c0660b0478218ecb876610d18203a5cad603ff4",
+      "original": "1855ea38fd102fa18742fc801ca475a90ce678b8",
+      "current": "1855ea38fd102fa18742fc801ca475a90ce678b8",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-waipu-township-returns/rows.csv",
+      "number": 415,
+      "head": "3c0660b0478218ecb876610d18203a5cad603ff4",
+      "original": "afe453887b634eb6d190d21937ea15f0c198a68a",
+      "current": "afe453887b634eb6d190d21937ea15f0c198a68a",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-waipu-township-returns/verify.py",
+      "number": 415,
+      "head": "3c0660b0478218ecb876610d18203a5cad603ff4",
+      "original": "e2d9ae878e1d45397b06505083d0e1bfc764f0ce",
+      "current": "e2d9ae878e1d45397b06505083d0e1bfc764f0ce",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/1990-taichung-taiping-wuqi-longjing.md",
+      "number": 416,
+      "head": "32bc00df93c404754294e0f568e98a3ebd69e55d",
+      "original": "0f99e7e4f6e6e17953f263f1ad8d838c55cd2e18",
+      "current": "0f99e7e4f6e6e17953f263f1ad8d838c55cd2e18",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+      "number": 416,
+      "head": "32bc00df93c404754294e0f568e98a3ebd69e55d",
+      "original": "f13a96977b9ee25a603451049e121806ada6aa61",
+      "current": "f13a96977b9ee25a603451049e121806ada6aa61",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/new-field-observations.csv",
+      "number": 416,
+      "head": "32bc00df93c404754294e0f568e98a3ebd69e55d",
+      "original": "b332c43f7c0930ab9cb1127833f556f75079995f",
+      "current": "b332c43f7c0930ab9cb1127833f556f75079995f",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/verify.py",
+      "number": 416,
+      "head": "32bc00df93c404754294e0f568e98a3ebd69e55d",
+      "original": "505558ea876226a61b6e1ce7a7df4bc5b2949f6f",
+      "current": "505558ea876226a61b6e1ce7a7df4bc5b2949f6f",
+      "exact": true
+    }
+  ],
+  "originalPdfFetch": [
+    {
+      "name": "waipu",
+      "url": "https://www.taichung.gov.tw/media/268294/472514495371.pdf",
+      "http": 200,
+      "bytes": 51454657,
+      "sha256": "ec38ca57632a471cd21e227a15a0de3b0941289c7afb4f4b8fc540175754f5f7",
+      "pages": 83,
+      "visualPages": [
+        9,
+        34
+      ],
+      "verified": [
+        "PDF9印366 表6-7, 吳桂森第10屆1986-03-01到1990-03-01, 姚應龍第11屆1990-03-01到1994-03-01",
+        "PDF34印391 第11屆1990-01-20, 16359 electorate,14308 cast,14003 valid,305 invalid,2 candidates,姚應龍7779 elected, printed 87.46; high magnification confirmed"
+      ],
+      "originalHistoricalTranscriptionWrong": 87.94,
+      "contemporaneousOfficialBallotSheetStillUnavailable": true
+    },
+    {
+      "name": "taiping",
+      "http": 200,
+      "bytes": 51568905,
+      "sha256": "cfb3dabf7f308d29fb8399a3a4f67ecbfc377b4a4fc08a8ac80f28144cddfd74",
+      "sameAsOriginal": true,
+      "pdfPages": [
+        404,
+        406,
+        444,
+        445,
+        1300
+      ],
+      "textFreshChecked": true
+    },
+    {
+      "name": "wuqi",
+      "http": 200,
+      "bytes": 81902180,
+      "sha256": "c527bef6662ec20349d1d247b8d60972e4265cd9e98c0e2a304447ba597322c5",
+      "sameAsOriginal": true,
+      "pdfPage": 8,
+      "scanOnly": true,
+      "freshVisualNotClaimed": true
+    },
+    {
+      "name": "longjing",
+      "http": 200,
+      "bytes": 25705004,
+      "sha256": "35990af77e4f65904bf7a8c9e7bc40561054704fdbcaca99c063593dc2987f52",
+      "sameAsOriginal": true,
+      "pdfPages": [
+        75,
+        89,
+        258
+      ],
+      "textFreshChecked": true
+    }
+  ],
+  "priorUserVisibleRuntime": {
+    "fixedInputs": [
+      [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+        "0c005678d4dfa1be3b0403855b2e239ba24c9e34"
+      ],
+      [
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+        "b5c9ab5d46ba6cda801961d428d9751b44f035bb"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+        "b1421febb786eda8135147eebfa6479a5ae93f09"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+        "eb94b7692c88b7ba9499c217e0764db6978f8728"
+      ],
+      [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+        "ac4308897df1560d70650604a29fcfefa10aeac6"
+      ],
+      [
+        "sources/history-expansion/council-yilan-1990-official.json",
+        "7c8b1fddbbd9a40a51174221fd8f823f99d8c09e"
+      ],
+      [
+        "sources/history-expansion/council-taipei-1990-turnout.json",
+        "8c480753d056551764317ecdc83e45405c42f36f"
+      ],
+      [
+        "sources/history-expansion/council-kaohsiung-1990-official.json",
+        "1e68e83abb8cc21bb9a462b1329e6d66ecf37eeb"
+      ],
+      [
+        "sources/history-expansion/council-taipei-1990-official.json",
+        "2ebb842439661b0d6a24b7a633ca5e7ce52e8cd2"
+      ],
+      [
+        "sources/history-expansion/penghu-1990-review.json",
+        "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+      ],
+      [
+        "sources/history-expansion/keelung-1989-1990-profiles-review.json",
+        "65e001d7faf456c98f438eaa11301bfd9e2acd4d"
+      ],
+      [
+        "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json",
+        "96e7c38e38e980527d7daf342b04305ff61c71d0"
+      ],
+      [
+        "sources/history-expansion/keelung-1990-council-winners-review.json",
+        "656024274ebc3cf291973c14555fc97f0b086652"
+      ],
+      [
+        "sources/history-expansion/taitung-1990-local-winners-review.json",
+        "e0222f0b3aafbf5628d19082ef995bea720db684"
+      ],
+      [
+        "sources/history-expansion/tainan-1990-council-term-roster-review.json",
+        "825c06c030a015b988961ac8014ccdc7b4105033"
+      ],
+      [
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+        "f48b94ed3b71c9c9e20a0b08f4e305e192c70125"
+      ],
+      [
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+        "efa1893414f769a6213baaba93a601eef0cfef93"
+      ],
+      [
+        "sources/history-expansion/hsinchu-city-1990-council-review.json",
+        "30280e6753d8b65b5f5246f6fb66ab587943387f"
+      ],
+      [
+        "sources/history-expansion/chiayi-city-1990-council-review.json",
+        "eb95e3da27c136c8e37a553ffe117607d61cfc1b"
+      ],
+      [
+        "sources/history-expansion/hualien-1990-council-profile-review.json",
+        "00a6cb87e71c3acd5f918be732b0991d63fb30ea"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+        "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+        "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+        "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+      ],
+      [
+        "sources/history-expansion/township-taipei-1990-official.json",
+        "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162"
+      ],
+      [
+        "sources/history-expansion/township-yilan-1990-official.json",
+        "f794d1173417f6f9deac6a176e9995be3e9a7b3f"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+        "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json",
+        "013e5a16b2f8f112bca47b85f5532a418228f367"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+        "73f297c97e14a1e8b9dee4dba8a2fb518b378149"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+        "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+      ],
+      [
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json",
+        "d7b673f9e945c3c445998512939bf32afaf62887"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+        "24d1f51c08754b2b5ac695c6cbee26a17ff8b311"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+        "2d26ae0d0ed13999b65565e697588fc79eb370e1"
+      ],
+      [
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json",
+        "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+        "2862f913195b4f42350ae283700e25b0fc81d249"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json",
+        "82ee4631896892d2ef6ec836e36bf429f02d4568"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+        "16b800516be9bd1fbb429dde3cbb0a2039bd694c"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json",
+        "5cec4b7a17545e8e1f584cec0b13b6f5148c8983"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+        "a542605d24bd1197e7799709bcb0deb4d83742ac"
+      ],
+      [
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+        "f13a96977b9ee25a603451049e121806ada6aa61"
+      ],
+      [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+        "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+        "f526b8f6029d58a867e49bc88f0d178e3c529fe8"
+      ],
+      [
+        "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json",
+        "1a15e07fcfa3ec42bac7a9feb9df240ac809a1de"
+      ],
+      [
+        "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json",
+        "a8255163c9a30d985b542ca50c4a79c6bbb38482"
+      ]
+    ],
+    "countyTownSections": [
+      {
+        "title": "1990外埔乡长投票概况（乡志文本）",
+        "headers": [
+          "乡镇",
+          "当选人",
+          "当选得票",
+          "参选人数",
+          "选举人数",
+          "投票人数",
+          "有效票",
+          "无效票",
+          "原印投票率",
+          "复算投票率"
+        ],
+        "rows": [
+          [
+            "外埔鄉",
+            "姚應龍",
+            7779,
+            2,
+            16359,
+            14308,
+            14003,
+            305,
+            "87.94%",
+            "87.46%"
+          ]
+        ],
+        "links": [
+          [
+            "外埔乡志",
+            "https://www.taichung.gov.tw/media/268294/472514495371.pdf#page=34"
+          ]
+        ]
+      },
+      {
+        "title": "1990太平、梧栖、龙井乡镇长地方志证据",
+        "headers": [
+          "乡镇",
+          "姓名",
+          "性别",
+          "投票日现任依据",
+          "地方志结果依据"
+        ],
+        "rows": [
+          [
+            "太平鄉",
+            "余振瑩",
+            "男",
+            "否",
+            "乡志当选"
+          ],
+          [
+            "太平鄉",
+            "李文峰",
+            "待核",
+            "否",
+            "乡志未当选"
+          ],
+          [
+            "梧棲鎮",
+            "王瑞宏",
+            "待核",
+            "是",
+            "届期名录连任线索"
+          ],
+          [
+            "龍井鄉",
+            "劉瑞龍",
+            "男",
+            "否",
+            "既有当选资料另列"
+          ]
+        ],
+        "links": [
+          [
+            "《太平市志》政事篇及大事纪",
+            "https://www.taichung.gov.tw/media/267744/353015572671.pdf"
+          ],
+          [
+            "《梧棲鎮志》政事篇",
+            "https://www.taichung.gov.tw/media/267833/38919444071.pdf"
+          ],
+          [
+            "《龍井百年志》政事篇和大事纪",
+            "https://www.taichung.gov.tw/media/267771/661416535671.pdf"
+          ]
+        ]
+      }
+    ],
+    "countyCouncilSections": [
+      {
+        "title": "1990原台中县第七选区地方志当选证据",
+        "headers": [
+          "选区",
+          "姓名",
+          "性别",
+          "地方志当选",
+          "正式推荐"
+        ],
+        "rows": [
+          [
+            "第七選區",
+            "何泗聰",
+            "男",
+            "乡志当选",
+            "待核"
+          ],
+          [
+            "第七選區",
+            "廖淑琬",
+            "女",
+            "乡志当选",
+            "待核"
+          ],
+          [
+            "第七選區",
+            "黃裕洋",
+            "男",
+            "乡志当选",
+            "待核"
+          ],
+          [
+            "第七選區",
+            "謝祖恩",
+            "男",
+            "乡志当选",
+            "待核"
+          ],
+          [
+            "第七選區",
+            "林耀欽",
+            "男",
+            "乡志当选",
+            "待核"
+          ],
+          [
+            "第七選區",
+            "陳俊哲",
+            "男",
+            "乡志当选",
+            "待核"
+          ]
+        ],
+        "links": [
+          [
+            "太平市志",
+            "https://www.taichung.gov.tw/media/267744/353015572671.pdf"
+          ]
+        ]
+      }
+    ],
+    "renderPath": "history-coverage.js draws entry.centralEarlySections as details/summary with actual HTML table rows and clickable original links; addArchiveReview includes metrics in actual public coverage. Not mere source citation, but not main map or full official candidate ticket database."
+  },
+  "currentCandidateV8": {
+    "countyChanges": [
+      {
+        "county": "原台中县",
+        "status": [
+          "partial_verified",
+          "partial_verified"
+        ],
+        "fields": [
+          "metrics",
+          "coverageNotes",
+          "centralEarlySections"
+        ]
+      }
+    ],
+    "councilFullExact": true,
+    "allCountyTaskGapsExact": true,
+    "townshipCandidateCount": [
+      0,
+      0
+    ],
+    "oldWaipuSection": {
+      "title": "1990外埔乡长投票概况（乡志文本）",
+      "headers": [
+        "乡镇",
+        "当选人",
+        "当选得票",
+        "参选人数",
+        "选举人数",
+        "投票人数",
+        "有效票",
+        "无效票",
+        "原印投票率",
+        "复算投票率"
+      ],
+      "rows": [
+        [
+          "外埔鄉",
+          "姚應龍",
+          7779,
+          2,
+          16359,
+          14308,
+          14003,
+          305,
+          "87.94%",
+          "87.46%"
+        ]
+      ],
+      "links": [
+        [
+          "外埔乡志",
+          "https://www.taichung.gov.tw/media/268294/472514495371.pdf#page=34"
+        ]
+      ]
+    },
+    "newWaipuSection": {
+      "title": "1990外埔乡长投票概况（乡志原图）",
+      "headers": [
+        "乡镇",
+        "当选人",
+        "当选得票",
+        "参选人数",
+        "选举人数",
+        "投票人数",
+        "有效票",
+        "无效票",
+        "原印投票率",
+        "复算投票率",
+        "投票日现任依据"
+      ],
+      "rows": [
+        [
+          "外埔鄉",
+          "姚應龍",
+          7779,
+          2,
+          16359,
+          14308,
+          14003,
+          305,
+          "87.46%",
+          "87.46%",
+          "否"
+        ]
+      ],
+      "links": [
+        [
+          "外埔乡志选举段原图",
+          "https://www.taichung.gov.tw/media/268294/472514495371.pdf#page=34"
+        ],
+        [
+          "历任乡长表",
+          "https://www.taichung.gov.tw/media/268294/472514495371.pdf#page=9"
+        ]
+      ]
+    },
+    "otherSectionsExact": true,
+    "oldMetrics": [
+      {
+        "group": "statistics",
+        "label": "原台中县县级四项投票统计",
+        "complete": 4,
+        "total": 4
+      },
+      {
+        "group": "identity",
+        "label": "原台中县乡镇长当选线索",
+        "complete": 3,
+        "total": 3
+      },
+      {
+        "group": "identity",
+        "label": "清水地方志候选姓名",
+        "complete": 5,
+        "total": 5
+      },
+      {
+        "group": "core",
+        "label": "清水当选人原志得票",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "statistics",
+        "label": "外埔乡志四项投票统计（文本）",
+        "complete": 4,
+        "total": 4
+      },
+      {
+        "group": "core",
+        "label": "外埔乡志当选人得票",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "identity",
+        "label": "太平乡志候选姓名",
+        "complete": 2,
+        "total": 2
+      },
+      {
+        "group": "identity",
+        "label": "梧栖届期当选线索",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "identity",
+        "label": "地方志现任身份依据",
+        "complete": 4,
+        "total": 4
+      },
+      {
+        "group": "identity",
+        "label": "新增乡镇候选人性别依据",
+        "complete": 2,
+        "total": 2
+      }
+    ],
+    "newMetrics": [
+      {
+        "group": "statistics",
+        "label": "原台中县县级四项投票统计",
+        "complete": 4,
+        "total": 4
+      },
+      {
+        "group": "identity",
+        "label": "原台中县乡镇长当选线索",
+        "complete": 3,
+        "total": 3
+      },
+      {
+        "group": "identity",
+        "label": "清水地方志候选姓名",
+        "complete": 5,
+        "total": 5
+      },
+      {
+        "group": "core",
+        "label": "清水当选人原志得票",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "statistics",
+        "label": "外埔乡志四项投票统计（原图）",
+        "complete": 4,
+        "total": 4
+      },
+      {
+        "group": "core",
+        "label": "外埔乡志当选人得票",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "identity",
+        "label": "外埔乡志投票日非现任依据",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "identity",
+        "label": "太平乡志候选姓名",
+        "complete": 2,
+        "total": 2
+      },
+      {
+        "group": "identity",
+        "label": "梧栖届期当选线索",
+        "complete": 1,
+        "total": 1
+      },
+      {
+        "group": "identity",
+        "label": "地方志现任身份依据",
+        "complete": 4,
+        "total": 4
+      },
+      {
+        "group": "identity",
+        "label": "新增乡镇候选人性别依据",
+        "complete": 2,
+        "total": 2
+      }
+    ],
+    "negativeTests": [
+      {
+        "label": "old printed",
+        "rejected": true
+      },
+      {
+        "label": "old original SHA",
+        "rejected": true
+      },
+      {
+        "label": "wrong PDF",
+        "rejected": true
+      },
+      {
+        "label": "wrong bytes",
+        "rejected": true
+      },
+      {
+        "label": "unverified visual",
+        "rejected": true
+      },
+      {
+        "label": "wrong previous term",
+        "rejected": true
+      },
+      {
+        "label": "wrong incumbent",
+        "rejected": true
+      },
+      {
+        "label": "unknown other vote",
+        "rejected": true
+      },
+      {
+        "label": "wrong winner",
+        "rejected": true
+      },
+      {
+        "label": "wrong votes",
+        "rejected": true
+      },
+      {
+        "label": "wrong valid",
+        "rejected": true
+      }
+    ],
+    "inputs": [
+      [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+        "0c005678d4dfa1be3b0403855b2e239ba24c9e34"
+      ],
+      [
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+        "b5c9ab5d46ba6cda801961d428d9751b44f035bb"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+        "b1421febb786eda8135147eebfa6479a5ae93f09"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+        "eb94b7692c88b7ba9499c217e0764db6978f8728"
+      ],
+      [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+        "ac4308897df1560d70650604a29fcfefa10aeac6"
+      ],
+      [
+        "sources/history-expansion/council-yilan-1990-official.json",
+        "7c8b1fddbbd9a40a51174221fd8f823f99d8c09e"
+      ],
+      [
+        "sources/history-expansion/council-taipei-1990-turnout.json",
+        "8c480753d056551764317ecdc83e45405c42f36f"
+      ],
+      [
+        "sources/history-expansion/council-kaohsiung-1990-official.json",
+        "1e68e83abb8cc21bb9a462b1329e6d66ecf37eeb"
+      ],
+      [
+        "sources/history-expansion/council-taipei-1990-official.json",
+        "2ebb842439661b0d6a24b7a633ca5e7ce52e8cd2"
+      ],
+      [
+        "sources/history-expansion/penghu-1990-review.json",
+        "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+      ],
+      [
+        "sources/history-expansion/keelung-1989-1990-profiles-review.json",
+        "65e001d7faf456c98f438eaa11301bfd9e2acd4d"
+      ],
+      [
+        "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json",
+        "96e7c38e38e980527d7daf342b04305ff61c71d0"
+      ],
+      [
+        "sources/history-expansion/keelung-1990-council-winners-review.json",
+        "656024274ebc3cf291973c14555fc97f0b086652"
+      ],
+      [
+        "sources/history-expansion/taitung-1990-local-winners-review.json",
+        "e0222f0b3aafbf5628d19082ef995bea720db684"
+      ],
+      [
+        "sources/history-expansion/tainan-1990-council-term-roster-review.json",
+        "825c06c030a015b988961ac8014ccdc7b4105033"
+      ],
+      [
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+        "f48b94ed3b71c9c9e20a0b08f4e305e192c70125"
+      ],
+      [
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+        "efa1893414f769a6213baaba93a601eef0cfef93"
+      ],
+      [
+        "sources/history-expansion/hsinchu-city-1990-council-review.json",
+        "30280e6753d8b65b5f5246f6fb66ab587943387f"
+      ],
+      [
+        "sources/history-expansion/chiayi-city-1990-council-review.json",
+        "eb95e3da27c136c8e37a553ffe117607d61cfc1b"
+      ],
+      [
+        "sources/history-expansion/hualien-1990-council-profile-review.json",
+        "00a6cb87e71c3acd5f918be732b0991d63fb30ea"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+        "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+        "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+        "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+      ],
+      [
+        "sources/history-expansion/township-taipei-1990-official.json",
+        "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162"
+      ],
+      [
+        "sources/history-expansion/township-yilan-1990-official.json",
+        "f794d1173417f6f9deac6a176e9995be3e9a7b3f"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json",
+        "013e5a16b2f8f112bca47b85f5532a418228f367"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+        "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+        "73f297c97e14a1e8b9dee4dba8a2fb518b378149"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+        "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+      ],
+      [
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json",
+        "d7b673f9e945c3c445998512939bf32afaf62887"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+        "24d1f51c08754b2b5ac695c6cbee26a17ff8b311"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+        "2d26ae0d0ed13999b65565e697588fc79eb370e1"
+      ],
+      [
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json",
+        "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+        "2862f913195b4f42350ae283700e25b0fc81d249"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json",
+        "82ee4631896892d2ef6ec836e36bf429f02d4568"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+        "16b800516be9bd1fbb429dde3cbb0a2039bd694c"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+        "a542605d24bd1197e7799709bcb0deb4d83742ac"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json",
+        "5cec4b7a17545e8e1f584cec0b13b6f5148c8983"
+      ],
+      [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+        "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+      ],
+      [
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+        "f13a96977b9ee25a603451049e121806ada6aa61"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+        "f526b8f6029d58a867e49bc88f0d178e3c529fe8"
+      ],
+      [
+        "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json",
+        "a8255163c9a30d985b542ca50c4a79c6bbb38482"
+      ],
+      [
+        "sources/history-expansion/township-kaohsiung-1990-official.json",
+        "edd23c3847543978daf5778e4ff89dfe279f95fc"
+      ]
+    ]
+  },
+  "retainedExactCurrentTaskRecords": {
+    "taskCount": 5452,
+    "blob": "f1ddd45ef064ee21ac64e1ec5d8977a0e4315f59",
+    "ids": [
+      "aef5b6277ec6e7709f901a2a",
+      "209dea10f1ca17f5544b5ee8",
+      "bb16257672f458ba69568ea9",
+      "187688f60f9a018ceb386f6a",
+      "f00f5ac2dce0619989d4047e",
+      "45cbaca82893504400cdc81a",
+      "67ab5fd8b9e9d4cca96ba1e7",
+      "c1b8ded51618f35fdac8b529"
+    ],
+    "records": [
+      {
+        "taskId": "bb16257672f458ba69568ea9",
+        "year": 1994,
+        "office": "township",
+        "electorate": "regional",
+        "level": "town",
+        "county": "臺中縣",
+        "district": "外埔鄉",
+        "recordId": "臺中縣|外埔鄉",
+        "name": "",
+        "field": "candidate_results",
+        "auditStatus": "partial",
+        "collectionState": "gap",
+        "verificationState": "pending",
+        "sources": [
+          "reports/1994-township-backfill-queue.json"
+        ],
+        "notes": [
+          "参照名录待当届公告核定；已有证据：winner_record、other_candidate_record、complete_candidate_roster、profile_record、complete_turnout_profile、candidate_count；待补完整票表，不能视为整个选区毫无资料。"
+        ],
+        "priority": "P1",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "aef5b6277ec6e7709f901a2a",
+        "year": 1990,
+        "office": "township",
+        "electorate": "",
+        "level": "county",
+        "county": "原台中县",
+        "district": "",
+        "recordId": "town_turnout",
+        "name": "",
+        "field": "town_turnout",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+        ],
+        "notes": [
+          "县级统计与三地线索已收录；逐乡完整票表仍待核。"
+        ],
+        "priority": "P2",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "45cbaca82893504400cdc81a",
+        "year": 1990,
+        "office": "council",
+        "electorate": "",
+        "level": "county",
+        "county": "原台中县",
+        "district": "",
+        "recordId": "elected",
+        "name": "",
+        "field": "elected",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+        ],
+        "notes": [
+          "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "c1b8ded51618f35fdac8b529",
+        "year": 1990,
+        "office": "council",
+        "electorate": "",
+        "level": "county",
+        "county": "原台中县",
+        "district": "",
+        "recordId": "district_scope",
+        "name": "",
+        "field": "district_scope",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+        ],
+        "notes": [
+          "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "209dea10f1ca17f5544b5ee8",
+        "year": 1990,
+        "office": "township",
+        "electorate": "",
+        "level": "county",
+        "county": "原台中县",
+        "district": "",
+        "recordId": "candidate_results",
+        "name": "",
+        "field": "candidate_results",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+        ],
+        "notes": [
+          "县级统计与三地线索已收录；逐乡完整票表仍待核。"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "67ab5fd8b9e9d4cca96ba1e7",
+        "year": 1990,
+        "office": "council",
+        "electorate": "",
+        "level": "county",
+        "county": "原台中县",
+        "district": "",
+        "recordId": "gender",
+        "name": "",
+        "field": "gender",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+        ],
+        "notes": [
+          "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+        ],
+        "priority": "P4",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "187688f60f9a018ceb386f6a",
+        "year": 1990,
+        "office": "township",
+        "electorate": "",
+        "level": "county",
+        "county": "原台中县",
+        "district": "",
+        "recordId": "incumbent_at_election",
+        "name": "",
+        "field": "incumbent_at_election",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+        ],
+        "notes": [
+          "县级统计与三地线索已收录；逐乡完整票表仍待核。"
+        ],
+        "priority": "P4",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "f00f5ac2dce0619989d4047e",
+        "year": 1990,
+        "office": "township",
+        "electorate": "",
+        "level": "county",
+        "county": "原台中县",
+        "district": "",
+        "recordId": "gender",
+        "name": "",
+        "field": "gender",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+        ],
+        "notes": [
+          "县级统计与三地线索已收录；逐乡完整票表仍待核。"
+        ],
+        "priority": "P4",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      }
+    ]
+  },
+  "newScope": {
+    "priorPrintedTurnout87_94Wrong": true,
+    "correctPrintedTurnout": 87.46,
+    "correctedUserVisibleArchiveField": 1,
+    "newPartialGazetteerIdentityField": 1,
+    "completeCoreFieldIncrement": 0,
+    "newFormalVotes": 0,
+    "newMap": 0,
+    "newTaskClosure": 0
+  },
+  "limits": [
+    "Original 1990 official national/local election commission result sheet still not retrieved; gazetteer source derived from local commission records, not the direct contemporary official original. No extrapolation from residual ballot count.",
+    "Keep all original PR source files and all outstanding task records. No formal recommendation, ballot number, second candidate name/votes, official constituency boundary or candidate set promoted.",
+    "No public online assertion for corrected field or identity until deployment."
+  ],
+  "historicalReceiptDrafts": [
+    {
+      "number": 415,
+      "head": "3c0660b0478218ecb876610d18203a5cad603ff4",
+      "classification": "existing_partial_adopted_user_visible_archive_and_accuracy_correction",
+      "adopted": "4 existing stat values, winner vote and candidate count, actual coverage user-visible table. Original 87.94 entry mistranscribed, corrected separately with fresh visual proof; do not treat original erroneous value as adopted correct evidence.",
+      "remaining": [
+        "aef5b6277ec6e7709f901a2a",
+        "209dea10f1ca17f5544b5ee8",
+        "bb16257672f458ba69568ea9"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 416,
+      "head": "32bc00df93c404754294e0f568e98a3ebd69e55d",
+      "classification": "existing_partial_adopted_user_visible_archive_and_source_byte_validated",
+      "adopted": "Four township candidate/term identity rows, 6 council winner-gender/district archive rows; formal recommendation unknown and no new full candidate roster or map increment.",
+      "remaining": [
+        "209dea10f1ca17f5544b5ee8",
+        "187688f60f9a018ceb386f6a",
+        "f00f5ac2dce0619989d4047e",
+        "45cbaca82893504400cdc81a",
+        "67ab5fd8b9e9d4cca96ba1e7",
+        "c1b8ded51618f35fdac8b529"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ]
+}

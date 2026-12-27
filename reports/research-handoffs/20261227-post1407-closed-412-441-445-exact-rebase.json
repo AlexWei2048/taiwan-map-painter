@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "scope": "Exact rebase of 3 closed-research original-delivery receipts; partial adoption verified, no new formal fields or map gain",
+  "baseCandidate": "2b30dd8cd76a4c807f7ebf96e32a44a7edff198b",
+  "baseLedgerBlob": "72ba18f8a390f1d7f2a91b7cd55f88483c36fd91",
+  "previousIndependentProof": {
+    "ref": "1857a399d4b0922a7a721910568db4af9782aaee",
+    "path": "reports/research-handoffs/20261227-closed-pr-412-441-445-adoption-replay.json",
+    "blob": "e627cd779a0cd20f52cfce184af443ed7f340a75",
+    "originalLive5Exact": [
+      {
+        "path": "assets/history-by-elections.json",
+        "expected": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+        "observed": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+        "bytes": 1138568,
+        "exact": true
+      },
+      {
+        "path": "history-by-election-core.js",
+        "expected": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+        "observed": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+        "bytes": 128289,
+        "exact": true
+      },
+      {
+        "path": "history-by-election-ui.js",
+        "expected": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+        "observed": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+        "bytes": 131830,
+        "exact": true
+      },
+      {
+        "path": "assets/history-local-2002.json",
+        "expected": "9c25813d230886641d87b3914c833bc3b3d6869b",
+        "observed": "9c25813d230886641d87b3914c833bc3b3d6869b",
+        "bytes": 2430399,
+        "exact": true
+      },
+      {
+        "path": "assets/history-local-1998.json",
+        "expected": "c48d770280f510f24869cc3ca72f2f878215abdc",
+        "observed": "c48d770280f510f24869cc3ca72f2f878215abdc",
+        "bytes": 2316629,
+        "exact": true
+      }
+    ]
+  },
+  "fixedHeads": [
+    {
+      "number": 412,
+      "expectedHead": "23077627f62044ee796c03e103287bc5ab41ca27",
+      "actualHead": "23077627f62044ee796c03e103287bc5ab41ca27",
+      "state": "closed",
+      "merged": false,
+      "exact": true
+    },
+    {
+      "number": 445,
+      "expectedHead": "dda54891c0732744a5e6700b5fd97aa16abe5d61",
+      "actualHead": "dda54891c0732744a5e6700b5fd97aa16abe5d61",
+      "state": "closed",
+      "merged": false,
+      "exact": true
+    },
+    {
+      "number": 441,
+      "expectedHead": "d8b90cb47afc18eaf72e0eba918356630988a65d",
+      "actualHead": "d8b90cb47afc18eaf72e0eba918356630988a65d",
+      "state": "closed",
+      "merged": true,
+      "exact": true
+    }
+  ],
+  "allCurrentDependencies": [
+    {
+      "path": "AGENTS.md",
+      "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "kind": "rule",
+      "actual": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "exact": true
+    },
+    {
+      "path": "docs/election-data-standard.md",
+      "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "kind": "rule",
+      "actual": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "exact": true
+    },
+    {
+      "path": "config/election-data-requirements.json",
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "kind": "rule",
+      "actual": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "exact": true
+    },
+    {
+      "path": "docs/collaboration-v2.md",
+      "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "kind": "rule",
+      "actual": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "exact": true
+    },
+    {
+      "path": "docs/release-process.md",
+      "blob": "5c25a32088775c46af8451c880e0115337442b66",
+      "kind": "rule",
+      "actual": "5c25a32088775c46af8451c880e0115337442b66",
+      "exact": true
+    },
+    {
+      "path": "docs/village-elections.md",
+      "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "kind": "rule",
+      "actual": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "exact": true
+    },
+    {
+      "path": "scripts/pr_review_cache.py",
+      "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "kind": "rule",
+      "actual": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261208-kaohsiung2004-byelection-quota.md",
+      "blob": "a214093275fe4868d39e422032d5720285ecb440",
+      "kind": "audit",
+      "actual": "a214093275fe4868d39e422032d5720285ecb440",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+      "blob": "7d424cd0abf3a9396c4358efc26aaa2e6c58c148",
+      "kind": "evidence",
+      "actual": "7d424cd0abf3a9396c4358efc26aaa2e6c58c148",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/verify.py",
+      "blob": "1dae8bff696443313cddda5215c019fbdb8ffcc7",
+      "kind": "evidence",
+      "actual": "1dae8bff696443313cddda5215c019fbdb8ffcc7",
+      "exact": true
+    },
+    {
+      "path": "assets/history-by-elections.json",
+      "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "kind": "production",
+      "actual": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "exact": true
+    },
+    {
+      "path": "sources/history-by-election-gazette-returns.json",
+      "blob": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+      "kind": "evidence",
+      "actual": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+      "exact": true
+    },
+    {
+      "path": "history-by-election-core.js",
+      "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "kind": "runtime",
+      "actual": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "exact": true
+    },
+    {
+      "path": "history-by-election-ui.js",
+      "blob": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "kind": "runtime",
+      "actual": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "exact": true
+    },
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "kind": "audit",
+      "actual": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261208-kaohsiung2004-by-election-incumbency.md",
+      "blob": "f0bdaf20eb1b04c554005fd4d1cfce369ef1905e",
+      "kind": "audit",
+      "actual": "f0bdaf20eb1b04c554005fd4d1cfce369ef1905e",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json",
+      "blob": "5886947cf0e01da475789a76e342735b90dd1583",
+      "kind": "evidence",
+      "actual": "5886947cf0e01da475789a76e342735b90dd1583",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/verify.py",
+      "blob": "a93322b47db936b375232b302f80429a260c5a41",
+      "kind": "evidence",
+      "actual": "a93322b47db936b375232b302f80429a260c5a41",
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-2002.json",
+      "blob": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "kind": "production",
+      "actual": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261208-1999-tainan-d8-council-by-election.md",
+      "blob": "0b5197bc451b33bd2679f825a2730d73e109af80",
+      "kind": "audit",
+      "actual": "0b5197bc451b33bd2679f825a2730d73e109af80",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1999-tainan-d8-council-by-election/evidence.json",
+      "blob": "5aae88ec5ea7ce669e467ada193bf66e2ff85a0a",
+      "kind": "evidence",
+      "actual": "5aae88ec5ea7ce669e467ada193bf66e2ff85a0a",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1999-tainan-d8-council-by-election/verify.py",
+      "blob": "83c01b49e6eeffa998e2565af904e9fbb8038b0a",
+      "kind": "evidence",
+      "actual": "83c01b49e6eeffa998e2565af904e9fbb8038b0a",
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-1998.json",
+      "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "kind": "production",
+      "actual": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "exact": true
+    }
+  ],
+  "originalNineFilesExact": 9,
+  "originalLiveFiveCurrentGitBlobsExact": true,
+  "currentQueue": {
+    "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+    "taskCount": 101,
+    "remainingRecords": [
+      {
+        "taskId": "by:council:2004-07-17:高雄市:2#tickets",
+        "nature": "by-election",
+        "contestId": "by:council:2004-07-17:高雄市:2",
+        "year": 2004,
+        "date": "2004-07-17",
+        "office": "council",
+        "county": "高雄市",
+        "district": "第2选区",
+        "field": "tickets",
+        "priority": 1,
+        "missingCount": null,
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "research": {
+          "checkedAt": "2026-12-08",
+          "state": "unresolved",
+          "researchPRs": [
+            445
+          ],
+          "checkedSources": [
+            {
+              "url": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+              "locator": "「直轄市高雄市議會第六屆議員」；议长、副议长姓名栏、议员栏及「補選」标签",
+              "access": "研究原HTML指纹及逐人复算；本轮未独立重取"
+            }
+          ],
+          "decision": "本批补齐9名参选人非现任；正式票表、统计、正式推荐待核。",
+          "acceptance": "完整候选人名录、逐人票数及当选结果对账"
+        },
+        "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+      },
+      {
+        "taskId": "by:council:2004-07-17:高雄市:3#tickets",
+        "nature": "by-election",
+        "contestId": "by:council:2004-07-17:高雄市:3",
+        "year": 2004,
+        "date": "2004-07-17",
+        "office": "council",
+        "county": "高雄市",
+        "district": "第3选区",
+        "field": "tickets",
+        "priority": 1,
+        "missingCount": null,
+        "source": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
+        "research": {
+          "checkedAt": "2026-12-08",
+          "state": "unresolved",
+          "researchPRs": [
+            445
+          ],
+          "checkedSources": [
+            {
+              "url": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+              "locator": "「直轄市高雄市議會第六屆議員」；议长、副议长姓名栏、议员栏及「補選」标签",
+              "access": "研究原HTML指纹及逐人复算；本轮未独立重取"
+            }
+          ],
+          "decision": "本批补齐7名参选人非现任；正式票表、统计、正式推荐待核。",
+          "acceptance": "完整候选人名录、逐人票数及当选结果对账"
+        },
+        "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+      },
+      {
+        "taskId": "by:council:2004-07-17:高雄市:4#tickets",
+        "nature": "by-election",
+        "contestId": "by:council:2004-07-17:高雄市:4",
+        "year": 2004,
+        "date": "2004-07-17",
+        "office": "council",
+        "county": "高雄市",
+        "district": "第4选区",
+        "field": "tickets",
+        "priority": 1,
+        "missingCount": null,
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "research": {
+          "checkedAt": "2026-12-08",
+          "state": "pending",
+          "researchPRs": [
+            445
+          ],
+          "checkedSources": [
+            {
+              "url": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+              "locator": "「直轄市高雄市議會第六屆議員」；议长、副议长姓名栏、议员栏及「補選」标签",
+              "access": "研究原HTML指纹及逐人复算；本轮未独立重取"
+            }
+          ],
+          "decision": "本批补齐8名参选人非现任；正式票表、统计、正式推荐待核。",
+          "acceptance": "当届完整正式票表及四项统计；有分乡则按法定选区逐层对账。",
+          "date": "2026-12-09",
+          "researchPR": 547,
+          "findings": "#547：郭建盟：台聯候選人。作为独立的当届旁证，维持现值；不重复提交文宣裁定。 主聊天复阅民进党新闻稿；两篇票数报道直开失败，不升级为已独立核实。",
+          "sources": [
+            "https://www.dpp.org.tw/content_print/media/1469"
+          ],
+          "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json"
+        },
+        "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+      },
+      {
+        "taskId": "by:council:2004-07-17:高雄市:5#tickets",
+        "nature": "by-election",
+        "contestId": "by:council:2004-07-17:高雄市:5",
+        "year": 2004,
+        "date": "2004-07-17",
+        "office": "council",
+        "county": "高雄市",
+        "district": "第5选区",
+        "field": "tickets",
+        "priority": 1,
+        "missingCount": null,
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "research": {
+          "checkedAt": "2026-12-08",
+          "state": "pending",
+          "researchPRs": [
+            445
+          ],
+          "checkedSources": [
+            {
+              "url": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+              "locator": "「直轄市高雄市議會第六屆議員」；议长、副议长姓名栏、议员栏及「補選」标签",
+              "access": "研究原HTML指纹及逐人复算；本轮未独立重取"
+            }
+          ],
+          "decision": "本批补齐18名参选人非现任；正式票表、统计、正式推荐待核。",
+          "acceptance": "当届完整正式票表及四项统计；有分乡则按法定选区逐层对账。",
+          "date": "2026-12-09",
+          "researchPR": 547,
+          "findings": "#547：朱挺珊：10153 / 8000多票。不填正式票；须取得第5区逐人、前镇与小港分项原表。 主聊天复阅民进党新闻稿；两篇票数报道直开失败，不升级为已独立核实。",
+          "sources": [
+            "https://mil.news.sina.com.cn/2004-07-18/1107210988.html?from=wap",
+            "https://news.tvbs.com.tw/life/468359"
+          ],
+          "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json",
+          "nameAdjudication": {
+            "oldValue": "蘇峻照",
+            "value": "蘇峯照",
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+            "sourceSha256": "0e253518e18b055264188fddfdc4ad5fd60d80ec2b1f6dc81c238b843a538afe",
+            "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-d5-su-name-facsimile/evidence.json",
+            "corroboration": [
+              "https://web.cec.gov.tw/api/file/4634caf5-ebe9-4617-8f28-572a7e5798cf.pdf#page=41",
+              "https://web.cec.gov.tw/api/file/e9159426-86da-4a3b-afcf-92994f4cfccc.pdf#page=1"
+            ],
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11",
+            "reason": "蛋卷#624目验当届中选会第333次会议第10页原印为蘇峯照，原可读层蘇峻照为疑似OCR异文；本轮独立查询2014高雄市选委会同区平昌里候选人登记册第41页及9月4日登记日报，两件可读文本均为蘇峯照，作为字形旁证（非当届独立票表）。2004及2014原图截图未取，未复验SHA；政大及TaiwanVotes当届未逐项查。不迁移2014号次、推荐、性别或票数。",
+            "researchPR": 624
+          }
+        },
+        "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+      },
+      {
+        "taskId": "by:council:2004-07-17:高雄市:indigenous#tickets",
+        "nature": "by-election",
+        "contestId": "by:council:2004-07-17:高雄市:indigenous",
+        "year": 2004,
+        "date": "2004-07-17",
+        "office": "council",
+        "county": "高雄市",
+        "district": "少数民族（合设）",
+        "field": "tickets",
+        "priority": 1,
+        "missingCount": null,
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "research": {
+          "date": "2026-12-09",
+          "state": "pending",
+          "findings": "维基人物条目称俄鄧‧殷艾获567票，镜像内容并非独立来源；同期开票报道及议会官方名录只确认当选，未取得独立票数。不填正式票数字段。第335次会议公告日期已在此前资料存档，不重复计入新成果。 #547：俄鄧‧殷艾：585 / 567。保留票数空白；林國權报道为无党籍只作为待核标签，不当作当届正式推荐。 主聊天复阅民进党新闻稿；两篇票数报道直开失败，不升级为已独立核实。",
+          "sources": [
+            "https://zh.wikipedia.org/wiki/%E4%BF%84%E9%84%A7%C2%B7%E6%AE%B7%E8%89%BE",
+            "https://news.tvbs.com.tw/life/484671",
+            "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
+            "https://mil.news.sina.com.cn/2004-07-18/1107210988.html?from=wap"
+          ],
+          "acceptance": "当届完整正式票表及四项统计；有分乡则按法定选区逐层对账。",
+          "checkedAt": "2026-12-08",
+          "researchPRs": [
+            445
+          ],
+          "checkedSources": [
+            {
+              "url": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+              "locator": "「直轄市高雄市議會第六屆議員」；议长、副议长姓名栏、议员栏及「補選」标签",
+              "access": "研究原HTML指纹及逐人复算；本轮未独立重取"
+            }
+          ],
+          "decision": "本批补齐5名参选人非现任；正式票表、统计、正式推荐待核。",
+          "researchPR": 547,
+          "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json"
+        },
+        "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+      },
+      {
+        "taskId": "by:council:1999-04-17:台南县:8#tickets",
+        "nature": "by-election",
+        "contestId": "by:council:1999-04-17:台南县:8",
+        "year": 1999,
+        "date": "1999-04-17",
+        "office": "council",
+        "county": "台南县",
+        "district": "第8选区",
+        "field": "tickets",
+        "priority": 1,
+        "missingCount": null,
+        "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
+        "research": {
+          "checkedAt": "2026-12-08",
+          "state": "unresolved",
+          "researchPRs": [
+            441
+          ],
+          "checkedSources": [
+            {
+              "url": "https://tncc.digital.th.gov.tw/query.php?act=display&view=90708cf566103b937b17955fdc94f8ad",
+              "locator": "2026-12-08验收交接"
+            }
+          ],
+          "decision": "同期宣誓记录确认江仲祥当选，新增一条部分名录；应补一席及当届四乡镇范围核实。未取得正式票表、完整名录、号次或统计。",
+          "acceptance": "取得完整候选人名录、正式结果及统计后复核"
+        },
+        "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+      }
+    ],
+    "all6Retained": true
+  },
+  "existingReceiptCount": 268,
+  "newReceiptCount": 271,
+  "scopeExclusion": "No adoption of unresolved ticket rows; no task deletion. Current Git bytes exactly preserve previous independently verified online files, but do not claim a new deployment. The seven historical source/rule pins are untouched. No future generated/runtime dependency renewal."
+}

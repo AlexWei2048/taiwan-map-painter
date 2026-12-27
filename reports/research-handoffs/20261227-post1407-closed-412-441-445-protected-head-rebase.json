@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "scope": "Post-generator exact overlay of only 3 closed original-delivery receipts. Preserve all existing 268 receipts and latest generated pins byte-for-byte as logical records.",
+  "actualFinalProtectedHead": "fb0e924ae26830f4731c2f473efa268675933385",
+  "actualFinalLedgerBlob": "d559df5d9627462f3d14ac4f71ec8a6eebfea45e",
+  "previousProofPath": "reports/research-handoffs/20261227-post1407-closed-412-441-445-exact-rebase.json",
+  "previousProofBlob": "4f4f6be2c60784fd8558bb4d556351fe96435949",
+  "fixedHeads": [
+    {
+      "number": 412,
+      "expectedHead": "23077627f62044ee796c03e103287bc5ab41ca27",
+      "actualHead": "23077627f62044ee796c03e103287bc5ab41ca27",
+      "state": "closed",
+      "merged": false,
+      "exact": true
+    },
+    {
+      "number": 445,
+      "expectedHead": "dda54891c0732744a5e6700b5fd97aa16abe5d61",
+      "actualHead": "dda54891c0732744a5e6700b5fd97aa16abe5d61",
+      "state": "closed",
+      "merged": false,
+      "exact": true
+    },
+    {
+      "number": 441,
+      "expectedHead": "d8b90cb47afc18eaf72e0eba918356630988a65d",
+      "actualHead": "d8b90cb47afc18eaf72e0eba918356630988a65d",
+      "state": "closed",
+      "merged": true,
+      "exact": true
+    }
+  ],
+  "currentDependencyComparison": [
+    {
+      "path": "AGENTS.md",
+      "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "kind": "rule",
+      "actual": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "exact": true,
+      "actualFinal": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "exactFinal": true
+    },
+    {
+      "path": "docs/election-data-standard.md",
+      "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "kind": "rule",
+      "actual": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "exact": true,
+      "actualFinal": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "exactFinal": true
+    },
+    {
+      "path": "config/election-data-requirements.json",
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "kind": "rule",
+      "actual": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "exact": true,
+      "actualFinal": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "exactFinal": true
+    },
+    {
+      "path": "docs/collaboration-v2.md",
+      "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "kind": "rule",
+      "actual": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "exact": true,
+      "actualFinal": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "exactFinal": true
+    },
+    {
+      "path": "docs/release-process.md",
+      "blob": "5c25a32088775c46af8451c880e0115337442b66",
+      "kind": "rule",
+      "actual": "5c25a32088775c46af8451c880e0115337442b66",
+      "exact": true,
+      "actualFinal": "5c25a32088775c46af8451c880e0115337442b66",
+      "exactFinal": true
+    },
+    {
+      "path": "docs/village-elections.md",
+      "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "kind": "rule",
+      "actual": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "exact": true,
+      "actualFinal": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "exactFinal": true
+    },
+    {
+      "path": "scripts/pr_review_cache.py",
+      "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "kind": "rule",
+      "actual": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "exact": true,
+      "actualFinal": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "exactFinal": true
+    },
+    {
+      "path": "reports/research-handoffs/20261208-kaohsiung2004-byelection-quota.md",
+      "blob": "a214093275fe4868d39e422032d5720285ecb440",
+      "kind": "audit",
+      "actual": "a214093275fe4868d39e422032d5720285ecb440",
+      "exact": true,
+      "actualFinal": "a214093275fe4868d39e422032d5720285ecb440",
+      "exactFinal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+      "blob": "7d424cd0abf3a9396c4358efc26aaa2e6c58c148",
+      "kind": "evidence",
+      "actual": "7d424cd0abf3a9396c4358efc26aaa2e6c58c148",
+      "exact": true,
+      "actualFinal": "7d424cd0abf3a9396c4358efc26aaa2e6c58c148",
+      "exactFinal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/verify.py",
+      "blob": "1dae8bff696443313cddda5215c019fbdb8ffcc7",
+      "kind": "evidence",
+      "actual": "1dae8bff696443313cddda5215c019fbdb8ffcc7",
+      "exact": true,
+      "actualFinal": "1dae8bff696443313cddda5215c019fbdb8ffcc7",
+      "exactFinal": true
+    },
+    {
+      "path": "assets/history-by-elections.json",
+      "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "kind": "production",
+      "actual": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "exact": true,
+      "actualFinal": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "exactFinal": true
+    },
+    {
+      "path": "sources/history-by-election-gazette-returns.json",
+      "blob": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+      "kind": "evidence",
+      "actual": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+      "exact": true,
+      "actualFinal": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+      "exactFinal": true
+    },
+    {
+      "path": "history-by-election-core.js",
+      "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "kind": "runtime",
+      "actual": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "exact": true,
+      "actualFinal": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "exactFinal": true
+    },
+    {
+      "path": "history-by-election-ui.js",
+      "blob": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "kind": "runtime",
+      "actual": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "exact": true,
+      "actualFinal": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "exactFinal": true
+    },
+    {
+      "path": "reports/by-election-backfill-queue.json",
+      "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "kind": "audit",
+      "actual": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "exact": true,
+      "actualFinal": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "exactFinal": true
+    },
+    {
+      "path": "reports/research-handoffs/20261208-kaohsiung2004-by-election-incumbency.md",
+      "blob": "f0bdaf20eb1b04c554005fd4d1cfce369ef1905e",
+      "kind": "audit",
+      "actual": "f0bdaf20eb1b04c554005fd4d1cfce369ef1905e",
+      "exact": true,
+      "actualFinal": "f0bdaf20eb1b04c554005fd4d1cfce369ef1905e",
+      "exactFinal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json",
+      "blob": "5886947cf0e01da475789a76e342735b90dd1583",
+      "kind": "evidence",
+      "actual": "5886947cf0e01da475789a76e342735b90dd1583",
+      "exact": true,
+      "actualFinal": "5886947cf0e01da475789a76e342735b90dd1583",
+      "exactFinal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/verify.py",
+      "blob": "a93322b47db936b375232b302f80429a260c5a41",
+      "kind": "evidence",
+      "actual": "a93322b47db936b375232b302f80429a260c5a41",
+      "exact": true,
+      "actualFinal": "a93322b47db936b375232b302f80429a260c5a41",
+      "exactFinal": true
+    },
+    {
+      "path": "assets/history-local-2002.json",
+      "blob": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "kind": "production",
+      "actual": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "exact": true,
+      "actualFinal": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "exactFinal": true
+    },
+    {
+      "path": "reports/research-handoffs/20261208-1999-tainan-d8-council-by-election.md",
+      "blob": "0b5197bc451b33bd2679f825a2730d73e109af80",
+      "kind": "audit",
+      "actual": "0b5197bc451b33bd2679f825a2730d73e109af80",
+      "exact": true,
+      "actualFinal": "0b5197bc451b33bd2679f825a2730d73e109af80",
+      "exactFinal": true
+    },
+    {
+      "path": "sources/history-expansion/research/1999-tainan-d8-council-by-election/evidence.json",
+      "blob": "5aae88ec5ea7ce669e467ada193bf66e2ff85a0a",
+      "kind": "evidence",
+      "actual": "5aae88ec5ea7ce669e467ada193bf66e2ff85a0a",
+      "exact": true,
+      "actualFinal": "5aae88ec5ea7ce669e467ada193bf66e2ff85a0a",
+      "exactFinal": true
+    },
+    {
+      "path": "sources/history-expansion/research/1999-tainan-d8-council-by-election/verify.py",
+      "blob": "83c01b49e6eeffa998e2565af904e9fbb8038b0a",
+      "kind": "evidence",
+      "actual": "83c01b49e6eeffa998e2565af904e9fbb8038b0a",
+      "exact": true,
+      "actualFinal": "83c01b49e6eeffa998e2565af904e9fbb8038b0a",
+      "exactFinal": true
+    },
+    {
+      "path": "assets/history-local-1998.json",
+      "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "kind": "production",
+      "actual": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "exact": true,
+      "actualFinal": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "exactFinal": true
+    }
+  ],
+  "all23Exact": true,
+  "byElectionQueueUnchanged": true,
+  "retainedSixTicketTaskKeys": [
+    "by:council:2004-07-17:高雄市:2#tickets",
+    "by:council:2004-07-17:高雄市:3#tickets",
+    "by:council:2004-07-17:高雄市:4#tickets",
+    "by:council:2004-07-17:高雄市:5#tickets",
+    "by:council:2004-07-17:高雄市:indigenous#tickets",
+    "by:council:1999-04-17:台南县:8#tickets"
+  ],
+  "currentCount": 268,
+  "proposedCount": 271,
+  "newReceiptIDs": [
+    "20261227-closed-412-actual-adoption-replay",
+    "20261227-closed-445-actual-adoption-replay",
+    "20261227-closed-441-actual-adoption-replay"
+  ],
+  "noDataMapTaskOrLiveClaim": true
+}

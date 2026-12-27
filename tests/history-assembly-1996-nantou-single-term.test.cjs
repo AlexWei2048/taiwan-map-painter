@@ -3,7 +3,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),A=require('
 const read=p=>require('../'+p),load=async()=>{A.clearPending();return A.load(async p=>({ok:true,json:async()=>read(p)}));};
 const id='national-assembly:1996:regional:03|008|02:3';
 test('Nantou 1996 one-term testimony changes only one candidate and seven associated rows',async()=>{
- const b=await load(),raw=JSON.stringify(b.regional),before=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,11)}),after=A.workspaceSnapshot(b);
+ const b=await load();b.incumbentEvidence=b.incumbentEvidence.slice(0,12);const raw=JSON.stringify(b.regional),before=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,11)}),after=A.workspaceSnapshot(b);
  const neg=A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence);assert.equal(neg.size,7);assert.equal(A.incumbentAdjudications(b.regional,b.incumbentEvidence).size,42);
  assert.deepEqual(new Map([...neg].filter(([k])=>k!=='03|008|02:3')),A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence.slice(0,11)));
  const be=before.candidacies.find(x=>x.candidacy_id===id),ae=after.candidacies.find(x=>x.candidacy_id===id);assert.deepEqual([ae.candidate_name_official,ae.votes,ae.elected_official,ae.gender,ae.party_name_official],['湯火聖',38501,true,'男','民主進步黨']);assert.equal(be.incumbent_at_election,null);assert.equal(ae.incumbent_at_election,false);

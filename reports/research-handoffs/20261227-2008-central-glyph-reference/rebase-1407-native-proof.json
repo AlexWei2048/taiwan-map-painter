@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "kind": "detached map-only same-scope rebase independent native verification",
+  "reviewedBase": "2b30dd8cd76a4c807f7ebf96e32a44a7edff198b",
+  "reviewedBaseTree": "b09ad83f9bea63910bd70164a84027e9c387f3fe",
+  "sourceBase": "fdf2c04cecb0d967957151f5c555058f1b457e8d",
+  "sourceCandidate": "a79f721575f176cdb916ec20eb6adb8762673bd0",
+  "candidate": "c34271f133cbde9313ce6f93e01178e0d561b74d",
+  "candidateTree": "1320c87aa35058678bffd14aeea55ccc16c0cbbc",
+  "scope": {
+    "year": 2008,
+    "counties": {
+      "10007": 3,
+      "10008": 1,
+      "10009": 5
+    },
+    "ballots": 5,
+    "references": 45,
+    "independentOriginalVoteCells": 266,
+    "positive": 33,
+    "trueZero": 12,
+    "exactElectionDayBoundary": false,
+    "priorCountsEach": [
+      585,
+      259,
+      381
+    ],
+    "newCountsEach": [
+      588,
+      260,
+      386
+    ],
+    "voteIncrement": 0
+  },
+  "pathComparison": {
+    "files": 55,
+    "identicalParentBlobs": 32,
+    "reversibleRosterMarkerFiles": 23,
+    "marker": "-mayor1989-rosters4-v1",
+    "markerPlacement": "After legislative1989 march-notice in coverage keys and after yunlin-first-candidacy/2009-central-glyph43 in dual entrypoint keys; no marker change in assembly or GIS URLs",
+    "originalSourceBlobs": [
+      {
+        "path": "assets/village-elections/2008-legislative-mountain/10007.json",
+        "sha": [
+          "68aae79a62fa026f86dd554fd3068e5393653b22",
+          "68aae79a62fa026f86dd554fd3068e5393653b22",
+          "a9c9dbad0978762e01b89300a89d18aa245abda1"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-legislative-mountain/10008.json",
+        "sha": [
+          "4f9567d2dde27de015cbf11ab13bc4b14bbbafd1",
+          "4f9567d2dde27de015cbf11ab13bc4b14bbbafd1",
+          "1a703d4332439e1cd58595221bd377f970bcb506"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-legislative-mountain/10009.json",
+        "sha": [
+          "d24461297af8fb9ac8ba28861df0f6e3e1a5fd50",
+          "d24461297af8fb9ac8ba28861df0f6e3e1a5fd50",
+          "f4e032a1b651ccf930910e849e0df563fa1e9186"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-legislative-party/10007.json",
+        "sha": [
+          "1ba8bb039c116a1698dd2bf384075c1818806bb1",
+          "1ba8bb039c116a1698dd2bf384075c1818806bb1",
+          "c3e90fe74c769ff192e1bed75878d3b896459db9"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-legislative-party/10008.json",
+        "sha": [
+          "6884de1f05d3b3df46c3da0979d729ded8cb5501",
+          "6884de1f05d3b3df46c3da0979d729ded8cb5501",
+          "2451bde559eae7c42dc2179c2b81877c8ceb9758"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-legislative-party/10009.json",
+        "sha": [
+          "3565e6b01eb185e83439432c4f66e5e5a6557a08",
+          "3565e6b01eb185e83439432c4f66e5e5a6557a08",
+          "7043490f1c52cae661a282ece7b1dff97201ac31"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-legislative-plains/10007.json",
+        "sha": [
+          "272d75d7b899191c03ace28157c169ba8146756e",
+          "272d75d7b899191c03ace28157c169ba8146756e",
+          "5e2d9f15fc715d8cd466703ac298acee6894c61c"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-legislative-plains/10008.json",
+        "sha": [
+          "8c89a9c0440ed170a32b88a9f73bbd5f1c4ba819",
+          "8c89a9c0440ed170a32b88a9f73bbd5f1c4ba819",
+          "4b6fafe2effb785dccf6cb1f240fb381a38db230"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-legislative-plains/10009.json",
+        "sha": [
+          "5f7ce1a2192c1bacc9ced515cec0f215eebcaed9",
+          "5f7ce1a2192c1bacc9ced515cec0f215eebcaed9",
+          "a8553808d3ba25f8127f185a6f2b50415f3bb9a6"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-legislative-regional/10007.json",
+        "sha": [
+          "4c891ff9987f2a86d7f966265d34a5ee132d6458",
+          "4c891ff9987f2a86d7f966265d34a5ee132d6458",
+          "d5a1bc558f694861d43f630a6daf3f4b45506968"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-legislative-regional/10008.json",
+        "sha": [
+          "3722c78037fde48a8dfb897bb7d9fba2ddc6a46e",
+          "3722c78037fde48a8dfb897bb7d9fba2ddc6a46e",
+          "4815377cfc508762743e46702b0b6f99b0a3a276"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-legislative-regional/10009.json",
+        "sha": [
+          "5f1e7154573624ae1cc2c7e3211582aa6725a106",
+          "5f1e7154573624ae1cc2c7e3211582aa6725a106",
+          "996c6927ebc6392ae0a1400ac2ed374a965c3ed2"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-president-regional/10007.json",
+        "sha": [
+          "33eacb88080ffa734eaa15bfd26162e1c49321ec",
+          "33eacb88080ffa734eaa15bfd26162e1c49321ec",
+          "bbc366c5faa348155333e88735d7e5d7bd7d54ed"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-president-regional/10008.json",
+        "sha": [
+          "ec5dfbf020d50a60a4cdcbe412d41909f7fad82b",
+          "ec5dfbf020d50a60a4cdcbe412d41909f7fad82b",
+          "6fe74ff8ded8c657c792e6a551649d4430b9e719"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-elections/2008-president-regional/10009.json",
+        "sha": [
+          "8fe6dd055adea3e536a787d482accbc0ecc0e902",
+          "8fe6dd055adea3e536a787d482accbc0ecc0e902",
+          "899215474439e6cc4393bd2afb615a55446beb46"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-geography.json",
+        "sha": [
+          "7d866f11eca383727d3e9561cc3d51ed293a1e91",
+          "7d866f11eca383727d3e9561cc3d51ed293a1e91",
+          "3d8eb5086a31af7815fe5c8ad5029e441733bf52"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "assets/village-history/2011-01-01/10007-2008-central-glyph-reference.json",
+        "sha": [
+          null,
+          null,
+          "8fc950dc47ae1019c95439c78af1d6220f548f08"
+        ],
+        "status": "added"
+      },
+      {
+        "path": "assets/village-history/2011-01-01/10008-2008-central-glyph-reference.json",
+        "sha": [
+          null,
+          null,
+          "f7fc98801f34bfc85a39c1dff9761d9c6bdf3b78"
+        ],
+        "status": "added"
+      },
+      {
+        "path": "assets/village-history/2011-01-01/10009-2008-central-glyph-reference.json",
+        "sha": [
+          null,
+          null,
+          "28806367d86269d5d3b2fc2541e19efc80076781"
+        ],
+        "status": "added"
+      },
+      {
+        "path": "history-loader.js",
+        "sha": [
+          "18eeea875f7876e64abb3f91d68fce480633a97a",
+          "ec2aad133d974c44c8ed35fefa54e9573bcd6dce",
+          "f48494abb6e9fcebd2b246d8625463a795aa64ab"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "history-village-core.js",
+        "sha": [
+          "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+          "36c94b74ab8f6fd92335bf8e73a362315116f3f1",
+          "228b1fd7025a51ac0df15d189df1339d9838f908"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "history-villages.js",
+        "sha": [
+          "f782f2932b5314cde91890c735fce2d47ed03e70",
+          "f782f2932b5314cde91890c735fce2d47ed03e70",
+          "d297c681171992dc8cfea3a8295d82a0974fb78e"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "index.html",
+        "sha": [
+          "dbc695a2a84f452c6be701a0cf9cfcec7d7bbdca",
+          "981e35b9e58b494b68076fc85847b690fdd9e780",
+          "c4387e51899b95b5e64d65087a227599eee63e76"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "map-v60.html",
+        "sha": [
+          "d5d984f053cd13567929d110f7cff4e1b285ad2d",
+          "bc2eebf162e2a7fa31d9051d2c5c094b25ad90bb",
+          "8424d27a73b12f832240e095ad5f8d4c3aab2885"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-2008-central-glyph-reference/proof.json",
+        "sha": [
+          null,
+          null,
+          "ecacd97ccec2cef6c7c9dc3562cf2204c48cd51a"
+        ],
+        "status": "added"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-next45-2008-map-runtime-review-cache-compatibility.json",
+        "sha": [
+          null,
+          null,
+          "6441039c892ee880e2d4cacaef18fb3cc0691122"
+        ],
+        "status": "added"
+      },
+      {
+        "path": "scripts/village-reconciliation.cjs",
+        "sha": [
+          "a6de06cd7bc13ec77dc78af5519cf67d1349fda1",
+          "a6de06cd7bc13ec77dc78af5519cf67d1349fda1",
+          "504fb5b3fc0326def5ecaca4dee9be18bdaa7d28"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/closed-pr291-jianshi1998-shared-cache.test.cjs",
+        "sha": [
+          "14ea9ce289ade2c32ed6504c938c8d278fcf9fe5",
+          "d81cda0d662169d5d3cee79fcefe6a695a397b7a",
+          "c278ceed7bcabb8934c335169258c582a7c631a9"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-2008-central-glyph-reference.test.cjs",
+        "sha": [
+          null,
+          null,
+          "1cd44e8a744d850dcba7ab7b0a9e1e11385e77ea"
+        ],
+        "status": "added"
+      },
+      {
+        "path": "tests/history-2008-fuxing-glyph-town-scope.test.cjs",
+        "sha": [
+          "3bcbbc3cdc1a575fbe1f07b22855a2a0d747497b",
+          "3bcbbc3cdc1a575fbe1f07b22855a2a0d747497b",
+          "69cafdaac7271db50b86811649ff9001a6d25eb0"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-2008-metro-stable-roster-reference.test.cjs",
+        "sha": [
+          "fbbce188b1aee27c84a914f02ed834490f8fa429",
+          "b08e7b0e2a1b1ad50224da5babd1df427401ac6f",
+          "74fee49fb7a06effdf35af9938275e5a63cfb938"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-2008-miaoli-changhua-stable-roster-reference.test.cjs",
+        "sha": [
+          "8f73ca6fde4f483ab73391b6bd231528d2859771",
+          "8f73ca6fde4f483ab73391b6bd231528d2859771",
+          "76ef893b8b1160ce403875354527d9d1af01f846"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-2008-taidong-taixi-glyph-scope.test.cjs",
+        "sha": [
+          "8891e5f6826698d2001ceae668f3f3db69f6f291",
+          "8891e5f6826698d2001ceae668f3f3db69f6f291",
+          "a7a91aa60fa56730b7bd8833e60f4dddb0343b7a"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-2009-miaoli-penghu-cache.test.cjs",
+        "sha": [
+          "399bbe2edf393d5b962455a24dd20401535ef43f",
+          "97aaf489ae472883f25ea70eb6550d84dfd1ee9d",
+          "a8c9c15dc49182fd0cd8140e22b056547587dc44"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-2010-metro-glyph18.test.cjs",
+        "sha": [
+          "1cc8018e55eeaf59ea660b43b8415b1b9e85ba53",
+          "3d4c1f10261c3e776d5c81306815eb2f9ce9f6f3",
+          "4699afad330837d26866613fecc02d7afdc9f20e"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-2020-taipei-newtaipei-stable-unlisted-villages.test.cjs",
+        "sha": [
+          "b10bff4127a2cb7166f56c278e7550d492d05cf9",
+          "3c0c8a4af91676162e64af2e698648c34cd9e593",
+          "fe1f128a98201ba21e531e12ce92c42e93cf60ea"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-2024-2012-scoped-cache-revisions.test.cjs",
+        "sha": [
+          "3b9a99f7d02b98a4c5538c705cfa31038f5279cc",
+          "b72c8e143969d0d17bfb7c10f83ea6b57fd14baa",
+          "aefbf923f7d829312d4c9695d863700072be4313"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-2024-keelung-president-source-verification.test.cjs",
+        "sha": [
+          "2cfb7fbc58a33cf20a13274b995f041c1db53b78",
+          "ce2a86f0c73ee3e49469e86f7edf169b845477aa",
+          "b2b98b76ce9a947f199572e124d3b6bae23df27b"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-assembly-1996-changhua-current-occupation.test.cjs",
+        "sha": [
+          "0ff3013bbd41c777cea2df400718a37f4562adb4",
+          "2ecf3060dc4956c48daf48b0d613a0a1be90838d",
+          "e1839de342e9f9d03673e63daba1e5399e8ed51f"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-assembly-1996-yunlin-cache.test.cjs",
+        "sha": [
+          "4788d24d0a763329a7341d1e519d39121c74b612",
+          "e3ba76ba165e0223258e457315f8452eae057166",
+          "6fe7f8a1ad5d2099e81c090b656540ddbb1af825"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-city-council-1989-incumbency.test.cjs",
+        "sha": [
+          "e7bae8c798c795e558c20e471d8db36483e20c4c",
+          "d58474647eedd20c921883e3f71901072371bcbf",
+          "c7a02099aca5e01d0ed92a836095838952f6a659"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-council-town-coverage-count.test.cjs",
+        "sha": [
+          "a18c82d54f09ebba6c762857bdbe64eb63548a50",
+          "9a7a8fa57894e630bec8d2a37b07c4a2f72aa726",
+          "951e4a8286b8925d65ab5d9dcc990305c442a363"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-dated-village-map.test.cjs",
+        "sha": [
+          "5e3725b7a56c9c9ed32d7dc48e337221fe4e30a7",
+          "5e3725b7a56c9c9ed32d7dc48e337221fe4e30a7",
+          "bebc119548645caf3a8eeca6d7ed4ac752e3a980"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-taitung-lugu-retrospective-winners.test.cjs",
+        "sha": [
+          "4d87b8d71c278b1bb78e900d3f01832934afb9b5",
+          "121a36daabc6a0333f472a657f1408b3eb70c4c8",
+          "49a7bdd16686afe2f6047f47e84830df762b8e57"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/history-taoyuan2012-stable-roster-reference.test.cjs",
+        "sha": [
+          "4816845264e62873b629726b4f8418306494bc95",
+          "29eb8bce61dee5fe5cbaba1cb9f0601fda8cbf58",
+          "30984f9254ebe5029bbd5f1d47073afd1261840e"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/kaohsiung-2026-mountain161-assets-version.test.cjs",
+        "sha": [
+          "7a6041c5377e18b8b9e58edd677fe893a3544ffd",
+          "286a678717e6e8b06ebcde7c1a8278cd9dc8c480",
+          "ac545310de72c096b014ba8981cfa6e41d5fa2f9"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/kaohsiung-2026-plains112-assets-version.test.cjs",
+        "sha": [
+          "a7cc9fb316ef176c74e9f4a99036865d0bf3ffb8",
+          "71d468d1649009d5610dca1fc65134618f8aa690",
+          "5f8b4b687b8156db4ce02ad8ff0e1f66aa193689"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/nantou-2008-shared-retrace-reference.test.cjs",
+        "sha": [
+          "965c6de2640c4791ec1902b6db50fa909810bfc2",
+          "965c6de2640c4791ec1902b6db50fa909810bfc2",
+          "bdf60455023812e6be3635e35fada451a6fe9577"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/national-2008-village-browser.mjs",
+        "sha": [
+          "ffb59db7f1f2dd950a4016ef95b85a187b000511",
+          "ffb59db7f1f2dd950a4016ef95b85a187b000511",
+          "87bf64b1680d4e46286178a0c3acb701e0cba0f3"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/national-2008-village.test.cjs",
+        "sha": [
+          "d3c89466478d8674ded57bc6eae1166143a607f1",
+          "d3c89466478d8674ded57bc6eae1166143a607f1",
+          "f80101c3a0365aae298efed07e9ff69c91de3abb"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/tainan-2026-eight-assets-version.test.cjs",
+        "sha": [
+          "826a63fd4098fb89c59d475beb43eb6141a55c6c",
+          "2900bd6d50314586859c6d694ecd9b3ddb1a075a",
+          "7a6ea2e3d98b2203f64b92bd83e0240e4bdc478d"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/taoyuan-2014-name-display.test.cjs",
+        "sha": [
+          "a79aa075307545692020b778596ba9d83995e4fb",
+          "1574fc8744363b9d7e91069564df3e14ba893b8b",
+          "a86adddafceea21f361992d6f741a873532c7431"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/taoyuan-2026-bade-assets-version.test.cjs",
+        "sha": [
+          "a5698545b59696ee3f061d9b2cc97ed2e7cdcc07",
+          "50e1a07fe6b3a73976a07b0ab9e24d72dfced4aa",
+          "73fed9cf7883628cb3fd588fb945a323fbd220ab"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/taoyuan-2026-mountain137-assets-version.test.cjs",
+        "sha": [
+          "5697ce5b0127b1f174938bec6b89226c82c78250",
+          "ee7d97b1c3cd0c86ba95f8701f2812fa40bb0ab3",
+          "6e2fd45c0edb43b3d263955810b52fc7f841006e"
+        ],
+        "status": "modified"
+      },
+      {
+        "path": "tests/yunlin-village-assets-version.test.cjs",
+        "sha": [
+          "8c82b1afaaf6af99c285344bfc469997bf113690",
+          "357c91ff8d15e17dcf463be7153df49818273e8e",
+          "083e93a3184c068a01dc7ef579e3fa3296d81868"
+        ],
+        "status": "modified"
+      }
+    ],
+    "markerReversible": [
+      {
+        "path": "history-loader.js",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "index.html",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "map-v60.html",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/closed-pr291-jianshi1998-shared-cache.test.cjs",
+        "expected": 2,
+        "actual": 2,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-2008-metro-stable-roster-reference.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-2009-miaoli-penghu-cache.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-2010-metro-glyph18.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-2020-taipei-newtaipei-stable-unlisted-villages.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-2024-2012-scoped-cache-revisions.test.cjs",
+        "expected": 2,
+        "actual": 2,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-2024-keelung-president-source-verification.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-assembly-1996-changhua-current-occupation.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-assembly-1996-yunlin-cache.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-city-council-1989-incumbency.test.cjs",
+        "expected": 2,
+        "actual": 2,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-council-town-coverage-count.test.cjs",
+        "expected": 2,
+        "actual": 2,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-taitung-lugu-retrospective-winners.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/history-taoyuan2012-stable-roster-reference.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/kaohsiung-2026-mountain161-assets-version.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/kaohsiung-2026-plains112-assets-version.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/tainan-2026-eight-assets-version.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/taoyuan-2014-name-display.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/taoyuan-2026-bade-assets-version.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/taoyuan-2026-mountain137-assets-version.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      },
+      {
+        "path": "tests/yunlin-village-assets-version.test.cjs",
+        "expected": 1,
+        "actual": 1,
+        "reversible": true
+      }
+    ]
+  },
+  "nativeVerification": {
+    "runtime": "Node.js v24.24.0, original pinned GitHub bytes in a read-only virtual FS",
+    "checks": [
+      {
+        "suite": "tests/history-2008-central-glyph-reference.test.cjs plus exact scoped cache",
+        "files": 41,
+        "tests": 2,
+        "errors": 0,
+        "negativeCases": 75
+      },
+      {
+        "suite": "19 actual source cache/preload/version callbacks including 107 exact shards and 18 geometry",
+        "files": 80,
+        "tests": 19,
+        "errors": 0
+      },
+      {
+        "suite": "prior tests/history-2012-southern-central-glyph-reference.test.cjs plus 107+18 scoped cache",
+        "files": 46,
+        "tests": 2,
+        "errors": 0
+      }
+    ]
+  },
+  "holds": [
+    "No legal historical boundary upgrades; no guessed split votes; original whole groups preserved",
+    "No task/ledger/dashboard/generator/ref changes; #1407 draft still a candidate, not deployed"
+  ]
+}
