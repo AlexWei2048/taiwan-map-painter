@@ -230,6 +230,7 @@
  versions['history-2022.js']+='-2026-shared-quota-label-v1';
  for(const file of ['history-export-core.js','history-early-seat-map.js','history-early-mayor-map.js'])versions[file]+='-archive-map-furniture-v1';
  versions['history-early-seat-map.js']+='-assembly1991-list-quota-view-v1';
+ versions['history-coverage.js']+='-provincial1998-archive-town-view-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
