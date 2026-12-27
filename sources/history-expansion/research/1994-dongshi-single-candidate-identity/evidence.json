@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "kind": "single_candidate_valid_votes_after_original_identity_adjudication",
+  "baselineMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+  "taskId": "e270626ce15ca2f771a6c514",
+  "election": {
+    "office": "township",
+    "date": "1994-01-29",
+    "county": "臺中縣",
+    "town": "東勢鎮"
+  },
+  "originals": [
+    {
+      "role": "electorate_and_candidate_count",
+      "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00239721&vol=84080000&cd=sd0999&page=00000158.pdf",
+      "sha256": "e07dea254420a6c5e77f5f49c2218578ebf92e289c20f7212a18da95b0f5b1d4",
+      "printedPage": 158,
+      "pdfPage": 1,
+      "table": "3-14",
+      "body": "本縣選委會",
+      "row": {
+        "town": "東勢鎮",
+        "date": "1994-01-29",
+        "registered_voters": 40567,
+        "candidate_count": 1,
+        "male_candidates": 1,
+        "female_candidates": 0
+      },
+      "method": "direct original PDF image inspection, 3rd township row after 總計"
+    },
+    {
+      "role": "voting_statistics_and_winner_name",
+      "url": "https://twinfo.ncl.edu.tw/tiqry/hypage.cgi?HYPAGE=search/show_pdfpage.hpg&type=s&jid=00239721&vol=84080000&cd=sd0999&page=00000159.pdf",
+      "sha256": "d905e8d066b2830a4d1783d7ddafe04e0b312ffeefc1b080614fa7843b01a7d7",
+      "printedPage": 159,
+      "pdfPage": 1,
+      "table": "3-14",
+      "row": {
+        "winner_name_as_printed": "楊明論",
+        "ballots_cast": 31341,
+        "valid_votes": 28968,
+        "invalid_votes": 2373,
+        "turnout_pct": 77.26,
+        "elected_rate_pct": 100
+      },
+      "method": "direct original PDF image inspection, 3rd township row after 總計; same cross-page order"
+    },
+    {
+      "role": "contemporaneous_same_office_identity",
+      "url": "https://www.taichung.gov.tw/media/268160/452310191571.pdf",
+      "sha256": "8b21f3afa21aeb456f00bad72c086b27c6c00d587eb503d35e0bc0cff724a992",
+      "byteCount": 30901759,
+      "title": "台中縣民間文學集（11）東勢鎮客語故事集",
+      "publisher": [
+        "台中縣立文化中心",
+        "東勢鎮公所"
+      ],
+      "publicationDate": "1994-03",
+      "physicalPages": [
+        10,
+        165
+      ],
+      "printedPage": 6,
+      "observation": "第10物理頁原書影印署名『台中縣東勢鎮鎮長 楊明諭』，第165物理頁版權頁印中華民國83年3月，出版者為台中縣立文化中心及東勢鎮公所；本輪目驗實際PDF，不使用網站OCR。"
+    }
+  ],
+  "identity": {
+    "recordName": "楊明諭",
+    "printedVariant": "楊明論",
+    "sameTown": true,
+    "officialPublicationSameOffice": true,
+    "publicationMonth": "1994-03",
+    "existingSuccessiveTermRoster": {
+      "url": "https://www.lienho.org.tw/foundation/ppl_16.asp",
+      "corroboration": "https://zh.wikipedia.org/wiki/東勢區區長",
+      "priorTermHolder": "楊明諭",
+      "office": "東勢鎮鎮長第11、12屆"
+    },
+    "adjudication": "兩者為同一任期及同一鄉鎮唯一候選當選人。保留年報原印「論」，採當時公所出版署名「諭」作既存正式姓名。不稱原表印作諭，不一般化同音或形似異文。",
+    "notVerified": [
+      "當屆逐人名冊原件",
+      "登記號次",
+      "正式政黨推薦",
+      "逐人原印得票"
+    ]
+  },
+  "formal": {
+    "asset": "assets/history-local-1994.json",
+    "existingWinnerRecord": {
+      "town": "東勢鎮",
+      "name": "楊明諭",
+      "votes": null,
+      "ballot_number": null,
+      "party_recommendation": null,
+      "gender": "男",
+      "incumbent_at_election": true
+    },
+    "existingProfile": {
+      "town": "東勢鎮",
+      "registered_voters": 40567,
+      "ballots_cast": 31341,
+      "valid_votes": 28968,
+      "invalid_votes": 2373,
+      "candidate_count": 1,
+      "male_candidates": 1,
+      "female_candidates": 0,
+      "winner_name_as_printed": "楊明論",
+      "winner_name_existing": "楊明諭"
+    },
+    "newVotes": 28968,
+    "votes_method": "derivedSingleCandidate",
+    "completeness": "partial_unchanged",
+    "unchanged": "all other data, all election rows, all contest candidate lists and voting profiles; no map coloring or core upgrade",
+    "remainingTaskKeys": [
+      "e270626ce15ca2f771a6c514"
+    ]
+  },
+  "negativeControls": [
+    "二名或以上候選人不得以有效票代個人票",
+    "年份或投票日不用",
+    "不同選區、不同姓名不可模糊配對",
+    "缺少同屆官方署名不可裁異文",
+    "具名當選率非100%不可用單候選推導",
+    "原表統計不閉合不可用",
+    "無號次或推薦原證不得補猜"
+  ],
+  "tests": {
+    "positiveCandidateVotes": 28968,
+    "mutationCasesRejected": 10,
+    "jsonInvariant": "parsed full asset unchanged when exact new winner field+metadata reverted",
+    "uiPath": "history-2022.js renderPartialTownshipReturns: votes_method=derivedSingleCandidate adds visible 推 marker and source link",
+    "mapPolicy": "No full contest, rows or geometry changed; candidate is partial row and never map vote."
+  }
+}
