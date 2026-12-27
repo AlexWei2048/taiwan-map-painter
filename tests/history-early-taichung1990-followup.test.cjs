@@ -4,8 +4,8 @@ const H=require('../history-coverage.js'),norm=require('../assets/opencc.js').Co
 const fetcher=async p=>({ok:true,json:async()=>JSON.parse(await fs.readFile(path.join(root,p.split('?')[0]),'utf8'))});
 test('1990 Taichung township archive adds only supported partial evidence',async()=>{
  const out=await H.loadEarlyLocalCoverage('township',1990,norm,fetcher),c=out.counties.find(r=>r.county==='原台中县');
- const w=c.centralEarlySections.find(s=>s.title==='1990外埔乡长投票概况（乡志文本）');
- a.deepEqual(w.rows[0].slice(2),[7779,2,16359,14308,14003,305,'87.94%','87.46%']);
+ const w=c.centralEarlySections.find(s=>s.title==='1990外埔乡长投票概况（乡志原图）');
+ a.deepEqual(w.rows[0].slice(2),[7779,2,16359,14308,14003,305,'87.46%','87.46%','否']);
  const t=c.centralEarlySections.find(s=>s.title==='1990太平、梧栖、龙井乡镇长地方志证据');
  a.equal(t.rows.length,4);a.deepEqual(t.rows.map(r=>r[3]),['否','否','是','否']);a.ok(c.earlyAuditGaps.some(r=>r.field==='candidate_results'));a.notEqual(c.rosterVerified,true);
 });
