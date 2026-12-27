@@ -46,6 +46,10 @@ for id,d in ds.items():
   assert (c['candidate_name_official'],c['gender'],c['party_name_official'],c['votes'],c['elected_official'],c['incumbent_at_election'])==(name,gender,mp[party],v,won,inc),(county,r,c)
   assert Decimal(rate[:-1])==(Decimal(v)*100/Decimal(d['valid_votes'])).quantize(Decimal('0.01'),rounding=ROUND_HALF_UP)
   expected.append(dict(candidacyId=c['candidacy_id'],contestId=id,ballot=n,name=name,gender=gender,party=mp[party],originalParty=party,votes=v,rate=rate,elected=won,incumbent=inc,workbookRow=index,originalTCRow=n))
+  # Preserve the exact official glyph and the project's independently documented display name.
+  if c['candidacy_id']=='mayor:63000:004':
+   assert name=='蕭文乾' and c['candidate_name']=='萧文乾'
+   expected[-1]['displayName']='萧文乾'
  pr,prof=profiles[county];stats=[number(prof[j]) for j in [2,9,10,11]];fs=['registered_voters','ballots_cast','valid_votes','invalid_votes']
  assert stats==[d[f] for f in fs]==[number(v) for v in scs[0][1:5]]
  if code=='65000':assert d.get('turnout_source') is None

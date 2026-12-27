@@ -216,6 +216,7 @@
  versions['history-provincial-council.js']+='-provincial1994-continuity-v1';
  versions['history-coverage.js']+='-provincial1994-continuity-v1';
  versions['history-coverage.js']+='-lienchiang2026-source-replay-v1';
+ versions['history-coverage.js']+='-taipei2026-protected-mayor-name-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
