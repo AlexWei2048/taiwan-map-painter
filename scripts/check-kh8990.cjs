@@ -13,7 +13,11 @@ const load=(office,year,change=()=>{})=>C.loadEarlyLocalCoverage(office,year,nor
  assert.equal(k.status,'core');
  assert.equal(k.earlyMayor1989[0].candidates[0].party,'無黨籍');
  assert.equal(k.townRows,81);
- assert.equal(m.all.metrics.find(r=>r.label==='推荐政党').complete,54);
+ assert.equal(m.all.metrics.find(r=>r.label==='推荐政党').complete,55);
+ const ph=m.counties.find(e=>e.county==='澎湖县');
+ assert.equal(ph.status,'core');
+ assert.equal(ph.earlyMayor1989[0].candidates[0].party,'中國國民黨');
+ await assert.rejects(load('mayor',1989,(d,p)=>{if(p.endsWith('penghu-1989-nomination.json'))d.nomination=null;}),/提名资料/);
  assert.equal(m.all.status,'conflict');
  assert.equal(h.status,'partial_verified');
  assert.equal(h.rosterVerified,false);
