@@ -9,9 +9,10 @@ test('Yilan source link uses the showArchive year and never blocks later coverag
  const loop=scope.split('\n').find(x=>x.includes('for(const file of entry.verificationReports'));
  assert.ok(loop);
  const element=(tag,val)=>({tag,val,children:[],append(...a){this.children.push(...a)}});
- const render=new Function('entry','year','office','detail','element','yilan2005PostElectionPath',loop);
+ const marchPath='sources/history-expansion/research/1989-legislative-march-scope-notice/raw/march-notice.pdf';assert.ok(code.includes(`const legislative1989MarchNoticePath='${marchPath}'`));
+ const render=new Function('entry','year','office','detail','element','yilan2005PostElectionPath','legislative1989MarchNoticePath',loop);
  const entry={county:'宜兰县',verificationReports:[file],postElectionEvents:[{},{}]};
- const run=(q=entry,year=2006,office='council')=>{const detail=element('div');render(q,year,office,detail,element,file);return detail.children[0].children};
+ const run=(q=entry,year=2006,office='council')=>{const detail=element('div');render(q,year,office,detail,element,file,marchPath);return detail.children[0].children};
  const link=run()[2];assert.equal(link.val,'中选会第375次会议原件（第2–4页）');assert.match(link.href,/9db403a2-8f94-4ae6-8c39-3d2c3439485d[.]pdf#page=2$/);assert.equal(link.rel,'noopener noreferrer');
  for(const x of [run(entry,2005),run({...entry,county:'花莲县'}),run(entry,2006,'township'),run({...entry,postElectionEvents:[{}]})])assert.equal(x.length,1);
 });

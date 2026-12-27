@@ -23,6 +23,12 @@ test('1994 Keelung Wu Bao-yu: exact scope, one gender value and identity evidenc
  assert.equal(data.districts.find(d=>d.county==='基隆市'&&d.number===7).candidates.find(c=>c[0]===9)[4],'');
  const restored=structuredClone(data), rd=restored.districts.find(d=>d.county==='基隆市'&&d.number===4);
  rd.candidates.find(c=>c[0]===10)[4]='';delete rd.gender_sources['10'];
+ // Preserve the original Wu Bao-yu isolation check across the independently verified Tainan career additions.
+ for(const [district,number,name,votes] of [[3,7,'楊麗玉',8024],[9,17,'陳特清',6487],[10,2,'施重男',7205],[10,4,'王敏星',7429]]){
+  const d=restored.districts.find(x=>x.county==='臺南縣'&&x.number===district),s=d.incumbent_sources[number];
+  assert.equal(s.value,false);assert.equal(s.original_name,name);assert.equal(s.votes,votes);assert.equal(s.ballot_number,number);
+  delete d.incumbent_sources[number];
+ }
  const raw=Buffer.from(JSON.stringify(restored,null,2)+'\n');
  assert.equal(crypto.createHash('sha1').update(`blob ${raw.length}\0`).update(raw).digest('hex'),evidence.baseDataBlob);
 });

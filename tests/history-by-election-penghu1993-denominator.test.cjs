@@ -9,7 +9,10 @@ test('1993 Penghu county denominator corroboration is isolated from the unresolv
  a.equal(v.electorate,e.countyObservation.registeredVoters);a.equal(v.reportedTurnoutPercent,e.countyObservation.reportedTurnoutPercent);
  a.deepEqual([v.electorate,v.reportedTurnoutPercent],[63902,64.22]);a.equal(Math.round(10000*p.ballots/v.electorate)/100,64.22);
  a.deepEqual(p.electorateConflict,{countyAsPrinted:63902,townSum:64172});
- a.deepEqual(gazette[key].partial_turnout,p);a.deepEqual(gazette[key].partial_town_results,row.partial_town_results);
+ const original=structuredClone(p);
+ a.deepEqual(v.independentReview,{date:'2026-12-27',evidenceReport:'reports/research-handoffs/20261227-open-pr-423-561-664-original-replay.json',originalsVerified:3,printedRowsVerified:107,printedCandidateVoteObservations:214,countyTownElectorateDiscrepancy:270,officialSignedReturnLocated:false,scope:'original newspaper and county gazetteer exact retained fingerprints; no denominator or candidate-vote promotion'});
+ delete original.countyLevelReview.independentReview;
+ a.deepEqual(gazette[key].partial_turnout,original);a.deepEqual(gazette[key].partial_town_results,row.partial_town_results);
  a.equal(By.completeness(manifest).records.find(c=>c.id===key).status,'conflict');
  for(const id of e.taskIds){a.equal(ledger.tasks[id].state,'pending');a.equal(ledger.tasks[id].evidenceReport,v.evidenceReport);}
  for(const mutate of [q=>q.electorate++,q=>q.reportedTurnoutPercent=63.95,q=>q.source='https://example.org/']){const clone=structuredClone(manifest);mutate(clone.contests.find(c=>c.id===key).partial_turnout.countyLevelReview);a.ok(By.validate(clone).some(x=>x.includes(key)));}
