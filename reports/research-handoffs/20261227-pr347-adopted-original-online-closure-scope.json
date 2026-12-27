@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 1,
+  "number": 347,
+  "retainedHead": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
+  "proofCandidate": "27ca0145ed66a66b6d489867abf78b4b49c2465f",
+  "currentPublishedMain": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+  "originalPRBody": "新增中选会1989-03-06第23796号选区划分公告，司法院公报第31卷第4期印32–33页。原件确认21个省辖县市的法定编号与台北、原高雄4区27个历史行政区归属，25区均与同届9月公告 #175 及既有候选档案一致。只提交3月源证、25区提取、复验脚本与23任务映射；不重复 #175 的席次、妇保，也不把福建联合选区说成3月逐列。3项项目回归与独立对账通过。仅研究交接，不改 main 或部署。",
+  "originalFilesExact": 9,
+  "scope": "Original March 1989 textual notice source, 25 district areas and 27 historical city component texts, independent original archive/main equivalence and actual live source link only. No legal GIS geometry or numeric data adoption.",
+  "sourceArchive": {
+    "blob": "07818322024ce3f8f8112c33f223930a349fe43d",
+    "bytes": 96804,
+    "officiallyOriginated": true,
+    "directSourceHTTP": 503,
+    "rootVerifiedOnlineByteEquality": true
+  },
+  "scopeReplay": {
+    "same": true,
+    "a": {
+      "runtime": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "source": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354"
+    },
+    "b": {
+      "runtime": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "source": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354"
+    }
+  },
+  "online": {
+    "observer": "release executor independent actual browser and byte verification reported",
+    "scope": "云林1989历史数据完整度",
+    "exactUniqueSourceLink": true,
+    "archivedOriginalHref": "sources/history-expansion/research/1989-legislative-march-scope-notice/raw/march-notice.pdf",
+    "publicFilesExact": "85/85",
+    "release": {
+      "releasePR": 1403,
+      "releaseHead": "f80164251b4e5ef1e133d1bd2d22c0dadb2e9879",
+      "mergeSha": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+      "regressionRun": 52054170393,
+      "visualRun": 52054170412,
+      "pagesRun": 52056477083,
+      "verifyLiveRun": 52056479058
+    },
+    "dispatcherRun": 52056740875
+  },
+  "taskRetention": {
+    "count": 23,
+    "originalPriorProofFullRowsExact": true,
+    "currentPublishedQueueBlob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+    "preGenerationCandidateQueueBlob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+    "publishedCandidateRowsExact": true,
+    "pendingRecords": [
+      {
+        "taskId": "17d4ab40f7a7b4e62a36c0f8",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "桃园市／桃园县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "1aeb45ca3509cca7b965dd25",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "彰化县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "22f179eb168224e08d1d1432",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "原台中县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "2f591360b6b11bc283960542",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "新竹市",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "3298057d17ecead11ab2642c",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "南投县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "46e27e49f73d5c383eae9800",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "原高雄市",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "48446bc0c3ce64762d875c09",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "新竹县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "5030117d796e612d214b329b",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "云林县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "56cbf56fb1dbf5c56e6a3f9b",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "宜兰县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "6bf14157ff456006ceb08ef2",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "台北市",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": {
+          "checkedAt": "2026-12-07",
+          "state": "unresolved",
+          "researchPRs": [
+            300
+          ],
+          "checkedSources": [
+            {
+              "url": "https://www-ws.gov.taipei/001/Upload/public/Attachment/17414323280.pdf#page=12",
+              "locator": "reports/research-handoffs/20261207-legislative1989-taipei-296-299-300-302.json",
+              "access": "区志正文及六份公开履历复阅，区志截图失败；市志原件未重取"
+            }
+          ],
+          "decision": "区志正文复阅确认两区16个当时行政区及12位当选姓名；六人官方履历明确性别已补。市志原件未取到，回顾表18000票差及妇保1/2异文保留，不覆盖票数、不认证法定边界或完整名录。",
+          "acceptance": "仅部分证据，保留未核字段与法定原始公告任务。"
+        },
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "76f18cae415dd544d2379582",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "原台南县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "9b00342bc5347b73ffd513eb",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "台东县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "b3b221b8569221083a51167d",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "原台南市",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "be6c51f9503a03faa812bbd4",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "嘉义县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "bf21cbe876b3b3a5f94064d5",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "屏东县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "bf6fa5bf8c0f8ac8dc0979d2",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "bfb613cfcad9fe97796f02c8",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "花莲县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "cb7888435417f7232c8571f3",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "基隆市",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "cf14adba07a873152dedb594",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "原台中市",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "d6160cea80444f28ad350e19",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "新北市／台北县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "dcb270c75bdccf282567d36a",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "原高雄县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "e58ee4e8826503045c2352c1",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "苗栗县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "e8d39cb57d970084faff5da4",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "嘉义市",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      }
+    ],
+    "finalGeneratedRequirement": "All 23 exact record IDs with full records unchanged, pending verification, compare before updating ledger/closing."
+  },
+  "pins": [
+    {
+      "kind": "rule",
+      "path": "AGENTS.md",
+      "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/election-data-standard.md",
+      "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+    },
+    {
+      "kind": "rule",
+      "path": "config/election-data-requirements.json",
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/collaboration-v2.md",
+      "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/release-process.md",
+      "blob": "5c25a32088775c46af8451c880e0115337442b66"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/village-elections.md",
+      "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+    },
+    {
+      "kind": "rule",
+      "path": "scripts/pr_review_cache.py",
+      "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+    },
+    {
+      "kind": "audit",
+      "path": "reports/research-handoffs/20261207-legislative-1989-march-scope-notice.md",
+      "blob": "f25d738bccef0b960b39da1027f14c6c5f33b7e5"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/raw/march-notice.pdf",
+      "blob": "07818322024ce3f8f8112c33f223930a349fe43d"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/regions.csv",
+      "blob": "5fd769f50e7a0c6d29ec0b9b63176a831eac8a64"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/remaining.json",
+      "blob": "56007c6ceaf3edbbc70228d17feff3c0d787075b"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/research-package.json",
+      "blob": "3c9faee1474b066108be1b7ea5d2e56376ea8724"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/scope-archive.json",
+      "blob": "cbc26ede09bfcb572b924658c72d374dfa708f44"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/september-fixed-comparison.csv",
+      "blob": "a8373e5e1fef076530bf30a120dab037729da567"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/source.json",
+      "blob": "3fa26cd4fa556d9c65141988ffaf6b3fe3b58312"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/verify.py",
+      "blob": "07de3a945f6947306d5896c8c5596614bd31d72b"
+    },
+    {
+      "kind": "audit",
+      "path": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json",
+      "blob": "98052d0867ba1212cf71dffa83b1729e43d27b7c"
+    },
+    {
+      "kind": "production",
+      "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+      "blob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354"
+    },
+    {
+      "kind": "runtime",
+      "path": "history-coverage.js",
+      "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+    },
+    {
+      "kind": "audit",
+      "path": "reports/research-handoffs/20261227-pr347-march-original-deliverable-narrow-proof.json",
+      "blob": "d292f0927bae5a8cd836a63974dbdbacc7d0420d"
+    },
+    {
+      "kind": "audit",
+      "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+      "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59"
+    },
+    {
+      "kind": "audit",
+      "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+      "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97"
+    }
+  ],
+  "decision": "Eligible narrowed original research scope closure through existing guarded dispatcher only after final generated queue check and current-main protected verification. Keep all 23 tasks pending, no closure or progress claim for underlying geometry; no task decrement attributed to #347.",
+  "exclusions": [
+    "No fresh direct judicial PDFs, 503 both; actual exact officially-originated archived PDF visually reread, and fixed September comparison bytes matched existing official extraction.",
+    "No March enumeration of Fujian joint constituency, minority or occupational groups; September scope independently retained.",
+    "23 boundary_verification tasks all pending and byte/deep-equal; no legal geometry, ticket, result, seat, rate or task count promoted.",
+    "This scope validates extant formal district names against original archive; 27 city components are archive text corroboration, not asserted loaded legal GIS boundaries or direct March runtime source link."
+  ]
+}

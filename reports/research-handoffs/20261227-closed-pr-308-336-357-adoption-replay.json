@@ -1,0 +1,1129 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-27",
+  "latestMain": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+  "candidateBase": "f80164251b4e5ef1e133d1bd2d22c0dadb2e9879",
+  "priorPublished": {
+    "releasePR": 1402,
+    "releaseHead": "73a3e511a1330ad9d7703a162743ae8ee3e55f41",
+    "mergeSha": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+    "regressionRun": 52048916319,
+    "visualRun": 52048916427,
+    "pagesRun": 52051282514,
+    "verifyLiveRun": 52051284655
+  },
+  "originalSourcePRs": [
+    {
+      "number": 308,
+      "head": "1cd1690626fb46048a0148dbd8bcbedf6f323150",
+      "githubState": "Closed",
+      "merged": false,
+      "files": [
+        {
+          "path": "reports/research-handoffs/1998-hualien-wanrong-plains-election-scope.md",
+          "originalBlob": "a32009def8d649ad6bed3c142118d150f9054170",
+          "mainBlob": null
+        },
+        {
+          "path": "sources/history-expansion/research/1998-hualien-wanrong-plains-election-scope/findings.json",
+          "originalBlob": "fdaa1239ca4d9868931b116a9f5931057cc761d5",
+          "mainBlob": null
+        },
+        {
+          "path": "sources/history-expansion/research/1998-hualien-wanrong-plains-election-scope/nccu-town-votes.csv",
+          "originalBlob": "3c91f6d8b46214e244d73daad08e644a6b75165a",
+          "mainBlob": null
+        },
+        {
+          "path": "sources/history-expansion/research/1998-hualien-wanrong-plains-election-scope/verify.py",
+          "originalBlob": "1c0a413c78585acefae995a73b28e40e256cc727",
+          "mainBlob": null
+        }
+      ]
+    },
+    {
+      "number": 336,
+      "head": "e4a05ba37f40e230c941a8a80a9920f9c4d1b4d3",
+      "githubState": "Closed",
+      "merged": false,
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261207-kaohsiung2004-ballot-identities-douliu2008.md",
+          "originalBlob": "7f8449d768a9ff1dd3653214acb6d4ca7da89e1e",
+          "mainBlob": "7f8449d768a9ff1dd3653214acb6d4ca7da89e1e"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/kaohsiung-candidate-numbers.csv",
+          "originalBlob": "41aa95a0bf571d72b448e67a882978c2239a6d92",
+          "mainBlob": "41aa95a0bf571d72b448e67a882978c2239a6d92"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/other-evidence.json",
+          "originalBlob": "0f898a263a0ce4e69aff2a60785ece1927ffcb21",
+          "mainBlob": "0f898a263a0ce4e69aff2a60785ece1927ffcb21"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/verify.py",
+          "originalBlob": "c7a04f1cca5630a9796d1c2145752009ff87be52",
+          "mainBlob": "c7a04f1cca5630a9796d1c2145752009ff87be52"
+        }
+      ]
+    },
+    {
+      "number": 357,
+      "head": "4099dc10e6b94709cec446619d5dd9836754f3d5",
+      "githubState": "Closed",
+      "merged": false,
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261207-taipei2026-winner-notice-glyph-adjudication.md",
+          "originalBlob": "d36d8bc16682f1e573215e4dccc3569647cb2e75",
+          "mainBlob": "d36d8bc16682f1e573215e4dccc3569647cb2e75"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-council-winner-name-variants/evidence.json",
+          "originalBlob": "e68b9e6eb2e9d757223cb76cb363480dbbb106d1",
+          "mainBlob": "e68b9e6eb2e9d757223cb76cb363480dbbb106d1"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-council-winner-name-variants/verify.py",
+          "originalBlob": "51381362b01a13055fca88b9999d27784fea4b50",
+          "mainBlob": "51381362b01a13055fca88b9999d27784fea4b50"
+        }
+      ]
+    }
+  ],
+  "directSources": {
+    "308": {
+      "direct": [
+        {
+          "key": "profiles_D_hl",
+          "bytes": 7208,
+          "sha256": "a2b6c5d8e04b7f1ac17c1783bd65851c90f86e562cc2166df9b5f63ce582d6e0",
+          "http": 200,
+          "exactOriginal": true
+        },
+        {
+          "key": "profiles_A_hl",
+          "bytes": 1704,
+          "sha256": "d428dd8615ab3fcb27b420d31ac5abbaa2df7355c50146b8c16988d6ea5ee7e7",
+          "http": 200,
+          "exactOriginal": true
+        },
+        {
+          "key": "tickets_D_hl",
+          "bytes": 44299,
+          "sha256": "27069ae6e068a81d8f186c8fcd28fecf7cbe835fa3323d8f9e4c9737e3f4483b",
+          "http": 200,
+          "exactOriginal": true
+        },
+        {
+          "key": "profiles_D_hc",
+          "bytes": 7171,
+          "sha256": "a9f671634fbe6a879c3783aa90b7ac212dd0945196c77200dcd1efee103389ea",
+          "http": 200,
+          "exactOriginal": true
+        }
+      ],
+      "nccu7": {
+        "http": 200,
+        "bytes": 9818,
+        "sha256": "9b6d3e7ce482e958468a7f64b011dde407df4a8b3a75c93229436ee455cac955",
+        "semanticRowsExact": 28
+      },
+      "nccu6": {
+        "http": 503,
+        "retry": "timeout",
+        "retainedOriginalRows": "existing 45 exact original research rows stored in official report, not fresh independent retrieval"
+      },
+      "rawCEC": {
+        "district6": [
+          14496,
+          8417,
+          8273,
+          144
+        ],
+        "district7": [
+          10538,
+          5407,
+          5255,
+          152
+        ],
+        "rawTownSum6": [
+          14408,
+          8369,
+          8234,
+          135
+        ],
+        "rawTownSum7": [
+          10626,
+          5455,
+          5294,
+          161
+        ],
+        "wanrongGroup": "07",
+        "wanrongCode": "009/120",
+        "wanrongCounts": [
+          88,
+          48,
+          39,
+          9
+        ],
+        "rawTickets6": 36,
+        "rawTickets7": 28,
+        "rawWanrongTicketRows": 0,
+        "baoshang": [
+          6,
+          7,
+          5,
+          2
+        ]
+      }
+    },
+    "336": {
+      "dynamicPages": [
+        {
+          "key": "pfpBallot",
+          "http": 200,
+          "bytes": 18997,
+          "sha256": "9b0a02607dc88642e369b8324d7f3a885a149bdfe95506c03d138804a75eda59",
+          "semanticFourBallotRowsExact": true
+        },
+        {
+          "key": "pfpNomination",
+          "http": 200,
+          "bytes": 18912,
+          "sha256": "3fe715a5078a01f3cd90115e03b78d5e903a29f738b549b640ba2f6fec349b09",
+          "semanticFourNominationRowsExact": true
+        }
+      ],
+      "directPDF": [
+        {
+          "key": "chouGazette",
+          "http": 200,
+          "bytes": 1094964,
+          "sha256": "853592bfb9ab4981969d487556da627265481806f4f9b68452a21e5bc271e3cb",
+          "exactOriginal": true
+        },
+        {
+          "key": "kaoGazette",
+          "http": 200,
+          "bytes": 8871019,
+          "sha256": "79ff658b873a4cf32d9e90c92e4c1e6c0b7afe60c2f5a94a6295194538efd693",
+          "exactOriginal": true
+        },
+        {
+          "key": "cecQuota",
+          "http": 200,
+          "bytes": 958541,
+          "sha256": "34f27329c2bbef400367f9ab0352ee89b7fe6f2d475764f0ad847a38ee7694bd",
+          "exactOriginal": true
+        }
+      ],
+      "visualQuotaP13": "中選一字第0933100197號, 2004-05-26, 第3選區應補選名額四人",
+      "chouText": "2014 D1 #7 周秀月 女，经历明确斗六市第8届市长补选未当选",
+      "kaoVisual": "2001 云林第2号高孟定男，后届号次不移填",
+      "kuoCampaignCardFrontAndUnfolded": "direct timeout; do not certify new fetch, keep previous archival variants"
+    },
+    "357": {
+      "directPDF": [
+        {
+          "key": "signed.pdf",
+          "http": 200,
+          "bytes": 9546184,
+          "sha256": "85b21ca85709291a99fb5ae6f2be82aae14a9b4db69020d9f9b9dd349b9866a9",
+          "exactOriginal": true
+        },
+        {
+          "key": "city.pdf",
+          "http": 200,
+          "bytes": 1140445,
+          "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+          "exactOriginal": true
+        },
+        {
+          "key": "candidate.pdf",
+          "http": 200,
+          "bytes": 128133,
+          "sha256": "dfb41efa7a213fe6b55dff1999e98468d64f048dd2e8d9b5577b56358cc31ff2",
+          "exactOriginal": true
+        },
+        {
+          "key": "g2.pdf",
+          "http": 200,
+          "bytes": 1353449,
+          "sha256": "a134c778000709ae79cd8d640700bb45b58fe0e39d03d808a181155d3a061a64",
+          "exactOriginal": true
+        },
+        {
+          "key": "g8.pdf",
+          "http": 200,
+          "bytes": 700705,
+          "sha256": "10cceb84bfb85cd75059884f17ec4a173f1b6ac11c8217a712e7b460fd8a5fb1",
+          "exactOriginal": true
+        }
+      ],
+      "signedVisualP3P4": [
+        "關枚莎 23808 女 中国国民党",
+        "李傳鈺婷 2083 女 中国国民党"
+      ],
+      "cityAndCandidateAndGazetteText": [
+        "闕枚莎",
+        "李傅鈺婷"
+      ],
+      "additionalTaichung2024TotalOnlyPDF": "direct timeout; no fresh proof; village task retained"
+    }
+  },
+  "scopeProofs": {
+    "308": {
+      "originalFindingsAnd73RowsExactInAdoptionReport": true,
+      "current": {
+        "out": [
+          {
+            "id": "1998-council:花莲县:plains:第6选举区",
+            "scope": [
+              "万荣乡",
+              "丰滨乡",
+              "光复乡",
+              "凤林镇",
+              "寿丰乡"
+            ],
+            "prior": [
+              "丰滨乡",
+              "光复乡",
+              "凤林镇",
+              "寿丰乡"
+            ],
+            "wanrong": true,
+            "rows": 45,
+            "exact": true,
+            "stats": [
+              14496,
+              8417,
+              8273,
+              144
+            ],
+            "rawFieldExact": true
+          },
+          {
+            "id": "1998-council:花莲县:plains:第7选举区",
+            "scope": [
+              "卓溪乡",
+              "富里乡",
+              "玉里镇",
+              "瑞穗乡"
+            ],
+            "prior": [
+              "万荣乡",
+              "卓溪乡",
+              "富里乡",
+              "玉里镇",
+              "瑞穗乡"
+            ],
+            "wanrong": false,
+            "rows": 28,
+            "exact": true,
+            "stats": [
+              10538,
+              5407,
+              5255,
+              152
+            ],
+            "rawFieldExact": true
+          }
+        ],
+        "pin": {
+          "assets/history-local-1998.json": "c48d770280f510f24869cc3ca72f2f878215abdc",
+          "assets/history-local-council-supplement.json": "2439fe951552750a1f8863257eb906e431c8e630",
+          "assets/history-council-town-1998.json": "a3b21d276e2574204735859073d311f038b341d1",
+          "sources/history-council-town-profiles-1998.json": "55974305b1df7085364e3f521c2147f1f2402f80",
+          "sources/history-council-nccu-town-verification-20261201.json": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba"
+        }
+      },
+      "candidate": {
+        "out": [
+          {
+            "id": "1998-council:花莲县:plains:第6选举区",
+            "scope": [
+              "万荣乡",
+              "丰滨乡",
+              "光复乡",
+              "凤林镇",
+              "寿丰乡"
+            ],
+            "prior": [
+              "丰滨乡",
+              "光复乡",
+              "凤林镇",
+              "寿丰乡"
+            ],
+            "wanrong": true,
+            "rows": 45,
+            "exact": true,
+            "stats": [
+              14496,
+              8417,
+              8273,
+              144
+            ],
+            "rawFieldExact": true
+          },
+          {
+            "id": "1998-council:花莲县:plains:第7选举区",
+            "scope": [
+              "卓溪乡",
+              "富里乡",
+              "玉里镇",
+              "瑞穗乡"
+            ],
+            "prior": [
+              "万荣乡",
+              "卓溪乡",
+              "富里乡",
+              "玉里镇",
+              "瑞穗乡"
+            ],
+            "wanrong": false,
+            "rows": 28,
+            "exact": true,
+            "stats": [
+              10538,
+              5407,
+              5255,
+              152
+            ],
+            "rawFieldExact": true
+          }
+        ],
+        "pin": {
+          "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+          "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "history-jianshi-recount.js": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "history-local.js": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "assets/history-local-council-supplement.json": "2439fe951552750a1f8863257eb906e431c8e630",
+          "assets/history-local-1998.json": "c48d770280f510f24869cc3ca72f2f878215abdc",
+          "assets/history-council-town-1998.json": "a3b21d276e2574204735859073d311f038b341d1",
+          "sources/history-council-town-profiles-1998.json": "55974305b1df7085364e3f521c2147f1f2402f80",
+          "sources/history-council-nccu-town-verification-20261201.json": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba"
+        }
+      },
+      "exactRelevantOutput": true,
+      "productionScope": "two regional plaintext scopes corrected by actual history-local reader; existing 73 candidate vote rows and four statistics unchanged",
+      "formalLegalGeometry": false,
+      "scopeCorrectionSource": "reports/research-handoffs/20261207-hualien98-wanrong-scope.json"
+    },
+    "336": {
+      "allExact": true,
+      "validation": [
+        [],
+        []
+      ],
+      "rows": [
+        {
+          "id": "by:council:2004-07-17:高雄市:2",
+          "name": "楊林宏",
+          "number": 5,
+          "party": "親民黨",
+          "source": "https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=567",
+          "sourceStatus": "contemporaneous-party-notice-official-roster-pending",
+          "visibleNumber": 5,
+          "exact": true
+        },
+        {
+          "id": "by:council:2004-07-17:高雄市:3",
+          "name": "曾俊傑",
+          "number": 4,
+          "party": "親民黨",
+          "source": "https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=567",
+          "sourceStatus": "contemporaneous-party-notice-official-roster-pending",
+          "visibleNumber": 4,
+          "exact": true
+        },
+        {
+          "id": "by:council:2004-07-17:高雄市:4",
+          "name": "李志宏",
+          "number": 3,
+          "party": "親民黨",
+          "source": "https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=567",
+          "sourceStatus": "contemporaneous-party-notice-official-roster-pending",
+          "visibleNumber": 3,
+          "exact": true
+        },
+        {
+          "id": "by:council:2004-07-17:高雄市:5",
+          "name": "簡吉輝",
+          "number": 11,
+          "party": "親民黨",
+          "source": "https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=567",
+          "sourceStatus": "contemporaneous-party-notice-official-roster-pending",
+          "visibleNumber": 11,
+          "exact": true
+        }
+      ],
+      "douliu": [
+        {
+          "name": "周秀月",
+          "gender": "女",
+          "votes": 3971,
+          "genderSource": "https://eebulletin.cec.gov.tw/103/12%E9%9B%B2%E6%9E%97%E7%B8%A3/%E7%B8%A3%E8%AD%B0%E5%93%A1/%E7%AC%AC1%E9%81%B8%E5%8D%80.pdf#page=1",
+          "rendered": "女",
+          "sourceVisible": true
+        },
+        {
+          "name": "高孟定",
+          "gender": "男",
+          "votes": 6407,
+          "genderSource": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%89%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/090%E5%B9%B4%E7%AC%AC5%E5%B1%86/01%E5%8D%80%E5%9F%9F/17%E9%9B%B2%E6%9E%97%E7%B8%A3/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%89%89.pdf#page=1",
+          "rendered": "男",
+          "sourceVisible": true
+        }
+      ],
+      "quota": 4,
+      "scopeMissingAll": true,
+      "numberSourceVisibleInPartialSourceList": false
+    },
+    "357": {
+      "current": {
+        "checks": 22,
+        "total": 919,
+        "allPassed": true,
+        "rows": [
+          {
+            "candidateId": "council:63000:02:003",
+            "officialName": "闕枚莎",
+            "matched": true,
+            "ballot": 1,
+            "signedVariant": "關枚莎"
+          },
+          {
+            "candidateId": "council:63000:08:001",
+            "officialName": "李傅鈺婷",
+            "matched": true,
+            "ballot": 3,
+            "signedVariant": "李傳鈺婷"
+          }
+        ]
+      },
+      "candidate": {
+        "checks": 22,
+        "total": 919,
+        "allPassed": true,
+        "rows": [
+          {
+            "candidateId": "council:63000:02:003",
+            "officialName": "闕枚莎",
+            "matched": true,
+            "ballot": 1,
+            "signedVariant": "關枚莎"
+          },
+          {
+            "candidateId": "council:63000:08:001",
+            "officialName": "李傅鈺婷",
+            "matched": true,
+            "ballot": 3,
+            "signedVariant": "李傳鈺婷"
+          }
+        ]
+      },
+      "exactRelevantOutput": true
+    }
+  },
+  "publicFiles": {
+    "reports/research-handoffs/20261207-kaohsiung2004-ballot-identities-douliu2008.md": {
+      "publicBlob": "7f8449d768a9ff1dd3653214acb6d4ca7da89e1e",
+      "main": "7f8449d768a9ff1dd3653214acb6d4ca7da89e1e"
+    },
+    "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/kaohsiung-candidate-numbers.csv": {
+      "publicBlob": "41aa95a0bf571d72b448e67a882978c2239a6d92",
+      "main": "41aa95a0bf571d72b448e67a882978c2239a6d92"
+    },
+    "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/other-evidence.json": {
+      "publicBlob": "0f898a263a0ce4e69aff2a60785ece1927ffcb21",
+      "main": "0f898a263a0ce4e69aff2a60785ece1927ffcb21"
+    },
+    "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/verify.py": {
+      "publicBlob": "c7a04f1cca5630a9796d1c2145752009ff87be52",
+      "main": "c7a04f1cca5630a9796d1c2145752009ff87be52"
+    },
+    "reports/research-handoffs/20261207-taipei2026-winner-notice-glyph-adjudication.md": {
+      "publicBlob": "d36d8bc16682f1e573215e4dccc3569647cb2e75",
+      "main": "d36d8bc16682f1e573215e4dccc3569647cb2e75"
+    },
+    "sources/history-expansion/research/2026-taipei-council-winner-name-variants/evidence.json": {
+      "publicBlob": "e68b9e6eb2e9d757223cb76cb363480dbbb106d1",
+      "main": "e68b9e6eb2e9d757223cb76cb363480dbbb106d1"
+    },
+    "sources/history-expansion/research/2026-taipei-council-winner-name-variants/verify.py": {
+      "publicBlob": "51381362b01a13055fca88b9999d27784fea4b50",
+      "main": "51381362b01a13055fca88b9999d27784fea4b50"
+    },
+    "reports/research-handoffs/20261207-hualien98-wanrong-scope.json": {
+      "publicBlob": "3313a4d952ddae912e7f70536735b6d43ee1f3c2",
+      "main": "3313a4d952ddae912e7f70536735b6d43ee1f3c2"
+    },
+    "history-local.js": {
+      "publicBlob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "main": "102ebbda962a57eae11ff3438c1f006e717533fb"
+    },
+    "assets/history-local-1998.json": {
+      "publicBlob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "main": "c48d770280f510f24869cc3ca72f2f878215abdc"
+    },
+    "assets/history-council-town-1998.json": {
+      "publicBlob": "a3b21d276e2574204735859073d311f038b341d1",
+      "main": "a3b21d276e2574204735859073d311f038b341d1"
+    },
+    "sources/history-council-town-profiles-1998.json": {
+      "publicBlob": "55974305b1df7085364e3f521c2147f1f2402f80",
+      "main": "55974305b1df7085364e3f521c2147f1f2402f80"
+    },
+    "assets/history-by-elections.json": {
+      "publicBlob": "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+      "main": "ac3d83886d485ff814ada3d9cd12d60a753f3846"
+    },
+    "history-by-election-core.js": {
+      "publicBlob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "main": "d7606b6a61b5c2fef4f8174929d04eca3acc5601"
+    },
+    "history-by-election-ui.js": {
+      "publicBlob": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+      "main": "31f1a752d232d7e72b5ab6c56f033790691c50f6"
+    },
+    "assets/history-2026.json": {
+      "publicBlob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+      "main": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+    },
+    "assets/history-2026-winner-notices.json": {
+      "publicBlob": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+      "main": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d"
+    },
+    "history-coverage.js": {
+      "publicBlob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "main": "0a1170e493886cb4135897972dd8e957c8af89e2"
+    }
+  },
+  "publicFilesExact": 18,
+  "queues": {
+    "reports/backfill-task-library.json": {
+      "liveBlob": "95ca840e545df53c28aa14efea39cf425102b9c3",
+      "candidateBlob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+      "allSelectedObjectsExact": true,
+      "retainedRecords": [
+        {
+          "taskId": "5404403b7f47ff179ee5a9a5",
+          "year": 1998,
+          "office": "council",
+          "electorate": "",
+          "level": "evidence",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "declared-source-conflict",
+          "name": "",
+          "field": "source_conflict",
+          "auditStatus": "conflict",
+          "collectionState": "not_determined",
+          "verificationState": "conflict",
+          "sources": [
+            "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA@8>:8<888888iii(("
+          ],
+          "notes": [
+            "1998年新竹县山地议员第11选区：政大原表宝山乡选举人数6、投票数7，投票率116.67%；六乡镇候选人票数、投票数、有效票、无效票已对账并补入；其余五乡镇选举人数亦已补入。仅宝山乡选举人数留空，保留原表6及冲突，待原件核实。"
+          ],
+          "conflictScope": "ancillary",
+          "priority": "P2",
+          "research": {
+            "checkedAt": "2026-12-07",
+            "state": "unresolved",
+            "researchPRs": [
+              308
+            ],
+            "checkedSources": [
+              {
+                "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/308",
+                "locator": "reports/research-handoffs/20261207-hualien98-wanrong-scope.json",
+                "access": "沿用蛋卷政大及中选会转录和指纹；本轮原网页未重取"
+              }
+            ],
+            "decision": "宝山乡原件仍为选民6、投票7；保留冲突，不填分母。",
+            "acceptance": "独立核实对应维度后再结案"
+          },
+          "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
+        },
+        {
+          "taskId": "438eea7de1dca14896040380",
+          "year": 1998,
+          "office": "council",
+          "electorate": "",
+          "level": "county",
+          "county": "花莲县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": {
+            "checkedAt": "2026-12-09",
+            "state": "unresolved",
+            "researchPRs": [
+              308,
+              535
+            ],
+            "checkedSources": [
+              {
+                "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/308",
+                "locator": "reports/research-handoffs/20261207-hualien98-wanrong-scope.json",
+                "access": "沿用蛋卷政大及中选会转录和指纹；本轮原网页未重取"
+              },
+              {
+                "url": "https://ws.ndc.gov.tw/001/administrator/10/relfile/5644/3015/0058545_1.pdf#page=79",
+                "locator": "表3-6印64页，万荣乡第6区",
+                "access": "研究转录，非当届原始划区公告"
+              }
+            ],
+            "decision": "万荣乡第6区73条候选分乡票表及两区统计的证据已归档；仅纠正展示范围，保持票数与统计不变；整县来源、地理及法定边界继续开放。；新增2001年委托报告表3-6的第6区万荣乡旁证；不重复#308的73条票表和已裁定范围。",
+            "acceptance": "当届法定原公告及历史几何继续待核。",
+            "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
+          },
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "4549db21047646b2983e042e",
+          "year": 1998,
+          "office": "council",
+          "electorate": "",
+          "level": "county",
+          "county": "花莲县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "geography_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": {
+            "checkedAt": "2026-12-07",
+            "state": "unresolved",
+            "researchPRs": [
+              308
+            ],
+            "checkedSources": [
+              {
+                "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/308",
+                "locator": "reports/research-handoffs/20261207-hualien98-wanrong-scope.json",
+                "access": "沿用蛋卷政大及中选会转录和指纹；本轮原网页未重取"
+              }
+            ],
+            "decision": "万荣乡第6区73条候选分乡票表及两区统计的证据已归档；仅纠正展示范围，保持票数与统计不变；整县来源、地理及法定边界继续开放。",
+            "acceptance": "独立核实对应维度后再结案"
+          },
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "3beff32ead8bb3c9c160990d",
+          "year": 2026,
+          "office": "council",
+          "electorate": "",
+          "level": "county",
+          "county": "台北市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "source_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        }
+      ]
+    },
+    "reports/by-election-backfill-queue.json": {
+      "liveBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "candidateBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "allSelectedObjectsExact": true,
+      "retainedRecords": [
+        {
+          "taskId": "by:township:2008-01-26:云林县:斗六市#tickets",
+          "nature": "by-election",
+          "contestId": "by:township:2008-01-26:云林县:斗六市",
+          "year": 2008,
+          "date": "2008-01-26",
+          "office": "township",
+          "county": "云林县",
+          "district": "斗六市",
+          "field": "tickets",
+          "priority": 1,
+          "missingCount": null,
+          "source": "https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1",
+          "research": {
+            "date": "2026-12-08",
+            "state": "pending",
+            "findings": "中央社叶子纲2008-01-26投票当日报道复核10392及6407票，新增周秀月3971、陈庆兴2959票，报道选举人数76886。合计23729只作报道对账，不等于正式有效票。第356次纪要第2页审定但无附件、1月29日系拟公告日。下一步追斗六市第8届市长补选选举结果清册、当选人名单、选举公报及投开票概况。；验收#336剩余高孟定性别：2001年云林公报转录男，VoteTW同届个人资料交叉吻合；原图本次未重取。陈庆兴性别已由#435验收，完整正式票表仍缺，不能关闭。 2026-12-08：#461，主聊天复阅县选委会监察小组96年第6次会议第1页文本，张和平2007-11-16辞职生效、1月26日补选；现存四人名单及此前已核离任记录一致，三名落选人均非该职位在任者。保留报道票表待正式原件。",
+            "sources": [
+              "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+              "https://web.archive.org/web/20250322013558/https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+              "https://web.cec.gov.tw/api/file/82bdd506-2d02-4e53-9f7e-ba842b0b0d7b.pdf#page=2",
+              "https://web.cec.gov.tw/api/file/54d0aeca-0c30-40df-9abe-e7d03ff1fb1b.pdf",
+              "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%89%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/090%E5%B9%B4%E7%AC%AC5%E5%B1%86/01%E5%8D%80%E5%9F%9F/17%E9%9B%B2%E6%9E%97%E7%B8%A3/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%89%89.pdf#page=1",
+              "https://votetw.com/data/candidate/%E9%AB%98%E5%AD%9F%E5%AE%9A",
+              "https://github.com/AlexWei2048/taiwan-map-painter/pull/336",
+              "https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1",
+              "https://lawplayer.com/valuable-judgment/646b8323c3e2a9cc78b3ff72",
+              "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=212775",
+              "https://github.com/AlexWei2048/taiwan-map-painter/pull/461"
+            ],
+            "acceptance": "取得2008-01-26完整正式票表和投开票概况，逐人逐项核对并保留媒体差异。"
+          },
+          "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:council:2004-07-17:高雄市:2#tickets",
+          "nature": "by-election",
+          "contestId": "by:council:2004-07-17:高雄市:2",
+          "year": 2004,
+          "date": "2004-07-17",
+          "office": "council",
+          "county": "高雄市",
+          "district": "第2选区",
+          "field": "tickets",
+          "priority": 1,
+          "missingCount": null,
+          "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+          "research": {
+            "checkedAt": "2026-12-08",
+            "state": "unresolved",
+            "researchPRs": [
+              445
+            ],
+            "checkedSources": [
+              {
+                "url": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+                "locator": "「直轄市高雄市議會第六屆議員」；议长、副议长姓名栏、议员栏及「補選」标签",
+                "access": "研究原HTML指纹及逐人复算；本轮未独立重取"
+              }
+            ],
+            "decision": "本批补齐9名参选人非现任；正式票表、统计、正式推荐待核。",
+            "acceptance": "完整候选人名录、逐人票数及当选结果对账"
+          },
+          "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:council:2004-07-17:高雄市:3#tickets",
+          "nature": "by-election",
+          "contestId": "by:council:2004-07-17:高雄市:3",
+          "year": 2004,
+          "date": "2004-07-17",
+          "office": "council",
+          "county": "高雄市",
+          "district": "第3选区",
+          "field": "tickets",
+          "priority": 1,
+          "missingCount": null,
+          "source": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
+          "research": {
+            "checkedAt": "2026-12-08",
+            "state": "unresolved",
+            "researchPRs": [
+              445
+            ],
+            "checkedSources": [
+              {
+                "url": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+                "locator": "「直轄市高雄市議會第六屆議員」；议长、副议长姓名栏、议员栏及「補選」标签",
+                "access": "研究原HTML指纹及逐人复算；本轮未独立重取"
+              }
+            ],
+            "decision": "本批补齐7名参选人非现任；正式票表、统计、正式推荐待核。",
+            "acceptance": "完整候选人名录、逐人票数及当选结果对账"
+          },
+          "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:council:2004-07-17:高雄市:4#tickets",
+          "nature": "by-election",
+          "contestId": "by:council:2004-07-17:高雄市:4",
+          "year": 2004,
+          "date": "2004-07-17",
+          "office": "council",
+          "county": "高雄市",
+          "district": "第4选区",
+          "field": "tickets",
+          "priority": 1,
+          "missingCount": null,
+          "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+          "research": {
+            "checkedAt": "2026-12-08",
+            "state": "pending",
+            "researchPRs": [
+              445
+            ],
+            "checkedSources": [
+              {
+                "url": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+                "locator": "「直轄市高雄市議會第六屆議員」；议长、副议长姓名栏、议员栏及「補選」标签",
+                "access": "研究原HTML指纹及逐人复算；本轮未独立重取"
+              }
+            ],
+            "decision": "本批补齐8名参选人非现任；正式票表、统计、正式推荐待核。",
+            "acceptance": "当届完整正式票表及四项统计；有分乡则按法定选区逐层对账。",
+            "date": "2026-12-09",
+            "researchPR": 547,
+            "findings": "#547：郭建盟：台聯候選人。作为独立的当届旁证，维持现值；不重复提交文宣裁定。 主聊天复阅民进党新闻稿；两篇票数报道直开失败，不升级为已独立核实。",
+            "sources": [
+              "https://www.dpp.org.tw/content_print/media/1469"
+            ],
+            "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json"
+          },
+          "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:council:2004-07-17:高雄市:5#tickets",
+          "nature": "by-election",
+          "contestId": "by:council:2004-07-17:高雄市:5",
+          "year": 2004,
+          "date": "2004-07-17",
+          "office": "council",
+          "county": "高雄市",
+          "district": "第5选区",
+          "field": "tickets",
+          "priority": 1,
+          "missingCount": null,
+          "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+          "research": {
+            "checkedAt": "2026-12-08",
+            "state": "pending",
+            "researchPRs": [
+              445
+            ],
+            "checkedSources": [
+              {
+                "url": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+                "locator": "「直轄市高雄市議會第六屆議員」；议长、副议长姓名栏、议员栏及「補選」标签",
+                "access": "研究原HTML指纹及逐人复算；本轮未独立重取"
+              }
+            ],
+            "decision": "本批补齐18名参选人非现任；正式票表、统计、正式推荐待核。",
+            "acceptance": "当届完整正式票表及四项统计；有分乡则按法定选区逐层对账。",
+            "date": "2026-12-09",
+            "researchPR": 547,
+            "findings": "#547：朱挺珊：10153 / 8000多票。不填正式票；须取得第5区逐人、前镇与小港分项原表。 主聊天复阅民进党新闻稿；两篇票数报道直开失败，不升级为已独立核实。",
+            "sources": [
+              "https://mil.news.sina.com.cn/2004-07-18/1107210988.html?from=wap",
+              "https://news.tvbs.com.tw/life/468359"
+            ],
+            "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json",
+            "nameAdjudication": {
+              "oldValue": "蘇峻照",
+              "value": "蘇峯照",
+              "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+              "sourceSha256": "0e253518e18b055264188fddfdc4ad5fd60d80ec2b1f6dc81c238b843a538afe",
+              "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-d5-su-name-facsimile/evidence.json",
+              "corroboration": [
+                "https://web.cec.gov.tw/api/file/4634caf5-ebe9-4617-8f28-572a7e5798cf.pdf#page=41",
+                "https://web.cec.gov.tw/api/file/e9159426-86da-4a3b-afcf-92994f4cfccc.pdf#page=1"
+              ],
+              "reviewer": "Chat",
+              "reviewedAt": "2026-12-11",
+              "reason": "蛋卷#624目验当届中选会第333次会议第10页原印为蘇峯照，原可读层蘇峻照为疑似OCR异文；本轮独立查询2014高雄市选委会同区平昌里候选人登记册第41页及9月4日登记日报，两件可读文本均为蘇峯照，作为字形旁证（非当届独立票表）。2004及2014原图截图未取，未复验SHA；政大及TaiwanVotes当届未逐项查。不迁移2014号次、推荐、性别或票数。",
+              "researchPR": 624
+            }
+          },
+          "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        }
+      ]
+    },
+    "reports/village-by-election-queue.json": {
+      "liveBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "candidateBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "allSelectedObjectsExact": true,
+      "retainedRecords": [
+        {
+          "id": "village:by:council:2024-04-13:台中市:15",
+          "office": "council",
+          "year": 2024,
+          "date": "2024-04-13",
+          "county": "台中市",
+          "district": "第15选区",
+          "ballot": "plains",
+          "state": "partial",
+          "expectedVillages": null,
+          "verifiedVillageReturns": {
+            "file": "assets/historical-by-election-returns/2024-04-13-taichung-verified-village-results.json",
+            "units": 2,
+            "voteCells": 10,
+            "statisticsFields": 8,
+            "grain": "partial_independent_whole_villages",
+            "fields": [],
+            "mapRenderable": false
+          },
+          "verifiedActualScope": {
+            "file": "reports/research-handoffs/20261221-taichung-village-scope-replay.json",
+            "scope": "two_independent_villages_only_no_combined_values",
+            "fields": [],
+            "mapRenderable": false
+          },
+          "fields": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ]
+        },
+        {
+          "id": "village:by:township:2008-01-26:云林县:斗六市",
+          "office": "township",
+          "year": 2008,
+          "date": "2008-01-26",
+          "county": "云林县",
+          "district": "斗六市",
+          "ballot": "regional",
+          "state": "missing",
+          "expectedVillages": null,
+          "fields": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ]
+        },
+        {
+          "id": "village:by:council:2004-07-17:高雄市:5",
+          "office": "council",
+          "year": 2004,
+          "date": "2004-07-17",
+          "county": "高雄市",
+          "district": "第5选区",
+          "ballot": "regional",
+          "state": "missing",
+          "expectedVillages": null,
+          "fields": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ]
+        },
+        {
+          "id": "village:by:council:2004-07-17:高雄市:4",
+          "office": "council",
+          "year": 2004,
+          "date": "2004-07-17",
+          "county": "高雄市",
+          "district": "第4选区",
+          "ballot": "regional",
+          "state": "missing",
+          "expectedVillages": null,
+          "fields": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ]
+        },
+        {
+          "id": "village:by:council:2004-07-17:高雄市:3",
+          "office": "council",
+          "year": 2004,
+          "date": "2004-07-17",
+          "county": "高雄市",
+          "district": "第3选区",
+          "ballot": "regional",
+          "state": "missing",
+          "expectedVillages": null,
+          "fields": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ]
+        },
+        {
+          "id": "village:by:council:2004-07-17:高雄市:2",
+          "office": "council",
+          "year": 2004,
+          "date": "2004-07-17",
+          "county": "高雄市",
+          "district": "第2选区",
+          "ballot": "regional",
+          "state": "missing",
+          "expectedVillages": null,
+          "fields": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ]
+        }
+      ]
+    }
+  },
+  "claims": {
+    "priorAdoptedScopesVerified": 3,
+    "newVotes": 0,
+    "newStatistics": 0,
+    "newCandidateFields": 0,
+    "newLegalGeometry": 0,
+    "taskDelta": 0,
+    "closedPRDelta": 0
+  },
+  "limitations": [
+    "#308 NCCU D6 direct 503/retry timeout; actual integrated original transcript 45 rows exact, direct CEC source group mismatch and missing ticket observations retained. No legal scope notice or geometry claimed. #308 original archived files absent current main, #309 exact merged adoption report reproduces original findings+73 rows and fixed head.",
+    "#336 4 candidate numbers are sourced to party notice, not formal election commission roster. Dynamic web hash differed but actual rows re-read exact. Each number displayed in actual partial table; numberSource not currently displayed in source link list, so no direct-source-link adoption credit. D4 campaign card direct timeout; keep prior party metadata provenance. All five complete original results still missing.",
+    "#357 signed visual variants both preserved; companion PDF and official registration & gazettes corroborate current official names, no administrative correction claimed. Additional 2024 Taichung single-page PDF fresh retrieval timed out, retain village task. Broad Taipei source verification remains open."
+  ],
+  "candidatePins": {
+    "reports/research-handoffs/20261207-taipei2026-winner-notice-glyph-adjudication.md": "d36d8bc16682f1e573215e4dccc3569647cb2e75",
+    "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/verify.py": "c7a04f1cca5630a9796d1c2145752009ff87be52",
+    "reports/research-handoffs/20261207-kaohsiung2004-ballot-identities-douliu2008.md": "7f8449d768a9ff1dd3653214acb6d4ca7da89e1e",
+    "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/kaohsiung-candidate-numbers.csv": "41aa95a0bf571d72b448e67a882978c2239a6d92",
+    "sources/history-expansion/research/2026-taipei-council-winner-name-variants/evidence.json": "e68b9e6eb2e9d757223cb76cb363480dbbb106d1",
+    "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/other-evidence.json": "0f898a263a0ce4e69aff2a60785ece1927ffcb21",
+    "reports/research-handoffs/20261207-hualien98-wanrong-scope.json": "3313a4d952ddae912e7f70536735b6d43ee1f3c2",
+    "sources/history-expansion/research/2026-taipei-council-winner-name-variants/verify.py": "51381362b01a13055fca88b9999d27784fea4b50",
+    "sources/history-council-town-profiles-1998.json": "55974305b1df7085364e3f521c2147f1f2402f80",
+    "history-local.js": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+    "assets/history-council-town-1998.json": "a3b21d276e2574204735859073d311f038b341d1",
+    "assets/history-local-1998.json": "c48d770280f510f24869cc3ca72f2f878215abdc",
+    "history-by-election-ui.js": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+    "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+    "history-coverage.js": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+    "assets/history-by-elections.json": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+    "history-by-election-core.js": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+    "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+  }
+}

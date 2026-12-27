@@ -6806,7 +6806,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261207-taitung-310-311-acceptance.md",
@@ -8777,14 +8777,14 @@
     {
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewedAtMain": "95c7c6627f861b3c7cbdd3566fb7ccb0ea475d1f",
+      "reviewedAtMain": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
       "disposition": "verified",
-      "closureApproved": false,
+      "closureApproved": true,
       "freezeApproved": false,
       "number": 347,
       "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
-      "reviewId": "20261221-pr347-live-archive-proof-0600",
-      "scope": "research_archive",
+      "reviewId": "20261227-pr347-original-march-source-link-online-narrow-closure",
+      "scope": "data",
       "taskKeys": [
         "regular:17d4ab40f7a7b4e62a36c0f8",
         "regular:1aeb45ca3509cca7b965dd25",
@@ -8808,7 +8808,8 @@
         "regular:d6160cea80444f28ad350e19",
         "regular:dcb270c75bdccf282567d36a",
         "regular:e58ee4e8826503045c2352c1",
-        "regular:e8d39cb57d970084faff5da4"
+        "regular:e8d39cb57d970084faff5da4",
+        "supplemental:1989-03-06:legislative:regional:march-notice-runtime-source-link"
       ],
       "remaining": [],
       "dependencies": [
@@ -8840,7 +8841,7 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
         },
         {
           "kind": "rule",
@@ -8896,6 +8897,36 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json",
           "blob": "98052d0867ba1212cf71dffa83b1729e43d27b7c"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-pr347-march-original-deliverable-narrow-proof.json",
+          "blob": "d292f0927bae5a8cd836a63974dbdbacc7d0420d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-pr347-adopted-original-online-closure-scope.json",
+          "blob": "beb413c395bf583435c346dd83adb695038c89d6"
         }
       ],
       "review": {
@@ -8926,12 +8957,81 @@
         "districtScopesMatched": 25,
         "citySubdivisions": 27,
         "netNew": 0,
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json"
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json",
+        "proof": "reports/research-handoffs/20261227-pr347-march-original-deliverable-narrow-proof.json",
+        "formalScope": "25 scope labels textual verified and 27 city parts; original source link deployed and actual browser verified. No map boundaries or numerical fields promoted.",
+        "currentMarchSourceRuntimeLink": "online-verified",
+        "actualPublic": "85/85 public exact; one unique Yunlin 1989 exact archived-original link verified by release executor",
+        "retainedTaskKeys": [
+          "17d4ab40f7a7b4e62a36c0f8",
+          "1aeb45ca3509cca7b965dd25",
+          "22f179eb168224e08d1d1432",
+          "2f591360b6b11bc283960542",
+          "3298057d17ecead11ab2642c",
+          "46e27e49f73d5c383eae9800",
+          "48446bc0c3ce64762d875c09",
+          "5030117d796e612d214b329b",
+          "56cbf56fb1dbf5c56e6a3f9b",
+          "6bf14157ff456006ceb08ef2",
+          "76f18cae415dd544d2379582",
+          "9b00342bc5347b73ffd513eb",
+          "b3b221b8569221083a51167d",
+          "be6c51f9503a03faa812bbd4",
+          "bf21cbe876b3b3a5f94064d5",
+          "bf6fa5bf8c0f8ac8dc0979d2",
+          "bfb613cfcad9fe97796f02c8",
+          "cb7888435417f7232c8571f3",
+          "cf14adba07a873152dedb594",
+          "d6160cea80444f28ad350e19",
+          "dcb270c75bdccf282567d36a",
+          "e58ee4e8826503045c2352c1",
+          "e8d39cb57d970084faff5da4"
+        ],
+        "taskDelta": 0
       },
       "exclusions": [
-        "三月公告不逐列福建、少数民族及职业团体；法定文字证据不构成几何边界，23项任务不结案。"
+        "No fresh direct judicial PDFs, 503 both; actual exact officially-originated archived PDF visually reread, and fixed September comparison bytes matched existing official extraction.",
+        "No March enumeration of Fujian joint constituency, minority or occupational groups; September scope independently retained.",
+        "23 boundary_verification tasks all pending and byte/deep-equal; no legal geometry, ticket, result, seat, rate or task count promoted.",
+        "This scope validates extant formal district names against original archive; 27 city components are archive text corroboration, not asserted loaded legal GIS boundaries or direct March runtime source link.",
+        "Original source delivery complete; all 23 separate pending county legal-boundary tasks retained unchanged, not treated as PR delivery remainder. Final generated task retention proof must be added before controlled closure."
       ],
       "release": {
+        "releasePR": 1403,
+        "releaseHead": "f80164251b4e5ef1e133d1bd2d22c0dadb2e9879",
+        "mergeSha": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+        "regressionRun": 52054170393,
+        "visualRun": 52054170412,
+        "pagesRun": 52056477083,
+        "verifyLiveRun": 52056479058
+      },
+      "retainedTaskKeys": [
+        "17d4ab40f7a7b4e62a36c0f8",
+        "1aeb45ca3509cca7b965dd25",
+        "22f179eb168224e08d1d1432",
+        "2f591360b6b11bc283960542",
+        "3298057d17ecead11ab2642c",
+        "46e27e49f73d5c383eae9800",
+        "48446bc0c3ce64762d875c09",
+        "5030117d796e612d214b329b",
+        "56cbf56fb1dbf5c56e6a3f9b",
+        "6bf14157ff456006ceb08ef2",
+        "76f18cae415dd544d2379582",
+        "9b00342bc5347b73ffd513eb",
+        "b3b221b8569221083a51167d",
+        "be6c51f9503a03faa812bbd4",
+        "bf21cbe876b3b3a5f94064d5",
+        "bf6fa5bf8c0f8ac8dc0979d2",
+        "bfb613cfcad9fe97796f02c8",
+        "cb7888435417f7232c8571f3",
+        "cf14adba07a873152dedb594",
+        "d6160cea80444f28ad350e19",
+        "dcb270c75bdccf282567d36a",
+        "e58ee4e8826503045c2352c1",
+        "e8d39cb57d970084faff5da4"
+      ],
+      "classification": "original_deliverable_adopted_and_online_verified",
+      "initialRelease": {
         "releasePR": 1118,
         "releaseHead": "ec072aad2865b5fd9e1f96ff2516d146f92ac3cc",
         "mergeSha": "07982de30d48fd9f0dc89d8bfbd4ceed1bd76b0a",
@@ -8939,7 +9039,8 @@
         "visualRun": 50500798086,
         "pagesRun": 50502192531,
         "verifyLiveRun": 50502194329
-      }
+      },
+      "proof": "reports/research-handoffs/20261227-pr347-adopted-original-online-closure-scope.json"
     },
     {
       "number": 362,
@@ -14421,7 +14522,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority-47-part2-1994-township-1996-provincial-reuse.json",
@@ -14646,7 +14747,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority-47-part2-1994-township-1996-provincial-reuse.json",
@@ -14871,7 +14972,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority-47-part2-1994-township-1996-provincial-reuse.json",
@@ -15411,7 +15512,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -15491,6 +15592,11 @@
         {
           "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
           "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -16990,7 +17096,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -18215,7 +18321,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -18399,12 +18505,12 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "evidence",
@@ -18659,6 +18765,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -20902,7 +21013,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+          "blob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
           "kind": "runtime"
         },
         {
@@ -20912,12 +21023,12 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
           "path": "history-village-core.js",
-          "blob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+          "blob": "421a435f368359812dfe2c383f5ad80f69fbacef",
           "kind": "runtime"
         },
         {
@@ -21068,6 +21179,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next43-2009-map-runtime-review-cache-compatibility.json",
+          "blob": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
           "kind": "audit"
         }
       ],
@@ -21364,7 +21480,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+          "blob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
           "kind": "runtime"
         },
         {
@@ -21374,12 +21490,12 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
           "path": "history-village-core.js",
-          "blob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+          "blob": "421a435f368359812dfe2c383f5ad80f69fbacef",
           "kind": "runtime"
         },
         {
@@ -21530,6 +21646,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next43-2009-map-runtime-review-cache-compatibility.json",
+          "blob": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
           "kind": "audit"
         }
       ],
@@ -21828,7 +21949,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+          "blob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
           "kind": "runtime"
         },
         {
@@ -21838,12 +21959,12 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
           "path": "history-village-core.js",
-          "blob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+          "blob": "421a435f368359812dfe2c383f5ad80f69fbacef",
           "kind": "runtime"
         },
         {
@@ -21994,6 +22115,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next43-2009-map-runtime-review-cache-compatibility.json",
+          "blob": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
           "kind": "audit"
         }
       ],
@@ -22321,7 +22447,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+          "blob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
           "kind": "runtime"
         },
         {
@@ -22331,12 +22457,12 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
           "path": "history-village-core.js",
-          "blob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+          "blob": "421a435f368359812dfe2c383f5ad80f69fbacef",
           "kind": "runtime"
         },
         {
@@ -22487,6 +22613,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next43-2009-map-runtime-review-cache-compatibility.json",
+          "blob": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
           "kind": "audit"
         }
       ],
@@ -27153,7 +27284,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
@@ -27395,7 +27526,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
@@ -27637,7 +27768,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
@@ -31816,7 +31947,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/2001-2002-tainan-county-election-statistics.md",
@@ -32103,7 +32234,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/2001-2002-tainan-county-election-statistics.md",
@@ -32395,7 +32526,7 @@
         {
           "path": "history-coverage.js",
           "kind": "runtime",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "path": "history-early-seat-map.js",
@@ -32440,7 +32571,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority47-part4-legal-scope-346-350-352-reuse.json",
@@ -32545,6 +32676,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -32706,7 +32842,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority47-part4-legal-scope-346-350-352-reuse.json",
@@ -32892,7 +33028,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority47-part4-legal-scope-346-350-352-reuse.json",
@@ -33161,7 +33297,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -33176,7 +33312,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -33348,6 +33484,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -33471,12 +33612,12 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -33572,6 +33713,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -33695,12 +33841,12 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -33796,6 +33942,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -33912,12 +34063,12 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -34013,6 +34164,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -34112,7 +34268,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -34173,6 +34329,11 @@
         {
           "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
           "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -34424,12 +34585,12 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -34530,6 +34691,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -34967,7 +35133,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -34977,7 +35143,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -35078,6 +35244,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -35365,7 +35536,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -35375,7 +35546,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -35476,6 +35647,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -35729,7 +35905,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -35739,7 +35915,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -35840,6 +36016,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -36071,7 +36252,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -36081,7 +36262,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -36182,6 +36363,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -36411,7 +36597,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -36421,7 +36607,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -36522,6 +36708,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -36759,7 +36950,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -36769,7 +36960,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -36870,6 +37061,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -37097,7 +37293,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -37107,7 +37303,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -37208,6 +37404,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -37369,12 +37570,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -37394,7 +37595,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -37510,6 +37711,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -37721,12 +37927,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -37746,7 +37952,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -37862,6 +38068,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -38051,12 +38262,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -38076,7 +38287,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -38187,6 +38398,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -38368,12 +38584,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -38393,7 +38609,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -38504,6 +38720,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -38667,12 +38888,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -38692,7 +38913,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -38803,6 +39024,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -38978,12 +39204,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -39003,7 +39229,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -39114,6 +39340,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -39275,12 +39506,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -39300,7 +39531,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -39411,6 +39642,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -39572,12 +39808,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -39597,7 +39833,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -39708,6 +39944,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -39874,7 +40115,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -39924,7 +40165,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -40031,6 +40272,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -40136,7 +40382,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -40186,7 +40432,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -40292,6 +40538,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -40456,7 +40707,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -40506,7 +40757,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -40622,6 +40873,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -40842,7 +41098,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -40892,7 +41148,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -41009,6 +41265,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -41104,7 +41365,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -41154,7 +41415,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -41266,6 +41527,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -41359,7 +41625,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -41409,7 +41675,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -41521,6 +41787,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -41618,7 +41889,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -41668,7 +41939,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -41780,6 +42051,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -41875,7 +42151,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -41925,7 +42201,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -42037,6 +42313,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -42134,7 +42415,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -42184,7 +42465,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -42296,6 +42577,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -42389,7 +42675,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -42439,7 +42725,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -42546,6 +42832,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -42639,7 +42930,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -42689,7 +42980,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -42801,6 +43092,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -42896,7 +43192,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -42946,7 +43242,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -43053,6 +43349,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -43146,7 +43447,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -43196,7 +43497,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -43303,6 +43604,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -43396,7 +43702,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -43446,7 +43752,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -43553,6 +43859,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -43648,7 +43959,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -43698,7 +44009,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -43810,6 +44121,11 @@
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
           "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -43919,7 +44235,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -43929,7 +44245,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -44000,6 +44316,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -44115,7 +44436,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -44125,7 +44446,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -44196,6 +44517,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -44368,7 +44694,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -44378,7 +44704,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -44449,6 +44775,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -44561,7 +44892,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -44581,7 +44912,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -44652,6 +44983,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -44772,7 +45108,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -44924,7 +45260,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -44934,7 +45270,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -45005,6 +45341,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -45099,7 +45440,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -45109,7 +45450,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -45180,6 +45521,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -45275,7 +45621,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -45285,7 +45631,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -45356,6 +45702,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -45664,7 +46015,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -45816,7 +46167,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -45836,7 +46187,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -45912,6 +46263,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -46026,7 +46382,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -46041,7 +46397,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -46117,6 +46473,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -46237,7 +46598,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -46257,7 +46618,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -46333,6 +46694,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -46442,7 +46808,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -46607,12 +46973,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -46627,7 +46993,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -46698,6 +47064,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -46815,12 +47186,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -46835,7 +47206,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -46906,6 +47277,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -47053,12 +47429,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -47073,7 +47449,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -47144,6 +47520,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -47255,12 +47636,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -47275,7 +47656,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -47346,6 +47727,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -47500,12 +47886,12 @@
         },
         {
           "path": "history-assembly-1996.js",
-          "blob": "4800c7fadae4600f3066fa6859f559b0df2278b5",
+          "blob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -47520,7 +47906,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -47591,6 +47977,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -47723,7 +48114,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -47748,7 +48139,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -47819,6 +48210,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -47951,7 +48347,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
@@ -47971,7 +48367,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -48042,6 +48438,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -48174,7 +48575,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -48453,7 +48854,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -48468,7 +48869,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -48533,6 +48934,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -48761,7 +49167,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -48776,7 +49182,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -48841,6 +49247,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -49069,7 +49480,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -49084,7 +49495,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -49149,6 +49560,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -49377,7 +49793,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -49392,7 +49808,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -49457,6 +49873,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -49685,7 +50106,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -49700,7 +50121,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -49765,6 +50186,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -49993,7 +50419,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -50008,7 +50434,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -50073,6 +50499,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -50301,7 +50732,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -50316,7 +50747,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -50381,6 +50812,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -50521,7 +50957,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -50536,7 +50972,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -50601,6 +51037,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -50739,7 +51180,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -50754,7 +51195,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -50824,6 +51265,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -50960,7 +51406,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -50975,7 +51421,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -51040,6 +51486,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -51172,7 +51623,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -51187,7 +51638,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -51252,6 +51703,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -51407,7 +51863,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -51427,7 +51883,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -51497,6 +51953,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -51652,7 +52113,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -51672,7 +52133,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -51742,6 +52203,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -51892,7 +52358,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -51912,7 +52378,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -51982,6 +52448,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -52137,7 +52608,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -52157,7 +52628,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -52227,6 +52698,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -52377,7 +52853,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -52397,7 +52873,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -52467,6 +52943,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -52631,7 +53112,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -52651,7 +53132,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -52721,6 +53202,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -52891,7 +53377,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -52911,7 +53397,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -52981,6 +53467,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -53146,7 +53637,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -53166,7 +53657,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -53236,6 +53727,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -53408,7 +53904,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -53428,7 +53924,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -53498,6 +53994,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -53673,7 +54174,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -53693,7 +54194,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -53763,6 +54264,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -53882,7 +54388,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -53892,7 +54398,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -53942,6 +54448,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -54108,7 +54619,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -54118,7 +54629,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -54163,6 +54674,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -54320,7 +54836,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -54330,7 +54846,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -54375,6 +54891,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -54545,7 +55066,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -54555,7 +55076,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -54600,6 +55121,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -54786,7 +55312,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
         },
         {
           "kind": "audit",
@@ -54796,7 +55322,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -54841,6 +55367,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -54968,12 +55499,12 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -54984,6 +55515,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -55108,12 +55644,12 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
           "kind": "runtime"
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -55124,6 +55660,11 @@
         {
           "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
           "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97",
           "kind": "audit"
         }
       ],
@@ -55265,6 +55806,425 @@
       "exclusions": [
         "Joint 中西區 source label and 14+83 individual registration electorate counts only. Joint ballots13 and votes11/2 retained unsplit; no legal geometry, village, or precinct mapping. No new values."
       ]
+    },
+    {
+      "number": 308,
+      "head": "1cd1690626fb46048a0148dbd8bcbedf6f323150",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-308-actual-adoption-replay",
+      "reviewedAtMain": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:308:original-delivery"
+      ],
+      "remaining": [
+        "5404403b7f47ff179ee5a9a5",
+        "438eea7de1dca14896040380",
+        "4549db21047646b2983e042e"
+      ],
+      "retainedTaskKeys": [
+        "5404403b7f47ff179ee5a9a5",
+        "438eea7de1dca14896040380",
+        "4549db21047646b2983e042e"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-hualien98-wanrong-scope.json",
+          "blob": "3313a4d952ddae912e7f70536735b6d43ee1f3c2",
+          "kind": "audit"
+        },
+        {
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-local.js",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-council-town-1998.json",
+          "blob": "a3b21d276e2574204735859073d311f038b341d1",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-council-town-profiles-1998.json",
+          "blob": "55974305b1df7085364e3f521c2147f1f2402f80",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-council-nccu-town-verification-20261201.json",
+          "blob": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+          "blob": "ad7996984719a7ef76bd1835875cf96e8ffa5fe6",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1402,
+        "releaseHead": "73a3e511a1330ad9d7703a162743ae8ee3e55f41",
+        "mergeSha": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+        "regressionRun": 52048916319,
+        "visualRun": 52048916427,
+        "pagesRun": 52051282514,
+        "verifyLiveRun": 52051284655,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+      "exclusions": [
+        "#308 NCCU D6 direct 503/retry timeout; actual integrated original transcript 45 rows exact, direct CEC source group mismatch and missing ticket observations retained. No legal scope notice or geometry claimed. #308 original archived files absent current main, #309 exact merged adoption report reproduces original findings+73 rows and fixed head."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 336,
+      "head": "e4a05ba37f40e230c941a8a80a9920f9c4d1b4d3",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-336-actual-adoption-replay",
+      "reviewedAtMain": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:336:original-delivery"
+      ],
+      "remaining": [
+        "by:township:2008-01-26:云林县:斗六市#tickets",
+        "by:council:2004-07-17:高雄市:2#tickets",
+        "by:council:2004-07-17:高雄市:3#tickets",
+        "by:council:2004-07-17:高雄市:4#tickets",
+        "by:council:2004-07-17:高雄市:5#tickets",
+        "village:by:township:2008-01-26:云林县:斗六市",
+        "village:by:council:2004-07-17:高雄市:5",
+        "village:by:council:2004-07-17:高雄市:4",
+        "village:by:council:2004-07-17:高雄市:3",
+        "village:by:council:2004-07-17:高雄市:2"
+      ],
+      "retainedTaskKeys": [
+        "by:township:2008-01-26:云林县:斗六市#tickets",
+        "by:council:2004-07-17:高雄市:2#tickets",
+        "by:council:2004-07-17:高雄市:3#tickets",
+        "by:council:2004-07-17:高雄市:4#tickets",
+        "by:council:2004-07-17:高雄市:5#tickets",
+        "village:by:township:2008-01-26:云林县:斗六市",
+        "village:by:council:2004-07-17:高雄市:5",
+        "village:by:council:2004-07-17:高雄市:4",
+        "village:by:council:2004-07-17:高雄市:3",
+        "village:by:council:2004-07-17:高雄市:2"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-kaohsiung2004-ballot-identities-douliu2008.md",
+          "blob": "7f8449d768a9ff1dd3653214acb6d4ca7da89e1e",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/kaohsiung-candidate-numbers.csv",
+          "blob": "41aa95a0bf571d72b448e67a882978c2239a6d92",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/other-evidence.json",
+          "blob": "0f898a263a0ce4e69aff2a60785ece1927ffcb21",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/verify.py",
+          "blob": "c7a04f1cca5630a9796d1c2145752009ff87be52",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+          "blob": "ad7996984719a7ef76bd1835875cf96e8ffa5fe6",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1402,
+        "releaseHead": "73a3e511a1330ad9d7703a162743ae8ee3e55f41",
+        "mergeSha": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+        "regressionRun": 52048916319,
+        "visualRun": 52048916427,
+        "pagesRun": 52051282514,
+        "verifyLiveRun": 52051284655,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+      "exclusions": [
+        "#336 4 candidate numbers are sourced to party notice, not formal election commission roster. Dynamic web hash differed but actual rows re-read exact. Each number displayed in actual partial table; numberSource not currently displayed in source link list, so no direct-source-link adoption credit. D4 campaign card direct timeout; keep prior party metadata provenance. All five complete original results still missing."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 357,
+      "head": "4099dc10e6b94709cec446619d5dd9836754f3d5",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-357-actual-adoption-replay",
+      "reviewedAtMain": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:357:original-delivery"
+      ],
+      "remaining": [
+        "3beff32ead8bb3c9c160990d",
+        "village:by:council:2024-04-13:台中市:15"
+      ],
+      "retainedTaskKeys": [
+        "3beff32ead8bb3c9c160990d",
+        "village:by:council:2024-04-13:台中市:15"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-taipei2026-winner-notice-glyph-adjudication.md",
+          "blob": "d36d8bc16682f1e573215e4dccc3569647cb2e75",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-council-winner-name-variants/evidence.json",
+          "blob": "e68b9e6eb2e9d757223cb76cb363480dbbb106d1",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-council-winner-name-variants/verify.py",
+          "blob": "51381362b01a13055fca88b9999d27784fea4b50",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-2026-winner-notices.json",
+          "blob": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+          "kind": "production"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+          "blob": "ad7996984719a7ef76bd1835875cf96e8ffa5fe6",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1402,
+        "releaseHead": "73a3e511a1330ad9d7703a162743ae8ee3e55f41",
+        "mergeSha": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+        "regressionRun": 52048916319,
+        "visualRun": 52048916427,
+        "pagesRun": 52051282514,
+        "verifyLiveRun": 52051284655,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+      "exclusions": [
+        "#357 signed visual variants both preserved; companion PDF and official registration & gazettes corroborate current official names, no administrative correction claimed. Additional 2024 Taichung single-page PDF fresh retrieval timed out, retain village task. Broad Taipei source verification remains open."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work.；#167 首次公告范围全部回读并精确归档。"

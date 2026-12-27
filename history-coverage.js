@@ -4808,6 +4808,13 @@ async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
     }
     add(e,'incumbent_at_election','区域候选人现任（含逐人证据裁定）',complete,cs.length,'identity',state);
     const metric=e.metrics.find(m=>m.key==='incumbent_at_election');if(metric)Object.assign(metric,{complete,total:cs.length,auditState:state,label:'区域候选人现任（含逐人证据裁定）'});
+    if(e.county===key('雲林縣')&&nonIncumbents.has('03|009|02:1')){
+     const meta=nonIncumbents.get('03|009|02:1');
+     if(nonIncumbents.size!==6||complete!==2||cs.length!==16)throw Error('1996云林非现任覆盖范围错误');
+     for(const target of [e,result.all])addArchiveReview(target,[{group:'identity',label:'首次从政逐人证据裁定（云林县）',complete:1,total:1}],
+      '当届公报、同期报道、地方志及独立从政经历回述与政大逐人N交叉核实，蔡永常非现任；出生年异文及其余现任冲突保留。',[A.incumbentEvidencePaths[10]],{title:'1996年云林县非现任逐人裁定',headers:['选区','号次','姓名','原镜像','裁定','证据'],
+      rows:[[norm('雲林縣第二選區'),1,norm('蔡永常'),'否','否',meta.incumbent_evidence]],links:[['从政经历回述',meta.incumbent_source],['官方地方志',meta.incumbent_additional_source]]});
+    }
    }
    add(result.all,'minority_town_returns','少数民族选区完整县市及乡镇候选人票',0,null,'geography','unverified');
    add(result.all,'minority_turnout','少数民族县市及乡镇四项投票统计',0,null,'statistics','unverified');
