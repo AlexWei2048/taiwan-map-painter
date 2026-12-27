@@ -18,6 +18,12 @@ const load=(office,year,change=()=>{})=>C.loadEarlyLocalCoverage(office,year,nor
  assert.equal(ph.status,'core');
  assert.equal(ph.earlyMayor1989[0].candidates[0].party,'中國國民黨');
  await assert.rejects(load('mayor',1989,(d,p)=>{if(p.endsWith('penghu-1989-nomination.json'))d.nomination=null;}),/提名资料/);
+ const map=require('../history-early-mayor-map.js');
+ assert.equal(map.model(m.all.earlyMayor1989,norm).find(d=>d.county==='澎湖县').partyVerified,true);
+ assert.equal(map.records(m.all.earlyMayor1989,norm).find(d=>d.county==='澎湖县').listedParty,false);
+ const copy=structuredClone(ph.earlyMayor1989);
+ delete copy[0].candidates[0].nominationEvidence;
+ assert.equal(map.model(copy,norm)[0].partyVerified,false);
  assert.equal(m.all.status,'conflict');
  assert.equal(h.status,'partial_verified');
  assert.equal(h.rosterVerified,false);
