@@ -1,0 +1,726 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "office": "council",
+  "county": "连江县",
+  "pollingDate": "2026-11-28",
+  "candidateExport": {
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=007&dataLevel=A&dataType=tickets&deptCode=000&legisId=T1&liCode=0000&prvCode=09&subjectId=T2&themeId=af8aa609f3922c09826ebcb168ed305f&typeId=ELC",
+    "sha256": "2718375e4c756939d4310c3ae5292433a8d719ca7b9502d27c908268bdd2f74a",
+    "sheetXmlSha256": "10b4dfe3235580d828e19511ec1899964d643218846dddd090a174aac1098524",
+    "bytes": 22881,
+    "locator": "sheet1 A2:J15",
+    "sourceFile": "candidate-results-20261227.xlsx",
+    "gitBlob": "1b8c510a6358c39aee67b09ae3ba3ad960c3e389"
+  },
+  "profileExport": {
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecProfiles?dataType=profiles&typeId=ELC&subjectId=T2&legisId=T1&themeId=af8aa609f3922c09826ebcb168ed305f&dataLevel=A&prvCode=09&cityCode=007&areaCode=00&deptCode=000&liCode=0000",
+    "sha256": "1b8cf55ad6ab1f069efa302f161b37fd049efeaaed758335335c65f1a76daad9",
+    "sheetXmlSha256": "14b8958e7145faf32cb7526331ec7bc47a2e05f2e3bc32c391a2d0ad755a8153",
+    "bytes": 20295,
+    "locator": "sheet1 A3:O6",
+    "sourceFile": "district-profiles-20261227.xlsx",
+    "gitBlob": "40e71c9a1572416fea26a8505d79819a18f84265"
+  },
+  "registration": {
+    "url": "https://web.cec.gov.tw/api/file/f40cafa0-acfa-43c1-8763-e26487ed6172.pdf",
+    "sha256": "e44ad90fb666de3d19e59db94432a9dc97f5fe682fc1b976522defe397fb4ff8",
+    "bytes": 290603,
+    "article": "https://web.cec.gov.tw/lcec/article/66010",
+    "document": "連選一字第1153150151號",
+    "date": "2026-11-17",
+    "physicalPage": 1,
+    "imageReviewed": true,
+    "districtNames": [
+      [
+        "曹丞君",
+        "吳軾子",
+        "陳書建",
+        "林惠萍",
+        "曹以標",
+        "林明揚",
+        "曹爾章"
+      ],
+      [
+        "陳玉發",
+        "周瑞國",
+        "謝秉軒"
+      ],
+      [
+        "陳貽斌",
+        "王孝榛"
+      ],
+      [
+        "馮印才",
+        "林德建"
+      ]
+    ]
+  },
+  "winningNotice": {
+    "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+    "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+    "bytes": 1140445,
+    "document": "中选务字第1153150417号",
+    "physicalPage": 35,
+    "date": "2026-12-04",
+    "rows": [
+      [
+        "01",
+        "曹以標",
+        "男",
+        "無",
+        871
+      ],
+      [
+        "01",
+        "林明揚",
+        "男",
+        "中國國民黨",
+        850
+      ],
+      [
+        "01",
+        "曹丞君",
+        "女",
+        "中國國民黨",
+        667
+      ],
+      [
+        "01",
+        "林惠萍",
+        "女",
+        "無",
+        640
+      ],
+      [
+        "01",
+        "曹爾章",
+        "男",
+        "無",
+        637
+      ],
+      [
+        "02",
+        "謝秉軒",
+        "男",
+        "無",
+        607
+      ],
+      [
+        "02",
+        "周瑞國",
+        "男",
+        "中國國民黨",
+        590
+      ],
+      [
+        "03",
+        "陳貽斌",
+        "男",
+        "中國國民黨",
+        607
+      ],
+      [
+        "04",
+        "林德建",
+        "男",
+        "中國國民黨",
+        531
+      ]
+    ]
+  },
+  "districtResultPages": [
+    {
+      "contestId": "council:09007:01",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/09007010000000000.html",
+      "sha256": "210ac4c14dc09a4735f8854e75bd3e181239c98db11615eaf78a2c829b337275",
+      "bytes": 6315,
+      "httpStatus": 200,
+      "rows": [
+        [
+          1,
+          "曹丞君",
+          "女",
+          "中國國民黨",
+          667,
+          "15.82%",
+          true
+        ],
+        [
+          2,
+          "吳軾子",
+          "男",
+          "更生黨",
+          96,
+          "2.28%",
+          false
+        ],
+        [
+          3,
+          "陳書建",
+          "男",
+          "中國國民黨",
+          456,
+          "10.81%",
+          false
+        ],
+        [
+          4,
+          "林惠萍",
+          "女",
+          "無黨籍及未經政黨推薦",
+          640,
+          "15.18%",
+          true
+        ],
+        [
+          5,
+          "曹以標",
+          "男",
+          "無黨籍及未經政黨推薦",
+          871,
+          "20.65%",
+          true
+        ],
+        [
+          6,
+          "林明揚",
+          "男",
+          "中國國民黨",
+          850,
+          "20.16%",
+          true
+        ],
+        [
+          7,
+          "曹爾章",
+          "男",
+          "無黨籍及未經政黨推薦",
+          637,
+          "15.11%",
+          true
+        ]
+      ]
+    },
+    {
+      "contestId": "council:09007:02",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/09007020000000000.html",
+      "sha256": "62b0d43794099234709dceb6667212cdeed55337b8816ea7759162ada6c41f51",
+      "bytes": 4381,
+      "httpStatus": 200,
+      "rows": [
+        [
+          1,
+          "陳玉發",
+          "男",
+          "中國國民黨",
+          435,
+          "26.65%",
+          false
+        ],
+        [
+          2,
+          "周瑞國",
+          "男",
+          "中國國民黨",
+          590,
+          "36.15%",
+          true
+        ],
+        [
+          3,
+          "謝秉軒",
+          "男",
+          "無黨籍及未經政黨推薦",
+          607,
+          "37.19%",
+          true
+        ]
+      ]
+    },
+    {
+      "contestId": "council:09007:03",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/09007030000000000.html",
+      "sha256": "7550b0c2bf159110fb40cdaef62029b273b58d26999ac92ae862ec3152177f07",
+      "bytes": 3902,
+      "httpStatus": 200,
+      "rows": [
+        [
+          1,
+          "陳貽斌",
+          "男",
+          "中國國民黨",
+          607,
+          "57.32%",
+          true
+        ],
+        [
+          2,
+          "王孝榛",
+          "男",
+          "無黨籍及未經政黨推薦",
+          452,
+          "42.68%",
+          false
+        ]
+      ]
+    },
+    {
+      "contestId": "council:09007:04",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/09007040000000000.html",
+      "sha256": "8a3d1f9b69412d34bc80d4c3376c1b4198ca357eb7d97907d9b662064be44669",
+      "bytes": 3902,
+      "httpStatus": 200,
+      "rows": [
+        [
+          1,
+          "馮印才",
+          "男",
+          "無黨籍及未經政黨推薦",
+          352,
+          "39.86%",
+          false
+        ],
+        [
+          2,
+          "林德建",
+          "男",
+          "中國國民黨",
+          531,
+          "60.14%",
+          true
+        ]
+      ]
+    }
+  ],
+  "earlierReportedPollStationDifferences": {
+    "url": "https://www.matsu-news.gov.tw/news/article/246422",
+    "status": "initial report not certified; no precinct replacement",
+    "scope": "candidate sums by ballot in four districts",
+    "rows": [
+      [
+        667,
+        96,
+        461,
+        634,
+        860,
+        848,
+        642
+      ],
+      [
+        431,
+        587,
+        606
+      ],
+      [
+        603,
+        448
+      ],
+      [
+        352,
+        531
+      ]
+    ],
+    "decision": "仅正式12/4官方数据库/T1结果进入本次核验；早期地方日报初报不覆盖正式数据，不据差值推任何站、村、乡结果。"
+  },
+  "primarySourceReview": {
+    "CEC": "official candidate export, district profile export, four district T1 end results, county candidate announcement, national formal winner notice; no conflicting official recount identified in current public review",
+    "NCCU": "未检得本场2026逐人原表，不等于资料库确认无记录",
+    "TaiwanVotes": "未检得本场2026逐人原表，不等于资料库确认无记录",
+    "limits": "仅核候选人结果、四选区级四项统计，不认证历史法定边界、分乡村或全台发布状态。"
+  },
+  "rows": [
+    {
+      "candidacyId": "council:09007:01:001",
+      "contestId": "council:09007:01",
+      "ballot": 1,
+      "name": "曹丞君",
+      "gender": "女",
+      "originalParty": "中國國民黨",
+      "party": "中国国民党",
+      "votes": 667,
+      "rate": "15.82%",
+      "elected": true,
+      "incumbent": true,
+      "workbookRow": 2
+    },
+    {
+      "candidacyId": "council:09007:01:004",
+      "contestId": "council:09007:01",
+      "ballot": 2,
+      "name": "吳軾子",
+      "gender": "男",
+      "originalParty": "更生黨",
+      "party": "更生党",
+      "votes": 96,
+      "rate": "2.28%",
+      "elected": false,
+      "incumbent": false,
+      "workbookRow": 3
+    },
+    {
+      "candidacyId": "council:09007:01:002",
+      "contestId": "council:09007:01",
+      "ballot": 3,
+      "name": "陳書建",
+      "gender": "男",
+      "originalParty": "中國國民黨",
+      "party": "中国国民党",
+      "votes": 456,
+      "rate": "10.81%",
+      "elected": false,
+      "incumbent": true,
+      "workbookRow": 4
+    },
+    {
+      "candidacyId": "council:09007:01:007",
+      "contestId": "council:09007:01",
+      "ballot": 4,
+      "name": "林惠萍",
+      "gender": "女",
+      "originalParty": "無黨籍及未經政黨推薦",
+      "party": "无党籍",
+      "votes": 640,
+      "rate": "15.18%",
+      "elected": true,
+      "incumbent": false,
+      "workbookRow": 5
+    },
+    {
+      "candidacyId": "council:09007:01:005",
+      "contestId": "council:09007:01",
+      "ballot": 5,
+      "name": "曹以標",
+      "gender": "男",
+      "originalParty": "無黨籍及未經政黨推薦",
+      "party": "无党籍",
+      "votes": 871,
+      "rate": "20.65%",
+      "elected": true,
+      "incumbent": true,
+      "workbookRow": 6
+    },
+    {
+      "candidacyId": "council:09007:01:003",
+      "contestId": "council:09007:01",
+      "ballot": 6,
+      "name": "林明揚",
+      "gender": "男",
+      "originalParty": "中國國民黨",
+      "party": "中国国民党",
+      "votes": 850,
+      "rate": "20.16%",
+      "elected": true,
+      "incumbent": true,
+      "workbookRow": 7
+    },
+    {
+      "candidacyId": "council:09007:01:006",
+      "contestId": "council:09007:01",
+      "ballot": 7,
+      "name": "曹爾章",
+      "gender": "男",
+      "originalParty": "無黨籍及未經政黨推薦",
+      "party": "无党籍",
+      "votes": 637,
+      "rate": "15.11%",
+      "elected": true,
+      "incumbent": true,
+      "workbookRow": 8
+    },
+    {
+      "candidacyId": "council:09007:02:001",
+      "contestId": "council:09007:02",
+      "ballot": 1,
+      "name": "陳玉發",
+      "gender": "男",
+      "originalParty": "中國國民黨",
+      "party": "中国国民党",
+      "votes": 435,
+      "rate": "26.65%",
+      "elected": false,
+      "incumbent": true,
+      "workbookRow": 9
+    },
+    {
+      "candidacyId": "council:09007:02:002",
+      "contestId": "council:09007:02",
+      "ballot": 2,
+      "name": "周瑞國",
+      "gender": "男",
+      "originalParty": "中國國民黨",
+      "party": "中国国民党",
+      "votes": 590,
+      "rate": "36.15%",
+      "elected": true,
+      "incumbent": true,
+      "workbookRow": 10
+    },
+    {
+      "candidacyId": "council:09007:02:003",
+      "contestId": "council:09007:02",
+      "ballot": 3,
+      "name": "謝秉軒",
+      "gender": "男",
+      "originalParty": "無黨籍及未經政黨推薦",
+      "party": "无党籍",
+      "votes": 607,
+      "rate": "37.19%",
+      "elected": true,
+      "incumbent": false,
+      "workbookRow": 11
+    },
+    {
+      "candidacyId": "council:09007:03:001",
+      "contestId": "council:09007:03",
+      "ballot": 1,
+      "name": "陳貽斌",
+      "gender": "男",
+      "originalParty": "中國國民黨",
+      "party": "中国国民党",
+      "votes": 607,
+      "rate": "57.32%",
+      "elected": true,
+      "incumbent": true,
+      "workbookRow": 12
+    },
+    {
+      "candidacyId": "council:09007:03:002",
+      "contestId": "council:09007:03",
+      "ballot": 2,
+      "name": "王孝榛",
+      "gender": "男",
+      "originalParty": "無黨籍及未經政黨推薦",
+      "party": "无党籍",
+      "votes": 452,
+      "rate": "42.68%",
+      "elected": false,
+      "incumbent": false,
+      "workbookRow": 13
+    },
+    {
+      "candidacyId": "council:09007:04:002",
+      "contestId": "council:09007:04",
+      "ballot": 1,
+      "name": "馮印才",
+      "gender": "男",
+      "originalParty": "無黨籍及未經政黨推薦",
+      "party": "无党籍",
+      "votes": 352,
+      "rate": "39.86%",
+      "elected": false,
+      "incumbent": false,
+      "workbookRow": 14
+    },
+    {
+      "candidacyId": "council:09007:04:001",
+      "contestId": "council:09007:04",
+      "ballot": 2,
+      "name": "林德建",
+      "gender": "男",
+      "originalParty": "中國國民黨",
+      "party": "中国国民党",
+      "votes": 531,
+      "rate": "60.14%",
+      "elected": true,
+      "incumbent": false,
+      "workbookRow": 15
+    }
+  ],
+  "contests": [
+    {
+      "id": "council:09007:01",
+      "workbookRow": 3,
+      "registered_voters": 6359,
+      "ballots_cast": 4281,
+      "valid_votes": 4217,
+      "invalid_votes": 64,
+      "seats": 5,
+      "candidate_count": 7,
+      "male_candidates": 5,
+      "female_candidates": 2,
+      "male_winners": 3,
+      "female_winners": 2
+    },
+    {
+      "id": "council:09007:02",
+      "workbookRow": 4,
+      "registered_voters": 2525,
+      "ballots_cast": 1675,
+      "valid_votes": 1632,
+      "invalid_votes": 43,
+      "seats": 2,
+      "candidate_count": 3,
+      "male_candidates": 3,
+      "female_candidates": 0,
+      "male_winners": 2,
+      "female_winners": 0
+    },
+    {
+      "id": "council:09007:03",
+      "workbookRow": 5,
+      "registered_voters": 1466,
+      "ballots_cast": 1071,
+      "valid_votes": 1059,
+      "invalid_votes": 12,
+      "seats": 1,
+      "candidate_count": 2,
+      "male_candidates": 2,
+      "female_candidates": 0,
+      "male_winners": 1,
+      "female_winners": 0
+    },
+    {
+      "id": "council:09007:04",
+      "workbookRow": 6,
+      "registered_voters": 1317,
+      "ballots_cast": 895,
+      "valid_votes": 883,
+      "invalid_votes": 12,
+      "seats": 1,
+      "candidate_count": 2,
+      "male_candidates": 2,
+      "female_candidates": 0,
+      "male_winners": 1,
+      "female_winners": 0
+    }
+  ],
+  "totals": {
+    "registered_voters": 11667,
+    "ballots_cast": 7922,
+    "valid_votes": 7791,
+    "invalid_votes": 131,
+    "seats": 9,
+    "candidates": 14,
+    "incumbents": 8
+  },
+  "acceptance": {
+    "baseCommit": "30c1acb827bf9b7ca414697aa315aff62f11478c",
+    "asOf": "2026-12-27",
+    "candidateFieldsMatched": 98,
+    "originalCandidateVotesAndFieldsUnchanged": true,
+    "originalDistrictStatsMatched": 16,
+    "validVotes": 7791,
+    "newVotes": 0,
+    "newStatisticalValues": 0,
+    "sourceVerificationScope": 1,
+    "taskStatus": "source_verification candidate eligible only after formal merged/deployed independent verification and generated audit; geography and boundary remain pending",
+    "candidateTaskId": "c8109f6004af06a1c3ae35de",
+    "retainedTaskIds": [
+      "a74d0956e41b98dfa10edca2",
+      "f56ef8e13f6c5db9f2148ba8"
+    ],
+    "runtimeProof": {
+      "changedCounty": [
+        "连江县"
+      ],
+      "effectiveSnapshotUnchanged": true,
+      "fieldChecks": [
+        [
+          "candidate_records",
+          true,
+          14
+        ],
+        [
+          "council_district_profiles",
+          true,
+          4
+        ]
+      ],
+      "nationalChangedKeys": [
+        "verificationReports",
+        "verificationChecks",
+        "verificationSummary",
+        "verifiedFieldCount"
+      ],
+      "oldEvidenceDimensions": {
+        "roster": true,
+        "source": false,
+        "geography": false,
+        "boundary": false
+      },
+      "newEvidenceDimensions": {
+        "roster": true,
+        "source": true,
+        "geography": false,
+        "boundary": false
+      },
+      "oldVerificationSummary": {
+        "passed": 2,
+        "conflicts": 0,
+        "unread": 0,
+        "total": 2
+      },
+      "newVerificationSummary": {
+        "passed": 4,
+        "conflicts": 0,
+        "unread": 0,
+        "total": 4
+      },
+      "coreStatus": "core",
+      "publicationStatus": "provisional",
+      "negative12": [
+        {
+          "number": 1,
+          "sourceHeld": true,
+          "checksHeld": true
+        },
+        {
+          "number": 2,
+          "sourceHeld": true,
+          "checksHeld": true
+        },
+        {
+          "number": 3,
+          "sourceHeld": true,
+          "checksHeld": true
+        },
+        {
+          "number": 4,
+          "sourceHeld": true,
+          "checksHeld": true
+        },
+        {
+          "number": 5,
+          "sourceHeld": true,
+          "checksHeld": true
+        },
+        {
+          "number": 6,
+          "sourceHeld": true,
+          "checksHeld": true
+        },
+        {
+          "number": 7,
+          "sourceHeld": true,
+          "checksHeld": true
+        },
+        {
+          "number": 8,
+          "sourceHeld": true,
+          "checksHeld": true
+        },
+        {
+          "number": 9,
+          "sourceHeld": true,
+          "checksHeld": true
+        },
+        {
+          "number": 10,
+          "sourceHeld": true,
+          "checksHeld": true
+        },
+        {
+          "number": 11,
+          "sourceHeld": true,
+          "checksHeld": true
+        },
+        {
+          "number": 12,
+          "sourceHeld": true,
+          "checksHeld": true
+        }
+      ]
+    }
+  }
+}

@@ -51,7 +51,7 @@ const api=(function createAPI(root){
  }
 
  // The original mirror stays immutable. Effective data are produced by explicit, fail-closed adjudications.
- const ADJUDICATION_URL='assets/history-provincial-council-1994-adjudications.json?v=20261215-atomic-names1';
+ const ADJUDICATION_URL='assets/history-provincial-council-1994-adjudications.json?v=20261227-continuity-incumbency-v1';
  function adjudicate(d,proof){
   const fail=()=>{throw Error('1994省议员原件纠错档案不符')};
   const ds=proof?.decisions,local=proof?.localReporting,cells=local?.cells,groups=local?.groups;
@@ -78,9 +78,24 @@ const api=(function createAPI(root){
    for(const t of g.reporting_towns)if(!towns.includes(townKey(t.town))||sum(xs.filter(x=>townKey(x.town)===townKey(t.town)),x=>x.votes)!==t.valid_votes_derived||['registered_voters','ballots_cast','invalid_votes'].some(k=>t[k]!==null))fail();
   }
   const effective={...d,candidacies,rows,identityAdjudications:ds,localMinorityReporting:local};
-  if(validate(effective).length)fail();return adjudicateRegionalNames(adjudicateNames(effective,proof.nameCorrections),proof.regionalNameCorrections);
+  if(validate(effective).length)fail();return adjudicateContinuity(adjudicateRegionalNames(adjudicateNames(effective,proof.nameCorrections),proof.regionalNameCorrections),proof.continuityDecisions);
  }
 
+
+ function adjudicateContinuity(d,proof){
+  if(proof==null)return d;
+  const fail=()=>{throw Error('1994省议员连续任职裁定档案不符')},expected=[{"id":"provincial-council:1994:regional:01|020:1","name":"黃永欽","votes":49361,"rows":3,"oldValue":false,"newValue":true,"field":"incumbent_at_election","pollingDate":"1994-12-03","source":"https://www.president.gov.tw/Page/294/33697","sha256":"58903eeeb1d315c13b039ceb50d7e4a3f0190863609d75da4e8423bdb88bdefd","bytes":30907,"sourceDate":"1999-01-20","locator":"總統府公報6255號明令褒揚：黃永欽，明載五屆連任","continuity":"第6至第10屆連任（1977選舉起，1994第五次當選）","corroboratingSource":"https://pr.ntnu.edu.tw/ntnunews/index.php?id=5045&mode=data&type_id=73","corroboratingSource2":"https://ah.lib.nccu.edu.tw/bitstream/140.119/137987/1/302.pdf#page=42","evidence":"reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json"},{"id":"provincial-council:1994:regional:01|021:1","name":"蔡介雄","votes":68812,"rows":8,"oldValue":false,"newValue":true,"field":"incumbent_at_election","pollingDate":"1994-12-03","source":"https://news.cts.com.tw/cts/general/199707/199707100005644.html","sha256":"c045b5b6ea005d2c3d8eb089bd591ebc367de9dfaf0e5c43bbba7d132f4a325b","bytes":146789,"sourceDate":"1997-07-10","locator":"華視逝世同期新聞：七屆連任，當時任內","continuity":"第4至第10屆連續任職（省諮議會史料彙編明載任期從未間斷）","corroboratingSource":"https://taiwanebook.ncl.edu.tw/pdfjs/web/viewer.html?file=%2FebkFiles%2FGOV-9910002561%2FGOV-9910002561.PDF&r2l=false","corroboratingSource2":"https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2006.002.1478&a=132","evidence":"reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json"}];
+  if(JSON.stringify(proof)!==JSON.stringify(expected)||proof.length!==2||new Set(proof.map(x=>x.id)).size!==2)fail();
+  const changes=new Map();
+  for(const x of proof){const c=d.candidacies.find(a=>a.candidacy_id===x.id),rs=d.rows.filter(r=>r.candidacy_id===x.id);
+   if(!c||c.candidate_name!==x.name||c.candidate_name_official!==x.name||c.ballot_number!=='1'||c.votes!==x.votes||c.incumbent_at_election!==false||c.elected_official!==true||rs.length!==x.rows||rs.some(r=>r.name!==x.name||r.number!=='1'||r.incumbent!==false||r.elected!==true))fail();
+   changes.set(x.id,x);
+  }
+  const candidacies=d.candidacies.map(a=>{const x=changes.get(a.candidacy_id);return x?{...a,incumbent_at_election:true,incumbent_source_variant:false,incumbent_verification:'continuous-service-adjudicated',identity_adjudication_source:x.source}:a});
+  const rows=d.rows.map(r=>changes.has(r.candidacy_id)?{...r,incumbent:true,incumbent_source_variant:false,incumbent_verification:'continuous-service-adjudicated'}:r);
+  const effective={...d,candidacies,rows,continuityAdjudications:proof};
+  if(validate(effective).length||candidacies.filter(c=>c.incumbent_at_election===true).length!==41)fail();return effective;
+ }
  // Name corrections apply atomically to the effective dataset; keep raw mirror unchanged.
  function adjudicateNames(d,proof){
   const fail=()=>{throw Error('1994省议员姓名原件纠错档案不符')};
@@ -156,7 +171,7 @@ function coverage(d){
  return ['regional','plains','mountain'].map(electorate=>{const cs=d.contests.filter(c=>c.electorate===electorate),ids=new Set(cs.map(c=>c.contest_id));return {electorate,contests:cs.length,candidates:d.candidacies.filter(a=>ids.has(a.contest_id)).length,seats:sum(cs,c=>c.seats),townProfiles:d.townProfiles.filter(p=>ids.has(p.contest_id)).length,validVotes:sum(cs,c=>c.valid_votes),status:electorate==='regional'?'core':'partial',missing:electorate==='regional'?[]:['分县市及乡镇得票与投票统计','当届少数民族选区边界','独立来源复核']};});
 }
  const termConflictRows=[["01|001",5,"陳照郎"],["01|004",5,"邱鏡淳"],["01|011",2,"方醫良"],["01|011",9,"謝鈞惠"],["01|011",10,"謝三升"],["01|013",2,"邱茂男"],["01|013",6,"余慎"],["01|017",7,"劉文雄"],["01|019",4,"賴誠吉"],["01|019",7,"張溫鷹"],["01|020",1,"黃永欽"],["01|021",1,"蔡介雄"]];
- const termConflict=(d,r,normalize=x=>x)=>{if(r.incumbent_verification==='original-bulletin-adjudicated')return false;const c=d.contests.find(c=>c.contest_id===r.contest_id),num=Number(r.ballot_number??r.number),name=normalize(r.candidate_name??r.name);return c&&termConflictRows.some(([code,n,s])=>c.source_code===code&&n===num&&normalize(s)===name);};
+ const termConflict=(d,r,normalize=x=>x)=>{if(['original-bulletin-adjudicated','continuous-service-adjudicated'].includes(r.incumbent_verification))return false;const c=d.contests.find(c=>c.contest_id===r.contest_id),num=Number(r.ballot_number??r.number),name=normalize(r.candidate_name??r.name);return c&&termConflictRows.some(([code,n,s])=>c.source_code===code&&n===num&&normalize(s)===name);};
 function workspaceSnapshot(d,normalize=x=>x){
  const errors=validate(d);if(errors.length)throw Error(errors[0]);
  const norm=x=>normalize(String(x||'')),merged=(county,town)=>norm(county)==='台南市'&&['中区','西区'].includes(norm(town))?'中区、西区（合并）':norm(town);

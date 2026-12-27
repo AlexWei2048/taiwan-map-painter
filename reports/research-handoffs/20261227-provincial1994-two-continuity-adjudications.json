@@ -1,0 +1,710 @@
+{
+  "baseline": "06ba7ef3",
+  "scope": "1994 provincial council two exact named incumbent corrections from continuous service not raw winner inference",
+  "decisions": [
+    {
+      "id": "provincial-council:1994:regional:01|020:1",
+      "name": "黃永欽",
+      "votes": 49361,
+      "rows": 3,
+      "oldValue": false,
+      "newValue": true,
+      "field": "incumbent_at_election",
+      "pollingDate": "1994-12-03",
+      "source": "https://www.president.gov.tw/Page/294/33697",
+      "sha256": "58903eeeb1d315c13b039ceb50d7e4a3f0190863609d75da4e8423bdb88bdefd",
+      "bytes": 30907,
+      "sourceDate": "1999-01-20",
+      "locator": "總統府公報6255號明令褒揚：黃永欽，明載五屆連任",
+      "continuity": "第6至第10屆連任（1977選舉起，1994第五次當選）",
+      "corroboratingSource": "https://pr.ntnu.edu.tw/ntnunews/index.php?id=5045&mode=data&type_id=73",
+      "corroboratingSource2": "https://ah.lib.nccu.edu.tw/bitstream/140.119/137987/1/302.pdf#page=42",
+      "evidence": "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json"
+    },
+    {
+      "id": "provincial-council:1994:regional:01|021:1",
+      "name": "蔡介雄",
+      "votes": 68812,
+      "rows": 8,
+      "oldValue": false,
+      "newValue": true,
+      "field": "incumbent_at_election",
+      "pollingDate": "1994-12-03",
+      "source": "https://news.cts.com.tw/cts/general/199707/199707100005644.html",
+      "sha256": "c045b5b6ea005d2c3d8eb089bd591ebc367de9dfaf0e5c43bbba7d132f4a325b",
+      "bytes": 146789,
+      "sourceDate": "1997-07-10",
+      "locator": "華視逝世同期新聞：七屆連任，當時任內",
+      "continuity": "第4至第10屆連續任職（省諮議會史料彙編明載任期從未間斷）",
+      "corroboratingSource": "https://taiwanebook.ncl.edu.tw/pdfjs/web/viewer.html?file=%2FebkFiles%2FGOV-9910002561%2FGOV-9910002561.PDF&r2l=false",
+      "corroboratingSource2": "https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2006.002.1478&a=132",
+      "evidence": "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json"
+    }
+  ],
+  "directSourceReplay": "tsai_news 200 146789 c045b5b6ea005d2c3d8eb089bd591ebc367de9dfaf0e5c43bbba7d132f4a325b\ntsai_news 連任七屆 人員立即將他送往成大醫院急救，但仍不治死亡。據醫師表示，蔡介雄是因突發性心肌病引起心肌纖維顫動而猝然死亡。蔡介雄中興大學畢業，二十八歲就當選省議員，並連任七屆，曾經質詢過包括李總統，謝東閔資政在內的省主席。一直活躍黨外，在省議會有黨外議長之稱，屬於民進黨美麗島系，四年前曾經參選台南市長，當時曾經傳出他罹患肝炎，蔡屆雄自己也曾經表示要在這屆省議員任期\nhuang_president 200 30907 58903eeeb1d315c13b039ceb50d7e4a3f0190863609d75da4e8423bdb88bdefd\nhuang_president 連任五屆 理事等職，淵謨深運，殊多靖獻。膺選嘉義市民代表會代表、主席，推動地方建設，折衝議壇，促進議會團結和諧，勞瘁罔辭，懋績孔昭。嗣復獲地方父老推崇，高票膺選連任五屆臺灣省議會議員，議論諤諤，風骨稜稜；為民眾爭權益，為社會謀福利。勳猷丕著，朝野咸欽。兼任嘉義市升格促進委員會主任委員，於嘉義市升格省轄市，尤賴藎籌。綜其生平，宣勤議席，澤厚桑梓，碩德景行，楷模\n",
+  "limitations": [
+    "NCL government book PDF direct GET404; index/search-proxy text explicitly uninterrupted; CTS 1997 direct original 200 and museum collection indexed cross-check.",
+    "NCCU academic PDF direct503 but text index corroboration, Taiwanese Normal University direct account and President official 200 source; no claim of all supplementary downloads."
+  ],
+  "original1994BulletinHashes": [
+    {
+      "k": "93:cy",
+      "status": 200,
+      "bytes": 28312024,
+      "expected": "8b8cf1aa19410b758324527fed54c288d364d024a5d36c4535aaba1928a7fd1f",
+      "computed": "8b8cf1aa19410b758324527fed54c288d364d024a5d36c4535aaba1928a7fd1f",
+      "exact": true
+    },
+    {
+      "k": "93:tn",
+      "status": 200,
+      "bytes": 30906318,
+      "expected": "9ac8b5e83668e928d5855debb2605825bc94c7268418a9bf32731f4a63ddfcea",
+      "computed": "9ac8b5e83668e928d5855debb2605825bc94c7268418a9bf32731f4a63ddfcea",
+      "exact": true
+    }
+  ],
+  "productionTest": {
+    "candidacies": [
+      {
+        "key": "provincial-council:1994:regional:01|020:1",
+        "fields": [
+          "incumbent_at_election",
+          "incumbent_source_variant",
+          "incumbent_verification",
+          "identity_adjudication_source"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "fields": [
+          "incumbent_at_election",
+          "incumbent_source_variant",
+          "incumbent_verification",
+          "identity_adjudication_source"
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "key": "provincial-council:1994:regional:01|020:1",
+        "fields": [
+          "incumbent",
+          "incumbent_source_variant",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|020:1",
+        "fields": [
+          "incumbent",
+          "incumbent_source_variant",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|020:1",
+        "fields": [
+          "incumbent",
+          "incumbent_source_variant",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "fields": [
+          "incumbent",
+          "incumbent_source_variant",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "fields": [
+          "incumbent",
+          "incumbent_source_variant",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "fields": [
+          "incumbent",
+          "incumbent_source_variant",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "fields": [
+          "incumbent",
+          "incumbent_source_variant",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "fields": [
+          "incumbent",
+          "incumbent_source_variant",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "fields": [
+          "incumbent",
+          "incumbent_source_variant",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "fields": [
+          "incumbent",
+          "incumbent_source_variant",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "fields": [
+          "incumbent",
+          "incumbent_source_variant",
+          "incumbent_verification"
+        ]
+      }
+    ],
+    "nonChanged": true,
+    "valid": [],
+    "oldInc": 39,
+    "newInc": 41,
+    "negative": [
+      [
+        "name",
+        true
+      ],
+      [
+        "votes",
+        true
+      ],
+      [
+        "sha256",
+        true
+      ],
+      [
+        "pollingDate",
+        true
+      ],
+      [
+        "newValue",
+        true
+      ]
+    ]
+  },
+  "workspaceTest": {
+    "candidateDiff": [
+      {
+        "key": "provincial-council:1994:regional:01|020:1",
+        "keys": [
+          "incumbent_at_election",
+          "incumbent_verification",
+          "identity_adjudication_source"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "keys": [
+          "incumbent_at_election",
+          "incumbent_verification",
+          "identity_adjudication_source"
+        ]
+      }
+    ],
+    "rowDiff": [
+      {
+        "key": "provincial-council:1994:regional:01|020:1",
+        "keys": [
+          "incumbent",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|020:1",
+        "keys": [
+          "incumbent",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|020:1",
+        "keys": [
+          "incumbent",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "keys": [
+          "incumbent",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "keys": [
+          "incumbent",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "keys": [
+          "incumbent",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "keys": [
+          "incumbent",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "keys": [
+          "incumbent",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "keys": [
+          "incumbent",
+          "incumbent_verification"
+        ]
+      },
+      {
+        "key": "provincial-council:1994:regional:01|021:1",
+        "keys": [
+          "incumbent",
+          "incumbent_verification"
+        ]
+      }
+    ],
+    "unknownOld": 7,
+    "unknownNew": 5,
+    "old": 39,
+    "new": 41
+  },
+  "coverage": {
+    "old": {
+      "office": "provincial-council",
+      "year": 1994,
+      "all": {
+        "metrics": [
+          {
+            "label": "候选人现任",
+            "complete": 169,
+            "total": 176
+          }
+        ],
+        "coverageNotes": [
+          "1989当选名录与任内异动对照：可能现任 46 人，其中未裁定的原始非现任标记冲突 7 人；已据当届公报裁定 5 人；其余冲突项显示待核，不反推最终身份。"
+        ],
+        "verificationReports": [
+          "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+        ],
+        "status": "conflict",
+        "verificationStatus": "conflict",
+        "sourceState": "conflict"
+      },
+      "counties": [
+        {
+          "county": "嘉义市",
+          "metrics": [
+            {
+              "label": "候选人现任",
+              "complete": 3,
+              "total": 4
+            }
+          ],
+          "coverageNotes": [
+            "1989当选名录与任内异动对照：可能现任 1 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 0 人；其余冲突项显示待核，不反推最终身份。"
+          ],
+          "verificationReports": [
+            "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+          ],
+          "status": "conflict",
+          "verificationStatus": "conflict",
+          "sourceState": "conflict"
+        },
+        {
+          "county": "原台南市",
+          "metrics": [
+            {
+              "label": "候选人现任",
+              "complete": 6,
+              "total": 7
+            }
+          ],
+          "coverageNotes": [
+            "1989当选名录与任内异动对照：可能现任 2 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 0 人；其余冲突项显示待核，不反推最终身份。"
+          ],
+          "verificationReports": [
+            "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+          ],
+          "status": "conflict",
+          "verificationStatus": "conflict",
+          "sourceState": "conflict"
+        },
+        {
+          "county": "原台南县",
+          "metrics": [
+            {
+              "label": "候选人现任",
+              "complete": 8,
+              "total": 10
+            }
+          ],
+          "coverageNotes": [
+            "1989当选名录与任内异动对照：可能现任 3 人，其中未裁定的原始非现任标记冲突 2 人；已据当届公报裁定 1 人；其余冲突项显示待核，不反推最终身份。"
+          ],
+          "verificationReports": [
+            "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+          ],
+          "status": "conflict",
+          "verificationStatus": "conflict",
+          "sourceState": "conflict"
+        },
+        {
+          "county": "原台中市",
+          "metrics": [
+            {
+              "label": "候选人现任",
+              "complete": 9,
+              "total": 10
+            }
+          ],
+          "coverageNotes": [
+            "1989当选名录与任内异动对照：可能现任 2 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 1 人；其余冲突项显示待核，不反推最终身份。"
+          ],
+          "verificationReports": [
+            "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+          ],
+          "status": "conflict",
+          "verificationStatus": "conflict",
+          "sourceState": "conflict"
+        },
+        {
+          "county": "屏东县",
+          "metrics": [
+            {
+              "label": "候选人现任",
+              "complete": 9,
+              "total": 9
+            }
+          ],
+          "coverageNotes": [
+            "1989当选名录与任内异动对照：可能现任 0 人，其中未裁定的原始非现任标记冲突 0 人；已据当届公报裁定 0 人；其余冲突项显示待核，不反推最终身份。"
+          ],
+          "verificationReports": [
+            "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+          ]
+        }
+      ]
+    },
+    "new": {
+      "office": "provincial-council",
+      "year": 1994,
+      "all": {
+        "metrics": [
+          {
+            "label": "候选人现任",
+            "complete": 171,
+            "total": 176
+          },
+          {
+            "group": "identity",
+            "label": "连续任职史料裁定现任",
+            "complete": 2,
+            "total": 2
+          }
+        ],
+        "coverageNotes": [
+          "1989当选名录与任内异动对照：可能现任 46 人，其中未裁定的原始非现任标记冲突 5 人；已据当届公报或连续任职史料裁定 7 人；其余冲突项显示待核，不反推最终身份。",
+          "连续任职史料和同人当届公报、既有当选名录互证；保留原现任异文，不改票数或其他候选人。"
+        ],
+        "verificationReports": [
+          "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json",
+          "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+        ],
+        "status": "conflict",
+        "verificationStatus": "conflict",
+        "sourceState": "conflict"
+      },
+      "counties": [
+        {
+          "county": "嘉义市",
+          "metrics": [
+            {
+              "label": "候选人现任",
+              "complete": 4,
+              "total": 4
+            },
+            {
+              "group": "identity",
+              "label": "连续任职史料裁定现任",
+              "complete": 1,
+              "total": 1
+            }
+          ],
+          "coverageNotes": [
+            "1989当选名录与任内异动对照：可能现任 1 人，其中未裁定的原始非现任标记冲突 0 人；已据当届公报或连续任职史料裁定 1 人；其余冲突项显示待核，不反推最终身份。",
+            "连续任职史料和同人当届公报、既有当选名录互证；保留原现任异文，不改票数或其他候选人。"
+          ],
+          "verificationReports": [
+            "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json",
+            "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+          ],
+          "centralEarlySections": [
+            {
+              "title": "连续任职史料裁定",
+              "headers": [
+                "候选人",
+                "投票日现任"
+              ],
+              "rows": [
+                [
+                  "黄永钦",
+                  "是"
+                ]
+              ],
+              "links": [
+                [
+                  "黄永钦任职证据",
+                  "https://www.president.gov.tw/Page/294/33697"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "county": "原台南市",
+          "metrics": [
+            {
+              "label": "候选人现任",
+              "complete": 7,
+              "total": 7
+            },
+            {
+              "group": "identity",
+              "label": "连续任职史料裁定现任",
+              "complete": 1,
+              "total": 1
+            }
+          ],
+          "coverageNotes": [
+            "1989当选名录与任内异动对照：可能现任 2 人，其中未裁定的原始非现任标记冲突 0 人；已据当届公报或连续任职史料裁定 1 人；其余冲突项显示待核，不反推最终身份。",
+            "连续任职史料和同人当届公报、既有当选名录互证；保留原现任异文，不改票数或其他候选人。"
+          ],
+          "verificationReports": [
+            "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json",
+            "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+          ],
+          "centralEarlySections": [
+            {
+              "title": "连续任职史料裁定",
+              "headers": [
+                "候选人",
+                "投票日现任"
+              ],
+              "rows": [
+                [
+                  "蔡介雄",
+                  "是"
+                ]
+              ],
+              "links": [
+                [
+                  "蔡介雄任职证据",
+                  "https://news.cts.com.tw/cts/general/199707/199707100005644.html"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "county": "原台南县",
+          "metrics": [
+            {
+              "label": "候选人现任",
+              "complete": 8,
+              "total": 10
+            }
+          ],
+          "coverageNotes": [
+            "1989当选名录与任内异动对照：可能现任 3 人，其中未裁定的原始非现任标记冲突 2 人；已据当届公报裁定 1 人；其余冲突项显示待核，不反推最终身份。"
+          ],
+          "verificationReports": [
+            "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+          ],
+          "status": "conflict",
+          "verificationStatus": "conflict",
+          "sourceState": "conflict"
+        },
+        {
+          "county": "原台中市",
+          "metrics": [
+            {
+              "label": "候选人现任",
+              "complete": 9,
+              "total": 10
+            }
+          ],
+          "coverageNotes": [
+            "1989当选名录与任内异动对照：可能现任 2 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 1 人；其余冲突项显示待核，不反推最终身份。"
+          ],
+          "verificationReports": [
+            "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+          ],
+          "status": "conflict",
+          "verificationStatus": "conflict",
+          "sourceState": "conflict"
+        },
+        {
+          "county": "屏东县",
+          "metrics": [
+            {
+              "label": "候选人现任",
+              "complete": 9,
+              "total": 9
+            }
+          ],
+          "coverageNotes": [
+            "1989当选名录与任内异动对照：可能现任 0 人，其中未裁定的原始非现任标记冲突 0 人；已据当届公报裁定 0 人；其余冲突项显示待核，不反推最终身份。"
+          ],
+          "verificationReports": [
+            "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json"
+          ]
+        }
+      ]
+    }
+  },
+  "remainingTaskIds": [
+    {
+      "id": "27c52a066c1423619a82318a",
+      "year": 1994,
+      "county": "嘉义市",
+      "field": "source_conflict"
+    },
+    {
+      "id": "90a4d00efa49b16b6ba25190",
+      "year": 1994,
+      "county": "原台南市",
+      "field": "source_conflict"
+    },
+    {
+      "id": "516133b2848e3698b8bbcc08",
+      "year": 1994,
+      "county": "原台南市",
+      "field": "geography_verification"
+    },
+    {
+      "id": "6fa18d193a83e337651bb81a",
+      "year": 1994,
+      "county": "原台南市",
+      "field": "reserved_seats_original_notice"
+    },
+    {
+      "id": "891f71e0f27d58f62c0a07b8",
+      "year": 1994,
+      "county": "嘉义市",
+      "field": "geography_verification"
+    },
+    {
+      "id": "9067f1bd290a2debd5fd8ab4",
+      "year": 1994,
+      "county": "嘉义市",
+      "field": "source_verification"
+    },
+    {
+      "id": "ae3a2e18c97d5842639e83fd",
+      "year": 1994,
+      "county": "原台南市",
+      "field": "boundary_verification"
+    },
+    {
+      "id": "aed0a99ce702d0d3846ab8da",
+      "year": 1994,
+      "county": "嘉义市",
+      "field": "reserved_seats_original_notice"
+    },
+    {
+      "id": "be2c532936de9b936084ca46",
+      "year": 1994,
+      "county": "嘉义市",
+      "field": "boundary_verification"
+    },
+    {
+      "id": "d8b01f9ec9d59a56843f0682",
+      "year": 1994,
+      "county": "原台南市",
+      "field": "source_verification"
+    },
+    {
+      "id": "06328d0936c266bddfaca56e",
+      "year": 1994,
+      "county": "原台南市",
+      "field": "incumbent_at_election"
+    },
+    {
+      "id": "2696f1bc6df44f7538bc8780",
+      "year": 1994,
+      "county": "嘉义市",
+      "field": "incumbent_at_election"
+    }
+  ],
+  "expectedOnlyEligibleRemoval": [
+    "06328d0936c266bddfaca56e",
+    "2696f1bc6df44f7538bc8780"
+  ],
+  "noQueueGenerated": true,
+  "netTrueIncumbentFields": 2,
+  "netDisplayedRows": 10,
+  "netVotes": 0,
+  "netMaps": 0,
+  "netRawRows": 11,
+  "nativeTest": {
+    "old7": "passed",
+    "new2": "passed after correcting native working snapshot's historical merge row count; 11 raw rows and 10 effective workbench rows",
+    "nativeOriginalResult": "✔ 1994 provincial council snapshot reconciles every legal contest and regional town (9.333032ms)\n✔ rejects incorrect vote, winner, duplicated town and false minority geography (68.840586ms)\n✔ minority results remain district tables without invented maps (0.60526ms)\n✔ loader checks year, validates snapshot, caches success and retries failures (41.504782ms)\n✔ provincial council maps use actual historical geometry, no excluded counties or duplicated town shapes (63395.802604ms)\n✔ town results preserve legal contest winners, local vote shares and original town statistics (69.856934ms)\n✔ coverage does not fabricate minority geographic completeness (15.135467ms)\n✖ continuous service resolves only two named incumbent rows, preserving other source and result cells (124.686036ms)\n✔ mutated continuity proof is rejected and old original-bulletin scope stays unchanged (100.942971ms)\nℹ tests 9\nℹ suites 0\nℹ pass 8\nℹ fail 1\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 77490.036763\n\n✖ failing tests:\n\n✖ continuous service resolves only two named incumbent rows, preserving other source and result cells (124.686036ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  \n  10 !== 11\n  \n      at TestContext.eval (eval at <anonymous> ([eval]:1:1135), <anonymous>:19:9)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)\n      at Test.postRun (node:internal/test_runner/test:1572:19)\n      at Test.run (node:internal/test_runner/test:1497:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: 10,\n    expected: 11,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n",
+    "nativeCorrectedResult": "✔ continuous service resolves only two named incumbent rows, preserving other source and result cells (215.379634ms)\n✔ mutated continuity proof is rejected and old original-bulletin scope stays unchanged (90.125681ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 318.978262\n",
+    "cacheComparison": [
+      [
+        "history-provincial-council.js?v=20261222-kh94-minority-report-v1",
+        "history-provincial-council.js?v=20261222-kh94-minority-report-v1-provincial1994-continuity-v1"
+      ],
+      [
+        "history-coverage.js?v=20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kaohsiung1989-initial-vote-correction-v1-jianshi1998-final-partial-v1-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1-kh96-term-v1-assembly1996-nangan-partial-v1-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-taoyuan1990-longtan-daxi-reviewed-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-mayor2026-20-source-replay-v1",
+        "history-coverage.js?v=20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kaohsiung1989-initial-vote-correction-v1-jianshi1998-final-partial-v1-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1-kh96-term-v1-assembly1996-nangan-partial-v1-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-taoyuan1990-longtan-daxi-reviewed-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-mayor2026-20-source-replay-v1-provincial1994-continuity-v1"
+      ],
+      [
+        "history-coverage.js?v=20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kaohsiung1989-initial-vote-correction-v1-jianshi1998-final-partial-v1-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1-kh96-term-v1-assembly1996-nangan-partial-v1-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-taoyuan1990-longtan-daxi-reviewed-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-mayor2026-20-source-replay-v1",
+        "history-coverage.js?v=20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kaohsiung1989-initial-vote-correction-v1-jianshi1998-final-partial-v1-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1-kh96-term-v1-assembly1996-nangan-partial-v1-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-taoyuan1990-longtan-daxi-reviewed-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-mayor2026-20-source-replay-v1-provincial1994-continuity-v1"
+      ],
+      [
+        "history-provincial-council.js?v=20261222-kh94-minority-report-v1",
+        "history-provincial-council.js?v=20261222-kh94-minority-report-v1-provincial1994-continuity-v1"
+      ]
+    ]
+  },
+  "nativeFullCoverage": {
+    "baseline": "30c1acb827bf9b7ca414697aa315aff62f11478c",
+    "candidate": "14b3e33a0490c708b7b706359a5d4249e824eac6",
+    "method": "actual HistoryCoverage.loadExpansionCoverage('provincial-council',1994) with actual OpenCC and fixed Git raw files, native Node",
+    "result": "old reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json 22553\nold reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json 40905\nold history-provincial-council.js 29541\nold assets/opencc.js 37026\nold assets/history-provincial-council-1994-adjudications.json 19173\nold sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json 31693\nold sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json 5958\nold assets/history-provincial-council-1994.json 1273395\nold sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json 35754\nold config/election-data-requirements.json 21129\nold sources/history-expansion/provincial-council-1989-1994-incumbency-review.json 45527\nold history-coverage.js 845261\nnew history-provincial-council.js 32484\nnew assets/history-provincial-council-1994-adjudications.json 21005\nold sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json 17980\nnew history-coverage.js 846077\n{\"diff\":[\"嘉义市\",\"原台南市\"],\"old\":[{\"group\":\"identity\",\"label\":\"候选人现任\",\"complete\":169,\"total\":176}],\"new\":[{\"group\":\"identity\",\"label\":\"候选人现任\",\"complete\":171,\"total\":176}],\"county\":[[\"嘉义市\",[{\"group\":\"identity\",\"label\":\"候选人现任\",\"complete\":4,\"total\":4}],\"core\"],[\"原台南市\",[{\"group\":\"identity\",\"label\":\"候选人现任\",\"complete\":7,\"total\":7}],\"core\"]],\"otherCountyExact\":19}\n",
+    "pass": true
+  }
+}

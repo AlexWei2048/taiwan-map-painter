@@ -1,0 +1,783 @@
+{
+  "status": "draft",
+  "receipts": [
+    {
+      "number": 92,
+      "head": "f7ba9b057f054370ad0583855fa4a013dc407e49",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-92-actual-provincial-adoption-replay",
+      "reviewedAtMain": "06ba7ef3",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:92:original-delivery"
+      ],
+      "remaining": [
+        "e2c0d686e4ad0871a222b533",
+        "0ebd80c452710a136bab222c",
+        "1b7f088174df7eeb429751ee",
+        "90274cc28a9bb78553b344de",
+        "1393c8a373082e6fc23ca568",
+        "563a3502c8561b6fbdc074c7",
+        "809c2106c6d929cf5fa4dbb4",
+        "95d1cda8e62747640b29dece",
+        "97a7f5733dce331289b92960",
+        "9fbb27bf0b026703bf5d0c08",
+        "a0d0be015936357cf61eabaf",
+        "a7b6460d2d686826b101cb76",
+        "aae4ccb1a59e505f5395ceb9",
+        "b4629d40beb4e42e0c022d2f",
+        "b9d9dc9fd98dca5ec492a20f",
+        "caebbd35c4b0cb7b05f334b0",
+        "cc8e7a56af288adac566caf5",
+        "dc91d3ea6f01e21e0012c51f",
+        "e38d760018468ab31b2f074a",
+        "e5fc9affabc5046540854609",
+        "090652915e0664ccca17a8ca"
+      ],
+      "retainedTaskKeys": [
+        "e2c0d686e4ad0871a222b533",
+        "0ebd80c452710a136bab222c",
+        "1b7f088174df7eeb429751ee",
+        "90274cc28a9bb78553b344de",
+        "1393c8a373082e6fc23ca568",
+        "563a3502c8561b6fbdc074c7",
+        "809c2106c6d929cf5fa4dbb4",
+        "95d1cda8e62747640b29dece",
+        "97a7f5733dce331289b92960",
+        "9fbb27bf0b026703bf5d0c08",
+        "a0d0be015936357cf61eabaf",
+        "a7b6460d2d686826b101cb76",
+        "aae4ccb1a59e505f5395ceb9",
+        "b4629d40beb4e42e0c022d2f",
+        "b9d9dc9fd98dca5ec492a20f",
+        "caebbd35c4b0cb7b05f334b0",
+        "cc8e7a56af288adac566caf5",
+        "dc91d3ea6f01e21e0012c51f",
+        "e38d760018468ab31b2f074a",
+        "e5fc9affabc5046540854609",
+        "090652915e0664ccca17a8ca"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-provincial-council-profile-conflicts.md",
+          "blob": "a1e03f24824e43a6021bd6cf87b17eba94407532"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-council-profile-conflicts/bulletin-candidate-evidence.csv",
+          "blob": "3bf796ba8748a8ec4125201abc5588e1cb9e1b6f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-council-profile-conflicts/extract.py",
+          "blob": "06043f13d060bd1fd3e20813eb8ddb95ccc5e86a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-council-profile-conflicts/verification-evidence.json",
+          "blob": "7b414b3a4a68ba3803dfba83ce4c56d5cce1c708"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994.json",
+          "blob": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-provincial-council.js",
+          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1994-regional-raw-reconciled.json",
+          "blob": "94537a6d56ff2282ad6244b3b77f5b87224a8c90"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json",
+          "blob": "2f925d8906f2ec29415ecf06571811561d37465c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json",
+          "blob": "98ee71a875d5d96ee8100db203af1adfb2b74c59"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "blob": "6a206949fd20a67976a4099d2e20ce3051734ef6"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "6743540398131eba167bb7f1c22f74012648c086"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
+          "blob": "88e11e7ed3fa0d98baf38c6984297a2fbef0bf0f"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
+      "exclusions": [
+        "Existing accepted fields/printed votes, no new gain or closure. Unresolved original verification, historical map and actual votes preserved."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "strictly bounded actual runtime-adopted old scope",
+        "taskDelta": 0
+      },
+      "draftRelease": "Root must fill exact protected main, CI, deployment and live metadata; rebase dependencies on actual merged runtime if later."
+    },
+    {
+      "number": 93,
+      "head": "dab4ad3b3cae6105f238bdfe707d929f3d1ceb6d",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-93-actual-provincial-adoption-replay",
+      "reviewedAtMain": "06ba7ef3",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:93:original-delivery"
+      ],
+      "remaining": [
+        "e2c0d686e4ad0871a222b533",
+        "ec487d706d5de44d0b877445",
+        "0ebd80c452710a136bab222c",
+        "27c52a066c1423619a82318a",
+        "3035d6f832f6738a04ef0f03",
+        "90274cc28a9bb78553b344de",
+        "90a4d00efa49b16b6ba25190",
+        "d7ce214641f72d6693190446",
+        "1ad988923f36008e7c3a32d1",
+        "3488dba0769a4c50cf76df2b",
+        "473853f89ac6d77311659451",
+        "516133b2848e3698b8bbcc08",
+        "519ce780445e46f50586079b",
+        "5e234f7ac69d3ddd03ad438d",
+        "6dfd75baa38817ef947b7a40",
+        "6fa18d193a83e337651bb81a",
+        "7c2fcb92edb984a46d5d59ee",
+        "809c2106c6d929cf5fa4dbb4",
+        "81f24dd19da9a5da1dfc6e87",
+        "821e24d350f5f48f1740a1b1",
+        "83acf30dabc29818fdfe4e07",
+        "891f71e0f27d58f62c0a07b8",
+        "8ffb0be84f61f33b5b2204a1",
+        "9067f1bd290a2debd5fd8ab4",
+        "918a70b8a6c01297f9fb9df7",
+        "95d1cda8e62747640b29dece",
+        "97a7f5733dce331289b92960",
+        "a0d0be015936357cf61eabaf",
+        "a31e65e421e5f792642a442e",
+        "ae3a2e18c97d5842639e83fd",
+        "aed0a99ce702d0d3846ab8da",
+        "b2d751724fb4d4e733a76392",
+        "b9d9dc9fd98dca5ec492a20f",
+        "be2c532936de9b936084ca46",
+        "c162439f215086e9082722dd",
+        "c3f597b3ba47567eca4c21fc",
+        "c414a3b41d0bb76c24abbbbc",
+        "caebbd35c4b0cb7b05f334b0",
+        "cb9731672321ac22eafad9cc",
+        "cc8e7a56af288adac566caf5",
+        "d1ec5cb69b2b6bb83ea8f7ec",
+        "d8b01f9ec9d59a56843f0682",
+        "e38d760018468ab31b2f074a",
+        "f46e39c76c7dbae05579d2c2",
+        "fc98268cbe10abc86e7cf390",
+        "06328d0936c266bddfaca56e",
+        "2696f1bc6df44f7538bc8780",
+        "5e0946bf7a4062e1a92590ea",
+        "7e99f46e5fd2491c0b5de696",
+        "ceaec0c0b9f97864a6c0dc09"
+      ],
+      "retainedTaskKeys": [
+        "e2c0d686e4ad0871a222b533",
+        "ec487d706d5de44d0b877445",
+        "0ebd80c452710a136bab222c",
+        "27c52a066c1423619a82318a",
+        "3035d6f832f6738a04ef0f03",
+        "90274cc28a9bb78553b344de",
+        "90a4d00efa49b16b6ba25190",
+        "d7ce214641f72d6693190446",
+        "1ad988923f36008e7c3a32d1",
+        "3488dba0769a4c50cf76df2b",
+        "473853f89ac6d77311659451",
+        "516133b2848e3698b8bbcc08",
+        "519ce780445e46f50586079b",
+        "5e234f7ac69d3ddd03ad438d",
+        "6dfd75baa38817ef947b7a40",
+        "6fa18d193a83e337651bb81a",
+        "7c2fcb92edb984a46d5d59ee",
+        "809c2106c6d929cf5fa4dbb4",
+        "81f24dd19da9a5da1dfc6e87",
+        "821e24d350f5f48f1740a1b1",
+        "83acf30dabc29818fdfe4e07",
+        "891f71e0f27d58f62c0a07b8",
+        "8ffb0be84f61f33b5b2204a1",
+        "9067f1bd290a2debd5fd8ab4",
+        "918a70b8a6c01297f9fb9df7",
+        "95d1cda8e62747640b29dece",
+        "97a7f5733dce331289b92960",
+        "a0d0be015936357cf61eabaf",
+        "a31e65e421e5f792642a442e",
+        "ae3a2e18c97d5842639e83fd",
+        "aed0a99ce702d0d3846ab8da",
+        "b2d751724fb4d4e733a76392",
+        "b9d9dc9fd98dca5ec492a20f",
+        "be2c532936de9b936084ca46",
+        "c162439f215086e9082722dd",
+        "c3f597b3ba47567eca4c21fc",
+        "c414a3b41d0bb76c24abbbbc",
+        "caebbd35c4b0cb7b05f334b0",
+        "cb9731672321ac22eafad9cc",
+        "cc8e7a56af288adac566caf5",
+        "d1ec5cb69b2b6bb83ea8f7ec",
+        "d8b01f9ec9d59a56843f0682",
+        "e38d760018468ab31b2f074a",
+        "f46e39c76c7dbae05579d2c2",
+        "fc98268cbe10abc86e7cf390",
+        "06328d0936c266bddfaca56e",
+        "2696f1bc6df44f7538bc8780",
+        "5e0946bf7a4062e1a92590ea",
+        "7e99f46e5fd2491c0b5de696",
+        "ceaec0c0b9f97864a6c0dc09"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-provincial-council-incumbent-bulletins.md",
+          "blob": "a5828cd42e88920812e555d548df3169fe943f51"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-council-incumbent-bulletins/extract.py",
+          "blob": "72466eea6c51c5b6417b0634f59fe0b09e59951a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-council-incumbent-bulletins/incumbent-evidence.csv",
+          "blob": "ce6912367ce63777d84ba1ecc0840fab4267140e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-council-incumbent-bulletins/incumbent-evidence.json",
+          "blob": "3870eeb9a28a1b28aa313b29680d254461c568cc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994.json",
+          "blob": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-provincial-council.js",
+          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1994-regional-raw-reconciled.json",
+          "blob": "94537a6d56ff2282ad6244b3b77f5b87224a8c90"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json",
+          "blob": "2f925d8906f2ec29415ecf06571811561d37465c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json",
+          "blob": "98ee71a875d5d96ee8100db203af1adfb2b74c59"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "blob": "6a206949fd20a67976a4099d2e20ce3051734ef6"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "6743540398131eba167bb7f1c22f74012648c086"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
+          "blob": "88e11e7ed3fa0d98baf38c6984297a2fbef0bf0f"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
+      "exclusions": [
+        "Existing accepted fields/printed votes, no new gain or closure. Unresolved original verification, historical map and actual votes preserved."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "strictly bounded actual runtime-adopted old scope",
+        "taskDelta": 0
+      },
+      "draftRelease": "Root must fill exact protected main, CI, deployment and live metadata; rebase dependencies on actual merged runtime if later."
+    },
+    {
+      "number": 94,
+      "head": "56e432b408e24be6011726439390f9ac27867651",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-94-actual-provincial-adoption-replay",
+      "reviewedAtMain": "06ba7ef3",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:94:original-delivery"
+      ],
+      "remaining": [
+        "e2c0d686e4ad0871a222b533",
+        "0ebd80c452710a136bab222c",
+        "90274cc28a9bb78553b344de",
+        "809c2106c6d929cf5fa4dbb4",
+        "82121f12878cda14ad80cf16",
+        "849abd78127895a1467e2c07",
+        "859dc02d7fe2a44b156dc523",
+        "95d1cda8e62747640b29dece",
+        "97a7f5733dce331289b92960",
+        "a0d0be015936357cf61eabaf",
+        "b9d9dc9fd98dca5ec492a20f",
+        "caebbd35c4b0cb7b05f334b0",
+        "cc8e7a56af288adac566caf5",
+        "e38d760018468ab31b2f074a",
+        "f447278a156c745cc7d8b550"
+      ],
+      "retainedTaskKeys": [
+        "e2c0d686e4ad0871a222b533",
+        "0ebd80c452710a136bab222c",
+        "90274cc28a9bb78553b344de",
+        "809c2106c6d929cf5fa4dbb4",
+        "82121f12878cda14ad80cf16",
+        "849abd78127895a1467e2c07",
+        "859dc02d7fe2a44b156dc523",
+        "95d1cda8e62747640b29dece",
+        "97a7f5733dce331289b92960",
+        "a0d0be015936357cf61eabaf",
+        "b9d9dc9fd98dca5ec492a20f",
+        "caebbd35c4b0cb7b05f334b0",
+        "cc8e7a56af288adac566caf5",
+        "e38d760018468ab31b2f074a",
+        "f447278a156c745cc7d8b550"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-provincial-council-hsinchu-minority.md",
+          "blob": "b99d44fa46f427a132762459fd245ebd14430b57"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-council-hsinchu-minority/chronicle-scan-index.txt",
+          "blob": "5834485b43da1e3d07df976c7ef3efbc37fe3305"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-council-hsinchu-minority/extract.py",
+          "blob": "40f5b7e0a1e00492c3debdb546c8939ae114dba6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-council-hsinchu-minority/hsinchu-minority-town-returns.csv",
+          "blob": "fc6b8a98bec90fb1d6243be5e3b326f6662af41c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-council-hsinchu-minority/verification-evidence.json",
+          "blob": "03897fa47a0f76c0cb2e62a590ce4021ecfc5d25"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994.json",
+          "blob": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-provincial-council.js",
+          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1994-regional-raw-reconciled.json",
+          "blob": "94537a6d56ff2282ad6244b3b77f5b87224a8c90"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json",
+          "blob": "2f925d8906f2ec29415ecf06571811561d37465c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json",
+          "blob": "98ee71a875d5d96ee8100db203af1adfb2b74c59"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "blob": "6a206949fd20a67976a4099d2e20ce3051734ef6"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "6743540398131eba167bb7f1c22f74012648c086"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
+          "blob": "88e11e7ed3fa0d98baf38c6984297a2fbef0bf0f"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
+      "exclusions": [
+        "Existing accepted fields/printed votes, no new gain or closure. Unresolved original verification, historical map and actual votes preserved."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "strictly bounded actual runtime-adopted old scope",
+        "taskDelta": 0
+      },
+      "draftRelease": "Root must fill exact protected main, CI, deployment and live metadata; rebase dependencies on actual merged runtime if later."
+    },
+    {
+      "number": 95,
+      "head": "2b8f2e78c2558cd9c1969af96e2e4a883ab66e0d",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-95-actual-provincial-adoption-replay",
+      "reviewedAtMain": "06ba7ef3",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:95:original-delivery"
+      ],
+      "remaining": [
+        "04efcb8d9986bebdabbd0dcb",
+        "88425b82f9da91f7897242ca",
+        "a2ead716fe3ee54620397d4f",
+        "d5ef5168b299051acf807f7d",
+        "ec0fc8a01028f66452627795",
+        "08cce91e418e443a78c04640",
+        "0afc667afd41f2e4c6e2365f",
+        "137bd921cd92d9c7215a7398",
+        "1463e02a992df143981f2077",
+        "1e15c572000376039185bc28",
+        "31d82cad803e5958c13a797c",
+        "3c729552549749b8d8d139df",
+        "437d489e7d1996db97d06c87",
+        "47122f6a40a98ca78b34eb7c",
+        "4cfffe07468774a2c5df9ac4",
+        "65aa9bdd62f6d2caffd82ba6",
+        "66301b2510d96983be5298da",
+        "d3ae9157206945247de2c266",
+        "efe97d132bfad4c3146241a4",
+        "e753dd4f9734715f594ae296"
+      ],
+      "retainedTaskKeys": [
+        "04efcb8d9986bebdabbd0dcb",
+        "88425b82f9da91f7897242ca",
+        "a2ead716fe3ee54620397d4f",
+        "d5ef5168b299051acf807f7d",
+        "ec0fc8a01028f66452627795",
+        "08cce91e418e443a78c04640",
+        "0afc667afd41f2e4c6e2365f",
+        "137bd921cd92d9c7215a7398",
+        "1463e02a992df143981f2077",
+        "1e15c572000376039185bc28",
+        "31d82cad803e5958c13a797c",
+        "3c729552549749b8d8d139df",
+        "437d489e7d1996db97d06c87",
+        "47122f6a40a98ca78b34eb7c",
+        "4cfffe07468774a2c5df9ac4",
+        "65aa9bdd62f6d2caffd82ba6",
+        "66301b2510d96983be5298da",
+        "d3ae9157206945247de2c266",
+        "efe97d132bfad4c3146241a4",
+        "e753dd4f9734715f594ae296"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-provincial-council-hsinchu-city.md",
+          "blob": "41e21ab944366085a2b5115f100918d5c069e6b9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-provincial-council-hsinchu-city/extract.py",
+          "blob": "b8a46200ca2aa57997a19e65ffdd00d73d681104"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-provincial-council-hsinchu-city/hsinchu-city-votes.csv",
+          "blob": "be34d4615abb8d16de1f17666b862fd72e382b5e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-provincial-council-hsinchu-city/urls.txt",
+          "blob": "a2d6847887e5acdc642ba66ef6360736780a80c5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-provincial-council-hsinchu-city/verification-evidence.json",
+          "blob": "71d8256589250462c5c498cf2a487afb0139902b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994.json",
+          "blob": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-provincial-council.js",
+          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1994-regional-raw-reconciled.json",
+          "blob": "94537a6d56ff2282ad6244b3b77f5b87224a8c90"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json",
+          "blob": "2f925d8906f2ec29415ecf06571811561d37465c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json",
+          "blob": "98ee71a875d5d96ee8100db203af1adfb2b74c59"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "blob": "6a206949fd20a67976a4099d2e20ce3051734ef6"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "6743540398131eba167bb7f1c22f74012648c086"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
+          "blob": "88e11e7ed3fa0d98baf38c6984297a2fbef0bf0f"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
+      "exclusions": [
+        "Existing accepted fields/printed votes, no new gain or closure. Unresolved original verification, historical map and actual votes preserved."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "strictly bounded actual runtime-adopted old scope",
+        "taskDelta": 0
+      },
+      "draftRelease": "Root must fill exact protected main, CI, deployment and live metadata; rebase dependencies on actual merged runtime if later."
+    }
+  ]
+}
