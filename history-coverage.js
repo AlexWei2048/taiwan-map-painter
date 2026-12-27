@@ -3733,6 +3733,30 @@ function appendYilan2005PostElection(snapshot,office,evidence,p){
   const old=(base.verifiedChecks||[]).filter(e=>e.report!==report);
   return {...base,entries,verifiedChecks:[...old,...checks]};
  }
+ const kinmen2026CandidatePath='sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json';
+ function appendKinmen2026CandidateSource(snapshot,evidence,p){
+  const base=evidence||{},rows=p?.rows,ds=(snapshot.contests||[]).filter(d=>d.election_id==='2026-council'&&d.county_name==='金门县'),ids=new Set(ds.map(d=>d.contest_id)),cs=(snapshot.candidacies||[]).filter(c=>ids.has(c.contest_id)),byId=new Map(cs.map(c=>[c.candidacy_id,c]));
+  const fs=['registered_voters','ballots_cast','valid_votes','invalid_votes'],sum=(xs,key)=>xs.reduce((a,x)=>a+x[key],0),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+  if(snapshot.year!==2026||p?.schemaVersion!==1||p.year!==2026||p.office!=='council'||p.county!=='金门县'||p.pollingDate!=='2026-11-28'||ds.length!==3||cs.length!==34||byId.size!==34||rows?.length!==34||p.contests?.length!==3)return base;
+  if(p.candidateExport?.sha256!=='f0a87b1ecf08478cf3b0c7d2025d13b68bf38f51aa221d861f3d7487395272a5'||p.candidateExport?.sheetXmlSha256!=='a3e1276c01ad8502b533368648114c33d2b8209cfeb7da36c8157323b8f06e3c'||!p.candidateExport?.url?.startsWith('https://db.cec.gov.tw/ElecTable/Election/ElecTickets?')||p.registration?.sha256!=='d778c943797028dd1a89f4e7cb6661ef7be921d233d69773176ee0331700bce9'||p.registration?.url!=='https://web.cec.gov.tw/api/file/9a122fc1-c3be-4a9a-8e8f-837bd9571551.pdf'||p.winningNotice?.sha256!=='0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794'||p.winningNotice?.url!=='https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf'||p.winningNotice?.document!=='中选务字第1153150417号'||!same(p.winningNotice.pages,[34,35])||p.originalGeography?.path!==kinmen2026OriginalPath||p.originalGeography?.pollingOriginalSha256!=='2609db6713acd64552435018b295e56d7c508cc66bd292dec16d95fa8f60dbb1'||p.originalGeography?.countyOriginalSha256!=='cb862fbee9fb61d9a773fdcac02548db64ea61e75c70e5ebfecb64f4bd663658')return base;
+  const matches=(base.entries||[]).filter(e=>e.year===2026&&e.office==='council'&&e.county==='金门县');
+  // The pre-existing independently replayed 101-station geography proof must also pass.
+  if(matches.length!==1||matches[0].sourceConflict||matches[0].rosterVerified!==true||matches[0].geographyVerified!==true||!exactIds(matches[0].contestIds,ids)||!exactIds(matches[0].candidateIds,new Set(byId.keys()))||!exactIds(p.contests.map(x=>x.id),ids)||!exactIds(rows.map(x=>x.candidacyId),new Set(byId.keys()))||new Set(rows.map(r=>r.workbookRow)).size!==34||!same(rows.map(r=>r.workbookRow).sort((a,b)=>a-b),Array.from({length:34},(_,i)=>i+2)))return base;
+  const normalizeParty=x=>({'無黨籍及未經政黨推薦':'无党籍','民主進步黨':'民主进步党','台灣民眾黨':'台湾民众党','中國國民黨':'中国国民党','新黨':'新党'})[x];
+  for(const r of rows){
+   const c=byId.get(r.candidacyId),d=ds.find(d=>d.contest_id===r.contestId);
+   if(!c||!d||c.contest_id!==r.contestId||Number(c.ballot_number)!==r.ballot||!Number.isSafeInteger(r.ballot)||c.candidate_name_official!==r.name||c.gender!==r.gender||c.party_name_official!==r.party||normalizeParty(r.originalParty)!==r.party||c.incumbent_at_election!==r.incumbent||typeof r.incumbent!=='boolean'||c.elected_official!==r.elected||typeof r.elected!=='boolean'||c.votes!==r.votes||!valid(r.votes)||typeof r.rate!=='string'||!/^[0-9]+\.[0-9]{2}%$/.test(r.rate)||Number(r.rate.slice(0,-1))!==Number((r.votes*100/d.valid_votes).toFixed(2))||Math.abs(c.vote_share-r.votes*100/d.valid_votes)>0.000001)return base;
+  }
+  for(const q of p.contests){
+   const d=ds.find(x=>x.contest_id===q.id),rr=rows.filter(r=>r.contestId===q.id);
+   if(!d||!['seats',...fs].every(k=>valid(q[k])&&q[k]===d[k])||q.registered_voters<q.ballots_cast||q.ballots_cast!==q.valid_votes+q.invalid_votes||sum(rr,'votes')!==q.valid_votes||rr.filter(x=>x.elected).length!==q.seats||new Set(rr.map(x=>x.ballot)).size!==rr.length)return base;
+  }
+  if(sum(ds,'seats')!==19||rows.filter(x=>x.elected).length!==19||rows.filter(x=>x.incumbent).length!==12||sum(rows,'votes')!==45668||!same(fs.map(k=>sum(ds,k)),[121059,46750,45668,1082]))return base;
+  const norm=(root.OpenCC||(typeof module!=='undefined'&&module.exports?require('./assets/opencc.js'):null))?.Converter({from:'t',to:'cn'});if(!norm)return base;
+  const expected=rows.map(r=>[r.candidacyId,norm(r.name.normalize('NFKC')).replace(/\s+/g,'').replaceAll('．','·'),String(r.ballot),r.party,r.gender,r.incumbent,r.elected,r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);
+  const note='金门县官方数据库导出34名逐人结果，县选委登记册34人、12月4日正式当选公告19人及县表3-2、8-2逐键复核。仅本县议员来源核验，不认证法定边界、不改变2026全台发布状态或验票后的有效结果。';
+  return {...base,entries:base.entries.map(e=>e===matches[0]?{...e,sourceVerified:true,voteVerificationReport:kinmen2026CandidatePath,note:[e.note,note].filter(Boolean).join('；')}:e),verifiedChecks:[...(base.verifiedChecks||[]).filter(c=>c.report!==kinmen2026CandidatePath),{year:2026,office:'council',county:'金门县',electorate:'regional',kind:'candidate_records',label:'金门34名官方逐人结果完整复核',source:[p.candidateExport.url,p.registration.url,p.winningNotice.url].join('；'),report:kinmen2026CandidatePath,note,expected}]};
+ }
  const penghu2026OriginalPath='sources/history-expansion/research/2026-penghu-council-county-original/evidence.json';
  function appendPenghu2026Original(snapshot,evidence,archive,proof){
   const fs=['registered_voters','ballots_cast','valid_votes','invalid_votes'],base=evidence||{},same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sum=xs=>xs.reduce((n,x)=>n+x,0);
@@ -4270,6 +4294,7 @@ function verifyPenghu2020(snapshot,office,turnout,p){
    try{const fetcher=services.fetcher,response=await fetcher(districtNoticeFile,{cache:'no-cache'});if(response.ok)options.councilDistrictNotice=await response.json()}catch{/* supplemental evidence is optional */}
    if(options.councilTown)try{const response=await services.fetcher(penghu2026OriginalPath,{cache:'no-cache'});if(response.ok)options.evidence=appendPenghu2026Original(snapshot,options.evidence,options.councilTown,await response.json());}catch{/* unavailable or invalid evidence is not counted */}
    if(options.councilTown)try{const response=await services.fetcher(kinmen2026OriginalPath,{cache:'no-cache'});if(response.ok)options.evidence=appendKinmen2026Original(snapshot,options.evidence,options.councilTown,await response.json());}catch{/* unavailable or invalid evidence is not counted */}
+   if(options.councilTown)try{const response=await services.fetcher(kinmen2026CandidatePath,{cache:'no-cache'});if(response.ok)options.evidence=appendKinmen2026CandidateSource(snapshot,options.evidence,await response.json());}catch{/* unavailable or invalid candidate evidence never promotes source */}
   }
   if(office==='legislative'&&Number(snapshot.year)===1998&&services.fetcher){
    const response=await services.fetcher(eastGazettePath,{cache:'no-cache'});if(!response.ok)throw Error('花莲县志核验档案读取失败');

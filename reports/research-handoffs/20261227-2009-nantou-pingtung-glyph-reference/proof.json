@@ -1,0 +1,1527 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate",
+  "electionDate": "2009-12-05",
+  "referenceDate": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "interpretation": "Official election-day village return and bracketing household roster identify the reporting unit; immutable later 2011 shape is a historical reference, not the legal election-day boundary.",
+  "directCEC": [
+    {
+      "dataset": "2009-mayor-regional",
+      "unitId": "10:008:00:040:0116",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/L/10_008_00_000_0000.json",
+          "sha256": "cf5d09364c713991649eae57efa5355a895f3dcd582bc9b2ca2e36dc5f234f05",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/L/10_008_00_000_0000.json",
+          "sha256": "e25bed53cdd5325e651b3bc0be78608d21fbbe5d3e8dffeb3a28dba48a752362",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/D/10_008_00_000_0000.json",
+          "sha256": "fdbd1cf8976093425f5a69eeafe699c87b79d85647760f6b9cd7ec7ed57f7b39",
+          "access": "record",
+          "delivery": "official_direct_town_code_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            75,
+            "陳振盛",
+            " "
+          ],
+          [
+            2,
+            513,
+            "李文忠",
+            " "
+          ],
+          [
+            3,
+            437,
+            "李朝卿",
+            " "
+          ],
+          [
+            4,
+            6,
+            "張俊宏",
+            " "
+          ]
+        ],
+        "profile": {
+          "registered_voters": 1576,
+          "ballots_cast": 1078,
+          "valid_votes": 1031,
+          "invalid_votes": 47
+        },
+        "ris": [
+          "10",
+          "008",
+          "040"
+        ],
+        "name": "硘磘里",
+        "townOfficial": "竹山鎮",
+        "townScopeRows": 28,
+        "townProfile": {
+          "registered_voters": 45878,
+          "ballots_cast": 31339,
+          "valid_votes": 30188,
+          "invalid_votes": 1151
+        },
+        "sum": {
+          "registered_voters": 45878,
+          "ballots_cast": 31339,
+          "valid_votes": 30188,
+          "invalid_votes": 1151
+        }
+      },
+      "existingVotes": [
+        [
+          "2009-mayor:南投县:regional:南投县:1",
+          75
+        ],
+        [
+          "2009-mayor:南投县:regional:南投县:2",
+          513
+        ],
+        [
+          "2009-mayor:南投县:regional:南投县:3",
+          437
+        ],
+        [
+          "2009-mayor:南投县:regional:南投县:4",
+          6
+        ]
+      ],
+      "sourceCode": null
+    },
+    {
+      "dataset": "2009-council-regional",
+      "unitId": "10:008:04:040:0116",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/L/10_008_00_000_0000.json",
+          "sha256": "1c486c63beb75cc49d1a379516fd370dce1ade8ad247b3b5ec657b4203ed41ea",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/L/10_008_00_000_0000.json",
+          "sha256": "73e864e36096ee5a301ff3a5e68e7ac1d87aaa4d8e5a02b44b9da56e8300e895",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/D/10_008_00_000_0000.json",
+          "sha256": "91179444e2e55dc04abb190bd73ab06ce6ac4be0635eb9c505a052f35d241e41",
+          "access": "record",
+          "delivery": "official_direct_town_code_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            35,
+            "曾萬定",
+            " "
+          ],
+          [
+            2,
+            467,
+            "林宗立",
+            " "
+          ],
+          [
+            3,
+            159,
+            "蔡宜助",
+            " "
+          ],
+          [
+            4,
+            101,
+            "林本立",
+            " "
+          ],
+          [
+            5,
+            67,
+            "何勝豐",
+            " "
+          ],
+          [
+            6,
+            64,
+            "劉一平",
+            " "
+          ],
+          [
+            7,
+            59,
+            "許素霞",
+            " "
+          ],
+          [
+            8,
+            55,
+            "吳瑞芳",
+            " "
+          ],
+          [
+            9,
+            57,
+            "康誌合",
+            " "
+          ]
+        ],
+        "profile": {
+          "registered_voters": 1574,
+          "ballots_cast": 1078,
+          "valid_votes": 1064,
+          "invalid_votes": 14
+        },
+        "ris": [
+          "10",
+          "008",
+          "040"
+        ],
+        "name": "硘磘里",
+        "townOfficial": "竹山鎮",
+        "townScopeRows": 28,
+        "townProfile": {
+          "registered_voters": 45775,
+          "ballots_cast": 31293,
+          "valid_votes": 30817,
+          "invalid_votes": 476
+        },
+        "sum": {
+          "registered_voters": 45775,
+          "ballots_cast": 31293,
+          "valid_votes": 30817,
+          "invalid_votes": 476
+        }
+      },
+      "existingVotes": [
+        [
+          "2009-council:南投县:regional:第4选举区:1",
+          35
+        ],
+        [
+          "2009-council:南投县:regional:第4选举区:2",
+          467
+        ],
+        [
+          "2009-council:南投县:regional:第4选举区:3",
+          159
+        ],
+        [
+          "2009-council:南投县:regional:第4选举区:4",
+          101
+        ],
+        [
+          "2009-council:南投县:regional:第4选举区:5",
+          67
+        ],
+        [
+          "2009-council:南投县:regional:第4选举区:6",
+          64
+        ],
+        [
+          "2009-council:南投县:regional:第4选举区:7",
+          59
+        ],
+        [
+          "2009-council:南投县:regional:第4选举区:8",
+          55
+        ],
+        [
+          "2009-council:南投县:regional:第4选举区:9",
+          57
+        ]
+      ],
+      "sourceCode": null
+    },
+    {
+      "dataset": "2009-council-regional",
+      "unitId": "10:013:04:170:0311",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/L/10_013_00_000_0000.json",
+          "sha256": "7cbe2a9627258552fbed159de37765f17302aa2d33e86e735016fd9bfc5866ad",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/L/10_013_00_000_0000.json",
+          "sha256": "7f9b57e8ce887ce8bae7ad6760ef0fe1b71d18c7e69df020983eb843d1a100f2",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/D/10_013_00_000_0000.json",
+          "sha256": "5f828aa709e7f971bf33815d19258ed7de0a096237e494fe69b55f6ffd7e87d6",
+          "access": "record",
+          "delivery": "official_direct_town_code_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            19,
+            "何輝能",
+            " "
+          ],
+          [
+            2,
+            47,
+            "李香蘭",
+            " "
+          ],
+          [
+            3,
+            66,
+            "黃纓桔",
+            " "
+          ],
+          [
+            4,
+            95,
+            "盧同恊",
+            " "
+          ],
+          [
+            5,
+            34,
+            "郭美玉",
+            " "
+          ],
+          [
+            6,
+            96,
+            "鄭寶川",
+            " "
+          ],
+          [
+            7,
+            1,
+            "洪合詳",
+            " "
+          ],
+          [
+            8,
+            51,
+            "劉水復",
+            " "
+          ],
+          [
+            9,
+            65,
+            "劉新乎",
+            " "
+          ],
+          [
+            10,
+            743,
+            "黃斯平",
+            " "
+          ],
+          [
+            11,
+            15,
+            "林清都",
+            " "
+          ],
+          [
+            12,
+            118,
+            "郭再添",
+            " "
+          ]
+        ],
+        "profile": {
+          "registered_voters": 1626,
+          "ballots_cast": 1372,
+          "valid_votes": 1350,
+          "invalid_votes": 22
+        },
+        "ris": [
+          "10",
+          "013",
+          "170"
+        ],
+        "name": "瓦磘村",
+        "townOfficial": "新園鄉",
+        "townScopeRows": 15,
+        "townProfile": {
+          "registered_voters": 29945,
+          "ballots_cast": 24141,
+          "valid_votes": 23683,
+          "invalid_votes": 458
+        },
+        "sum": {
+          "registered_voters": 29945,
+          "ballots_cast": 24141,
+          "valid_votes": 23683,
+          "invalid_votes": 458
+        }
+      },
+      "existingVotes": [
+        [
+          "2009-council:屏东县:regional:第4选举区:1",
+          19
+        ],
+        [
+          "2009-council:屏东县:regional:第4选举区:2",
+          47
+        ],
+        [
+          "2009-council:屏东县:regional:第4选举区:3",
+          66
+        ],
+        [
+          "2009-council:屏东县:regional:第4选举区:4",
+          95
+        ],
+        [
+          "2009-council:屏东县:regional:第4选举区:5",
+          34
+        ],
+        [
+          "2009-council:屏东县:regional:第4选举区:6",
+          96
+        ],
+        [
+          "2009-council:屏东县:regional:第4选举区:7",
+          1
+        ],
+        [
+          "2009-council:屏东县:regional:第4选举区:8",
+          51
+        ],
+        [
+          "2009-council:屏东县:regional:第4选举区:9",
+          65
+        ],
+        [
+          "2009-council:屏东县:regional:第4选举区:10",
+          743
+        ],
+        [
+          "2009-council:屏东县:regional:第4选举区:11",
+          15
+        ],
+        [
+          "2009-council:屏东县:regional:第4选举区:12",
+          118
+        ]
+      ],
+      "sourceCode": null
+    },
+    {
+      "dataset": "2009-council-plains",
+      "unitId": "10:013:08:170:0311",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T2/aeee6c746ad3d5c9a58aa6f6289dec5d/L/10_013_00_000_0000.json",
+          "sha256": "2195eb834807c311555f91ac82d0c4afe05d157c4da8d9550226a21ea24ba486",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T2/aeee6c746ad3d5c9a58aa6f6289dec5d/L/10_013_00_000_0000.json",
+          "sha256": "e64cf7cc847d8676a7f1a8b08626251962845196d15eba281ac045f7029e08bf",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T2/aeee6c746ad3d5c9a58aa6f6289dec5d/D/10_013_00_000_0000.json",
+          "sha256": "6845488ce363bdf9b73ff0204355a658ae3c779581f179fc9082f1779900de60",
+          "access": "record",
+          "delivery": "official_direct_town_code_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            0,
+            "潘裕隆",
+            " "
+          ]
+        ],
+        "profile": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "ris": [
+          "10",
+          "013",
+          "170"
+        ],
+        "name": "瓦磘村",
+        "townOfficial": "新園鄉",
+        "townScopeRows": 15,
+        "townProfile": {
+          "registered_voters": 33,
+          "ballots_cast": 24,
+          "valid_votes": 21,
+          "invalid_votes": 3
+        },
+        "sum": {
+          "registered_voters": 33,
+          "ballots_cast": 24,
+          "valid_votes": 21,
+          "invalid_votes": 3
+        }
+      },
+      "existingVotes": [
+        [
+          "2009-council:屏东县:plains:第8选举区:1",
+          0
+        ]
+      ],
+      "sourceCode": null
+    },
+    {
+      "dataset": "2009-council-mountain",
+      "unitId": "10:008:06:040:0116",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T3/98cb3b9425094191c481e6c467b3a26f/L/10_008_00_000_0000.json",
+          "sha256": "c7b57916419d6641e7492082c7792af3f9b422d4c28ec6dce45af31d046648b8",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T3/98cb3b9425094191c481e6c467b3a26f/L/10_008_00_000_0000.json",
+          "sha256": "11e91c7c1727919c2b729e4ae01f9e9fa458a398376fa413053cd732b292ecb1",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T3/98cb3b9425094191c481e6c467b3a26f/D/10_008_00_000_0000.json",
+          "sha256": "55f6f5032dc87e981b03700138b89cd626f45e6af9c858957ffb97a56cc37868",
+          "access": "record",
+          "delivery": "official_direct_town_code_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            0,
+            "史清水",
+            " "
+          ],
+          [
+            2,
+            0,
+            "全正明",
+            " "
+          ],
+          [
+            3,
+            0,
+            "松秋明",
+            " "
+          ]
+        ],
+        "profile": {
+          "registered_voters": 1,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "ris": [
+          "10",
+          "008",
+          "040"
+        ],
+        "name": "硘磘里",
+        "townOfficial": "竹山鎮",
+        "townScopeRows": 28,
+        "townProfile": {
+          "registered_voters": 77,
+          "ballots_cast": 39,
+          "valid_votes": 37,
+          "invalid_votes": 2
+        },
+        "sum": {
+          "registered_voters": 77,
+          "ballots_cast": 39,
+          "valid_votes": 37,
+          "invalid_votes": 2
+        }
+      },
+      "existingVotes": [
+        [
+          "2009-council:南投县:mountain:第6选举区:1",
+          0
+        ],
+        [
+          "2009-council:南投县:mountain:第6选举区:2",
+          0
+        ],
+        [
+          "2009-council:南投县:mountain:第6选举区:3",
+          0
+        ]
+      ],
+      "sourceCode": null
+    },
+    {
+      "dataset": "2009-council-mountain",
+      "unitId": "10:013:12:170:0311",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T3/98cb3b9425094191c481e6c467b3a26f/L/10_013_00_000_0000.json",
+          "sha256": "c6eb35986f5dd9dacbb11a5fe03ceb0702185c01f5d1def32abfa3ca793054c4",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T3/98cb3b9425094191c481e6c467b3a26f/L/10_013_00_000_0000.json",
+          "sha256": "a0bf956c79fbbdff5d9be3b93ba5d7579d364c6ff5e61c52ee54c4c2bf7aeac5",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T3/98cb3b9425094191c481e6c467b3a26f/D/10_013_00_000_0000.json",
+          "sha256": "c3e059048f4169982f4c3a254476fe4fab2932324a9c7ca0fd63555672cea2c6",
+          "access": "record",
+          "delivery": "official_direct_town_code_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            0,
+            "連正勝",
+            " "
+          ]
+        ],
+        "profile": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "ris": [
+          "10",
+          "013",
+          "170"
+        ],
+        "name": "瓦磘村",
+        "townOfficial": "新園鄉",
+        "townScopeRows": 15,
+        "townProfile": {
+          "registered_voters": 36,
+          "ballots_cast": 26,
+          "valid_votes": 20,
+          "invalid_votes": 6
+        },
+        "sum": {
+          "registered_voters": 36,
+          "ballots_cast": 26,
+          "valid_votes": 20,
+          "invalid_votes": 6
+        }
+      },
+      "existingVotes": [
+        [
+          "2009-council:屏东县:mountain:第12选举区:1",
+          0
+        ]
+      ],
+      "sourceCode": null
+    },
+    {
+      "dataset": "2009-township-regional",
+      "unitId": "10:008:00:040:0116",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_008_00_000_0000.json",
+          "sha256": "cf0de807d36aff98ac938161150866be1e412254854e54280cf75b1283c0f7d0",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_008_00_000_0000.json",
+          "sha256": "e626038286d7f7ce6c87205ceee3863778e825a9b2ff7e26cb450e5f0322089f",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/D/10_008_00_000_0000.json",
+          "sha256": "ea38d99ecd90446c18dfb88e9adeb76489258cf37cec74441bd92a21dda8fbae",
+          "access": "record",
+          "delivery": "official_direct_town_code_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            711,
+            "朱寶珍",
+            " "
+          ]
+        ],
+        "profile": {
+          "registered_voters": 1575,
+          "ballots_cast": 1077,
+          "valid_votes": 711,
+          "invalid_votes": 366
+        },
+        "ris": [
+          "10",
+          "008",
+          "040"
+        ],
+        "name": "硘磘里",
+        "townOfficial": "竹山鎮",
+        "townScopeRows": 28,
+        "townProfile": {
+          "registered_voters": 45829,
+          "ballots_cast": 31302,
+          "valid_votes": 23014,
+          "invalid_votes": 8288
+        },
+        "sum": {
+          "registered_voters": 45829,
+          "ballots_cast": 31302,
+          "valid_votes": 23014,
+          "invalid_votes": 8288
+        }
+      },
+      "existingVotes": [
+        [
+          "2009-township:南投县:regional:竹山镇:1",
+          711
+        ]
+      ],
+      "sourceCode": null
+    },
+    {
+      "dataset": "2009-township-regional",
+      "unitId": "10:013:00:170:0311",
+      "exactSourceHashes": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_013_00_000_0000.json",
+          "sha256": "150c761dfbfbf2e098d4685f6a6d29f0ab7eaab229ed08004b6e7cbeee0e7481",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_013_00_000_0000.json",
+          "sha256": "901ec894cb52365a462f9152bc55187c4bd7903411f1c4aabacf1e5788647b2e",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/D/10_013_00_000_0000.json",
+          "sha256": "e26cfa271bb40e1886d46435dabd363c94c0a108542824c22ed4811f79f9c8bd",
+          "access": "record",
+          "delivery": "official_direct_town_code_scope"
+        }
+      ],
+      "officialRows": {
+        "tickets": [
+          [
+            1,
+            205,
+            "吳永泉",
+            " "
+          ],
+          [
+            2,
+            384,
+            "楊琼如",
+            " "
+          ],
+          [
+            3,
+            632,
+            "陳武昌",
+            " "
+          ],
+          [
+            4,
+            113,
+            "周永霖",
+            " "
+          ]
+        ],
+        "profile": {
+          "registered_voters": 1624,
+          "ballots_cast": 1371,
+          "valid_votes": 1334,
+          "invalid_votes": 37
+        },
+        "ris": [
+          "10",
+          "013",
+          "170"
+        ],
+        "name": "瓦磘村",
+        "townOfficial": "新園鄉",
+        "townScopeRows": 15,
+        "townProfile": {
+          "registered_voters": 29969,
+          "ballots_cast": 24157,
+          "valid_votes": 23773,
+          "invalid_votes": 384
+        },
+        "sum": {
+          "registered_voters": 29969,
+          "ballots_cast": 24157,
+          "valid_votes": 23773,
+          "invalid_votes": 384
+        }
+      },
+      "existingVotes": [
+        [
+          "2009-township:屏东县:regional:新园乡:1",
+          205
+        ],
+        [
+          "2009-township:屏东县:regional:新园乡:2",
+          384
+        ],
+        [
+          "2009-township:屏东县:regional:新园乡:3",
+          632
+        ],
+        [
+          "2009-township:屏东县:regional:新园乡:4",
+          113
+        ]
+      ],
+      "sourceCode": null
+    }
+  ],
+  "officialRISArchive": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "archiveSHA": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "members": [
+      {
+        "member": "101-12.zip",
+        "sha": "eb1e4992f4cec6058657317d73d8b9e3b58cdb58c5d75d3f8ccebba8e5e0db44",
+        "inner": "vill10112b",
+        "innerSHA": "0e6205243db07e14635b63c51644b6df3d751d9ee2e33ca625dda61adf159e5d",
+        "rows": [
+          {
+            "code": "10008040005",
+            "hex": "31303030383034303030352c31303030383034302ca1bda1bda8bda1402c",
+            "decoded": "10008040005,10008040,■■里　,"
+          },
+          {
+            "code": "10013170001",
+            "hex": "31303031333137303030312c31303031333137302ca5cba1bda7f8a1402c",
+            "decoded": "10013170001,10013170,瓦■村　,"
+          }
+        ]
+      },
+      {
+        "member": "98-06.zip",
+        "sha": "4b6e4d8dba87ee315f2211583a93341b5b9566b1eea367832da1db0fd7abf7c2",
+        "inner": "vill9806b",
+        "innerSHA": "d5cef29ae60aafb3cd63011f4e7bcc7b1f7af6146882037245c4b88ac8748410",
+        "rows": [
+          {
+            "code": "10008040005",
+            "hex": "31303030383034303030352ca1bda1bda8bda1402c",
+            "decoded": "10008040005,■■里　,"
+          },
+          {
+            "code": "10013170001",
+            "hex": "31303031333137303030312ca5cba1bda7f8a1402c",
+            "decoded": "10013170001,瓦■村　,"
+          }
+        ]
+      },
+      {
+        "member": "98-12.zip",
+        "sha": "492facf39fae0e4f9ce4705b59ef6a96d3926a21babe99ab5c2f3e5233f4bb88",
+        "inner": "vill9812b",
+        "innerSHA": "c837224b24e35ec2a731450417e12e49247cd7ec152c5e98b1de0c6b7921b5a7",
+        "rows": [
+          {
+            "code": "10008040005",
+            "hex": "31303030383034303030352ca1bda1bda8bda1402c",
+            "decoded": "10008040005,■■里　,"
+          },
+          {
+            "code": "10013170001",
+            "hex": "31303031333137303030312ca5cba1bda7f8a1402c",
+            "decoded": "10013170001,瓦■村　,"
+          }
+        ]
+      },
+      {
+        "member": "99-03.zip",
+        "sha": "949d7b91de0c96846348b3dd2739723f84d33cf95970c6ab06651e7f3b032dd5",
+        "inner": "vill9903b",
+        "innerSHA": "34763b4a30aa0fa9e7db1d1389aac4c66ec2969835c69b9bc5d419b039f301b5",
+        "rows": [
+          {
+            "code": "10008040005",
+            "hex": "31303030383034303030352ca1bda1bda8bda1402c",
+            "decoded": "10008040005,■■里　,"
+          },
+          {
+            "code": "10013170001",
+            "hex": "31303031333137303030312ca5cba1bda7f8a1402c",
+            "decoded": "10013170001,瓦■村　,"
+          }
+        ]
+      }
+    ]
+  },
+  "topology": {
+    "10008": {
+      "geomId": "10008040005",
+      "targetArea": 2.9106883673245023,
+      "valid": true,
+      "comparisons": [
+        {
+          "path": "assets/village-history/2011-01-01/10008-2009-mayor-reference.json",
+          "sha": "1505f51faf2bf6e69d033e35c1232964d746f37a5077e29768e23838abea768f",
+          "features": 257,
+          "rings": 258,
+          "invalid": [],
+          "positiveOverlap": [],
+          "maxOverlap": 0
+        }
+      ]
+    },
+    "10013": {
+      "geomId": "10013170001",
+      "targetArea": 6.379384262254998,
+      "valid": true,
+      "comparisons": [
+        {
+          "path": "assets/village-history/2011-01-01/10013-2009-mayor-reference.json",
+          "sha": "411c3d7c35fbb545ac058ce4216827e706ffc8f219579b592f9bad554a9e50a7",
+          "features": 436,
+          "rings": 439,
+          "invalid": [],
+          "positiveOverlap": [],
+          "maxOverlap": 0
+        },
+        {
+          "path": "assets/village-history/2011-01-01/10013-2009-whole-groups.json",
+          "sha": "e5fe96cf2c1de87411f009c29552c37ce7d548a5802d4309b12320d246a842ba",
+          "features": 11,
+          "rings": 11,
+          "invalid": [],
+          "positiveOverlap": [],
+          "maxOverlap": 0
+        }
+      ]
+    }
+  },
+  "geometry": {
+    "10008": {
+      "oldFiles": [
+        "assets/village-history/2011-01-01/10008-2009-mayor-reference.json"
+      ],
+      "oldSHA256": "1505f51faf2bf6e69d033e35c1232964d746f37a5077e29768e23838abea768f",
+      "oldSupplementSHA256": null,
+      "extraFile": "assets/village-history/2011-01-01/10008-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "c339919f9a9f6855a7752b1550a0f3f758fe9a0c666f76fb4d07f6828880c3c8",
+      "id": "10008040005"
+    },
+    "10013": {
+      "oldFiles": [
+        "assets/village-history/2011-01-01/10013-2009-mayor-reference.json",
+        "assets/village-history/2011-01-01/10013-2009-whole-groups.json"
+      ],
+      "oldSHA256": "411c3d7c35fbb545ac058ce4216827e706ffc8f219579b592f9bad554a9e50a7",
+      "oldSupplementSHA256": "e5fe96cf2c1de87411f009c29552c37ce7d548a5802d4309b12320d246a842ba",
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "id": "10013170001"
+    }
+  },
+  "sourceContinuity": {
+    "file": "reports/research-handoffs/20261227-2012-southern-central-glyph-reference/proof.json",
+    "sha256": "39ad2bde56fe72d1a1bdf7057685bc7dee1e7b4a06f0f27c048edff23caf5a09"
+  },
+  "shards": {
+    "10008:mayor-regional": {
+      "file": "assets/village-elections/2009-mayor-regional/10008.json",
+      "unit": {
+        "id": "10:008:00:040:0116",
+        "county": "南投县",
+        "countyOfficial": "南投縣",
+        "countyCode": "10008",
+        "town": "竹山镇",
+        "townOfficial": "竹山鎮",
+        "townCode": "10008040",
+        "name": "硘磘里",
+        "nameOfficial": "硘磘里",
+        "sourceCode": null,
+        "originalReportingCode": "0116",
+        "originalReportingKey": "10008:040:0116",
+        "archiveReportingKey": "03008:004:0116",
+        "districtCode": "00",
+        "contestId": "2009-mayor:南投县:regional:南投县",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 1576,
+          "ballots_cast": 1078,
+          "valid_votes": 1031,
+          "invalid_votes": 47
+        },
+        "votes": [
+          [
+            "2009-mayor:南投县:regional:南投县:1",
+            75
+          ],
+          [
+            "2009-mayor:南投县:regional:南投县:2",
+            513
+          ],
+          [
+            "2009-mayor:南投县:regional:南投县:3",
+            437
+          ],
+          [
+            "2009-mayor:南投县:regional:南投县:4",
+            6
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2009-county-mayor-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2009县市长历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10008-2009-mayor-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "1505f51faf2bf6e69d033e35c1232964d746f37a5077e29768e23838abea768f",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldSingles": 257,
+      "oldGroups": 0,
+      "geoId": "10008040005"
+    },
+    "10008:council-regional": {
+      "file": "assets/village-elections/2009-council-regional/10008.json",
+      "unit": {
+        "id": "10:008:04:040:0116",
+        "county": "南投县",
+        "countyOfficial": "南投縣",
+        "countyCode": "10008",
+        "town": "竹山镇",
+        "townOfficial": "竹山鎮",
+        "townCode": "10008040",
+        "name": "硘磘里",
+        "nameOfficial": "硘磘里",
+        "sourceCode": null,
+        "originalReportingCode": "0116",
+        "originalReportingKey": "10008:04:040:0116",
+        "archiveReportingKey": "03008:04:004:0116",
+        "districtCode": "04",
+        "contestId": "2009-council:南投县:regional:第4选举区",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 1574,
+          "ballots_cast": 1078,
+          "valid_votes": 1064,
+          "invalid_votes": 14
+        },
+        "votes": [
+          [
+            "2009-council:南投县:regional:第4选举区:1",
+            35
+          ],
+          [
+            "2009-council:南投县:regional:第4选举区:2",
+            467
+          ],
+          [
+            "2009-council:南投县:regional:第4选举区:3",
+            159
+          ],
+          [
+            "2009-council:南投县:regional:第4选举区:4",
+            101
+          ],
+          [
+            "2009-council:南投县:regional:第4选举区:5",
+            67
+          ],
+          [
+            "2009-council:南投县:regional:第4选举区:6",
+            64
+          ],
+          [
+            "2009-council:南投县:regional:第4选举区:7",
+            59
+          ],
+          [
+            "2009-council:南投县:regional:第4选举区:8",
+            55
+          ],
+          [
+            "2009-council:南投县:regional:第4选举区:9",
+            57
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2009-county-council-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2009县市议员历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10008-2009-mayor-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "1505f51faf2bf6e69d033e35c1232964d746f37a5077e29768e23838abea768f",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldSingles": 257,
+      "oldGroups": 0,
+      "geoId": "10008040005"
+    },
+    "10013:council-regional": {
+      "file": "assets/village-elections/2009-council-regional/10013.json",
+      "unit": {
+        "id": "10:013:04:170:0311",
+        "county": "屏东县",
+        "countyOfficial": "屏東縣",
+        "countyCode": "10013",
+        "town": "新园乡",
+        "townOfficial": "新園鄉",
+        "townCode": "10013170",
+        "name": "瓦磘村",
+        "nameOfficial": "瓦磘村",
+        "sourceCode": null,
+        "originalReportingCode": "0311",
+        "originalReportingKey": "10013:04:170:0311",
+        "archiveReportingKey": "03013:04:017:0311",
+        "districtCode": "04",
+        "contestId": "2009-council:屏东县:regional:第4选举区",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 1626,
+          "ballots_cast": 1372,
+          "valid_votes": 1350,
+          "invalid_votes": 22
+        },
+        "votes": [
+          [
+            "2009-council:屏东县:regional:第4选举区:1",
+            19
+          ],
+          [
+            "2009-council:屏东县:regional:第4选举区:2",
+            47
+          ],
+          [
+            "2009-council:屏东县:regional:第4选举区:3",
+            66
+          ],
+          [
+            "2009-council:屏东县:regional:第4选举区:4",
+            95
+          ],
+          [
+            "2009-council:屏东县:regional:第4选举区:5",
+            34
+          ],
+          [
+            "2009-council:屏东县:regional:第4选举区:6",
+            96
+          ],
+          [
+            "2009-council:屏东县:regional:第4选举区:7",
+            1
+          ],
+          [
+            "2009-council:屏东县:regional:第4选举区:8",
+            51
+          ],
+          [
+            "2009-council:屏东县:regional:第4选举区:9",
+            65
+          ],
+          [
+            "2009-council:屏东县:regional:第4选举区:10",
+            743
+          ],
+          [
+            "2009-council:屏东县:regional:第4选举区:11",
+            15
+          ],
+          [
+            "2009-council:屏东县:regional:第4选举区:12",
+            118
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2009-county-council-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2009县市议员历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2009-mayor-reference.json",
+          "assets/village-history/2011-01-01/10013-2009-whole-groups.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "411c3d7c35fbb545ac058ce4216827e706ffc8f219579b592f9bad554a9e50a7",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false,
+        "supplementalReferenceSHA256": "e5fe96cf2c1de87411f009c29552c37ce7d548a5802d4309b12320d246a842ba",
+        "wholeGroupOnlyReference": true
+      },
+      "oldSingles": 436,
+      "oldGroups": 11,
+      "geoId": "10013170001"
+    },
+    "10013:council-plains": {
+      "file": "assets/village-elections/2009-council-plains/10013.json",
+      "unit": {
+        "id": "10:013:08:170:0311",
+        "county": "屏东县",
+        "countyOfficial": "屏東縣",
+        "countyCode": "10013",
+        "town": "新园乡",
+        "townOfficial": "新園鄉",
+        "townCode": "10013170",
+        "name": "瓦磘村",
+        "nameOfficial": "瓦磘村",
+        "sourceCode": null,
+        "originalReportingCode": "0311",
+        "originalReportingKey": "10013:08:170:0311",
+        "archiveReportingKey": "03013:08:017:0311",
+        "districtCode": "08",
+        "contestId": "2009-council:屏东县:plains:第8选举区",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "votes": [
+          [
+            "2009-council:屏东县:plains:第8选举区:1",
+            0
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2009-county-council-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2009县市议员历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2009-mayor-reference.json",
+          "assets/village-history/2011-01-01/10013-2009-whole-groups.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "411c3d7c35fbb545ac058ce4216827e706ffc8f219579b592f9bad554a9e50a7",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false,
+        "supplementalReferenceSHA256": "e5fe96cf2c1de87411f009c29552c37ce7d548a5802d4309b12320d246a842ba",
+        "wholeGroupOnlyReference": true
+      },
+      "oldSingles": 436,
+      "oldGroups": 11,
+      "geoId": "10013170001"
+    },
+    "10008:council-mountain": {
+      "file": "assets/village-elections/2009-council-mountain/10008.json",
+      "unit": {
+        "id": "10:008:06:040:0116",
+        "county": "南投县",
+        "countyOfficial": "南投縣",
+        "countyCode": "10008",
+        "town": "竹山镇",
+        "townOfficial": "竹山鎮",
+        "townCode": "10008040",
+        "name": "硘磘里",
+        "nameOfficial": "硘磘里",
+        "sourceCode": null,
+        "originalReportingCode": "0116",
+        "originalReportingKey": "10008:06:040:0116",
+        "archiveReportingKey": "03008:06:004:0116",
+        "districtCode": "06",
+        "contestId": "2009-council:南投县:mountain:第6选举区",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 1,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "votes": [
+          [
+            "2009-council:南投县:mountain:第6选举区:1",
+            0
+          ],
+          [
+            "2009-council:南投县:mountain:第6选举区:2",
+            0
+          ],
+          [
+            "2009-council:南投县:mountain:第6选举区:3",
+            0
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2009-county-council-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2009县市议员历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10008-2009-mayor-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "1505f51faf2bf6e69d033e35c1232964d746f37a5077e29768e23838abea768f",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldSingles": 257,
+      "oldGroups": 0,
+      "geoId": "10008040005"
+    },
+    "10013:council-mountain": {
+      "file": "assets/village-elections/2009-council-mountain/10013.json",
+      "unit": {
+        "id": "10:013:12:170:0311",
+        "county": "屏东县",
+        "countyOfficial": "屏東縣",
+        "countyCode": "10013",
+        "town": "新园乡",
+        "townOfficial": "新園鄉",
+        "townCode": "10013170",
+        "name": "瓦磘村",
+        "nameOfficial": "瓦磘村",
+        "sourceCode": null,
+        "originalReportingCode": "0311",
+        "originalReportingKey": "10013:12:170:0311",
+        "archiveReportingKey": "03013:12:017:0311",
+        "districtCode": "12",
+        "contestId": "2009-council:屏东县:mountain:第12选举区",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "votes": [
+          [
+            "2009-council:屏东县:mountain:第12选举区:1",
+            0
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2009-county-council-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2009县市议员历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2009-mayor-reference.json",
+          "assets/village-history/2011-01-01/10013-2009-whole-groups.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "411c3d7c35fbb545ac058ce4216827e706ffc8f219579b592f9bad554a9e50a7",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false,
+        "supplementalReferenceSHA256": "e5fe96cf2c1de87411f009c29552c37ce7d548a5802d4309b12320d246a842ba",
+        "wholeGroupOnlyReference": true
+      },
+      "oldSingles": 436,
+      "oldGroups": 11,
+      "geoId": "10013170001"
+    },
+    "10008:township-regional": {
+      "file": "assets/village-elections/2009-township-regional/10008.json",
+      "unit": {
+        "id": "10:008:00:040:0116",
+        "county": "南投县",
+        "countyOfficial": "南投縣",
+        "countyCode": "10008",
+        "town": "竹山镇",
+        "townOfficial": "竹山鎮",
+        "townCode": "10008040",
+        "name": "硘磘里",
+        "nameOfficial": "硘磘里",
+        "sourceCode": null,
+        "originalReportingCode": "0116",
+        "originalReportingKey": "10008:040:0116",
+        "archiveReportingKey": "03008:004:0116",
+        "districtCode": "00",
+        "contestId": "2009-township:南投县:regional:竹山镇",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 1575,
+          "ballots_cast": 1077,
+          "valid_votes": 711,
+          "invalid_votes": 366
+        },
+        "votes": [
+          [
+            "2009-township:南投县:regional:竹山镇:1",
+            711
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2009-township-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2009乡镇市长历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10008-2009-mayor-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "1505f51faf2bf6e69d033e35c1232964d746f37a5077e29768e23838abea768f",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldSingles": 257,
+      "oldGroups": 0,
+      "geoId": "10008040005"
+    },
+    "10013:township-regional": {
+      "file": "assets/village-elections/2009-township-regional/10013.json",
+      "unit": {
+        "id": "10:013:00:170:0311",
+        "county": "屏东县",
+        "countyOfficial": "屏東縣",
+        "countyCode": "10013",
+        "town": "新园乡",
+        "townOfficial": "新園鄉",
+        "townCode": "10013170",
+        "name": "瓦磘村",
+        "nameOfficial": "瓦磘村",
+        "sourceCode": null,
+        "originalReportingCode": "0311",
+        "originalReportingKey": "10013:170:0311",
+        "archiveReportingKey": "03013:017:0311",
+        "districtCode": "00",
+        "contestId": "2009-township:屏东县:regional:新园乡",
+        "unitType": "village",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 1624,
+          "ballots_cast": 1371,
+          "valid_votes": 1334,
+          "invalid_votes": 37
+        },
+        "votes": [
+          [
+            "2009-township:屏东县:regional:新园乡:1",
+            205
+          ],
+          [
+            "2009-township:屏东县:regional:新园乡:2",
+            384
+          ],
+          [
+            "2009-township:屏东县:regional:新园乡:3",
+            632
+          ],
+          [
+            "2009-township:屏东县:regional:新园乡:4",
+            113
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2009-township-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2009乡镇市长历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2009-mayor-reference.json",
+          "assets/village-history/2011-01-01/10013-2009-whole-groups.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "411c3d7c35fbb545ac058ce4216827e706ffc8f219579b592f9bad554a9e50a7",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false,
+        "supplementalReferenceSHA256": "e5fe96cf2c1de87411f009c29552c37ce7d548a5802d4309b12320d246a842ba",
+        "wholeGroupOnlyReference": true
+      },
+      "oldSingles": 436,
+      "oldGroups": 11,
+      "geoId": "10013170001"
+    }
+  },
+  "summary": {
+    "newLinks": 8,
+    "positive": 5,
+    "trueZero": 3,
+    "votesUnchanged": 35,
+    "statisticsUnchanged": 32,
+    "wholeGroupsUnchanged": true,
+    "rawCodesUnchanged": true
+  }
+}
