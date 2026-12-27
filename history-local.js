@@ -19,11 +19,11 @@
   return splitYear?CYCLES[year]+separator+year:String(year);
  }
  const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1993?'20261218-yangmei1993-ballots162':year===1994?'20261224-qigu1994-v1-guiren-v2-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1':(year===1997||year===2001)?'20261224-town-returns-v2':year===2018?'7':year===2002?'8':year===2006?'6':'5');
- const legacyCouncilUrl='assets/history-local-1994-council.json?v=20261224-taoyuan1994-incumbency-v1-nantou-gender-v2-tainan-attend-v1-changhua-gender-v1-keelung1994-gender-v1-keelung1994-wu-baoyu-v1',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261207-metro-quota-v7';
+ const legacyCouncilUrl='assets/history-local-1994-council.json?v=20261224-taoyuan1994-incumbency-v1-nantou-gender-v2-tainan-attend-v1-changhua-gender-v1-keelung1994-gender-v1-keelung1994-wu-baoyu-v1-tainan1994-four-biographies-v1',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261207-metro-quota-v7';
  // The 1993 Hsinchu incumbent-only correction changes candidate identity metadata, not any cached trend projection. Keep its aggregate input version unchanged; the full regression compares every generated summary.
  // Nantou 1994 adds county-only turnout evidence; no candidate votes, seats, or party trend inputs change. Keep the aggregate projection version stable; regression tests compare actual generated summaries.
  // The v7 supplement updates quota provenance only, not trend inputs; retain v6 trend signature until values change.
- const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(y=>y===1993?localUrl(y).replace('20261218-yangmei1993-ballots162','5'):y===1994?localUrl(y).replace('20261224-qigu1994-v1-guiren-v2-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1','73'):(y===1997||y===2001)?localUrl(y).replace('20261224-town-returns-v2','5'):localUrl(y)).concat([legacyCouncilUrl.replace('20261224-taoyuan1994-incumbency-v1-nantou-gender-v2-tainan-attend-v1-changhua-gender-v1','20261224-taoyuan1994-incumbency-v1').replace('20261218-taipei1994-ballot159','74'),legacyProfileUrl,'assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6']));
+ const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(y=>y===1993?localUrl(y).replace('20261218-yangmei1993-ballots162','5'):y===1994?localUrl(y).replace('20261224-qigu1994-v1-guiren-v2-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1','73'):(y===1997||y===2001)?localUrl(y).replace('20261224-town-returns-v2','5'):localUrl(y)).concat([legacyCouncilUrl.replace('-tainan1994-four-biographies-v1','').replace('20261224-taoyuan1994-incumbency-v1-nantou-gender-v2-tainan-attend-v1-changhua-gender-v1','20261224-taoyuan1994-incumbency-v1').replace('20261218-taipei1994-ballot159','74'),legacyProfileUrl,'assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6']));
  const pending=(root.HistoryQueryCache||(typeof module!=='undefined'&&module.exports?require('./history-query-cache.js'):null)).createCache(8),supplementYears=new Set([1994,1998,2002,2005,2006,2009,2010,2014,2018]);
  let supplementRequest;
  let legacyCouncilRequest;
@@ -134,12 +134,23 @@
   const source={value:false,source_url:p.official.url,source_sha256:p.official.sha256,secondary_source:p.secondary.url,source_locator:'2014年雲林縣第4選舉區選舉公報第1頁第1號履歷明印「雲林縣第13、14、15屆縣議員」；獨立報導省府表揚明確三屆總數，與1998/2002同名同區正式結果交叉。',method:'official_enumerated_career_and_independent_term_count',confidence:'crosschecked_official_biography',election_date:'1994-01-29',original_name:c[1],ballot_number:c[0],votes:c[2],source_report:'sources/history-expansion/research/1994-yunlin-council-liao-chao-kuei-career/evidence.json'};
   return {...archive,districts:archive.districts.map(x=>x===d?{...x,incumbent_sources:{...x.incumbent_sources,6:source}}:x)};
  }
+ const tainan1994FourBiographies=[ [3,7,'楊麗玉',8024,'無黨籍','女','068b7d69aac14249e168ff06418a7e920b65e18cdfe7740577acf34b02191912','c1870c4c6b82607b2fa056f2d475bea83582fe96620ba937cce6fc3b9b8c455a'], [9,17,'陳特清',6487,'中國國民黨','男','d27a220799a371a09f0b3d3496f876de3ac3efb5756857933a6d14263cdc0424','0f410a1b891855fd1474b44eddcb9a992448c408ef3a36109ee760b2b64fde27'], [10,2,'施重男',7205,'中國國民黨','男','fe79a31bd88571376834bddf2bfd6af5955d01ea39c8359b4801ecee819bef14','b3525e5cad35c067199c32ce3745c6d7fbeeed918557d82cecdd4c506b761447'], [10,4,'王敏星',7429,'中國國民黨','男','fe79a31bd88571376834bddf2bfd6af5955d01ea39c8359b4801ecee819bef14','b3525e5cad35c067199c32ce3745c6d7fbeeed918557d82cecdd4c506b761447'] ];
+ function validateTainan1994FourBiographies(archive){
+  const ds=archive.districts.filter(d=>d.county==='臺南縣'),all=ds.flatMap(d=>d.candidates),fail=()=>{throw Error('1994台南县四名议员任期身份原件对账失败')};
+  if(ds.length!==10||all.length!==97)fail();
+  for(const [district,ballot,name,votes,party,gender,primaryHash,secondaryHash] of tainan1994FourBiographies){
+   const d=ds.find(d=>d.number===district&&d.electorate==='regional'),c=d?.candidates.find(c=>c[0]===ballot),p=d?.incumbent_sources?.[ballot];
+   if(JSON.stringify(c)!==JSON.stringify([ballot,name,votes,party,gender,true])||all.filter(c=>c[1]===name).length!==1||p?.value!==false||p.original_name!==name||p.ballot_number!==ballot||p.votes!==votes||p.election_date!=='1994-01-29'||p.source_sha256!==primaryHash||p.secondary_source_sha256!==secondaryHash||!p.source_url?.startsWith('https://')||!p.secondary_source?.startsWith('https://'))fail();
+  }
+  return archive;
+ }
  function loadLegacyCouncil(fetcher){
   if(!legacyCouncilRequest)legacyCouncilRequest=(async()=>{
    const response=await fetcher(legacyCouncilUrl);
    if(!response.ok)throw Error('1994县市议员补充资料 HTTP '+response.status);
    const archive=await response.json();
    if(archive.version!==1||!archive.districts?.length)throw Error('1994县市议员补充资料不完整');
+   validateTainan1994FourBiographies(archive);
    const changhuaResponse=await fetcher(legacyProfileUrl);
    if(!changhuaResponse.ok)throw Error('1994彰化县议员县级统计 HTTP '+changhuaResponse.status);
    const changhua=await changhuaResponse.json();
@@ -1203,7 +1214,7 @@
   if(Number(year)!==1993||county!=='连江县')return null;
   return {path:'assets/historical-election-returns/1993-lienchiang-mayor.json',count:7,label:'下载连江县逐所票表（JSON）'};
  }
- const api={regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
+ const api={validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);

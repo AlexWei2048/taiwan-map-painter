@@ -25,7 +25,10 @@ test('Tainan 1994 original attendance positive-only exact additions',()=>{
    assert.equal(s.source_sha256,proof.pages.find(p=>p.printed_page===r[0].page).sha256);
    actual.push([d.number,c[0],c[1],c[2],r[0].seat]);
  }
- assert.deepEqual(actual,expected);assert.equal(known,30);
+ assert.deepEqual(actual,expected);
+ const later=[[3,7,'楊麗玉',8024],[9,17,'陳特清',6487],[10,2,'施重男',7205],[10,4,'王敏星',7429]];
+ for(const [district,number,name,votes] of later){const d=ds.find(x=>x.number===district),s=d.incumbent_sources[number];assert.equal(s.value,false);assert.equal(s.original_name,name);assert.equal(s.votes,votes);assert.notEqual(s.method,'official_late_term_dated_attendance_exact_match');}
+ assert.equal(known-later.length,30);assert.equal(known,34);
  assert.equal(proof.matched.length,26);assert.equal(proof.matched.filter(x=>x.adopted).length,23);
  assert.equal(ds[0].incumbent_sources[7],undefined,'do not unify 蔡登贏/蔡登瀛');
  for(const m of proof.matched){const d=ds.find(d=>d.number===m.district);assert.deepEqual(d.candidates.find(c=>c[0]===m.ballot_number),[m.ballot_number,m.original_name,m.votes,m.party,m.gender,m.elected]);}

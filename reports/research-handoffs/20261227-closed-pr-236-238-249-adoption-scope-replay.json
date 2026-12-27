@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 1,
+  "scope": "Three previously merged original archived scopes, no new formal values, no closure/freeze approval or task removal",
+  "main": "77def24380aaa76a40ca069b4cbea23a9ec964b6",
+  "candidate": "5dbdc1d5d8c39f84c97a9eec367f80c586dfda90",
+  "PRs": [
+    236,
+    238,
+    249
+  ],
+  "originalFiles": [
+    {
+      "number": 236,
+      "files": [
+        [
+          "reports/research-handoffs/1990-penghu-lu-gender-adjudication.md",
+          "e72ad54de161617fe2a7f8971ec120478d77ae83"
+        ],
+        [
+          "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json",
+          "5cec4b7a17545e8e1f584cec0b13b6f5148c8983"
+        ],
+        [
+          "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/verify.py",
+          "295bf5e0621c05aabbcedd5df79c9b5b89cd1f9a"
+        ]
+      ]
+    },
+    {
+      "number": 238,
+      "files": [
+        [
+          "reports/research-handoffs/1990-yunlin-townships-yearbooks.md",
+          "595c65e83aba836097bad88a53b78cddcc2f1b7b"
+        ],
+        [
+          "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+          "24d1f51c08754b2b5ac695c6cbee26a17ff8b311"
+        ],
+        [
+          "sources/history-expansion/research/1990-yunlin-townships-yearbooks/verify.py",
+          "d353eb32130887868c23c7e01eaf929d2ebc0a79"
+        ]
+      ]
+    },
+    {
+      "number": 249,
+      "files": [
+        [
+          "reports/research-handoffs/2007-taichung-council-by-election-d7-geography.md",
+          "ee9f879467d743dd52a3e4f0509cf3da7aff7de9"
+        ],
+        [
+          "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/registered-by-administrative-unit.csv",
+          "8bf19125cdbadc4fc5cf4e3a89c5abe7fb35a8dc"
+        ],
+        [
+          "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/returns.csv",
+          "a084d1bc40e6a806352431db7d86430c7e95b59e"
+        ],
+        [
+          "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/source.json",
+          "01ad0bd4a6023323b42970dad1fefeda6ce2ea69"
+        ],
+        [
+          "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/verify.py",
+          "3b6ee305fc0518eda1507c5472749b84743ee906"
+        ]
+      ]
+    }
+  ],
+  "publicLive": [
+    [
+      "reports/research-handoffs/1990-penghu-lu-gender-adjudication.md",
+      200,
+      1939,
+      "e72ad54de161617fe2a7f8971ec120478d77ae83",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json",
+      200,
+      2613,
+      "5cec4b7a17545e8e1f584cec0b13b6f5148c8983",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/verify.py",
+      200,
+      2209,
+      "295bf5e0621c05aabbcedd5df79c9b5b89cd1f9a",
+      true
+    ],
+    [
+      "reports/research-handoffs/1990-yunlin-townships-yearbooks.md",
+      200,
+      1884,
+      "595c65e83aba836097bad88a53b78cddcc2f1b7b",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+      200,
+      3349,
+      "24d1f51c08754b2b5ac695c6cbee26a17ff8b311",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1990-yunlin-townships-yearbooks/verify.py",
+      200,
+      2256,
+      "d353eb32130887868c23c7e01eaf929d2ebc0a79",
+      true
+    ],
+    [
+      "reports/research-handoffs/2007-taichung-council-by-election-d7-geography.md",
+      200,
+      2199,
+      "ee9f879467d743dd52a3e4f0509cf3da7aff7de9",
+      true
+    ],
+    [
+      "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/registered-by-administrative-unit.csv",
+      200,
+      297,
+      "8bf19125cdbadc4fc5cf4e3a89c5abe7fb35a8dc",
+      true
+    ],
+    [
+      "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/returns.csv",
+      200,
+      551,
+      "a084d1bc40e6a806352431db7d86430c7e95b59e",
+      true
+    ],
+    [
+      "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/source.json",
+      200,
+      1672,
+      "01ad0bd4a6023323b42970dad1fefeda6ce2ea69",
+      true
+    ],
+    [
+      "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/verify.py",
+      200,
+      3375,
+      "3b6ee305fc0518eda1507c5472749b84743ee906",
+      true
+    ],
+    [
+      "history-coverage.js",
+      200,
+      899019,
+      "b698505eaabc172cab7bfb3616f97376a8eddf0e",
+      true
+    ],
+    [
+      "assets/history-by-elections.json",
+      200,
+      1135102,
+      "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+      true
+    ]
+  ],
+  "independentOriginals": {
+    "observed": [
+      [
+        "registration_reprint",
+        200,
+        446843,
+        "f40fbbb3e35919c3becfc71aa2d006b258c409b69595a636aa4cc2831eb403d2",
+        true
+      ],
+      [
+        "contemporary_elected_profile",
+        200,
+        449770,
+        "e0bed340c5672cb92d0c1bacb33c9c6e040a0d85ce1522e0031f399fffb9d4b0",
+        true
+      ],
+      [
+        "later_official_bulletin",
+        200,
+        10424450,
+        "5c81467884e41450dfe586b034a28e0be27ff4c94d9d8958f45c49e6dd7de367",
+        true
+      ],
+      [
+        "later_judgment",
+        200,
+        54611,
+        "915fdd70d25c755fe68f0831f9998961f1b5f629bc3cdf4c4d3bc6aa97fc42e9",
+        false
+      ],
+      [
+        "county_chronicle",
+        200,
+        214140,
+        "e502463e77987f619d1d57bd1173618ed7205da2a067677033ee04f0ba83a4d5",
+        true
+      ],
+      [
+        "S",
+        "HTTP Error 403: Forbidden"
+      ],
+      [
+        "B",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "C",
+        "HTTP Error 403: Forbidden"
+      ],
+      [
+        "M",
+        "'ascii' codec can't encode characters in position 22-29: ordinal not in range(128)"
+      ],
+      [
+        "Taichung",
+        200,
+        1211125,
+        "ee9815112aafe3408a783528167dc585961e45a29b3b2eae3d15b50d83c95d28",
+        true
+      ]
+    ],
+    "mailiao": {
+      "zipStatus": 200,
+      "zipBytes": 1405070,
+      "zipSHA256": "450f1aa09fb18200bc1723841b008eefa2918b84caac97a5d15537ffac0b59f6",
+      "workbookMember": "104年麥寮鄉統計年報/104統計年報/3-行政組織/T3-6.xls",
+      "memberSHA256": "a13a73fa11c6ef5c255ba9567a2c476b6e3056234e984a4095c0ea4bca0d1c30",
+      "exactMember": true
+    },
+    "taichungDirectText": {
+      "pdf24": "中區14 西區83 小計97",
+      "pdf45": "除中區選舉人應於西區投票所投票外",
+      "pdf67": "總計211/273 484/0/484/1638; 中西區11/2 13/0/13/97; 所有其他六組正確"
+    }
+  },
+  "actualRuntime": {
+    "oldCandidateDeepEqual": true,
+    "sourcePaths43Exact": [
+      [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+        "eb94b7692c88b7ba9499c217e0764db6978f8728",
+        "eb94b7692c88b7ba9499c217e0764db6978f8728"
+      ],
+      [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+        "ac4308897df1560d70650604a29fcfefa10aeac6",
+        "ac4308897df1560d70650604a29fcfefa10aeac6"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+        "b1421febb786eda8135147eebfa6479a5ae93f09",
+        "b1421febb786eda8135147eebfa6479a5ae93f09"
+      ],
+      [
+        "sources/history-expansion/keelung-1990-council-winners-review.json",
+        "656024274ebc3cf291973c14555fc97f0b086652",
+        "656024274ebc3cf291973c14555fc97f0b086652"
+      ],
+      [
+        "sources/history-expansion/chiayi-city-1990-council-review.json",
+        "eb95e3da27c136c8e37a553ffe117607d61cfc1b",
+        "eb95e3da27c136c8e37a553ffe117607d61cfc1b"
+      ],
+      [
+        "sources/history-expansion/council-kaohsiung-1990-official.json",
+        "1e68e83abb8cc21bb9a462b1329e6d66ecf37eeb",
+        "1e68e83abb8cc21bb9a462b1329e6d66ecf37eeb"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+        "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f",
+        "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+      ],
+      [
+        "sources/history-expansion/council-yilan-1990-official.json",
+        "7c8b1fddbbd9a40a51174221fd8f823f99d8c09e",
+        "7c8b1fddbbd9a40a51174221fd8f823f99d8c09e"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+        "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+        "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+        "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+        "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05"
+      ],
+      [
+        "sources/history-expansion/taitung-1990-local-winners-review.json",
+        "e0222f0b3aafbf5628d19082ef995bea720db684",
+        "e0222f0b3aafbf5628d19082ef995bea720db684"
+      ],
+      [
+        "sources/history-expansion/penghu-1990-review.json",
+        "c0d587091fa33aee04a2f6c1158f15a790c9f1e0",
+        "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+      ],
+      [
+        "sources/history-expansion/hualien-1990-council-profile-review.json",
+        "00a6cb87e71c3acd5f918be732b0991d63fb30ea",
+        "00a6cb87e71c3acd5f918be732b0991d63fb30ea"
+      ],
+      [
+        "sources/history-expansion/keelung-1989-1990-profiles-review.json",
+        "65e001d7faf456c98f438eaa11301bfd9e2acd4d",
+        "65e001d7faf456c98f438eaa11301bfd9e2acd4d"
+      ],
+      [
+        "sources/history-expansion/council-taipei-1990-turnout.json",
+        "8c480753d056551764317ecdc83e45405c42f36f",
+        "8c480753d056551764317ecdc83e45405c42f36f"
+      ],
+      [
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+        "efa1893414f769a6213baaba93a601eef0cfef93",
+        "efa1893414f769a6213baaba93a601eef0cfef93"
+      ],
+      [
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+        "f48b94ed3b71c9c9e20a0b08f4e305e192c70125",
+        "f48b94ed3b71c9c9e20a0b08f4e305e192c70125"
+      ],
+      [
+        "sources/history-expansion/council-taipei-1990-official.json",
+        "2ebb842439661b0d6a24b7a633ca5e7ce52e8cd2",
+        "2ebb842439661b0d6a24b7a633ca5e7ce52e8cd2"
+      ],
+      [
+        "sources/history-expansion/hsinchu-city-1990-council-review.json",
+        "30280e6753d8b65b5f5246f6fb66ab587943387f",
+        "30280e6753d8b65b5f5246f6fb66ab587943387f"
+      ],
+      [
+        "sources/history-expansion/tainan-1990-council-term-roster-review.json",
+        "825c06c030a015b988961ac8014ccdc7b4105033",
+        "825c06c030a015b988961ac8014ccdc7b4105033"
+      ],
+      [
+        "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json",
+        "96e7c38e38e980527d7daf342b04305ff61c71d0",
+        "96e7c38e38e980527d7daf342b04305ff61c71d0"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+        "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd",
+        "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+        "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9",
+        "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+      ],
+      [
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json",
+        "d7b673f9e945c3c445998512939bf32afaf62887",
+        "d7b673f9e945c3c445998512939bf32afaf62887"
+      ],
+      [
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json",
+        "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420",
+        "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json",
+        "82ee4631896892d2ef6ec836e36bf429f02d4568",
+        "82ee4631896892d2ef6ec836e36bf429f02d4568"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json",
+        "5cec4b7a17545e8e1f584cec0b13b6f5148c8983",
+        "5cec4b7a17545e8e1f584cec0b13b6f5148c8983"
+      ],
+      [
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+        "f13a96977b9ee25a603451049e121806ada6aa61",
+        "f13a96977b9ee25a603451049e121806ada6aa61"
+      ],
+      [
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+        "b5c9ab5d46ba6cda801961d428d9751b44f035bb",
+        "b5c9ab5d46ba6cda801961d428d9751b44f035bb"
+      ],
+      [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+        "0c005678d4dfa1be3b0403855b2e239ba24c9e34",
+        "0c005678d4dfa1be3b0403855b2e239ba24c9e34"
+      ],
+      [
+        "sources/history-expansion/township-taipei-1990-official.json",
+        "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+        "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162"
+      ],
+      [
+        "sources/history-expansion/township-yilan-1990-official.json",
+        "f794d1173417f6f9deac6a176e9995be3e9a7b3f",
+        "f794d1173417f6f9deac6a176e9995be3e9a7b3f"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json",
+        "013e5a16b2f8f112bca47b85f5532a418228f367",
+        "013e5a16b2f8f112bca47b85f5532a418228f367"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+        "73f297c97e14a1e8b9dee4dba8a2fb518b378149",
+        "73f297c97e14a1e8b9dee4dba8a2fb518b378149"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+        "24d1f51c08754b2b5ac695c6cbee26a17ff8b311",
+        "24d1f51c08754b2b5ac695c6cbee26a17ff8b311"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+        "2d26ae0d0ed13999b65565e697588fc79eb370e1",
+        "2d26ae0d0ed13999b65565e697588fc79eb370e1"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+        "2862f913195b4f42350ae283700e25b0fc81d249",
+        "2862f913195b4f42350ae283700e25b0fc81d249"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+        "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+        "16b800516be9bd1fbb429dde3cbb0a2039bd694c"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+        "a542605d24bd1197e7799709bcb0deb4d83742ac",
+        "a542605d24bd1197e7799709bcb0deb4d83742ac"
+      ],
+      [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+        "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+        "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+        "f526b8f6029d58a867e49bc88f0d178e3c529fe8",
+        "f526b8f6029d58a867e49bc88f0d178e3c529fe8"
+      ],
+      [
+        "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json",
+        "1a15e07fcfa3ec42bac7a9feb9df240ac809a1de",
+        "1a15e07fcfa3ec42bac7a9feb9df240ac809a1de"
+      ],
+      [
+        "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json",
+        "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+        "a8255163c9a30d985b542ca50c4a79c6bbb38482"
+      ]
+    ],
+    "local": [
+      {
+        "office": "council",
+        "row": {
+          "office": "council",
+          "district_number": 1,
+          "town": "馬公市",
+          "ballot_number": 12,
+          "candidate_name": "呂春茶",
+          "votes": 1860,
+          "period_result_elected_mark": true,
+          "gender_registration_as_printed": "男",
+          "gender_winner_profile_as_printed": "女",
+          "gender": "女",
+          "party_affiliation_column_as_printed": "中國國民黨推薦",
+          "party_name": "中國國民黨",
+          "incumbent_at_election": null,
+          "vote_source": "91-9",
+          "registration_source": "90-16",
+          "profile_source": "91-12",
+          "vote_share_from_summed_candidate_votes": 7.479492,
+          "party_name_evidence": {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199001/pb19900121_02.jpg",
+            "sha256": "b11a68c23c91ebedcdaf48aa4f75c29528659d715302f2868cec2a38e5f8cdbe",
+            "locator": "1990-01-21《建国日报》第2版；与《路与桥》第91期原印明确推荐一致"
+          },
+          "gender_adjudication": "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json"
+        },
+        "section": {
+          "title": "1990澎湖吕春茶性别异文裁定",
+          "headers": [
+            "号次",
+            "姓名",
+            "登记转载",
+            "同期选后简介",
+            "正式公报复核",
+            "裁定"
+          ],
+          "rows": [
+            [
+              12,
+              "吕春茶",
+              "男",
+              "女",
+              "女",
+              "女"
+            ]
+          ],
+          "links": [
+            [
+              "登记转载",
+              "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19900115_16.jpg&imgFolder=rb19900115_90"
+            ],
+            [
+              "同期选后简介",
+              "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19900218_12.jpg&imgFolder=rb19900218_91"
+            ],
+            [
+              "2005正式公报",
+              "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/27%E6%BE%8E%E6%B9%96%E7%B8%A3/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC1%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=2"
+            ],
+            [
+              "县志",
+              "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_106.jpg"
+            ]
+          ]
+        },
+        "metrics": [
+          {
+            "group": "identity",
+            "label": "澎湖已核候选人性别（含跨源裁定）",
+            "complete": 29,
+            "total": 29
+          }
+        ]
+      },
+      {
+        "office": "township",
+        "rows": [
+          {
+            "town": "四湖鄉",
+            "winner": "蘇金煌",
+            "registered_voters": 22221,
+            "ballots_cast": 12550,
+            "valid_votes": 11713,
+            "invalid_votes": 837,
+            "candidate_count": 2,
+            "candidates_male": 1,
+            "candidates_female": 1,
+            "turnout_printed": "56.48",
+            "source": "S",
+            "missing_token": null
+          },
+          {
+            "town": "褒忠鄉",
+            "winner": "柯清雄",
+            "registered_voters": null,
+            "ballots_cast": null,
+            "valid_votes": null,
+            "invalid_votes": null,
+            "candidate_count": null,
+            "source": "B",
+            "missing_token": "-"
+          },
+          {
+            "town": "莿桐鄉",
+            "winner": "陳振恭",
+            "registered_voters": null,
+            "ballots_cast": null,
+            "valid_votes": null,
+            "invalid_votes": null,
+            "candidate_count": null,
+            "source": "C",
+            "missing_token": "…"
+          },
+          {
+            "town": "麥寮鄉",
+            "winner": "林松村",
+            "registered_voters": null,
+            "ballots_cast": null,
+            "valid_votes": null,
+            "invalid_votes": null,
+            "candidate_count": null,
+            "source": "M",
+            "missing_token": "…"
+          }
+        ],
+        "section": {
+          "title": "1990云林四乡当选与投票概况",
+          "headers": [
+            "乡镇",
+            "当选人",
+            "选举人数",
+            "投票人数",
+            "有效票",
+            "无效票",
+            "投票率"
+          ],
+          "rows": [
+            [
+              "四湖鄉",
+              "蘇金煌",
+              22221,
+              12550,
+              11713,
+              837,
+              "56.48%"
+            ],
+            [
+              "褒忠鄉",
+              "柯清雄",
+              "待核",
+              "待核",
+              "待核",
+              "待核",
+              "待核"
+            ],
+            [
+              "莿桐鄉",
+              "陳振恭",
+              "待核",
+              "待核",
+              "待核",
+              "待核",
+              "待核"
+            ],
+            [
+              "麥寮鄉",
+              "林松村",
+              "待核",
+              "待核",
+              "待核",
+              "待核",
+              "待核"
+            ]
+          ],
+          "links": [
+            [
+              "109年雲林縣四湖鄉統計年報",
+              "https://ws.yunlin.gov.tw/Download.ashx?icon=..pdf&n=MTA55bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTAzL3JlbGZpbGUvMTM5NTQvMzg3ODkxLzYwOTg0M2Y0LWI3OWMtNDNjMS04MjI3LTMwNGJkZDExZjcwOS5wZGY%3D#page=61"
+            ],
+            [
+              "112年雲林縣褒忠鄉統計年報",
+              "https://www.baojhong.gov.tw/df_ufiles/115/112%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf#page=64"
+            ],
+            [
+              "104年雲林縣莿桐鄉統計年報",
+              "https://ws.yunlin.gov.tw/Download.ashx?n=6I6%2F5qGQ6YSJMTA05bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTE0L3JlbGZpbGUvMTY0MzQvMzQyMTM0LzI5ZmQ3MGJiLWY5MzItNDg4Yi1iMDEyLTNjY2FhMTcwOTkxZS5wZGY%3D#page=59"
+            ],
+            [
+              "104年麥寮鄉統計年報",
+              "https://www.mlvillage.gov.tw/df_ufiles/183/104年麥寮鄉統計年報.zip"
+            ]
+          ]
+        }
+      }
+    ],
+    "byElection": {
+      "validation": [],
+      "rows": [
+        {
+          "number": 2,
+          "name": "溫建華",
+          "gender": "男",
+          "party": "中國國民黨",
+          "votes": 273,
+          "elected": true,
+          "incumbent": false,
+          "share": 56.40495867768595
+        },
+        {
+          "number": 1,
+          "name": "楊壽",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 211,
+          "elected": false,
+          "incumbent": false,
+          "party_sources": [
+            "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=63",
+            "https://web.cec.gov.tw/api/file/a0dc4c36-86fb-424f-afa5-5c8de197ab45.pdf#page=40"
+          ],
+          "party_source_status": "official-registration-cross-checked",
+          "party_source_note": "当届结果清册推荐栏空白，选委会登记报告仅在溫建華名后注明国民党推荐；两人均登记，按未获政党推荐口径收录，不判断个人党籍。",
+          "share": 43.595041322314046
+        }
+      ],
+      "group": {
+        "name": "中西區",
+        "code": null,
+        "candidates": [
+          {
+            "number": 1,
+            "name": "楊壽",
+            "gender": "男",
+            "party": "無黨籍",
+            "votes": 11,
+            "elected": false,
+            "incumbent": false,
+            "party_source_status": "official-registration-cross-checked",
+            "party_sources": [
+              "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=63",
+              "https://web.cec.gov.tw/api/file/a0dc4c36-86fb-424f-afa5-5c8de197ab45.pdf#page=40"
+            ]
+          },
+          {
+            "number": 2,
+            "name": "溫建華",
+            "gender": "男",
+            "party": "中國國民黨",
+            "votes": 2,
+            "elected": true,
+            "incumbent": false
+          }
+        ],
+        "turnout": {
+          "electorate": 97,
+          "ballots": 13,
+          "valid": 13,
+          "invalid": 0
+        },
+        "reporting_group": {
+          "kind": "joint-administrative-return",
+          "source_label": "中西區",
+          "display_label": "中区、西区（合报）",
+          "polling_station": 1,
+          "members": [
+            {
+              "name": "中區",
+              "electorate": 14
+            },
+            {
+              "name": "西區",
+              "electorate": 83
+            }
+          ],
+          "source": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=24",
+          "rule_source": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=45",
+          "geometry_status": "unverified"
+        }
+      },
+      "towns": [
+        [
+          "中西區",
+          97,
+          13,
+          [
+            11,
+            2
+          ]
+        ],
+        [
+          "東區",
+          82,
+          23,
+          [
+            12,
+            11
+          ]
+        ],
+        [
+          "南區",
+          159,
+          23,
+          [
+            12,
+            11
+          ]
+        ],
+        [
+          "北區",
+          190,
+          38,
+          [
+            18,
+            20
+          ]
+        ],
+        [
+          "西屯區",
+          402,
+          135,
+          [
+            46,
+            89
+          ]
+        ],
+        [
+          "南屯區",
+          244,
+          93,
+          [
+            14,
+            79
+          ]
+        ],
+        [
+          "北屯區",
+          464,
+          159,
+          [
+            98,
+            61
+          ]
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "#236 four original pinned sources direct exact; preserve male registration reprint, prior occupation and official 2005 biography adjudication only; unrelated 1990 original full roster/source/boundary tasks retained.",
+    "#238 only Mailiao direct ZIP re-fetched and workbook exact; S/C403, B503; official archive previously adopted four names and four Si-Hu stats already actually loaded; no direct revalidation claim for the three inaccessible source PDFs, no full candidate roster, individual votes or map.",
+    "#249 only whole reporting group; 14/83 electorate membership not split vote; 11/2 votes and 13 ballots joint; no geometry or village scope inference."
+  ]
+}

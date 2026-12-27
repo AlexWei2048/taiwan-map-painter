@@ -1,0 +1,1241 @@
+{
+  "schemaVersion": 1,
+  "scope": "Independent protected candidate scope pin compatibility only. Preserve all original dispositions, exclusions, task keys, retained tasks, dates and release receipts. Generated queue pin updates await actual normal generator.",
+  "parentLedger": "4a44fa75d644b4b2cc273cd2a52dba9a1f3c8c90",
+  "candidateLedger": "a6066b5c5508746f696a4c1eb35eee09b2bfb109",
+  "existingReceipts": 259,
+  "newPriorAdoptionReceipts": [
+    236,
+    238,
+    249
+  ],
+  "newFormalValuesFromNewReceipts": 0,
+  "exactPinSubstitutions": [
+    {
+      "number": 564,
+      "reviewId": "20261226-priority47-part2-564",
+      "head": "d2360d809b6e86d2f05c45d89e44256bf28e7525",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 642,
+      "reviewId": "20261226-closed-scope-reuse-642",
+      "head": "ffa9b254f112ff39d663c45d3fc024ea31738484",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 346,
+      "reviewId": "20261226-priority47-part4-346",
+      "head": "055078b39865e7137268eb913affff30144c7862",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 168,
+      "reviewId": "20261226-168-original-delivery-acceptance",
+      "head": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 518,
+      "reviewId": "20261226-priority47-part5-518",
+      "head": "b5f0d961a703077a6ad9539c67c97f5ac8386183",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 522,
+      "reviewId": "20261226-priority47-part5-522",
+      "head": "937fe17b87724a3f0870e514f0870355a70745e4",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 530,
+      "reviewId": "20261226-priority47-part5-530",
+      "head": "17a1d43e5c9cd95aee9ba6b241a00cec0afb57d6",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 563,
+      "reviewId": "20261226-priority47-part5-563",
+      "head": "4ec034235549522bcc5d43126000244e5c255476",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 568,
+      "reviewId": "20261226-priority47-part5-568",
+      "head": "e03cb1d1f8587ed4838a98e0016a039150a81bd6",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 73,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-73",
+      "head": "74369867f73ad7c66305768c5593264e36504613",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 74,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-74",
+      "head": "8339f4482c5f5a7e9f2ad8733a62f480ba986075",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 75,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-75",
+      "head": "5d57a899ab4fa65a76849c1d1de202f6ceb1fdd8",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 77,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-77",
+      "head": "32c50c44447a35b0d6e8810fdae8dad33625b887",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 79,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-79",
+      "head": "75836e068e2e3d043b5b8f25c24bf2b5e2da3acd",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 81,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-81",
+      "head": "77623179bd7305bfd1a65b4c7e46497caedc64b7",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 82,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-82",
+      "head": "8828383a3c75db15fe7882a925d7ddf444cbbef6",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 181,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 285,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 287,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 288,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 290,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 106,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 185,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 279,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 217,
+      "reviewId": "20261226-closed-2009-2010-original-scope-217",
+      "head": "f108895de7c3a2280b32866726331fea28f508fb",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 218,
+      "reviewId": "20261226-closed-2009-2010-original-scope-218",
+      "head": "003d23308af4881762b9ef4be0dac92edddab103",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 219,
+      "reviewId": "20261226-closed-2009-2010-original-scope-219",
+      "head": "467a0387eb70b91f639918ea857364fade5f1996",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 220,
+      "reviewId": "20261226-closed-2009-2010-original-scope-220",
+      "head": "c92711d133859c68be6c54416db3c33ec6f70a92",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 222,
+      "reviewId": "20261226-closed-2009-2010-original-scope-222",
+      "head": "30bdbc9df8f68b6cb0dc56f78e128a181a059593",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 223,
+      "reviewId": "20261226-closed-2009-2010-original-scope-223",
+      "head": "7ba16f9c24b732aa19ce7d157dd413e77bc34fac",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 224,
+      "reviewId": "20261226-closed-2009-2010-original-scope-224",
+      "head": "da59e6ed8560ac558ceb4fd18e1ff1a2746dcb0d",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 226,
+      "reviewId": "20261226-closed-2009-2010-original-scope-226",
+      "head": "3c086d989c42051f65ccad763363405bd13025c2",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 227,
+      "reviewId": "20261226-closed-2009-2010-original-scope-227",
+      "head": "d0a77f63afbbde2fbbfd58fb542de3835af2aea5",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 228,
+      "reviewId": "20261226-closed-2009-2010-original-scope-228",
+      "head": "1fe2b907fa597e9bc6c3716b53f94d2aae667300",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 229,
+      "reviewId": "20261226-closed-2009-2010-original-scope-229",
+      "head": "c6e8b64134a4e4b3bf3ef6bf168f5f0bcaa28e38",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 230,
+      "reviewId": "20261226-closed-2009-2010-original-scope-230",
+      "head": "e6669a13378749ed1672e3609c96db96cfa1a676",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 233,
+      "reviewId": "20261226-closed-2009-2010-original-scope-233",
+      "head": "e8f425810344ccf0f609ebebd0ae9f3091d37c9d",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 234,
+      "reviewId": "20261226-closed-2009-2010-original-scope-234",
+      "head": "8b0a7e2bf4642e765b75a6ff9ba02271c186d173",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 235,
+      "reviewId": "20261226-closed-2009-2010-original-scope-235",
+      "head": "9d7a61c654cf0642275181b147ada7411e934838",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 51,
+      "reviewId": "20261226-priority47-remaining-scope-51",
+      "head": "f6c234a3b312351921b925ba1fa8169da964cc9d",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 53,
+      "reviewId": "20261226-priority47-remaining-scope-53",
+      "head": "4da4a0326b63561fd0e7b7e4f4bc8c019cf0c414",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 54,
+      "reviewId": "20261226-priority47-remaining-scope-54",
+      "head": "2f26cc57c90deaf41faabecbedfa5321efa6d63a",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 84,
+      "reviewId": "20261226-priority47-remaining-scope-84",
+      "head": "468a5b5651654e13c377c052003c86769ce19466",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 107,
+      "reviewId": "20261226-priority47-remaining-scope-107",
+      "head": "d5ba85fca71737af4b2d23d27be5d2406b802925",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 110,
+      "reviewId": "20261226-priority47-remaining-scope-110",
+      "head": "02a01878a237c25abf8a6782e14dbbe4ca85170e",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 148,
+      "reviewId": "20261226-priority47-remaining-scope-148",
+      "head": "2fc675b61d940800446d684c5fc4b1d21e6d58e6",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 274,
+      "reviewId": "20261226-priority47-remaining-scope-274",
+      "head": "16b67c32a11c3dd97e52d48f2bc015857d8dc9c7",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 275,
+      "reviewId": "20261226-priority47-remaining-scope-275",
+      "head": "64171d248013bdb7300573ff2c0bba3718240115",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 277,
+      "reviewId": "20261226-priority47-remaining-scope-277",
+      "head": "b6e2eca235103fc4c716ee912b54855aa7e50ead",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 280,
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 281,
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 282,
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 283,
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 284,
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 291,
+      "reviewId": "20261226-priority47-remaining-scope-291",
+      "head": "ac7bb56e960e1466e39229c12ab4f602cc8486d6",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 292,
+      "reviewId": "20261226-priority47-remaining-scope-292",
+      "head": "81fa6008e1ca81564196dc23dbe7440a644a99e6",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 134,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-134",
+      "head": "c543797ce1fc02faa6cf407b9cf54cb29bb30ca0",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 136,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-136",
+      "head": "ce1f742126a015e94e4fc14574bebb685e75e23a",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 138,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-138",
+      "head": "2cd26fe59aa82b553a0517e59cf3fdb5893a0e0f",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 140,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-140",
+      "head": "b84c230d4f965c9fa229e04a37b35c11d5047be5",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 141,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-141",
+      "head": "dd659e7a06937db5b9e6f633c9c7be227d46356e",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 143,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-143",
+      "head": "6ef99432997954fc8f3326bd0f062c26f092fc23",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 145,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-145",
+      "head": "ee91727324d2fba726a9639d80f5cde6e444ca77",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 146,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-146",
+      "head": "379b9fc9e7376837307cce5684bd4036ce095878",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 150,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-150",
+      "head": "ac6382cc1cb5d4de19b1e26f8d3d0291438423a5",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 151,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-151",
+      "head": "48bf5d0679f7f8fd5c634fbbf0b70d0946bd4bd9",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 152,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-152",
+      "head": "07c8df6b290b634a7f0458c407f4b40ce1df5d77",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 240,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-240",
+      "head": "a58608ad34a45a09ebec26f7d2a4395a93bbe20d",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 241,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-241",
+      "head": "d41d9eed7b4599f75c9768a5f6c0002869577990",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 244,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-244",
+      "head": "10e24fddaf508a63cf572bf479fc1bfc42f18b7e",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 245,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-245",
+      "head": "cc78ac2ed76e6f3c28c9ea28025595566175d034",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 246,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-246",
+      "head": "5602ed9e225e7b2fbc52b876f773b5659df943ed",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 268,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-268",
+      "head": "bff8ec53f03ce9e924a97f30fe6e2c11e424d09b",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 270,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-270",
+      "head": "aae7a9cf1eff26d291628bf4791630b31dbbb34e",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 271,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-271",
+      "head": "72b266292ca2d505a009fd45d2fb2277671a5cef",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 272,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-272",
+      "head": "176c9fd8c66bcb7a5902fb594620416f9ae03924",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 273,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-273",
+      "head": "a46bebbde27f9b39b9c9be439ed2ea801983c0e1",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 153,
+      "reviewId": "20261226-153-partial-adoption-archive-restoration",
+      "head": "25e6dde6494195642583d67293cb6000a7562a4e",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 197,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-197",
+      "head": "3fbf7f8ae4fe7eb55cf647a76aa5ed4b8e5a36ba",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 253,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-253",
+      "head": "99e88dea24cd83a0890e0c1aec2fb8c9263db458",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 255,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-255",
+      "head": "998d5305cb702d272cad389fc768d6bd1b22667f",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 257,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-257",
+      "head": "2f47593472233cd7682c7a34e3f799895f68e009",
+      "path": "history-coverage.js",
+      "old": "0a1170e493886cb4135897972dd8e957c8af89e2",
+      "new": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+      "proof": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json"
+    },
+    {
+      "number": 217,
+      "reviewId": "20261226-closed-2009-2010-original-scope-217",
+      "head": "f108895de7c3a2280b32866726331fea28f508fb",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 218,
+      "reviewId": "20261226-closed-2009-2010-original-scope-218",
+      "head": "003d23308af4881762b9ef4be0dac92edddab103",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 219,
+      "reviewId": "20261226-closed-2009-2010-original-scope-219",
+      "head": "467a0387eb70b91f639918ea857364fade5f1996",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 220,
+      "reviewId": "20261226-closed-2009-2010-original-scope-220",
+      "head": "c92711d133859c68be6c54416db3c33ec6f70a92",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 222,
+      "reviewId": "20261226-closed-2009-2010-original-scope-222",
+      "head": "30bdbc9df8f68b6cb0dc56f78e128a181a059593",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 223,
+      "reviewId": "20261226-closed-2009-2010-original-scope-223",
+      "head": "7ba16f9c24b732aa19ce7d157dd413e77bc34fac",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 224,
+      "reviewId": "20261226-closed-2009-2010-original-scope-224",
+      "head": "da59e6ed8560ac558ceb4fd18e1ff1a2746dcb0d",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 226,
+      "reviewId": "20261226-closed-2009-2010-original-scope-226",
+      "head": "3c086d989c42051f65ccad763363405bd13025c2",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 227,
+      "reviewId": "20261226-closed-2009-2010-original-scope-227",
+      "head": "d0a77f63afbbde2fbbfd58fb542de3835af2aea5",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 228,
+      "reviewId": "20261226-closed-2009-2010-original-scope-228",
+      "head": "1fe2b907fa597e9bc6c3716b53f94d2aae667300",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 229,
+      "reviewId": "20261226-closed-2009-2010-original-scope-229",
+      "head": "c6e8b64134a4e4b3bf3ef6bf168f5f0bcaa28e38",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 230,
+      "reviewId": "20261226-closed-2009-2010-original-scope-230",
+      "head": "e6669a13378749ed1672e3609c96db96cfa1a676",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 233,
+      "reviewId": "20261226-closed-2009-2010-original-scope-233",
+      "head": "e8f425810344ccf0f609ebebd0ae9f3091d37c9d",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 234,
+      "reviewId": "20261226-closed-2009-2010-original-scope-234",
+      "head": "8b0a7e2bf4642e765b75a6ff9ba02271c186d173",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 235,
+      "reviewId": "20261226-closed-2009-2010-original-scope-235",
+      "head": "9d7a61c654cf0642275181b147ada7411e934838",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 274,
+      "reviewId": "20261226-priority47-remaining-scope-274",
+      "head": "16b67c32a11c3dd97e52d48f2bc015857d8dc9c7",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 275,
+      "reviewId": "20261226-priority47-remaining-scope-275",
+      "head": "64171d248013bdb7300573ff2c0bba3718240115",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 277,
+      "reviewId": "20261226-priority47-remaining-scope-277",
+      "head": "b6e2eca235103fc4c716ee912b54855aa7e50ead",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 240,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-240",
+      "head": "a58608ad34a45a09ebec26f7d2a4395a93bbe20d",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 241,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-241",
+      "head": "d41d9eed7b4599f75c9768a5f6c0002869577990",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 244,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-244",
+      "head": "10e24fddaf508a63cf572bf479fc1bfc42f18b7e",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 245,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-245",
+      "head": "cc78ac2ed76e6f3c28c9ea28025595566175d034",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 246,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-246",
+      "head": "5602ed9e225e7b2fbc52b876f773b5659df943ed",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 268,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-268",
+      "head": "bff8ec53f03ce9e924a97f30fe6e2c11e424d09b",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 270,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-270",
+      "head": "aae7a9cf1eff26d291628bf4791630b31dbbb34e",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 271,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-271",
+      "head": "72b266292ca2d505a009fd45d2fb2277671a5cef",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 272,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-272",
+      "head": "176c9fd8c66bcb7a5902fb594620416f9ae03924",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 273,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-273",
+      "head": "a46bebbde27f9b39b9c9be439ed2ea801983c0e1",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 197,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-197",
+      "head": "3fbf7f8ae4fe7eb55cf647a76aa5ed4b8e5a36ba",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 253,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-253",
+      "head": "99e88dea24cd83a0890e0c1aec2fb8c9263db458",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 255,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-255",
+      "head": "998d5305cb702d272cad389fc768d6bd1b22667f",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 257,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-257",
+      "head": "2f47593472233cd7682c7a34e3f799895f68e009",
+      "path": "history-local.js",
+      "old": "102ebbda962a57eae11ff3438c1f006e717533fb",
+      "new": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "proof": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 814,
+      "reviewId": "20261219-814-published-mayor-precinct-scope",
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "path": "history-villages.js",
+      "old": "52469b127cacd229e8d6cee6a34d7d7e3949237a",
+      "new": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+      "proof": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json"
+    },
+    {
+      "number": 814,
+      "reviewId": "20261219-814-published-mayor-precinct-scope",
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "path": "history-village-core.js",
+      "old": "8a978be74cc1232f73db1f96a930a04a4da45f39",
+      "new": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+      "proof": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json"
+    },
+    {
+      "number": 815,
+      "reviewId": "20261219-815-published-mayor-precinct-scope",
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "path": "history-villages.js",
+      "old": "52469b127cacd229e8d6cee6a34d7d7e3949237a",
+      "new": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+      "proof": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json"
+    },
+    {
+      "number": 815,
+      "reviewId": "20261219-815-published-mayor-precinct-scope",
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "path": "history-village-core.js",
+      "old": "8a978be74cc1232f73db1f96a930a04a4da45f39",
+      "new": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+      "proof": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json"
+    },
+    {
+      "number": 816,
+      "reviewId": "20261219-816-published-mayor-precinct-scope",
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "path": "history-villages.js",
+      "old": "52469b127cacd229e8d6cee6a34d7d7e3949237a",
+      "new": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+      "proof": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json"
+    },
+    {
+      "number": 816,
+      "reviewId": "20261219-816-published-mayor-precinct-scope",
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "path": "history-village-core.js",
+      "old": "8a978be74cc1232f73db1f96a930a04a4da45f39",
+      "new": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+      "proof": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json"
+    },
+    {
+      "number": 817,
+      "reviewId": "20261219-817-published-mayor-precinct-scope",
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "path": "history-villages.js",
+      "old": "52469b127cacd229e8d6cee6a34d7d7e3949237a",
+      "new": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+      "proof": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json"
+    },
+    {
+      "number": 817,
+      "reviewId": "20261219-817-published-mayor-precinct-scope",
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "path": "history-village-core.js",
+      "old": "8a978be74cc1232f73db1f96a930a04a4da45f39",
+      "new": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+      "proof": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json"
+    },
+    {
+      "number": 323,
+      "reviewId": "20261226-priority47-part3-323",
+      "head": "1f5e88383b549d0120a8f66e1eea6471b3fcf5b2",
+      "path": "assets/history-by-elections.json",
+      "old": "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+      "new": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "proof": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 323,
+      "reviewId": "20261226-priority47-part3-323",
+      "head": "1f5e88383b549d0120a8f66e1eea6471b3fcf5b2",
+      "path": "history-by-election-core.js",
+      "old": "c2f5b22f11601dc23b7d69c8ebc41797e4725e9b",
+      "new": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "proof": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 624,
+      "reviewId": "20261226-closed-scope-reuse-624",
+      "head": "9fb25d2c8c9ff7e784e7cbcf1c876b0c1cecab1e",
+      "path": "assets/history-by-elections.json",
+      "old": "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+      "new": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "proof": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 624,
+      "reviewId": "20261226-closed-scope-reuse-624",
+      "head": "9fb25d2c8c9ff7e784e7cbcf1c876b0c1cecab1e",
+      "path": "history-by-election-core.js",
+      "old": "c2f5b22f11601dc23b7d69c8ebc41797e4725e9b",
+      "new": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "proof": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 627,
+      "reviewId": "20261226-closed-scope-reuse-627",
+      "head": "9d48823ad28078846b4ed87bf320701b767b2b94",
+      "path": "assets/history-by-elections.json",
+      "old": "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+      "new": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "proof": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 627,
+      "reviewId": "20261226-closed-scope-reuse-627",
+      "head": "9d48823ad28078846b4ed87bf320701b767b2b94",
+      "path": "history-by-election-core.js",
+      "old": "c2f5b22f11601dc23b7d69c8ebc41797e4725e9b",
+      "new": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "proof": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 600,
+      "reviewId": "20261226-priority47-part5-600",
+      "head": "633a8204f0c51fe6060e64b8ea0b2b89c76ae719",
+      "path": "assets/history-by-elections.json",
+      "old": "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+      "new": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "proof": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 600,
+      "reviewId": "20261226-priority47-part5-600",
+      "head": "633a8204f0c51fe6060e64b8ea0b2b89c76ae719",
+      "path": "history-by-election-core.js",
+      "old": "c2f5b22f11601dc23b7d69c8ebc41797e4725e9b",
+      "new": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "proof": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 278,
+      "reviewId": "20261226-priority47-remaining-scope-278",
+      "head": "33361591f0415732992dac2b7edbe5322caa6533",
+      "path": "assets/history-by-elections.json",
+      "old": "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+      "new": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+      "proof": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json"
+    },
+    {
+      "number": 278,
+      "reviewId": "20261226-priority47-remaining-scope-278",
+      "head": "33361591f0415732992dac2b7edbe5322caa6533",
+      "path": "history-by-election-core.js",
+      "old": "c2f5b22f11601dc23b7d69c8ebc41797e4725e9b",
+      "new": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+      "proof": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json"
+    }
+  ],
+  "newPreviouslyAdoptedScopeProof": "reports/research-handoffs/20261227-closed-pr-236-238-249-adoption-scope-replay.json",
+  "newReceiptHeads": [
+    [
+      "236",
+      "6da22fb429fc7f7bdf0adf0f8b77a76dc1d1d7f6"
+    ],
+    [
+      "238",
+      "b457b4f3f75821ace9a1570ec6ead3e22ff5ebc2"
+    ],
+    [
+      "249",
+      "379e90224543468aee64d307f80009cf808f2d68"
+    ]
+  ],
+  "threeNewReceiptDependencyCorrections": [
+    [
+      236,
+      "history-coverage.js",
+      "1379ac1f60e1fdf557175dbde3bcbb26ce400c6f",
+      "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+    ],
+    [
+      238,
+      "history-coverage.js",
+      "1379ac1f60e1fdf557175dbde3bcbb26ce400c6f",
+      "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
+    ],
+    [
+      249,
+      "assets/history-by-elections.json",
+      "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+      "518a56729fc7b67518ad329ba40dffb0ec97760a"
+    ]
+  ],
+  "actualTaichungByElectionRecordDeepEqual": true,
+  "allOtherNewReceiptDependenciesExact": true,
+  "existingNonDependencyChanges": 0
+}

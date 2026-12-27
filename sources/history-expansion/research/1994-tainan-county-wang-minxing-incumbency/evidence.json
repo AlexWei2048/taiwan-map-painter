@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "base": "5dbdc1d5d8c39f84c97a9eec367f80c586dfda90",
+  "source_candidate_blob": "1851e506156246e3378605ea2524cb2736165f3e",
+  "task": "15cc5c0fb7d0a83e5698483b",
+  "recordId": "1994-council-counties:台南县:regional:第10选举区:4",
+  "election_date": "1994-01-29",
+  "county": "臺南縣",
+  "district": 10,
+  "scope": "永康市、新市鄉",
+  "candidate": [
+    4,
+    "王敏星",
+    7429,
+    "中國國民黨",
+    "男",
+    true
+  ],
+  "before": null,
+  "after": false,
+  "sources": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/aee0449e-3db3-4068-8544-5cf71c3f42ab.pdf",
+      "bytes": 4526699,
+      "sha256": "fe79a31bd88571376834bddf2bfd6af5955d01ea39c8359b4801ecee819bef14",
+      "page": 1,
+      "ballot": 6,
+      "kind": "official self-report bulletin",
+      "birth": "1965-09-13",
+      "term_numbers": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "earlier_role": "永康市第一屆市民代表會副主席"
+    },
+    {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/099%E5%B9%B4/04%E8%87%BA%E5%8D%97%E5%B8%82/%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "bytes": 1309809,
+      "sha256": "b3525e5cad35c067199c32ce3745c6d7fbeeed918557d82cecdd4c506b761447",
+      "page": 1,
+      "ballot": 9,
+      "kind": "official self-report bulletin",
+      "birth": "1965-09-13",
+      "term_numbers": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "earlier_role": "永康市第一屆市民代表會副主席"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O%3A88%3A8%3E%3A99888888iii%28%28",
+      "locator": "2002年臺南縣第10選區17號王敏星、男、1965年、KMT、4887票、當選、現任",
+      "kind": "NCCU CEC data cross-check"
+    },
+    {
+      "archive": "009c-12-08-031200-0273",
+      "report": "reports/research-handoffs/20261224-1994-tainan-late-term-attendance/proof.json",
+      "printed_pages": [
+        956,
+        957,
+        958,
+        959
+      ],
+      "date_range": [
+        "1994-01-12",
+        "1994-01-17"
+      ],
+      "named_count": 45,
+      "blank_count": 4,
+      "minutes_attendance": 46,
+      "named_candidate_absent": true,
+      "limitation": "Retained earlier independently checked scans, no direct negative inference or new attendance verification."
+    }
+  ],
+  "distinct_1994_candidacy_name_count": 1,
+  "district_before_after": {
+    "candidate_count": 15,
+    "votes": 87562,
+    "registered_voters": 114083,
+    "ballots_cast": 89584,
+    "invalid_votes": 2022,
+    "seats": 9
+  },
+  "county_unresolved_before": 67,
+  "county_unresolved_after": 66,
+  "limitations": "两版公报为候选人自行填列经历；旧议事录45具名、4空栏与会议正文46出席不一致，不能单凭缺名推断任何候选人。此条以两版明确完整相邻届次及市民代表经历互证，不称投票日逐日任免名册。",
+  "actual_delta": {
+    "incumbency": false,
+    "formal_vote_cells": 0,
+    "statistics": 0,
+    "maps": 0
+  }
+}
