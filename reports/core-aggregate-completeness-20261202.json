@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "99422ce1ebaa92b6d80e1fd3385db36fb6c5211a",
+  "revision": "122f5f3e7a6bd0f28b3ecaef4ff9ae6e6ae7fa03",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -2563,7 +2563,7 @@
       "conflictScope": "core",
       "conflictBreakdown": {
         "core": 2,
-        "ancillary": 5
+        "ancillary": 3
       },
       "rosterVerified": false,
       "composedCountyRoster": false,
@@ -2582,7 +2582,7 @@
         {
           "group": "identity",
           "label": "候选人现任",
-          "complete": 169,
+          "complete": 171,
           "total": 176
         },
         {
@@ -2631,19 +2631,11 @@
           "status": "conflict"
         },
         {
-          "county": "原台南市",
-          "status": "conflict"
-        },
-        {
           "county": "原台南县",
           "status": "conflict"
         },
         {
           "county": "屏东县",
-          "status": "conflict"
-        },
-        {
-          "county": "嘉义市",
           "status": "conflict"
         }
       ]

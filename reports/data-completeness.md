@@ -1,24 +1,24 @@
 # 数据完整性审计
 
-数据基准：`99422ce1ebaa92b6d80e1fd3385db36fb6c5211a`。行数为任务记录数，非缺失候选人总数。
+数据基准：`122f5f3e7a6bd0f28b3ecaef4ff9ae6e6ae7fa03`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
-- unverified: 802
-- conflict: 50
+- unverified: 800
+- conflict: 48
 - partial: 239
 - missing: 848
 - not_applicable: 6
 
 ## 未裁定数据冲突
 
-- 数据冲突：50
+- 数据冲突：48
 
 原始异文留档，已裁定项不应继续作为活跃冲突。三源无固定排序；一致默认采信，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足保留待核。
 
 ## 字段
 
-- incumbent_at_election: 599
+- incumbent_at_election: 597
 - candidate_results: 246
 - party: 176
 - gender: 148
@@ -32,7 +32,7 @@
 - elected: 56
 - turnout: 49
 - registered_voters: 47
-- source_conflict: 41
+- source_conflict: 39
 - reserved_seats_original_notice: 36
 - county_returns: 25
 - direct_identity_review: 25

@@ -1,0 +1,1555 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "1c2db183a73a7797f769293f5d359a7f9bfb8f68",
+  "baseReleasePR": 1411,
+  "baseStatus": "prior release independently live verified",
+  "candidatePR": 1412,
+  "generatedHead": "faba041ff73b6d09c10971540c66ada8810f28a8",
+  "generatedTree": "43d6074da8132d13fec363307db5e8ea4809d388",
+  "generatorRun": 52104975883,
+  "generatorStatus": "success",
+  "candidateStatus": "Generated candidate only; not merged, deployed or online verified",
+  "finalRuntimeCompatibilityProof": {
+    "path": "reports/research-handoffs/20261227-1411-next-95-exact-receipt-final-runtime-scope-compatibility.json",
+    "blob": "d337fcee9ded857039f30721fd0e1942ef35d77e"
+  },
+  "queueHashes": {
+    "reports/backfill-task-library.json": {
+      "old": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "new": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9"
+    },
+    "reports/village-backfill-queue.json": {
+      "old": "5290616705932ecc3386a778c2fb772163a4d268",
+      "new": "4c26c1eec6203fd2cd39317fb55d4118738f8c94"
+    },
+    "reports/by-election-backfill-queue.json": {
+      "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "new": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+    },
+    "reports/village-by-election-queue.json": {
+      "old": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "new": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+    },
+    "reports/1994-township-backfill-queue.json": {
+      "old": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff",
+      "new": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff"
+    },
+    "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json": {
+      "old": null,
+      "new": "f665f06a6665e8d7d9078d6b4176991fec80190b"
+    },
+    "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": {
+      "old": null,
+      "new": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31"
+    }
+  },
+  "taskCounts": {
+    "core": [
+      5428,
+      5423
+    ],
+    "by": [
+      101,
+      101
+    ],
+    "village": [
+      26641,
+      26641
+    ],
+    "villageBy": [
+      175,
+      175
+    ],
+    "township1994": [
+      214,
+      214
+    ]
+  },
+  "queueDelta": {
+    "coreRemoved": [
+      {
+        "taskId": "06328d0936c266bddfaca56e",
+        "year": 1994,
+        "office": "provincial-council",
+        "electorate": "",
+        "level": "county",
+        "county": "原台南市",
+        "district": "",
+        "recordId": "incumbent_at_election",
+        "name": "",
+        "field": "incumbent_at_election",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
+        ],
+        "notes": [
+          "候选人现任：6 / 7；专项统计及来源核查，不等同缺失候选人数。"
+        ],
+        "priority": "P4",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "2696f1bc6df44f7538bc8780",
+        "year": 1994,
+        "office": "provincial-council",
+        "electorate": "",
+        "level": "county",
+        "county": "嘉义市",
+        "district": "",
+        "recordId": "incumbent_at_election",
+        "name": "",
+        "field": "incumbent_at_election",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
+        ],
+        "notes": [
+          "候选人现任：3 / 4；专项统计及来源核查，不等同缺失候选人数。"
+        ],
+        "priority": "P4",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "27c52a066c1423619a82318a",
+        "year": 1994,
+        "office": "provincial-council",
+        "electorate": "",
+        "level": "county",
+        "county": "嘉义市",
+        "district": "",
+        "recordId": "source_conflict",
+        "name": "",
+        "field": "source_conflict",
+        "auditStatus": "conflict",
+        "collectionState": "not_determined",
+        "verificationState": "conflict",
+        "sources": [
+          "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
+        ],
+        "notes": [
+          "本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；1989当选名录与任内异动对照：可能现任 1 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 0 人；其余冲突项显示待核，不反推最终身份。；政大逐乡直接核验 8 个原印票格、8 个原印统计格；未印零票及“--”按既有证据单独记录，不冒充政大原印。；独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。；当届法条、区域应选席次与全省名额对账推导；非逐区公告原印；全省21区域选区9个名额。原公告待核，少数民族名额不推定，票表与冲突状态不改。"
+        ],
+        "conflictScope": "ancillary",
+        "priority": "P2",
+        "research": null,
+        "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
+      },
+      {
+        "taskId": "90a4d00efa49b16b6ba25190",
+        "year": 1994,
+        "office": "provincial-council",
+        "electorate": "",
+        "level": "county",
+        "county": "原台南市",
+        "district": "",
+        "recordId": "source_conflict",
+        "name": "",
+        "field": "source_conflict",
+        "auditStatus": "conflict",
+        "collectionState": "not_determined",
+        "verificationState": "conflict",
+        "sources": [
+          "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
+        ],
+        "notes": [
+          "本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；1989当选名录与任内异动对照：可能现任 2 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 0 人；其余冲突项显示待核，不反推最终身份。；政大逐乡直接核验 49 个原印票格、28 个原印统计格；未印零票及“--”按既有证据单独记录，不冒充政大原印。；独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。；当届法条、区域应选席次与全省名额对账推导；非逐区公告原印；全省21区域选区9个名额。原公告待核，少数民族名额不推定，票表与冲突状态不改。"
+        ],
+        "conflictScope": "ancillary",
+        "priority": "P2",
+        "research": null,
+        "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
+      },
+      {
+        "taskId": "c8109f6004af06a1c3ae35de",
+        "year": 2026,
+        "office": "council",
+        "electorate": "",
+        "level": "county",
+        "county": "连江县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "source_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      }
+    ],
+    "coreChangedRetained": [
+      {
+        "taskId": "e2c0d686e4ad0871a222b533",
+        "onlyNotes": true,
+        "oldText": [
+          "区域21区166人75席，平地少数民族北／南2区5人2席，山地少数民族1区5人2席；三类法定选区分别统计。；少数民族三个选区的候选人票数、当选名单、选区级投票统计已收录；全省尚缺完整分县市、乡镇票数及投票统计；当届选区范围仍待核实。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；台北县22位候选人票数及29个乡镇的四项投票统计已与县选委会原表核对。采用原件：有效票1,526,644、无党籍38,913票；政大汇总两项各多180票，差异保留在核验记录，不加回票数。；台北县平地少数民族北区及山地各29乡镇的票数和投票统计已收录在原表核验记录；仅为两法定选区在台北县的部分，不代表全省完整。；宜兰县区域4名候选人和12乡镇48条候选人票与县选委会原表逐项一致。该原件未刊投票概况或现任身份。；原高雄县平地少数民族南区、山地各27乡镇计216笔候选人得票及54组投票统计已核入档。实投分别384、4,009。只涵盖原高雄县，不代表全省或当时高雄市，不重复分配席次。；原苗栗县1994年林久翔18乡镇候选人票与有效票共36格另与学术资料相符，不计重复补填。；1989当选名录与任内异动对照：可能现任 46 人，其中未裁定的原始非现任标记冲突 7 人；已据当届公报裁定 5 人；其余冲突项显示待核，不反推最终身份。；原镜像保留；正式运行数据采用当届公报裁定 7 个身份字段，候选人和各层得票记录同步。；新竹市志当届表3-10及市级汇总：三行政区平地北区6、山地15，共21个候选票格（含1个原印0）；票和分别173、131。表下注引上一届，依据章标题、候选号次及区域票核对当届，保留误引。选举人数、实投、无效票未取得；票和不替代正式有效票或分区席次。；澎湖区域省议员六乡市候选票及四项统计经政大和中选会资料核对同值，县选举人数64,170。同期刊物64,218及其分乡合计64,200留档；少数民族报表另列。；21县市336乡镇3156原印候选票及1342原印统计格吻合，12未印零票及2未印无效票按既有证据或闭合证明。7项性别/现任差异为已按当届公报裁定的旧值，不恢复。少数民族12个地方链接无返回，仍待地方票及统计；平地北南分列四项原表待核。；澎湖同期刊物：县级2个候选人总票一致，分乡4格相同；8格据逐级对账支持现行值，0格票数异文待核。分乡选举人数1格原值相同、5格经对账裁定。保留现行已收录票数，不把同期刊物小计直接覆盖正式档。；21份区域公报共166人；162原字一致、4姓名异文，其中2有第二当届原件支持，2待裁定。112明印推荐、4明确无、50空白。少数民族及全省独立名录维度不升级。；当届法条、区域应选席次与全省名额对账推导；非逐区公告原印；全省21区域选区9个名额。原公告待核，少数民族名额不推定，票表与冲突状态不改。；统一标准：妇女保障以当届法定名额及来源为准，未录统一字段不等于零，也不等于尚无任何局部原件。"
+        ],
+        "newText": [
+          "区域21区166人75席，平地少数民族北／南2区5人2席，山地少数民族1区5人2席；三类法定选区分别统计。；少数民族三个选区的候选人票数、当选名单、选区级投票统计已收录；全省尚缺完整分县市、乡镇票数及投票统计；当届选区范围仍待核实。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；台北县22位候选人票数及29个乡镇的四项投票统计已与县选委会原表核对。采用原件：有效票1,526,644、无党籍38,913票；政大汇总两项各多180票，差异保留在核验记录，不加回票数。；台北县平地少数民族北区及山地各29乡镇的票数和投票统计已收录在原表核验记录；仅为两法定选区在台北县的部分，不代表全省完整。；宜兰县区域4名候选人和12乡镇48条候选人票与县选委会原表逐项一致。该原件未刊投票概况或现任身份。；原高雄县平地少数民族南区、山地各27乡镇计216笔候选人得票及54组投票统计已核入档。实投分别384、4,009。只涵盖原高雄县，不代表全省或当时高雄市，不重复分配席次。；原苗栗县1994年林久翔18乡镇候选人票与有效票共36格另与学术资料相符，不计重复补填。；1989当选名录与任内异动对照：可能现任 46 人，其中未裁定的原始非现任标记冲突 5 人；已据当届公报或连续任职史料裁定 7 人；其余冲突项显示待核，不反推最终身份。；连续任职史料和同人当届公报、既有当选名录互证；保留原现任异文，不改票数或其他候选人。；原镜像保留；正式运行数据采用当届公报裁定 7 个身份字段，候选人和各层得票记录同步。；新竹市志当届表3-10及市级汇总：三行政区平地北区6、山地15，共21个候选票格（含1个原印0）；票和分别173、131。表下注引上一届，依据章标题、候选号次及区域票核对当届，保留误引。选举人数、实投、无效票未取得；票和不替代正式有效票或分区席次。；澎湖区域省议员六乡市候选票及四项统计经政大和中选会资料核对同值，县选举人数64,170。同期刊物64,218及其分乡合计64,200留档；少数民族报表另列。；21县市336乡镇3156原印候选票及1342原印统计格吻合，12未印零票及2未印无效票按既有证据或闭合证明。7项性别/现任差异为已按当届公报裁定的旧值，不恢复。少数民族12个地方链接无返回，仍待地方票及统计；平地北南分列四项原表待核。；澎湖同期刊物：县级2个候选人总票一致，分乡4格相同；8格据逐级对账支持现行值，0格票数异文待核。分乡选举人数1格原值相同、5格经对账裁定。保留现行已收录票数，不把同期刊物小计直接覆盖正式档。；21份区域公报共166人；162原字一致、4姓名异文，其中2有第二当届原件支持，2待裁定。112明印推荐、4明确无、50空白。少数民族及全省独立名录维度不升级。；当届法条、区域应选席次与全省名额对账推导；非逐区公告原印；全省21区域选区9个名额。原公告待核，少数民族名额不推定，票表与冲突状态不改。；统一标准：妇女保障以当届法定名额及来源为准，未录统一字段不等于零，也不等于尚无任何局部原件。"
+        ],
+        "status": "conflict"
+      }
+    ],
+    "villageUnitGapChanges": [
+      {
+        "taskId": "village:2001-legislative-regional:10007:10007010",
+        "removedUnitGaps": [
+          [
+            "03:007:01:001:0032",
+            "砖磘里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2001-legislative-regional:10007:10007150",
+        "removedUnitGaps": [
+          [
+            "03:007:01:015:0370",
+            "埤脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2001-legislative-regional:10007:10007240",
+        "removedUnitGaps": [
+          [
+            "03:007:01:025:0572",
+            "台西村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2001-legislative-regional:10008:10008040",
+        "removedUnitGaps": [
+          [
+            "03:008:01:004:0116",
+            "硘磘里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2001-legislative-regional:10009:10009180",
+        "removedUnitGaps": [
+          [
+            "03:009:01:018:0335",
+            "箔子村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:009:01:018:0336",
+            "箔东村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2001-legislative-regional:10013:10013170",
+        "removedUnitGaps": [
+          [
+            "03:013:01:017:0313",
+            "瓦磘村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2001-mayor-regional:10007:source:10007150",
+        "removedUnitGaps": [
+          [
+            "nccu:2001:10007:source:10007150:3760b781ae434c95",
+            "南馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "nccu:2001:10007:source:10007150:65d1ad28bab0c72b",
+            "埤脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "nccu:2001:10007:source:10007150:b1cf954b9cab94dc",
+            "新馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "nccu:2001:10007:source:10007150:22e3c45418985d5f",
+            "旧馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2001-mayor-regional:10009:source:10009180",
+        "removedUnitGaps": [
+          [
+            "nccu:2001:10009:source:10009180:a7170b1c0d25befe",
+            "箔子村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "nccu:2001:10009:source:10009180:b724b179f5a6d9c9",
+            "箔东村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2002-council-plains:10007:10007150",
+        "removedUnitGaps": [
+          [
+            "01:005:09:015:22e3c45418985d",
+            "旧馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2002-council-regional:10007:10007150",
+        "removedUnitGaps": [
+          [
+            "01:007:05:015:22e3c45418985d",
+            "旧馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "01:007:05:015:3760b781ae434c",
+            "南馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "01:007:05:015:b1cf954b9cab94",
+            "新馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "01:007:05:015:65d1ad28bab0c7",
+            "埤脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2002-council-regional:10009:10009180",
+        "removedUnitGaps": [
+          [
+            "01:009:05:017:0307",
+            "箔子村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "01:009:05:017:0308",
+            "箔东村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2002-township-regional:10007:10007150",
+        "removedUnitGaps": [
+          [
+            "03:007:00:015:0360",
+            "旧馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:007:00:015:0361",
+            "南馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:007:00:015:0362",
+            "新馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:007:00:015:0368",
+            "埤脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "taskId": "village:2002-township-regional:10009:10009180",
+        "removedUnitGaps": [
+          [
+            "03:009:00:018:0335",
+            "箔子村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:009:00:018:0336",
+            "箔东村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "actualRemovedCore": [
+    "06328d0936c266bddfaca56e",
+    "2696f1bc6df44f7538bc8780",
+    "27c52a066c1423619a82318a",
+    "90a4d00efa49b16b6ba25190",
+    "c8109f6004af06a1c3ae35de"
+  ],
+  "retainedChangedCore": [
+    "e2c0d686e4ad0871a222b533"
+  ],
+  "receiptQueuePinEligible": [
+    {
+      "number": 620,
+      "head": "4e5de6b5770451a29ea0246aa4679258c3351148",
+      "reviewId": "20261226-closed-scope-reuse-620",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 346,
+      "head": "055078b39865e7137268eb913affff30144c7862",
+      "reviewId": "20261226-priority47-part4-346",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 350,
+      "head": "f5c92b3330317898e8c5afbd2d651236b9bf7fda",
+      "reviewId": "20261226-priority47-part4-350",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 168,
+      "head": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+      "reviewId": "20261226-168-original-delivery-acceptance",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 518,
+      "head": "b5f0d961a703077a6ad9539c67c97f5ac8386183",
+      "reviewId": "20261226-priority47-part5-518",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 522,
+      "head": "937fe17b87724a3f0870e514f0870355a70745e4",
+      "reviewId": "20261226-priority47-part5-522",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 530,
+      "head": "17a1d43e5c9cd95aee9ba6b241a00cec0afb57d6",
+      "reviewId": "20261226-priority47-part5-530",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 568,
+      "head": "e03cb1d1f8587ed4838a98e0016a039150a81bd6",
+      "reviewId": "20261226-priority47-part5-568",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 73,
+      "head": "74369867f73ad7c66305768c5593264e36504613",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-73",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 74,
+      "head": "8339f4482c5f5a7e9f2ad8733a62f480ba986075",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-74",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 75,
+      "head": "5d57a899ab4fa65a76849c1d1de202f6ceb1fdd8",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-75",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 77,
+      "head": "32c50c44447a35b0d6e8810fdae8dad33625b887",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-77",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 79,
+      "head": "75836e068e2e3d043b5b8f25c24bf2b5e2da3acd",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-79",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 81,
+      "head": "77623179bd7305bfd1a65b4c7e46497caedc64b7",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-81",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 82,
+      "head": "8828383a3c75db15fe7882a925d7ddf444cbbef6",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-82",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 285,
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 287,
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 288,
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 290,
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 106,
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 185,
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 217,
+      "head": "f108895de7c3a2280b32866726331fea28f508fb",
+      "reviewId": "20261226-closed-2009-2010-original-scope-217",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 218,
+      "head": "003d23308af4881762b9ef4be0dac92edddab103",
+      "reviewId": "20261226-closed-2009-2010-original-scope-218",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 219,
+      "head": "467a0387eb70b91f639918ea857364fade5f1996",
+      "reviewId": "20261226-closed-2009-2010-original-scope-219",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 220,
+      "head": "c92711d133859c68be6c54416db3c33ec6f70a92",
+      "reviewId": "20261226-closed-2009-2010-original-scope-220",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 222,
+      "head": "30bdbc9df8f68b6cb0dc56f78e128a181a059593",
+      "reviewId": "20261226-closed-2009-2010-original-scope-222",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 223,
+      "head": "7ba16f9c24b732aa19ce7d157dd413e77bc34fac",
+      "reviewId": "20261226-closed-2009-2010-original-scope-223",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 224,
+      "head": "da59e6ed8560ac558ceb4fd18e1ff1a2746dcb0d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-224",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 226,
+      "head": "3c086d989c42051f65ccad763363405bd13025c2",
+      "reviewId": "20261226-closed-2009-2010-original-scope-226",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 227,
+      "head": "d0a77f63afbbde2fbbfd58fb542de3835af2aea5",
+      "reviewId": "20261226-closed-2009-2010-original-scope-227",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 228,
+      "head": "1fe2b907fa597e9bc6c3716b53f94d2aae667300",
+      "reviewId": "20261226-closed-2009-2010-original-scope-228",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 229,
+      "head": "c6e8b64134a4e4b3bf3ef6bf168f5f0bcaa28e38",
+      "reviewId": "20261226-closed-2009-2010-original-scope-229",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 230,
+      "head": "e6669a13378749ed1672e3609c96db96cfa1a676",
+      "reviewId": "20261226-closed-2009-2010-original-scope-230",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 233,
+      "head": "e8f425810344ccf0f609ebebd0ae9f3091d37c9d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-233",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 234,
+      "head": "8b0a7e2bf4642e765b75a6ff9ba02271c186d173",
+      "reviewId": "20261226-closed-2009-2010-original-scope-234",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 235,
+      "head": "9d7a61c654cf0642275181b147ada7411e934838",
+      "reviewId": "20261226-closed-2009-2010-original-scope-235",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 51,
+      "head": "f6c234a3b312351921b925ba1fa8169da964cc9d",
+      "reviewId": "20261226-priority47-remaining-scope-51",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 53,
+      "head": "4da4a0326b63561fd0e7b7e4f4bc8c019cf0c414",
+      "reviewId": "20261226-priority47-remaining-scope-53",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 54,
+      "head": "2f26cc57c90deaf41faabecbedfa5321efa6d63a",
+      "reviewId": "20261226-priority47-remaining-scope-54",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 84,
+      "head": "468a5b5651654e13c377c052003c86769ce19466",
+      "reviewId": "20261226-priority47-remaining-scope-84",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 104,
+      "head": "780ca5ef6796ab9696bef8ecc13171190f228d84",
+      "reviewId": "20261226-priority47-remaining-scope-104",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 107,
+      "head": "d5ba85fca71737af4b2d23d27be5d2406b802925",
+      "reviewId": "20261226-priority47-remaining-scope-107",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [
+        "27c52a066c1423619a82318a",
+        "90a4d00efa49b16b6ba25190"
+      ],
+      "changedRetained": [
+        "e2c0d686e4ad0871a222b533"
+      ]
+    },
+    {
+      "number": 110,
+      "head": "02a01878a237c25abf8a6782e14dbbe4ca85170e",
+      "reviewId": "20261226-priority47-remaining-scope-110",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 148,
+      "head": "2fc675b61d940800446d684c5fc4b1d21e6d58e6",
+      "reviewId": "20261226-priority47-remaining-scope-148",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 203,
+      "head": "1f914eaaf8aa2b993819596642f9193229274a7d",
+      "reviewId": "20261226-priority47-remaining-scope-203",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 274,
+      "head": "16b67c32a11c3dd97e52d48f2bc015857d8dc9c7",
+      "reviewId": "20261226-priority47-remaining-scope-274",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 275,
+      "head": "64171d248013bdb7300573ff2c0bba3718240115",
+      "reviewId": "20261226-priority47-remaining-scope-275",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 277,
+      "head": "b6e2eca235103fc4c716ee912b54855aa7e50ead",
+      "reviewId": "20261226-priority47-remaining-scope-277",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 278,
+      "head": "33361591f0415732992dac2b7edbe5322caa6533",
+      "reviewId": "20261226-priority47-remaining-scope-278",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 280,
+      "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 281,
+      "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 282,
+      "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 283,
+      "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 284,
+      "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 291,
+      "head": "ac7bb56e960e1466e39229c12ab4f602cc8486d6",
+      "reviewId": "20261226-priority47-remaining-scope-291",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 292,
+      "head": "81fa6008e1ca81564196dc23dbe7440a644a99e6",
+      "reviewId": "20261226-priority47-remaining-scope-292",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 134,
+      "head": "c543797ce1fc02faa6cf407b9cf54cb29bb30ca0",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-134",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 136,
+      "head": "ce1f742126a015e94e4fc14574bebb685e75e23a",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-136",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 138,
+      "head": "2cd26fe59aa82b553a0517e59cf3fdb5893a0e0f",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-138",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 140,
+      "head": "b84c230d4f965c9fa229e04a37b35c11d5047be5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-140",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 141,
+      "head": "dd659e7a06937db5b9e6f633c9c7be227d46356e",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-141",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 143,
+      "head": "6ef99432997954fc8f3326bd0f062c26f092fc23",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-143",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 145,
+      "head": "ee91727324d2fba726a9639d80f5cde6e444ca77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-145",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 146,
+      "head": "379b9fc9e7376837307cce5684bd4036ce095878",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-146",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 150,
+      "head": "ac6382cc1cb5d4de19b1e26f8d3d0291438423a5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-150",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 151,
+      "head": "48bf5d0679f7f8fd5c634fbbf0b70d0946bd4bd9",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-151",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 152,
+      "head": "07c8df6b290b634a7f0458c407f4b40ce1df5d77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-152",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 240,
+      "head": "a58608ad34a45a09ebec26f7d2a4395a93bbe20d",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-240",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 241,
+      "head": "d41d9eed7b4599f75c9768a5f6c0002869577990",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-241",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 244,
+      "head": "10e24fddaf508a63cf572bf479fc1bfc42f18b7e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-244",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 245,
+      "head": "cc78ac2ed76e6f3c28c9ea28025595566175d034",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-245",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 246,
+      "head": "5602ed9e225e7b2fbc52b876f773b5659df943ed",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-246",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 268,
+      "head": "bff8ec53f03ce9e924a97f30fe6e2c11e424d09b",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-268",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 270,
+      "head": "aae7a9cf1eff26d291628bf4791630b31dbbb34e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-270",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 271,
+      "head": "72b266292ca2d505a009fd45d2fb2277671a5cef",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-271",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 272,
+      "head": "176c9fd8c66bcb7a5902fb594620416f9ae03924",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-272",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 273,
+      "head": "a46bebbde27f9b39b9c9be439ed2ea801983c0e1",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-273",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 153,
+      "head": "25e6dde6494195642583d67293cb6000a7562a4e",
+      "reviewId": "20261226-153-partial-adoption-archive-restoration",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 197,
+      "head": "3fbf7f8ae4fe7eb55cf647a76aa5ed4b8e5a36ba",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-197",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 253,
+      "head": "99e88dea24cd83a0890e0c1aec2fb8c9263db458",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-253",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 255,
+      "head": "998d5305cb702d272cad389fc768d6bd1b22667f",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-255",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 257,
+      "head": "2f47593472233cd7682c7a34e3f799895f68e009",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-257",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 236,
+      "head": "6da22fb429fc7f7bdf0adf0f8b77a76dc1d1d7f6",
+      "reviewId": "20261227-closed-236-actual-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 238,
+      "head": "b457b4f3f75821ace9a1570ec6ead3e22ff5ebc2",
+      "reviewId": "20261227-closed-238-actual-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 357,
+      "head": "4099dc10e6b94709cec446619d5dd9836754f3d5",
+      "reviewId": "20261227-closed-357-actual-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 340,
+      "head": "ebc8cebec0da30c89e892ad6ff6a321e55705f8f",
+      "reviewId": "20261227-closed-340-narrow-actual-use",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 341,
+      "head": "4e8ed081225d1dd3b8d6d9473f4acd2cfaa87662",
+      "reviewId": "20261227-closed-341-narrow-actual-use",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [
+        "06328d0936c266bddfaca56e",
+        "2696f1bc6df44f7538bc8780",
+        "27c52a066c1423619a82318a",
+        "90a4d00efa49b16b6ba25190"
+      ],
+      "changedRetained": []
+    },
+    {
+      "number": 342,
+      "head": "5cb22e83320a3835deab8bec5bede5b54842e523",
+      "reviewId": "20261227-closed-342-narrow-actual-use",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 415,
+      "head": "3c0660b0478218ecb876610d18203a5cad603ff4",
+      "reviewId": "20261227-closed-415-narrow-actual-use",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 416,
+      "head": "32bc00df93c404754294e0f568e98a3ebd69e55d",
+      "reviewId": "20261227-closed-416-narrow-actual-use",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 358,
+      "head": "8ac96f94625942fc3bdf965fad70e5234432b466",
+      "reviewId": "20261227-closed-358-actual-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 361,
+      "head": "26a8efa5e92bbb5239ac8cdcdb42e3c7e2f36d45",
+      "reviewId": "20261227-closed-361-actual-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 363,
+      "head": "e75591a5b284f0d34037ab3e42687bca97f302fd",
+      "reviewId": "20261227-closed-363-actual-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 89,
+      "head": "f27f646eff858da089c5410552dbb3b4a33d7d75",
+      "reviewId": "20261227-closed-89-actual-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 90,
+      "head": "edcda16a01dce6e5d41a43611b7e6e8bc6f4bfae",
+      "reviewId": "20261227-closed-90-actual-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 91,
+      "head": "6d70978b0eb74c116596b7f4733c8e5fcdab097f",
+      "reviewId": "20261227-closed-91-actual-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 155,
+      "head": "e04ad5d97f3208e4bd5521e597def3537680a1b5",
+      "reviewId": "20261227-closed-155-actual-quota-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 156,
+      "head": "0fd6c6abbac40cca955099898226ad85fc49d4e4",
+      "reviewId": "20261227-closed-156-actual-quota-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    },
+    {
+      "number": 158,
+      "head": "6b4d974477d5faa391145dba25da7be9d887875f",
+      "reviewId": "20261227-closed-158-actual-quota-adoption-replay",
+      "pinBefore": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [
+        "c8109f6004af06a1c3ae35de"
+      ],
+      "changedRetained": []
+    },
+    {
+      "number": 92,
+      "head": "f7ba9b057f054370ad0583855fa4a013dc407e49",
+      "reviewId": "20261227-closed-92-actual-provincial-adoption-replay",
+      "pinBefore": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": [
+        "e2c0d686e4ad0871a222b533"
+      ]
+    },
+    {
+      "number": 93,
+      "head": "dab4ad3b3cae6105f238bdfe707d929f3d1ceb6d",
+      "reviewId": "20261227-closed-93-actual-provincial-adoption-replay",
+      "pinBefore": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [
+        "06328d0936c266bddfaca56e",
+        "2696f1bc6df44f7538bc8780",
+        "27c52a066c1423619a82318a",
+        "90a4d00efa49b16b6ba25190"
+      ],
+      "changedRetained": [
+        "e2c0d686e4ad0871a222b533"
+      ]
+    },
+    {
+      "number": 94,
+      "head": "56e432b408e24be6011726439390f9ac27867651",
+      "reviewId": "20261227-closed-94-actual-provincial-adoption-replay",
+      "pinBefore": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": [
+        "e2c0d686e4ad0871a222b533"
+      ]
+    },
+    {
+      "number": 95,
+      "head": "2b8f2e78c2558cd9c1969af96e2e4a883ab66e0d",
+      "reviewId": "20261227-closed-95-actual-provincial-adoption-replay",
+      "pinBefore": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+      "pinAfter": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "removedKeys": [],
+      "changedRetained": []
+    }
+  ],
+  "receiptRemainingDeltas": [
+    {
+      "number": 107,
+      "removed": [
+        "27c52a066c1423619a82318a",
+        "90a4d00efa49b16b6ba25190"
+      ],
+      "changedRetained": [
+        "e2c0d686e4ad0871a222b533"
+      ],
+      "oldRemaining": 7,
+      "remainingIntersectsRemoved": [
+        "27c52a066c1423619a82318a",
+        "90a4d00efa49b16b6ba25190"
+      ]
+    },
+    {
+      "number": 341,
+      "removed": [
+        "06328d0936c266bddfaca56e",
+        "2696f1bc6df44f7538bc8780",
+        "27c52a066c1423619a82318a",
+        "90a4d00efa49b16b6ba25190"
+      ],
+      "changedRetained": [],
+      "oldRemaining": 18,
+      "remainingIntersectsRemoved": [
+        "06328d0936c266bddfaca56e",
+        "2696f1bc6df44f7538bc8780",
+        "27c52a066c1423619a82318a",
+        "90a4d00efa49b16b6ba25190"
+      ]
+    },
+    {
+      "number": 158,
+      "removed": [
+        "c8109f6004af06a1c3ae35de"
+      ],
+      "changedRetained": [],
+      "oldRemaining": 62,
+      "remainingIntersectsRemoved": [
+        "c8109f6004af06a1c3ae35de"
+      ]
+    },
+    {
+      "number": 92,
+      "removed": [],
+      "changedRetained": [
+        "e2c0d686e4ad0871a222b533"
+      ],
+      "oldRemaining": 21,
+      "remainingIntersectsRemoved": []
+    },
+    {
+      "number": 93,
+      "removed": [
+        "06328d0936c266bddfaca56e",
+        "2696f1bc6df44f7538bc8780",
+        "27c52a066c1423619a82318a",
+        "90a4d00efa49b16b6ba25190"
+      ],
+      "changedRetained": [
+        "e2c0d686e4ad0871a222b533"
+      ],
+      "oldRemaining": 50,
+      "remainingIntersectsRemoved": [
+        "06328d0936c266bddfaca56e",
+        "2696f1bc6df44f7538bc8780",
+        "27c52a066c1423619a82318a",
+        "90a4d00efa49b16b6ba25190"
+      ]
+    },
+    {
+      "number": 94,
+      "removed": [],
+      "changedRetained": [
+        "e2c0d686e4ad0871a222b533"
+      ],
+      "oldRemaining": 15,
+      "remainingIntersectsRemoved": []
+    }
+  ],
+  "receiptCounts": {
+    "old": 286,
+    "oldExact": 122,
+    "oldStaleHeld": 164,
+    "oldExactAffectedByRuntime": 95,
+    "oldExactCoreQueuePinRenewed": 101,
+    "newDrafts": 4,
+    "newCount": 290
+  },
+  "syntheticHoldsPreserved": [
+    {
+      "number": 564,
+      "count": 11,
+      "type": "by:… original scope hold"
+    },
+    {
+      "number": 572,
+      "count": 1,
+      "type": "source conflict archive text"
+    },
+    {
+      "number": 615,
+      "count": 1,
+      "type": "source conflict archive text"
+    },
+    {
+      "number": 619,
+      "count": 1,
+      "type": "source conflict archive text"
+    },
+    {
+      "number": 563,
+      "count": 3,
+      "type": "archive scope text"
+    }
+  ],
+  "proofLimitations": "National e2c0d… source_conflict remains active; only generated notes changed, 7→5 unresolved raw incumbent conflicts and 5→7 adjudicated. Source/geo/boundary/women-seat tasks for provincial scope otherwise remain. For 26 village reference_geometry_match unit gaps, 13 task rows changed only unitGaps and no task removed; old exact receipts do not pin village-backfill-queue. No stale receipt repin. No candidate #1412 live/deploy claim."
+}

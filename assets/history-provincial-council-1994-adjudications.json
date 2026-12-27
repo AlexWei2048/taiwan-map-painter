@@ -566,5 +566,45 @@
         "crop": "220x70+3725+502"
       }
     ]
-  }
+  },
+  "continuityDecisions": [
+    {
+      "id": "provincial-council:1994:regional:01|020:1",
+      "name": "黃永欽",
+      "votes": 49361,
+      "rows": 3,
+      "oldValue": false,
+      "newValue": true,
+      "field": "incumbent_at_election",
+      "pollingDate": "1994-12-03",
+      "source": "https://www.president.gov.tw/Page/294/33697",
+      "sha256": "58903eeeb1d315c13b039ceb50d7e4a3f0190863609d75da4e8423bdb88bdefd",
+      "bytes": 30907,
+      "sourceDate": "1999-01-20",
+      "locator": "總統府公報6255號明令褒揚：黃永欽，明載五屆連任",
+      "continuity": "第6至第10屆連任（1977選舉起，1994第五次當選）",
+      "corroboratingSource": "https://pr.ntnu.edu.tw/ntnunews/index.php?id=5045&mode=data&type_id=73",
+      "corroboratingSource2": "https://ah.lib.nccu.edu.tw/bitstream/140.119/137987/1/302.pdf#page=42",
+      "evidence": "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json"
+    },
+    {
+      "id": "provincial-council:1994:regional:01|021:1",
+      "name": "蔡介雄",
+      "votes": 68812,
+      "rows": 8,
+      "oldValue": false,
+      "newValue": true,
+      "field": "incumbent_at_election",
+      "pollingDate": "1994-12-03",
+      "source": "https://news.cts.com.tw/cts/general/199707/199707100005644.html",
+      "sha256": "c045b5b6ea005d2c3d8eb089bd591ebc367de9dfaf0e5c43bbba7d132f4a325b",
+      "bytes": 146789,
+      "sourceDate": "1997-07-10",
+      "locator": "華視逝世同期新聞：七屆連任，當時任內",
+      "continuity": "第4至第10屆連續任職（省諮議會史料彙編明載任期從未間斷）",
+      "corroboratingSource": "https://taiwanebook.ncl.edu.tw/pdfjs/web/viewer.html?file=%2FebkFiles%2FGOV-9910002561%2FGOV-9910002561.PDF&r2l=false",
+      "corroboratingSource2": "https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2006.002.1478&a=132",
+      "evidence": "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json"
+    }
+  ]
 }

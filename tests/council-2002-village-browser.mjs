@@ -33,8 +33,8 @@ test('Changhua 2002 regional village table and dated reference map preserve sour
  await p.goto(base+'#/history/council/2002/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');
  await p.locator('#villageChanghua2002Scope').waitFor({state:'attached',timeout:25000});
  assert.match(await p.locator('#villageChanghua2002Scope').textContent(),/中选会未提供本县直接村里票表/);
- assert.match(await p.locator('#villageCoverage').innerText(),/326\/586/);
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),326);
+ assert.match(await p.locator('#villageCoverage').innerText(),/330\/586/);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),330);
  const u=s.units.find(u=>s.historicalReferenceScope.unitCodes[u.id]);
  await p.selectOption('#villageTownFilter',u.townCode);
  await p.selectOption('#villageFilter',u.id);
