@@ -6,6 +6,7 @@ const assert=require('node:assert/strict');
 function originalReferenceMatches(core,shard,features){
  const matches=core.shardReferenceMatches(shard,features);
  const supplements=[];
+ if(shard.preMillenniumCentralGlyphReference){assert.ok([1996,1998].includes(shard.year));assert.ok(['10007','10009'].includes(shard.countyCode));supplements.push(shard.preMillenniumCentralGlyphReference.unitCodes);}
  if(shard.earlierCentralGlyphReference){assert.ok([2001,2002].includes(shard.year));assert.ok(['10007','10008','10009','10013'].includes(shard.countyCode));supplements.push(shard.earlierCentralGlyphReference.unitCodes);}
  if(shard.earlyCentralGlyphReference){assert.ok([2004,2005].includes(shard.year));assert.ok(['10007','10008','10009','10013'].includes(shard.countyCode));supplements.push(shard.earlyCentralGlyphReference.unitCodes);}
  if(shard.penghuHistoricReferenceSupplement){assert.equal(shard.countyCode,'10016');supplements.push(shard.penghuHistoricReferenceSupplement.unitCodes);}

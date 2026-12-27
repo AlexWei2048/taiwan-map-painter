@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "base": "1c2db183a73a7797f769293f5d359a7f9bfb8f68",
+  "researchPR": 186,
+  "researchHead": "ed3f3512d4810cce45f2492393b0d65e430c9217",
+  "date": "1989-12-02",
+  "status": "verified contemporary printed transcription correction; formal official original still pending",
+  "directOriginals": [
+    {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891225_89/rb19891225_20.jpg",
+      "locator": "《路與橋》第89期印20頁，底部票表79–105號列",
+      "sha256": "37172ad535e4ddeca1419bbadda441893a885eaa8c0b1448b58944b81255bb6f",
+      "bytes": 936269,
+      "imageSize": [
+        2185,
+        3023
+      ],
+      "readCrop": [
+        190,
+        1940,
+        1640,
+        2750
+      ]
+    },
+    {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+      "locator": "《建國日報》1989-12-03第7版底部同表79–105號列",
+      "sha256": "1a5e21539c97b4c28b3cb90ab602c4dbc5c0c313aeaa83175629cdfc52332c81",
+      "bytes": 1514686,
+      "imageSize": [
+        2315,
+        3259
+      ],
+      "readCrop": [
+        185,
+        2310,
+        1490,
+        3240
+      ]
+    }
+  ],
+  "sourceRelationship": "same typeset table, not two independent vote tallies; both scans directly replayed visually at original resolution and exact original SHA256; no formal return or precinct mapping obtained",
+  "oldTranscriptions": {
+    "qimei": {
+      "path": "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/evidence.json",
+      "gitBlob": "7f93eaeeace5e4e2354722460d5fd1dc695942b3",
+      "columns": [
+        "station",
+        "陳癸淼",
+        "洪條根",
+        "許素葉",
+        "許麗音"
+      ],
+      "rows": [
+        [
+          100,
+          65,
+          13,
+          89,
+          35
+        ],
+        [
+          101,
+          100,
+          10,
+          169,
+          41
+        ],
+        [
+          102,
+          70,
+          12,
+          128,
+          49
+        ],
+        [
+          103,
+          49,
+          22,
+          60,
+          50
+        ],
+        [
+          104,
+          62,
+          11,
+          92,
+          54
+        ],
+        [
+          105,
+          178,
+          48,
+          261,
+          169
+        ]
+      ]
+    },
+    "xiyu": {
+      "path": "sources/history-expansion/research/20261209-penghu-1989-baisha-xiyu-returns/evidence.json",
+      "gitBlob": "420fd465ec046cc868292c44eb577b03b0a09baf",
+      "columns": [
+        "station",
+        "王乾同",
+        "陳癸淼",
+        "洪條根",
+        "許素葉",
+        "許麗音"
+      ],
+      "rows": [
+        [
+          79,
+          111,
+          30,
+          22,
+          88,
+          28
+        ],
+        [
+          80,
+          230,
+          85,
+          24,
+          163,
+          82
+        ],
+        [
+          81,
+          405,
+          146,
+          60,
+          232,
+          216
+        ],
+        [
+          82,
+          165,
+          30,
+          2,
+          94,
+          82
+        ],
+        [
+          83,
+          288,
+          121,
+          49,
+          223,
+          86
+        ],
+        [
+          84,
+          55,
+          43,
+          2,
+          44,
+          14
+        ],
+        [
+          85,
+          269,
+          177,
+          40,
+          210,
+          108
+        ],
+        [
+          86,
+          105,
+          66,
+          14,
+          79,
+          34
+        ],
+        [
+          87,
+          273,
+          103,
+          34,
+          165,
+          131
+        ],
+        [
+          88,
+          609,
+          206,
+          105,
+          628,
+          170
+        ],
+        [
+          89,
+          301,
+          92,
+          23,
+          401,
+          63
+        ],
+        [
+          90,
+          481,
+          98,
+          24,
+          575,
+          46
+        ]
+      ]
+    }
+  },
+  "cells": [
+    {
+      "town": "七美鄉",
+      "station": 102,
+      "stationName": "中和村",
+      "office": "legislative",
+      "number": 2,
+      "name": "洪條根",
+      "old": 12,
+      "next": 22,
+      "printed": "二二"
+    },
+    {
+      "town": "七美鄉",
+      "station": 103,
+      "stationName": "平和村",
+      "office": "legislative",
+      "number": 2,
+      "name": "洪條根",
+      "old": 22,
+      "next": 23,
+      "printed": "二三"
+    },
+    {
+      "town": "西嶼鄉",
+      "station": 81,
+      "stationName": "竹篙村",
+      "office": "provincial-council",
+      "number": 2,
+      "name": "許麗音",
+      "old": 216,
+      "next": 226,
+      "printed": "二二六"
+    },
+    {
+      "town": "西嶼鄉",
+      "station": 83,
+      "stationName": "大池村",
+      "office": "provincial-council",
+      "number": 1,
+      "name": "許素葉",
+      "old": 223,
+      "next": 233,
+      "printed": "二三三"
+    },
+    {
+      "town": "西嶼鄉",
+      "station": 85,
+      "stationName": "池東村",
+      "office": "provincial-council",
+      "number": 1,
+      "name": "許素葉",
+      "old": 210,
+      "next": 220,
+      "printed": "二二〇"
+    },
+    {
+      "town": "西嶼鄉",
+      "station": 87,
+      "stationName": "赤馬村",
+      "office": "provincial-council",
+      "number": 2,
+      "name": "許麗音",
+      "old": 131,
+      "next": 132,
+      "printed": "一三二"
+    }
+  ],
+  "scopes": [
+    {
+      "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+      "office": "legislative",
+      "town": "七美鄉",
+      "number": 2,
+      "name": "洪條根",
+      "old": 116,
+      "next": 127,
+      "priorBlob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354",
+      "oldScopeSum": 10048,
+      "nextScopeSum": 10059
+    },
+    {
+      "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+      "office": "provincial-council",
+      "town": "西嶼鄉",
+      "number": 1,
+      "name": "許素葉",
+      "old": 2902,
+      "next": 2922,
+      "priorBlob": "6a206949fd20a67976a4099d2e20ce3051734ef6",
+      "oldScopeSum": 17218,
+      "nextScopeSum": 17249
+    },
+    {
+      "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+      "office": "provincial-council",
+      "town": "西嶼鄉",
+      "number": 2,
+      "name": "許麗音",
+      "old": 1060,
+      "next": 1071,
+      "priorBlob": "6a206949fd20a67976a4099d2e20ce3051734ef6",
+      "oldScopeSum": 17218,
+      "nextScopeSum": 17249
+    }
+  ],
+  "holds": [
+    "县许素叶25,657／25,647冲突保持。无正式原表；只纠正已显示的同期报载分乡观测。",
+    "望安92号陳癸淼116／126差异不裁定。",
+    "《路與橋》第88期印15頁虽原图SHA完全一致，复视未见所称两名候选人身份报道，不能作证；当届现任、推荐与其他身份不变。",
+    "原印编号非独立已验投开票所映射；不作村里地图或新增正式票数。"
+  ],
+  "remainingTaskIds": [
+    "e5a09525aed150939e1c8066",
+    "ba1c46bd2b02c53f5c2dabfd",
+    "7a427563f673de559c07163f",
+    "ef4c5d84be772fdc4103dc4c",
+    "1d9ad01d451017cb026c81a2",
+    "51df2e9fcf8f97d031a7ae80"
+  ],
+  "runtimeUsage": {
+    "legislative": "HistoryCoverage.legislative1989Coverage exposes legislative1989LocalResearch.townGroups; coverage UI renders table rows",
+    "provincial": "HistoryCoverage.applyExpansionStandard → appendPenghu1989ProvincialLocal; archiveReview table shows town/candidate votes, retained auditState unverified"
+  },
+  "counts": {
+    "correctedPrintedCells": 6,
+    "correctedDisplayedTownCandidateCells": 3,
+    "newFormalBallotCells": 0,
+    "maps": 0,
+    "taskKeysRemoved": 0
+  },
+  "priorGroups": {
+    "sources/history-expansion/legislative-1989-secondary-staging.json": {
+      "district": "臺灣省第十六選舉區",
+      "county": "澎湖縣",
+      "pr": 569,
+      "researchPRs": [
+        569,
+        570,
+        571
+      ],
+      "level": "contemporary press transcription; partial geographic coverage; original election report pending",
+      "sourcePaths": [
+        "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/evidence.json",
+        "sources/history-expansion/research/20261209-penghu-1989-baisha-xiyu-returns/evidence.json",
+        "sources/history-expansion/research/20261209-penghu-1989-huxi-returns/evidence.json"
+      ],
+      "towns": [
+        {
+          "town": "望安鄉",
+          "sourcePR": 569,
+          "precincts": 9,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "陳癸淼",
+              "votes": 798
+            },
+            {
+              "number": 2,
+              "name": "洪條根",
+              "votes": 113
+            }
+          ]
+        },
+        {
+          "town": "七美鄉",
+          "sourcePR": 569,
+          "precincts": 6,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "陳癸淼",
+              "votes": 524
+            },
+            {
+              "number": 2,
+              "name": "洪條根",
+              "votes": 116
+            }
+          ]
+        },
+        {
+          "town": "白沙鄉",
+          "sourcePR": 570,
+          "precincts": 15,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "陳癸淼",
+              "votes": 1927
+            },
+            {
+              "number": 2,
+              "name": "洪條根",
+              "votes": 632
+            }
+          ]
+        },
+        {
+          "town": "西嶼鄉",
+          "sourcePR": 570,
+          "precincts": 12,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "陳癸淼",
+              "votes": 1197
+            },
+            {
+              "number": 2,
+              "name": "洪條根",
+              "votes": 399
+            }
+          ]
+        },
+        {
+          "town": "湖西鄉",
+          "sourcePR": 571,
+          "precincts": 22,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "陳癸淼",
+              "votes": 3768
+            },
+            {
+              "number": 2,
+              "name": "洪條根",
+              "votes": 574
+            }
+          ]
+        }
+      ],
+      "countyStatistics": null,
+      "derivedCandidateVoteSum": 10048
+    },
+    "sources/history-expansion/provincial-council-1989-secondary-staging.json": {
+      "district": "澎湖縣",
+      "county": "澎湖縣",
+      "pr": 569,
+      "researchPRs": [
+        569,
+        570,
+        571
+      ],
+      "level": "contemporary press transcription; partial geographic coverage; original election report pending",
+      "sourcePaths": [
+        "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/evidence.json",
+        "sources/history-expansion/research/20261209-penghu-1989-baisha-xiyu-returns/evidence.json",
+        "sources/history-expansion/research/20261209-penghu-1989-huxi-returns/evidence.json"
+      ],
+      "towns": [
+        {
+          "town": "望安鄉",
+          "sourcePR": 569,
+          "precincts": 9,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "許素葉",
+              "votes": 1243
+            },
+            {
+              "number": 2,
+              "name": "許麗音",
+              "votes": 308
+            }
+          ]
+        },
+        {
+          "town": "七美鄉",
+          "sourcePR": 569,
+          "precincts": 6,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "許素葉",
+              "votes": 799
+            },
+            {
+              "number": 2,
+              "name": "許麗音",
+              "votes": 398
+            }
+          ]
+        },
+        {
+          "town": "白沙鄉",
+          "sourcePR": 570,
+          "precincts": 15,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "許素葉",
+              "votes": 2392
+            },
+            {
+              "number": 2,
+              "name": "許麗音",
+              "votes": 1999
+            }
+          ]
+        },
+        {
+          "town": "西嶼鄉",
+          "sourcePR": 570,
+          "precincts": 12,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "許素葉",
+              "votes": 2902
+            },
+            {
+              "number": 2,
+              "name": "許麗音",
+              "votes": 1060
+            }
+          ]
+        },
+        {
+          "town": "湖西鄉",
+          "sourcePR": 571,
+          "precincts": 22,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "許素葉",
+              "votes": 4748
+            },
+            {
+              "number": 2,
+              "name": "許麗音",
+              "votes": 1369
+            }
+          ]
+        }
+      ],
+      "countyStatistics": null,
+      "derivedCandidateVoteSum": 17218
+    }
+  },
+  "originalCountyContests": {
+    "sources/history-expansion/legislative-1989-secondary-staging.json": {
+      "electorate": "regional",
+      "district": "臺灣省第十六選舉區",
+      "county": "澎湖縣",
+      "statistics": {
+        "registered_voters": 45999,
+        "ballots_cast": 28638,
+        "valid_votes": 25726,
+        "invalid_votes": 2912
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "陳癸淼",
+          "party_as_listed": "中國國民黨",
+          "votes": 19516,
+          "elected_as_listed": true,
+          "gender": null,
+          "incumbent": null,
+          "nomination": null
+        },
+        {
+          "number": 2,
+          "name": "洪條根",
+          "party_as_listed": "中國國民黨",
+          "votes": 6210,
+          "elected_as_listed": false,
+          "gender": null,
+          "incumbent": null,
+          "nomination": null
+        }
+      ],
+      "sourceSeats": 1,
+      "candidateVoteSum": 25726,
+      "voteDifference": 0,
+      "sourceVerification": "secondary-table-only"
+    },
+    "sources/history-expansion/provincial-council-1989-secondary-staging.json": {
+      "district": "澎湖縣",
+      "electorate": "regional",
+      "county": "澎湖縣",
+      "statistics": {
+        "registered_voters": 62256,
+        "valid_votes": 39005,
+        "invalid_votes": 1571,
+        "ballots_cast": 40576
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "許素葉",
+          "party_as_listed": "無黨籍",
+          "nomination_mark": null,
+          "original_party_field_blank": true,
+          "votes": 25657,
+          "elected": true,
+          "gender": null,
+          "incumbent": null
+        },
+        {
+          "number": 2,
+          "name": "許麗音",
+          "party_as_listed": "無黨籍",
+          "nomination_mark": null,
+          "original_party_field_blank": null,
+          "votes": 13348,
+          "elected": false,
+          "gender": null,
+          "incumbent": null
+        }
+      ],
+      "sourceSeats": 1,
+      "candidateVoteSum": 39005,
+      "voteDifference": 0
+    }
+  }
+}

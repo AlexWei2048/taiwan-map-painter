@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "year": 1990,
+  "office": "council",
+  "county": "新竹市",
+  "election_date": "1990-01-20",
+  "previous_term": 2,
+  "official_roster": {
+    "url": "https://www.hsinchu-cc.gov.tw/tc/history.aspx?mid=103",
+    "method": "Public ASP.NET search: GET page, submit its returned hidden fields plus ctl00$ContentPlaceHolder1$ddlClass=2, ctl00$ContentPlaceHolder1$tbKey=, ctl00$ContentPlaceHolder1$btnSearch= 查詢; parse only results for 第2屆.",
+    "retrieved_date": "2026-12-27",
+    "response_bytes": 96452,
+    "response_sha256": "be4cef598c7be6f8c52ef53a5c1498145ba157c75a63dfae194818ba47a73dbd",
+    "term2_member_count": 25,
+    "roster_by_district": {
+      "東區": [
+        "鄭再傳",
+        "江政弘",
+        "李增盈",
+        "呂仁觀",
+        "冀世正",
+        "魏秀珍",
+        "張淇淋彡",
+        "曾瑞興"
+      ],
+      "南區": [
+        "徐信芳",
+        "許文河",
+        "林茂松",
+        "黃鴻銘"
+      ],
+      "西區": [
+        "郁慶榮",
+        "陳憲聰",
+        "蔡仁堅"
+      ],
+      "北區": [
+        "楊金木",
+        "方應臣",
+        "張蔡美",
+        "謝佳男",
+        "彭昆耀",
+        "何清田"
+      ],
+      "香山區": [
+        "陳全桂",
+        "王明魁",
+        "吳秋穀",
+        "鄭成光"
+      ]
+    },
+    "limitation": "Official service roster, exactly statutory 25 members including presiding officers; old page does not print individual term dates. No inferred negative, no alias matching, no previous election winner inference."
+  },
+  "term_dates": {
+    "url": "https://www.hsinchu-cc.gov.tw/tc/page.aspx?mid=24",
+    "previous_term_start": "1986-03-01",
+    "next_term_start": "1990-03-01",
+    "previous_seats": 25,
+    "previous_chair": "鄭再傳",
+    "previous_deputy": "楊金木"
+  },
+  "election_date_source": {
+    "url": "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011044200.pdf&filedisplay=99abstract.pdf&flag=doc#page=22",
+    "locator": "p22 79/01/20 third council election, 49 candidates/25 seats"
+  },
+  "matching_candidates": [
+    {
+      "district": 1,
+      "number": 1,
+      "name": "冀世正",
+      "votes": 2040,
+      "incumbent": true
+    },
+    {
+      "district": 1,
+      "number": 4,
+      "name": "張淇淋彡",
+      "votes": 4383,
+      "incumbent": true
+    },
+    {
+      "district": 1,
+      "number": 10,
+      "name": "江政弘",
+      "votes": 3090,
+      "incumbent": true
+    },
+    {
+      "district": 1,
+      "number": 15,
+      "name": "曾瑞興",
+      "votes": 3656,
+      "incumbent": true
+    },
+    {
+      "district": 2,
+      "number": 1,
+      "name": "徐信芳",
+      "votes": 3752,
+      "incumbent": true
+    },
+    {
+      "district": 2,
+      "number": 3,
+      "name": "黃鴻銘",
+      "votes": 3076,
+      "incumbent": true
+    },
+    {
+      "district": 2,
+      "number": 5,
+      "name": "林茂松",
+      "votes": 2364,
+      "incumbent": true
+    },
+    {
+      "district": 2,
+      "number": 6,
+      "name": "許文河",
+      "votes": 3733,
+      "incumbent": true
+    },
+    {
+      "district": 3,
+      "number": 1,
+      "name": "郁慶榮",
+      "votes": 3676,
+      "incumbent": true
+    },
+    {
+      "district": 3,
+      "number": 5,
+      "name": "陳憲聰",
+      "votes": 3640,
+      "incumbent": true
+    },
+    {
+      "district": 4,
+      "number": 1,
+      "name": "方應臣",
+      "votes": 3956,
+      "incumbent": true
+    },
+    {
+      "district": 4,
+      "number": 2,
+      "name": "彭昆耀",
+      "votes": 4907,
+      "incumbent": true
+    },
+    {
+      "district": 4,
+      "number": 3,
+      "name": "楊金木",
+      "votes": 4218,
+      "incumbent": true
+    },
+    {
+      "district": 4,
+      "number": 14,
+      "name": "何清田",
+      "votes": 3660,
+      "incumbent": true
+    },
+    {
+      "district": 5,
+      "number": 2,
+      "name": "吳秋穀",
+      "votes": 5213,
+      "incumbent": true
+    },
+    {
+      "district": 5,
+      "number": 3,
+      "name": "王明魁",
+      "votes": 3920,
+      "incumbent": true
+    },
+    {
+      "district": 5,
+      "number": 5,
+      "name": "鄭成光",
+      "votes": 4757,
+      "incumbent": true
+    }
+  ],
+  "remaining_unknown": 32,
+  "identity_holds": [
+    "李盈 (candidate D1#11) vs official roster 李增盈; no merge without independent identity proof",
+    "Other 31 unmatched candidates remain null; do not infer non-incumbency from absence."
+  ],
+  "original_candidate_source": "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json",
+  "original_candidate_blob": "d7b673f9e945c3c445998512939bf32afaf62887",
+  "original_scan_note": "Original city chronicle candidate roster pages 885–890 independently retrieved as registration table. Occupation is not sufficient to infer current council office.",
+  "scope": "Only 17 positive exact-name same historical district official service-roster witnesses. Original votes, winners, geography, party fields and remaining 32 incumbent unknowns are not changed."
+}

@@ -1,0 +1,1179 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "3432ea3d12c398e531781ca0c3c63e4d988d9cf2",
+  "baselineRelease": {
+    "releasePR": 1412,
+    "releaseHead": "e2f766a04bece2105b12766e848aa0f8d1d69490",
+    "mergeSha": "3432ea3d12c398e531781ca0c3c63e4d988d9cf2",
+    "regressionRun": 52109960345,
+    "visualRun": 52109960384,
+    "pagesRun": 52112322845,
+    "verifyLiveRun": 52112324062,
+    "status": "success",
+    "scope": "Previously adopted original fields independently replayed against actual published #1412 baseline. New receipt bookkeeping and #1414 candidate changes not claimed online."
+  },
+  "intermediateActualMain": "a5855fbbdf9734676e9dc687ecc4c925d49e03c6",
+  "intermediateActualRelease": {
+    "releasePR": 1413,
+    "releaseHead": "8e4d6c52d6046c0540e542fcdc00c2d2499d26a6",
+    "mergeSha": "a5855fbbdf9734676e9dc687ecc4c925d49e03c6",
+    "regressionRun": 52113521101,
+    "visualRun": 52113521054,
+    "pagesRun": 52115899739,
+    "verifyLiveRun": 52115901183,
+    "status": "success",
+    "scope": "Actual independent #1413 nomination and roster reconciliation, distinct from old PR adoption scope."
+  },
+  "generatedHead": "b323ebb4a5e95ad3dfd28c768e7d10e7676ec8bd",
+  "generatedTree": "3c0b974a0f4c84b8999d8a2f8f1ff86061ae3ae7",
+  "candidatePR": 1414,
+  "candidateStatus": "report generation successful; draft open, protection, merge, Pages and live verification not yet completed",
+  "prepareRun": 52116447294,
+  "prepareConclusion": "success",
+  "migrationRun": 52116447300,
+  "migrationConclusion": "success",
+  "compatibility": {
+    "path": "reports/research-handoffs/20261227-1412-future-114-exact-receipt-runtime-scope-compatibility.json",
+    "blob": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10",
+    "exactRuntimePins": [
+      [
+        "assets/history-by-elections.json",
+        "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+      ],
+      [
+        "history-by-election-core.js",
+        "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+      ],
+      [
+        "sources/history-expansion/legislative-1989-secondary-staging.json",
+        "f947802286a998f6016d97e0152933e9733fb9d0"
+      ],
+      [
+        "history-coverage.js",
+        "7929a0d7626f11bece6fc164817990be1040431d"
+      ],
+      [
+        "history-2022.js",
+        "e7e0ce156f88bc446583c6dd5e7cc00e3a4845d4"
+      ],
+      [
+        "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+        "2e96280570e2bc5668f4046880888f58f6b409e0"
+      ]
+    ],
+    "runtimeAffected": 114,
+    "explicitSpecial": [
+      153,
+      568
+    ],
+    "ordinary": 112,
+    "queueOnlyAffected": 6,
+    "affectedOldReceipts": 120,
+    "unchangedOldExact": 6,
+    "oldStaleHeld": 164
+  },
+  "queueHashes": {
+    "core": {
+      "baseline1412": "cd5ab78e23283215b8f60a0c00647adf20a6a8d9",
+      "intermediate1413": "d92074b40a20972d5a4ad477059b76b65d98abf8",
+      "generated1414": "8656e257f48116f81cb9e059255f7b06dba1e3df"
+    },
+    "village": {
+      "previous": "4c26c1eec6203fd2cd39317fb55d4118738f8c94",
+      "generated": "26f6493939a0bd1a5cd7fe42c140ce2223a142a5"
+    },
+    "otherUnchanged": [
+      [
+        "reports/by-election-backfill-queue.json",
+        "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+        "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+        "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+      ],
+      [
+        "reports/village-by-election-queue.json",
+        "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+        "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+        "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+      ],
+      [
+        "reports/1994-township-backfill-queue.json",
+        "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff",
+        "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff",
+        "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff"
+      ]
+    ],
+    "matrixGenerated": "354e843ddc6bfbd6440b92fbf003083da685b1d7"
+  },
+  "taskCounts": {
+    "core1412": 5423,
+    "core1413": 5422,
+    "core1414": 5420,
+    "village": 26641,
+    "byElection": 101,
+    "villageByElection": 175,
+    "township1994": 214
+  },
+  "coreRemoved": [
+    {
+      "key": "c9ba504fdc80c45847a9bc08",
+      "year": 1989,
+      "office": "mayor",
+      "county": "苗栗县",
+      "field": "independent_roster",
+      "releasedBy": 1413,
+      "receiptRefs": [
+        153,
+        568
+      ],
+      "newThisCandidate": false
+    },
+    {
+      "key": "3ed320abbec6dcfbfe70fae3",
+      "year": 1998,
+      "office": "legislative",
+      "county": "连江县",
+      "field": "source_verification",
+      "candidate": 1414,
+      "receiptRefs": [],
+      "newThisCandidate": true
+    },
+    {
+      "key": "56f10b72daa3a7f7c3ac46bd",
+      "year": 2026,
+      "office": "council",
+      "county": "嘉义市",
+      "field": "source_verification",
+      "candidate": 1414,
+      "receiptRefs": [
+        358,
+        158
+      ],
+      "newThisCandidate": true
+    }
+  ],
+  "coreAdded": [],
+  "coreChangedRetained": [
+    {
+      "key": "49ef35c5803ff3ca7a6d41a4",
+      "county": "新竹市",
+      "year": 1990,
+      "office": "council",
+      "field": "incumbent_at_election",
+      "changedFields": [
+        "notes",
+        "sources"
+      ],
+      "previousNote": "49人当届现任待核。",
+      "candidateNote": "17人有第二届实际任职证据；32人仍待核，含原名异体李盈与李增盈，不反推非现任。",
+      "previousSource": "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json",
+      "candidateSource": "sources/history-expansion/research/1990-hsinchu-city-council-returns/incumbency-official-term2-20261227.json",
+      "receiptRef": 101,
+      "isRemoved": false
+    }
+  ],
+  "villageDelta": {
+    "taskCountUnchanged": true,
+    "discoveryExact": true,
+    "otherRecordsExact": true,
+    "rows": [
+      {
+        "taskId": "village:1996-president-regional:10007:10007150",
+        "removedUnitIds": [
+          "10:007:00:150:0357",
+          "10:007:00:150:0358",
+          "10:007:00:150:0359",
+          "10:007:00:150:0365"
+        ],
+        "field": "reference_geometry_match",
+        "otherFieldsExact": true
+      },
+      {
+        "taskId": "village:1996-president-regional:10007:10007240",
+        "removedUnitIds": [
+          "10:007:00:240:0550"
+        ],
+        "field": "reference_geometry_match",
+        "otherFieldsExact": true
+      },
+      {
+        "taskId": "village:1996-president-regional:10009:10009180",
+        "removedUnitIds": [
+          "10:009:00:180:0335",
+          "10:009:00:180:0336"
+        ],
+        "field": "reference_geometry_match",
+        "otherFieldsExact": true
+      },
+      {
+        "taskId": "village:1998-legislative-regional:10007:10007150",
+        "removedUnitIds": [
+          "03:007:01:015:0362",
+          "03:007:01:015:0363",
+          "03:007:01:015:0364",
+          "03:007:01:015:0370"
+        ],
+        "field": "reference_geometry_match",
+        "otherFieldsExact": true
+      },
+      {
+        "taskId": "village:1998-legislative-regional:10007:10007240",
+        "removedUnitIds": [
+          "03:007:01:025:0572"
+        ],
+        "field": "reference_geometry_match",
+        "otherFieldsExact": true
+      },
+      {
+        "taskId": "village:1998-legislative-regional:10009:10009180",
+        "removedUnitIds": [
+          "03:009:01:018:0335",
+          "03:009:01:018:0336"
+        ],
+        "field": "reference_geometry_match",
+        "otherFieldsExact": true
+      }
+    ],
+    "removedReferenceGeometryMatches": 14
+  },
+  "receiptQueuePins": {
+    "oldCorePinsRenewed": 105,
+    "oldAffectedNumbers": [
+      323,
+      624,
+      627,
+      600,
+      278,
+      249,
+      336,
+      313,
+      319,
+      320,
+      412,
+      445,
+      441,
+      347,
+      291,
+      292,
+      564,
+      346,
+      168,
+      518,
+      522,
+      530,
+      563,
+      568,
+      73,
+      74,
+      75,
+      77,
+      79,
+      81,
+      82,
+      181,
+      285,
+      287,
+      288,
+      290,
+      106,
+      185,
+      279,
+      217,
+      218,
+      219,
+      220,
+      222,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      233,
+      234,
+      235,
+      51,
+      53,
+      54,
+      84,
+      107,
+      110,
+      148,
+      274,
+      275,
+      277,
+      280,
+      281,
+      282,
+      283,
+      284,
+      134,
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      146,
+      150,
+      151,
+      152,
+      240,
+      241,
+      244,
+      245,
+      246,
+      268,
+      270,
+      271,
+      272,
+      273,
+      153,
+      197,
+      253,
+      255,
+      257,
+      236,
+      238,
+      357,
+      340,
+      341,
+      342,
+      415,
+      416,
+      89,
+      90,
+      91,
+      158,
+      92,
+      93,
+      94,
+      95,
+      620,
+      350,
+      104,
+      203,
+      358,
+      361,
+      363,
+      155,
+      156
+    ],
+    "runtimeAffectedNumbers": [
+      323,
+      624,
+      627,
+      600,
+      278,
+      249,
+      336,
+      313,
+      319,
+      320,
+      412,
+      445,
+      441,
+      347,
+      291,
+      292,
+      564,
+      346,
+      168,
+      518,
+      522,
+      530,
+      563,
+      568,
+      73,
+      74,
+      75,
+      77,
+      79,
+      81,
+      82,
+      181,
+      285,
+      287,
+      288,
+      290,
+      106,
+      185,
+      279,
+      217,
+      218,
+      219,
+      220,
+      222,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      233,
+      234,
+      235,
+      51,
+      53,
+      54,
+      84,
+      107,
+      110,
+      148,
+      274,
+      275,
+      277,
+      280,
+      281,
+      282,
+      283,
+      284,
+      134,
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      146,
+      150,
+      151,
+      152,
+      240,
+      241,
+      244,
+      245,
+      246,
+      268,
+      270,
+      271,
+      272,
+      273,
+      153,
+      197,
+      253,
+      255,
+      257,
+      236,
+      238,
+      357,
+      340,
+      341,
+      342,
+      415,
+      416,
+      89,
+      90,
+      91,
+      158,
+      92,
+      93,
+      94,
+      95,
+      358,
+      361,
+      363
+    ],
+    "queueOnlyNumbers": [
+      620,
+      350,
+      104,
+      203,
+      155,
+      156
+    ],
+    "oldUnchangedExactNumbers": [
+      199,
+      371,
+      572,
+      615,
+      619,
+      887
+    ],
+    "oldCorePinNumbers": [
+      620,
+      346,
+      350,
+      168,
+      518,
+      522,
+      530,
+      568,
+      73,
+      74,
+      75,
+      77,
+      79,
+      81,
+      82,
+      181,
+      285,
+      287,
+      288,
+      290,
+      106,
+      185,
+      279,
+      217,
+      218,
+      219,
+      220,
+      222,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      233,
+      234,
+      235,
+      51,
+      53,
+      54,
+      84,
+      104,
+      107,
+      110,
+      148,
+      203,
+      274,
+      275,
+      277,
+      278,
+      280,
+      281,
+      282,
+      283,
+      284,
+      291,
+      292,
+      134,
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      146,
+      150,
+      151,
+      152,
+      240,
+      241,
+      244,
+      245,
+      246,
+      268,
+      270,
+      271,
+      272,
+      273,
+      153,
+      197,
+      253,
+      255,
+      257,
+      236,
+      238,
+      357,
+      340,
+      341,
+      342,
+      415,
+      416,
+      358,
+      361,
+      363,
+      89,
+      90,
+      91,
+      155,
+      156,
+      158,
+      92,
+      93,
+      94,
+      95
+    ],
+    "exactRemovedReceiptKeys": {
+      "153": "c9ba504fdc80c45847a9bc08",
+      "158": "56f10b72daa3a7f7c3ac46bd",
+      "358": "56f10b72daa3a7f7c3ac46bd",
+      "568": "c9ba504fdc80c45847a9bc08"
+    },
+    "oldStaleUntouchedNumbers": [
+      86,
+      87,
+      88,
+      108,
+      112,
+      121,
+      124,
+      125,
+      127,
+      131,
+      147,
+      154,
+      159,
+      161,
+      164,
+      165,
+      166,
+      167,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      182,
+      184,
+      189,
+      190,
+      192,
+      286,
+      293,
+      294,
+      297,
+      298,
+      301,
+      310,
+      314,
+      335,
+      337,
+      338,
+      339,
+      343,
+      344,
+      345,
+      362,
+      365,
+      377,
+      379,
+      383,
+      389,
+      390,
+      391,
+      396,
+      400,
+      403,
+      406,
+      409,
+      410,
+      411,
+      413,
+      414,
+      418,
+      419,
+      436,
+      453,
+      454,
+      456,
+      459,
+      461,
+      463,
+      474,
+      476,
+      483,
+      484,
+      490,
+      497,
+      515,
+      551,
+      552,
+      553,
+      557,
+      560,
+      569,
+      570,
+      571,
+      576,
+      604,
+      605,
+      606,
+      614,
+      622,
+      632,
+      637,
+      638,
+      639,
+      641,
+      642,
+      655,
+      761,
+      777,
+      786,
+      790,
+      798,
+      803,
+      806,
+      811,
+      814,
+      815,
+      816,
+      817,
+      820,
+      822,
+      824,
+      825,
+      826,
+      828,
+      829,
+      830,
+      831,
+      832,
+      833,
+      834,
+      835,
+      836,
+      837,
+      838,
+      841,
+      842,
+      843,
+      844,
+      845,
+      847,
+      848,
+      850,
+      851,
+      852,
+      853,
+      854,
+      855,
+      856,
+      857,
+      858,
+      859,
+      860,
+      861,
+      864,
+      865,
+      868,
+      869,
+      871,
+      873,
+      882,
+      883,
+      889,
+      899,
+      303,
+      306,
+      352,
+      582,
+      308,
+      420
+    ],
+    "oldSyntheticHoldsPreserved": [
+      564,
+      563,
+      572,
+      615,
+      619
+    ]
+  },
+  "newReceipts": {
+    "numbers": [
+      49,
+      56,
+      61,
+      62,
+      97,
+      100,
+      101,
+      102
+    ],
+    "dependenciesBeforeQueueAdd": 69,
+    "dependenciesVerified": [
+      {
+        "path": "AGENTS.md",
+        "expected": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+        "actual": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "path": "docs/election-data-standard.md",
+        "expected": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+        "actual": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "path": "config/election-data-requirements.json",
+        "expected": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+        "actual": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "path": "docs/collaboration-v2.md",
+        "expected": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+        "actual": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "path": "docs/release-process.md",
+        "expected": "5c25a32088775c46af8451c880e0115337442b66",
+        "actual": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "path": "docs/village-elections.md",
+        "expected": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+        "actual": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+      },
+      {
+        "path": "scripts/pr_review_cache.py",
+        "expected": "bd7abec3b4459480c092edca564b7e8db839beeb",
+        "actual": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "path": "reports/research-handoffs/1990-nantou-yunlin.md",
+        "expected": "017666067de0978b89966c18b6f09e959173c54c",
+        "actual": "017666067de0978b89966c18b6f09e959173c54c"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-nantou-yunlin/check_and_export.py",
+        "expected": "787c376b1745feb179afc93283d929ef6a5e57c8",
+        "actual": "787c376b1745feb179afc93283d929ef6a5e57c8"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-nantou-yunlin/council-1990-applicability.json",
+        "expected": "6f82638133341b335a06a365e4cd95c5b6d13841",
+        "actual": "6f82638133341b335a06a365e4cd95c5b6d13841"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-nantou-yunlin/kouhu-1990-township.csv",
+        "expected": "b537fffb39213c1335c3366677d5cc7ad761c118",
+        "actual": "b537fffb39213c1335c3366677d5cc7ad761c118"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.csv",
+        "expected": "cb4c2d3912b1453fe30ffacce689b2f702875c5e",
+        "actual": "cb4c2d3912b1453fe30ffacce689b2f702875c5e"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+        "expected": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+        "actual": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+        "expected": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+        "actual": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council.csv",
+        "expected": "5bddec3e656ddf7c8a67b223010a630d055035d9",
+        "actual": "5bddec3e656ddf7c8a67b223010a630d055035d9"
+      },
+      {
+        "path": "history-coverage.js",
+        "expected": "7929a0d7626f11bece6fc164817990be1040431d",
+        "actual": "7929a0d7626f11bece6fc164817990be1040431d"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-closed-pr-49-56-61-62-adoption-runtime-replay.json",
+        "expected": "fb30fc73f904503d3a7f7cd112ad7e354ea4f920",
+        "actual": "fb30fc73f904503d3a7f7cd112ad7e354ea4f920"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-1412-future-114-exact-receipt-runtime-scope-compatibility.json",
+        "expected": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10",
+        "actual": "1b4d6fa48c78c0b3cd1287f4375e930eefaf8d10"
+      },
+      {
+        "path": "reports/research-handoffs/1989-1990-taichung.md",
+        "expected": "775dbdf1ee837e71a752667074054ddcc3b2e8d1",
+        "actual": "775dbdf1ee837e71a752667074054ddcc3b2e8d1"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-1990-taichung/city-council-term-roster.csv",
+        "expected": "6fead407bf3e925aa86bdf84552171cc47c68ffa",
+        "actual": "6fead407bf3e925aa86bdf84552171cc47c68ffa"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-1990-taichung/county-council-term-roster.csv",
+        "expected": "11ead44572959a1d68cec2f0601e20619a7b83f1",
+        "actual": "11ead44572959a1d68cec2f0601e20619a7b83f1"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-1990-taichung/county-portrait-labels.tsv",
+        "expected": "3c11d8d1600b6f49db2e2b664a53886537a9bc42",
+        "actual": "3c11d8d1600b6f49db2e2b664a53886537a9bc42"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+        "expected": "b1421febb786eda8135147eebfa6479a5ae93f09",
+        "actual": "b1421febb786eda8135147eebfa6479a5ae93f09"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-1990-taichung/taichung-county-profiles.csv",
+        "expected": "317af9c2d99c76fe716ad894e5215a4d13e245d7",
+        "actual": "317af9c2d99c76fe716ad894e5215a4d13e245d7"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-1990-taichung/verify_and_export.py",
+        "expected": "7808bf563fd806fbe1c8d9394321dbd928c4f2c3",
+        "actual": "7808bf563fd806fbe1c8d9394321dbd928c4f2c3"
+      },
+      {
+        "path": "reports/research-handoffs/1990-hualien-council-elected.md",
+        "expected": "0116e935aa874c5b0b49049628db6670089d0e3f",
+        "actual": "0116e935aa874c5b0b49049628db6670089d0e3f"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-hualien-council-elected/build.py",
+        "expected": "1e7855d3c912bed52e4b7d4491a4bfb1b6f6f7af",
+        "actual": "1e7855d3c912bed52e4b7d4491a4bfb1b6f6f7af"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+        "expected": "ac4308897df1560d70650604a29fcfefa10aeac6",
+        "actual": "ac4308897df1560d70650604a29fcfefa10aeac6"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-hualien-council-elected/transcription.tsv",
+        "expected": "0489e0b06dfe771d859cbfc33c74db70700f8ba5",
+        "actual": "0489e0b06dfe771d859cbfc33c74db70700f8ba5"
+      },
+      {
+        "path": "reports/research-handoffs/1994-hualien-council-roster-check.md",
+        "expected": "5353e1ea21ee80579cb321ac9324151cded38219",
+        "actual": "5353e1ea21ee80579cb321ac9324151cded38219"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-hualien-council-roster-check/reconciliation.json",
+        "expected": "a313f02e237af88b33e74a4798c2185b68cffd6b",
+        "actual": "a313f02e237af88b33e74a4798c2185b68cffd6b"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-hualien-council-roster-check/roster.tsv",
+        "expected": "39245cf0107de7adcc58913d319ef20626c33144",
+        "actual": "39245cf0107de7adcc58913d319ef20626c33144"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-hualien-council-roster-check/verify.py",
+        "expected": "13fee11ec76191131c11e97a699995e9f2e693f5",
+        "actual": "13fee11ec76191131c11e97a699995e9f2e693f5"
+      },
+      {
+        "path": "history-local.js",
+        "expected": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+        "actual": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+      },
+      {
+        "path": "assets/history-local-1994-council.json",
+        "expected": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+        "actual": "91661ff210cf7955acc1ef71ca3ab70b9634fc25"
+      },
+      {
+        "path": "reports/research-handoffs/1992-1995-legislative-hsinchu-city.md",
+        "expected": "c35ed4d79fb8a79e18b7d3849e40f3e9ce233331",
+        "actual": "c35ed4d79fb8a79e18b7d3849e40f3e9ce233331"
+      },
+      {
+        "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/candidate-evidence.csv",
+        "expected": "6e50cb603f4607cbf69bbe3f86ea3138dbccdb4f",
+        "actual": "6e50cb603f4607cbf69bbe3f86ea3138dbccdb4f"
+      },
+      {
+        "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/compare.py",
+        "expected": "5c1eb9a81a125a1bd978560f8680d1c858e149ee",
+        "actual": "5c1eb9a81a125a1bd978560f8680d1c858e149ee"
+      },
+      {
+        "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/source-evidence.json",
+        "expected": "2d49c24a3c04b15b72acbc19e6342dffc82d72ae",
+        "actual": "2d49c24a3c04b15b72acbc19e6342dffc82d72ae"
+      },
+      {
+        "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/statistics-comparison.csv",
+        "expected": "0e4f7b38385291c5dffda58c2371e65573a4d255",
+        "actual": "0e4f7b38385291c5dffda58c2371e65573a4d255"
+      },
+      {
+        "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/vote-comparison.csv",
+        "expected": "592d2dc9cd062657aebfd9077cb0dfc66fc75517",
+        "actual": "592d2dc9cd062657aebfd9077cb0dfc66fc75517"
+      },
+      {
+        "path": "history-legislative.js",
+        "expected": "2e2eb711326d6ec838484e567c5ef3246d58c87e",
+        "actual": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+      },
+      {
+        "path": "history-legislative-turnout.js",
+        "expected": "ec2bcd773e673d67ca9caae2e23ef1ba893e3239",
+        "actual": "ec2bcd773e673d67ca9caae2e23ef1ba893e3239"
+      },
+      {
+        "path": "assets/history-legislative-1992.json",
+        "expected": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e",
+        "actual": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e"
+      },
+      {
+        "path": "assets/history-legislative-1995.json",
+        "expected": "7e6803b0a0f16fe267a67a245500f96ae1b4820e",
+        "actual": "7e6803b0a0f16fe267a67a245500f96ae1b4820e"
+      },
+      {
+        "path": "assets/history-legislative-1992-local.json",
+        "expected": "8213099b14b8381f8547a75319a14a5ad727775d",
+        "actual": "8213099b14b8381f8547a75319a14a5ad727775d"
+      },
+      {
+        "path": "assets/history-legislative-candidates.js",
+        "expected": "f6815c1834737a36dd535781680af6d9c54bf596",
+        "actual": "f6815c1834737a36dd535781680af6d9c54bf596"
+      },
+      {
+        "path": "assets/history-legislative-turnout-1995.json",
+        "expected": "ab2a5fdec5cc503bc8b07f8c9e44d9fa793e6259",
+        "actual": "ab2a5fdec5cc503bc8b07f8c9e44d9fa793e6259"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-closed-pr-97-100-101-102-adoption-runtime-replay.json",
+        "expected": "65da35a08b0237a0eefd22db75974eb71a2770a4",
+        "actual": "65da35a08b0237a0eefd22db75974eb71a2770a4"
+      },
+      {
+        "path": "reports/research-handoffs/1989-1993-mayor-hsinchu-city.md",
+        "expected": "2a8d5e5922d26c454e0d67142526d576d060c72f",
+        "actual": "2a8d5e5922d26c454e0d67142526d576d060c72f"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/candidate-evidence.csv",
+        "expected": "4d318f72f08c771570c6177f670f4620d4c21219",
+        "actual": "4d318f72f08c771570c6177f670f4620d4c21219"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/city-statistics.csv",
+        "expected": "3c44b3acadd2dc9256aac2047d6bfc430048d9d3",
+        "actual": "3c44b3acadd2dc9256aac2047d6bfc430048d9d3"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/extract.py",
+        "expected": "924e8852b009a362ef559b03c78d0b721ff20ac6",
+        "actual": "924e8852b009a362ef559b03c78d0b721ff20ac6"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-1993-mayor-hsinchu-city/source-evidence.json",
+        "expected": "38ff9052ae9ca618a2381564522b45be2ecbd65e",
+        "actual": "38ff9052ae9ca618a2381564522b45be2ecbd65e"
+      },
+      {
+        "path": "assets/history-local-1993.json",
+        "expected": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+        "actual": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742"
+      },
+      {
+        "path": "sources/history-expansion/mayor-1989-secondary-staging.json",
+        "expected": "03201094735275203fc75d92bd50715240f3b6bf",
+        "actual": "03201094735275203fc75d92bd50715240f3b6bf"
+      },
+      {
+        "path": "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json",
+        "expected": "2412e27e096c198a08dac1a8aea205d022ce3734",
+        "actual": "2412e27e096c198a08dac1a8aea205d022ce3734"
+      },
+      {
+        "path": "reports/research-handoffs/1990-hsinchu-city-council-returns.md",
+        "expected": "584b07d948bfc7cb24b2e9513f8ee8af2f5f4012",
+        "actual": "584b07d948bfc7cb24b2e9513f8ee8af2f5f4012"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/check.py",
+        "expected": "73e43bbee43311ded487765ae299c1ac9c720115",
+        "actual": "73e43bbee43311ded487765ae299c1ac9c720115"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/raw-candidate-rows.tsv",
+        "expected": "d13e1f52c1af7710605a15314a4771b12f0fe06d",
+        "actual": "d13e1f52c1af7710605a15314a4771b12f0fe06d"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json",
+        "expected": "d7b673f9e945c3c445998512939bf32afaf62887",
+        "actual": "d7b673f9e945c3c445998512939bf32afaf62887"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json",
+        "expected": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420",
+        "actual": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-hsinchu-city-council-returns/incumbency-official-term2-20261227.json",
+        "expected": "86ad3a9b5d69bac33a898fa7baf16144491b59cd",
+        "actual": "86ad3a9b5d69bac33a898fa7baf16144491b59cd"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-hsinchu1990-official-term2-roster-replay.json",
+        "expected": "c56f7c76870bf024ec8cb377401298e84236cde6",
+        "actual": "c56f7c76870bf024ec8cb377401298e84236cde6"
+      },
+      {
+        "path": "reports/research-handoffs/1994-hsinchu-city-council-scope-incumbents.md",
+        "expected": "8b89f15318df928d6bb25bacea95d34185bfebf0",
+        "actual": "8b89f15318df928d6bb25bacea95d34185bfebf0"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/check.py",
+        "expected": "e1b924ec42efccd8e498203993f8494a04a7c506",
+        "actual": "e1b924ec42efccd8e498203993f8494a04a7c506"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/incumbent-evidence.json",
+        "expected": "f6e91ce532a70b348c6e53e3c64ac1d16d3e8e9c",
+        "actual": "f6e91ce532a70b348c6e53e3c64ac1d16d3e8e9c"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/scope-and-checks.json",
+        "expected": "945627652bbb93e453536e519f26ab87921e780d",
+        "actual": "945627652bbb93e453536e519f26ab87921e780d"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-hsinchu-city-council-scope-incumbents/source-evidence.json",
+        "expected": "2899115c2d03f5c44bb155874e6df763eff7fe1a",
+        "actual": "2899115c2d03f5c44bb155874e6df763eff7fe1a"
+      }
+    ],
+    "remainingCounts": [
+      {
+        "number": 49,
+        "count": 18
+      },
+      {
+        "number": 56,
+        "count": 44
+      },
+      {
+        "number": 61,
+        "count": 13
+      },
+      {
+        "number": 62,
+        "count": 69
+      },
+      {
+        "number": 97,
+        "count": 6
+      },
+      {
+        "number": 100,
+        "count": 3
+      },
+      {
+        "number": 101,
+        "count": 8
+      },
+      {
+        "number": 102,
+        "count": 12
+      }
+    ],
+    "allRetainedKeys": 173,
+    "allPresentInActualGeneratedCore": true,
+    "sourceAttribution": "Eight historical adopted old scopes only. #101 independent candidate17 is separate current candidate evidence, not original PR adoption; task key remains,32 unknown. #56 five Qingshui witnesses separate partial source, not formal roster."
+  },
+  "limits": "No #1414 release identifiers fabricated. #153/#568 current nomination and roster resolution only after actual #1413 live; Chiayi and Lienchiang source task removed solely from actual generated candidate, not yet online. Stale 164 unmodified."
+}
