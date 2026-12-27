@@ -1,0 +1,1119 @@
+{
+  "schemaVersion": 1,
+  "scope": "Independent no-ref candidate to visibly adopt two already collected #162 later local winner leads plus one newly independently confirmed Longtan same-office non-incumbency evidence, not official full candidate returns",
+  "base": "34c3671c0effd89e228353195ea2248f3c4df147",
+  "fixedPR": {
+    "number": 162,
+    "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+    "state": "open"
+  },
+  "originalRepositoryFiles": [
+    {
+      "n": 162,
+      "path": "reports/research-handoffs/1990-taoyuan-and-1992-2001-hsinchu-evidence.md",
+      "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+      "original": "b2038b573c1fbdb688561225076c0fc1041ee317",
+      "current": "b2038b573c1fbdb688561225076c0fc1041ee317",
+      "exact": true
+    },
+    {
+      "n": 162,
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/evidence.json",
+      "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+      "original": "c167acbee8854d9d85e060015ca8bf77a183a7f1",
+      "current": "c167acbee8854d9d85e060015ca8bf77a183a7f1",
+      "exact": true
+    },
+    {
+      "n": 162,
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/hsinchu-regional.csv",
+      "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+      "original": "d1f68238761440b92b57ada935b9a110631b0392",
+      "current": "d1f68238761440b92b57ada935b9a110631b0392",
+      "exact": true
+    },
+    {
+      "n": 162,
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/raw/yangmei.ods",
+      "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+      "original": "87dad2a144dcfea7ec30ef66cb0669c38a405407",
+      "current": "87dad2a144dcfea7ec30ef66cb0669c38a405407",
+      "exact": true
+    },
+    {
+      "n": 162,
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/remaining.json",
+      "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+      "original": "86122fece27c81d48c8b6eda7011fdfaec2bdd83",
+      "current": "86122fece27c81d48c8b6eda7011fdfaec2bdd83",
+      "exact": true
+    },
+    {
+      "n": 162,
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/replay-yangmei-intake.py",
+      "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+      "original": "a60459de0e72aa36c5785774006c065009662ab0",
+      "current": "a60459de0e72aa36c5785774006c065009662ab0",
+      "exact": true
+    },
+    {
+      "n": 162,
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/research-package.json",
+      "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+      "original": "4b9ff604bf210616a9f26d3c7e1d5e1dff7a494e",
+      "current": "4b9ff604bf210616a9f26d3c7e1d5e1dff7a494e",
+      "exact": true
+    },
+    {
+      "n": 162,
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/source-current.json",
+      "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+      "original": "23c0fdc6c98626f61ed5fd04c94ef6a864a585d8",
+      "current": "23c0fdc6c98626f61ed5fd04c94ef6a864a585d8",
+      "exact": true
+    },
+    {
+      "n": 162,
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/yangmei-intake.json",
+      "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+      "original": "d0f5e441712a268d53ccdccf82f80b4cf410bd29",
+      "current": "d0f5e441712a268d53ccdccf82f80b4cf410bd29",
+      "exact": true
+    }
+  ],
+  "originalRawDigest": [
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/raw/yangmei.ods",
+      "bytes": 28517,
+      "sha256": "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa",
+      "prefix": [
+        80,
+        75,
+        3,
+        4
+      ]
+    }
+  ],
+  "freshOriginalDirectFetch": [
+    {
+      "name": "Yangmei ODS",
+      "http": 200,
+      "bytes": 28517,
+      "sha": "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa",
+      "exact": true,
+      "pdf": false,
+      "ods": {
+        "heading": true,
+        "scope": "第十二屆12th Plenary Session",
+        "values": [
+          64298,
+          45706,
+          44648,
+          1058,
+          6
+        ]
+      }
+    },
+    {
+      "name": "Hsinchu official gazette",
+      "http": 200,
+      "bytes": 24366758,
+      "sha": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3",
+      "exact": true,
+      "pdf": true,
+      "pageCount": 626,
+      "pages": {
+        "192": {
+          "length": 1218,
+          "tokens": [],
+          "lines": []
+        },
+        "193": {
+          "length": 385,
+          "tokens": [],
+          "lines": []
+        },
+        "194": {
+          "length": 1110,
+          "tokens": [],
+          "lines": []
+        },
+        "198": {
+          "length": 1070,
+          "tokens": [],
+          "lines": []
+        },
+        "203": {
+          "length": 631,
+          "tokens": [],
+          "lines": []
+        }
+      }
+    },
+    {
+      "name": "Longtan winner",
+      "http": 200,
+      "bytes": 5075047,
+      "sha": "2286c94f212139dd8e96b7dc2d72f883b7c38c8fc1156d71176d0d53be2c7c32",
+      "exact": true,
+      "pdf": true,
+      "pageCount": 381,
+      "pages": {
+        "150": {
+          "length": 734,
+          "tokens": [
+            "游日正"
+          ],
+          "lines": [
+            "游日正   ",
+            "游日正（1949-2002），桃園龍潭鄉三角林人。民國38年（1949）5月15日生，民"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Longtan terms",
+      "http": 200,
+      "bytes": 11614780,
+      "sha": "5a78b59f51883b586d048bd3d4bcc523f39c46e20cf352605114dc1fad1b890b",
+      "exact": true,
+      "pdf": true,
+      "pageCount": 207,
+      "pages": {
+        "115": {
+          "length": 1025,
+          "tokens": [
+            "游日正",
+            "徐春國",
+            "十屆",
+            "十一屆",
+            "第十一屆"
+          ],
+          "lines": [
+            "七十三烈士公墓」，提案人蘇少成、聯署人張順葉、徐春國（曾任第十屆龍",
+            "廟，由時任龍潭鄉民代表吳祥蒸以及時任龍潭鄉長游日正（曾任第九屆龍潭",
+            "鄉長、任期自民國71年3月1日至75年2月28日，第十一屆龍潭鄉長、任",
+            "落款時間為「民國七十三年冬」，落款人名為「鄉長游日正敬題」（詳見圖",
+            "延伸而論，當時游日正擔任龍潭鄉長任內修建廟宇，另有龍潭三角林烈",
+            "烈士祠沿革〈三林村義民烈士祠重建緣起〉得知，游日正家族乃當時重要推",
+            "游金華（1912-2012），出生於龍潭鄉三林村，曾任龍潭鄉鄉民代表，為游日正父親。值"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Daxi museum",
+      "error": "<HTTPError 503: 'Service Unavailable'>"
+    }
+  ],
+  "priorFormalUse": {
+    "yangmei": "assets/history-local-1993.json: issued_not_cast=6 and official source/locator, four statistics unchanged; per visitor display policy internal only",
+    "yangmeiAssetBlob": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+    "hsinchu24": [
+      {
+        "yr": "1992",
+        "num": "1",
+        "name": "張宗明",
+        "actual": "张宗明",
+        "expected": [
+          "男",
+          null,
+          677,
+          false
+        ],
+        "actualFields": [
+          "男",
+          false,
+          677,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1992",
+        "num": "2",
+        "name": "徐益權",
+        "actual": "徐益权",
+        "expected": [
+          "男",
+          null,
+          42835,
+          false
+        ],
+        "actualFields": [
+          "男",
+          true,
+          42835,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1992",
+        "num": "3",
+        "name": "林光華",
+        "actual": "林光华",
+        "expected": [
+          "男",
+          null,
+          70731,
+          true
+        ],
+        "actualFields": [
+          "男",
+          false,
+          70731,
+          true
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1992",
+        "num": "4",
+        "name": "羅美文",
+        "actual": "罗美文",
+        "expected": [
+          "男",
+          null,
+          9661,
+          false
+        ],
+        "actualFields": [
+          "男",
+          false,
+          9661,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1992",
+        "num": "5",
+        "name": "彭賢璋",
+        "actual": "彭贤璋",
+        "expected": [
+          "男",
+          null,
+          1720,
+          false
+        ],
+        "actualFields": [
+          "男",
+          false,
+          1720,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1992",
+        "num": "6",
+        "name": "陳欽鴻",
+        "actual": "陈钦鸿",
+        "expected": [
+          "男",
+          null,
+          2226,
+          false
+        ],
+        "actualFields": [
+          "男",
+          false,
+          2226,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1992",
+        "num": "7",
+        "name": "吳東昇",
+        "actual": "吴东升",
+        "expected": [
+          "男",
+          null,
+          57231,
+          true
+        ],
+        "actualFields": [
+          "男",
+          false,
+          57231,
+          true
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1995",
+        "num": "1",
+        "name": "鄭永金",
+        "actual": "郑永金",
+        "expected": [
+          "男",
+          false,
+          63254,
+          true
+        ],
+        "actualFields": [
+          "男",
+          false,
+          63254,
+          true
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1995",
+        "num": "2",
+        "name": "林光華",
+        "actual": "林光华",
+        "expected": [
+          "男",
+          true,
+          60249,
+          true
+        ],
+        "actualFields": [
+          "男",
+          true,
+          60249,
+          true
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1995",
+        "num": "3",
+        "name": "徐益權",
+        "actual": "徐益权",
+        "expected": [
+          "男",
+          false,
+          24859,
+          false
+        ],
+        "actualFields": [
+          "男",
+          false,
+          24859,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1995",
+        "num": "4",
+        "name": "彭鳳貞",
+        "actual": "彭凤贞",
+        "expected": [
+          "女",
+          false,
+          21351,
+          false
+        ],
+        "actualFields": [
+          "女",
+          false,
+          21351,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1998",
+        "num": "1",
+        "name": "鄭永金",
+        "actual": "郑永金",
+        "expected": [
+          "男",
+          true,
+          46176,
+          true
+        ],
+        "actualFields": [
+          "男",
+          true,
+          46176,
+          true
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1998",
+        "num": "2",
+        "name": "田昭容",
+        "actual": "田昭容",
+        "expected": [
+          "女",
+          false,
+          13121,
+          false
+        ],
+        "actualFields": [
+          "女",
+          false,
+          13121,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1998",
+        "num": "3",
+        "name": "葉國全",
+        "actual": "叶国全",
+        "expected": [
+          "男",
+          false,
+          882,
+          false
+        ],
+        "actualFields": [
+          "男",
+          false,
+          882,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1998",
+        "num": "4",
+        "name": "張學舜",
+        "actual": "张学舜",
+        "expected": [
+          "男",
+          false,
+          47172,
+          true
+        ],
+        "actualFields": [
+          "男",
+          false,
+          47172,
+          true
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1998",
+        "num": "5",
+        "name": "邱鏡淳",
+        "actual": "邱镜淳",
+        "expected": [
+          "男",
+          false,
+          49688,
+          true
+        ],
+        "actualFields": [
+          "男",
+          false,
+          49688,
+          true
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1998",
+        "num": "6",
+        "name": "羅世洞",
+        "actual": "罗世洞",
+        "expected": [
+          "男",
+          false,
+          9282,
+          false
+        ],
+        "actualFields": [
+          "男",
+          false,
+          9282,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "1998",
+        "num": "7",
+        "name": "徐能安",
+        "actual": "徐能安",
+        "expected": [
+          "男",
+          false,
+          430,
+          false
+        ],
+        "actualFields": [
+          "男",
+          false,
+          430,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "2001",
+        "num": "1",
+        "name": "邱鏡淳",
+        "actual": "邱镜淳",
+        "expected": [
+          "男",
+          true,
+          64673,
+          true
+        ],
+        "actualFields": [
+          "男",
+          true,
+          64673,
+          true
+        ],
+        "exact": true
+      },
+      {
+        "yr": "2001",
+        "num": "2",
+        "name": "張學舜",
+        "actual": "张学舜",
+        "expected": [
+          "男",
+          true,
+          52175,
+          true
+        ],
+        "actualFields": [
+          "男",
+          true,
+          52175,
+          true
+        ],
+        "exact": true
+      },
+      {
+        "yr": "2001",
+        "num": "3",
+        "name": "田昭容",
+        "actual": "田昭容",
+        "expected": [
+          "女",
+          false,
+          20376,
+          false
+        ],
+        "actualFields": [
+          "女",
+          false,
+          20376,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "2001",
+        "num": "4",
+        "name": "黃煥吉",
+        "actual": "黄焕吉",
+        "expected": [
+          "男",
+          false,
+          23307,
+          false
+        ],
+        "actualFields": [
+          "男",
+          false,
+          23307,
+          false
+        ],
+        "exact": true
+      },
+      {
+        "yr": "2001",
+        "num": "5",
+        "name": "陳進興",
+        "actual": "陈进兴",
+        "expected": [
+          "男",
+          false,
+          40842,
+          true
+        ],
+        "actualFields": [
+          "男",
+          false,
+          40842,
+          true
+        ],
+        "exact": true
+      },
+      {
+        "yr": "2001",
+        "num": "6",
+        "name": "潘懷宗",
+        "actual": "潘怀宗",
+        "expected": [
+          "男",
+          false,
+          2734,
+          false
+        ],
+        "actualFields": [
+          "男",
+          false,
+          2734,
+          false
+        ],
+        "exact": true
+      }
+    ],
+    "hsinchuMetadataBlob": "f6815c1834737a36dd535781680af6d9c54bf596"
+  },
+  "newProfile": {
+    "schemaVersion": 1,
+    "office": "township",
+    "nature": "regular",
+    "date": "1990-01-20",
+    "county": "桃園縣",
+    "scope": "two later local biographical sources, partial winner leads only; one same-office term-supported nonincumbent; no formal original ballot roster",
+    "records": [
+      {
+        "town": "龍潭鄉",
+        "name": "游日正",
+        "winnerLead": true,
+        "incumbentAtElection": false,
+        "ballotNumber": null,
+        "votes": null,
+        "formalNomination": null,
+        "gender": null,
+        "source": {
+          "title": "新修桃園縣志・人物志",
+          "url": "https://ws.tycg.gov.tw/Download.ashx?n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA5Lq654mp5b%2BXLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY3OC81NGRhZGQ2MS0xMjI1LTQ3MjctOWQzOS0xMWFiOGQ4Njk1ZGEucGRm",
+          "pdfPage": 150,
+          "printedPage": 150,
+          "bytes": 5075047,
+          "sha256": "2286c94f212139dd8e96b7dc2d72f883b7c38c8fc1156d71176d0d53be2c7c32",
+          "observation": "明确记载第十一届龙潭乡长当选；该文年龄及1992民代年份误记不采用。"
+        },
+        "termSource": {
+          "title": "桃園文獻第32期",
+          "url": "https://ws.tycg.gov.tw/Download.ashx?n=MjEu5qGD5ZyS5paH5427LeesrDIx5pyfLeaXj%2Be%2BpOiIh%2BWkmuWFg%2BaWh%2BWMll9jb21wcmVzc2VkLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjQvMTYxNDgxNC80NzU4MWY3Ni0zNDBhLTQxZTAtYjU1Yi1iY2E5NzQzY2I2MjAucGRm",
+          "pdfPage": 115,
+          "printedPage": 114,
+          "bytes": 11614780,
+          "sha256": "5a78b59f51883b586d048bd3d4bcc523f39c46e20cf352605114dc1fad1b890b",
+          "priorOfficeHolder": "徐春國",
+          "term": 10,
+          "termStart": "1986-03-01",
+          "termEnd": "1990-02-28",
+          "candidateTerm": 11,
+          "candidateStart": "1990-03-01",
+          "note": "投票日属于徐春国第十届实际任内；游日正虽曾任第九届，并非1990-01-20当届现任。"
+        }
+      },
+      {
+        "town": "大溪鎮",
+        "name": "林熺達",
+        "winnerLead": true,
+        "incumbentAtElection": null,
+        "ballotNumber": null,
+        "votes": null,
+        "formalNomination": null,
+        "gender": null,
+        "source": {
+          "title": "國立臺北教育大學校友事蹟",
+          "url": "https://alumnusntue.ntue.edu.tw/p/405-1020-21351%2Cc1881.php?Lang=zh-tw",
+          "locator": "職務簡介第四點，网页直接实读",
+          "observation": "民国79年第11届当选并就任，继任第12届；并非当届正式公告。"
+        },
+        "corroboration": {
+          "title": "中央社报道文化部消息",
+          "url": "https://www.cna.com.tw/news/acul/202406070095.aspx",
+          "date": "2024-06-07",
+          "observation": "转述文化部1990至1998当选第11、12届大溪镇长；报道非当届清册。"
+        },
+        "officialMuseumPdfStatus": "HTTP503; previously archived fingerprint not claimed independently reacquired"
+      }
+    ],
+    "unresolved": "正式候选名单、全部票数、号次、推荐、性别、法定当选原件、龙潭补选及1994实际现任、大溪投票日现任均保留。",
+    "researchPR": 162
+  },
+  "replay": {
+    "townCountyChanges": [
+      {
+        "county": "桃园市／桃园县",
+        "status": [
+          "partial_verified",
+          "partial_verified"
+        ],
+        "fields": [
+          "metrics",
+          "coverageNotes",
+          "verificationReports",
+          "centralEarlySections"
+        ]
+      }
+    ],
+    "councilFullObjectExact": true,
+    "oldCandidateCount": 0,
+    "newCandidateCount": 0,
+    "allTaskGapsExact": true,
+    "priorSectionsExact": true,
+    "newSection": {
+      "title": "1990龙潭、大溪首长当选旁证（非正式票表）",
+      "headers": [
+        "乡镇",
+        "姓名",
+        "当选线索",
+        "投票日现任依据",
+        "号次",
+        "得票",
+        "正式推荐"
+      ],
+      "rows": [
+        [
+          "龍潭鄉",
+          "游日正",
+          "地方档案当选线索",
+          "否",
+          null,
+          null,
+          null
+        ],
+        [
+          "大溪鎮",
+          "林熺達",
+          "地方档案当选线索",
+          "待核",
+          null,
+          null,
+          null
+        ]
+      ],
+      "links": [
+        [
+          "龙潭县志原文",
+          "https://ws.tycg.gov.tw/Download.ashx?n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA5Lq654mp5b%2BXLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY3OC81NGRhZGQ2MS0xMjI1LTQ3MjctOWQzOS0xMWFiOGQ4Njk1ZGEucGRm#page=150"
+        ],
+        [
+          "龙潭历届任期文献",
+          "https://ws.tycg.gov.tw/Download.ashx?n=MjEu5qGD5ZyS5paH5427LeesrDIx5pyfLeaXj%2Be%2BpOiIh%2BWkmuWFg%2BaWh%2BWMll9jb21wcmVzc2VkLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MjQvMTYxNDgxNC80NzU4MWY3Ni0zNDBhLTQxZTAtYjU1Yi1iY2E5NzQzY2I2MjAucGRm#page=115"
+        ],
+        [
+          "大溪校友纪述",
+          "https://alumnusntue.ntue.edu.tw/p/405-1020-21351%2Cc1881.php?Lang=zh-tw"
+        ],
+        [
+          "文化部履历报道",
+          "https://www.cna.com.tw/news/acul/202406070095.aspx"
+        ]
+      ]
+    },
+    "newMetrics": [
+      {
+        "group": "identity",
+        "label": "龙潭大溪地方档案当选线索",
+        "complete": 2,
+        "total": 2
+      },
+      {
+        "group": "identity",
+        "label": "龙潭投票日同职位非现任依据",
+        "complete": 1,
+        "total": 1
+      }
+    ],
+    "tests": [
+      {
+        "label": "wrong date",
+        "rejected": true
+      },
+      {
+        "label": "wrong town",
+        "rejected": true
+      },
+      {
+        "label": "wrong previous term",
+        "rejected": true
+      },
+      {
+        "label": "wrong candidate start",
+        "rejected": true
+      },
+      {
+        "label": "wrong PDF SHA",
+        "rejected": true
+      },
+      {
+        "label": "wrong identity",
+        "rejected": true
+      },
+      {
+        "label": "invented Daxi identity",
+        "rejected": true
+      },
+      {
+        "label": "invented recommendation",
+        "rejected": true
+      },
+      {
+        "label": "invented votes",
+        "rejected": true
+      },
+      {
+        "label": "wrong source",
+        "rejected": true
+      },
+      {
+        "label": "missing corroboration",
+        "rejected": true
+      }
+    ],
+    "inputs": [
+      [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json",
+        "0c005678d4dfa1be3b0403855b2e239ba24c9e34"
+      ],
+      [
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json",
+        "b5c9ab5d46ba6cda801961d428d9751b44f035bb"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json",
+        "b1421febb786eda8135147eebfa6479a5ae93f09"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+        "eb94b7692c88b7ba9499c217e0764db6978f8728"
+      ],
+      [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json",
+        "ac4308897df1560d70650604a29fcfefa10aeac6"
+      ],
+      [
+        "sources/history-expansion/council-yilan-1990-official.json",
+        "7c8b1fddbbd9a40a51174221fd8f823f99d8c09e"
+      ],
+      [
+        "sources/history-expansion/council-taipei-1990-turnout.json",
+        "8c480753d056551764317ecdc83e45405c42f36f"
+      ],
+      [
+        "sources/history-expansion/council-kaohsiung-1990-official.json",
+        "1e68e83abb8cc21bb9a462b1329e6d66ecf37eeb"
+      ],
+      [
+        "sources/history-expansion/council-taipei-1990-official.json",
+        "2ebb842439661b0d6a24b7a633ca5e7ce52e8cd2"
+      ],
+      [
+        "sources/history-expansion/penghu-1990-review.json",
+        "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+      ],
+      [
+        "sources/history-expansion/keelung-1989-1990-profiles-review.json",
+        "65e001d7faf456c98f438eaa11301bfd9e2acd4d"
+      ],
+      [
+        "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json",
+        "96e7c38e38e980527d7daf342b04305ff61c71d0"
+      ],
+      [
+        "sources/history-expansion/keelung-1990-council-winners-review.json",
+        "656024274ebc3cf291973c14555fc97f0b086652"
+      ],
+      [
+        "sources/history-expansion/taitung-1990-local-winners-review.json",
+        "e0222f0b3aafbf5628d19082ef995bea720db684"
+      ],
+      [
+        "sources/history-expansion/tainan-1990-council-term-roster-review.json",
+        "825c06c030a015b988961ac8014ccdc7b4105033"
+      ],
+      [
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json",
+        "f48b94ed3b71c9c9e20a0b08f4e305e192c70125"
+      ],
+      [
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json",
+        "efa1893414f769a6213baaba93a601eef0cfef93"
+      ],
+      [
+        "sources/history-expansion/hsinchu-city-1990-council-review.json",
+        "30280e6753d8b65b5f5246f6fb66ab587943387f"
+      ],
+      [
+        "sources/history-expansion/chiayi-city-1990-council-review.json",
+        "eb95e3da27c136c8e37a553ffe117607d61cfc1b"
+      ],
+      [
+        "sources/history-expansion/hualien-1990-council-profile-review.json",
+        "00a6cb87e71c3acd5f918be732b0991d63fb30ea"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+        "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+        "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05"
+      ],
+      [
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+        "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+      ],
+      [
+        "sources/history-expansion/township-taipei-1990-official.json",
+        "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162"
+      ],
+      [
+        "sources/history-expansion/township-yilan-1990-official.json",
+        "f794d1173417f6f9deac6a176e9995be3e9a7b3f"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json",
+        "013e5a16b2f8f112bca47b85f5532a418228f367"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+        "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+        "73f297c97e14a1e8b9dee4dba8a2fb518b378149"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+        "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+      ],
+      [
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json",
+        "d7b673f9e945c3c445998512939bf32afaf62887"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+        "24d1f51c08754b2b5ac695c6cbee26a17ff8b311"
+      ],
+      [
+        "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+        "2d26ae0d0ed13999b65565e697588fc79eb370e1"
+      ],
+      [
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json",
+        "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+        "2862f913195b4f42350ae283700e25b0fc81d249"
+      ],
+      [
+        "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json",
+        "82ee4631896892d2ef6ec836e36bf429f02d4568"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+        "16b800516be9bd1fbb429dde3cbb0a2039bd694c"
+      ],
+      [
+        "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json",
+        "5cec4b7a17545e8e1f584cec0b13b6f5148c8983"
+      ],
+      [
+        "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+        "a542605d24bd1197e7799709bcb0deb4d83742ac"
+      ],
+      [
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json",
+        "f13a96977b9ee25a603451049e121806ada6aa61"
+      ],
+      [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+        "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+      ],
+      [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+        "f526b8f6029d58a867e49bc88f0d178e3c529fe8"
+      ],
+      [
+        "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json",
+        "1a15e07fcfa3ec42bac7a9feb9df240ac809a1de"
+      ],
+      [
+        "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json",
+        "a8255163c9a30d985b542ca50c4a79c6bbb38482"
+      ],
+      [
+        "sources/history-expansion/township-kaohsiung-1990-official.json",
+        "edd23c3847543978daf5778e4ff89dfe279f95fc"
+      ]
+    ]
+  },
+  "heldTasks": [
+    {
+      "id": "19f154f1a62889b7335e3185",
+      "year": 1990,
+      "county": "桃园市／桃园县",
+      "field": "source_verification"
+    },
+    {
+      "id": "59abfe28a954dcdb3dbfec83",
+      "year": 1990,
+      "county": "桃园市／桃园县",
+      "field": "geography_verification"
+    },
+    {
+      "id": "774158b28eeb60aab23f44a4",
+      "year": 1990,
+      "county": "桃园市／桃园县",
+      "field": "boundary_verification"
+    },
+    {
+      "id": "9620c22175d32ff57ee04981",
+      "year": 1990,
+      "county": "桃园市／桃园县",
+      "field": "independent_roster"
+    },
+    {
+      "id": "f01a13d7a761a99a7c2f0119",
+      "year": 1994,
+      "county": "桃园市／桃园县",
+      "field": "source_verification"
+    }
+  ],
+  "netNewFormalCandidateRows": 0,
+  "newFormalVotes": 0,
+  "newMap": 0,
+  "newCore": 0,
+  "taskClosure": 0,
+  "newUserVisibleArchiveFields": {
+    "winnerLeads": 2,
+    "nonincumbentEvidence": 1
+  },
+  "candidateNotReleased": true,
+  "originalPRScopeNotClosed": true,
+  "unresolved": [
+    "No same-election full candidate return for Longtan or Daxi; original nomination, numbers, vote counts, gender and election outcome certification remain unknown.",
+    "Daxi original museum PDF503; later alumni page and CNA reported Ministry record are corroboration only.",
+    "Longtan 1993 by-election and 1994 election-day incumbency not adjudicated."
+  ],
+  "publicExactFiles": [
+    {
+      "path": "assets/history-legislative-candidates.js",
+      "http": 200,
+      "bytes": 402323,
+      "blob": "f6815c1834737a36dd535781680af6d9c54bf596"
+    },
+    {
+      "path": "assets/history-local-1993.json",
+      "http": 200,
+      "bytes": 419442,
+      "blob": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742"
+    },
+    {
+      "path": "history-coverage.js",
+      "http": 200,
+      "bytes": 919856,
+      "blob": "975147547498d8375617b07eadc6e9d2a64d0a8f"
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "verifiedAtMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+  "release": {
+    "releasePR": 1409,
+    "releaseHead": "9ec0e095ecf8e74ee39aea14fb1fb255e369d9ec",
+    "mergeSha": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+    "regressionRun": 52082436098,
+    "visualRun": 52082436112,
+    "pagesRun": 52084485289,
+    "verifyLiveRun": 52084487118,
+    "status": "success"
+  },
+  "liveExact": [
+    {
+      "path": "assets/history-2026.json",
+      "sha256": "9ac37179a387a52deccdb828dd44c2e3190c48cd731173a5cdbf83c0b844793a",
+      "gitBlob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+      "bytes": 6125156,
+      "liveExact": true
+    },
+    {
+      "path": "history-core.js",
+      "sha256": "3d9d88d302233b0870fcfe6f95e945a5e67ed19683ed2769c2eca3bc1701b73d",
+      "gitBlob": "6824266beaf11809980e7a1bf161f3a95c156f29",
+      "bytes": 67283,
+      "liveExact": true
+    },
+    {
+      "path": "history-2022.js",
+      "sha256": "3ed72150e3873295532caacd9f02939d9016b2b526a610d3040950cef99caaba",
+      "gitBlob": "561a5828d1840448dc5a06adc2ce1d55595944ad",
+      "bytes": 283725,
+      "liveExact": true
+    },
+    {
+      "path": "history-local.js",
+      "sha256": "6001024d18c498841201af8236900d2adb32354c274ba1ac300ab04c6bead976",
+      "gitBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "bytes": 148491,
+      "liveExact": true
+    },
+    {
+      "path": "history-query-cache.js",
+      "sha256": "1b0a6991f4dc06d59136a1f323cd314dc9ff748fce92d4c6d207fa9e9ab4dbd3",
+      "gitBlob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "bytes": 2260,
+      "liveExact": true
+    },
+    {
+      "path": "assets/opencc.js",
+      "sha256": "dd83e327be1845bf30cae59b5c4a365f2ea883fcf4934080caf340e356243707",
+      "gitBlob": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "bytes": 69931,
+      "liveExact": true
+    },
+    {
+      "path": "sources/election-2026/results-staging/council-town-st-remaining-20261204.json",
+      "sha256": "66f2e4daedb710e57bfd61ca8ba2953e66c3baf7f0c025700ec8556bc6998b0a",
+      "gitBlob": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+      "bytes": 81905,
+      "liveExact": true
+    },
+    {
+      "path": "history-cec-2026-recount.js",
+      "sha256": "02a9aa66db601a51de1eee5d8cd1b85767293599e29f22440e1617660762e716",
+      "gitBlob": "b65873692a9532731e60d3e986a78cef954bd096",
+      "bytes": 9393,
+      "liveExact": true
+    }
+  ],
+  "originalFixedFiles": [
+    {
+      "path": "reports/research-handoffs/20261207-2026-council-post-election-turnout.md",
+      "blob": "86440a43de7baf2746c039c9060fc51a8340b843",
+      "oldBlob": "86440a43de7baf2746c039c9060fc51a8340b843"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-council-post-election-turnout/district-turnout.json",
+      "blob": "9cf0b13f96ce3a9808b213a1a62f70e3d99db1ce",
+      "oldBlob": "9cf0b13f96ce3a9808b213a1a62f70e3d99db1ce"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-council-post-election-turnout/verify.py",
+      "blob": "50a21368356a9d59a152bac4c895d12e9acc9705",
+      "oldBlob": "50a21368356a9d59a152bac4c895d12e9acc9705"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-council-post-election-turnout/cec-overviews.zip",
+      "blob": "f74187c0b83ea43ee002b21bd176fc749b9f4a97",
+      "oldBlob": null
+    },
+    {
+      "path": "reports/research-handoffs/20261207-2026-mayor-township-post-election-turnout.md",
+      "blob": "a8df54693e6758b4881973667b87a890d50d56c8",
+      "oldBlob": "a8df54693e6758b4881973667b87a890d50d56c8"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/sources.json",
+      "blob": "c73090b246a44c515c37f39baaa8f5fcb01aeb27",
+      "oldBlob": "c73090b246a44c515c37f39baaa8f5fcb01aeb27"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/turnout-evidence.csv",
+      "blob": "d39193fe4d4d3095fda1e3353dcbc8cdfe07aeee",
+      "oldBlob": "d39193fe4d4d3095fda1e3353dcbc8cdfe07aeee"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/verify.py",
+      "blob": "a8663dd6de472c29a5ae14dbb89df1b92aeb5574",
+      "oldBlob": "a8663dd6de472c29a5ae14dbb89df1b92aeb5574"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/cec-overviews.zip",
+      "blob": "27d2359d17600291f0fb79d119e32a90a19fd415",
+      "oldBlob": null
+    },
+    {
+      "path": "reports/research-handoffs/20261207-kinmen2026-council-county-original.md",
+      "blob": "2602cb3e92309a996c9a4d8a5d9cfa32d7204ccc",
+      "oldBlob": "2602cb3e92309a996c9a4d8a5d9cfa32d7204ccc"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json",
+      "blob": "80fa61175799d73d25d967bd35759f903f1498c2",
+      "oldBlob": "80fa61175799d73d25d967bd35759f903f1498c2"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kinmen-council-county-original/verify.py",
+      "blob": "b392b2f7455c9bd4c21d557384cafb98c59d861f",
+      "oldBlob": "b392b2f7455c9bd4c21d557384cafb98c59d861f"
+    }
+  ],
+  "currentQueue": {
+    "path": "reports/backfill-task-library.json",
+    "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+    "taskCount": 5452
+  },
+  "reviews": [
+    {
+      "pr": 358,
+      "head": "8ac96f94625942fc3bdf965fad70e5234432b466",
+      "verifiedScope": {
+        "office": "council",
+        "date": "2026-11-28",
+        "countyCount": 17,
+        "originalRows": 166,
+        "originalHandoffRows": 161
+      },
+      "oldResearchTaskIds": [
+        "8ccc02aacf0c8c8c2a507672",
+        "1b0092b4cc9ac243e8c5d1b4",
+        "a187f86f28da81fb6474e6e3",
+        "53120929cfb0e527c3f5bdc6",
+        "eb79aa34b5984645e6797727",
+        "0a8815e5c76156987e211805",
+        "1db21eb3f73328ecea549caf",
+        "57570fb0b25938cc349c9530",
+        "a3619577574831a4e04fbb74",
+        "f17d9d0aa0b8aefce41dd482",
+        "991512e01af0128271c502e1",
+        "4c525a1e8f855ac64ab9174d",
+        "f7fa18748f9c1f5621d72a69",
+        "56f10b72daa3a7f7c3ac46bd",
+        "3beff32ead8bb3c9c160990d",
+        "83bc81174dcac20a5a933595",
+        "320a397d7c7186bc19fe93e8"
+      ],
+      "activeTaskIds": [
+        "8ccc02aacf0c8c8c2a507672",
+        "1b0092b4cc9ac243e8c5d1b4",
+        "a187f86f28da81fb6474e6e3",
+        "53120929cfb0e527c3f5bdc6",
+        "eb79aa34b5984645e6797727",
+        "0a8815e5c76156987e211805",
+        "1db21eb3f73328ecea549caf",
+        "57570fb0b25938cc349c9530",
+        "a3619577574831a4e04fbb74",
+        "f17d9d0aa0b8aefce41dd482",
+        "991512e01af0128271c502e1",
+        "4c525a1e8f855ac64ab9174d",
+        "f7fa18748f9c1f5621d72a69",
+        "56f10b72daa3a7f7c3ac46bd",
+        "3beff32ead8bb3c9c160990d",
+        "83bc81174dcac20a5a933595",
+        "320a397d7c7186bc19fe93e8"
+      ],
+      "absentOldTaskId": null,
+      "exclusion": "161行四项选后原表已正式引用，初开快照166行全部复验。台中D4以12-18重行审定运行时数据优先，初开原表保留；来源任务其他身份、三源、地域、地图和完整度范围不据此关。",
+      "verifiedExistingNotNew": true
+    },
+    {
+      "pr": 361,
+      "head": "26a8efa5e92bbb5239ac8cdcdb42e3c7e2f36d45",
+      "verifiedScope": {
+        "office": [
+          "mayor",
+          "township"
+        ],
+        "date": "2026-11-28",
+        "originalRows": 454,
+        "originalHandoffRows": 129,
+        "handoffBreakdown": {
+          "mayorCounty": 20,
+          "mayorTown": 87,
+          "township": 22
+        }
+      },
+      "oldResearchTaskIds": [
+        "49133034a244d72e9de47afe",
+        "6d62b926e4431d27f278e8e2",
+        "c11edbe1da2058a049d2b48e",
+        "ece5cc77e8a491c7d3267a0d",
+        "2e088863097e3fa5c5685346",
+        "57a99a7c64dd00352be2acfc",
+        "4cae4908bab6afd8e4c9f974",
+        "f5cca0c03290dbcc81b31e9b",
+        "edb1760194e5b5656d52814c",
+        "fef8e45b27226a7b9eb99e4d",
+        "2ec4e343a652d6b3feae9e7e",
+        "5b784766b09526b0a0b795dd",
+        "49cb45b43baecef6d210ce8a",
+        "7c52992d47dbcf87ef801e6d",
+        "2fad1fcd77d030571e6c144f",
+        "f86d5500e8508c3d1edb9907",
+        "d058f6e89bb419b0d1aee4c3",
+        "e785849294bfbc537812d029",
+        "16bece6e03686d10497a423d",
+        "b5c53017be3590ee74415dcb",
+        "5714da455625b072d1a239c4",
+        "8673ec266bf3f9d12a4a9626",
+        "082c7fa616b759718ff4d045",
+        "0a98f0410e566b691bfad9fd",
+        "fadff953f4234e4da3b29d5a",
+        "fe05e79d2ef47687b55d3666",
+        "0b3410541f7b7459e895834e",
+        "d6d6943ac84abc938c8b85ab",
+        "020540e0b515be8251c468a9",
+        "c789612f91674567831791f5",
+        "1b43d7c503bce104be65e73d",
+        "40418e7969c30dd07f4560c3",
+        "0f1847d8218692c9dcc9f3ae",
+        "cfa835d9892af5869bcf04e3",
+        "2b3f9997362043924bec86a3",
+        "cf7535204915e6931a2ca4b7",
+        "bcc183d09f2af392182fd2ae",
+        "ff278d27c710741280947650",
+        "093ec373177b2253ef2990b1",
+        "8ecf6e5bc54f2fd1ce66fe0d",
+        "5f815539ce85d6fcf8d97fe4",
+        "5ff8b431cc3530fb0e3ed63a",
+        "0402125f1a28538000ec9cf9",
+        "35ee55bb1457be8502dc22e5",
+        "3bbaf37b9f5170c8236cf5b7",
+        "65889c9345603c30233ebebc",
+        "294f31b254775f383ad4a39a",
+        "8d4bdcff1a5c2c639aff971a",
+        "0faa76a6b5c1059d4e10e501",
+        "fe0a48853678c10f79c2961f",
+        "4a038094ea0f36473e889e85",
+        "f5a476cb9613944a07a6fd7f",
+        "24c59c9a2d5d408788f22f42",
+        "6b7d30c47656893b5be6ee11",
+        "c4a33256df239d42c56bca7f",
+        "cf44176c2227a4cc6f32209b"
+      ],
+      "activeTaskIds": [
+        "49133034a244d72e9de47afe",
+        "6d62b926e4431d27f278e8e2",
+        "c11edbe1da2058a049d2b48e",
+        "ece5cc77e8a491c7d3267a0d",
+        "2e088863097e3fa5c5685346",
+        "57a99a7c64dd00352be2acfc",
+        "4cae4908bab6afd8e4c9f974",
+        "f5cca0c03290dbcc81b31e9b",
+        "edb1760194e5b5656d52814c",
+        "fef8e45b27226a7b9eb99e4d",
+        "2ec4e343a652d6b3feae9e7e",
+        "5b784766b09526b0a0b795dd",
+        "49cb45b43baecef6d210ce8a",
+        "7c52992d47dbcf87ef801e6d",
+        "2fad1fcd77d030571e6c144f",
+        "f86d5500e8508c3d1edb9907",
+        "d058f6e89bb419b0d1aee4c3",
+        "e785849294bfbc537812d029",
+        "16bece6e03686d10497a423d",
+        "b5c53017be3590ee74415dcb",
+        "5714da455625b072d1a239c4",
+        "8673ec266bf3f9d12a4a9626",
+        "082c7fa616b759718ff4d045",
+        "0a98f0410e566b691bfad9fd",
+        "fadff953f4234e4da3b29d5a",
+        "fe05e79d2ef47687b55d3666",
+        "0b3410541f7b7459e895834e",
+        "d6d6943ac84abc938c8b85ab",
+        "020540e0b515be8251c468a9",
+        "c789612f91674567831791f5",
+        "1b43d7c503bce104be65e73d",
+        "40418e7969c30dd07f4560c3",
+        "0f1847d8218692c9dcc9f3ae",
+        "cfa835d9892af5869bcf04e3",
+        "2b3f9997362043924bec86a3",
+        "cf7535204915e6931a2ca4b7",
+        "bcc183d09f2af392182fd2ae",
+        "ff278d27c710741280947650",
+        "093ec373177b2253ef2990b1",
+        "8ecf6e5bc54f2fd1ce66fe0d",
+        "5f815539ce85d6fcf8d97fe4",
+        "5ff8b431cc3530fb0e3ed63a",
+        "0402125f1a28538000ec9cf9",
+        "35ee55bb1457be8502dc22e5",
+        "3bbaf37b9f5170c8236cf5b7",
+        "65889c9345603c30233ebebc",
+        "294f31b254775f383ad4a39a",
+        "8d4bdcff1a5c2c639aff971a",
+        "0faa76a6b5c1059d4e10e501",
+        "fe0a48853678c10f79c2961f",
+        "4a038094ea0f36473e889e85",
+        "f5a476cb9613944a07a6fd7f",
+        "24c59c9a2d5d408788f22f42",
+        "6b7d30c47656893b5be6ee11",
+        "c4a33256df239d42c56bca7f",
+        "cf44176c2227a4cc6f32209b"
+      ],
+      "absentOldTaskId": null,
+      "exclusion": "129行来源实际已采用。东引原建议两值早已上线，不重复入库；大同初开保留且12-14公告及法院重计为现行值。云林、花莲县级12-18重计覆盖初开票，下级和缺项不逆推。3份SD直取503仅从SHA不变原档重放，其他25份本轮直取精确。",
+      "verifiedExistingNotNew": true
+    },
+    {
+      "pr": 363,
+      "head": "e75591a5b284f0d34037ab3e42687bca97f302fd",
+      "verifiedScope": {
+        "office": "council",
+        "date": "2026-11-28",
+        "county": "金门县",
+        "districts": 3,
+        "towns": 6,
+        "precincts": 101
+      },
+      "oldResearchTaskIds": [
+        "40f55dda09d013b0ab47e60d",
+        "8ccc02aacf0c8c8c2a507672",
+        "c4130db547caf7ca04ea1ba2"
+      ],
+      "activeTaskIds": [
+        "8ccc02aacf0c8c8c2a507672",
+        "c4130db547caf7ca04ea1ba2"
+      ],
+      "absentOldTaskId": "40f55dda09d013b0ab47e60d",
+      "exclusion": "地方PDF及逐站票数重新解析，正式实际采用的同范围83乡镇、34选区票格及36四项统计均一致；实际运行时使用中选会原表，金门县选委会原PDF仅交叉核验，不将其称作新引用/新数据；法定边界、身份、当选及三源其余缺口不触动。",
+      "verifiedExistingNotNew": true
+    }
+  ],
+  "ordinaryVoteDelta": 0,
+  "fullPRAdoptionClaim": false,
+  "notes": "本次按#1409固定main独立核对8公开文件实际字节；原研究文件12个当前Git blob精确，已在此前独立重放原件。金门2026另有本轮新官方逐人核验候选，未正式部署不计source task减少。保持三处12-18重计及大同12-14公告/法院重计优先。"
+}

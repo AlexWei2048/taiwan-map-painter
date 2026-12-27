@@ -1,0 +1,1143 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+  "generatedHead": "60d684daf03ef0e88d531db73d9aa44c0cd7dd38",
+  "generatorRun": 52093016035,
+  "queues": {
+    "reports/backfill-task-library.json": {
+      "oldBlob": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+      "newBlob": "2550351bf7cf69b9902cac70d8b9c598b76a6707",
+      "oldCount": 5452,
+      "newCount": 5449,
+      "removed": [
+        "0a2b17e749f7702304ed8f9c",
+        "8ccc02aacf0c8c8c2a507672",
+        "ffa83b18527d546ced0cc728"
+      ],
+      "added": [],
+      "changedObjects": []
+    },
+    "reports/by-election-backfill-queue.json": {
+      "oldBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "newBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "oldCount": 101,
+      "newCount": 101,
+      "removed": [],
+      "added": [],
+      "changedObjects": []
+    },
+    "reports/village-backfill-queue.json": {
+      "oldBlob": "e798b6d59eb877ccbac4de279fe988eb084852a3",
+      "newBlob": "ad1739f314e9887ee857ab3a357d98e8a44b8ec3",
+      "oldCount": 26641,
+      "newCount": 26641,
+      "removed": [],
+      "added": [],
+      "changedObjects": [
+        "village:2008-legislative-mountain:10013:10013170",
+        "village:2008-legislative-party:10013:10013170",
+        "village:2008-legislative-plains:10013:10013170",
+        "village:2008-legislative-regional:10013:10013170",
+        "village:2008-president-regional:10013:10013170",
+        "village:2009-council-mountain:10008:10008040",
+        "village:2009-council-mountain:10013:10013170",
+        "village:2009-council-plains:10013:10013170",
+        "village:2009-council-regional:10008:10008040",
+        "village:2009-council-regional:10013:10013170",
+        "village:2009-mayor-regional:10008:10008040",
+        "village:2009-township-regional:10008:10008040",
+        "village:2009-township-regional:10013:10013170"
+      ]
+    },
+    "reports/village-by-election-queue.json": {
+      "oldBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "newBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "oldCount": 175,
+      "newCount": 175,
+      "removed": [],
+      "added": [],
+      "changedObjects": []
+    },
+    "reports/1994-township-backfill-queue.json": {
+      "oldBlob": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff",
+      "newBlob": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff",
+      "oldCount": 214,
+      "newCount": 214,
+      "removed": [],
+      "added": [],
+      "changedObjects": []
+    }
+  },
+  "removedCoreTaskObjects": [
+    {
+      "taskId": "0a2b17e749f7702304ed8f9c",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "8ccc02aacf0c8c8c2a507672",
+      "year": 2026,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "ffa83b18527d546ced0cc728",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "新北市／台北县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    }
+  ],
+  "villageOnlyRemovedReferenceGap": [
+    {
+      "taskId": "village:2008-legislative-mountain:10013:10013170",
+      "removedUnitGap": [
+        "03:013:00:017:0276",
+        "瓦磘村",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2008-legislative-party:10013:10013170",
+      "removedUnitGap": [
+        "03:013:00:017:0276",
+        "瓦磘村",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2008-legislative-plains:10013:10013170",
+      "removedUnitGap": [
+        "03:013:00:017:0276",
+        "瓦磘村",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2008-legislative-regional:10013:10013170",
+      "removedUnitGap": [
+        "03:013:03:017:0276",
+        "瓦磘村",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2008-president-regional:10013:10013170",
+      "removedUnitGap": [
+        "03:013:00:017:0277",
+        "瓦磘村",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2009-council-mountain:10008:10008040",
+      "removedUnitGap": [
+        "10:008:06:040:0116",
+        "硘磘里",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2009-council-mountain:10013:10013170",
+      "removedUnitGap": [
+        "10:013:12:170:0311",
+        "瓦磘村",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2009-council-plains:10013:10013170",
+      "removedUnitGap": [
+        "10:013:08:170:0311",
+        "瓦磘村",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2009-council-regional:10008:10008040",
+      "removedUnitGap": [
+        "10:008:04:040:0116",
+        "硘磘里",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2009-council-regional:10013:10013170",
+      "removedUnitGap": [
+        "10:013:04:170:0311",
+        "瓦磘村",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2009-mayor-regional:10008:10008040",
+      "removedUnitGap": [
+        "10:008:00:040:0116",
+        "硘磘里",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2009-township-regional:10008:10008040",
+      "removedUnitGap": [
+        "10:008:00:040:0116",
+        "硘磘里",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    },
+    {
+      "taskId": "village:2009-township-regional:10013:10013170",
+      "removedUnitGap": [
+        "10:013:00:170:0311",
+        "瓦磘村",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    }
+  ],
+  "scopeRepins": [
+    {
+      "number": 347,
+      "reviewId": "20261227-pr347-original-march-source-link-online-narrow-closure",
+      "pins": [
+        "history-coverage.js"
+      ]
+    },
+    {
+      "number": 564,
+      "reviewId": "20261226-priority47-part2-564",
+      "pins": [
+        "history-coverage.js"
+      ]
+    },
+    {
+      "number": 620,
+      "reviewId": "20261226-closed-scope-reuse-620",
+      "pins": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 346,
+      "reviewId": "20261226-priority47-part4-346",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 350,
+      "reviewId": "20261226-priority47-part4-350",
+      "pins": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 168,
+      "reviewId": "20261226-168-original-delivery-acceptance",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 518,
+      "reviewId": "20261226-priority47-part5-518",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 522,
+      "reviewId": "20261226-priority47-part5-522",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 530,
+      "reviewId": "20261226-priority47-part5-530",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 563,
+      "reviewId": "20261226-priority47-part5-563",
+      "pins": [
+        "history-coverage.js"
+      ]
+    },
+    {
+      "number": 568,
+      "reviewId": "20261226-priority47-part5-568",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 73,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-73",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 74,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-74",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 75,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-75",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 77,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-77",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 79,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-79",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 81,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-81",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 82,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-82",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 181,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 285,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 287,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 288,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 290,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 106,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 185,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 279,
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 217,
+      "reviewId": "20261226-closed-2009-2010-original-scope-217",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 218,
+      "reviewId": "20261226-closed-2009-2010-original-scope-218",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 219,
+      "reviewId": "20261226-closed-2009-2010-original-scope-219",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 220,
+      "reviewId": "20261226-closed-2009-2010-original-scope-220",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 222,
+      "reviewId": "20261226-closed-2009-2010-original-scope-222",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 223,
+      "reviewId": "20261226-closed-2009-2010-original-scope-223",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 224,
+      "reviewId": "20261226-closed-2009-2010-original-scope-224",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 226,
+      "reviewId": "20261226-closed-2009-2010-original-scope-226",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 227,
+      "reviewId": "20261226-closed-2009-2010-original-scope-227",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 228,
+      "reviewId": "20261226-closed-2009-2010-original-scope-228",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 229,
+      "reviewId": "20261226-closed-2009-2010-original-scope-229",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 230,
+      "reviewId": "20261226-closed-2009-2010-original-scope-230",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 233,
+      "reviewId": "20261226-closed-2009-2010-original-scope-233",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 234,
+      "reviewId": "20261226-closed-2009-2010-original-scope-234",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 235,
+      "reviewId": "20261226-closed-2009-2010-original-scope-235",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 51,
+      "reviewId": "20261226-priority47-remaining-scope-51",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 53,
+      "reviewId": "20261226-priority47-remaining-scope-53",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 54,
+      "reviewId": "20261226-priority47-remaining-scope-54",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 84,
+      "reviewId": "20261226-priority47-remaining-scope-84",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 104,
+      "reviewId": "20261226-priority47-remaining-scope-104",
+      "pins": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 107,
+      "reviewId": "20261226-priority47-remaining-scope-107",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 110,
+      "reviewId": "20261226-priority47-remaining-scope-110",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 148,
+      "reviewId": "20261226-priority47-remaining-scope-148",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 203,
+      "reviewId": "20261226-priority47-remaining-scope-203",
+      "pins": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 274,
+      "reviewId": "20261226-priority47-remaining-scope-274",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 275,
+      "reviewId": "20261226-priority47-remaining-scope-275",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 277,
+      "reviewId": "20261226-priority47-remaining-scope-277",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 278,
+      "reviewId": "20261226-priority47-remaining-scope-278",
+      "pins": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 280,
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 281,
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 282,
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 283,
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 284,
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 291,
+      "reviewId": "20261226-priority47-remaining-scope-291",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 292,
+      "reviewId": "20261226-priority47-remaining-scope-292",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 134,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-134",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 136,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-136",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 138,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-138",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 140,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-140",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 141,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-141",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 143,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-143",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 145,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-145",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 146,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-146",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 150,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-150",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 151,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-151",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 152,
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-152",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 240,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-240",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 241,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-241",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 244,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-244",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 245,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-245",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 246,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-246",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 268,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-268",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 270,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-270",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 271,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-271",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 272,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-272",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 273,
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-273",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 153,
+      "reviewId": "20261226-153-partial-adoption-archive-restoration",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 197,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-197",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 253,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-253",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 255,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-255",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 257,
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-257",
+      "pins": [
+        "history-local.js",
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 236,
+      "reviewId": "20261227-closed-236-actual-adoption-replay",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 238,
+      "reviewId": "20261227-closed-238-actual-adoption-replay",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 357,
+      "reviewId": "20261227-closed-357-actual-adoption-replay",
+      "pins": [
+        "history-coverage.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 340,
+      "reviewId": "20261227-closed-340-narrow-actual-use",
+      "pins": [
+        "reports/backfill-task-library.json",
+        "history-coverage.js"
+      ]
+    },
+    {
+      "number": 341,
+      "reviewId": "20261227-closed-341-narrow-actual-use",
+      "pins": [
+        "reports/backfill-task-library.json",
+        "history-coverage.js"
+      ]
+    },
+    {
+      "number": 342,
+      "reviewId": "20261227-closed-342-narrow-actual-use",
+      "pins": [
+        "reports/backfill-task-library.json",
+        "history-coverage.js"
+      ]
+    },
+    {
+      "number": 415,
+      "reviewId": "20261227-closed-415-narrow-actual-use",
+      "pins": [
+        "reports/backfill-task-library.json",
+        "history-coverage.js"
+      ]
+    },
+    {
+      "number": 416,
+      "reviewId": "20261227-closed-416-narrow-actual-use",
+      "pins": [
+        "reports/backfill-task-library.json",
+        "history-coverage.js"
+      ]
+    }
+  ],
+  "unmatchedOldExactReceiptHolds": [
+    {
+      "number": 814,
+      "paths": [
+        "history-villages.js",
+        "history-village-core.js"
+      ]
+    },
+    {
+      "number": 815,
+      "paths": [
+        "history-villages.js",
+        "history-village-core.js"
+      ]
+    },
+    {
+      "number": 816,
+      "paths": [
+        "history-villages.js",
+        "history-village-core.js"
+      ]
+    },
+    {
+      "number": 817,
+      "paths": [
+        "history-villages.js",
+        "history-village-core.js"
+      ]
+    },
+    {
+      "number": 308,
+      "paths": [
+        "history-local.js"
+      ]
+    },
+    {
+      "number": 420,
+      "paths": [
+        "history-loader.js"
+      ]
+    }
+  ],
+  "preexistingStalePreserved": 158,
+  "newVerifiedPriorAdoptionPRs": [
+    {
+      "number": 358,
+      "remainingCount": 16,
+      "newlyResolvedRuntimeSourceKeys": [
+        "8ccc02aacf0c8c8c2a507672"
+      ]
+    },
+    {
+      "number": 361,
+      "remainingCount": 56,
+      "newlyResolvedRuntimeSourceKeys": []
+    },
+    {
+      "number": 363,
+      "remainingCount": 1,
+      "newlyResolvedRuntimeSourceKeys": [
+        "8ccc02aacf0c8c8c2a507672"
+      ]
+    },
+    {
+      "number": 89,
+      "remainingCount": 7,
+      "newlyResolvedRuntimeSourceKeys": []
+    },
+    {
+      "number": 90,
+      "remainingCount": 16,
+      "newlyResolvedRuntimeSourceKeys": []
+    },
+    {
+      "number": 91,
+      "remainingCount": 144,
+      "newlyResolvedRuntimeSourceKeys": []
+    }
+  ],
+  "note": "No new release or closure claim: prior narrow actual adoption independently proved with #1409 deployed, new Kinmen source task resolved only at generated #1410 candidate, remaining fields unchanged. Scope repins only base-exact receipt proof and unchanged queue key objects. No stale receipt rejuvenation."
+}

@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "e0081c683e8660af36534c4fff83ee4093827171",
+  "revision": "b35fead6ce7f8e66bfad3c3cc4f28604000b07b4",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5452,
+  "taskCount": 5449,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 195,
-    "P3": 3712,
+    "P3": 3709,
     "P4": 747
   },
   "byYear": {
-    "1989": 628,
+    "1989": 626,
     "1990": 250,
     "1991": 259,
     "1992": 115,
@@ -39,22 +39,22 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 181
+    "2026": 180
   },
   "byOffice": {
     "legislative": 1128,
     "provincial-council": 298,
-    "council": 1725,
+    "council": 1724,
     "township": 835,
     "national-assembly": 458,
-    "mayor": 679,
+    "mayor": 677,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 50,
     "missing": 1034,
-    "unverified": 4128,
+    "unverified": 4125,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -31261,30 +31261,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0a2b17e749f7702304ed8f9c",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "0ec23ac2b497c905be1ef907",
       "year": 1989,
       "office": "mayor",
@@ -33041,30 +33017,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ffa83b18527d546ced0cc728",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -115855,30 +115807,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8ccc02aacf0c8c8c2a507672",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",

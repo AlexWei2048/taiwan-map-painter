@@ -1,0 +1,1649 @@
+{
+  "schemaVersion": 1,
+  "kind": "draft_narrow_historical_pr_adoption_receipts",
+  "baselineMain": "34c3671c0effd89e228353195ea2248f3c4df147",
+  "baselineTree": "ee95521494a92b35c21956cf74f7deedc6a3de0f",
+  "method": "固定研究head原档SHA、实际重放原HTML/PDF解析器、初开原值逐行、正式来源字段及实际最新重计覆盖、线上文件精确SHA。非新发布，任务与审计未改；不重计此前采用。",
+  "records": [
+    {
+      "pr": 358,
+      "prUrl": "https://github.com/AlexWei2048/taiwan-map-painter/pull/358",
+      "head": "8ac96f94625942fc3bdf965fad70e5234432b466",
+      "closedState": "closed",
+      "merged": false,
+      "formalBaseline": "34c3671c0effd89e228353195ea2248f3c4df147",
+      "historyFiles": [
+        {
+          "path": "reports/research-handoffs/20261207-2026-council-post-election-turnout.md",
+          "headBlob": "86440a43de7baf2746c039c9060fc51a8340b843",
+          "mainBlob": "86440a43de7baf2746c039c9060fc51a8340b843",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-council-post-election-turnout/district-turnout.json",
+          "headBlob": "9cf0b13f96ce3a9808b213a1a62f70e3d99db1ce",
+          "mainBlob": "9cf0b13f96ce3a9808b213a1a62f70e3d99db1ce",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-council-post-election-turnout/verify.py",
+          "headBlob": "50a21368356a9d59a152bac4c895d12e9acc9705",
+          "mainBlob": "50a21368356a9d59a152bac4c895d12e9acc9705",
+          "contentEqual": true
+        }
+      ],
+      "adoptionScope": "narrow_existing_fields_live_verified",
+      "formalNewRecords": 0,
+      "fieldsAdded": 0,
+      "coreScopeChanges": 0,
+      "mapsAdded": 0,
+      "archive": {
+        "path": "sources/history-expansion/research/2026-council-post-election-turnout/cec-overviews.zip",
+        "sha256": "b9ba3418ac11823488967a4d632d054f9d7284b10dffb4cafdcd6d3fdf083e41",
+        "headMainByteExact": true,
+        "innerArchiveSHAExact": 17
+      },
+      "originalEvidence": [
+        {
+          "countyCode": "09020",
+          "county": "金门县",
+          "title": "金門縣 縣議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/09020000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "ca6d0e27b7951adc4e1c42fc0bc2a2d7edebebe1b7440116db58879fc022bebe",
+          "byteCount": 2715,
+          "sourceRows": 3,
+          "sourceVerificationTaskId": "8ccc02aacf0c8c8c2a507672",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10002",
+          "county": "宜兰县",
+          "title": "宜蘭縣 縣議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10002000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "e6e6fcfffdefa38f708be15a91d5671ba842ca2de11869ac94b0e40b35410383",
+          "byteCount": 7437,
+          "sourceRows": 13,
+          "sourceVerificationTaskId": "1b0092b4cc9ac243e8c5d1b4",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10004",
+          "county": "新竹县",
+          "title": "新竹縣 縣議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "c6c12f9376dda2a9682e7660175bdc71f932c04a488a2c96971a41eab8bbfc97",
+          "byteCount": 7901,
+          "sourceRows": 14,
+          "sourceVerificationTaskId": "a187f86f28da81fb6474e6e3",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10005",
+          "county": "苗栗县",
+          "title": "苗栗縣 縣議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10005000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "e4eec8f1d2f1628b4b13ce8ae6c052e73500bc3407ab5a495dfdf32d2ace6eb7",
+          "byteCount": 5091,
+          "sourceRows": 8,
+          "sourceVerificationTaskId": "53120929cfb0e527c3f5bdc6",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10008",
+          "county": "南投县",
+          "title": "南投縣 縣議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10008000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "7f30d1f478a496ea0c0afee3efe034dd706de8bedf190e121e84f34e89cd7e08",
+          "byteCount": 5100,
+          "sourceRows": 8,
+          "sourceVerificationTaskId": "eb79aa34b5984645e6797727",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10009",
+          "county": "云林县",
+          "title": "雲林縣 縣議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10009000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "6fe1b07dced7f8d884e9a4581ff5f5015b2e50ec55f323ff60b206f1a6932499",
+          "byteCount": 5085,
+          "sourceRows": 8,
+          "sourceVerificationTaskId": "0a8815e5c76156987e211805",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10010",
+          "county": "嘉义县",
+          "title": "嘉義縣 縣議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "6362a5b167c7e56571ba6eaf661003b331b00480b12735d9ed466db277978465",
+          "byteCount": 4610,
+          "sourceRows": 7,
+          "sourceVerificationTaskId": "1db21eb3f73328ecea549caf",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10013",
+          "county": "屏东县",
+          "title": "屏東縣 縣議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10013000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "e2f4d9cfaa31791598a5e8f9925bea29197ebe64208bdf0892bda372cf95dabf",
+          "byteCount": 8927,
+          "sourceRows": 16,
+          "sourceVerificationTaskId": "57570fb0b25938cc349c9530",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10014",
+          "county": "台东县",
+          "title": "臺東縣 縣議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10014000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "e17e01709b89eec5656c0333702eb790fdbbfe8a13657800b52b17ac2447d5c4",
+          "byteCount": 8921,
+          "sourceRows": 16,
+          "sourceVerificationTaskId": "a3619577574831a4e04fbb74",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10015",
+          "county": "花莲县",
+          "title": "花蓮縣 縣議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10015000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "564ca6e5b5d4f4ae8ca67d7477cd1aad5443b5d803ca81bced98dceb3a3679ac",
+          "byteCount": 6080,
+          "sourceRows": 10,
+          "sourceVerificationTaskId": "f17d9d0aa0b8aefce41dd482",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10016",
+          "county": "澎湖县",
+          "title": "澎湖縣 縣議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10016000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "e53f91d157ba21da2caf7bc8c6fb3a16e5f0e6f1a3d60bdef5be2d64c11255bf",
+          "byteCount": 4103,
+          "sourceRows": 6,
+          "sourceVerificationTaskId": "991512e01af0128271c502e1",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10017",
+          "county": "基隆市",
+          "title": "基隆市 市議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10017000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "4f30db06b3e8cc0ef31492d92e8d7120ac54d405c27f53c27a07dc82aa831e47",
+          "byteCount": 5542,
+          "sourceRows": 9,
+          "sourceVerificationTaskId": "4c525a1e8f855ac64ab9174d",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10018",
+          "county": "新竹市",
+          "title": "新竹市 市議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10018000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "77eb971c89b5f55af66bec5b29fd159fefe821b38f8bcea907ceceda87c47bfb",
+          "byteCount": 4613,
+          "sourceRows": 7,
+          "sourceVerificationTaskId": "f7fa18748f9c1f5621d72a69",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "10020",
+          "county": "嘉义市",
+          "title": "嘉義市 市議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10020000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "00e82d75481a05f088d2f3dee2d50170e401d72c7e70563457f412296b60150a",
+          "byteCount": 2256,
+          "sourceRows": 2,
+          "sourceVerificationTaskId": "56f10b72daa3a7f7c3ac46bd",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "63000",
+          "county": "台北市",
+          "title": "臺北市 直轄市議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/63000000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "fec7b0bf4dd97fb52875aa4f5e2d3b6cd45535c63444d33c5f1a6ec6198df4d8",
+          "byteCount": 5116,
+          "sourceRows": 8,
+          "sourceVerificationTaskId": "3beff32ead8bb3c9c160990d",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "66000",
+          "county": "台中市",
+          "title": "臺中市 直轄市議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/66000000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "f049e65aaa7716f0753dad3eefe2574b0b2cfb83a0b8b6d72d1ba4e8053291fc",
+          "byteCount": 9372,
+          "sourceRows": 17,
+          "sourceVerificationTaskId": "83bc81174dcac20a5a933595",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        },
+        {
+          "countyCode": "68000",
+          "county": "桃园市",
+          "title": "桃園市 直轄市議員選舉 選舉概況",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/68000000000000000.html",
+          "pageLocator": "選舉概況 / tbody",
+          "sourceTimeRaw": "12/04 13:02",
+          "sha256": "04117e2176178f7ff5050c412fa9657edb3e6f58e938b95b0b29ba42bd11fbe9",
+          "byteCount": 7932,
+          "sourceRows": 14,
+          "sourceVerificationTaskId": "320a397d7c7186bc19fe93e8",
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true
+          }
+        }
+      ],
+      "formalLive": [
+        {
+          "path": "assets/history-2026.json",
+          "sha256": "9ac37179a387a52deccdb828dd44c2e3190c48cd731173a5cdbf83c0b844793a",
+          "bytes": null,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-2026.json",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/assets/history-2026.json"
+        },
+        {
+          "path": "history-core.js",
+          "sha256": "3d9d88d302233b0870fcfe6f95e945a5e67ed19683ed2769c2eca3bc1701b73d",
+          "bytes": 67283,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/history-core.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/history-core.js"
+        },
+        {
+          "path": "history-2022.js",
+          "sha256": "3ed72150e3873295532caacd9f02939d9016b2b526a610d3040950cef99caaba",
+          "bytes": 283725,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/history-2022.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/history-2022.js"
+        }
+      ],
+      "scope": {
+        "office": "council",
+        "date": "2026-11-28",
+        "countyCount": 17,
+        "originalRows": 166,
+        "originalHandoffRows": 161
+      },
+      "exactChecks": {
+        "rawInitialRows": 166,
+        "sourceVerifiedHandoffRows": 161,
+        "registeredVoters": 11169007,
+        "ballotsCast": 7310135,
+        "validVotes": 7156016,
+        "invalidVotes": 154119,
+        "allHandoffCandidateSumsAndCountExact": true,
+        "rawSourceHash161Exact": true,
+        "finalRuntimeException": [
+          {
+            "id": "council:66000:04",
+            "opening": [
+              174472,
+              118624,
+              116834,
+              1790
+            ],
+            "actual": [
+              174472,
+              null,
+              116833,
+              1806
+            ],
+            "cand": [
+              [
+                "4",
+                18428,
+                true
+              ],
+              [
+                "9",
+                11383,
+                true
+              ],
+              [
+                "2",
+                9791,
+                false
+              ],
+              [
+                "7",
+                24644,
+                true
+              ],
+              [
+                "3",
+                22816,
+                true
+              ],
+              [
+                "6",
+                13348,
+                true
+              ],
+              [
+                "1",
+                5139,
+                false
+              ],
+              [
+                "5",
+                216,
+                false
+              ],
+              [
+                "8",
+                11068,
+                false
+              ]
+            ],
+            "basis": "certified_recount",
+            "townPreserved": true
+          }
+        ],
+        "countsAreOriginalOpeningNotLatestTotals": true
+      },
+      "remainingTasks": [
+        "8ccc02aacf0c8c8c2a507672",
+        "1b0092b4cc9ac243e8c5d1b4",
+        "a187f86f28da81fb6474e6e3",
+        "53120929cfb0e527c3f5bdc6",
+        "eb79aa34b5984645e6797727",
+        "0a8815e5c76156987e211805",
+        "1db21eb3f73328ecea549caf",
+        "57570fb0b25938cc349c9530",
+        "a3619577574831a4e04fbb74",
+        "f17d9d0aa0b8aefce41dd482",
+        "991512e01af0128271c502e1",
+        "4c525a1e8f855ac64ab9174d",
+        "f7fa18748f9c1f5621d72a69",
+        "56f10b72daa3a7f7c3ac46bd",
+        "3beff32ead8bb3c9c160990d",
+        "83bc81174dcac20a5a933595",
+        "320a397d7c7186bc19fe93e8"
+      ],
+      "disposition": "161行四项选后原表已正式引用，初开快照166行全部复验。台中D4以12-18重行审定运行时数据优先，初开原表保留；来源任务其他身份、三源、地域、地图和完整度范围不据此关。"
+    },
+    {
+      "pr": 361,
+      "prUrl": "https://github.com/AlexWei2048/taiwan-map-painter/pull/361",
+      "head": "26a8efa5e92bbb5239ac8cdcdb42e3c7e2f36d45",
+      "closedState": "closed",
+      "merged": false,
+      "formalBaseline": "34c3671c0effd89e228353195ea2248f3c4df147",
+      "historyFiles": [
+        {
+          "path": "reports/research-handoffs/20261207-2026-mayor-township-post-election-turnout.md",
+          "headBlob": "a8df54693e6758b4881973667b87a890d50d56c8",
+          "mainBlob": "a8df54693e6758b4881973667b87a890d50d56c8",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/sources.json",
+          "headBlob": "c73090b246a44c515c37f39baaa8f5fcb01aeb27",
+          "mainBlob": "c73090b246a44c515c37f39baaa8f5fcb01aeb27",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/turnout-evidence.csv",
+          "headBlob": "d39193fe4d4d3095fda1e3353dcbc8cdfe07aeee",
+          "mainBlob": "d39193fe4d4d3095fda1e3353dcbc8cdfe07aeee",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/verify.py",
+          "headBlob": "a8663dd6de472c29a5ae14dbb89df1b92aeb5574",
+          "mainBlob": "a8663dd6de472c29a5ae14dbb89df1b92aeb5574",
+          "contentEqual": true
+        }
+      ],
+      "adoptionScope": "narrow_existing_fields_live_verified",
+      "formalNewRecords": 0,
+      "fieldsAdded": 0,
+      "coreScopeChanges": 0,
+      "mapsAdded": 0,
+      "archive": {
+        "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/cec-overviews.zip",
+        "sha256": "11e3254cff4b3344b7bfced93c907015c457af5cf43c1c8c38e706f5ee365502",
+        "headMainByteExact": true,
+        "innerArchiveSHAExact": 28
+      },
+      "originalEvidence": [
+        {
+          "file": "SC09007000000000000.html",
+          "county": "连江县",
+          "office": "mayor",
+          "title": "連江縣 縣長選舉 選舉概況",
+          "rows": 5,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/09007000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "8a203b1ac8439bcf124d189fae51cd1c115bc8fd24603455f28554fc76d376a1",
+          "taskIds": {
+            "source_verification": "49133034a244d72e9de47afe",
+            "geography_verification": "6d62b926e4431d27f278e8e2"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC09020000000000000.html",
+          "county": "金门县",
+          "office": "mayor",
+          "title": "金門縣 縣長選舉 選舉概況",
+          "rows": 7,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/09020000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "16c06333acc5ecf0baad81a4d8d5aac92dbda6e2b2f593a9992b9198700ae3ae",
+          "taskIds": {
+            "geography_verification": "c11edbe1da2058a049d2b48e",
+            "source_verification": "ece5cc77e8a491c7d3267a0d"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10002000000000000.html",
+          "county": "宜兰县",
+          "office": "mayor",
+          "title": "宜蘭縣 縣長選舉 選舉概況",
+          "rows": 13,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10002000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "ed05528fb537d4aa34f885c1fefb458edf1cc05ce660af9a2d60580dd681ae9b",
+          "taskIds": {
+            "source_verification": "2e088863097e3fa5c5685346",
+            "geography_verification": "57a99a7c64dd00352be2acfc"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10004000000000000.html",
+          "county": "新竹县",
+          "office": "mayor",
+          "title": "新竹縣 縣長選舉 選舉概況",
+          "rows": 14,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10004000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "d32a7d605356be675faf42c289489348ea04688919ee26013b6f26489c18c9e2",
+          "taskIds": {
+            "geography_verification": "4cae4908bab6afd8e4c9f974",
+            "source_verification": "f5cca0c03290dbcc81b31e9b"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10005000000000000.html",
+          "county": "苗栗县",
+          "office": "mayor",
+          "title": "苗栗縣 縣長選舉 選舉概況",
+          "rows": 19,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10005000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "14d07df228505764a5290284a531c6a00bd2efda9f4a7626bbf25c53650e8328",
+          "taskIds": {
+            "source_verification": "edb1760194e5b5656d52814c",
+            "geography_verification": "fef8e45b27226a7b9eb99e4d"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10007000000000000.html",
+          "county": "彰化县",
+          "office": "mayor",
+          "title": "彰化縣 縣長選舉 選舉概況",
+          "rows": 27,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10007000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "ef896d24cdd5ad2f0838a4d1bb6e83ddd15bb8f209d995c11d6b46f52968d48f",
+          "taskIds": {
+            "geography_verification": "2ec4e343a652d6b3feae9e7e",
+            "source_verification": "5b784766b09526b0a0b795dd"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10008000000000000.html",
+          "county": "南投县",
+          "office": "mayor",
+          "title": "南投縣 縣長選舉 選舉概況",
+          "rows": 14,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10008000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "b4c6767280d4d3ff5b685a65777f4c78558f8cccdb4eb1edbf6a68a412c3a88f",
+          "taskIds": {
+            "source_verification": "49cb45b43baecef6d210ce8a",
+            "geography_verification": "7c52992d47dbcf87ef801e6d"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10009000000000000.html",
+          "county": "云林县",
+          "office": "mayor",
+          "title": "雲林縣 縣長選舉 選舉概況",
+          "rows": 21,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10009000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "e8fcfd90c43254226e80a93dbfe02a811be359fe5df6a4b39953e201987948a1",
+          "taskIds": {
+            "source_verification": "2fad1fcd77d030571e6c144f",
+            "geography_verification": "f86d5500e8508c3d1edb9907"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10010000000000000.html",
+          "county": "嘉义县",
+          "office": "mayor",
+          "title": "嘉義縣 縣長選舉 選舉概況",
+          "rows": 19,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10010000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "61afcc0e6a4814cb5e8a9b13e904a6b2fedc667718e0c7d6c3555f55cb0e6076",
+          "taskIds": {
+            "source_verification": "d058f6e89bb419b0d1aee4c3",
+            "geography_verification": "e785849294bfbc537812d029"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10013000000000000.html",
+          "county": "屏东县",
+          "office": "mayor",
+          "title": "屏東縣 縣長選舉 選舉概況",
+          "rows": 34,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10013000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "002e0f485b5586d965db92f518d13c02857a377975bcefaee960f30c16019b03",
+          "taskIds": {
+            "source_verification": "16bece6e03686d10497a423d",
+            "geography_verification": "b5c53017be3590ee74415dcb"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10014000000000000.html",
+          "county": "台东县",
+          "office": "mayor",
+          "title": "臺東縣 縣長選舉 選舉概況",
+          "rows": 17,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10014000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "8de171df913b0f40b4dc8387011b7f60e4e8268fddb212c36f389685d11effad",
+          "taskIds": {
+            "geography_verification": "5714da455625b072d1a239c4",
+            "source_verification": "8673ec266bf3f9d12a4a9626"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10015000000000000.html",
+          "county": "花莲县",
+          "office": "mayor",
+          "title": "花蓮縣 縣長選舉 選舉概況",
+          "rows": 14,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10015000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "7dc4569470439c31c1711835dda47782a7eae138238f6320f79040f0b2dba31d",
+          "taskIds": {
+            "source_verification": "082c7fa616b759718ff4d045",
+            "geography_verification": "0a98f0410e566b691bfad9fd"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10016000000000000.html",
+          "county": "澎湖县",
+          "office": "mayor",
+          "title": "澎湖縣 縣長選舉 選舉概況",
+          "rows": 7,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10016000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "7c8f6d988d2ff4f6616eafd221090b57d9213ad034b03fa72d64302752c16dac",
+          "taskIds": {
+            "geography_verification": "fadff953f4234e4da3b29d5a",
+            "source_verification": "fe05e79d2ef47687b55d3666"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10017000000000000.html",
+          "county": "基隆市",
+          "office": "mayor",
+          "title": "基隆市 市長選舉 選舉概況",
+          "rows": 8,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10017000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "8f457a6e0bf32768bdfa8ae73798a7843f701cee7d998d5053e279ff4655ceb1",
+          "taskIds": {
+            "source_verification": "0b3410541f7b7459e895834e",
+            "geography_verification": "d6d6943ac84abc938c8b85ab"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10018000000000000.html",
+          "county": "新竹市",
+          "office": "mayor",
+          "title": "新竹市 市長選舉 選舉概況",
+          "rows": 4,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10018000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "4722671bd1a9271f537e1f8b5121818d7c4e41688d5689f577ac472110db4fcb",
+          "taskIds": {
+            "geography_verification": "020540e0b515be8251c468a9",
+            "source_verification": "c789612f91674567831791f5"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC10020000000000000.html",
+          "county": "嘉义市",
+          "office": "mayor",
+          "title": "嘉義市 市長選舉 選舉概況",
+          "rows": 3,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10020000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "d4248136e5097fc7ada89d1925209970fd2682877df2f069026d1ce531de412e",
+          "taskIds": {
+            "source_verification": "1b43d7c503bce104be65e73d",
+            "geography_verification": "40418e7969c30dd07f4560c3"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC63000000000000000.html",
+          "county": "台北市",
+          "office": "mayor",
+          "title": "臺北市 直轄市長選舉 選舉概況",
+          "rows": 13,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/63000000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "043ee22ec714dcaef7d6ded86438e4a682b4f4400373153dd0484458351839de",
+          "taskIds": {
+            "source_verification": "0f1847d8218692c9dcc9f3ae",
+            "geography_verification": "cfa835d9892af5869bcf04e3"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC64000000000000000.html",
+          "county": "高雄市",
+          "office": "mayor",
+          "title": "高雄市 直轄市長選舉 選舉概況",
+          "rows": 39,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/64000000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "cef37986a685318619e464f95af4ccfd69206b4584091331ee73306968bfc052",
+          "taskIds": {
+            "source_verification": "2b3f9997362043924bec86a3",
+            "geography_verification": "cf7535204915e6931a2ca4b7"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC65000000000000000.html",
+          "county": "新北市",
+          "office": "mayor",
+          "title": "新北市 直轄市長選舉 選舉概況",
+          "rows": 30,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/65000000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "98526cbc436b90c5512097d2f6f8245b75d8703c9d3e4c45d09c6408a13c8d7a",
+          "taskIds": {
+            "source_verification": "bcc183d09f2af392182fd2ae",
+            "geography_verification": "ff278d27c710741280947650"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC66000000000000000.html",
+          "county": "台中市",
+          "office": "mayor",
+          "title": "臺中市 直轄市長選舉 選舉概況",
+          "rows": 30,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/66000000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "a406cb463c53c42efa2c1ce0aee95321f37c7c6b0ea719c2398c7d759056c47b",
+          "taskIds": {
+            "geography_verification": "093ec373177b2253ef2990b1",
+            "source_verification": "8ecf6e5bc54f2fd1ce66fe0d"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC67000000000000000.html",
+          "county": "台南市",
+          "office": "mayor",
+          "title": "臺南市 直轄市長選舉 選舉概況",
+          "rows": 38,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/67000000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "e92d04340f96c8c93dca93f8cb11b9767ca264530c8e87b94df6ad7eb5207a2d",
+          "taskIds": {
+            "geography_verification": "5f815539ce85d6fcf8d97fe4",
+            "source_verification": "5ff8b431cc3530fb0e3ed63a"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SC68000000000000000.html",
+          "county": "桃园市",
+          "office": "mayor",
+          "title": "桃園市 直轄市長選舉 選舉概況",
+          "rows": 14,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/68000000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "2c3dda8e6c579544fe419cb535aef86bbf80e5462afe43267e1aeaae7adf84fe",
+          "taskIds": {
+            "source_verification": "0402125f1a28538000ec9cf9",
+            "geography_verification": "35ee55bb1457be8502dc22e5"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SD09007000000000000.html",
+          "county": "连江县",
+          "office": "township",
+          "title": "連江縣 鄉鎮市長選舉 選舉概況",
+          "rows": 4,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/09007000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "3cb2d37b285e327bf06d5c393b2315b37dd2ce382f6ec5201144692579e3bffa",
+          "taskIds": {
+            "geography_verification": "3bbaf37b9f5170c8236cf5b7",
+            "source_verification": "65889c9345603c30233ebebc"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SD10002000000000000.html",
+          "county": "宜兰县",
+          "office": "township",
+          "title": "宜蘭縣 鄉鎮市長選舉 選舉概況",
+          "rows": 12,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/10002000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "ddb2fd47e33ff3871ab3298c33c47e36372de4d1ff6f8d28689adb460ee9a266",
+          "taskIds": {
+            "geography_verification": "294f31b254775f383ad4a39a",
+            "source_verification": "8d4bdcff1a5c2c639aff971a"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SD10004000000000000.html",
+          "county": "新竹县",
+          "office": "township",
+          "title": "新竹縣 鄉鎮市長選舉 選舉概況",
+          "rows": 13,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/10004000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "c642cbebde7f6c21f193835a7ac8db63d4bca04e45d302dda226b69ca53af678",
+          "taskIds": {
+            "geography_verification": "0faa76a6b5c1059d4e10e501",
+            "source_verification": "fe0a48853678c10f79c2961f"
+          },
+          "replay": {
+            "directSHAEqual": false,
+            "archiveSHAEqual": true,
+            "http": 503
+          }
+        },
+        {
+          "file": "SD10014000000000000.html",
+          "county": "台东县",
+          "office": "township",
+          "title": "臺東縣 鄉鎮市長選舉 選舉概況",
+          "rows": 16,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/10014000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "870ec1ce7c44d8f11ba29de25f0ce04a64afda564df287a98169329eaee074b7",
+          "taskIds": {
+            "source_verification": "4a038094ea0f36473e889e85",
+            "geography_verification": "f5a476cb9613944a07a6fd7f"
+          },
+          "replay": {
+            "directSHAEqual": false,
+            "archiveSHAEqual": true,
+            "http": 503
+          }
+        },
+        {
+          "file": "SD10015000000000000.html",
+          "county": "花莲县",
+          "office": "township",
+          "title": "花蓮縣 鄉鎮市長選舉 選舉概況",
+          "rows": 13,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/10015000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "212ccf7be366fbaf30e45be15694efd79e9b63b6f59795863a3c1fbc2a872c19",
+          "taskIds": {
+            "geography_verification": "24c59c9a2d5d408788f22f42",
+            "source_verification": "6b7d30c47656893b5be6ee11"
+          },
+          "replay": {
+            "directSHAEqual": true,
+            "archiveSHAEqual": true,
+            "http": 200
+          }
+        },
+        {
+          "file": "SD10016000000000000.html",
+          "county": "澎湖县",
+          "office": "township",
+          "title": "澎湖縣 鄉鎮市長選舉 選舉概況",
+          "rows": 6,
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/10016000000000000.html",
+          "locator": "選舉概況 tbody",
+          "sha256": "90c5133b7b7e67f91848890cd4a84b12202068c9ab73a8b6b6bb98a8a9793977",
+          "taskIds": {
+            "source_verification": "c4a33256df239d42c56bca7f",
+            "geography_verification": "cf44176c2227a4cc6f32209b"
+          },
+          "replay": {
+            "directSHAEqual": false,
+            "archiveSHAEqual": true,
+            "http": 503
+          }
+        }
+      ],
+      "formalLive": [
+        {
+          "path": "assets/history-2026.json",
+          "sha256": "9ac37179a387a52deccdb828dd44c2e3190c48cd731173a5cdbf83c0b844793a",
+          "bytes": null,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-2026.json",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/assets/history-2026.json"
+        },
+        {
+          "path": "history-core.js",
+          "sha256": "3d9d88d302233b0870fcfe6f95e945a5e67ed19683ed2769c2eca3bc1701b73d",
+          "bytes": 67283,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/history-core.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/history-core.js"
+        },
+        {
+          "path": "history-2022.js",
+          "sha256": "3ed72150e3873295532caacd9f02939d9016b2b526a610d3040950cef99caaba",
+          "bytes": 283725,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/history-2022.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/history-2022.js"
+        }
+      ],
+      "scope": {
+        "office": [
+          "mayor",
+          "township"
+        ],
+        "date": "2026-11-28",
+        "originalRows": 454,
+        "originalHandoffRows": 129,
+        "handoffBreakdown": {
+          "mayorCounty": 20,
+          "mayorTown": 87,
+          "township": 22
+        }
+      },
+      "exactChecks": {
+        "rawRowsExact": 453,
+        "oneCourtCorrection": {
+          "scope": "township:10002:10002110",
+          "original": [
+            4796,
+            3936,
+            3870,
+            66
+          ],
+          "actual": [
+            4796,
+            3936,
+            3866,
+            70
+          ],
+          "candidateFinal": [
+            1932,
+            1934
+          ],
+          "courtDirectHTTP": 503,
+          "priorOriginalHashRetained": true,
+          "countyAmendment": {
+            "status": "winner-votes-corrected-only",
+            "documentNumber": "宜選一字第1153150248號",
+            "date": "2026-12-14",
+            "url": "https://web.cec.gov.tw/api/file/45b68c53-821d-41e1-8e43-921e1c436beb.pdf",
+            "sha256": "a911c7ec48e7bed5977f2496f6727b940e54d90969d742d098c7475c797dbc77",
+            "page": 1,
+            "candidateId": "township:10002:10002110:002",
+            "priorVotes": 1936,
+            "correctedVotes": 1934,
+            "replacesDocumentField": "宜選一字第1153150231號",
+            "fullRevisedReturnAvailable": false
+          },
+          "countyAmendmentDirectReplay": {
+            "sha256": "a911c7ec48e7bed5977f2496f6727b940e54d90969d742d098c7475c797dbc77",
+            "bytes": 299591,
+            "method": "PDF text: 115-12-14 宜選一字第1153150248號，依115-12-09法院函送，賴正蘭1936→1934；仅更正当选人，非完整修订票表。"
+          }
+        },
+        "actualHandoffSources": {
+          "matched-contest-hash": 41,
+          "matched-town-direct-source-url": 87,
+          "superseded-recount": 1
+        },
+        "dongyin": {
+          "id": "township:09007:09007040",
+          "old": [
+            1317,
+            889,
+            881,
+            8
+          ],
+          "official": [
+            1317,
+            895,
+            881,
+            14
+          ],
+          "actual": [
+            1317,
+            895,
+            881,
+            14
+          ],
+          "candidateVotes": [
+            443,
+            438
+          ]
+        },
+        "finalRuntimeException": [
+          {
+            "id": "mayor:10009",
+            "opening": [
+              551747,
+              371358,
+              362473,
+              8885
+            ],
+            "actual": [
+              551747,
+              null,
+              362450,
+              null
+            ],
+            "cand": [
+              [
+                "2",
+                178188,
+                false
+              ],
+              [
+                "3",
+                178338,
+                true
+              ],
+              [
+                "1",
+                3110,
+                false
+              ],
+              [
+                "4",
+                2814,
+                false
+              ]
+            ],
+            "basis": "certified_recount",
+            "townPreserved": true
+          },
+          {
+            "id": "mayor:10015",
+            "opening": [
+              264472,
+              169944,
+              167302,
+              2642
+            ],
+            "actual": [
+              264472,
+              null,
+              166961,
+              2993
+            ],
+            "cand": [
+              [
+                "3",
+                62786,
+                true
+              ],
+              [
+                "4",
+                621,
+                false
+              ],
+              [
+                "2",
+                62548,
+                false
+              ],
+              [
+                "1",
+                41006,
+                false
+              ]
+            ],
+            "basis": "certified_recount",
+            "townPreserved": true
+          }
+        ],
+        "countsAreOriginalOpeningNotLatestTotals": true
+      },
+      "remainingTasks": [
+        "49133034a244d72e9de47afe",
+        "6d62b926e4431d27f278e8e2",
+        "c11edbe1da2058a049d2b48e",
+        "ece5cc77e8a491c7d3267a0d",
+        "2e088863097e3fa5c5685346",
+        "57a99a7c64dd00352be2acfc",
+        "4cae4908bab6afd8e4c9f974",
+        "f5cca0c03290dbcc81b31e9b",
+        "edb1760194e5b5656d52814c",
+        "fef8e45b27226a7b9eb99e4d",
+        "2ec4e343a652d6b3feae9e7e",
+        "5b784766b09526b0a0b795dd",
+        "49cb45b43baecef6d210ce8a",
+        "7c52992d47dbcf87ef801e6d",
+        "2fad1fcd77d030571e6c144f",
+        "f86d5500e8508c3d1edb9907",
+        "d058f6e89bb419b0d1aee4c3",
+        "e785849294bfbc537812d029",
+        "16bece6e03686d10497a423d",
+        "b5c53017be3590ee74415dcb",
+        "5714da455625b072d1a239c4",
+        "8673ec266bf3f9d12a4a9626",
+        "082c7fa616b759718ff4d045",
+        "0a98f0410e566b691bfad9fd",
+        "fadff953f4234e4da3b29d5a",
+        "fe05e79d2ef47687b55d3666",
+        "0b3410541f7b7459e895834e",
+        "d6d6943ac84abc938c8b85ab",
+        "020540e0b515be8251c468a9",
+        "c789612f91674567831791f5",
+        "1b43d7c503bce104be65e73d",
+        "40418e7969c30dd07f4560c3",
+        "0f1847d8218692c9dcc9f3ae",
+        "cfa835d9892af5869bcf04e3",
+        "2b3f9997362043924bec86a3",
+        "cf7535204915e6931a2ca4b7",
+        "bcc183d09f2af392182fd2ae",
+        "ff278d27c710741280947650",
+        "093ec373177b2253ef2990b1",
+        "8ecf6e5bc54f2fd1ce66fe0d",
+        "5f815539ce85d6fcf8d97fe4",
+        "5ff8b431cc3530fb0e3ed63a",
+        "0402125f1a28538000ec9cf9",
+        "35ee55bb1457be8502dc22e5",
+        "3bbaf37b9f5170c8236cf5b7",
+        "65889c9345603c30233ebebc",
+        "294f31b254775f383ad4a39a",
+        "8d4bdcff1a5c2c639aff971a",
+        "0faa76a6b5c1059d4e10e501",
+        "fe0a48853678c10f79c2961f",
+        "4a038094ea0f36473e889e85",
+        "f5a476cb9613944a07a6fd7f",
+        "24c59c9a2d5d408788f22f42",
+        "6b7d30c47656893b5be6ee11",
+        "c4a33256df239d42c56bca7f",
+        "cf44176c2227a4cc6f32209b"
+      ],
+      "disposition": "129行来源实际已采用。东引原建议两值早已上线，不重复入库；大同初开保留且12-14公告及法院重计为现行值。云林、花莲县级12-18重计覆盖初开票，下级和缺项不逆推。3份SD直取503仅从SHA不变原档重放，其他25份本轮直取精确。"
+    },
+    {
+      "pr": 363,
+      "prUrl": "https://github.com/AlexWei2048/taiwan-map-painter/pull/363",
+      "head": "e75591a5b284f0d34037ab3e42687bca97f302fd",
+      "closedState": "closed",
+      "merged": false,
+      "formalBaseline": "34c3671c0effd89e228353195ea2248f3c4df147",
+      "historyFiles": [
+        {
+          "path": "reports/research-handoffs/20261207-kinmen2026-council-county-original.md",
+          "headBlob": "2602cb3e92309a996c9a4d8a5d9cfa32d7204ccc",
+          "mainBlob": "2602cb3e92309a996c9a4d8a5d9cfa32d7204ccc",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json",
+          "headBlob": "80fa61175799d73d25d967bd35759f903f1498c2",
+          "mainBlob": "80fa61175799d73d25d967bd35759f903f1498c2",
+          "contentEqual": true
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-council-county-original/verify.py",
+          "headBlob": "b392b2f7455c9bd4c21d557384cafb98c59d861f",
+          "mainBlob": "b392b2f7455c9bd4c21d557384cafb98c59d861f",
+          "contentEqual": true
+        }
+      ],
+      "adoptionScope": "narrow_existing_fields_live_verified",
+      "formalNewRecords": 0,
+      "fieldsAdded": 0,
+      "coreScopeChanges": 0,
+      "mapsAdded": 0,
+      "originalEvidence": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/dc1af90a-5caa-4352-a92e-02e00a48c932.pdf",
+          "sha256": "2609db6713acd64552435018b295e56d7c508cc66bd292dec16d95fa8f60dbb1",
+          "pdfPages": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "replay": {
+            "directSHAEqual": true,
+            "decodedPDF": true,
+            "parsedByFixedOriginalParser": true
+          }
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/5470ed34-3512-4f7d-9739-02f33b371665.pdf",
+          "sha256": "cb862fbee9fb61d9a773fdcac02548db64ea61e75c70e5ebfecb64f4bd663658",
+          "pdfPages": [
+            2
+          ],
+          "replay": {
+            "directSHAEqual": true,
+            "decodedPDF": true,
+            "parsedByFixedOriginalParser": true
+          }
+        }
+      ],
+      "formalLive": [
+        {
+          "path": "assets/history-2026.json",
+          "sha256": "9ac37179a387a52deccdb828dd44c2e3190c48cd731173a5cdbf83c0b844793a",
+          "bytes": null,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-2026.json",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/assets/history-2026.json"
+        },
+        {
+          "path": "history-core.js",
+          "sha256": "3d9d88d302233b0870fcfe6f95e945a5e67ed19683ed2769c2eca3bc1701b73d",
+          "bytes": 67283,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/history-core.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/history-core.js"
+        },
+        {
+          "path": "history-2022.js",
+          "sha256": "3ed72150e3873295532caacd9f02939d9016b2b526a610d3040950cef99caaba",
+          "bytes": 283725,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/history-2022.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/history-2022.js"
+        },
+        {
+          "path": "history-local.js",
+          "sha256": "6001024d18c498841201af8236900d2adb32354c274ba1ac300ab04c6bead976",
+          "bytes": 148491,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/history-local.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/history-local.js"
+        },
+        {
+          "path": "history-query-cache.js",
+          "sha256": "1b0a6991f4dc06d59136a1f323cd314dc9ff748fce92d4c6d207fa9e9ab4dbd3",
+          "bytes": 2260,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/history-query-cache.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/history-query-cache.js"
+        },
+        {
+          "path": "assets/opencc.js",
+          "sha256": "dd83e327be1845bf30cae59b5c4a365f2ea883fcf4934080caf340e356243707",
+          "bytes": 69931,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/opencc.js",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/assets/opencc.js"
+        },
+        {
+          "path": "sources/election-2026/results-staging/council-town-st-remaining-20261204.json",
+          "sha256": "66f2e4daedb710e57bfd61ca8ba2953e66c3baf7f0c025700ec8556bc6998b0a",
+          "bytes": 81905,
+          "exact": true,
+          "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/election-2026/results-staging/council-town-st-remaining-20261204.json",
+          "base": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/34c3671c0effd89e228353195ea2248f3c4df147/sources/election-2026/results-staging/council-town-st-remaining-20261204.json"
+        }
+      ],
+      "scope": {
+        "office": "council",
+        "date": "2026-11-28",
+        "county": "金门县",
+        "districts": 3,
+        "towns": 6,
+        "precincts": 101
+      },
+      "exactChecks": {
+        "countyAndDistricts": {
+          "county_total": {
+            "registered_voters": 121059,
+            "ballots_cast": 46750,
+            "valid_votes": 45668,
+            "invalid_votes": 1082
+          },
+          "01": {
+            "registered_voters": 66077,
+            "ballots_cast": 25055,
+            "valid_votes": 24523,
+            "invalid_votes": 532
+          },
+          "02": {
+            "registered_voters": 44102,
+            "ballots_cast": 17480,
+            "valid_votes": 17007,
+            "invalid_votes": 473
+          },
+          "03": {
+            "registered_voters": 10880,
+            "ballots_cast": 4215,
+            "valid_votes": 4138,
+            "invalid_votes": 77
+          }
+        },
+        "townCandidateVotes": 83,
+        "districtCandidateVotes": 34,
+        "townProfiles": 6,
+        "districtProfiles": 3,
+        "coreStatFields": 36,
+        "pdf3StationParseCount": 101,
+        "pdf8PhysicalPage": 2,
+        "towns": [
+          {
+            "town": "金城镇",
+            "n": 19,
+            "exact": true,
+            "stats": [
+              35242,
+              13328,
+              13039,
+              289
+            ],
+            "expected": {
+              "registered_voters": 35242,
+              "ballots_cast": 13328,
+              "valid_votes": 13039,
+              "invalid_votes": 289
+            }
+          },
+          {
+            "town": "金宁乡",
+            "n": 19,
+            "exact": true,
+            "stats": [
+              30314,
+              11656,
+              11414,
+              242
+            ],
+            "expected": {
+              "registered_voters": 30314,
+              "ballots_cast": 11656,
+              "valid_votes": 11414,
+              "invalid_votes": 242
+            }
+          },
+          {
+            "town": "乌坵乡",
+            "n": 19,
+            "exact": true,
+            "stats": [
+              521,
+              71,
+              70,
+              1
+            ],
+            "expected": {
+              "registered_voters": 521,
+              "ballots_cast": 71,
+              "valid_votes": 70,
+              "invalid_votes": 1
+            }
+          },
+          {
+            "town": "金湖镇",
+            "n": 11,
+            "exact": true,
+            "stats": [
+              26310,
+              10505,
+              10197,
+              308
+            ],
+            "expected": {
+              "registered_voters": 26310,
+              "ballots_cast": 10505,
+              "valid_votes": 10197,
+              "invalid_votes": 308
+            }
+          },
+          {
+            "town": "金沙镇",
+            "n": 11,
+            "exact": true,
+            "stats": [
+              17792,
+              6975,
+              6810,
+              165
+            ],
+            "expected": {
+              "registered_voters": 17792,
+              "ballots_cast": 6975,
+              "valid_votes": 6810,
+              "invalid_votes": 165
+            }
+          },
+          {
+            "town": "烈屿乡",
+            "n": 4,
+            "exact": true,
+            "stats": [
+              10880,
+              4215,
+              4138,
+              77
+            ],
+            "expected": {
+              "registered_voters": 10880,
+              "ballots_cast": 4215,
+              "valid_votes": 4138,
+              "invalid_votes": 77
+            }
+          }
+        ],
+        "runtime": {
+          "executable": "history-local.js.loadCouncilTownArchive",
+          "sourceAsset": "sources/election-2026/results-staging/council-town-st-remaining-20261204.json",
+          "rows": 83,
+          "profiles": 6,
+          "contests": [
+            {
+              "id": "council:09020:01",
+              "rows": 57,
+              "town_profiles": [
+                {
+                  "town": "金城镇",
+                  "registered_voters": 35242,
+                  "ballots_cast": 13328,
+                  "valid_votes": 13039,
+                  "invalid_votes": 289,
+                  "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/09020010000000000.html",
+                  "source_sha256": "a5810997b113f275c5cc1fe54421c903a0fd6f224b39139d7c49283d3f7af89f"
+                },
+                {
+                  "town": "金宁乡",
+                  "registered_voters": 30314,
+                  "ballots_cast": 11656,
+                  "valid_votes": 11414,
+                  "invalid_votes": 242,
+                  "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/09020010000000000.html",
+                  "source_sha256": "a5810997b113f275c5cc1fe54421c903a0fd6f224b39139d7c49283d3f7af89f"
+                },
+                {
+                  "town": "乌坵乡",
+                  "registered_voters": 521,
+                  "ballots_cast": 71,
+                  "valid_votes": 70,
+                  "invalid_votes": 1,
+                  "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/09020010000000000.html",
+                  "source_sha256": "a5810997b113f275c5cc1fe54421c903a0fd6f224b39139d7c49283d3f7af89f"
+                }
+              ],
+              "method": "reconciled_snapshot"
+            },
+            {
+              "id": "council:09020:02",
+              "rows": 22,
+              "town_profiles": [
+                {
+                  "town": "金沙镇",
+                  "registered_voters": 17792,
+                  "ballots_cast": 6975,
+                  "valid_votes": 6810,
+                  "invalid_votes": 165,
+                  "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/09020020000000000.html",
+                  "source_sha256": "19983874d0e29e9e59b254d0de4c4be99b8100a1fe0e72b20b9c250d50b3e36d"
+                },
+                {
+                  "town": "金湖镇",
+                  "registered_voters": 26310,
+                  "ballots_cast": 10505,
+                  "valid_votes": 10197,
+                  "invalid_votes": 308,
+                  "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/09020020000000000.html",
+                  "source_sha256": "19983874d0e29e9e59b254d0de4c4be99b8100a1fe0e72b20b9c250d50b3e36d"
+                }
+              ],
+              "method": "reconciled_snapshot"
+            },
+            {
+              "id": "council:09020:03",
+              "rows": 4,
+              "town_profiles": [
+                {
+                  "town": "烈屿乡",
+                  "registered_voters": 10880,
+                  "ballots_cast": 4215,
+                  "valid_votes": 4138,
+                  "invalid_votes": 77,
+                  "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/09020030000000000.html",
+                  "source_sha256": "64eda9bf1d32e1f19def251cdde2db78247d741e3be6de7df90ef503be12831b"
+                }
+              ],
+              "method": "contained_town_scope_identity"
+            }
+          ]
+        }
+      },
+      "remainingTasks": [
+        "40f55dda09d013b0ab47e60d",
+        "8ccc02aacf0c8c8c2a507672",
+        "c4130db547caf7ca04ea1ba2"
+      ],
+      "disposition": "地方PDF及逐站票数重新解析，正式实际采用的同范围83乡镇、34选区票格及36四项统计均一致；实际运行时使用中选会原表，金门县选委会原PDF仅交叉核验，不将其称作新引用/新数据；法定边界、身份、当选及三源其余缺口不触动。"
+    }
+  ]
+}

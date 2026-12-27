@@ -1,0 +1,1357 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+  "preparedCandidate": "b41b794633bf7fc503f2bfedfacf375f51c52ee2",
+  "status": "候选回执草案；正式生成保护合并线上前不可作为新增上线计数；既有窄范围已实际在线复核。",
+  "existingReceiptCompatibility": {
+    "proof": "reports/research-handoffs/20261227-b41-90-existing-coverage-local-receipt-compatibility.json",
+    "blob": "fe853931dbdc306786610141ab55da6d2c0033f0",
+    "coveragePins": 90,
+    "localPins": 32,
+    "oldStaleCoverageHold": 47
+  },
+  "generatedQueueHandling": "当前队列仍是5452/101/26641/175；先独立生成实际队列并保留各scope原剩余taskId。主Chat两核心候选拟解决2 independent_roster（0a2b17e749f7702304ed8f9c、ffa83b18527d546ced0cc728），金门拟解决 8ccc02aacf0c8c8c2a507672；只有实际审计证明才能从本回执remaining/retained移除，同时新task保留并记录受影响范围。全部其他现有任务、历史研究ID不改，旧47 stale保持不动。",
+  "verifiedExistingClosedPRs": [
+    89,
+    90,
+    91,
+    358,
+    361,
+    363
+  ],
+  "receipts": [
+    {
+      "number": 358,
+      "head": "8ac96f94625942fc3bdf965fad70e5234432b466",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-358-actual-adoption-replay",
+      "reviewedAtMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:358:original-delivery"
+      ],
+      "remaining": [
+        "8ccc02aacf0c8c8c2a507672",
+        "1b0092b4cc9ac243e8c5d1b4",
+        "a187f86f28da81fb6474e6e3",
+        "53120929cfb0e527c3f5bdc6",
+        "eb79aa34b5984645e6797727",
+        "0a8815e5c76156987e211805",
+        "1db21eb3f73328ecea549caf",
+        "57570fb0b25938cc349c9530",
+        "a3619577574831a4e04fbb74",
+        "f17d9d0aa0b8aefce41dd482",
+        "991512e01af0128271c502e1",
+        "4c525a1e8f855ac64ab9174d",
+        "f7fa18748f9c1f5621d72a69",
+        "56f10b72daa3a7f7c3ac46bd",
+        "3beff32ead8bb3c9c160990d",
+        "83bc81174dcac20a5a933595",
+        "320a397d7c7186bc19fe93e8"
+      ],
+      "retainedTaskKeys": [
+        "8ccc02aacf0c8c8c2a507672",
+        "1b0092b4cc9ac243e8c5d1b4",
+        "a187f86f28da81fb6474e6e3",
+        "53120929cfb0e527c3f5bdc6",
+        "eb79aa34b5984645e6797727",
+        "0a8815e5c76156987e211805",
+        "1db21eb3f73328ecea549caf",
+        "57570fb0b25938cc349c9530",
+        "a3619577574831a4e04fbb74",
+        "f17d9d0aa0b8aefce41dd482",
+        "991512e01af0128271c502e1",
+        "4c525a1e8f855ac64ab9174d",
+        "f7fa18748f9c1f5621d72a69",
+        "56f10b72daa3a7f7c3ac46bd",
+        "3beff32ead8bb3c9c160990d",
+        "83bc81174dcac20a5a933595",
+        "320a397d7c7186bc19fe93e8"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-2026-council-post-election-turnout.md",
+          "blob": "86440a43de7baf2746c039c9060fc51a8340b843",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-council-post-election-turnout/district-turnout.json",
+          "blob": "9cf0b13f96ce3a9808b213a1a62f70e3d99db1ce",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-council-post-election-turnout/verify.py",
+          "blob": "50a21368356a9d59a152bac4c895d12e9acc9705",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-council-post-election-turnout/cec-overviews.zip",
+          "blob": "f74187c0b83ea43ee002b21bd176fc749b9f4a97",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "kind": "production"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-2022.js",
+          "blob": "561a5828d1840448dc5a06adc2ce1d55595944ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-cec-2026-recount.js",
+          "blob": "b65873692a9532731e60d3e986a78cef954bd096",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+          "blob": "ea71b77bae31173f5cbb40bccfb76ce2f2c5e682",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-post1409-pr358-361-363-actual-scope-revalidation.json",
+          "blob": "2c546fd46200e5bbae87e5911698fd548b71f291",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-b41-90-existing-coverage-local-receipt-compatibility.json",
+          "blob": "fe853931dbdc306786610141ab55da6d2c0033f0",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1409,
+        "releaseHead": "9ec0e095ecf8e74ee39aea14fb1fb255e369d9ec",
+        "mergeSha": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "regressionRun": 52082436098,
+        "visualRun": 52082436112,
+        "pagesRun": 52084485289,
+        "verifyLiveRun": 52084487118,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+      "exclusions": [
+        "161行四项选后原表已正式引用，初开快照166行全部复验。台中D4以12-18重行审定运行时数据优先，初开原表保留；来源任务其他身份、三源、地域、地图和完整度范围不据此关。",
+        "核验以前正式使用范围，不重复计新增；法定边界、其余来源与未公布下级重计数据保留。"
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "actual current narrow original records; later certified recount overrides opening values",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 361,
+      "head": "26a8efa5e92bbb5239ac8cdcdb42e3c7e2f36d45",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-361-actual-adoption-replay",
+      "reviewedAtMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:361:original-delivery"
+      ],
+      "remaining": [
+        "49133034a244d72e9de47afe",
+        "6d62b926e4431d27f278e8e2",
+        "c11edbe1da2058a049d2b48e",
+        "ece5cc77e8a491c7d3267a0d",
+        "2e088863097e3fa5c5685346",
+        "57a99a7c64dd00352be2acfc",
+        "4cae4908bab6afd8e4c9f974",
+        "f5cca0c03290dbcc81b31e9b",
+        "edb1760194e5b5656d52814c",
+        "fef8e45b27226a7b9eb99e4d",
+        "2ec4e343a652d6b3feae9e7e",
+        "5b784766b09526b0a0b795dd",
+        "49cb45b43baecef6d210ce8a",
+        "7c52992d47dbcf87ef801e6d",
+        "2fad1fcd77d030571e6c144f",
+        "f86d5500e8508c3d1edb9907",
+        "d058f6e89bb419b0d1aee4c3",
+        "e785849294bfbc537812d029",
+        "16bece6e03686d10497a423d",
+        "b5c53017be3590ee74415dcb",
+        "5714da455625b072d1a239c4",
+        "8673ec266bf3f9d12a4a9626",
+        "082c7fa616b759718ff4d045",
+        "0a98f0410e566b691bfad9fd",
+        "fadff953f4234e4da3b29d5a",
+        "fe05e79d2ef47687b55d3666",
+        "0b3410541f7b7459e895834e",
+        "d6d6943ac84abc938c8b85ab",
+        "020540e0b515be8251c468a9",
+        "c789612f91674567831791f5",
+        "1b43d7c503bce104be65e73d",
+        "40418e7969c30dd07f4560c3",
+        "0f1847d8218692c9dcc9f3ae",
+        "cfa835d9892af5869bcf04e3",
+        "2b3f9997362043924bec86a3",
+        "cf7535204915e6931a2ca4b7",
+        "bcc183d09f2af392182fd2ae",
+        "ff278d27c710741280947650",
+        "093ec373177b2253ef2990b1",
+        "8ecf6e5bc54f2fd1ce66fe0d",
+        "5f815539ce85d6fcf8d97fe4",
+        "5ff8b431cc3530fb0e3ed63a",
+        "0402125f1a28538000ec9cf9",
+        "35ee55bb1457be8502dc22e5",
+        "3bbaf37b9f5170c8236cf5b7",
+        "65889c9345603c30233ebebc",
+        "294f31b254775f383ad4a39a",
+        "8d4bdcff1a5c2c639aff971a",
+        "0faa76a6b5c1059d4e10e501",
+        "fe0a48853678c10f79c2961f",
+        "4a038094ea0f36473e889e85",
+        "f5a476cb9613944a07a6fd7f",
+        "24c59c9a2d5d408788f22f42",
+        "6b7d30c47656893b5be6ee11",
+        "c4a33256df239d42c56bca7f",
+        "cf44176c2227a4cc6f32209b"
+      ],
+      "retainedTaskKeys": [
+        "49133034a244d72e9de47afe",
+        "6d62b926e4431d27f278e8e2",
+        "c11edbe1da2058a049d2b48e",
+        "ece5cc77e8a491c7d3267a0d",
+        "2e088863097e3fa5c5685346",
+        "57a99a7c64dd00352be2acfc",
+        "4cae4908bab6afd8e4c9f974",
+        "f5cca0c03290dbcc81b31e9b",
+        "edb1760194e5b5656d52814c",
+        "fef8e45b27226a7b9eb99e4d",
+        "2ec4e343a652d6b3feae9e7e",
+        "5b784766b09526b0a0b795dd",
+        "49cb45b43baecef6d210ce8a",
+        "7c52992d47dbcf87ef801e6d",
+        "2fad1fcd77d030571e6c144f",
+        "f86d5500e8508c3d1edb9907",
+        "d058f6e89bb419b0d1aee4c3",
+        "e785849294bfbc537812d029",
+        "16bece6e03686d10497a423d",
+        "b5c53017be3590ee74415dcb",
+        "5714da455625b072d1a239c4",
+        "8673ec266bf3f9d12a4a9626",
+        "082c7fa616b759718ff4d045",
+        "0a98f0410e566b691bfad9fd",
+        "fadff953f4234e4da3b29d5a",
+        "fe05e79d2ef47687b55d3666",
+        "0b3410541f7b7459e895834e",
+        "d6d6943ac84abc938c8b85ab",
+        "020540e0b515be8251c468a9",
+        "c789612f91674567831791f5",
+        "1b43d7c503bce104be65e73d",
+        "40418e7969c30dd07f4560c3",
+        "0f1847d8218692c9dcc9f3ae",
+        "cfa835d9892af5869bcf04e3",
+        "2b3f9997362043924bec86a3",
+        "cf7535204915e6931a2ca4b7",
+        "bcc183d09f2af392182fd2ae",
+        "ff278d27c710741280947650",
+        "093ec373177b2253ef2990b1",
+        "8ecf6e5bc54f2fd1ce66fe0d",
+        "5f815539ce85d6fcf8d97fe4",
+        "5ff8b431cc3530fb0e3ed63a",
+        "0402125f1a28538000ec9cf9",
+        "35ee55bb1457be8502dc22e5",
+        "3bbaf37b9f5170c8236cf5b7",
+        "65889c9345603c30233ebebc",
+        "294f31b254775f383ad4a39a",
+        "8d4bdcff1a5c2c639aff971a",
+        "0faa76a6b5c1059d4e10e501",
+        "fe0a48853678c10f79c2961f",
+        "4a038094ea0f36473e889e85",
+        "f5a476cb9613944a07a6fd7f",
+        "24c59c9a2d5d408788f22f42",
+        "6b7d30c47656893b5be6ee11",
+        "c4a33256df239d42c56bca7f",
+        "cf44176c2227a4cc6f32209b"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-2026-mayor-township-post-election-turnout.md",
+          "blob": "a8df54693e6758b4881973667b87a890d50d56c8",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/sources.json",
+          "blob": "c73090b246a44c515c37f39baaa8f5fcb01aeb27",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/turnout-evidence.csv",
+          "blob": "d39193fe4d4d3095fda1e3353dcbc8cdfe07aeee",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/verify.py",
+          "blob": "a8663dd6de472c29a5ae14dbb89df1b92aeb5574",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/cec-overviews.zip",
+          "blob": "27d2359d17600291f0fb79d119e32a90a19fd415",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "kind": "production"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-2022.js",
+          "blob": "561a5828d1840448dc5a06adc2ce1d55595944ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-cec-2026-recount.js",
+          "blob": "b65873692a9532731e60d3e986a78cef954bd096",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+          "blob": "ea71b77bae31173f5cbb40bccfb76ce2f2c5e682",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-post1409-pr358-361-363-actual-scope-revalidation.json",
+          "blob": "2c546fd46200e5bbae87e5911698fd548b71f291",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-b41-90-existing-coverage-local-receipt-compatibility.json",
+          "blob": "fe853931dbdc306786610141ab55da6d2c0033f0",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1409,
+        "releaseHead": "9ec0e095ecf8e74ee39aea14fb1fb255e369d9ec",
+        "mergeSha": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "regressionRun": 52082436098,
+        "visualRun": 52082436112,
+        "pagesRun": 52084485289,
+        "verifyLiveRun": 52084487118,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+      "exclusions": [
+        "129行来源实际已采用。东引原建议两值早已上线，不重复入库；大同初开保留且12-14公告及法院重计为现行值。云林、花莲县级12-18重计覆盖初开票，下级和缺项不逆推。3份SD直取503仅从SHA不变原档重放，其他25份本轮直取精确。",
+        "核验以前正式使用范围，不重复计新增；法定边界、其余来源与未公布下级重计数据保留。"
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "actual current narrow original records; later certified recount overrides opening values",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 363,
+      "head": "e75591a5b284f0d34037ab3e42687bca97f302fd",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-363-actual-adoption-replay",
+      "reviewedAtMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:363:original-delivery"
+      ],
+      "remaining": [
+        "8ccc02aacf0c8c8c2a507672",
+        "c4130db547caf7ca04ea1ba2"
+      ],
+      "retainedTaskKeys": [
+        "8ccc02aacf0c8c8c2a507672",
+        "c4130db547caf7ca04ea1ba2"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-kinmen2026-council-county-original.md",
+          "blob": "2602cb3e92309a996c9a4d8a5d9cfa32d7204ccc",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json",
+          "blob": "80fa61175799d73d25d967bd35759f903f1498c2",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-council-county-original/verify.py",
+          "blob": "b392b2f7455c9bd4c21d557384cafb98c59d861f",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "kind": "production"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-2022.js",
+          "blob": "561a5828d1840448dc5a06adc2ce1d55595944ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-local.js",
+          "blob": "8f4224598aec145204feb3ccdbcd45bd1133b775",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/election-2026/results-staging/council-town-st-remaining-20261204.json",
+          "blob": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+          "kind": "production"
+        },
+        {
+          "path": "history-cec-2026-recount.js",
+          "blob": "b65873692a9532731e60d3e986a78cef954bd096",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+          "blob": "ea71b77bae31173f5cbb40bccfb76ce2f2c5e682",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-post1409-pr358-361-363-actual-scope-revalidation.json",
+          "blob": "2c546fd46200e5bbae87e5911698fd548b71f291",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-b41-90-existing-coverage-local-receipt-compatibility.json",
+          "blob": "fe853931dbdc306786610141ab55da6d2c0033f0",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1409,
+        "releaseHead": "9ec0e095ecf8e74ee39aea14fb1fb255e369d9ec",
+        "mergeSha": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "regressionRun": 52082436098,
+        "visualRun": 52082436112,
+        "pagesRun": 52084485289,
+        "verifyLiveRun": 52084487118,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+      "exclusions": [
+        "地方PDF及逐站票数重新解析，正式实际采用的同范围83乡镇、34选区票格及36四项统计均一致；实际运行时使用中选会原表，金门县选委会原PDF仅交叉核验，不将其称作新引用/新数据；法定边界、身份、当选及三源其余缺口不触动。",
+        "核验以前正式使用范围，不重复计新增；法定边界、其余来源与未公布下级重计数据保留。"
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "actual current narrow original records; later certified recount overrides opening values",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 89,
+      "head": "f27f646eff858da089c5410552dbb3b4a33d7d75",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-89-actual-adoption-replay",
+      "reviewedAtMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:89:original-delivery"
+      ],
+      "remaining": [
+        "4fa25bee58c7d410ead4a5c8",
+        "05f9177eeab460bd034afca8",
+        "21d6ee107ee38d73729f3dd3",
+        "9f0bc420a65890f083bcecc6",
+        "adedef5d4b3a26bd00283693",
+        "b352f68042f3691b1f158f52",
+        "37db20aba4674d1c7ee20e3a"
+      ],
+      "retainedTaskKeys": [
+        "4fa25bee58c7d410ead4a5c8",
+        "05f9177eeab460bd034afca8",
+        "21d6ee107ee38d73729f3dd3",
+        "9f0bc420a65890f083bcecc6",
+        "adedef5d4b3a26bd00283693",
+        "b352f68042f3691b1f158f52",
+        "37db20aba4674d1c7ee20e3a"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1996-assembly-changhua-incumbency.md",
+          "blob": "ca04baa3408caecb683486dd80e8c792c676de2a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.csv",
+          "blob": "a4d7b1a59be93be6fad7d36bd9258753d5dfa07d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+          "blob": "e46a160e803661d1d39f954083906623351bb852"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/extract.py",
+          "blob": "f4f8536f973c3256c20b342ac7bdd5b75371d597"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/nccu-town-vote-crosscheck.csv",
+          "blob": "29963ad186aa106ec5ee9a2fa0b4e299c6261d8c"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-1996-assembly-nccu-town-verification.json",
+          "blob": "ccb000eef60ed686fe914d8460fe0f032408b11f"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+          "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-89-90-91-adoption-replay.json",
+          "blob": "94d155f155597d54124063f26209eb93b4f8d0cb"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-b41-90-existing-coverage-local-receipt-compatibility.json",
+          "blob": "fe853931dbdc306786610141ab55da6d2c0033f0",
+          "kind": "audit"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-89-90-91-adoption-replay.json",
+      "exclusions": [
+        "25 identity rows, 2 direct incumbents and 160 town printed votes existing; remaining candidate party and election-day status unresolved."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      },
+      "draftRelease": "Root to add protected exact main SHA and independently verified release metadata; do not merge draft as-is",
+      "release": {
+        "releasePR": 1409,
+        "releaseHead": "9ec0e095ecf8e74ee39aea14fb1fb255e369d9ec",
+        "mergeSha": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "regressionRun": 52082436098,
+        "visualRun": 52082436112,
+        "pagesRun": 52084485289,
+        "verifyLiveRun": 52084487118,
+        "status": "success"
+      }
+    },
+    {
+      "number": 90,
+      "head": "edcda16a01dce6e5d41a43611b7e6e8bc6f4bfae",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-90-actual-adoption-replay",
+      "reviewedAtMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:90:original-delivery"
+      ],
+      "remaining": [
+        "4d74b79120be3ffd2f376cec",
+        "c17fbd608d65e272762d8024",
+        "000ea642143e94f9d7f6b970",
+        "176cd2728d256b57f2df8e6c",
+        "3ab9264a559c7e8698222678",
+        "6f3b9ce39e6a3cd955605ac9",
+        "783e058aa5e10836813c44fd",
+        "82ae6434651e160abcac6bd9",
+        "8618a0756fb273e3b77c5a76",
+        "a98e38df58faec0392d62953",
+        "b755977c9bcd4255dfceff51",
+        "d81ec90eeccf1bb3911e20f5",
+        "e5b484fa4d8e51f55daefd1d",
+        "2844a0eae17bbf9b5c4c8155",
+        "9ede648e7aee465fc44761cb",
+        "cb71ba57b7f814b070f95427"
+      ],
+      "retainedTaskKeys": [
+        "4d74b79120be3ffd2f376cec",
+        "c17fbd608d65e272762d8024",
+        "000ea642143e94f9d7f6b970",
+        "176cd2728d256b57f2df8e6c",
+        "3ab9264a559c7e8698222678",
+        "6f3b9ce39e6a3cd955605ac9",
+        "783e058aa5e10836813c44fd",
+        "82ae6434651e160abcac6bd9",
+        "8618a0756fb273e3b77c5a76",
+        "a98e38df58faec0392d62953",
+        "b755977c9bcd4255dfceff51",
+        "d81ec90eeccf1bb3911e20f5",
+        "e5b484fa4d8e51f55daefd1d",
+        "2844a0eae17bbf9b5c4c8155",
+        "9ede648e7aee465fc44761cb",
+        "cb71ba57b7f814b070f95427"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1996-assembly-tainan-regional-evidence.md",
+          "blob": "fac0b908abad0e6fcffbd022b66cef795c5a7267"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.csv",
+          "blob": "71daf5d798f593dafb31684f8f125936edf66049"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+          "blob": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/extract.py",
+          "blob": "e86311fa98c246286144244e38c9d5b5e71443f3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/nccu-town-vote-crosscheck.csv",
+          "blob": "5baec3654a6c820e4692fc31b316df7cf03f0110"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-1996-assembly-nccu-town-verification.json",
+          "blob": "ccb000eef60ed686fe914d8460fe0f032408b11f"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+          "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-89-90-91-adoption-replay.json",
+          "blob": "94d155f155597d54124063f26209eb93b4f8d0cb"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-b41-90-existing-coverage-local-receipt-compatibility.json",
+          "blob": "fe853931dbdc306786610141ab55da6d2c0033f0",
+          "kind": "audit"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-89-90-91-adoption-replay.json",
+      "exclusions": [
+        "33 identity rows, 2 direct incumbents and 330 existing printed town votes; identity variant and party blanks retained."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      },
+      "draftRelease": "Root to add protected exact main SHA and independently verified release metadata; do not merge draft as-is",
+      "release": {
+        "releasePR": 1409,
+        "releaseHead": "9ec0e095ecf8e74ee39aea14fb1fb255e369d9ec",
+        "mergeSha": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "regressionRun": 52082436098,
+        "visualRun": 52082436112,
+        "pagesRun": 52084485289,
+        "verifyLiveRun": 52084487118,
+        "status": "success"
+      }
+    },
+    {
+      "number": 91,
+      "head": "6d70978b0eb74c116596b7f4733c8e5fcdab097f",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-91-actual-adoption-replay",
+      "reviewedAtMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:91:original-delivery"
+      ],
+      "remaining": [
+        "016cdcaf2c9acd8e91f423ed",
+        "2a65222ba787ac3010ba7344",
+        "4d74b79120be3ffd2f376cec",
+        "4fa25bee58c7d410ead4a5c8",
+        "c17fbd608d65e272762d8024",
+        "217b88b94b51c0b69cbaf500",
+        "228c56abb239535b7875f0e0",
+        "27c8bda88942d69c9a8dd8a1",
+        "6d8610706f42ea2569fb3eda",
+        "833b10d06954187f952d88d9",
+        "84b85c47d729231780f62426",
+        "a93b80b06840b67ce1208b4b",
+        "c4af3dcfb55b4a2bbcdb7330",
+        "000ea642143e94f9d7f6b970",
+        "0181c5a7d2bab7f5495e4dac",
+        "04968a63fac6f09f63e8cb67",
+        "04ad96e409062b0fe46fb551",
+        "05f9177eeab460bd034afca8",
+        "09bbe780b447845f19428d18",
+        "0a99cec2dc6d42899b24bd6c",
+        "0cc4150c1d9770fff69b4582",
+        "0d3a374cd13c0f0bcb4b30fa",
+        "0e5b66b2e8d922d40ae8042b",
+        "0edbaea62f923a101be8f451",
+        "134101bc6aee80e0b00baf09",
+        "176cd2728d256b57f2df8e6c",
+        "189ea2099c4b80c15e8f2bd5",
+        "1903465f51f1f50c0c870537",
+        "1ba5939685174332d6111ec3",
+        "1c4a954dd6f79d4ffcc65bac",
+        "1cf983125fa9f603ad2ee56f",
+        "1d03a88fae48b50acfc553fa",
+        "21d6ee107ee38d73729f3dd3",
+        "2621432ddd3564925ce7a94d",
+        "27de2d96e5045c35d47d8a23",
+        "2d0046c4b389e798742dfd40",
+        "2d98289ed790ef9e2dba0720",
+        "2f45a9f884ed640910d1952e",
+        "36cf493e019550138b381d4a",
+        "374f26700664c2484dc2432b",
+        "3ab9264a559c7e8698222678",
+        "3cdadd7af4f1b3b900d78cca",
+        "3d9ceb933e93b1faf1e9d5d6",
+        "3e07c72dcc96322d399ed8b3",
+        "3f348396c6a4b0ccf03ea662",
+        "3f5f1dbabcc93af51964b6f7",
+        "451233b1788dbcd53c3d2539",
+        "4593af481941aeaeaa14e654",
+        "48cbd7de642f13909004f696",
+        "494e6b40c553f1ef9504bb8b",
+        "4af57d5d888aa3a5b812c06f",
+        "4ec02cf38cb362df83bdbc3f",
+        "57099cda56e25fac35382cd2",
+        "57e31be9268a1de0f7ef7498",
+        "644bc60c766daf31f667b6bb",
+        "65526f0f5eb71b59297a8402",
+        "6c62cce508385a21ab4384ad",
+        "6dad8fd00d5d4d31f084c24a",
+        "6f3b9ce39e6a3cd955605ac9",
+        "6f7db7d030a99cd2359be116",
+        "72d6375213dbc80bfa81f747",
+        "739002c06531326fdefde912",
+        "74c896dd21bdff2a06bcf9c3",
+        "7525ad7364bf99aa22e6e88e",
+        "77c4a0bac4e7570f40fd0324",
+        "783e058aa5e10836813c44fd",
+        "7958857cd0a767acd06ca45c",
+        "82ae6434651e160abcac6bd9",
+        "842d1b97b54fbec9432316a7",
+        "84f690a925d0aaba6abe8e28",
+        "8618a0756fb273e3b77c5a76",
+        "8949443b0e944ccb9f2e84f6",
+        "8d3cb63b9c5e88f67760bef6",
+        "9885976173b1fa23a8d0a99f",
+        "98c85efc9dc75428a334c8f1",
+        "9b2a9a5daa6b8785b6855f2f",
+        "9f0bc420a65890f083bcecc6",
+        "a0e111f9f57d5e51e820bc4c",
+        "a602ea1ee519eb818d7b8c0f",
+        "a6ea9ed58bd99a3beb6ae969",
+        "a6f9625de49d78815c2eb89a",
+        "a90d289eeeeac8cfb61788f9",
+        "a98ae654eb1fdf0edd64d82a",
+        "a98e38df58faec0392d62953",
+        "aa2d041ba9c1120f44222bfb",
+        "ab68cf18d985a19bd9b70540",
+        "adedef5d4b3a26bd00283693",
+        "b209bb955fc9fd405b06f977",
+        "b2f6788ea8d15adce6974916",
+        "b352f68042f3691b1f158f52",
+        "b3e223f45b4c3a45a6a1ecb0",
+        "b60f3fdad9b61d168b33b400",
+        "b755977c9bcd4255dfceff51",
+        "ba4ba57b45ec573e63d5abed",
+        "ba6fbab6b2a4c85fa5168d60",
+        "bfbecf851db3aa48047eb14b",
+        "c10edc25133b256d3a72c137",
+        "c22dbfbf91593482488cdb69",
+        "c4c1eb228fc9dd86ad5597af",
+        "c5c5fe7a33f110a8cc072b9d",
+        "c7aecb6fb52c60b1b493d033",
+        "c9a5842a74aee65b4430c0d9",
+        "c9aec0fdf75167cc897b9a08",
+        "c9b712757c7aed2c03033168",
+        "ca75254b7fcbe3882fe20e6c",
+        "cc0855cb58c3e427061ce4aa",
+        "cd774ab8089140110719518b",
+        "cde16418fc76b34d8e2be27d",
+        "d81ec90eeccf1bb3911e20f5",
+        "df7de1d0ed44a5b43483e3f4",
+        "e266960f0298d44fbeee02c0",
+        "e2a38e05431c2bf282c623ee",
+        "e4f0ff406ade1a1cdb0485be",
+        "e5200d5e63ac53078f1c094e",
+        "e5b484fa4d8e51f55daefd1d",
+        "e842f056f8d11d8ca598d5ea",
+        "f007677143b0f5f4955e99ab",
+        "f0d8c6eb7f9a6fd746ee61df",
+        "f1076935a22d868d7d4b7f62",
+        "f11f2ee2bb379a87a5ad56f5",
+        "f3072c0ad9c7288ae849ad91",
+        "f6f5cde6a7e9384ae4f0a9b1",
+        "fa7530d9ebc53a59c70b2a0d",
+        "fc050c85b1aed5a1e60630a6",
+        "fde5304421f0f2297893c996",
+        "00e798305e64a7dc76222e69",
+        "2844a0eae17bbf9b5c4c8155",
+        "37db20aba4674d1c7ee20e3a",
+        "3994bda15b3100fd2b2be9c4",
+        "3c99af440948a603b41bf5d4",
+        "41686ae7991bb6eaff0c51b0",
+        "605fe8c91838988e241fcb37",
+        "6d81f94f144d35b0dd28b592",
+        "702a8e45c208df2f8733893f",
+        "95071c69f6749ae75fde728a",
+        "95df8d77f72d8686b05ae11c",
+        "9ede648e7aee465fc44761cb",
+        "a3a7e45c0d1a88f0a558ad9f",
+        "a4e7ff741a43d3615edbe991",
+        "cb71ba57b7f814b070f95427",
+        "da8d9f96f6fa0081330ebc61",
+        "e0cebd1196c048a65b3a0614",
+        "e2d5b14f23f6ae00f44779af",
+        "e31936a0a4e8ec6e84d2f471"
+      ],
+      "retainedTaskKeys": [
+        "016cdcaf2c9acd8e91f423ed",
+        "2a65222ba787ac3010ba7344",
+        "4d74b79120be3ffd2f376cec",
+        "4fa25bee58c7d410ead4a5c8",
+        "c17fbd608d65e272762d8024",
+        "217b88b94b51c0b69cbaf500",
+        "228c56abb239535b7875f0e0",
+        "27c8bda88942d69c9a8dd8a1",
+        "6d8610706f42ea2569fb3eda",
+        "833b10d06954187f952d88d9",
+        "84b85c47d729231780f62426",
+        "a93b80b06840b67ce1208b4b",
+        "c4af3dcfb55b4a2bbcdb7330",
+        "000ea642143e94f9d7f6b970",
+        "0181c5a7d2bab7f5495e4dac",
+        "04968a63fac6f09f63e8cb67",
+        "04ad96e409062b0fe46fb551",
+        "05f9177eeab460bd034afca8",
+        "09bbe780b447845f19428d18",
+        "0a99cec2dc6d42899b24bd6c",
+        "0cc4150c1d9770fff69b4582",
+        "0d3a374cd13c0f0bcb4b30fa",
+        "0e5b66b2e8d922d40ae8042b",
+        "0edbaea62f923a101be8f451",
+        "134101bc6aee80e0b00baf09",
+        "176cd2728d256b57f2df8e6c",
+        "189ea2099c4b80c15e8f2bd5",
+        "1903465f51f1f50c0c870537",
+        "1ba5939685174332d6111ec3",
+        "1c4a954dd6f79d4ffcc65bac",
+        "1cf983125fa9f603ad2ee56f",
+        "1d03a88fae48b50acfc553fa",
+        "21d6ee107ee38d73729f3dd3",
+        "2621432ddd3564925ce7a94d",
+        "27de2d96e5045c35d47d8a23",
+        "2d0046c4b389e798742dfd40",
+        "2d98289ed790ef9e2dba0720",
+        "2f45a9f884ed640910d1952e",
+        "36cf493e019550138b381d4a",
+        "374f26700664c2484dc2432b",
+        "3ab9264a559c7e8698222678",
+        "3cdadd7af4f1b3b900d78cca",
+        "3d9ceb933e93b1faf1e9d5d6",
+        "3e07c72dcc96322d399ed8b3",
+        "3f348396c6a4b0ccf03ea662",
+        "3f5f1dbabcc93af51964b6f7",
+        "451233b1788dbcd53c3d2539",
+        "4593af481941aeaeaa14e654",
+        "48cbd7de642f13909004f696",
+        "494e6b40c553f1ef9504bb8b",
+        "4af57d5d888aa3a5b812c06f",
+        "4ec02cf38cb362df83bdbc3f",
+        "57099cda56e25fac35382cd2",
+        "57e31be9268a1de0f7ef7498",
+        "644bc60c766daf31f667b6bb",
+        "65526f0f5eb71b59297a8402",
+        "6c62cce508385a21ab4384ad",
+        "6dad8fd00d5d4d31f084c24a",
+        "6f3b9ce39e6a3cd955605ac9",
+        "6f7db7d030a99cd2359be116",
+        "72d6375213dbc80bfa81f747",
+        "739002c06531326fdefde912",
+        "74c896dd21bdff2a06bcf9c3",
+        "7525ad7364bf99aa22e6e88e",
+        "77c4a0bac4e7570f40fd0324",
+        "783e058aa5e10836813c44fd",
+        "7958857cd0a767acd06ca45c",
+        "82ae6434651e160abcac6bd9",
+        "842d1b97b54fbec9432316a7",
+        "84f690a925d0aaba6abe8e28",
+        "8618a0756fb273e3b77c5a76",
+        "8949443b0e944ccb9f2e84f6",
+        "8d3cb63b9c5e88f67760bef6",
+        "9885976173b1fa23a8d0a99f",
+        "98c85efc9dc75428a334c8f1",
+        "9b2a9a5daa6b8785b6855f2f",
+        "9f0bc420a65890f083bcecc6",
+        "a0e111f9f57d5e51e820bc4c",
+        "a602ea1ee519eb818d7b8c0f",
+        "a6ea9ed58bd99a3beb6ae969",
+        "a6f9625de49d78815c2eb89a",
+        "a90d289eeeeac8cfb61788f9",
+        "a98ae654eb1fdf0edd64d82a",
+        "a98e38df58faec0392d62953",
+        "aa2d041ba9c1120f44222bfb",
+        "ab68cf18d985a19bd9b70540",
+        "adedef5d4b3a26bd00283693",
+        "b209bb955fc9fd405b06f977",
+        "b2f6788ea8d15adce6974916",
+        "b352f68042f3691b1f158f52",
+        "b3e223f45b4c3a45a6a1ecb0",
+        "b60f3fdad9b61d168b33b400",
+        "b755977c9bcd4255dfceff51",
+        "ba4ba57b45ec573e63d5abed",
+        "ba6fbab6b2a4c85fa5168d60",
+        "bfbecf851db3aa48047eb14b",
+        "c10edc25133b256d3a72c137",
+        "c22dbfbf91593482488cdb69",
+        "c4c1eb228fc9dd86ad5597af",
+        "c5c5fe7a33f110a8cc072b9d",
+        "c7aecb6fb52c60b1b493d033",
+        "c9a5842a74aee65b4430c0d9",
+        "c9aec0fdf75167cc897b9a08",
+        "c9b712757c7aed2c03033168",
+        "ca75254b7fcbe3882fe20e6c",
+        "cc0855cb58c3e427061ce4aa",
+        "cd774ab8089140110719518b",
+        "cde16418fc76b34d8e2be27d",
+        "d81ec90eeccf1bb3911e20f5",
+        "df7de1d0ed44a5b43483e3f4",
+        "e266960f0298d44fbeee02c0",
+        "e2a38e05431c2bf282c623ee",
+        "e4f0ff406ade1a1cdb0485be",
+        "e5200d5e63ac53078f1c094e",
+        "e5b484fa4d8e51f55daefd1d",
+        "e842f056f8d11d8ca598d5ea",
+        "f007677143b0f5f4955e99ab",
+        "f0d8c6eb7f9a6fd746ee61df",
+        "f1076935a22d868d7d4b7f62",
+        "f11f2ee2bb379a87a5ad56f5",
+        "f3072c0ad9c7288ae849ad91",
+        "f6f5cde6a7e9384ae4f0a9b1",
+        "fa7530d9ebc53a59c70b2a0d",
+        "fc050c85b1aed5a1e60630a6",
+        "fde5304421f0f2297893c996",
+        "00e798305e64a7dc76222e69",
+        "2844a0eae17bbf9b5c4c8155",
+        "37db20aba4674d1c7ee20e3a",
+        "3994bda15b3100fd2b2be9c4",
+        "3c99af440948a603b41bf5d4",
+        "41686ae7991bb6eaff0c51b0",
+        "605fe8c91838988e241fcb37",
+        "6d81f94f144d35b0dd28b592",
+        "702a8e45c208df2f8733893f",
+        "95071c69f6749ae75fde728a",
+        "95df8d77f72d8686b05ae11c",
+        "9ede648e7aee465fc44761cb",
+        "a3a7e45c0d1a88f0a558ad9f",
+        "a4e7ff741a43d3615edbe991",
+        "cb71ba57b7f814b070f95427",
+        "da8d9f96f6fa0081330ebc61",
+        "e0cebd1196c048a65b3a0614",
+        "e2d5b14f23f6ae00f44779af",
+        "e31936a0a4e8ec6e84d2f471"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1996-assembly-nccu-town-vote-crosscheck.md",
+          "blob": "75da70f2d0df2d52b941caac37cc02c8cfa2f793"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-nccu-town-vote-crosscheck/extract.py",
+          "blob": "7b451883f270ea743096052ea174afb7de7d2f56"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-nccu-town-vote-crosscheck/nccu-town-vote-crosscheck.csv",
+          "blob": "c7b57698daf4676237073181cdc51164ce4794ca"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-nccu-town-vote-crosscheck/verification-summary.json",
+          "blob": "ee1ee83b2e2fe4f18372124b4263a71aa96e742c"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-1996-assembly-nccu-town-verification.json",
+          "blob": "ccb000eef60ed686fe914d8460fe0f032408b11f"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+          "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-89-90-91-adoption-replay.json",
+          "blob": "94d155f155597d54124063f26209eb93b4f8d0cb"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-b41-90-existing-coverage-local-receipt-compatibility.json",
+          "blob": "fe853931dbdc306786610141ab55da6d2c0033f0",
+          "kind": "audit"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-89-90-91-adoption-replay.json",
+      "exclusions": [
+        "2236 existing printed town votes; three omitted cells are rollup-zero not directly printed. Historical legal maps and source conflicts remain."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      },
+      "draftRelease": "Root to add protected exact main SHA and independently verified release metadata; do not merge draft as-is",
+      "release": {
+        "releasePR": 1409,
+        "releaseHead": "9ec0e095ecf8e74ee39aea14fb1fb255e369d9ec",
+        "mergeSha": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "regressionRun": 52082436098,
+        "visualRun": 52082436112,
+        "pagesRun": 52084485289,
+        "verifyLiveRun": 52084487118,
+        "status": "success"
+      }
+    }
+  ]
+}
