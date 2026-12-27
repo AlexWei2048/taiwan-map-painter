@@ -1,7 +1,7 @@
 {
   "number": 341,
   "base": "831c51",
-  "candidate": "3f8746b1cba920c73b6301afb43bbc970c6c21ae",
+  "candidate": "66e943faf517dafcd7c96cb5b69eea5ae8b47fa9",
   "receiptDraft": {
     "number": 341,
     "head": "4e8ed081225d1dd3b8d6d9473f4acd2cfaa87662",
@@ -137,7 +137,7 @@
       {
         "path": "history-coverage.js",
         "kind": "runtime",
-        "blob": "53d1232655b31ecf31529cf19276f993fab0db55"
+        "blob": "3ef6d949532413a2085038a8adfd05fca030a0a0"
       },
       {
         "path": "reports/research-handoffs/20261227-pr340-342-narrow-live-adoption-drafts.json",
@@ -167,6 +167,11 @@
       {
         "path": "reports/research-handoffs/20261227-1411-next-94-exact-receipt-runtime-scope-compatibility.json",
         "blob": "859caf1fd0f3b206db12c37c745bf83d5efe7678",
+        "kind": "audit"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-1411-next-95-exact-receipt-final-runtime-scope-compatibility.json",
+        "blob": "d337fcee9ded857039f30721fd0e1942ef35d77e",
         "kind": "audit"
       }
     ],
@@ -961,7 +966,7 @@
       },
       "currentFactRefresh": {
         "base": "831c51",
-        "candidate": "3f8746b1cba920c73b6301afb43bbc970c6c21ae",
+        "candidate": "66e943faf517dafcd7c96cb5b69eea5ae8b47fa9",
         "actualTwoIdentityChanges": [
           {
             "id": "provincial-council:1994:regional:01|020:1",
@@ -1147,7 +1152,7 @@
     "exclusions": [
       "仅确认明确实际采用范围，保留所有剩余真实任务，不重复计量。"
     ],
-    "latestScopeCompatibilityProof": "reports/research-handoffs/20261227-1411-next-94-exact-receipt-runtime-scope-compatibility.json"
+    "latestScopeCompatibilityProof": "reports/research-handoffs/20261227-1411-next-95-exact-receipt-final-runtime-scope-compatibility.json"
   },
   "remainingNoChangesYet": true,
   "possibleGeneratedTaskKeys": [
