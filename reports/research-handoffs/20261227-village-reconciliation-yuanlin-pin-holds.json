@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "candidate": "c198f4b283349e015a37491eae148afe6e21ab3d",
+  "parent": "27ca0145ed66a66b6d489867abf78b4b49c2465f",
+  "path": "scripts/village-reconciliation.cjs",
+  "currentPublishedMain": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+  "publishedBlob": "3bdc3aff506dcd7b48d4463cc51739db6c5adee2",
+  "previousCandidateBlob": "d82503028614561ce68ff7ab40874e8ada0335ca",
+  "newCandidateBlob": "573c9bbc23776de456be8efea65690dfdd4f0fc3",
+  "receiptCacheBlob": "02772db17ba1114cd49601c8dd51bc2c44baef81",
+  "totalReceipts": 265,
+  "totalPinningPath": 6,
+  "exactOldPinCount": 0,
+  "eligiblePinUpdates": [],
+  "existingStalePinHolds": [
+    {
+      "number": 777,
+      "head": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "reviewId": "20261221-keelung-scope-equivalence-777",
+      "kind": "runtime",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "21c221b62ac418d44ea23c36518cbbb61991df0d",
+      "eligible": false,
+      "reason": "dependency already stale before both incremental candidate and previous published main"
+    },
+    {
+      "number": 786,
+      "head": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
+      "reviewId": "20261223-pr786-complete-formal-and-live-verified",
+      "kind": "runtime",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "bf943cd72db350de314d61470638408bbd709211",
+      "eligible": false,
+      "reason": "dependency already stale before both incremental candidate and previous published main"
+    },
+    {
+      "number": 790,
+      "head": "817587cd010fc0dd8bd6bdb1496db3de432896e8",
+      "reviewId": "20261225-pr790-original-research-scope-closure",
+      "kind": "runtime",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "4a83a80a6b60ed9dae68346cf71d17aa97e59fd0",
+      "eligible": false,
+      "reason": "dependency already stale before both incremental candidate and previous published main"
+    },
+    {
+      "number": 806,
+      "head": "65c5692c3902049fa936c4e6ec173a6e0a34f4b8",
+      "reviewId": "20261224-pr806-complete-formal-and-live-verified",
+      "kind": "runtime",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "3c9304ac8c69b36ef8772d63c4bf14b3fb486606",
+      "eligible": false,
+      "reason": "dependency already stale before both incremental candidate and previous published main"
+    },
+    {
+      "number": 833,
+      "head": "6b9638d73dd9a09df4cc4d497b5f71267cc3037b",
+      "reviewId": "20261225-pr833-original-research-deliverable-closure",
+      "kind": "runtime",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "4a83a80a6b60ed9dae68346cf71d17aa97e59fd0",
+      "eligible": false,
+      "reason": "dependency already stale before both incremental candidate and previous published main"
+    },
+    {
+      "number": 882,
+      "head": "ee14ecd1c80ac662ec480aa1677472e9d6961d74",
+      "reviewId": "20261224-pr882-legal-split-originals-and-live-verified",
+      "kind": "runtime",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "3c9304ac8c69b36ef8772d63c4bf14b3fb486606",
+      "eligible": false,
+      "reason": "dependency already stale before both incremental candidate and previous published main"
+    }
+  ],
+  "scope": "The candidate change allows removal of exactly validated disjoint seven-glyph metadata supplement to reconstruct original Yuanlin base hash. Parent reports independent 778 checks and 16 negative guards passing; no stale pin is promoted because none matched either currently published prior runtime or pre-fix candidate blob.",
+  "decision": "Do not alter any of these six receipts, or treat passing independent new correction as renewal of stale historic scope proofs."
+}

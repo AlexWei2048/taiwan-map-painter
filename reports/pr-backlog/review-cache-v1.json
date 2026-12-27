@@ -6806,7 +6806,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261207-taitung-310-311-acceptance.md",
@@ -8777,14 +8777,14 @@
     {
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewedAtMain": "95c7c6627f861b3c7cbdd3566fb7ccb0ea475d1f",
+      "reviewedAtMain": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
       "disposition": "verified",
-      "closureApproved": false,
+      "closureApproved": true,
       "freezeApproved": false,
       "number": 347,
       "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
-      "reviewId": "20261221-pr347-live-archive-proof-0600",
-      "scope": "research_archive",
+      "reviewId": "20261227-pr347-original-march-source-link-online-narrow-closure",
+      "scope": "data",
       "taskKeys": [
         "regular:17d4ab40f7a7b4e62a36c0f8",
         "regular:1aeb45ca3509cca7b965dd25",
@@ -8808,7 +8808,8 @@
         "regular:d6160cea80444f28ad350e19",
         "regular:dcb270c75bdccf282567d36a",
         "regular:e58ee4e8826503045c2352c1",
-        "regular:e8d39cb57d970084faff5da4"
+        "regular:e8d39cb57d970084faff5da4",
+        "supplemental:1989-03-06:legislative:regional:march-notice-runtime-source-link"
       ],
       "remaining": [],
       "dependencies": [
@@ -8840,7 +8841,7 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
         },
         {
           "kind": "rule",
@@ -8896,6 +8897,36 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json",
           "blob": "98052d0867ba1212cf71dffa83b1729e43d27b7c"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-pr347-march-original-deliverable-narrow-proof.json",
+          "blob": "d292f0927bae5a8cd836a63974dbdbacc7d0420d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+          "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-pr347-adopted-original-online-closure-scope.json",
+          "blob": "beb413c395bf583435c346dd83adb695038c89d6"
         }
       ],
       "review": {
@@ -8926,12 +8957,81 @@
         "districtScopesMatched": 25,
         "citySubdivisions": 27,
         "netNew": 0,
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json"
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json",
+        "proof": "reports/research-handoffs/20261227-pr347-march-original-deliverable-narrow-proof.json",
+        "formalScope": "25 scope labels textual verified and 27 city parts; original source link deployed and actual browser verified. No map boundaries or numerical fields promoted.",
+        "currentMarchSourceRuntimeLink": "online-verified",
+        "actualPublic": "85/85 public exact; one unique Yunlin 1989 exact archived-original link verified by release executor",
+        "retainedTaskKeys": [
+          "17d4ab40f7a7b4e62a36c0f8",
+          "1aeb45ca3509cca7b965dd25",
+          "22f179eb168224e08d1d1432",
+          "2f591360b6b11bc283960542",
+          "3298057d17ecead11ab2642c",
+          "46e27e49f73d5c383eae9800",
+          "48446bc0c3ce64762d875c09",
+          "5030117d796e612d214b329b",
+          "56cbf56fb1dbf5c56e6a3f9b",
+          "6bf14157ff456006ceb08ef2",
+          "76f18cae415dd544d2379582",
+          "9b00342bc5347b73ffd513eb",
+          "b3b221b8569221083a51167d",
+          "be6c51f9503a03faa812bbd4",
+          "bf21cbe876b3b3a5f94064d5",
+          "bf6fa5bf8c0f8ac8dc0979d2",
+          "bfb613cfcad9fe97796f02c8",
+          "cb7888435417f7232c8571f3",
+          "cf14adba07a873152dedb594",
+          "d6160cea80444f28ad350e19",
+          "dcb270c75bdccf282567d36a",
+          "e58ee4e8826503045c2352c1",
+          "e8d39cb57d970084faff5da4"
+        ],
+        "taskDelta": 0
       },
       "exclusions": [
-        "三月公告不逐列福建、少数民族及职业团体；法定文字证据不构成几何边界，23项任务不结案。"
+        "No fresh direct judicial PDFs, 503 both; actual exact officially-originated archived PDF visually reread, and fixed September comparison bytes matched existing official extraction.",
+        "No March enumeration of Fujian joint constituency, minority or occupational groups; September scope independently retained.",
+        "23 boundary_verification tasks all pending and byte/deep-equal; no legal geometry, ticket, result, seat, rate or task count promoted.",
+        "This scope validates extant formal district names against original archive; 27 city components are archive text corroboration, not asserted loaded legal GIS boundaries or direct March runtime source link.",
+        "Original source delivery complete; all 23 separate pending county legal-boundary tasks retained unchanged, not treated as PR delivery remainder. Final generated task retention proof must be added before controlled closure."
       ],
       "release": {
+        "releasePR": 1403,
+        "releaseHead": "f80164251b4e5ef1e133d1bd2d22c0dadb2e9879",
+        "mergeSha": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+        "regressionRun": 52054170393,
+        "visualRun": 52054170412,
+        "pagesRun": 52056477083,
+        "verifyLiveRun": 52056479058
+      },
+      "retainedTaskKeys": [
+        "17d4ab40f7a7b4e62a36c0f8",
+        "1aeb45ca3509cca7b965dd25",
+        "22f179eb168224e08d1d1432",
+        "2f591360b6b11bc283960542",
+        "3298057d17ecead11ab2642c",
+        "46e27e49f73d5c383eae9800",
+        "48446bc0c3ce64762d875c09",
+        "5030117d796e612d214b329b",
+        "56cbf56fb1dbf5c56e6a3f9b",
+        "6bf14157ff456006ceb08ef2",
+        "76f18cae415dd544d2379582",
+        "9b00342bc5347b73ffd513eb",
+        "b3b221b8569221083a51167d",
+        "be6c51f9503a03faa812bbd4",
+        "bf21cbe876b3b3a5f94064d5",
+        "bf6fa5bf8c0f8ac8dc0979d2",
+        "bfb613cfcad9fe97796f02c8",
+        "cb7888435417f7232c8571f3",
+        "cf14adba07a873152dedb594",
+        "d6160cea80444f28ad350e19",
+        "dcb270c75bdccf282567d36a",
+        "e58ee4e8826503045c2352c1",
+        "e8d39cb57d970084faff5da4"
+      ],
+      "classification": "original_deliverable_adopted_and_online_verified",
+      "initialRelease": {
         "releasePR": 1118,
         "releaseHead": "ec072aad2865b5fd9e1f96ff2516d146f92ac3cc",
         "mergeSha": "07982de30d48fd9f0dc89d8bfbd4ceed1bd76b0a",
@@ -8939,7 +9039,8 @@
         "visualRun": 50500798086,
         "pagesRun": 50502192531,
         "verifyLiveRun": 50502194329
-      }
+      },
+      "proof": "reports/research-handoffs/20261227-pr347-adopted-original-online-closure-scope.json"
     },
     {
       "number": 362,
@@ -14421,7 +14522,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority-47-part2-1994-township-1996-provincial-reuse.json",
@@ -14646,7 +14747,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority-47-part2-1994-township-1996-provincial-reuse.json",
@@ -14871,7 +14972,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority-47-part2-1994-township-1996-provincial-reuse.json",
@@ -16995,7 +17096,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -18220,7 +18321,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -18409,7 +18510,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "evidence",
@@ -20922,7 +21023,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
@@ -21389,7 +21490,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
@@ -21858,7 +21959,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
@@ -22356,7 +22457,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
@@ -27183,7 +27284,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
@@ -27425,7 +27526,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
@@ -27667,7 +27768,7 @@
         },
         {
           "path": "reports/village-backfill-queue.json",
-          "blob": "2ea5812ff7c8abc2ef477b43305658fe2db123e0",
+          "blob": "91fb5243b10db56ab7fb58804786381a685e290e",
           "kind": "audit"
         },
         {
@@ -31846,7 +31947,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/2001-2002-tainan-county-election-statistics.md",
@@ -32133,7 +32234,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/2001-2002-tainan-county-election-statistics.md",
@@ -32470,7 +32571,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority47-part4-legal-scope-346-350-352-reuse.json",
@@ -32741,7 +32842,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority47-part4-legal-scope-346-350-352-reuse.json",
@@ -32927,7 +33028,7 @@
         {
           "path": "reports/backfill-task-library.json",
           "kind": "audit",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "path": "reports/research-handoffs/20261226-priority47-part4-legal-scope-346-350-352-reuse.json",
@@ -33211,7 +33312,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -33516,7 +33617,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -33745,7 +33846,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -33967,7 +34068,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -34489,7 +34590,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -35042,7 +35143,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -35445,7 +35546,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -35814,7 +35915,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -36161,7 +36262,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -36506,7 +36607,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -36859,7 +36960,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -37202,7 +37303,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -37494,7 +37595,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -37851,7 +37952,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -38186,7 +38287,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -38508,7 +38609,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -38812,7 +38913,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -39128,7 +39229,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -39430,7 +39531,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -39732,7 +39833,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -40064,7 +40165,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -40331,7 +40432,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -40656,7 +40757,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -41047,7 +41148,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -41314,7 +41415,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -41574,7 +41675,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -41838,7 +41939,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -42100,7 +42201,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -42364,7 +42465,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -42624,7 +42725,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -42879,7 +42980,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -43141,7 +43242,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -43396,7 +43497,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -43651,7 +43752,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -43908,7 +44009,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -44144,7 +44245,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -44345,7 +44446,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -44603,7 +44704,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -44811,7 +44912,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -45007,7 +45108,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -45169,7 +45270,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -45349,7 +45450,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -45530,7 +45631,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -45914,7 +46015,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -46086,7 +46187,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -46296,7 +46397,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -46517,7 +46618,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -46707,7 +46808,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -46892,7 +46993,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -47105,7 +47206,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -47348,7 +47449,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -47555,7 +47656,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -47805,7 +47906,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -48038,7 +48139,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -48266,7 +48367,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -48474,7 +48575,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -48768,7 +48869,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -49081,7 +49182,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -49394,7 +49495,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -49707,7 +49808,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -50020,7 +50121,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -50333,7 +50434,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -50646,7 +50747,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -50871,7 +50972,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -51094,7 +51195,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -51320,7 +51421,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -51537,7 +51638,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -51782,7 +51883,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -52032,7 +52133,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -52277,7 +52378,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -52527,7 +52628,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -52772,7 +52873,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -53031,7 +53132,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -53296,7 +53397,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -53556,7 +53657,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -53823,7 +53924,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -54093,7 +54194,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -54297,7 +54398,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -54528,7 +54629,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -54745,7 +54846,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -54975,7 +55076,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -55221,7 +55322,7 @@
         {
           "kind": "audit",
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074"
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8"
         },
         {
           "kind": "audit",
@@ -55403,7 +55504,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -55548,7 +55649,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -55820,7 +55921,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
@@ -56090,7 +56191,7 @@
         },
         {
           "path": "reports/backfill-task-library.json",
-          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "blob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
           "kind": "audit"
         },
         {
