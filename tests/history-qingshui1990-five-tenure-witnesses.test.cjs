@@ -1,10 +1,12 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),C=require('../history-coverage.js'),norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
 const path='sources/history-expansion/research/1990-qingshui-term-incumbency/evidence.json',proof=require('../'+path);
-const fetcher=p=>async raw=>{const k=raw.split('?')[0];try{return{ok:true,json:async()=>k===path?p:require('../'+k)}}catch{return{ok:false}}};
+const fetcher=p=>async raw=>{const k=raw.split('?')[0];try{return{ok:true,json:async()=>structuredClone(k===path?p:require('../'+k))}}catch{return{ok:false}}};
 const read=p=>C.loadEarlyLocalCoverage('township',1990,norm,fetcher(p));
 test('1990 清水原乡志列名五人非当届现任：仅旁证，原票及正式候选任务不变',async()=>{
- const result=await read(proof),c=result.counties.find(x=>x.county==='原台中县'),z=c.centralEarlySections.find(s=>s.title==='1990清水镇乡志现任旁证（非当届正式名册）');
+ const penghuPath='sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json',penghuRaw=require('../'+penghuPath),originalPenghu=structuredClone(penghuRaw),originalProof=structuredClone(proof);
+ const result=await read(proof);assert.deepEqual(await read(proof),result);assert.deepEqual(penghuRaw,originalPenghu);assert.deepEqual(proof,originalProof);
+ const c=result.counties.find(x=>x.county==='原台中县'),z=c.centralEarlySections.find(s=>s.title==='1990清水镇乡志现任旁证（非当届正式名册）');
  assert.equal(result.counties.length,14);
  assert.deepEqual(z.rows,[['杨勇男','否','待核','待核'],['高育鸿','否','待核','待核'],['吴金生','否',20218,'乡志当选线索'],['蔡政郎','否','待核','待核'],['杨丁财','否','待核','待核']]);
  assert.deepEqual(c.centralEarlySections.find(s=>s.title==='原台中县乡镇长资料').rows[0],['清水镇','吴金生',20218,'杨勇男、高育鸿、吴金生、蔡政郎、杨丁财']);
