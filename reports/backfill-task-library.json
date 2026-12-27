@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "db3ac06e7059067367cd7b912d875cd833110d04",
+  "revision": "d020777cc6c8cfe1b4818c105dea7f39895b96d7",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5422,
+  "taskCount": 5420,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 193,
-    "P3": 3686,
+    "P3": 3684,
     "P4": 745
   },
   "byYear": {
@@ -22,7 +22,7 @@
     "1994": 1649,
     "1995": 78,
     "1996": 170,
-    "1998": 285,
+    "1998": 284,
     "2000": 26,
     "2001": 78,
     "2002": 198,
@@ -39,12 +39,12 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 158
+    "2026": 157
   },
   "byOffice": {
-    "legislative": 1128,
+    "legislative": 1127,
     "provincial-council": 294,
-    "council": 1722,
+    "council": 1721,
     "township": 835,
     "national-assembly": 458,
     "mayor": 656,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 48,
     "missing": 1034,
-    "unverified": 4100,
+    "unverified": 4098,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -63337,30 +63337,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "3ed320abbec6dcfbfe70fae3",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "438b98af9122888530cf4ab4",
       "year": 1998,
       "office": "legislative",
@@ -115555,30 +115531,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "56f10b72daa3a7f7c3ac46bd",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "57570fb0b25938cc349c9530",
       "year": 2026,
       "office": "council",
@@ -121149,10 +121101,10 @@
       "collectionState": "not_determined",
       "verificationState": "pending",
       "sources": [
-        "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json"
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/incumbency-official-term2-20261227.json"
       ],
       "notes": [
-        "49人当届现任待核。"
+        "17人有第二届实际任职证据；32人仍待核，含原名异体李盈与李增盈，不反推非现任。"
       ],
       "priority": "P4",
       "research": null,
