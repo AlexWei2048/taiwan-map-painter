@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2b30dd8cd76a4c807f7ebf96e32a44a7edff198b",
+  "revision": "2c7d07cac4affc708fbb11d091eb7d8973b0b320",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -46,7 +46,7 @@
         {
           "group": "identity",
           "label": "推荐政党",
-          "complete": 53,
+          "complete": 55,
           "total": 69
         },
         {
@@ -112,10 +112,6 @@
           "status": "partial_verified"
         },
         {
-          "county": "原高雄县",
-          "status": "partial_verified"
-        },
-        {
           "county": "新竹县",
           "status": "partial_verified"
         },
@@ -149,10 +145,6 @@
         },
         {
           "county": "台东县",
-          "status": "partial_verified"
-        },
-        {
-          "county": "澎湖县",
           "status": "partial_verified"
         },
         {
@@ -1183,6 +1175,18 @@
           "label": "南投县四项闭合投票统计",
           "complete": 12,
           "total": 13
+        },
+        {
+          "group": "identity",
+          "label": "原高雄县可辨姓名",
+          "complete": 55,
+          "total": 57
+        },
+        {
+          "group": "statistics",
+          "label": "原高雄县乡镇市四项统计",
+          "complete": 0,
+          "total": 27
         }
       ],
       "conflicts": [],
@@ -1206,7 +1210,7 @@
         },
         {
           "county": "原高雄县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "新竹县",

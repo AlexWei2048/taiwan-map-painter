@@ -92,27 +92,6 @@
     },
     {
       "office": "mayor",
-      "county": "原高雄县",
-      "year": 1989,
-      "status": "partial_verified",
-      "coreGaps": [],
-      "rosterVerified": null,
-      "direct": [],
-      "evidence": [],
-      "rosterDifferences": null,
-      "verificationSummary": null,
-      "metrics": [
-        {
-          "group": "identity",
-          "label": "推荐政党",
-          "complete": 2,
-          "total": 3
-        }
-      ],
-      "verificationConflicts": []
-    },
-    {
-      "office": "mayor",
       "county": "新竹县",
       "year": 1989,
       "status": "partial_verified",
@@ -311,27 +290,6 @@
         {
           "group": "statistics",
           "label": "县市完整投票统计",
-          "complete": 0,
-          "total": 1
-        }
-      ],
-      "verificationConflicts": []
-    },
-    {
-      "office": "mayor",
-      "county": "澎湖县",
-      "year": 1989,
-      "status": "partial_verified",
-      "coreGaps": [],
-      "rosterVerified": true,
-      "direct": [],
-      "evidence": [],
-      "rosterDifferences": null,
-      "verificationSummary": null,
-      "metrics": [
-        {
-          "group": "identity",
-          "label": "推荐政党",
           "complete": 0,
           "total": 1
         }
@@ -2157,14 +2115,27 @@
       "office": "township",
       "county": "原高雄县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "identity",
+          "label": "原高雄县可辨姓名",
+          "complete": 55,
+          "total": 57
+        },
+        {
+          "group": "statistics",
+          "label": "原高雄县乡镇市四项统计",
+          "complete": 0,
+          "total": 27
+        }
+      ],
       "verificationConflicts": []
     },
     {
