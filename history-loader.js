@@ -165,7 +165,7 @@
  Object.assign(versions,{'history-coverage.js':'20261221-chiayi639-v1','history-2022.js':'20261221-legacy-recount-chiayi1','history-workspace.js':'20261221-legacy-recount-chiayi1'});
  Object.assign(versions,{'history-coverage.js':'20261222-taipei1989-original-review1','history-village-core.js':'20261222-pingtung04-indigenous-v1','history-villages.js':'20261222-pingtung04-indigenous-v1'});
  Object.assign(versions,{'history-2022.js':'20261222-pingtung04-indigenous-v1','history-provincial-council.js':'20261222-kh94-minority-report-v1'});
- Object.assign(versions,{'history-village-core.js':'20261224-verified-indigenous-v8','history-villages.js':'20261224-verified-indigenous-v8','history-coverage.js':'20261224-verified-indigenous-v8','history-early-workspace.js':'20261223-official-town-v1','history-early-local-archive.js':'20261225-city-council1989-initial-votes-v1','history-early-mayor-map.js':'20261223-early-fields-v1-penghu89-nomination'});
+ Object.assign(versions,{'history-village-core.js':'20261224-verified-indigenous-v8','history-villages.js':'20261224-verified-indigenous-v8','history-coverage.js':'20261224-verified-indigenous-v8','history-early-workspace.js':'20261223-official-town-v1','history-early-local-archive.js':'20261225-city-council1989-initial-votes-v1','history-early-mayor-map.js':'20261223-early-fields-v1-penghu89-nomination-mltn89'});
  Object.assign(versions,{'history-by-election-core.js':'20261223-kaohsiung2020-full-v1','history-by-election-ui.js':'20261223-kaohsiung2020-full-v1'});
  versions['history-local.js']='20261223-mayor-town-label-v1';
  versions['history-candidate-archive.js']='20261223-assembly169-variants-v1';
@@ -204,7 +204,7 @@
  versions['history-local.js']+='-hsinchu1994-bridged-tenure6-v1-keelung1994-nonincumbent2-v1';
  versions['history-village-core.js']+='-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1';
  versions['history-villages.js']+='-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1';
- versions['history-coverage.js']+='-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1';
+ versions['history-coverage.js']+='-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-mltn89-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1';
  versions['history-local.js']+='-yunlin1994-liao-career-v1-tainan1994-four-biographies-v1';
  versions['history-local.js']+='-dongshi-single-candidate-v1-quota-provenance-v8';
  versions['history-by-election-core.js']+='-research-context-20261227-v1';
