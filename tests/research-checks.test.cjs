@@ -59,7 +59,7 @@ test('Expanded comparisons keep field boundaries, accounting and unique rows',()
    const seen=new Set();
    for(const [name,v,s]of g.rows){
     assert(!seen.has(name));seen.add(name);
-    assert.equal(v.length,g.labels.length);counts[g.field]+=v.length;
+    assert.equal(v.length,g.labels.length);counts[g.field]=(counts[g.field]||0)+v.length;
     if(s.length){
      assert.equal(s.length,4);assert.equal(s[1],s[2]+s[3]);assert(s[0]>=s[1]);
      counts.投票统计+=s.length;
@@ -67,7 +67,7 @@ test('Expanded comparisons keep field boundaries, accounting and unique rows',()
    }
   }
  }
- assert.deepEqual(counts,{得票:12669,性别:481,席次:1498,投票统计:6872,选举人数:332,对应关系:808,当选记录:79});
+ assert.deepEqual(counts,{得票:12954,性别:538,席次:1574,投票统计:6979,选举人数:339,对应关系:1258,当选记录:96,邻级资料:42,有效票:11,公告注记:10,现任身份:3,日期:2,投票率:1,投票人数:1,登记姓名:1,提名字段:474});
  assert.match(items[200].note,/1,106.*1,776/);assert.match(items[340].note,/25,352.*24,352/);
  assert.equal(batches[200].length,1);assert(batches[340][0].rows.every(x=>!x[2].length));
  const units=[329,330,332].flatMap(n=>batches[n]).flatMap(g=>g.rows);
@@ -131,4 +131,27 @@ test('Mappings are limited to mayoral precinct IDs and reference geography',()=>
  assert.equal(batches[183].find(t=>t.field==='当选记录').rows.length,79);
  assert.equal(batches[708].flatMap(t=>t.rows).length,80);
  assert.equal(batches[583][0].rows.length,29);
+});
+
+test('Separate re-read variants, published results, legal reviews and allocation limits',()=>{
+ const pending=Object.keys(items).filter(n=>items[n].kind==='held');
+ assert.deepEqual(pending,['108','299','547','548','550']);
+ for(const n of pending)assert(items[n].references[0].rows.length);
+ const noms=[165,166].flatMap(n=>batches[n][0].rows);
+ assert.equal(new Set(noms.map(([k])=>k)).size,158);
+ assert(!noms.some(([,v])=>['胡僑業','尚滌梅'].includes(v[0])));
+ assert.match(items[165].note,/尚潔梅、男/);assert.match(items[166].note,/胡僑榮/);
+ assert.equal(batches[212][0].rows.reduce((n,x)=>n+x[1][0],0),3528);
+ assert.equal(batches[302].length,2);
+ assert.deepEqual(batches[574][0].rows[0][1],[288412,285232,3180]);
+ assert.deepEqual(batches[603][0].rows.map(x=>x[1][0]),[1932,1934]);
+ assert.equal(batches[510][0].rows.find(x=>x[0].includes('韓國瑜'))[1][0],81885);
+ assert.deepEqual(batches[721][0].rows.map(x=>x[0].slice(0,4)),['0018','0074','0257','0348','0349']);
+ assert.equal(batches[694][0].rows.length,11);
+ assert.equal(batches[856][0].rows.length,21);
+ assert.equal(batches[696][0].rows.flatMap(x=>x[1][0].split('、')).length,436);
+ for(const x of Object.values(items)){
+  for(const t of x.references||[])assert(t.rows.every(r=>r.length===t.headers.length));
+  if(x.document)assert.match(x.document,/^https:\/\/(bulletin|web)\.cec\.gov\.tw\//);
+ }
 });
