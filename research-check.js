@@ -21,21 +21,21 @@
   };
  }
  try{
-  const res=await fetch('./assets/research-checks.json?v=4',{cache:'no-cache'});
+  const res=await fetch('./assets/research-checks.json?v=5',{cache:'no-cache'});
   if(!res.ok)throw Error('read');
   const {base,items,tables,batches}=await res.json();
   const entries=Object.entries(items),sets=Object.values(tables);
   if(!entries.length||!sets.length||!/^[a-f0-9]{40}$/.test(base))throw Error('schema');
   const counts={得票:sets.reduce((s,v)=>s+v.votes.length,0),投票统计:sets.reduce((s,v)=>s+4*(v.stats?.length||0),0),性别:0,席次:0,选举人数:0,对应关系:0,当选记录:0};
   for(const g of Object.values(batches).flat())for(const [,values,stats]of g.rows){
-   counts[g.field]+=values.length;counts.投票统计+=stats.length;
+   counts[g.field]=(counts[g.field]||0)+values.length;counts.投票统计+=stats.length;
   }
-  $('intro').textContent=entries.length+' 个 PR 中，'+(sets.length+Object.keys(batches).length)+' 个可查看逐项对照。相符字段包括'+Object.entries(counts).map(([k,v])=>k+' '+fmt(v)+' 项').join('、')+'。核对版本 '+base.slice(0,8)+'。';
+  $('intro').textContent=entries.length+' 个 PR 中，'+(sets.length+Object.keys(batches).length)+' 个可查看逐项对照，另有 '+entries.filter(([,x])=>x.kind==='held').length+' 个待核。相符字段包括'+Object.entries(counts).map(([k,v])=>k+' '+fmt(v)+' 项').join('、')+'。核对版本 '+base.slice(0,8)+'。';
   const size=8,params=new URLSearchParams(location.search);
   let group=params.has('pr')?'all':'compared',page=0;
   $('query').value=params.get('pr')?'#'+params.get('pr'):'';
   const fold=v=>v.normalize('NFKC').toLowerCase().replace(/臺/g,'台').replace(/縣/g,'县').replace(/鄉/g,'乡').replace(/鎮/g,'镇').replace(/東/g,'东').replace(/蘭/g,'兰').replace(/義/g,'义');
-  const search=new Map(entries.map(([n,v])=>[n,fold(v.title+' '+v.note+' '+(batches[n]||[]).map(g=>g.title+' '+g.labels.join(' ')+' '+g.rows.map(r=>r[0]).join(' ')).join(' ')+' '+(tables[n]?.votes||[]).map(r=>r.slice(0,-2).join(' ')).join(' '))]));
+  const search=new Map(entries.map(([n,v])=>[n,fold(v.title+' '+v.note+' '+(v.references||[]).flatMap(t=>t.rows.flat()).join(' ')+' '+(batches[n]||[]).map(g=>g.title+' '+g.labels.join(' ')+' '+g.rows.flat(2).join(' ')).join(' ')+' '+(tables[n]?.votes||[]).map(r=>r.slice(0,-2).join(' ')).join(' '))]));
   function render(){
    const term=fold($('query').value.trim());
    const rows=entries.filter(([n,v])=>(group==='all'||v.kind===group)&&(!term||term==='#'+n||term===n||(!term.startsWith('#')&&search.get(n).includes(term))));
@@ -69,10 +69,14 @@
     for(const g of batches[n]||[]){
      if(!used.has(g.source)){used.add(g.source);add(g.source,'研究原表 · '+g.source.split('/').pop())}
      g.files.forEach(file=>{if(!used.has(file)){used.add(file);add(file,'核对依据 · '+file.split('/').slice(-2).join('/'))}});
-     const hits=term&&term!==n?g.rows.filter(r=>fold(r[0]).includes(term)):[];
+     const hits=term&&term!==n?g.rows.filter(r=>fold(r.flat().join(" ")).includes(term)):[];
      table(a,g.title+' · 相符字段',['地区或候选人',...g.labels,...(g.rows[0][2].length?['选举人数','投票人数','有效票','无效票']:[])],
       (hits.length?hits:g.rows).map(([k,values,stats])=>[k,...values,...stats]));
     }
+    if(v.document&&/^https:\/\/(bulletin|web)\.cec\.gov\.tw\//.test(v.document)){
+     const aPDF=el('a','查看公报原件');aPDF.href=v.document;aPDF.target='_blank';aPDF.rel='noopener noreferrer';links.append(aPDF);
+    }
+    for(const t of v.references||[])table(a,'补充资料 · '+t.title,t.headers,t.rows);
     if(v.inputs?.length){
      const box=el('details');box.append(el('summary','可复查的研究文件 · '+v.inputs.length+' 份'));
      const refs=el('div');refs.className='links';box.append(refs);

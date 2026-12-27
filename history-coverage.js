@@ -2817,7 +2817,7 @@ function appendPenghuLaterReview(out,snapshot,proof,norm=defaultNorm,adjudicatio
 function assembly1991ListTextCoverage(out,report){
  const t=report?.totals,gs=report?.groups;
  if(out.office!=='national-assembly'||out.year!==1991||report.year!==1991||gs?.length!==6||t?.expected!==160||t.groupedTextPositions!==146||t.newGroupedTextPositions!==129||t.officialNamesVerified!==0||report.source.screenshotVerified!==false||gs.reduce((n,g)=>n+g.rows.length,0)!==146||gs.some(g=>g.rows.length!==g.expected||g.rows.some((r,i)=>r.rankText!==i+1||!r.nameText||r.candidateName!==null||r.nominationRank!==null||r.gender!==null||r.elected!==null||r.votes!==null))||report.ambiguousUnassignedRows.length!==13)throw Error('1991代表名单文字核查档案错误');
- out.all.coverageNotes.push('名单公报文字暂存：6组146条可定位提名位置（新增129条），其中侨选24条；另13条文字含重复，未分配政党。原始扫描读取失败，原始文字行的正式姓名、顺序、当选及个人票字段仍保持待核或不适用；另列当选公告补证，不把文字转录计入原件核验。');out.all.verificationReports.push('sources/history-expansion/national-assembly-1991-list-text-review.json');
+ out.all.coverageNotes.push('早期文字转录（仅供追溯）：6组146条可定位提名位置（新增129条），其中侨选24条；另13条文字含重复，未分配政党。早期未能读取扫描件。后续已取得四页公报，按登记公报和首次当选公告分别核对。早期文字不计作原件核验。');out.all.verificationReports.push('sources/history-expansion/national-assembly-1991-list-text-review.json');
  const proof=report.officialOverseasWinnerEvidence,rs=proof?.records,overseas=gs.filter(g=>g.ballot==='overseas'),path='sources/history-expansion/research/1991-assembly-overseas-official-winners/evidence.json';
  if(proof?.sourcePath!==path||proof.source?.printedPage!==55||proof.source?.noticeDate!=='1991-12-28'||proof.source?.noticeNumber!=='八十中選一字第三八一五七號'||proof.completeWinnerRoster!==true||proof.completeCandidateRoster!==false||proof.originalImageReopenedByReviewer!==false||proof.verifiedWinnerCount!==20||proof.verifiedNominationRanks!==0||rs?.length!==20||new Set(rs.map(r=>r.recommendedParty+'|'+r.candidateName)).size!==20||rs.filter(r=>r.gender==='女').length!==3||overseas.length!==3||overseas.some(g=>rs.filter(r=>r.recommendedParty===g.partyReference).length!==g.seatsReference)||rs.some(r=>r.elected!==true||r.nominationRank!==null||r.votes!==null||!['男','女'].includes(r.gender)||overseas.filter(g=>g.partyReference===r.recommendedParty&&g.rows.some(x=>x.nameText===r.candidateName&&x.genderText===r.gender&&x.rankText===r.referenceNominationRankUnverified)).length!==1))throw Error('1991代表侨选当选公告补证不符');
  const m=out.all.metrics.find(m=>m.label==='不分区／侨选当选人姓名');if(!m||m.complete!==0||m.total!==100)throw Error('1991代表名单当选覆盖基准不符');
@@ -2834,7 +2834,7 @@ function assembly1991ListTextCoverage(out,report){
  if(exact!==72||gender!==52||missing!==20||unmatched!==8||positionDiff!==3||nat.exactNameMatches!==exact||nat.explicitTextGenderMatches!==gender||nat.previousGenderTextMissing!==missing||ng.some(g=>nr.filter(r=>r.recommendedParty===g.partyReference).some((r,i)=>r.announcementPositionInParty!==i+1)))bad();
  m.complete+=80;out.all.officialNationalWinnerEvidence=nat;
  out.all.officialListWinnerEvidence={winners:100,genderFields:100,exactNomineeNameMatches:92,unresolvedNameVariants:8,completeWinnerRoster:true,completeCandidateRoster:false,verifiedNominationRanks:0};
- out.all.coverageNotes.push('不分区80名首次公告当选者补证：国民党60、民进党20，女性8；72名与旧未核文字同名，其中52名性别文字相符、20名原性别文字缺失；8处姓名异文、3处公告位置与提名参考位置差异分别保留。不将当选顺序当提名排序。连同侨选20名，旧制名单当选名录100/100，完整提名名录与原图仍待核。');
+ out.all.coverageNotes.push('不分区80名首次公告当选者补证：国民党60、民进党20，女性8；72名与旧未核文字同名，其中52名性别文字相符、20名原性别文字缺失；8处姓名异文、3处公告位置与提名参考位置差异分别保留。不将当选顺序当提名排序。连同侨选20名，旧制名单当选名录100/100，完整提名情况见下方登记公报核对结果。');
  out.all.verificationReports.push(np);
  const on=report.officialOverseasNominationEvidence,or=on?.records,op='sources/history-expansion/research/1991-assembly-overseas-nomination-order/evidence.json';
  const onFail=()=>{throw Error('1991代表侨选提名公报补证不符')};
@@ -2854,7 +2854,7 @@ function assembly1991ListTextCoverage(out,report){
  else if(r.initialAnnouncementName!==null||r.initialAnnouncementPdfPage!==null||nr.some(w=>w.candidateName===r.candidateName&&w.recommendedParty===r.recommendedParty))nf();}}
  if(ngs.length!==5||ex!==79||orth!==1||changed!==8||added!==14||seen.size!==80||nn.exactWinnerNameMatches!==ex||nn.orthographicWinnerMatches!==orth||nn.previousTextDifferences!==changed||nn.previouslyMissingRows!==added)nf();
  nm.complete=160;nm.total=160;out.all.officialNationalNominationEvidence=nn;Object.assign(out.all.officialListWinnerEvidence,{completeCandidateRoster:true,verifiedNominationRanks:160,matchedNomineeGenderFields:160,registrationAndFirstElectionRosterComplete:true,unresolvedNameVariants:0,retainedOrthographicVariants:1});
- out.all.coverageNotes.push('不分区五组136名登记公报研究转录与首次当选公告逐键对账：79名当选姓名完全一致、1处字形保留两版；14条原文本缺失位置补齐，8处旧文字异文保留。连同侨选24名，160名正式提名排序、性别及首次当选结果均有来源；郎裕憲、劉裕獻、林恒生的双原件已独立复阅，其余原图未升级核验，不等于整届核心完整。');
+ out.all.coverageNotes.push('不分区五组136名登记公报研究转录与首次当选公告逐键对账：79名当选姓名完全一致、1处字形保留两版；14条原文本缺失位置补齐，8处旧文字异文保留。连同侨选24名，160名正式提名排序、性别及首次当选结果均有来源；郎裕憲、劉裕獻、林恒生的双原件已独立复阅，另复阅登记公报第1页国民党第33位胡僑榮、第2页中华社会民主党第3位尚潔梅（男），均保留公报写法。其余未逐项复阅的原图仍待核，不等于整届核心完整。');
  out.all.verificationReports.push(nnp,'reports/pr-backlog/20261215-lifecycle-167-name-adjudication-candidate.json','reports/research-handoffs/20261221-167-lin-initial-name-replay.json');return out;
 }
 function assembly1996PartyCountCoverage(out,report,snapshot){
