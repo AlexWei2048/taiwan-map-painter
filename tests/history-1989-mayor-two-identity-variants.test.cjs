@@ -8,6 +8,14 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
  const o=await H.loadEarlyLocalCoverage('mayor',1989,norm,read),cs=o.all.earlyMayor1989,records=M.records(cs,norm);
  assert.equal(cs.length,21);assert.equal(records.length,69);
  const restored=JSON.parse(JSON.stringify(cs)),changes=[];
+ for(const [county,name,party,evidence] of [
+  ['高雄縣','蔡明耀','無黨籍',{source:'sources/history-expansion/mayor-kaohsiung-1989-nomination.json',asPrinted:'無黨籍(脫黨)'}],
+  ['澎湖縣','王乾同','中國國民黨',{source:'sources/history-expansion/mayor-penghu-1989-nomination.json',page:142}]
+ ]){
+  const c=restored.find(d=>d.county===county).candidates.find(c=>c.name===name);
+  assert.equal(c.party,party);assert.deepEqual(c.nominationEvidence,evidence);
+  c.party=null;delete c.nominationEvidence;
+ }
  // Later county profile integration must reproduce exactly the independently
  // archived Taichung totals, then restore the pre-integration snapshot.
  const tc=restored.find(x=>x.county==='臺中縣');
@@ -23,7 +31,7 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
   assert.equal(c.incumbentEvidence.source,source);assert.equal(c.incumbentEvidence.officeHolder,r.holder);delete c.incumbentEvidence;delete c.publishedStudyFields;
  }
  assert.equal(changes.length,7);assert.deepEqual(restored,baseline);
- for(const [label,n] of [['号次',69],['性别',68],['现任身份',67],['正式当选人',21],['推荐政党',53]])assert.equal(o.all.metrics.find(m=>m.label===label).complete,n);
+ for(const [label,n] of [['号次',69],['性别',68],['现任身份',67],['正式当选人',21],['推荐政党',55]])assert.equal(o.all.metrics.find(m=>m.label===label).complete,n);
  assert.equal(records.filter(c=>c.elected===true).length,21);assert.equal(records.filter(c=>c.incumbent===false).length,62);
  assert.deepEqual(cs.flatMap(c=>c.candidates.filter(x=>x.incumbent===null).map(x=>[c.county,x.name])),[['桃園縣','曾宗振'],['雲林縣','呂耀旒']]);
 });

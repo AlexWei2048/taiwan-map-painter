@@ -6,6 +6,10 @@
 const valid=v=>Number.isSafeInteger(v)&&v>=0;
 const norm=v=>String(v??'').trim().replaceAll('臺','台').replaceAll('縣','县').replaceAll('黨','党').replaceAll('無','无');
 const officialPartyCounties=new Set(['台北县','宜兰县','高雄县','屏东县','新竹市']);
+function nominationVerified(county,p){
+ return officialPartyCounties.has(county)||(county==='澎湖县'&&p?.name==='王乾同'&&p.votes===34788&&p.elected===true&&
+   ['中國國民黨','中国国民党'].includes(p.party)&&p.nominationEvidence?.source==='sources/history-expansion/mayor-penghu-1989-nomination.json'&&p.nominationEvidence.page===142);
+}
 function model(contests,normalize=norm){
  if(!Array.isArray(contests))throw Error('1989县市长档案缺失');
  const out=[],seen=new Set();
@@ -15,7 +19,7 @@ function model(contests,normalize=norm){
   seen.add(county);
   const winners=people.filter(p=>p.elected===true),winner=winners.length===1?winners[0]:null;
   const party=winner?.party?normalize(winner.party):null;
-  const partyVerified=!!party&&officialPartyCounties.has(county);
+  const partyVerified=!!party&&nominationVerified(county,winner);
   const totals=Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>[k,valid(c[k])?c[k]:null]));
   const closed=totals.valid_votes>0&&people.every(p=>valid(p.votes))&&people.reduce((n,p)=>n+p.votes,0)===totals.valid_votes;
   out.push({county,winner:winner?normalize(winner.name):null,party,partyVerified,status:winner?(partyVerified?'confirmed-party':party?'listed-party':'unknown-party'):'unknown-winner',people,totals,closed});
@@ -23,7 +27,7 @@ function model(contests,normalize=norm){
  return out;
 }
 function records(contests,normalize=norm){
- return model(contests,normalize).flatMap(c=>c.people.map(p=>({office:'mayor',year:1989,routeYear:1989,ballot:'regional',county:c.county,district:c.county,name:p.name,party:p.party||'',listedParty:!!p.party&&!officialPartyCounties.has(c.county),number:valid(p.number)?p.number:null,votes:valid(p.votes)?p.votes:null,share:c.closed&&valid(p.votes)?p.votes/c.totals.valid_votes*100:null,elected:typeof p.elected==='boolean'?p.elected:null,incumbent:typeof p.incumbent==='boolean'?p.incumbent:null,gender:p.gender||null,archiveOnly:true,statistics:c.totals,sourceStatus:'当选、推荐及得票按字段分别核验'+(p.publishedStudyFields?'；号次、性别或落选有同期研究表1佐证（非签章原件）':'')+(c.closed?'':'；有效票或完整对账待核')})));
+ return model(contests,normalize).flatMap(c=>c.people.map(p=>({office:'mayor',year:1989,routeYear:1989,ballot:'regional',county:c.county,district:c.county,name:p.name,party:p.party||'',listedParty:!!p.party&&!nominationVerified(c.county,p),number:valid(p.number)?p.number:null,votes:valid(p.votes)?p.votes:null,share:c.closed&&valid(p.votes)?p.votes/c.totals.valid_votes*100:null,elected:typeof p.elected==='boolean'?p.elected:null,incumbent:typeof p.incumbent==='boolean'?p.incumbent:null,gender:p.gender||null,archiveOnly:true,statistics:c.totals,sourceStatus:'当选、推荐及得票按字段分别核验'+(p.publishedStudyFields?'；号次、性别或落选有同期研究表1佐证（非签章原件）':'')+(c.closed?'':'；有效票或完整对账待核')})));
 }
 const api={model,records};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryEarlyMayorMap=api;

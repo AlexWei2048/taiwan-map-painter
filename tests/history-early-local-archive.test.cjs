@@ -12,11 +12,20 @@ test('1990 council map includes only existing candidate tables, not term rosters
  assert(!r.some(x=>x.county.includes('／')));assert(!r.some(x=>x.county==='南投县'||x.county==='云林县'));
  const k=r.filter(x=>x.county==='高雄县'&&x.district==='第3选区'&&[7,8].includes(x.number));assert.equal(k.length,2);assert(k.every(x=>x.elected===null));assert(C.years('council').includes(1990));
 });
-test('1990 township map includes 54 individual township contests, never county winner totals',async()=>{
+test('1990 township map includes 81 individual township contests, never county winner totals',async()=>{
  const r=A.records(await H.loadEarlyLocalCoverage('township',1990,undefined,fetcher)),m=M.model(r,'township');
- assert.equal(r.length,132);assert.equal(m.counties.length,54);const tp=r.filter(x=>x.county==='台北县');assert.equal(tp.length,78);assert(tp.every(x=>x.statistics&&x.statistics.valid_votes>0&&x.share===100*x.votes/x.statistics.valid_votes));assert.equal(new Set(tp.map(x=>x.district)).size,29);for(const d of new Set(tp.map(x=>x.district)))assert(Math.abs(tp.filter(x=>x.district===d).reduce((s,x)=>s+x.share,0)-100)<1e-8);assert(r.filter(x=>x.county!=='台北县'&&!x.derivedSingleCandidate&&!x.unknownNumberEvidence).every(x=>x.share===null));assert.equal(M.geographicLookup(m).size,54);
+ assert.equal(r.length,189);assert.equal(m.counties.length,81);
+ const kh=r.filter(x=>x.county==='高雄县');
+ assert.equal(kh.length,57);assert.equal(kh.filter(x=>x.elected).length,27);
+ assert.equal(kh.reduce((s,x)=>s+x.votes,0),497922);
+ assert.equal(new Set(kh.map(x=>x.district)).size,27);
+ assert.equal(kh.filter(x=>x.nameUnclear).length,2);
+ const toCN=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
+ assert(kh.every(x=>!x.party||['中国国民党','民主进步党'].includes(toCN(x.party))));
+ assert.equal(kh.filter(x=>x.party).length,15);
+ const tp=r.filter(x=>x.county==='台北县');assert.equal(tp.length,78);assert(tp.every(x=>x.statistics&&x.statistics.valid_votes>0&&x.share===100*x.votes/x.statistics.valid_votes));assert.equal(new Set(tp.map(x=>x.district)).size,29);for(const d of new Set(tp.map(x=>x.district)))assert(Math.abs(tp.filter(x=>x.district===d).reduce((s,x)=>s+x.share,0)-100)<1e-8);assert(r.filter(x=>x.county!=='台北县'&&!x.derivedSingleCandidate&&!x.unknownNumberEvidence).every(x=>x.share===null));assert.equal(M.geographicLookup(m).size,81);
  const east=r.filter(x=>x.derivedSingleCandidate);assert.equal(east.length,3);assert.deepEqual(east.map(x=>x.votes),[4266,1253,1276]);assert(east.every(x=>x.number===null&&!x.party&&x.incumbent===null&&x.share===100&&x.elected===true));assert(!r.some(x=>x.county==='台东县'&&x.district==='鹿野乡'));
- assert(m.counties.every(g=>g.seats===1));assert.equal(r.filter(x=>x.nameUnclear).length,4);assert(C.years('township').includes(1990));
+ assert(m.counties.every(g=>g.seats===1));assert.equal(r.filter(x=>x.county!=='高雄县'&&x.nameUnclear).length,4);assert(C.years('township').includes(1990));
  assert.equal(M.townKey('台北县','板桥市'),M.townKey('台北县','板桥区'));
 });
 

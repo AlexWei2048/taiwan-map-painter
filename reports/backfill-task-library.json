@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "2b30dd8cd76a4c807f7ebf96e32a44a7edff198b",
+  "revision": "2c7d07cac4affc708fbb11d091eb7d8973b0b320",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5454,
+  "taskCount": 5452,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 195,
-    "P3": 3714,
+    "P3": 3712,
     "P4": 747
   },
   "byYear": {
-    "1989": 630,
+    "1989": 628,
     "1990": 250,
     "1991": 259,
     "1992": 115,
@@ -47,14 +47,14 @@
     "council": 1725,
     "township": 835,
     "national-assembly": 458,
-    "mayor": 681,
+    "mayor": 679,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 50,
     "missing": 1034,
-    "unverified": 4130,
+    "unverified": 4128,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -31831,30 +31831,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "5a4e79a19bc878bf19da242e",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "5c727c573651868674741b50",
       "year": 1989,
       "office": "mayor",
@@ -32201,30 +32177,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "9113c3f8254d1711550030c9",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
