@@ -1,0 +1,1544 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+  "baselineLedger": "176f810b1b792bfe7906f674776337d2460605f0",
+  "baselineRelease": {
+    "releasePR": 1414,
+    "releaseHead": "8dd3efed9926aa5c49f27cde7a9cff286c1d595a",
+    "mergeSha": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+    "regressionRun": 52118398908,
+    "visualRun": 52118398906,
+    "pagesRun": 52120501849,
+    "verifyLiveRun": 52120503472,
+    "status": "success"
+  },
+  "generatedCandidatePR": 1415,
+  "generatedHead": "0817589da3f30774487d5dfdb8f221e657ffda98",
+  "generatedTree": "4c081a324cbaadae52f80931705867b62e1a8b1f",
+  "previousCandidateHead": "4580cc75b1e87654f2193cb77b63e480f2ec96fe",
+  "prepareRun": 52121233124,
+  "migrationRun": 52121233123,
+  "prepareResult": "actual generated commit exists, compared 21 generated report paths; no protected publish/deploy claim",
+  "status": "generated only; #1415 draft pending protection, merge, Pages and independent live verification",
+  "compatibility": {
+    "path": "reports/research-handoffs/20261227-1414-next-104-scope-compatibility-and-six-receipt-keys.json",
+    "blob": "fa525476ca715483f27b45950f1c5b900d6d9cfc",
+    "scope": "Actual prior historical ten cycle V8 full object equal; exact #346/#168 early map model, and #158 22-county/221 original official notice rows full equal; fixed six receipt 45 exact deps (one known coverage change).",
+    "runtimeAffected": [
+      347,
+      564,
+      346,
+      168,
+      518,
+      522,
+      530,
+      563,
+      568,
+      73,
+      74,
+      75,
+      77,
+      79,
+      81,
+      82,
+      181,
+      285,
+      287,
+      288,
+      290,
+      106,
+      185,
+      279,
+      217,
+      218,
+      219,
+      220,
+      222,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      233,
+      234,
+      235,
+      51,
+      53,
+      54,
+      84,
+      107,
+      110,
+      148,
+      274,
+      275,
+      277,
+      280,
+      281,
+      282,
+      283,
+      284,
+      291,
+      292,
+      134,
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      146,
+      150,
+      151,
+      152,
+      240,
+      241,
+      244,
+      245,
+      246,
+      268,
+      270,
+      271,
+      272,
+      273,
+      153,
+      197,
+      253,
+      255,
+      257,
+      236,
+      238,
+      357,
+      340,
+      341,
+      342,
+      415,
+      416,
+      89,
+      90,
+      91,
+      158,
+      92,
+      93,
+      94,
+      95,
+      49,
+      56,
+      61,
+      62,
+      100,
+      101
+    ],
+    "queueAffected": [
+      620,
+      346,
+      350,
+      168,
+      518,
+      522,
+      530,
+      568,
+      73,
+      74,
+      75,
+      77,
+      79,
+      81,
+      82,
+      181,
+      285,
+      287,
+      288,
+      290,
+      106,
+      185,
+      279,
+      217,
+      218,
+      219,
+      220,
+      222,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      233,
+      234,
+      235,
+      51,
+      53,
+      54,
+      84,
+      104,
+      107,
+      110,
+      148,
+      203,
+      274,
+      275,
+      277,
+      278,
+      280,
+      281,
+      282,
+      283,
+      284,
+      291,
+      292,
+      134,
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      146,
+      150,
+      151,
+      152,
+      240,
+      241,
+      244,
+      245,
+      246,
+      268,
+      270,
+      271,
+      272,
+      273,
+      153,
+      197,
+      253,
+      255,
+      257,
+      236,
+      238,
+      357,
+      340,
+      341,
+      342,
+      415,
+      416,
+      358,
+      361,
+      363,
+      89,
+      90,
+      91,
+      155,
+      156,
+      158,
+      92,
+      93,
+      94,
+      95,
+      49,
+      56,
+      61,
+      62,
+      97,
+      100,
+      101,
+      102
+    ],
+    "union": [
+      347,
+      564,
+      346,
+      168,
+      518,
+      522,
+      530,
+      563,
+      568,
+      73,
+      74,
+      75,
+      77,
+      79,
+      81,
+      82,
+      181,
+      285,
+      287,
+      288,
+      290,
+      106,
+      185,
+      279,
+      217,
+      218,
+      219,
+      220,
+      222,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      233,
+      234,
+      235,
+      51,
+      53,
+      54,
+      84,
+      107,
+      110,
+      148,
+      274,
+      275,
+      277,
+      280,
+      281,
+      282,
+      283,
+      284,
+      291,
+      292,
+      134,
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      146,
+      150,
+      151,
+      152,
+      240,
+      241,
+      244,
+      245,
+      246,
+      268,
+      270,
+      271,
+      272,
+      273,
+      153,
+      197,
+      253,
+      255,
+      257,
+      236,
+      238,
+      357,
+      340,
+      341,
+      342,
+      415,
+      416,
+      89,
+      90,
+      91,
+      158,
+      92,
+      93,
+      94,
+      95,
+      49,
+      56,
+      61,
+      62,
+      100,
+      101,
+      620,
+      350,
+      104,
+      203,
+      278,
+      358,
+      361,
+      363,
+      155,
+      156,
+      97,
+      102
+    ],
+    "staleUnchanged": [
+      86,
+      87,
+      88,
+      108,
+      112,
+      121,
+      124,
+      125,
+      127,
+      131,
+      147,
+      154,
+      159,
+      161,
+      164,
+      165,
+      166,
+      167,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      182,
+      184,
+      189,
+      190,
+      192,
+      286,
+      293,
+      294,
+      297,
+      298,
+      301,
+      310,
+      314,
+      335,
+      337,
+      338,
+      339,
+      343,
+      344,
+      345,
+      362,
+      365,
+      377,
+      379,
+      383,
+      389,
+      390,
+      391,
+      396,
+      400,
+      403,
+      406,
+      409,
+      410,
+      411,
+      413,
+      414,
+      418,
+      419,
+      436,
+      453,
+      454,
+      456,
+      459,
+      461,
+      463,
+      474,
+      476,
+      483,
+      484,
+      490,
+      497,
+      515,
+      551,
+      552,
+      553,
+      557,
+      560,
+      569,
+      570,
+      571,
+      576,
+      604,
+      605,
+      606,
+      614,
+      622,
+      632,
+      637,
+      638,
+      639,
+      641,
+      642,
+      655,
+      761,
+      777,
+      786,
+      790,
+      798,
+      803,
+      806,
+      811,
+      814,
+      815,
+      816,
+      817,
+      820,
+      822,
+      824,
+      825,
+      826,
+      828,
+      829,
+      830,
+      831,
+      832,
+      833,
+      834,
+      835,
+      836,
+      837,
+      838,
+      841,
+      842,
+      843,
+      844,
+      845,
+      847,
+      848,
+      850,
+      851,
+      852,
+      853,
+      854,
+      855,
+      856,
+      857,
+      858,
+      859,
+      860,
+      861,
+      864,
+      865,
+      868,
+      869,
+      871,
+      873,
+      882,
+      883,
+      889,
+      899,
+      303,
+      306,
+      352,
+      582,
+      308,
+      420
+    ],
+    "eligibleUntouched": [
+      199,
+      323,
+      371,
+      572,
+      615,
+      619,
+      624,
+      627,
+      887,
+      600,
+      249,
+      336,
+      313,
+      319,
+      320,
+      412,
+      445,
+      441
+    ]
+  },
+  "generatedQueueHashes": {
+    "core": {
+      "old": "8656e257f48116f81cb9e059255f7b06dba1e3df",
+      "new": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6"
+    },
+    "village": {
+      "old": "26f6493939a0bd1a5cd7fe42c140ce2223a142a5",
+      "new": "350b549a38db8035a907d8a9782820f9819a3c49"
+    },
+    "byElection": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+    "villageByElection": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+    "township1994": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff",
+    "matrix": "505d1fcacb38b166ba2ab12bf5db4ed74d9ca98c"
+  },
+  "taskCounts": {
+    "core": [
+      5420,
+      5418
+    ],
+    "village": [
+      26641,
+      26641
+    ],
+    "byElection": [
+      101,
+      101
+    ],
+    "villageByElection": [
+      175,
+      175
+    ],
+    "township1994": [
+      214,
+      214
+    ]
+  },
+  "coreRemoved": [
+    {
+      "key": "f7fa18748f9c1f5621d72a69",
+      "year": 2026,
+      "office": "council",
+      "county": "新竹市",
+      "field": "source_verification",
+      "oldReceiptRefs": [
+        358,
+        158
+      ]
+    },
+    {
+      "key": "1db21eb3f73328ecea549caf",
+      "year": 2026,
+      "office": "council",
+      "county": "嘉义县",
+      "field": "source_verification",
+      "oldReceiptRefs": [
+        358,
+        158
+      ]
+    }
+  ],
+  "coreAdded": [],
+  "coreChangedRetained": [],
+  "coreRetainedAll5418DeepEqual": true,
+  "villageDelta": {
+    "tasks": 33,
+    "gaps": 58,
+    "removed": [
+      [
+        "village:1995-legislative-regional:10001:10001120",
+        [
+          [
+            "03:001:01:013:0736",
+            "濂洞里",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:001:01:013:0737",
+            "濂新里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1995-legislative-regional:10001:10001280",
+        [
+          [
+            "03:001:01:028:0935",
+            "崁脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1995-legislative-regional:10007:10007010",
+        [
+          [
+            "03:007:01:001:0030",
+            "砖磘里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1995-legislative-regional:10007:10007150",
+        [
+          [
+            "03:007:01:015:0367",
+            "埤脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1995-legislative-regional:10007:10007240",
+        [
+          [
+            "03:007:01:025:0569",
+            "台西村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1995-legislative-regional:10008:10008040",
+        [
+          [
+            "03:008:01:004:0116",
+            "硘磘里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1995-legislative-regional:10009:10009180",
+        [
+          [
+            "03:009:01:018:0334",
+            "箔子村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:009:01:018:0335",
+            "箔东村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1995-legislative-regional:10011:10011140",
+        [
+          [
+            "03:011:01:014:0257",
+            "檨林村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1996-national-assembly-regional:10007:10007150",
+        [
+          [
+            "03:007:02:012:22e3c45418985d",
+            "旧馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:007:02:012:3760b781ae434c",
+            "南馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:007:02:012:65d1ad28bab0c7",
+            "埤脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:007:02:012:b1cf954b9cab94",
+            "新馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1996-national-assembly-regional:10009:10009180",
+        [
+          [
+            "03:009:02:018:a7170b1c0d25be",
+            "箔子村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:009:02:018:b724b179f5a6d9",
+            "箔东村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1996-president-regional:10001:10001010",
+        [
+          [
+            "10:001:00:010:0024",
+            "公馆里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1996-president-regional:10001:10001120",
+        [
+          [
+            "10:001:00:120:0694",
+            "濂洞里",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "10:001:00:120:0695",
+            "濂新里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1996-president-regional:10001:10001280",
+        [
+          [
+            "10:001:00:280:0934",
+            "崁脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1996-president-regional:10011:10011140",
+        [
+          [
+            "10:011:00:140:0257",
+            "檨林村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1997-mayor-regional:10007:source:10007150",
+        [
+          [
+            "nccu:1997:10007:source:10007150:22e3c45418985d5f",
+            "旧馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "nccu:1997:10007:source:10007150:3760b781ae434c95",
+            "南馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "nccu:1997:10007:source:10007150:65d1ad28bab0c72b",
+            "埤脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "nccu:1997:10007:source:10007150:b1cf954b9cab94dc",
+            "新馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1997-mayor-regional:10009:source:10009180",
+        [
+          [
+            "nccu:1997:10009:source:10009180:a7170b1c0d25befe",
+            "箔子村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "nccu:1997:10009:source:10009180:b724b179f5a6d9c9",
+            "箔东村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1998-council-regional:10007:10007150",
+        [
+          [
+            "01:007:05:015:22e3c45418985d",
+            "旧馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "01:007:05:015:3760b781ae434c",
+            "南馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "01:007:05:015:65d1ad28bab0c7",
+            "埤脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "01:007:05:015:b1cf954b9cab94",
+            "新馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1998-council-regional:10009:10009180",
+        [
+          [
+            "01:009:05:017:a7170b1c0d25be",
+            "箔子村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "01:009:05:017:b724b179f5a6d9",
+            "箔东村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1998-legislative-regional:10001:10001010",
+        [
+          [
+            "03:001:01:001:0026",
+            "公馆里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1998-legislative-regional:10001:10001120",
+        [
+          [
+            "03:001:03:026:0960",
+            "濂洞里",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:001:03:026:0961",
+            "濂新里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1998-legislative-regional:10001:10001280",
+        [
+          [
+            "03:001:02:017:0631",
+            "崁脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1998-legislative-regional:10011:10011140",
+        [
+          [
+            "03:011:01:014:0259",
+            "檨林村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1998-township-regional:10007:10007150",
+        [
+          [
+            "03:007:00:015:22e3c45418985d",
+            "旧馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:007:00:015:3760b781ae434c",
+            "南馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:007:00:015:65d1ad28bab0c7",
+            "埤脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:007:00:015:b1cf954b9cab94",
+            "新馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:1998-township-regional:10009:10009180",
+        [
+          [
+            "03:009:00:018:a7170b1c0d25be",
+            "箔子村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "03:009:00:018:b724b179f5a6d9",
+            "箔东村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:2000-president-regional:10001:10001010",
+        [
+          [
+            "10:001:00:010:0025",
+            "公馆里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:2000-president-regional:10001:10001120",
+        [
+          [
+            "10:001:00:120:0824",
+            "濂洞里",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "10:001:00:120:0825",
+            "濂新里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:2000-president-regional:10001:10001280",
+        [
+          [
+            "10:001:00:280:0995",
+            "崁脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:2000-president-regional:10007:10007150",
+        [
+          [
+            "10:007:00:150:0362",
+            "旧馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "10:007:00:150:0363",
+            "南馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "10:007:00:150:0364",
+            "新馆村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "10:007:00:150:0370",
+            "埤脚村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:2000-president-regional:10007:10007240",
+        [
+          [
+            "10:007:00:240:0572",
+            "台西村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:2000-president-regional:10008:10008040",
+        [
+          [
+            "10:008:00:040:0116",
+            "硘磘里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:2000-president-regional:10009:10009180",
+        [
+          [
+            "10:009:00:180:0335",
+            "箔子村",
+            [
+              "reference_geometry_match"
+            ]
+          ],
+          [
+            "10:009:00:180:0336",
+            "箔东村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:2000-president-regional:10011:10011140",
+        [
+          [
+            "10:011:00:140:0259",
+            "檨林村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ],
+      [
+        "village:2000-president-regional:10013:10013170",
+        [
+          [
+            "10:013:00:170:0313",
+            "瓦磘村",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "otherFieldsDeepEqual": true,
+    "discoveryDeepEqual": true,
+    "allTaskIdsRetained": true,
+    "allRemovedOnly": "reference_geometry_match"
+  },
+  "receiptTaskKeyCheck": {
+    "oldUnique": 1349,
+    "actualOldCoreUnique": 1299,
+    "oldCoreRefCount": 2098,
+    "newCoreRefCount": 2094,
+    "newCoreUnique": 1297,
+    "existingOtherOrSyntheticRefs": 61,
+    "removedRefs": [
+      [
+        358,
+        "1db21eb3f73328ecea549caf"
+      ],
+      [
+        358,
+        "f7fa18748f9c1f5621d72a69"
+      ],
+      [
+        158,
+        "1db21eb3f73328ecea549caf"
+      ],
+      [
+        158,
+        "f7fa18748f9c1f5621d72a69"
+      ]
+    ],
+    "six": [
+      {
+        "pr": 58,
+        "count": 45,
+        "allPresent": true
+      },
+      {
+        "pr": 64,
+        "count": 42,
+        "allPresent": true
+      },
+      {
+        "pr": 66,
+        "count": 8,
+        "allPresent": true
+      },
+      {
+        "pr": 68,
+        "count": 16,
+        "allPresent": true
+      },
+      {
+        "pr": 69,
+        "count": 18,
+        "allPresent": true
+      },
+      {
+        "pr": 71,
+        "count": 26,
+        "allPresent": true
+      }
+    ]
+  },
+  "newReceipts": [
+    {
+      "pr": 58,
+      "head": "a548f7b0245074ad7ad62c93996811b50a7dcb27",
+      "originalState": "closed",
+      "originalMerged": false,
+      "previouslyAdopted": true,
+      "netNewOriginalFields": 0,
+      "retainedTaskKeys": [
+        "1d25a61f78ec1d6b31dea722",
+        "ffa750c19978c50077a6f147",
+        "817327469e4a2ad93c9cb7a6",
+        "dde388b9e6eff1c51a6cc976",
+        "4067673d5ec6ecf2416a9e76",
+        "c6f7b7cd81d6db9167c88da5",
+        "3dfe3fee5b9fdecd494eac1b",
+        "42d1a806b84b293161da631f",
+        "5183823dedf786722d1c0ff1",
+        "584e4751795aec382495455b",
+        "6477312307db85cae528e9bf",
+        "72a7b29a875825f819d41bcb",
+        "75ba242de90e4508db2dc98a",
+        "a3338399da99c689de34ff27",
+        "bfb613cfcad9fe97796f02c8",
+        "fa67fff5a12fe07457f97960",
+        "098b6af120f9d4e4f6941993",
+        "4b19df602cc51dd2eb22ff41",
+        "74cade4ba1367a10a8a7633d",
+        "84bac37ad779dcdf05d92fa4",
+        "9ef833c71b1537227e95e731",
+        "adcfc0001e03776b212be208",
+        "d3db2e2190cb91ae006a8f16",
+        "e25196ee77a09afc40b70493",
+        "fe98ede6754786eb94499612",
+        "05e014946371d8f84a521d4c",
+        "29432368939e9b1a3c3482b0",
+        "4e1bf0339e8f603d540fa815",
+        "771d8130bb3ff29df4b27abe",
+        "83ba7f0aaba63a5e524cb222",
+        "9122c4c321ad7de9b1338941",
+        "993f032f5c9450652a9fc658",
+        "d25e28fae57721281108b982",
+        "d61fbd426054f621b8b19586",
+        "e045c0b47350733bb52c99bd",
+        "e74737a34ef0603cd780599a",
+        "ef5033f179d33270bcc38e64",
+        "9001346ce646bd50e4b336ac",
+        "e70afbb278bf3e38cfdc90db",
+        "589fcfe7c5b3d97e83245ab6",
+        "818e31b89c1ff9a5fe6558a2",
+        "0dabb0e143f533afad6ca6a5",
+        "42b7a8b2067c813fd0496163",
+        "89344e1c11a09e16a0ba4caf",
+        "c10609e149b901169d340a19"
+      ],
+      "allPresentInActualGenerated": true,
+      "priorFormalLiveRelease": 1412
+    },
+    {
+      "pr": 64,
+      "head": "e629a5ca6ad10e53cec89e5321e7fd47992ce55f",
+      "originalState": "closed",
+      "originalMerged": false,
+      "previouslyAdopted": true,
+      "netNewOriginalFields": 0,
+      "retainedTaskKeys": [
+        "b13c5e95a1d4770091409f14",
+        "0396a48914a08f812ac3ffc1",
+        "d6d94f9635405bc9073d443f",
+        "efd55538fbebccc244e1d8a0",
+        "4067673d5ec6ecf2416a9e76",
+        "bd50d9a546e4030bf6082a04",
+        "de14b451bc1b7004fad5d3b1",
+        "9df4afa28358d3a62d44868c",
+        "aec5e8eaf4531264351df856",
+        "cc861fd3077dd0bb1cb7964f",
+        "d3bc6396b239db11457f13ad",
+        "16aac968a654de9b766e3f37",
+        "57a1fba40d976e92539533a6",
+        "7d30c25b5cd66d44f6ef2fb5",
+        "ab29a640bce2172e9331f580",
+        "d90fd5b07224564d811661d3",
+        "fb54eab95389de3831b5f0b7",
+        "05e014946371d8f84a521d4c",
+        "29432368939e9b1a3c3482b0",
+        "4e1bf0339e8f603d540fa815",
+        "993f032f5c9450652a9fc658",
+        "d61fbd426054f621b8b19586",
+        "e045c0b47350733bb52c99bd",
+        "1dce30c53491158111642cfe",
+        "4ef659bfe63c42a9b713c7e4",
+        "549015b7be7be7802251db92",
+        "553769408a632ae3934fb278",
+        "a46c9772026098255d6f5353",
+        "bec987731b82c57458ff0f05",
+        "d9cf05c41d24999786459140",
+        "e66c906b6ed97503f2b988d1",
+        "04ad96e409062b0fe46fb551",
+        "09bbe780b447845f19428d18",
+        "36cf493e019550138b381d4a",
+        "aa2d041ba9c1120f44222bfb",
+        "239627490bd5646fbc90b124",
+        "88378a9b02dffdad986f32b8",
+        "cc65f65b06778aa00526d7dd",
+        "1c54a54bae1c3f2ee680b255",
+        "81365ae6817809b7d11e5601",
+        "0dabb0e143f533afad6ca6a5",
+        "42b7a8b2067c813fd0496163"
+      ],
+      "allPresentInActualGenerated": true,
+      "priorFormalLiveRelease": 1412
+    },
+    {
+      "pr": 66,
+      "head": "25911edbce48aef9e9d0328e1eae9d00786f46c1",
+      "originalState": "closed",
+      "originalMerged": false,
+      "previouslyAdopted": true,
+      "netNewOriginalFields": 0,
+      "retainedTaskKeys": [
+        "1cbdc9b38ea3642b5e0b3a11",
+        "f5985dbf29c23ca9ec87fee8",
+        "e09bf6a320c10c3156744566",
+        "1966ac5c4ce2ba40f2c89a86",
+        "358482236c010fd7a7d642f2",
+        "7f134e307139094b6aad36c6",
+        "c32f81ebb00998dbcd957202",
+        "d01fba4b8bb0b83876f3d2e7"
+      ],
+      "allPresentInActualGenerated": true,
+      "priorFormalLiveRelease": 1412
+    },
+    {
+      "pr": 68,
+      "head": "c29ef2af728d2c1d3038c82869d5786682b62318",
+      "originalState": "closed",
+      "originalMerged": false,
+      "previouslyAdopted": true,
+      "netNewOriginalFields": 0,
+      "retainedTaskKeys": [
+        "1cbdc9b38ea3642b5e0b3a11",
+        "f5985dbf29c23ca9ec87fee8",
+        "015093fca580c283bccb7b98",
+        "3ffc471d0a056fd025857a0a",
+        "64a92d3b4c1bc66613dfc6d8",
+        "a3a04512791ba00edf5305c3",
+        "a5edbace176523e3435eada2",
+        "bc2461048469ada8880c2545",
+        "e3e4ccdce9738057af878250",
+        "f6cfc0a3bb19118339bb35a7",
+        "e09bf6a320c10c3156744566",
+        "1966ac5c4ce2ba40f2c89a86",
+        "358482236c010fd7a7d642f2",
+        "7f134e307139094b6aad36c6",
+        "c32f81ebb00998dbcd957202",
+        "d01fba4b8bb0b83876f3d2e7"
+      ],
+      "allPresentInActualGenerated": true,
+      "priorFormalLiveRelease": 1412
+    },
+    {
+      "pr": 69,
+      "head": "2fc320466ae4058134851ea743d9793a245c37e1",
+      "originalState": "closed",
+      "originalMerged": false,
+      "previouslyAdopted": true,
+      "netNewOriginalFields": 0,
+      "retainedTaskKeys": [
+        "bafc44f17f1ca83667eaddca",
+        "378d2370301ce213e9937bec",
+        "1805d1a76dc28ce76a929923",
+        "22a31eb4bd5b07b480320b3a",
+        "269dc32fcb01b655a1610367",
+        "6b714f87d05449c085851640",
+        "6ddd25b34ffdabd7e6c9098b",
+        "78824af681574617a800a99e",
+        "b3c07713ada5e6dc976aaa84",
+        "cb28a77c16a9604d03b91722",
+        "322602f11cfbcfcc7bf6a9e8",
+        "7845e90495c0887831a87af8",
+        "7cd5fc8abf2ab49b62e577b3",
+        "92e7c00d077be24342b8cc57",
+        "979addf0016342d268e1071c",
+        "df4c583b316d9118c86f772d",
+        "1e3ed2d9b0d2b6dab4de522d",
+        "f7f02916cdfd56629d0bcfd9"
+      ],
+      "allPresentInActualGenerated": true,
+      "priorFormalLiveRelease": 1412
+    },
+    {
+      "pr": 71,
+      "head": "bc09732b225e60682a3c3cf444b352e0e9e1e604",
+      "originalState": "closed",
+      "originalMerged": false,
+      "previouslyAdopted": true,
+      "netNewOriginalFields": 0,
+      "retainedTaskKeys": [
+        "0026b7bda4aae685d934b927",
+        "13622ea4cec0a1fe1bec2576",
+        "1af1844eb0e11b9f2e690fdc",
+        "1ecf1bce6ac2c4c2319aa6d3",
+        "1edbb938791c2e304d39eeda",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "87748e0b3a434beaba5c87c0",
+        "891624417ea6791198ee75c4",
+        "94c44b727f8c5600500e9200",
+        "a416db8e3863812205cc82b5",
+        "b06f028db7de667491937e58",
+        "bf7d8d7cff47dc0ff239ffd9",
+        "c0f697fa0c6c580b22e15159",
+        "e4f214976018b58fe216d2c7",
+        "f800a7a2451dff61509f56cb",
+        "f8e86336e4c79d17f71592dc",
+        "fa31fce86e31227382c10343",
+        "5cd89b617240a9ef52c2ad70",
+        "a37d97c5fd86c3230aa308f8",
+        "e1851ab146f5931fd599cb63",
+        "e49d8679ebfc64a34fe60b91",
+        "77f9d32b9ea79718cb8687b8",
+        "8476963675968d184cc64e49",
+        "8484d6952bc17862c179d9ae",
+        "a13f92f17251600155244e6c"
+      ],
+      "allPresentInActualGenerated": true,
+      "priorFormalLiveRelease": 1412
+    }
+  ],
+  "newReceiptProofs": {
+    "sourceReplayBlob": "3ba1827905821777a9bde61573b821da294cbbbc",
+    "draftBlob": "4c931362e1708b2117537bcb68cbbb61d1bc1ef3",
+    "fixedCurrentHeaders": [
+      {
+        "n": 58,
+        "head": "a548f7b0245074ad7ad62c93996811b50a7dcb27",
+        "state": "closed",
+        "merged": false,
+        "merge": "5156942a928115b528d55350f0bbde4fb0b28fef",
+        "draft": false
+      },
+      {
+        "n": 64,
+        "head": "e629a5ca6ad10e53cec89e5321e7fd47992ce55f",
+        "state": "closed",
+        "merged": false,
+        "merge": "7fb00e62b8af04fa1bf1f1f05e9cc0a7a2cd4476",
+        "draft": false
+      },
+      {
+        "n": 66,
+        "head": "25911edbce48aef9e9d0328e1eae9d00786f46c1",
+        "state": "closed",
+        "merged": false,
+        "merge": "8c7e83a6f40ecf1272b6a286834bcfd2e7eb1661",
+        "draft": false
+      },
+      {
+        "n": 68,
+        "head": "c29ef2af728d2c1d3038c82869d5786682b62318",
+        "state": "closed",
+        "merged": false,
+        "merge": "72365a2548df20e6e91436affaa70a57cb83cd9e",
+        "draft": false
+      },
+      {
+        "n": 69,
+        "head": "2fc320466ae4058134851ea743d9793a245c37e1",
+        "state": "closed",
+        "merged": false,
+        "merge": "d14912d36534541ac8dca025a88996d1bdbc54e3",
+        "draft": false
+      },
+      {
+        "n": 71,
+        "head": "bc09732b225e60682a3c3cf444b352e0e9e1e604",
+        "state": "closed",
+        "merged": false,
+        "merge": "22c0c58b01e52b00f3adfaea6cf7721ece665995",
+        "draft": false
+      }
+    ],
+    "scope": "Original formal fields already used; six bookkeeping additions, no duplicate count, pending candidate not claimed online."
+  },
+  "limits": [
+    "Two source_verification removals from actual generated only; do not credit original historic PR newly adopted or count #1415 online until verification.",
+    "58 historical reference_geometry_match changes are map joins, not legal election-day boundary certifications.",
+    "Old 164 stale receipts and pre-existing non-core holds unchanged. No new closure/freeze permission."
+  ]
+}
