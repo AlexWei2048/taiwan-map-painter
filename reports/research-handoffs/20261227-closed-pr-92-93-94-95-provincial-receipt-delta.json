@@ -127,7 +127,7 @@
         {
           "kind": "runtime",
           "path": "history-provincial-council.js",
-          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+          "blob": "bbfad7a4beb6d0b6b551a353a5e322c9317df988"
         },
         {
           "kind": "production",
@@ -142,7 +142,7 @@
         {
           "kind": "production",
           "path": "assets/history-provincial-council-1994-adjudications.json",
-          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+          "blob": "0a815a302ceafc02d49329d549a1893eff8b6305"
         },
         {
           "kind": "production",
@@ -157,7 +157,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "6743540398131eba167bb7f1c22f74012648c086"
+          "blob": "53d1232655b31ecf31529cf19276f993fab0db55"
         },
         {
           "kind": "audit",
@@ -168,6 +168,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
           "blob": "88e11e7ed3fa0d98baf38c6984297a2fbef0bf0f"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr92-95-third-release-scope-compatibility.json",
+          "blob": "68ffe1aeecb24899a7f3151a5a25c1923a75bb60",
+          "kind": "audit"
         }
       ],
       "proof": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
@@ -178,9 +183,16 @@
         "netNew": 0,
         "actualDirectEvidenceReview": true,
         "scope": "strictly bounded actual runtime-adopted old scope",
-        "taskDelta": 0
+        "taskDelta": 0,
+        "currentScopeReplay": {
+          "candidate": "1e4ceff3fa6c54bb271ee1b01eb4a6322a56e366",
+          "scopeExact": true,
+          "netNew": 0,
+          "taskDelta": 0
+        }
       },
-      "draftRelease": "Root must fill exact protected main, CI, deployment and live metadata; rebase dependencies on actual merged runtime if later."
+      "draftRelease": "third-serial-candidate",
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261227-pr92-95-third-release-scope-compatibility.json"
     },
     {
       "number": 93,
@@ -366,7 +378,7 @@
         {
           "kind": "runtime",
           "path": "history-provincial-council.js",
-          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+          "blob": "bbfad7a4beb6d0b6b551a353a5e322c9317df988"
         },
         {
           "kind": "production",
@@ -381,7 +393,7 @@
         {
           "kind": "production",
           "path": "assets/history-provincial-council-1994-adjudications.json",
-          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+          "blob": "0a815a302ceafc02d49329d549a1893eff8b6305"
         },
         {
           "kind": "production",
@@ -396,7 +408,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "6743540398131eba167bb7f1c22f74012648c086"
+          "blob": "53d1232655b31ecf31529cf19276f993fab0db55"
         },
         {
           "kind": "audit",
@@ -407,19 +419,84 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
           "blob": "88e11e7ed3fa0d98baf38c6984297a2fbef0bf0f"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr92-95-third-release-scope-compatibility.json",
+          "blob": "68ffe1aeecb24899a7f3151a5a25c1923a75bb60",
+          "kind": "audit"
         }
       ],
       "proof": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
       "exclusions": [
-        "Existing accepted fields/printed votes, no new gain or closure. Unresolved original verification, historical map and actual votes preserved."
+        "Existing accepted fields/printed votes, no new gain or closure. Unresolved original verification, historical map and actual votes preserved.",
+        "黃永欽/蔡介雄 now independently adjudicated true by continuity sources; old #93 candidate-bulletin expectedIncumbent remained null (not adopted), no retroactive credit or task removal before generator."
       ],
       "review": {
         "netNew": 0,
         "actualDirectEvidenceReview": true,
         "scope": "strictly bounded actual runtime-adopted old scope",
-        "taskDelta": 0
+        "taskDelta": 0,
+        "currentScopeReplay": {
+          "candidate": "1e4ceff3fa6c54bb271ee1b01eb4a6322a56e366",
+          "scopeExact": true,
+          "netNew": 0,
+          "taskDelta": 0,
+          "identityChanges": [
+            {
+              "id": "provincial-council:1994:regional:01|020:1",
+              "name": "黃永欽",
+              "expectedGender": null,
+              "expectedIncumbent": null,
+              "old": {
+                "gender": "男",
+                "incumbent": false,
+                "workspaceIncumbent": null,
+                "party": "中國國民黨",
+                "votes": 49361,
+                "elected": true
+              },
+              "new": {
+                "gender": "男",
+                "incumbent": true,
+                "workspaceIncumbent": true,
+                "party": "中國國民黨",
+                "votes": 49361,
+                "elected": true,
+                "verification": "continuous-service-adjudicated",
+                "sourceVariant": false
+              },
+              "priorScopeExact": true
+            },
+            {
+              "id": "provincial-council:1994:regional:01|021:1",
+              "name": "蔡介雄",
+              "expectedGender": null,
+              "expectedIncumbent": null,
+              "old": {
+                "gender": "男",
+                "incumbent": false,
+                "workspaceIncumbent": null,
+                "party": "民主進步黨",
+                "votes": 68812,
+                "elected": true
+              },
+              "new": {
+                "gender": "男",
+                "incumbent": true,
+                "workspaceIncumbent": true,
+                "party": "民主進步黨",
+                "votes": 68812,
+                "elected": true,
+                "verification": "continuous-service-adjudicated",
+                "sourceVariant": false
+              },
+              "priorScopeExact": true
+            }
+          ]
+        }
       },
-      "draftRelease": "Root must fill exact protected main, CI, deployment and live metadata; rebase dependencies on actual merged runtime if later."
+      "draftRelease": "third-serial-candidate",
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261227-pr92-95-third-release-scope-compatibility.json"
     },
     {
       "number": 94,
@@ -540,7 +617,7 @@
         {
           "kind": "runtime",
           "path": "history-provincial-council.js",
-          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+          "blob": "bbfad7a4beb6d0b6b551a353a5e322c9317df988"
         },
         {
           "kind": "production",
@@ -555,7 +632,7 @@
         {
           "kind": "production",
           "path": "assets/history-provincial-council-1994-adjudications.json",
-          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+          "blob": "0a815a302ceafc02d49329d549a1893eff8b6305"
         },
         {
           "kind": "production",
@@ -570,7 +647,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "6743540398131eba167bb7f1c22f74012648c086"
+          "blob": "53d1232655b31ecf31529cf19276f993fab0db55"
         },
         {
           "kind": "audit",
@@ -581,6 +658,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
           "blob": "88e11e7ed3fa0d98baf38c6984297a2fbef0bf0f"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr92-95-third-release-scope-compatibility.json",
+          "blob": "68ffe1aeecb24899a7f3151a5a25c1923a75bb60",
+          "kind": "audit"
         }
       ],
       "proof": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
@@ -591,9 +673,16 @@
         "netNew": 0,
         "actualDirectEvidenceReview": true,
         "scope": "strictly bounded actual runtime-adopted old scope",
-        "taskDelta": 0
+        "taskDelta": 0,
+        "currentScopeReplay": {
+          "candidate": "1e4ceff3fa6c54bb271ee1b01eb4a6322a56e366",
+          "scopeExact": true,
+          "netNew": 0,
+          "taskDelta": 0
+        }
       },
-      "draftRelease": "Root must fill exact protected main, CI, deployment and live metadata; rebase dependencies on actual merged runtime if later."
+      "draftRelease": "third-serial-candidate",
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261227-pr92-95-third-release-scope-compatibility.json"
     },
     {
       "number": 95,
@@ -724,7 +813,7 @@
         {
           "kind": "runtime",
           "path": "history-provincial-council.js",
-          "blob": "4c422d5bf5d77dbcc72ebcad8dd4c721c236251e"
+          "blob": "bbfad7a4beb6d0b6b551a353a5e322c9317df988"
         },
         {
           "kind": "production",
@@ -739,7 +828,7 @@
         {
           "kind": "production",
           "path": "assets/history-provincial-council-1994-adjudications.json",
-          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+          "blob": "0a815a302ceafc02d49329d549a1893eff8b6305"
         },
         {
           "kind": "production",
@@ -754,7 +843,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "6743540398131eba167bb7f1c22f74012648c086"
+          "blob": "53d1232655b31ecf31529cf19276f993fab0db55"
         },
         {
           "kind": "audit",
@@ -765,6 +854,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
           "blob": "88e11e7ed3fa0d98baf38c6984297a2fbef0bf0f"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr92-95-third-release-scope-compatibility.json",
+          "blob": "68ffe1aeecb24899a7f3151a5a25c1923a75bb60",
+          "kind": "audit"
         }
       ],
       "proof": "reports/research-handoffs/20261227-closed-pr-92-93-94-95-provincial-adoption-replay.json",
@@ -775,9 +869,16 @@
         "netNew": 0,
         "actualDirectEvidenceReview": true,
         "scope": "strictly bounded actual runtime-adopted old scope",
-        "taskDelta": 0
+        "taskDelta": 0,
+        "currentScopeReplay": {
+          "candidate": "1e4ceff3fa6c54bb271ee1b01eb4a6322a56e366",
+          "scopeExact": true,
+          "netNew": 0,
+          "taskDelta": 0
+        }
       },
-      "draftRelease": "Root must fill exact protected main, CI, deployment and live metadata; rebase dependencies on actual merged runtime if later."
+      "draftRelease": "third-serial-candidate",
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261227-pr92-95-third-release-scope-compatibility.json"
     }
   ]
 }

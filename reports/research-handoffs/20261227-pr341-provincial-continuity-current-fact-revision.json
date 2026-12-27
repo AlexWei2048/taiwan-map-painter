@@ -1,0 +1,1160 @@
+{
+  "number": 341,
+  "base": "831c51",
+  "candidate": "3f8746b1cba920c73b6301afb43bbc970c6c21ae",
+  "receiptDraft": {
+    "number": 341,
+    "head": "4e8ed081225d1dd3b8d6d9473f4acd2cfaa87662",
+    "reviewActor": "main-chat",
+    "reviewedBy": "蛋卷（历史原成果独立核验）",
+    "reviewId": "20261227-closed-341-narrow-actual-use",
+    "reviewedAtMain": "34c3671c0effd89e228353195ea2248f3c4df147",
+    "scope": "data",
+    "disposition": "verified",
+    "githubStateAtReview": "Closed",
+    "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+    "closureApproved": false,
+    "freezeApproved": false,
+    "taskKeys": [
+      "closed-research:341:original-delivery"
+    ],
+    "remaining": [
+      "1b7f088174df7eeb429751ee",
+      "27c52a066c1423619a82318a",
+      "90a4d00efa49b16b6ba25190",
+      "1393c8a373082e6fc23ca568",
+      "516133b2848e3698b8bbcc08",
+      "563a3502c8561b6fbdc074c7",
+      "6fa18d193a83e337651bb81a",
+      "891f71e0f27d58f62c0a07b8",
+      "9067f1bd290a2debd5fd8ab4",
+      "ae3a2e18c97d5842639e83fd",
+      "aed0a99ce702d0d3846ab8da",
+      "be2c532936de9b936084ca46",
+      "d8b01f9ec9d59a56843f0682",
+      "dc91d3ea6f01e21e0012c51f",
+      "e5fc9affabc5046540854609",
+      "06328d0936c266bddfaca56e",
+      "090652915e0664ccca17a8ca",
+      "2696f1bc6df44f7538bc8780"
+    ],
+    "retainedTaskKeys": [
+      "1b7f088174df7eeb429751ee",
+      "27c52a066c1423619a82318a",
+      "90a4d00efa49b16b6ba25190",
+      "1393c8a373082e6fc23ca568",
+      "516133b2848e3698b8bbcc08",
+      "563a3502c8561b6fbdc074c7",
+      "6fa18d193a83e337651bb81a",
+      "891f71e0f27d58f62c0a07b8",
+      "9067f1bd290a2debd5fd8ab4",
+      "ae3a2e18c97d5842639e83fd",
+      "aed0a99ce702d0d3846ab8da",
+      "be2c532936de9b936084ca46",
+      "d8b01f9ec9d59a56843f0682",
+      "dc91d3ea6f01e21e0012c51f",
+      "e5fc9affabc5046540854609",
+      "06328d0936c266bddfaca56e",
+      "090652915e0664ccca17a8ca",
+      "2696f1bc6df44f7538bc8780"
+    ],
+    "dependencies": [
+      {
+        "kind": "rule",
+        "path": "AGENTS.md",
+        "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/election-data-standard.md",
+        "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "kind": "rule",
+        "path": "config/election-data-requirements.json",
+        "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/collaboration-v2.md",
+        "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/release-process.md",
+        "blob": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/village-elections.md",
+        "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+      },
+      {
+        "kind": "rule",
+        "path": "scripts/pr_review_cache.py",
+        "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "path": "reports/research-handoffs/20261207-1994-provincial-three-regional-rosters.md",
+        "blob": "2cc6605113ba95a9fc7ada0193a20bd4fc5545b0",
+        "kind": "audit"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-provincial-three-regional-rosters/roster.csv",
+        "blob": "0390eef504f98b800cf8c8dedd85cae0e2826f57",
+        "kind": "evidence"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-provincial-three-regional-rosters/sources.json",
+        "blob": "7fa931c2d15bb7ff7f1c55ff28da7525b0d1b5e1",
+        "kind": "evidence"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-provincial-three-regional-rosters/verify.py",
+        "blob": "382b030e0372c8e2ac68cc034779e9b993b00059",
+        "kind": "evidence"
+      },
+      {
+        "path": "assets/history-provincial-council-1994.json",
+        "kind": "production",
+        "blob": "ce812580a7159b099febee68f69bae2105071320"
+      },
+      {
+        "path": "assets/history-provincial-council-1994-adjudications.json",
+        "kind": "production",
+        "blob": "0a815a302ceafc02d49329d549a1893eff8b6305"
+      },
+      {
+        "path": "history-provincial-council.js",
+        "kind": "runtime",
+        "blob": "bbfad7a4beb6d0b6b551a353a5e322c9317df988"
+      },
+      {
+        "path": "reports/backfill-task-library.json",
+        "kind": "audit",
+        "blob": "80ea44fc28af76845ffb4cd0408a9ab9a96e27ac"
+      },
+      {
+        "path": "history-coverage.js",
+        "kind": "runtime",
+        "blob": "53d1232655b31ecf31529cf19276f993fab0db55"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-pr340-342-narrow-live-adoption-drafts.json",
+        "kind": "audit",
+        "blob": "186acd80115ba90a7d16dc29c7ce387ebc0fc287"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-1410-generated-queue-scope-and-receipt-proof.json",
+        "blob": "1efe74fb4af58c15765ba8ef14628d07f8179d1c",
+        "kind": "audit"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-1410-queue-revision-only-refresh.json",
+        "blob": "0d8ce21cbd5e9029de7d2f24c5910891bc3ba421",
+        "kind": "audit"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-1410-next-102-exact-receipt-runtime-scope-compatibility.json",
+        "blob": "1efa230f5fb8b8dd7c94e688fa331c139afa69e0",
+        "kind": "audit"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-1411-generated-queue-scope-and-receipt-proof.json",
+        "blob": "3f01524e0e74bf4fa0cb09c340b860568c5937b8",
+        "kind": "audit"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-1411-next-94-exact-receipt-runtime-scope-compatibility.json",
+        "blob": "859caf1fd0f3b206db12c37c745bf83d5efe7678",
+        "kind": "audit"
+      }
+    ],
+    "release": {
+      "releasePR": 1408,
+      "releaseHead": "07e2b152d4908055ea58c97ebe0cc09e78eff6e3",
+      "mergeSha": "34c3671c0effd89e228353195ea2248f3c4df147",
+      "regressionRun": 52076836014,
+      "visualRun": 52076835993,
+      "pagesRun": 52078526262,
+      "verifyLiveRun": 52078528033,
+      "status": "success"
+    },
+    "initialRelease": {
+      "releasePR": 376,
+      "releaseHead": "f61edc2d0d01833dd18ffd504583ed3666535d62",
+      "mergeSha": "21e96cf2b9f4fa98a9220720dd448381d9c87507",
+      "regressionRun": 47832126832,
+      "visualRun": 47832126819,
+      "pagesRun": 47841347772,
+      "verifyLiveRun": 47841349855,
+      "status": "initial Pages cancelled; current actual #1408 live confirmed"
+    },
+    "proof": "reports/research-handoffs/20261227-pr340-342-narrow-live-adoption-drafts.json",
+    "review": {
+      "netNew": 0,
+      "taskDelta": 0,
+      "adoptionScope": "narrow_existing_fields_live_verified",
+      "scope": {
+        "office": "provincial-council",
+        "nature": "regular",
+        "date": "1994-12-03",
+        "electorate": "regional",
+        "counties": [
+          "屏東县",
+          "嘉義市",
+          "台南市"
+        ]
+      },
+      "holds": [
+        "8个原印推荐空栏保留：吳仲基公报空栏、正式/政大KMT，既有原值未动，不从空栏认定无党籍。",
+        "鄭錦絨原镜像性别男→正式既有女已裁定，不重复计；屏东余慎投票日现任仍source-conflict；嘉义市黃永欽、原台南市蔡介雄已由独立连续任职史料裁定true，非本PR原公报名录证据，不扩大原采纳范围。",
+        "正式完整度屏东县仍conflict；嘉义市及原台南市已core/partial（连续任职证据新增）；原公报名录并不单独证明得票、当选、现任、地图或边界。"
+      ],
+      "exactChecks": {
+        "candidateRows": [
+          {
+            "id": "provincial-council:1994:regional:01|013:1",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "1",
+              "name_printed": "林淵熙",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "林淵熙",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 85841
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:2",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "2",
+              "name_printed": "邱茂男",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "邱茂男",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 87928
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:3",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "3",
+              "name_printed": "林素蓮",
+              "gender_printed": "女",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "林素蓮",
+              "party": "无党籍",
+              "gender": "女",
+              "incumbent": false,
+              "votes": 3732
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:4",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "4",
+              "name_printed": "黃昌源",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "黃昌源",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 79220
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:5",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "5",
+              "name_printed": "容滋浩",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "容滋浩",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 33585
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:6",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "6",
+              "name_printed": "余慎",
+              "gender_printed": "女",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "余慎",
+              "party": "中國國民黨",
+              "gender": "女",
+              "incumbent": null,
+              "votes": 32021
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:7",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "7",
+              "name_printed": "鄭錦絨",
+              "gender_printed": "女",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "鄭錦絨",
+              "party": "民主進步黨",
+              "gender": "女",
+              "incumbent": false,
+              "votes": 10606
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:8",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "8",
+              "name_printed": "曹啟鴻",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "曹啟鴻",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 80445
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|013:9",
+            "source": {
+              "source_key": "pt",
+              "district_code": "01|013",
+              "number": "9",
+              "name_printed": "李景雯",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "李景雯",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 11526
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 34
+          },
+          {
+            "id": "provincial-council:1994:regional:01|020:1",
+            "source": {
+              "source_key": "cy",
+              "district_code": "01|020",
+              "number": "1",
+              "name_printed": "黃永欽",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "黃永欽",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 49361
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 3
+          },
+          {
+            "id": "provincial-council:1994:regional:01|020:2",
+            "source": {
+              "source_key": "cy",
+              "district_code": "01|020",
+              "number": "2",
+              "name_printed": "吳上明",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "吳上明",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 17856
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 3
+          },
+          {
+            "id": "provincial-council:1994:regional:01|020:3",
+            "source": {
+              "source_key": "cy",
+              "district_code": "01|020",
+              "number": "3",
+              "name_printed": "蔡鴻章",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "蔡鴻章",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 49346
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 3
+          },
+          {
+            "id": "provincial-council:1994:regional:01|020:4",
+            "source": {
+              "source_key": "cy",
+              "district_code": "01|020",
+              "number": "4",
+              "name_printed": "羅錦義",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "羅錦義",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 5107
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 3
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:1",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "1",
+              "name_printed": "蔡介雄",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "蔡介雄",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 68812
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:2",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "2",
+              "name_printed": "陳香蘭",
+              "gender_printed": "女",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "陳香蘭",
+              "party": "民主進步黨",
+              "gender": "女",
+              "incumbent": false,
+              "votes": 2351
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:3",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "3",
+              "name_printed": "陳復輝",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "陳復輝",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 11108
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:4",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "4",
+              "name_printed": "吳仲基",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "吳仲基",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 44509
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:5",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "5",
+              "name_printed": "黃昭凱",
+              "gender_printed": "男",
+              "recommended_party_printed": "民主進步黨"
+            },
+            "official": {
+              "name": "黃昭凱",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 54960
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:6",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "6",
+              "name_printed": "林南生",
+              "gender_printed": "男",
+              "recommended_party_printed": ""
+            },
+            "official": {
+              "name": "林南生",
+              "party": "无党籍",
+              "gender": "男",
+              "incumbent": false,
+              "votes": 95818
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": null
+            },
+            "runtimeRows": 7
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:7",
+            "source": {
+              "source_key": "tn",
+              "district_code": "01|021",
+              "number": "7",
+              "name_printed": "陳榮盛",
+              "gender_printed": "男",
+              "recommended_party_printed": "中國國民黨"
+            },
+            "official": {
+              "name": "陳榮盛",
+              "party": "中國國民黨",
+              "gender": "男",
+              "incumbent": true,
+              "votes": 69661
+            },
+            "match": {
+              "name": true,
+              "gender": true,
+              "party": true
+            },
+            "runtimeRows": 7
+          }
+        ],
+        "candidateRosterExact": true,
+        "countyContestInternalCounts": [
+          {
+            "pr": 341,
+            "contestId": "provincial-council:1994:regional:01|013",
+            "county": "屏東县",
+            "rosterCount": 9,
+            "sourceRosterExact": true,
+            "seats": 4,
+            "formalVoteSum": 424904,
+            "formalValidVotes": 424904,
+            "formalWinnerCount": 4,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 341,
+            "contestId": "provincial-council:1994:regional:01|020",
+            "county": "嘉義市",
+            "rosterCount": 4,
+            "sourceRosterExact": true,
+            "seats": 1,
+            "formalVoteSum": 121670,
+            "formalValidVotes": 121670,
+            "formalWinnerCount": 1,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          },
+          {
+            "pr": 341,
+            "contestId": "provincial-council:1994:regional:01|021",
+            "county": "台南市",
+            "rosterCount": 7,
+            "sourceRosterExact": true,
+            "seats": 3,
+            "formalVoteSum": 347219,
+            "formalValidVotes": 347219,
+            "formalWinnerCount": 3,
+            "notes": "现有正式得票和席次闭合证据仅网站原库内部对账；公报名录不用于证明票数、当选或现任"
+          }
+        ],
+        "scopeCoverageIdentical": true,
+        "formalScopeCoverage": [
+          {
+            "county": "屏东县",
+            "status": "conflict",
+            "rosterVerified": true,
+            "verificationStatus": "conflict",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 9,
+                "total": 9
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 4,
+                "total": 4
+              }
+            ]
+          },
+          {
+            "county": "嘉义市",
+            "status": "core",
+            "rosterVerified": true,
+            "verificationStatus": "partial",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 4,
+                "total": 4
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 1,
+                "total": 1
+              }
+            ]
+          },
+          {
+            "county": "原台南市",
+            "status": "core",
+            "rosterVerified": true,
+            "verificationStatus": "partial",
+            "metrics": [
+              {
+                "group": "coverage",
+                "label": "法定选区",
+                "complete": 1,
+                "total": 1
+              },
+              {
+                "group": "coverage",
+                "label": "已存候选人名录",
+                "complete": 7,
+                "total": 7
+              },
+              {
+                "group": "core",
+                "label": "法定当选席次",
+                "complete": 3,
+                "total": 3
+              }
+            ]
+          }
+        ],
+        "formalRuntime": "V8 HistoryProvincialCouncil.adjudicate() / workspaceSnapshot(), validating existing source asset + seven previously adopted decisions; compared both old and new main shared coverage runtime."
+      },
+      "sourcePdfMatches": "13 total across three PRs; direct actual original fingerprint exact",
+      "actualUserVisibleScope": [
+        "assets/history-provincial-council-1994.json",
+        "assets/history-provincial-council-1994-adjudications.json",
+        "history-provincial-council.js"
+      ],
+      "newlyAdopted": 0,
+      "historicalResearchTaskKeys": [
+        "fc40487c6b6be70ff294b252",
+        "231efd51c060b9fa4229c59e",
+        "8973ab1b057bd011583f7df4"
+      ],
+      "currentTaskScope": {
+        "records": [
+          {
+            "taskId": "1b7f088174df7eeb429751ee",
+            "county": "屏东县",
+            "field": "source_conflict",
+            "auditStatus": "conflict",
+            "verificationState": "conflict"
+          },
+          {
+            "taskId": "27c52a066c1423619a82318a",
+            "county": "嘉义市",
+            "field": "source_conflict",
+            "auditStatus": "conflict",
+            "verificationState": "conflict"
+          },
+          {
+            "taskId": "90a4d00efa49b16b6ba25190",
+            "county": "原台南市",
+            "field": "source_conflict",
+            "auditStatus": "conflict",
+            "verificationState": "conflict"
+          },
+          {
+            "taskId": "1393c8a373082e6fc23ca568",
+            "county": "屏东县",
+            "field": "source_verification",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "516133b2848e3698b8bbcc08",
+            "county": "原台南市",
+            "field": "geography_verification",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "563a3502c8561b6fbdc074c7",
+            "county": "屏东县",
+            "field": "reserved_seats_original_notice",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "6fa18d193a83e337651bb81a",
+            "county": "原台南市",
+            "field": "reserved_seats_original_notice",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "891f71e0f27d58f62c0a07b8",
+            "county": "嘉义市",
+            "field": "geography_verification",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "9067f1bd290a2debd5fd8ab4",
+            "county": "嘉义市",
+            "field": "source_verification",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "ae3a2e18c97d5842639e83fd",
+            "county": "原台南市",
+            "field": "boundary_verification",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "aed0a99ce702d0d3846ab8da",
+            "county": "嘉义市",
+            "field": "reserved_seats_original_notice",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "be2c532936de9b936084ca46",
+            "county": "嘉义市",
+            "field": "boundary_verification",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "d8b01f9ec9d59a56843f0682",
+            "county": "原台南市",
+            "field": "source_verification",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "dc91d3ea6f01e21e0012c51f",
+            "county": "屏东县",
+            "field": "geography_verification",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "e5fc9affabc5046540854609",
+            "county": "屏东县",
+            "field": "boundary_verification",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "06328d0936c266bddfaca56e",
+            "county": "原台南市",
+            "field": "incumbent_at_election",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "090652915e0664ccca17a8ca",
+            "county": "屏东县",
+            "field": "incumbent_at_election",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          },
+          {
+            "taskId": "2696f1bc6df44f7538bc8780",
+            "county": "嘉义市",
+            "field": "incumbent_at_election",
+            "auditStatus": "unverified",
+            "verificationState": "pending"
+          }
+        ],
+        "explanation": "Original historical research task IDs not present in current four generated queues; current same-election-county unresolved records were exhaustively mapped and preserved byte-for-byte from #1408 to #1409. No old task removal caused or credited by this release. Independent roster actual adoption does not settle historical boundaries, source verification or identity conflicts."
+      },
+      "currentFactRefresh": {
+        "base": "831c51",
+        "candidate": "3f8746b1cba920c73b6301afb43bbc970c6c21ae",
+        "actualTwoIdentityChanges": [
+          {
+            "id": "provincial-council:1994:regional:01|020:1",
+            "name": "黃永欽",
+            "oldIncumbent": null,
+            "newIncumbent": true
+          },
+          {
+            "id": "provincial-council:1994:regional:01|021:1",
+            "name": "蔡介雄",
+            "oldIncumbent": null,
+            "newIncumbent": true
+          }
+        ],
+        "coverageCountyChanges": [
+          {
+            "county": "嘉义市",
+            "before": {
+              "status": "conflict",
+              "verificationStatus": "conflict",
+              "identity": [
+                {
+                  "group": "identity",
+                  "label": "候选人号次",
+                  "complete": 4,
+                  "total": 4
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人推荐政党",
+                  "complete": 4,
+                  "total": 4
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人性别",
+                  "complete": 4,
+                  "total": 4
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人现任",
+                  "complete": 3,
+                  "total": 4
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人当选标记",
+                  "complete": 4,
+                  "total": 4
+                }
+              ]
+            },
+            "after": {
+              "status": "core",
+              "verificationStatus": "partial",
+              "identity": [
+                {
+                  "group": "identity",
+                  "label": "候选人号次",
+                  "complete": 4,
+                  "total": 4
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人推荐政党",
+                  "complete": 4,
+                  "total": 4
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人性别",
+                  "complete": 4,
+                  "total": 4
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人现任",
+                  "complete": 4,
+                  "total": 4
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人当选标记",
+                  "complete": 4,
+                  "total": 4
+                },
+                {
+                  "group": "identity",
+                  "label": "连续任职史料裁定现任",
+                  "complete": 1,
+                  "total": 1
+                }
+              ]
+            }
+          },
+          {
+            "county": "原台南市",
+            "before": {
+              "status": "conflict",
+              "verificationStatus": "conflict",
+              "identity": [
+                {
+                  "group": "identity",
+                  "label": "候选人号次",
+                  "complete": 7,
+                  "total": 7
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人推荐政党",
+                  "complete": 7,
+                  "total": 7
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人性别",
+                  "complete": 7,
+                  "total": 7
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人现任",
+                  "complete": 6,
+                  "total": 7
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人当选标记",
+                  "complete": 7,
+                  "total": 7
+                }
+              ]
+            },
+            "after": {
+              "status": "core",
+              "verificationStatus": "partial",
+              "identity": [
+                {
+                  "group": "identity",
+                  "label": "候选人号次",
+                  "complete": 7,
+                  "total": 7
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人推荐政党",
+                  "complete": 7,
+                  "total": 7
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人性别",
+                  "complete": 7,
+                  "total": 7
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人现任",
+                  "complete": 7,
+                  "total": 7
+                },
+                {
+                  "group": "identity",
+                  "label": "候选人当选标记",
+                  "complete": 7,
+                  "total": 7
+                },
+                {
+                  "group": "identity",
+                  "label": "连续任职史料裁定现任",
+                  "complete": 1,
+                  "total": 1
+                }
+              ]
+            }
+          }
+        ],
+        "source": "reports/research-handoffs/20261227-provincial1994-two-continuity-adjudications.json",
+        "note": "Original review exact acceptance is historical; this refresh updates only current formal facts. The two identity changes are not retroactively attributed to historical PR #341."
+      }
+    },
+    "exclusions": [
+      "仅确认明确实际采用范围，保留所有剩余真实任务，不重复计量。"
+    ],
+    "latestScopeCompatibilityProof": "reports/research-handoffs/20261227-1411-next-94-exact-receipt-runtime-scope-compatibility.json"
+  },
+  "remainingNoChangesYet": true,
+  "possibleGeneratedTaskKeys": [
+    "27c52a066c1423619a82318a",
+    "90a4d00efa49b16b6ba25190",
+    "06328d0936c266bddfaca56e",
+    "2696f1bc6df44f7538bc8780"
+  ],
+  "instruction": "Only remove possibleGeneratedTaskKeys actually absent in freshly generated task queue, retain all others. Do not renew any generated pins before generator."
+}
