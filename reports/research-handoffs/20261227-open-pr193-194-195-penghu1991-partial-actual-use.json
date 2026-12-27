@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "publishedMain": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+  "scope": "Actual narrow published partial candidate-column use; NOT full original research adoption, NOT closure approval and no new data increment.",
+  "priorDirectOriginalReview": {
+    "report": "reports/research-handoffs/20261223-penghu1991-partial-town-candidates.json",
+    "blob": "1170a05c2235914de3d967a3c8b17d4511053b89",
+    "sources": [
+      {
+        "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199112/pb19911222_03.jpg",
+        "sha256": "1d96f705196834b46ebf7858c4766cf76553af95d088969c38d4899d6b456ea4",
+        "page": 3,
+        "image": "independently viewed and transcribed 214 candidate2/3 fields"
+      },
+      {
+        "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19920115_114/rb19920115_08.jpg",
+        "sha256": "93218772aa235770a7cf017cb807fdf489c8b0bd04eac742748d69d4571c4a1f",
+        "page": 8,
+        "sameTypesetting": true
+      }
+    ],
+    "limitation": "Existing published direct original reread and pinned fingerprints; this round observed both original source links on actual website, did not claim fresh direct original image bytes."
+  },
+  "runtime": {
+    "path": "history-coverage.js",
+    "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+    "actualBrowser": "https://alexwei2048.github.io/taiwan-map-painter/ — Data completeness, national-assembly, Penghu 1991; visible status partial/missing, town fields 12/30 (40%), 18 pending. Disclosure opened and actual rendered values and two original source links independently observed.",
+    "table": [
+      {
+        "town": "馬公市",
+        "votes": [
+          3767,
+          8982
+        ]
+      },
+      {
+        "town": "湖西鄉",
+        "votes": [
+          803,
+          2394
+        ]
+      },
+      {
+        "town": "白沙鄉",
+        "votes": [
+          346,
+          1640
+        ]
+      },
+      {
+        "town": "西嶼鄉",
+        "votes": [
+          471,
+          1101
+        ]
+      },
+      {
+        "town": "望安鄉",
+        "votes": [
+          115,
+          580
+        ]
+      },
+      {
+        "town": "七美鄉",
+        "votes": [
+          96,
+          504
+        ]
+      }
+    ],
+    "countyCandidateColumns": [
+      {
+        "number": 2,
+        "name": "陳麗玲",
+        "countyVotes": 5598
+      },
+      {
+        "number": 3,
+        "name": "鄭光博",
+        "countyVotes": 15201
+      }
+    ],
+    "mapRenderable": false,
+    "unresolvedOriginalCountyResiduals": {
+      "1": -22,
+      "4": -190,
+      "5": 10
+    }
+  },
+  "originalPRs": [
+    {
+      "n": 193,
+      "stations": 27,
+      "originalVoteFields": 135,
+      "adoptedSourceCells": 54,
+      "mismatches": [],
+      "formalTownCells": 6,
+      "townSums": {
+        "西嶼鄉": [
+          471,
+          1101
+        ],
+        "望安鄉": [
+          115,
+          580
+        ],
+        "七美鄉": [
+          96,
+          504
+        ]
+      },
+      "originalFilesNotInMain": [
+        {
+          "path": "reports/research-handoffs/1991-penghu-assembly-southern-towns.md",
+          "old": "6dc6c2cc308644c411c21ed7ed5d3c8781b0577f",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-southern-towns/check.py",
+          "old": "0c35b9847a97285ce665293911e9d1861c2c73e9",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-southern-towns/sources.json",
+          "old": "efa56126ab5bcd12f37f56efe10f6fb25b501550",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-southern-towns/southern-transcription.csv",
+          "old": "1d1fde7ff9f63e2d671edc3001e7f0748840ad99",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-southern-towns/town-sums.csv",
+          "old": "c5a0a897a420533aa4afe73a1c3157cc29a44398",
+          "main": null
+        }
+      ],
+      "head": "1e215a3eafa3e26de80639557bf75a8b79847775",
+      "title": "研究交接：1991澎湖国大代表南部三乡15个候选票数",
+      "decision": "partial formal usage of selected 2/5 source columns, 3/5 not adopted, original files absent from main; no closure, no freeze approval"
+    },
+    {
+      "n": 194,
+      "stations": 37,
+      "originalVoteFields": 185,
+      "adoptedSourceCells": 74,
+      "mismatches": [
+        {
+          "station": 51,
+          "candidate": 3,
+          "original": 229,
+          "accepted": 219
+        },
+        {
+          "station": 52,
+          "candidate": 3,
+          "original": 227,
+          "accepted": 127
+        }
+      ],
+      "formalTownCells": 4,
+      "townSums": {
+        "湖西鄉": [
+          803,
+          2394
+        ],
+        "白沙鄉": [
+          346,
+          1640
+        ]
+      },
+      "originalFilesNotInMain": [
+        {
+          "path": "reports/research-handoffs/1991-penghu-assembly-huxi-baisha.md",
+          "old": "788f3a1b0514d70c48a85588dcc2143242f179d8",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-huxi-baisha/check.py",
+          "old": "eee4a2635e8f1fd34e434fc2b97f6ac1b7d6a14f",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-huxi-baisha/sources.json",
+          "old": "036c71fef3d2c49bedfdba45ac687e8ac1a0ba55",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-huxi-baisha/town-sums.csv",
+          "old": "9141e1c9a9af2d3f830066f5d15f27d0e9b167f1",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-huxi-baisha/transcription.csv",
+          "old": "d813bb1e2eeee25504920a801e9cd43010019c1a",
+          "main": null
+        }
+      ],
+      "head": "9ee0a7ad7cb86441a7bf6f9368f06d6dea1ed083",
+      "title": "研究交接：1991澎湖国大代表湖西、白沙10笔候选票数",
+      "decision": "partial formal usage of selected 2/5 source columns, 3/5 not adopted, original files absent from main; no closure, no freeze approval"
+    },
+    {
+      "n": 195,
+      "stations": 43,
+      "originalVoteFields": 215,
+      "adoptedSourceCells": 86,
+      "mismatches": [],
+      "formalTownCells": 2,
+      "townSums": {
+        "馬公市": [
+          3767,
+          8982
+        ]
+      },
+      "originalFilesNotInMain": [
+        {
+          "path": "reports/research-handoffs/1991-penghu-assembly-magong.md",
+          "old": "0700395c7e91415aff676ec88e101fefea7f2f75",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-magong/LIFECYCLE-REPLAY.md",
+          "old": "78569c2d3747d4594ecc8d57b7b731320e594af6",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-magong/archive-observations.json",
+          "old": "ca11e2a7d4b64702937ee8e5ea5d54122409475e",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-magong/check.py",
+          "old": "2f6e9567b5b13fe65c107e7e65ed7fc6861d1d9b",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-magong/reconciliation.json",
+          "old": "701de1bbde5c08b3c74e77a2a1fcdf152fb53d10",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-magong/replay-archive.py",
+          "old": "084032a62f5ca0243af6ae72e04ba9ef7bd19863",
+          "main": null
+        },
+        {
+          "path": "sources/history-expansion/research/1991-penghu-assembly-magong/transcription.csv",
+          "old": "ffb894cf9de34e7b1d42305262d2b79a37296939",
+          "main": null
+        }
+      ],
+      "head": "061a0227a86299cbb355be133c92a5637abab358",
+      "title": "研究交接：1991澎湖国大代表马公43所及六乡对账",
+      "decision": "partial formal usage of selected 2/5 source columns, 3/5 not adopted, original files absent from main; no closure, no freeze approval"
+    }
+  ],
+  "actualTownCells": 12,
+  "actualSelectedSourceCells": 214,
+  "unadoptedSourceCells": 321,
+  "remainingTownCandidateFields": 18,
+  "taskRetention": {
+    "path": "reports/backfill-task-library.json",
+    "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+    "records": [
+      {
+        "taskId": "6cd448046608555c98fea593",
+        "year": 1991,
+        "office": "national-assembly",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "town_returns",
+        "name": "",
+        "field": "town_returns",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+        ],
+        "notes": [
+          "区域乡镇投票数据：0 / 待确认分母；专项统计及来源核查，不等同缺失候选人数。"
+        ],
+        "priority": "P2",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "d78e5d5fe739ad0b702467af",
+        "year": 1991,
+        "office": "national-assembly",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "turnout",
+        "name": "",
+        "field": "turnout",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+        ],
+        "notes": [
+          "区域选区投票统计：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+        ],
+        "priority": "P2",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "20abc181024f19a6f97faff5",
+        "year": 1991,
+        "office": "national-assembly",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "historical_boundary",
+        "name": "",
+        "field": "historical_boundary",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+        ],
+        "notes": [
+          "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "3490e97a6e542413ddd5bafb",
+        "year": 1991,
+        "office": "national-assembly",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "independent_roster",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json",
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "区域选区独立原件（非二手暂存）：0 / 1；专项统计及来源核查，不等同缺失候选人数。",
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "547df7ff14078cf10d72ab65",
+        "year": 1991,
+        "office": "national-assembly",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "party",
+        "name": "",
+        "field": "party",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+        ],
+        "notes": [
+          "公报登记时明确推荐：4 / 5；专项统计及来源核查，不等同缺失候选人数。"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "5b23ad53d03faadc261a30e8",
+        "year": 1991,
+        "office": "national-assembly",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "candidate_results",
+        "name": "",
+        "field": "candidate_results",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+        ],
+        "notes": [
+          "区域候选人完整票表：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "84af2ca2facdb89052101eb5",
+        "year": 1991,
+        "office": "national-assembly",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "98462f624bd52d3ca44237d4",
+        "year": 1991,
+        "office": "national-assembly",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "direct_identity_review",
+        "name": "",
+        "field": "direct_identity_review",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+        ],
+        "notes": [
+          "区域候选人姓名、号次、推荐、性别、现任及当选逐项原件核验：0 / 待确认分母；专项统计及来源核查，不等同缺失候选人数。"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "aa288f582e50a8a14a26eded",
+        "year": 1991,
+        "office": "national-assembly",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "source_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json",
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "依当届原件独立核实；已收录、暂存和已核实分别记录。",
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "cae57b8c7c9b5fcd8e18d5e8",
+        "year": 1991,
+        "office": "national-assembly",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "geography_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      }
+    ],
+    "count": 10,
+    "decision": "All pending, no net decrease and no duplicate increment in this round."
+  },
+  "controlledClosure": "Not eligible. Scope partial, original fixed-head delivery files not retained in formal main, residual columns require original adjudication, no geometry or complete turnout. Existing original direct-source proof used only as already-published narrow usage evidence."
+}

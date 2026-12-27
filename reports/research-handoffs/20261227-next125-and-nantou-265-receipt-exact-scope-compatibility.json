@@ -1,0 +1,3186 @@
+{
+  "schemaVersion": 1,
+  "receiptKind": "exact scoped runtime dependency compatibility",
+  "sourceBase": "08705f555c028699b930d578a7f7964ef4d742de",
+  "sourceCandidate": "4fbffe8b7f6cfe5841571b0d497b976a36a8fa20",
+  "finalTestOnlyCandidate": "e140f035da18be5f336c248ae7b811610c6d6e4b",
+  "reviewLedgerBlob": "7fe21c916da3faea48096b3fc731a581ccc420aa",
+  "totalReceipts": 265,
+  "eligiblePinSubstitutions": [
+    {
+      "number": 347,
+      "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
+      "reviewId": "20261227-pr347-original-march-source-link-online-narrow-closure",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 564,
+      "head": "d2360d809b6e86d2f05c45d89e44256bf28e7525",
+      "reviewId": "20261226-priority47-part2-564",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 642,
+      "head": "ffa9b254f112ff39d663c45d3fc024ea31738484",
+      "reviewId": "20261226-closed-scope-reuse-642",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "reviewId": "20261219-814-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "newBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "reviewId": "20261219-814-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "newBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "reviewId": "20261219-815-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "newBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "reviewId": "20261219-815-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "newBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "reviewId": "20261219-816-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "newBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "reviewId": "20261219-816-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "newBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "reviewId": "20261219-817-published-mayor-precinct-scope",
+      "path": "history-villages.js",
+      "oldBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "newBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "reviewId": "20261219-817-published-mayor-precinct-scope",
+      "path": "history-village-core.js",
+      "oldBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "newBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 346,
+      "head": "055078b39865e7137268eb913affff30144c7862",
+      "reviewId": "20261226-priority47-part4-346",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 168,
+      "head": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+      "reviewId": "20261226-168-original-delivery-acceptance",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 518,
+      "head": "b5f0d961a703077a6ad9539c67c97f5ac8386183",
+      "reviewId": "20261226-priority47-part5-518",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 522,
+      "head": "937fe17b87724a3f0870e514f0870355a70745e4",
+      "reviewId": "20261226-priority47-part5-522",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 530,
+      "head": "17a1d43e5c9cd95aee9ba6b241a00cec0afb57d6",
+      "reviewId": "20261226-priority47-part5-530",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 563,
+      "head": "4ec034235549522bcc5d43126000244e5c255476",
+      "reviewId": "20261226-priority47-part5-563",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 568,
+      "head": "e03cb1d1f8587ed4838a98e0016a039150a81bd6",
+      "reviewId": "20261226-priority47-part5-568",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 73,
+      "head": "74369867f73ad7c66305768c5593264e36504613",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-73",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 74,
+      "head": "8339f4482c5f5a7e9f2ad8733a62f480ba986075",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-74",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 75,
+      "head": "5d57a899ab4fa65a76849c1d1de202f6ceb1fdd8",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-75",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 77,
+      "head": "32c50c44447a35b0d6e8810fdae8dad33625b887",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-77",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 79,
+      "head": "75836e068e2e3d043b5b8f25c24bf2b5e2da3acd",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-79",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 81,
+      "head": "77623179bd7305bfd1a65b4c7e46497caedc64b7",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-81",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 82,
+      "head": "8828383a3c75db15fe7882a925d7ddf444cbbef6",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-82",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 285,
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 285,
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 287,
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 287,
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 288,
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 288,
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 290,
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 290,
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 106,
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 106,
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 185,
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 185,
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 217,
+      "head": "f108895de7c3a2280b32866726331fea28f508fb",
+      "reviewId": "20261226-closed-2009-2010-original-scope-217",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 218,
+      "head": "003d23308af4881762b9ef4be0dac92edddab103",
+      "reviewId": "20261226-closed-2009-2010-original-scope-218",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 219,
+      "head": "467a0387eb70b91f639918ea857364fade5f1996",
+      "reviewId": "20261226-closed-2009-2010-original-scope-219",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 220,
+      "head": "c92711d133859c68be6c54416db3c33ec6f70a92",
+      "reviewId": "20261226-closed-2009-2010-original-scope-220",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 222,
+      "head": "30bdbc9df8f68b6cb0dc56f78e128a181a059593",
+      "reviewId": "20261226-closed-2009-2010-original-scope-222",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 223,
+      "head": "7ba16f9c24b732aa19ce7d157dd413e77bc34fac",
+      "reviewId": "20261226-closed-2009-2010-original-scope-223",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 224,
+      "head": "da59e6ed8560ac558ceb4fd18e1ff1a2746dcb0d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-224",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 226,
+      "head": "3c086d989c42051f65ccad763363405bd13025c2",
+      "reviewId": "20261226-closed-2009-2010-original-scope-226",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 227,
+      "head": "d0a77f63afbbde2fbbfd58fb542de3835af2aea5",
+      "reviewId": "20261226-closed-2009-2010-original-scope-227",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 228,
+      "head": "1fe2b907fa597e9bc6c3716b53f94d2aae667300",
+      "reviewId": "20261226-closed-2009-2010-original-scope-228",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 229,
+      "head": "c6e8b64134a4e4b3bf3ef6bf168f5f0bcaa28e38",
+      "reviewId": "20261226-closed-2009-2010-original-scope-229",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 230,
+      "head": "e6669a13378749ed1672e3609c96db96cfa1a676",
+      "reviewId": "20261226-closed-2009-2010-original-scope-230",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 233,
+      "head": "e8f425810344ccf0f609ebebd0ae9f3091d37c9d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-233",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 234,
+      "head": "8b0a7e2bf4642e765b75a6ff9ba02271c186d173",
+      "reviewId": "20261226-closed-2009-2010-original-scope-234",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 235,
+      "head": "9d7a61c654cf0642275181b147ada7411e934838",
+      "reviewId": "20261226-closed-2009-2010-original-scope-235",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 51,
+      "head": "f6c234a3b312351921b925ba1fa8169da964cc9d",
+      "reviewId": "20261226-priority47-remaining-scope-51",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 53,
+      "head": "4da4a0326b63561fd0e7b7e4f4bc8c019cf0c414",
+      "reviewId": "20261226-priority47-remaining-scope-53",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 54,
+      "head": "2f26cc57c90deaf41faabecbedfa5321efa6d63a",
+      "reviewId": "20261226-priority47-remaining-scope-54",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 84,
+      "head": "468a5b5651654e13c377c052003c86769ce19466",
+      "reviewId": "20261226-priority47-remaining-scope-84",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 107,
+      "head": "d5ba85fca71737af4b2d23d27be5d2406b802925",
+      "reviewId": "20261226-priority47-remaining-scope-107",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 110,
+      "head": "02a01878a237c25abf8a6782e14dbbe4ca85170e",
+      "reviewId": "20261226-priority47-remaining-scope-110",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 148,
+      "head": "2fc675b61d940800446d684c5fc4b1d21e6d58e6",
+      "reviewId": "20261226-priority47-remaining-scope-148",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 274,
+      "head": "16b67c32a11c3dd97e52d48f2bc015857d8dc9c7",
+      "reviewId": "20261226-priority47-remaining-scope-274",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 275,
+      "head": "64171d248013bdb7300573ff2c0bba3718240115",
+      "reviewId": "20261226-priority47-remaining-scope-275",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 277,
+      "head": "b6e2eca235103fc4c716ee912b54855aa7e50ead",
+      "reviewId": "20261226-priority47-remaining-scope-277",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 280,
+      "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 280,
+      "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 281,
+      "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 281,
+      "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 282,
+      "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 282,
+      "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 283,
+      "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 283,
+      "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 284,
+      "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "path": "history-assembly-1996.js",
+      "oldBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "newBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 284,
+      "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 291,
+      "head": "ac7bb56e960e1466e39229c12ab4f602cc8486d6",
+      "reviewId": "20261226-priority47-remaining-scope-291",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 292,
+      "head": "81fa6008e1ca81564196dc23dbe7440a644a99e6",
+      "reviewId": "20261226-priority47-remaining-scope-292",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 134,
+      "head": "c543797ce1fc02faa6cf407b9cf54cb29bb30ca0",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-134",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 136,
+      "head": "ce1f742126a015e94e4fc14574bebb685e75e23a",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-136",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 138,
+      "head": "2cd26fe59aa82b553a0517e59cf3fdb5893a0e0f",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-138",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 140,
+      "head": "b84c230d4f965c9fa229e04a37b35c11d5047be5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-140",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 141,
+      "head": "dd659e7a06937db5b9e6f633c9c7be227d46356e",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-141",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 143,
+      "head": "6ef99432997954fc8f3326bd0f062c26f092fc23",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-143",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 145,
+      "head": "ee91727324d2fba726a9639d80f5cde6e444ca77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-145",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 146,
+      "head": "379b9fc9e7376837307cce5684bd4036ce095878",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-146",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 150,
+      "head": "ac6382cc1cb5d4de19b1e26f8d3d0291438423a5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-150",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 151,
+      "head": "48bf5d0679f7f8fd5c634fbbf0b70d0946bd4bd9",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-151",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 152,
+      "head": "07c8df6b290b634a7f0458c407f4b40ce1df5d77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-152",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 240,
+      "head": "a58608ad34a45a09ebec26f7d2a4395a93bbe20d",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-240",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 241,
+      "head": "d41d9eed7b4599f75c9768a5f6c0002869577990",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-241",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 244,
+      "head": "10e24fddaf508a63cf572bf479fc1bfc42f18b7e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-244",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 245,
+      "head": "cc78ac2ed76e6f3c28c9ea28025595566175d034",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-245",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 246,
+      "head": "5602ed9e225e7b2fbc52b876f773b5659df943ed",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-246",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 268,
+      "head": "bff8ec53f03ce9e924a97f30fe6e2c11e424d09b",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-268",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 270,
+      "head": "aae7a9cf1eff26d291628bf4791630b31dbbb34e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-270",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 271,
+      "head": "72b266292ca2d505a009fd45d2fb2277671a5cef",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-271",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 272,
+      "head": "176c9fd8c66bcb7a5902fb594620416f9ae03924",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-272",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 273,
+      "head": "a46bebbde27f9b39b9c9be439ed2ea801983c0e1",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-273",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 153,
+      "head": "25e6dde6494195642583d67293cb6000a7562a4e",
+      "reviewId": "20261226-153-partial-adoption-archive-restoration",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 197,
+      "head": "3fbf7f8ae4fe7eb55cf647a76aa5ed4b8e5a36ba",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-197",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 253,
+      "head": "99e88dea24cd83a0890e0c1aec2fb8c9263db458",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-253",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 255,
+      "head": "998d5305cb702d272cad389fc768d6bd1b22667f",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-255",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 257,
+      "head": "2f47593472233cd7682c7a34e3f799895f68e009",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-257",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 236,
+      "head": "6da22fb429fc7f7bdf0adf0f8b77a76dc1d1d7f6",
+      "reviewId": "20261227-closed-236-actual-adoption-replay",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 238,
+      "head": "b457b4f3f75821ace9a1570ec6ead3e22ff5ebc2",
+      "reviewId": "20261227-closed-238-actual-adoption-replay",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 357,
+      "head": "4099dc10e6b94709cec446619d5dd9836754f3d5",
+      "reviewId": "20261227-closed-357-actual-adoption-replay",
+      "path": "history-coverage.js",
+      "oldBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "newBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    }
+  ],
+  "preexistingStaleHolds": [
+    {
+      "number": 86,
+      "head": "e5fe8a82bddbad9b2489a2cb63e18052e4bfb85c",
+      "reviewId": "20261218-closure-86-original-registration-scope",
+      "path": "history-assembly-1996.js",
+      "oldPinnedBlob": "07012704786e23b2563df3c7811348c4ed4c33f2",
+      "previousMainBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "candidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 86,
+      "head": "e5fe8a82bddbad9b2489a2cb63e18052e4bfb85c",
+      "reviewId": "20261218-closure-86-original-registration-scope",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 87,
+      "head": "1cc178c0e9cb30bdab6681faa562e106d3c6d6bd",
+      "reviewId": "20261221-87-assembly-1996-live-partial",
+      "path": "history-assembly-1996.js",
+      "oldPinnedBlob": "9bd3ce1f0156a2a4b0e15ac273dc548cdecf4ccb",
+      "previousMainBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "candidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 88,
+      "head": "0d4fb7b244cfdb4d47dc26648b27af8c1e4443f0",
+      "reviewId": "20261225-pr88-kaohsiung-assembly1996-three-incumbents-original-scope",
+      "path": "history-assembly-1996.js",
+      "oldPinnedBlob": "9bd3ce1f0156a2a4b0e15ac273dc548cdecf4ccb",
+      "previousMainBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "candidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 88,
+      "head": "0d4fb7b244cfdb4d47dc26648b27af8c1e4443f0",
+      "reviewId": "20261225-pr88-kaohsiung-assembly1996-three-incumbents-original-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "c438382b6b8bd8c8ff34e6fbfde52d7bf3702af7",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 88,
+      "head": "0d4fb7b244cfdb4d47dc26648b27af8c1e4443f0",
+      "reviewId": "20261225-pr88-kaohsiung-assembly1996-three-incumbents-original-scope",
+      "path": "tests/history-assembly-1996-kaohsiung-city-incumbency.test.cjs",
+      "oldPinnedBlob": "31e3ecca04f770d86eb7a2051dcb98924d10198c",
+      "previousMainBlob": "5211cfc636750882d1f198ad7391a806824f46a1",
+      "candidateBlob": "39e9697870dfe51b6958aecdc332c5b29676002e"
+    },
+    {
+      "number": 112,
+      "head": "0fffaf4d7061732c7617ff4ff599d17ee8e9dcc6",
+      "reviewId": "20261225-pr112-1989-1994-provincial-quota-law-minimum-narrow",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "595723ada9b41a8dff524ec98ca744aaa78cec3c",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 121,
+      "head": "3fb29b7ddfb77d790a70b17f802ddd8feaf7a361",
+      "reviewId": "20261223-pr121-lienchiang1991-archive-closure-path-correction",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 121,
+      "head": "3fb29b7ddfb77d790a70b17f802ddd8feaf7a361",
+      "reviewId": "20261223-pr121-lienchiang1991-archive-closure-path-correction",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "6cda1433ef1abe87dcff601d25c184070dc18f2c",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 124,
+      "head": "50c749f45cac7c2220f990803d94218c3729fbb9",
+      "reviewId": "20261225-pr124-1989-statutory-seats-taipei-fujian-narrow",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "595723ada9b41a8dff524ec98ca744aaa78cec3c",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 125,
+      "head": "9bd5e8318afba43c0a54e9a2a44850caecf58724",
+      "reviewId": "20261217-kinmen-lienchiang-absorbed-scope-125",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 127,
+      "head": "db536eed398b3e13e0a8b1af096b9a2c5ee4ee0f",
+      "reviewId": "20261217-kinmen-lienchiang-absorbed-scope-127",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 147,
+      "head": "0766d2eb98afab1ac9d7fcde845cb6ccc3330d9f",
+      "reviewId": "20261225-pr147-original-research-scope-closure",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "7d2aa395ffd51f27737306e2aaaebc86fa302890",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 154,
+      "head": "5d81fc27578523c56977e1e16e55fdbfea5575ee",
+      "reviewId": "20261225-pr154-original-quota-nomination-post1370",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "bdd639ff0d2fc878bceb53495569a02eff066ffb",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 159,
+      "head": "46d01b08ce061b6c0f74145e2de326e3e5bfadf1",
+      "reviewId": "20261219-159-verified-scope-closure",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "ed404a15d32bf1797f263096383480339310ca4f",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 161,
+      "head": "967f83def1c2bf32c722e7015643564c1622031b",
+      "reviewId": "20261225-pr161-guishan-luzhu-5-core-and-1994-internal-narrow",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "595723ada9b41a8dff524ec98ca744aaa78cec3c",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 164,
+      "head": "4900e9fb51c922409f597675c7373d51aec31682",
+      "reviewId": "20261225-pr164-original-city-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "5fb843a5714887758d4f8c76a0bd465e2c9e211f",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 165,
+      "head": "ed2f85fd23d07810e424039c4c60a67ae85cf1c6",
+      "reviewId": "20261218-closure-165-nomination-only",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 166,
+      "head": "06f8b1fd3bba35d3087d5daff427d25c6b845399",
+      "reviewId": "20261218-closure-166-nomination-only",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 167,
+      "head": "0cc50a53f4a5154a0e2fd9923fc22149718d8872",
+      "reviewId": "20261223-closure-167-initial-official-list-complete",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 171,
+      "head": "af2627b2b5d8f8cfdc007193687d729276aaf805",
+      "reviewId": "20261219-taichung-1993-initial-winners-171",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "e2b2f7c22839b8586219ee33c20d6423f2301b6c",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 172,
+      "head": "508052526edcb096be1272ab71a5ecbe79654d5b",
+      "reviewId": "20261225-pr172-post1355-schema-corrected-narrow-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "5fb843a5714887758d4f8c76a0bd465e2c9e211f",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 173,
+      "head": "10e6231075dc969b2af975ea167ce09ac14e156f",
+      "reviewId": "20261221-pr173-yilan-six-town-original-complete-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "39e328d36da9ab4ef64b13fc6e9b1d9da53b5b7f",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 174,
+      "head": "dbd0f3d5cc74d62c321cfd52c43c18aa0c8f3cc3",
+      "reviewId": "20261225-pr174-kinmen-rule-gender-original-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "bdd639ff0d2fc878bceb53495569a02eff066ffb",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 175,
+      "head": "24586e6d7b42ed56e1d40f99a2e0cfc0c7183fd8",
+      "reviewId": "20261225-pr175-initial-notice-source-archive-delivery",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "bdd639ff0d2fc878bceb53495569a02eff066ffb",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 177,
+      "head": "3c3e9828bc4bed484a13495a09723415fd018bdd",
+      "reviewId": "20261225-pr177-1989-two-municipal-turnout-source-crosscheck-narrow",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "595723ada9b41a8dff524ec98ca744aaa78cec3c",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 182,
+      "head": "70caf6c56b3bdcaa14686a00c4adc354830132b1",
+      "reviewId": "20261225-pr182-unique-1994-taoyuan-sec-data-narrow-crosscheck",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "d68ec1340ed34b2f306a4a282fbb93975e10b562",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 184,
+      "head": "45b1903504d15e2e7cf722c7736df3b1975db03f",
+      "reviewId": "20261219-kaohsiung-184-optional-controls-scope",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "ed404a15d32bf1797f263096383480339310ca4f",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 189,
+      "head": "b98b0bcba0ab49fee3e0d1b8e8b548106ee0a543",
+      "reviewId": "20261217-189-1996-nomination-scope-verified",
+      "path": "history-assembly-1996.js",
+      "oldPinnedBlob": "5752f08dbeb32746f695c0157877828b98fffb94",
+      "previousMainBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "candidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 190,
+      "head": "13c01821f64b147e2101f4830b2facc1438aacc9",
+      "reviewId": "20261217-190-1996-nomination-scope-verified",
+      "path": "history-assembly-1996.js",
+      "oldPinnedBlob": "5752f08dbeb32746f695c0157877828b98fffb94",
+      "previousMainBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "candidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 192,
+      "head": "bec311fb0cacabcd3a1c9a567956c67b186f8fa4",
+      "reviewId": "20261225-pr192-original-research-scope-closure",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "7d2aa395ffd51f27737306e2aaaebc86fa302890",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 286,
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "reviewId": "20261218-closure-286-verified-original-scope",
+      "path": "index.html",
+      "oldPinnedBlob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+      "previousMainBlob": "ae260ebc8e551d3069827e25324bb8544e58fd90",
+      "candidateBlob": "dbc695a2a84f452c6be701a0cf9cfcec7d7bbdca"
+    },
+    {
+      "number": 286,
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "reviewId": "20261218-closure-286-verified-original-scope",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 286,
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "reviewId": "20261218-closure-286-verified-original-scope",
+      "path": "history-assembly-1996.js",
+      "oldPinnedBlob": "24344df640b7e9e0ba2794933f71f76f4db12dc6",
+      "previousMainBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "candidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 293,
+      "head": "67b6cca5659843d28d1ed4b0e5e68bf63d337526",
+      "reviewId": "20261225-pr293-hsinchu1989-original-scope-after-winner-notice",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "6c3dc9c99048b4a46274ca6e7a60602b56c9df01",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 297,
+      "head": "53c28e1ae20ec9be27f3e177214a65649671c679",
+      "reviewId": "20261226-pr297-1989-regional-nomination-aggregate-narrow",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "fbea5f4da4ed36cc29a03a5fbd7292514d75a035",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 298,
+      "head": "7c0e7bf065a53f45bb71491a6eb77af69fc981de",
+      "reviewId": "20261225-pr298-six-town-secondary-transcription-only-narrow",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "595723ada9b41a8dff524ec98ca744aaa78cec3c",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 301,
+      "head": "f948b4184c420e69810c624fcdf40c05824dc0b4",
+      "reviewId": "20261217-legacy-closure-301-fixed-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 339,
+      "head": "d1a23443a34bfbd9da6062c91435cfef90608626",
+      "reviewId": "20261225-pr339-original-research-scope-closure",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "7d2aa395ffd51f27737306e2aaaebc86fa302890",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 343,
+      "head": "3a9081028c74eb7e972dcec5f3827f1b0899f979",
+      "reviewId": "20261219-343-final-nine-regional-provincial-rosters-verified",
+      "path": "index.html",
+      "oldPinnedBlob": "1ef3fd9762c2e8374a8a030b9906b11346d43e30",
+      "previousMainBlob": "ae260ebc8e551d3069827e25324bb8544e58fd90",
+      "candidateBlob": "dbc695a2a84f452c6be701a0cf9cfcec7d7bbdca"
+    },
+    {
+      "number": 343,
+      "head": "3a9081028c74eb7e972dcec5f3827f1b0899f979",
+      "reviewId": "20261219-343-final-nine-regional-provincial-rosters-verified",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "ed404a15d32bf1797f263096383480339310ca4f",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 344,
+      "head": "8dd01a9fa6f1aeda0f17e3ae53d484a223a96cd2",
+      "reviewId": "20261225-pr344-1991-list-original-seat-input-narrow",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "c438382b6b8bd8c8ff34e6fbfde52d7bf3702af7",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "reviewId": "20261218-closure-345-verified-original-scope",
+      "path": "index.html",
+      "oldPinnedBlob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+      "previousMainBlob": "ae260ebc8e551d3069827e25324bb8544e58fd90",
+      "candidateBlob": "dbc695a2a84f452c6be701a0cf9cfcec7d7bbdca"
+    },
+    {
+      "number": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "reviewId": "20261218-closure-345-verified-original-scope",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "reviewId": "20261218-closure-345-verified-original-scope",
+      "path": "history-assembly-1996.js",
+      "oldPinnedBlob": "24344df640b7e9e0ba2794933f71f76f4db12dc6",
+      "previousMainBlob": "1ba4b93bb024e247c39f6e1ea9066fc0aad81057",
+      "candidateBlob": "8376b9e37b81fd8b4e87b1c3f2045daf20737cdd"
+    },
+    {
+      "number": 365,
+      "head": "726b53a6958621e56b193eac86abe3b648a9dd41",
+      "reviewId": "20261224-pr365-post1347-dependency-revalidation",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "a964fd54cefd4c5bc24fe538584e47673a6aad2a",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 377,
+      "head": "bf72b23e031359d9bac16a5eb35d21d656780c9a",
+      "reviewId": "20261221-pr377-datong-recount-and-signed-notice",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "39e328d36da9ab4ef64b13fc6e9b1d9da53b5b7f",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 377,
+      "head": "bf72b23e031359d9bac16a5eb35d21d656780c9a",
+      "reviewId": "20261221-pr377-datong-recount-and-signed-notice",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "1bd6579a3593d483ae15b7a7e497019b7656cd50",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 377,
+      "head": "bf72b23e031359d9bac16a5eb35d21d656780c9a",
+      "reviewId": "20261221-pr377-datong-recount-and-signed-notice",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "8235eb50cd6ee39a14cee35a4ccee68fbab04104",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 379,
+      "head": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
+      "reviewId": "20261225-pr379-penghu-two-original-ballot-scope",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "975e9342df4c1c8e77626027e61b87ad5e0ec4c6",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 379,
+      "head": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
+      "reviewId": "20261225-pr379-penghu-two-original-ballot-scope",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "a942a7c81c7ba553f72f34f3ddf428709efa586c",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 389,
+      "head": "d2e480b2eb5d5662a0889c3e6e1a8928e1c368bf",
+      "reviewId": "20261225-pr389-original-research-scope-closure",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "7d2aa395ffd51f27737306e2aaaebc86fa302890",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 396,
+      "head": "e82d30ac62682fd8825cc421f6de516abe91e32c",
+      "reviewId": "20261218-closure-396-verified-original-scope",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 400,
+      "head": "0dc778c7da03eb566722fbee4830edcd49f6449e",
+      "reviewId": "20261217-400-1994-hualien-13-incumbencies-verified",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 406,
+      "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
+      "reviewId": "20261224-pr406-legacy-identity-and-runtime-revalidated",
+      "path": "index.html",
+      "oldPinnedBlob": "c48f99ba74c55d8f0de49d3f96b7e5ffa11311d6",
+      "previousMainBlob": "ae260ebc8e551d3069827e25324bb8544e58fd90",
+      "candidateBlob": "dbc695a2a84f452c6be701a0cf9cfcec7d7bbdca"
+    },
+    {
+      "number": 406,
+      "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
+      "reviewId": "20261224-pr406-legacy-identity-and-runtime-revalidated",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "58fefcec98f62b106fc56f5dde678a61b4ae5f82",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 409,
+      "head": "cbc99b41c9926b359f0f7e5dcadf1c21816f4509",
+      "reviewId": "20261217-409-1994-council-incumbency-scope-verified",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 410,
+      "head": "8e44343fb3352de214746019e904f8a09782b7db",
+      "reviewId": "20261217-410-1994-council-incumbency-scope-verified",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 411,
+      "head": "f6b3d5e220e22b13e20c7587b49fbcfdb4b09de0",
+      "reviewId": "20261217-411-1994-council-incumbency-scope-verified",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 418,
+      "head": "8443859f7bc23ce9de52c76026f0c4c4a8f9c5af",
+      "reviewId": "20261218-closure-418-verified-original-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 453,
+      "head": "14658061ab5694e1b95c9da3e19309fcb461e821",
+      "reviewId": "20261225-pr453-kinmen-partial-original-deliverable-closure",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "6c3dc9c99048b4a46274ca6e7a60602b56c9df01",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 454,
+      "head": "af6630faeb243536d19502c4839f54bd94b01fff",
+      "reviewId": "20261217-kinmen-lienchiang-absorbed-scope-454",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 456,
+      "head": "c609247a5c4c1dfc6a47cfcd7f462390c62e8555",
+      "reviewId": "20261218-closure-456-verified-original-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 456,
+      "head": "c609247a5c4c1dfc6a47cfcd7f462390c62e8555",
+      "reviewId": "20261218-closure-456-verified-original-scope",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 459,
+      "head": "f8559f1e44ff67b214ce2338f460140202d823d7",
+      "reviewId": "20261225-pr459-original-lienchiang-scope",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "39e765f395d5fa339c5d255f9c7aec74be8deaee",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 463,
+      "head": "8f5999b5b305eac0e0f86c03a9c6fbc6856692ae",
+      "reviewId": "20261225-pr463-duplicate-original-winner-deliverable-closure",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "6c3dc9c99048b4a46274ca6e7a60602b56c9df01",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 474,
+      "head": "36c05f1ce9aac21e64f45173231d5f378184a001",
+      "reviewId": "20261218-closure-474-verified-original-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 474,
+      "head": "36c05f1ce9aac21e64f45173231d5f378184a001",
+      "reviewId": "20261218-closure-474-verified-original-scope",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 474,
+      "head": "36c05f1ce9aac21e64f45173231d5f378184a001",
+      "reviewId": "20261218-closure-474-verified-original-scope",
+      "path": "index.html",
+      "oldPinnedBlob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+      "previousMainBlob": "ae260ebc8e551d3069827e25324bb8544e58fd90",
+      "candidateBlob": "dbc695a2a84f452c6be701a0cf9cfcec7d7bbdca"
+    },
+    {
+      "number": 476,
+      "head": "6571665c9626647dc6e54c2440f148dfd425b010",
+      "reviewId": "20261218-closure-476-verified-original-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 476,
+      "head": "6571665c9626647dc6e54c2440f148dfd425b010",
+      "reviewId": "20261218-closure-476-verified-original-scope",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 476,
+      "head": "6571665c9626647dc6e54c2440f148dfd425b010",
+      "reviewId": "20261218-closure-476-verified-original-scope",
+      "path": "index.html",
+      "oldPinnedBlob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+      "previousMainBlob": "ae260ebc8e551d3069827e25324bb8544e58fd90",
+      "candidateBlob": "dbc695a2a84f452c6be701a0cf9cfcec7d7bbdca"
+    },
+    {
+      "number": 483,
+      "head": "a87501831d18af3d90e3be04f7cd75df04442173",
+      "reviewId": "20261217-yunlin-483-484-490-closure-483",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 484,
+      "head": "dda9008ed0273b5d72739b9b16f552a5a4c54da6",
+      "reviewId": "20261217-yunlin-483-484-490-closure-484",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 490,
+      "head": "c8927db1e1bd42b0a80d65acba2fe2677e6f1546",
+      "reviewId": "20261217-yunlin-483-484-490-closure-490",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 497,
+      "head": "c9525f5459335efa43f4833b34f2d9416beca84f",
+      "reviewId": "20261218-closure-497-verified-original-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 497,
+      "head": "c9525f5459335efa43f4833b34f2d9416beca84f",
+      "reviewId": "20261218-closure-497-verified-original-scope",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 515,
+      "head": "7b31919b82a5468da625d8c18a96a2c446cf5703",
+      "reviewId": "20261223-pr515-seven-winner-only-rosters",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 557,
+      "head": "8fef776dcf374ad5d49819f74b46c5cb0dcdcf92",
+      "reviewId": "20261218-verified-delivery-557",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 569,
+      "head": "5f1e9cdfaaf8fcdc7bfff38cbd8369659549e0b8",
+      "reviewId": "20261221-569-verified-original-submitted-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "39e328d36da9ab4ef64b13fc6e9b1d9da53b5b7f",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 606,
+      "head": "6f16ba56e96504a1770a80e4b7e9e6c4f51130ac",
+      "reviewId": "20261218-closure-606-verified-original-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 637,
+      "head": "f43df40beaf0b2603ac7e781c4a3acd14f1998e9",
+      "reviewId": "20261219-637-hsinchu-incumbency-scope-verified",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "ed404a15d32bf1797f263096383480339310ca4f",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 639,
+      "head": "933be4867fb3a3e4f1f16ad37284126a19243287",
+      "reviewId": "20261225-pr639-source-geography-original-scope",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "bdd639ff0d2fc878bceb53495569a02eff066ffb",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 761,
+      "head": "797e496f28c0ea7091e2712840775d86d4a92f92",
+      "reviewId": "20261217-hsinchu-city-761-826-scoped-closure-761",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "594e147b24d13a079808b8ce883aba148e514cd7",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 777,
+      "head": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "reviewId": "20261221-keelung-scope-equivalence-777",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 777,
+      "head": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "reviewId": "20261221-keelung-scope-equivalence-777",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "738067c093b3a61887d2982e7d39f92982737f3b",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 777,
+      "head": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "reviewId": "20261221-keelung-scope-equivalence-777",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "21c221b62ac418d44ea23c36518cbbb61991df0d",
+      "previousMainBlob": "573c9bbc23776de456be8efea65690dfdd4f0fc3",
+      "candidateBlob": "a6de06cd7bc13ec77dc78af5519cf67d1349fda1"
+    },
+    {
+      "number": 786,
+      "head": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
+      "reviewId": "20261223-pr786-complete-formal-and-live-verified",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "1b835f9686d416566bd68c840032ae420302fb3f",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 786,
+      "head": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
+      "reviewId": "20261223-pr786-complete-formal-and-live-verified",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "26e8ab78390542f8b4cec7d2207715a99aaad5d1",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 786,
+      "head": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
+      "reviewId": "20261223-pr786-complete-formal-and-live-verified",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "85a5583c77a6e4f1fbc9b2cf2edcf6607c1f9a70",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 786,
+      "head": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
+      "reviewId": "20261223-pr786-complete-formal-and-live-verified",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "bf943cd72db350de314d61470638408bbd709211",
+      "previousMainBlob": "573c9bbc23776de456be8efea65690dfdd4f0fc3",
+      "candidateBlob": "a6de06cd7bc13ec77dc78af5519cf67d1349fda1"
+    },
+    {
+      "number": 790,
+      "head": "817587cd010fc0dd8bd6bdb1496db3de432896e8",
+      "reviewId": "20261225-pr790-original-research-scope-closure",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "a4b1da8b05f3866f421cd44d25bed6be6d2bd88c",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 790,
+      "head": "817587cd010fc0dd8bd6bdb1496db3de432896e8",
+      "reviewId": "20261225-pr790-original-research-scope-closure",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "48e5bee0e7160c60bc6de10f6c64f87b63c101d9",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 790,
+      "head": "817587cd010fc0dd8bd6bdb1496db3de432896e8",
+      "reviewId": "20261225-pr790-original-research-scope-closure",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "39e765f395d5fa339c5d255f9c7aec74be8deaee",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 790,
+      "head": "817587cd010fc0dd8bd6bdb1496db3de432896e8",
+      "reviewId": "20261225-pr790-original-research-scope-closure",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "4a83a80a6b60ed9dae68346cf71d17aa97e59fd0",
+      "previousMainBlob": "573c9bbc23776de456be8efea65690dfdd4f0fc3",
+      "candidateBlob": "a6de06cd7bc13ec77dc78af5519cf67d1349fda1"
+    },
+    {
+      "number": 798,
+      "head": "8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492",
+      "reviewId": "20261221-keelung-scope-equivalence-798",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "738067c093b3a61887d2982e7d39f92982737f3b",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 798,
+      "head": "8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492",
+      "reviewId": "20261221-keelung-scope-equivalence-798",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 803,
+      "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
+      "reviewId": "20261226-pr803-original-research-delivery-narrow",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "4aac19348362ca78b7099dc4bf5b27058e724edc",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 803,
+      "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
+      "reviewId": "20261226-pr803-original-research-delivery-narrow",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "89a1d44afe39ea0f659efd0b1cd28da9273d85c8",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 803,
+      "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
+      "reviewId": "20261226-pr803-original-research-delivery-narrow",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "f7b725e5bea6fd69433c22cb6c25522100df9d5c",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 806,
+      "head": "65c5692c3902049fa936c4e6ec173a6e0a34f4b8",
+      "reviewId": "20261224-pr806-complete-formal-and-live-verified",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "9b415a114c61f364b4a20c3660c5fd511c08ce46",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 806,
+      "head": "65c5692c3902049fa936c4e6ec173a6e0a34f4b8",
+      "reviewId": "20261224-pr806-complete-formal-and-live-verified",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "449de3f810e0f4608db4551fdc5d476c3f084e35",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 806,
+      "head": "65c5692c3902049fa936c4e6ec173a6e0a34f4b8",
+      "reviewId": "20261224-pr806-complete-formal-and-live-verified",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "3f618d4c61339e688f70bceaafa360d57ce19313",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 806,
+      "head": "65c5692c3902049fa936c4e6ec173a6e0a34f4b8",
+      "reviewId": "20261224-pr806-complete-formal-and-live-verified",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "3c9304ac8c69b36ef8772d63c4bf14b3fb486606",
+      "previousMainBlob": "573c9bbc23776de456be8efea65690dfdd4f0fc3",
+      "candidateBlob": "a6de06cd7bc13ec77dc78af5519cf67d1349fda1"
+    },
+    {
+      "number": 811,
+      "head": "df17d8b9053a49668a64769126f5ed028f2b51d9",
+      "reviewId": "20261223-pr811-four-town-research-delivery-closure",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "90a72584e9725e9ce8130fe75afb3d66d54e9a84",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 811,
+      "head": "df17d8b9053a49668a64769126f5ed028f2b51d9",
+      "reviewId": "20261223-pr811-four-town-research-delivery-closure",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "6cda1433ef1abe87dcff601d25c184070dc18f2c",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 826,
+      "head": "bebabcaafeefd4b86f9ee2035fa03e76c598e9b7",
+      "reviewId": "20261217-hsinchu-city-761-826-scoped-closure-826",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "594e147b24d13a079808b8ce883aba148e514cd7",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 829,
+      "head": "f3ef685abb3c72871ddab92e37b7813d2dd9f5a5",
+      "reviewId": "20261217-kaohsiung-829-printed-scope-closure",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "594e147b24d13a079808b8ce883aba148e514cd7",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 833,
+      "head": "6b9638d73dd9a09df4cc4d497b5f71267cc3037b",
+      "reviewId": "20261225-pr833-original-research-deliverable-closure",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "1acd28d734804a9c6bc265db20a01dd956a49801",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 833,
+      "head": "6b9638d73dd9a09df4cc4d497b5f71267cc3037b",
+      "reviewId": "20261225-pr833-original-research-deliverable-closure",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "202f3322560e8f72cdf67dff827e21e7524ca2a3",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 833,
+      "head": "6b9638d73dd9a09df4cc4d497b5f71267cc3037b",
+      "reviewId": "20261225-pr833-original-research-deliverable-closure",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "39e765f395d5fa339c5d255f9c7aec74be8deaee",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 833,
+      "head": "6b9638d73dd9a09df4cc4d497b5f71267cc3037b",
+      "reviewId": "20261225-pr833-original-research-deliverable-closure",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "4a83a80a6b60ed9dae68346cf71d17aa97e59fd0",
+      "previousMainBlob": "573c9bbc23776de456be8efea65690dfdd4f0fc3",
+      "candidateBlob": "a6de06cd7bc13ec77dc78af5519cf67d1349fda1"
+    },
+    {
+      "number": 834,
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "reviewId": "20261219-834-geography-scope-closure",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "edb62805f2d9fe157934552902986c06d6058c44",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 834,
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "reviewId": "20261219-834-geography-scope-closure",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 835,
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "reviewId": "20261219-835-published-neighborhood-parts",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 835,
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "reviewId": "20261219-835-published-neighborhood-parts",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 836,
+      "head": "c107d99dd050536813d3e066e232322f0bff6a9c",
+      "reviewId": "20261219-836-published-local-neighbor-evidence",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 836,
+      "head": "c107d99dd050536813d3e066e232322f0bff6a9c",
+      "reviewId": "20261219-836-published-local-neighbor-evidence",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 837,
+      "head": "43ad7c4ee1ecc4427ed52206f487a8044775ce48",
+      "reviewId": "20261219-837-published-neighborhood-parts",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 837,
+      "head": "43ad7c4ee1ecc4427ed52206f487a8044775ce48",
+      "reviewId": "20261219-837-published-neighborhood-parts",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 838,
+      "head": "3a010f50a593d26e5b0588dd3ef69e74a35f6062",
+      "reviewId": "20261220-838-scoped-survey-catalogue",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 841,
+      "head": "895d8ea477d87f292a84a3f86cd30d09ce88d52f",
+      "reviewId": "20261219-841-three-town-published-neighborhood-parts",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 841,
+      "head": "895d8ea477d87f292a84a3f86cd30d09ce88d52f",
+      "reviewId": "20261219-841-three-town-published-neighborhood-parts",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 842,
+      "head": "e3179f91ab4c30084ecdcc1f757b8102469bfd8b",
+      "reviewId": "20261219-842-published-local-neighbor-evidence",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 842,
+      "head": "e3179f91ab4c30084ecdcc1f757b8102469bfd8b",
+      "reviewId": "20261219-842-published-local-neighbor-evidence",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 843,
+      "head": "e542493ddc64512bf60b0492a3ccbffad0f8b198",
+      "reviewId": "20261226-priority47-evidence-reuse-843",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "369e701e46094f9ae85dc7d0dd6a9d505ad88543",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 844,
+      "head": "942712e27ec85253aafef9b138cbc25c2e762aff",
+      "reviewId": "20261226-priority47-evidence-reuse-844",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "369e701e46094f9ae85dc7d0dd6a9d505ad88543",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 845,
+      "head": "db90c46886422d31f43b706ed4ad33d3a5c8a0a7",
+      "reviewId": "20261226-priority47-evidence-reuse-845",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "369e701e46094f9ae85dc7d0dd6a9d505ad88543",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 847,
+      "head": "17dbd3956f73fe53f19a8af15c6352ff23a99ad4",
+      "reviewId": "20261219-847-published-local-neighbor-evidence",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 847,
+      "head": "17dbd3956f73fe53f19a8af15c6352ff23a99ad4",
+      "reviewId": "20261219-847-published-local-neighbor-evidence",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 848,
+      "head": "b8fc0bc308f172cb39ef4f097ef8f3d22299a7ac",
+      "reviewId": "20261219-848-published-neighborhood-parts",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "0983158ec51047611a8c9fe81c2f2263bf029da1",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 848,
+      "head": "b8fc0bc308f172cb39ef4f097ef8f3d22299a7ac",
+      "reviewId": "20261219-848-published-neighborhood-parts",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 850,
+      "head": "06d183f7d691e69ca3aa4d7c1f73b130fe1df259",
+      "reviewId": "20261219-850-published-local-neighbor-evidence",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 850,
+      "head": "06d183f7d691e69ca3aa4d7c1f73b130fe1df259",
+      "reviewId": "20261219-850-published-local-neighbor-evidence",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 851,
+      "head": "1ed26b33b52945f074f55f8192b5f1c7bde25c9c",
+      "reviewId": "20261219-851-leftying-listed-neighbors-scope",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 851,
+      "head": "1ed26b33b52945f074f55f8192b5f1c7bde25c9c",
+      "reviewId": "20261219-851-leftying-listed-neighbors-scope",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 852,
+      "head": "ab3fb672e1dabafab67d927f6657249b0c2f8d3e",
+      "reviewId": "20261219-852-xinchao-pingshan-published-scope",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 852,
+      "head": "ab3fb672e1dabafab67d927f6657249b0c2f8d3e",
+      "reviewId": "20261219-852-xinchao-pingshan-published-scope",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 853,
+      "head": "0c7d7a20b4322c063eaa3211f1a238e33e6c2f35",
+      "reviewId": "20261219-853-published-local-neighbor-evidence",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 853,
+      "head": "0c7d7a20b4322c063eaa3211f1a238e33e6c2f35",
+      "reviewId": "20261219-853-published-local-neighbor-evidence",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 854,
+      "head": "772f9a2b4590479f4e78841984084d19cf7184f4",
+      "reviewId": "20261219-854-leftying-listed-neighbors-scope",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 854,
+      "head": "772f9a2b4590479f4e78841984084d19cf7184f4",
+      "reviewId": "20261219-854-leftying-listed-neighbors-scope",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 855,
+      "head": "30df6a8c54f1d6785e1a06b976f7086ee763e963",
+      "reviewId": "20261219-855-published-neighborhood-parts",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "0983158ec51047611a8c9fe81c2f2263bf029da1",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 855,
+      "head": "30df6a8c54f1d6785e1a06b976f7086ee763e963",
+      "reviewId": "20261219-855-published-neighborhood-parts",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 856,
+      "head": "820d83d355cd75fda3fbb5e841f34e1f61c373f1",
+      "reviewId": "20261219-856-geography-scope-closure",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "edb62805f2d9fe157934552902986c06d6058c44",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 856,
+      "head": "820d83d355cd75fda3fbb5e841f34e1f61c373f1",
+      "reviewId": "20261219-856-geography-scope-closure",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 857,
+      "head": "1dbdc65e2dfccc91b57527068d4434597fc0c021",
+      "reviewId": "20261219-857-leftying-listed-neighbors-scope",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 857,
+      "head": "1dbdc65e2dfccc91b57527068d4434597fc0c021",
+      "reviewId": "20261219-857-leftying-listed-neighbors-scope",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 858,
+      "head": "3f2dbfc714c5bb042a4c1187e8782be26db6e5c4",
+      "reviewId": "20261219-858-verified-scope-closure",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "8f092d4a610f5b4ee79070fd4da35942b2d300bb",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 858,
+      "head": "3f2dbfc714c5bb042a4c1187e8782be26db6e5c4",
+      "reviewId": "20261219-858-verified-scope-closure",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 859,
+      "head": "6d20bbe7e596b873566a993cf732cc7723dc7fdd",
+      "reviewId": "20261219-859-verified-scope-closure",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "8f092d4a610f5b4ee79070fd4da35942b2d300bb",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 859,
+      "head": "6d20bbe7e596b873566a993cf732cc7723dc7fdd",
+      "reviewId": "20261219-859-verified-scope-closure",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 860,
+      "head": "1436b14ff3d79d9c296e7f67d3e34c58bae69081",
+      "reviewId": "20261219-860-leftying-listed-neighbors-scope",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 860,
+      "head": "1436b14ff3d79d9c296e7f67d3e34c58bae69081",
+      "reviewId": "20261219-860-leftying-listed-neighbors-scope",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 861,
+      "head": "c2f1079c4a7784d519bed3b30f30793ad40f535f",
+      "reviewId": "20261219-861-leftying-listed-neighbors-scope",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 861,
+      "head": "c2f1079c4a7784d519bed3b30f30793ad40f535f",
+      "reviewId": "20261219-861-leftying-listed-neighbors-scope",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 864,
+      "head": "ff5a4c0419672b2709d57eb95253c0977e906bb7",
+      "reviewId": "20261222-pr864-independent-official-final-electorate-formal-replay",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "d1580c3ce17c8f4bbad59a3917a0905401df3f04",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 865,
+      "head": "8a3a951c003f6b748c9a1246be6ff414ae614378",
+      "reviewId": "20261219-wanluan-865-nominal-scope",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "ecc7a4e7e134407cde72192af130a759578048bc",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 865,
+      "head": "8a3a951c003f6b748c9a1246be6ff414ae614378",
+      "reviewId": "20261219-wanluan-865-nominal-scope",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 868,
+      "head": "0ace89855686ac411863ab224dc357b7ae514f20",
+      "reviewId": "20261219-868-fixed-paper-scope",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "ecc7a4e7e134407cde72192af130a759578048bc",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 868,
+      "head": "0ace89855686ac411863ab224dc357b7ae514f20",
+      "reviewId": "20261219-868-fixed-paper-scope",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 873,
+      "head": "284f0e4dad8af4afcd24830d82387af3abb6393e",
+      "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/873#issuecomment-7741269939",
+      "path": "history-coverage.js",
+      "oldPinnedBlob": "ebd9b3011ff8d6a23afe16209e200c739ccb0b53",
+      "previousMainBlob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b",
+      "candidateBlob": "7b77ecc047959e1470e99a895fb739af901690aa"
+    },
+    {
+      "number": 873,
+      "head": "284f0e4dad8af4afcd24830d82387af3abb6393e",
+      "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/873#issuecomment-7741269939",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "594e147b24d13a079808b8ce883aba148e514cd7",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 873,
+      "head": "284f0e4dad8af4afcd24830d82387af3abb6393e",
+      "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/873#issuecomment-7741269939",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "fef34fa967435eb7d74c7d302dcad930ddaed3f2",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 882,
+      "head": "ee14ecd1c80ac662ec480aa1677472e9d6961d74",
+      "reviewId": "20261224-pr882-legal-split-originals-and-live-verified",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "a54f8f2316e479dacfab092aab5783260392011f",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 882,
+      "head": "ee14ecd1c80ac662ec480aa1677472e9d6961d74",
+      "reviewId": "20261224-pr882-legal-split-originals-and-live-verified",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "9b415a114c61f364b4a20c3660c5fd511c08ce46",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    },
+    {
+      "number": 882,
+      "head": "ee14ecd1c80ac662ec480aa1677472e9d6961d74",
+      "reviewId": "20261224-pr882-legal-split-originals-and-live-verified",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "449de3f810e0f4608db4551fdc5d476c3f084e35",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 882,
+      "head": "ee14ecd1c80ac662ec480aa1677472e9d6961d74",
+      "reviewId": "20261224-pr882-legal-split-originals-and-live-verified",
+      "path": "history-loader.js",
+      "oldPinnedBlob": "3f618d4c61339e688f70bceaafa360d57ce19313",
+      "previousMainBlob": "462a5d37e907738a1ebcb025fbdec14e17dccd3d",
+      "candidateBlob": "18eeea875f7876e64abb3f91d68fce480633a97a"
+    },
+    {
+      "number": 882,
+      "head": "ee14ecd1c80ac662ec480aa1677472e9d6961d74",
+      "reviewId": "20261224-pr882-legal-split-originals-and-live-verified",
+      "path": "scripts/village-reconciliation.cjs",
+      "oldPinnedBlob": "3c9304ac8c69b36ef8772d63c4bf14b3fb486606",
+      "previousMainBlob": "573c9bbc23776de456be8efea65690dfdd4f0fc3",
+      "candidateBlob": "a6de06cd7bc13ec77dc78af5519cf67d1349fda1"
+    },
+    {
+      "number": 883,
+      "head": "e3dae281e87b31b8e69bb6e4733c61bbc16a3884",
+      "reviewId": "20261223-pr883-full-research-county-recount-query-archive",
+      "path": "index.html",
+      "oldPinnedBlob": "9e959532a03c88b9fc75caf510885592ac0eab5b",
+      "previousMainBlob": "ae260ebc8e551d3069827e25324bb8544e58fd90",
+      "candidateBlob": "dbc695a2a84f452c6be701a0cf9cfcec7d7bbdca"
+    },
+    {
+      "number": 883,
+      "head": "e3dae281e87b31b8e69bb6e4733c61bbc16a3884",
+      "reviewId": "20261223-pr883-full-research-county-recount-query-archive",
+      "path": "map-v60.html",
+      "oldPinnedBlob": "666b1230b913182730b06400d6e5db32ba5b2346",
+      "previousMainBlob": "2c3b4327793c8707bc5a8e0208fe229df0e77af0",
+      "candidateBlob": "d5d984f053cd13567929d110f7cff4e1b285ad2d"
+    },
+    {
+      "number": 889,
+      "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+      "reviewId": "20261221-keelung-scope-equivalence-889",
+      "path": "assets/village-geography.json",
+      "oldPinnedBlob": "ed473aca9c9212f406c688d45599144d2406844f",
+      "previousMainBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48",
+      "candidateBlob": "7d866f11eca383727d3e9561cc3d51ed293a1e91"
+    },
+    {
+      "number": 889,
+      "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+      "reviewId": "20261221-keelung-scope-equivalence-889",
+      "path": "history-villages.js",
+      "oldPinnedBlob": "738067c093b3a61887d2982e7d39f92982737f3b",
+      "previousMainBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d",
+      "candidateBlob": "f782f2932b5314cde91890c735fce2d47ed03e70"
+    },
+    {
+      "number": 889,
+      "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+      "reviewId": "20261221-keelung-scope-equivalence-889",
+      "path": "history-village-core.js",
+      "oldPinnedBlob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8",
+      "previousMainBlob": "421a435f368359812dfe2c383f5ad80f69fbacef",
+      "candidateBlob": "36c94b74ab8f6fd92335bf8e73a362315116f3f1"
+    }
+  ],
+  "scopeRule": "Only update exact dependency pair when receipt fixed head and reviewId and current old blob match. Original accepted narrow fields preserved, not original whole-scope audit snapshots: newly independently proven Nantou non-incumbent is not retroactively attributed to original #280/#288 receipt. Keep dispositions, closure approval/freeze, exclusions, original proof, task keys and all remaining keys unchanged. Any final generated note changes require explicit retained-task comparison.",
+  "actual1996": {
+    "oldFetchCount": 59,
+    "newFetchCount": 61,
+    "oldSourcePins": {
+      "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+      "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+      "sources/history-expansion/national-assembly-1996-list-roster-staging.json": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82",
+      "sources/history-expansion/national-assembly-yilan-1991-1996-official.json": "6ab93dd92f910000d9481ea68ffa4664bbd270d1",
+      "sources/history-expansion/national-assembly-1996-list-election-evidence.json": "870e3854a5a476f15fbb78f3da05c218831e5309",
+      "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json": "e46a160e803661d1d39f954083906623351bb852",
+      "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+      "reports/research-handoffs/20261207-assembly96-incumbency-34.json": "2c4813a6ba58be10afb8d4c440cee9d08a517a97",
+      "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json": "8614a6bc4e97943aea501330161512c6db4a2f90",
+      "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json": "1711f6a8b12a64515bd47506bbdcefc2452c1d41",
+      "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json": "c4f943fe5933717cc3e33a542564b2b99418e896",
+      "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json": "840a71ec09b174e8e22ecd3c949e5d23ce9b5956",
+      "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json": "1a2f30af0c70d55eef54fcd84396376d1b424879",
+      "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json": "709b9f743d3efa1fe69f625d02e6b8d44c7d380a",
+      "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json": "5fe5565392d378bf9d66e1ba2b4124bfe02ff644",
+      "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json": "c144b6d0786e69df798f2654d366cf64a61b7338",
+      "config/election-data-requirements.json": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json": "12d68bc3678bdb5656cec5918336d24de970341c",
+      "sources/history-expansion/national-assembly-1996-nccu-party-count-review.json": "368e78627e87d336f69415eef810699cd8558483",
+      "sources/history-expansion/national-assembly-1996-kaohsiung-county-original-review.json": "06e287c8a530f6ccae06dd84f14991b465eaab59",
+      "sources/history-expansion/national-assembly-taipei-1996-original-review.json": "3af640d78bd06a574442fcdc4cdc54d804d6275e",
+      "reports/history-expansion-1996-assembly-nccu-town-verification.json": "ccb000eef60ed686fe914d8460fe0f032408b11f",
+      "reports/research-handoffs/20261207-assembly96-registration-285-290.json": "89dfac6983928322f68bbe1a908120ed67a256f3",
+      "reports/research-handoffs/20261207-assembly96-four-additional-rosters.json": "501799380545b2ef2824f6eb33cb885b5cd55a86",
+      "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+      "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/nangan-plains-candidate.json": "084281088dc28924bdc2216982c4eb0a3d33c5f2",
+      "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae",
+      "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json": "a98c96813944835571555372ff1016c228fe8131",
+      "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6"
+    },
+    "newSourcePins": {
+      "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+      "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+      "sources/history-expansion/national-assembly-1996-list-roster-staging.json": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82",
+      "sources/history-expansion/national-assembly-yilan-1991-1996-official.json": "6ab93dd92f910000d9481ea68ffa4664bbd270d1",
+      "sources/history-expansion/national-assembly-1996-list-election-evidence.json": "870e3854a5a476f15fbb78f3da05c218831e5309",
+      "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json": "e46a160e803661d1d39f954083906623351bb852",
+      "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+      "reports/research-handoffs/20261207-assembly96-incumbency-34.json": "2c4813a6ba58be10afb8d4c440cee9d08a517a97",
+      "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json": "8614a6bc4e97943aea501330161512c6db4a2f90",
+      "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json": "1711f6a8b12a64515bd47506bbdcefc2452c1d41",
+      "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json": "c4f943fe5933717cc3e33a542564b2b99418e896",
+      "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json": "840a71ec09b174e8e22ecd3c949e5d23ce9b5956",
+      "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json": "1a2f30af0c70d55eef54fcd84396376d1b424879",
+      "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json": "709b9f743d3efa1fe69f625d02e6b8d44c7d380a",
+      "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json": "5fe5565392d378bf9d66e1ba2b4124bfe02ff644",
+      "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json": "c144b6d0786e69df798f2654d366cf64a61b7338",
+      "reports/research-handoffs/20261227-assembly96-nantou-single-term.json": "b937eea0ad35516173ed9a07a5d182425f771729",
+      "config/election-data-requirements.json": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json": "12d68bc3678bdb5656cec5918336d24de970341c",
+      "sources/history-expansion/national-assembly-1996-nccu-party-count-review.json": "368e78627e87d336f69415eef810699cd8558483",
+      "sources/history-expansion/national-assembly-1996-kaohsiung-county-original-review.json": "06e287c8a530f6ccae06dd84f14991b465eaab59",
+      "sources/history-expansion/national-assembly-taipei-1996-original-review.json": "3af640d78bd06a574442fcdc4cdc54d804d6275e",
+      "reports/history-expansion-1996-assembly-nccu-town-verification.json": "ccb000eef60ed686fe914d8460fe0f032408b11f",
+      "reports/research-handoffs/20261207-assembly96-registration-285-290.json": "89dfac6983928322f68bbe1a908120ed67a256f3",
+      "reports/research-handoffs/20261207-assembly96-four-additional-rosters.json": "501799380545b2ef2824f6eb33cb885b5cd55a86",
+      "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+      "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/nangan-plains-candidate.json": "084281088dc28924bdc2216982c4eb0a3d33c5f2",
+      "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae",
+      "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json": "a98c96813944835571555372ff1016c228fe8131",
+      "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6"
+    },
+    "oldCandidates": 432,
+    "newCandidates": 432,
+    "oldRows": 3161,
+    "newRows": 3161,
+    "changes": [
+      {
+        "path": "/candidacies/253/incumbent_at_election",
+        "a": null,
+        "b": false
+      },
+      {
+        "path": "/candidacies/253/incumbent_verification",
+        "a": "source-conflict",
+        "b": "single-term-crosschecked"
+      },
+      {
+        "path": "/candidacies/253/incumbent_source",
+        "b": "https://vigormedia.tw/5%E5%B8%AD%E5%85%A8%E4%B8%8A%E4%B8%8D%E6%A8%82%E8%A7%80-%E5%B0%8F%E8%8B%B1%E7%99%BC%E5%8B%95%E5%93%A1%E4%BB%A4%E5%85%A8%E5%8A%9B%E8%BC%94%E9%81%B8-3d135c78153c/"
+      },
+      {
+        "path": "/candidacies/253/incumbent_additional_source",
+        "b": "https://www.atanews.net/?taiwan-nantou=2358"
+      },
+      {
+        "path": "/candidacies/253/incumbent_evidence",
+        "b": "当届公报职业商；本人及同次选举对手各自明确仅任一届国代；立法院列第三届；政大逐人N及当届登记交叉。"
+      },
+      {
+        "path": "/candidacies/253/incumbent_evidence_path",
+        "b": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json"
+      },
+      {
+        "path": "/rows/1541/incumbent",
+        "a": null,
+        "b": false
+      },
+      {
+        "path": "/rows/1541/incumbent_verification",
+        "a": "source-conflict",
+        "b": "single-term-crosschecked"
+      },
+      {
+        "path": "/rows/1541/incumbent_source",
+        "b": "https://vigormedia.tw/5%E5%B8%AD%E5%85%A8%E4%B8%8A%E4%B8%8D%E6%A8%82%E8%A7%80-%E5%B0%8F%E8%8B%B1%E7%99%BC%E5%8B%95%E5%93%A1%E4%BB%A4%E5%85%A8%E5%8A%9B%E8%BC%94%E9%81%B8-3d135c78153c/"
+      },
+      {
+        "path": "/rows/1541/incumbent_additional_source",
+        "b": "https://www.atanews.net/?taiwan-nantou=2358"
+      },
+      {
+        "path": "/rows/1541/incumbent_evidence",
+        "b": "当届公报职业商；本人及同次选举对手各自明确仅任一届国代；立法院列第三届；政大逐人N及当届登记交叉。"
+      },
+      {
+        "path": "/rows/1541/incumbent_evidence_path",
+        "b": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json"
+      },
+      {
+        "path": "/rows/1546/incumbent",
+        "a": null,
+        "b": false
+      },
+      {
+        "path": "/rows/1546/incumbent_verification",
+        "a": "source-conflict",
+        "b": "single-term-crosschecked"
+      },
+      {
+        "path": "/rows/1546/incumbent_source",
+        "b": "https://vigormedia.tw/5%E5%B8%AD%E5%85%A8%E4%B8%8A%E4%B8%8D%E6%A8%82%E8%A7%80-%E5%B0%8F%E8%8B%B1%E7%99%BC%E5%8B%95%E5%93%A1%E4%BB%A4%E5%85%A8%E5%8A%9B%E8%BC%94%E9%81%B8-3d135c78153c/"
+      },
+      {
+        "path": "/rows/1546/incumbent_additional_source",
+        "b": "https://www.atanews.net/?taiwan-nantou=2358"
+      },
+      {
+        "path": "/rows/1546/incumbent_evidence",
+        "b": "当届公报职业商；本人及同次选举对手各自明确仅任一届国代；立法院列第三届；政大逐人N及当届登记交叉。"
+      },
+      {
+        "path": "/rows/1546/incumbent_evidence_path",
+        "b": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json"
+      },
+      {
+        "path": "/rows/1551/incumbent",
+        "a": null,
+        "b": false
+      },
+      {
+        "path": "/rows/1551/incumbent_verification",
+        "a": "source-conflict",
+        "b": "single-term-crosschecked"
+      },
+      {
+        "path": "/rows/1551/incumbent_source",
+        "b": "https://vigormedia.tw/5%E5%B8%AD%E5%85%A8%E4%B8%8A%E4%B8%8D%E6%A8%82%E8%A7%80-%E5%B0%8F%E8%8B%B1%E7%99%BC%E5%8B%95%E5%93%A1%E4%BB%A4%E5%85%A8%E5%8A%9B%E8%BC%94%E9%81%B8-3d135c78153c/"
+      },
+      {
+        "path": "/rows/1551/incumbent_additional_source",
+        "b": "https://www.atanews.net/?taiwan-nantou=2358"
+      },
+      {
+        "path": "/rows/1551/incumbent_evidence",
+        "b": "当届公报职业商；本人及同次选举对手各自明确仅任一届国代；立法院列第三届；政大逐人N及当届登记交叉。"
+      },
+      {
+        "path": "/rows/1551/incumbent_evidence_path",
+        "b": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json"
+      },
+      {
+        "path": "/rows/1556/incumbent",
+        "a": null,
+        "b": false
+      },
+      {
+        "path": "/rows/1556/incumbent_verification",
+        "a": "source-conflict",
+        "b": "single-term-crosschecked"
+      },
+      {
+        "path": "/rows/1556/incumbent_source",
+        "b": "https://vigormedia.tw/5%E5%B8%AD%E5%85%A8%E4%B8%8A%E4%B8%8D%E6%A8%82%E8%A7%80-%E5%B0%8F%E8%8B%B1%E7%99%BC%E5%8B%95%E5%93%A1%E4%BB%A4%E5%85%A8%E5%8A%9B%E8%BC%94%E9%81%B8-3d135c78153c/"
+      },
+      {
+        "path": "/rows/1556/incumbent_additional_source",
+        "b": "https://www.atanews.net/?taiwan-nantou=2358"
+      },
+      {
+        "path": "/rows/1556/incumbent_evidence",
+        "b": "当届公报职业商；本人及同次选举对手各自明确仅任一届国代；立法院列第三届；政大逐人N及当届登记交叉。"
+      },
+      {
+        "path": "/rows/1556/incumbent_evidence_path",
+        "b": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json"
+      },
+      {
+        "path": "/rows/1561/incumbent",
+        "a": null,
+        "b": false
+      },
+      {
+        "path": "/rows/1561/incumbent_verification",
+        "a": "source-conflict",
+        "b": "single-term-crosschecked"
+      },
+      {
+        "path": "/rows/1561/incumbent_source",
+        "b": "https://vigormedia.tw/5%E5%B8%AD%E5%85%A8%E4%B8%8A%E4%B8%8D%E6%A8%82%E8%A7%80-%E5%B0%8F%E8%8B%B1%E7%99%BC%E5%8B%95%E5%93%A1%E4%BB%A4%E5%85%A8%E5%8A%9B%E8%BC%94%E9%81%B8-3d135c78153c/"
+      },
+      {
+        "path": "/rows/1561/incumbent_additional_source",
+        "b": "https://www.atanews.net/?taiwan-nantou=2358"
+      },
+      {
+        "path": "/rows/1561/incumbent_evidence",
+        "b": "当届公报职业商；本人及同次选举对手各自明确仅任一届国代；立法院列第三届；政大逐人N及当届登记交叉。"
+      },
+      {
+        "path": "/rows/1561/incumbent_evidence_path",
+        "b": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json"
+      },
+      {
+        "path": "/rows/1566/incumbent",
+        "a": null,
+        "b": false
+      },
+      {
+        "path": "/rows/1566/incumbent_verification",
+        "a": "source-conflict",
+        "b": "single-term-crosschecked"
+      },
+      {
+        "path": "/rows/1566/incumbent_source",
+        "b": "https://vigormedia.tw/5%E5%B8%AD%E5%85%A8%E4%B8%8A%E4%B8%8D%E6%A8%82%E8%A7%80-%E5%B0%8F%E8%8B%B1%E7%99%BC%E5%8B%95%E5%93%A1%E4%BB%A4%E5%85%A8%E5%8A%9B%E8%BC%94%E9%81%B8-3d135c78153c/"
+      },
+      {
+        "path": "/rows/1566/incumbent_additional_source",
+        "b": "https://www.atanews.net/?taiwan-nantou=2358"
+      },
+      {
+        "path": "/rows/1566/incumbent_evidence",
+        "b": "当届公报职业商；本人及同次选举对手各自明确仅任一届国代；立法院列第三届；政大逐人N及当届登记交叉。"
+      },
+      {
+        "path": "/rows/1566/incumbent_evidence_path",
+        "b": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json"
+      },
+      {
+        "path": "/rows/1571/incumbent",
+        "a": null,
+        "b": false
+      },
+      {
+        "path": "/rows/1571/incumbent_verification",
+        "a": "source-conflict",
+        "b": "single-term-crosschecked"
+      },
+      {
+        "path": "/rows/1571/incumbent_source",
+        "b": "https://vigormedia.tw/5%E5%B8%AD%E5%85%A8%E4%B8%8A%E4%B8%8D%E6%A8%82%E8%A7%80-%E5%B0%8F%E8%8B%B1%E7%99%BC%E5%8B%95%E5%93%A1%E4%BB%A4%E5%85%A8%E5%8A%9B%E8%BC%94%E9%81%B8-3d135c78153c/"
+      },
+      {
+        "path": "/rows/1571/incumbent_additional_source",
+        "b": "https://www.atanews.net/?taiwan-nantou=2358"
+      },
+      {
+        "path": "/rows/1571/incumbent_evidence",
+        "b": "当届公报职业商；本人及同次选举对手各自明确仅任一届国代；立法院列第三届；政大逐人N及当届登记交叉。"
+      },
+      {
+        "path": "/rows/1571/incumbent_evidence_path",
+        "b": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json"
+      }
+    ],
+    "coverageAdditions": [
+      {
+        "path": "/all/metrics",
+        "added": {
+          "group": "identity",
+          "label": "任期逐人证据裁定（南投县）",
+          "complete": 1,
+          "total": 1
+        }
+      },
+      {
+        "path": "/all/verificationReports",
+        "added": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json"
+      },
+      {
+        "path": "/all/coverageNotes",
+        "added": "当届公报、本人及同次选举对手独立回述仅任一届、立法院第三届履历与政大N确认湯火聖非现任；其余现任及来源冲突保留。"
+      },
+      {
+        "path": "/all/centralEarlySections",
+        "added": {
+          "title": "1996年南投县非现任逐人裁定",
+          "headers": [
+            "选区",
+            "号次",
+            "姓名",
+            "原镜像",
+            "裁定",
+            "证据"
+          ],
+          "rows": [
+            [
+              "南投县第二選區",
+              3,
+              "湯火聖",
+              "否",
+              "否",
+              "当届公报职业商；本人及同次选举对手各自明确仅任一届国代；立法院列第三届；政大逐人N及当届登记交叉。"
+            ]
+          ],
+          "links": [
+            [
+              "本人任期回述",
+              "https://vigormedia.tw/5%E5%B8%AD%E5%85%A8%E4%B8%8A%E4%B8%8D%E6%A8%82%E8%A7%80-%E5%B0%8F%E8%8B%B1%E7%99%BC%E5%8B%95%E5%93%A1%E4%BB%A4%E5%85%A8%E5%8A%9B%E8%BC%94%E9%81%B8-3d135c78153c/"
+            ],
+            [
+              "同次选举对手回述",
+              "https://www.atanews.net/?taiwan-nantou=2358"
+            ]
+          ]
+        }
+      },
+      {
+        "path": "/counties/9/metrics/12/complete",
+        "a": 1,
+        "b": 2
+      },
+      {
+        "path": "/counties/9/metrics/13",
+        "b": {
+          "group": "identity",
+          "label": "任期逐人证据裁定（南投县）",
+          "complete": 1,
+          "total": 1
+        }
+      },
+      {
+        "path": "/counties/9/verificationReports",
+        "added": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json"
+      },
+      {
+        "path": "/counties/9/coverageNotes",
+        "added": "当届公报、本人及同次选举对手独立回述仅任一届、立法院第三届履历与政大N确认湯火聖非现任；其余现任及来源冲突保留。"
+      },
+      {
+        "path": "/counties/9/centralEarlySections",
+        "added": {
+          "title": "1996年南投县非现任逐人裁定",
+          "headers": [
+            "选区",
+            "号次",
+            "姓名",
+            "原镜像",
+            "裁定",
+            "证据"
+          ],
+          "rows": [
+            [
+              "南投县第二選區",
+              3,
+              "湯火聖",
+              "否",
+              "否",
+              "当届公报职业商；本人及同次选举对手各自明确仅任一届国代；立法院列第三届；政大逐人N及当届登记交叉。"
+            ]
+          ],
+          "links": [
+            [
+              "本人任期回述",
+              "https://vigormedia.tw/5%E5%B8%AD%E5%85%A8%E4%B8%8A%E4%B8%8D%E6%A8%82%E8%A7%80-%E5%B0%8F%E8%8B%B1%E7%99%BC%E5%8B%95%E5%93%A1%E4%BB%A4%E5%85%A8%E5%8A%9B%E8%BC%94%E9%81%B8-3d135c78153c/"
+            ],
+            [
+              "同次选举对手回述",
+              "https://www.atanews.net/?taiwan-nantou=2358"
+            ]
+          ]
+        }
+      }
+    ],
+    "priorRegistrationAcceptedFields": [
+      {
+        "number": 285,
+        "count": 20,
+        "allAcceptedFieldsExact": true
+      },
+      {
+        "number": 287,
+        "count": 52,
+        "allAcceptedFieldsExact": true
+      },
+      {
+        "number": 288,
+        "count": 40,
+        "allAcceptedFieldsExact": true
+      },
+      {
+        "number": 290,
+        "count": 26,
+        "allAcceptedFieldsExact": true
+      },
+      {
+        "number": 181,
+        "count": 50,
+        "allAcceptedFieldsExact": true
+      },
+      {
+        "number": 279,
+        "count": 16,
+        "allAcceptedFieldsExact": true
+      }
+    ],
+    "priorIncumbencyAcceptedKeys": [
+      {
+        "pr": 280,
+        "id": "national-assembly:1996:regional:03|005|01:1",
+        "exact": true
+      },
+      {
+        "pr": 280,
+        "id": "national-assembly:1996:regional:03|005|01:5",
+        "exact": true
+      },
+      {
+        "pr": 280,
+        "id": "national-assembly:1996:regional:03|008|02:5",
+        "exact": true
+      },
+      {
+        "pr": 280,
+        "id": "national-assembly:1996:regional:03|009|02:2",
+        "exact": true
+      },
+      {
+        "pr": 281,
+        "id": "national-assembly:1996:regional:03|010|01:3",
+        "exact": true
+      },
+      {
+        "pr": 281,
+        "id": "national-assembly:1996:regional:03|012|01:4",
+        "exact": true
+      },
+      {
+        "pr": 281,
+        "id": "national-assembly:1996:regional:03|012|02:2",
+        "exact": true
+      },
+      {
+        "pr": 281,
+        "id": "national-assembly:1996:regional:03|012|03:6",
+        "exact": true
+      },
+      {
+        "pr": 282,
+        "id": "national-assembly:1996:regional:03|017|01:4",
+        "exact": true
+      },
+      {
+        "pr": 282,
+        "id": "national-assembly:1996:regional:03|003|01:3",
+        "exact": true
+      },
+      {
+        "pr": 282,
+        "id": "national-assembly:1996:regional:03|003|04:3",
+        "exact": true
+      },
+      {
+        "pr": 282,
+        "id": "national-assembly:1996:regional:03|018|01:3",
+        "exact": true
+      },
+      {
+        "pr": 282,
+        "id": "national-assembly:1996:regional:03|018|01:6",
+        "exact": true
+      },
+      {
+        "pr": 282,
+        "id": "national-assembly:1996:regional:03|004|01:6",
+        "exact": true
+      },
+      {
+        "pr": 282,
+        "id": "national-assembly:1996:regional:03|006|01:3",
+        "exact": true
+      },
+      {
+        "pr": 282,
+        "id": "national-assembly:1996:regional:03|006|02:1",
+        "exact": true
+      },
+      {
+        "pr": 282,
+        "id": "national-assembly:1996:regional:03|002|01:3",
+        "exact": true
+      },
+      {
+        "pr": 282,
+        "id": "national-assembly:1996:regional:03|002|02:2",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|01:1",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|01:8",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|02:2",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|02:6",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|02:8",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|03:8",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|03:9",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|04:1",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|04:6",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|05:6",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|07:1",
+        "exact": true
+      },
+      {
+        "pr": 283,
+        "id": "national-assembly:1996:regional:03|001|07:7",
+        "exact": true
+      },
+      {
+        "pr": 284,
+        "id": "national-assembly:1996:regional:03|014|01:4",
+        "exact": true
+      },
+      {
+        "pr": 284,
+        "id": "national-assembly:1996:regional:03|015|01:7",
+        "exact": true
+      },
+      {
+        "pr": 284,
+        "id": "national-assembly:1996:regional:02|000|01:4",
+        "exact": true
+      }
+    ]
+  },
+  "actualUnchanged1989and1991": {
+    "same1989": true,
+    "same1991": true,
+    "sourceMapSame": true,
+    "calls": [
+      68,
+      68
+    ],
+    "sourceCount": 41,
+    "linkScopes": 24
+  },
+  "fiveMayorCurrentScope": {
+    "actualPinnedCoreReplay": [
+      {
+        "code": "63000",
+        "shardBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+        "units": 456,
+        "votes": 2736,
+        "geometryPlan": [
+          "assets/map-villages-current-1.json",
+          "assets/map-villages-current-2.json"
+        ],
+        "planEqual": true,
+        "singles": [
+          456,
+          456
+        ],
+        "matchesEqual": true,
+        "wholeEqual": true,
+        "issues": [
+          0,
+          0
+        ]
+      },
+      {
+        "code": "68000",
+        "shardBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+        "units": 529,
+        "votes": 1058,
+        "geometryPlan": [
+          "assets/map-villages-current-4.json",
+          "assets/map-villages-current-5.json"
+        ],
+        "planEqual": true,
+        "singles": [
+          529,
+          529
+        ],
+        "matchesEqual": true,
+        "wholeEqual": true,
+        "issues": [
+          0,
+          0
+        ]
+      },
+      {
+        "code": "64000",
+        "shardBlob": "62752ab9e9422121ede337a69136b93d58145505",
+        "units": 893,
+        "votes": 4465,
+        "geometryPlan": [
+          "assets/map-villages-current-5.json"
+        ],
+        "planEqual": true,
+        "singles": [
+          893,
+          893
+        ],
+        "matchesEqual": true,
+        "wholeEqual": true,
+        "issues": [
+          0,
+          0
+        ]
+      },
+      {
+        "code": "66000",
+        "shardBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+        "units": 625,
+        "votes": 1875,
+        "geometryPlan": [
+          "assets/map-villages-current-1.json"
+        ],
+        "planEqual": true,
+        "singles": [
+          625,
+          625
+        ],
+        "matchesEqual": true,
+        "wholeEqual": true,
+        "issues": [
+          0,
+          0
+        ]
+      },
+      {
+        "code": "67000",
+        "shardBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+        "units": 650,
+        "votes": 2600,
+        "geometryPlan": [
+          "assets/map-villages-current-2.json"
+        ],
+        "planEqual": true,
+        "singles": [
+          650,
+          650
+        ],
+        "matchesEqual": true,
+        "wholeEqual": true,
+        "issues": [
+          0,
+          0
+        ]
+      }
+    ],
+    "actualShardRoutes": {
+      "old": [
+        "assets/village-elections/2026-mayor-regional/63000.json",
+        "assets/village-elections/2026-mayor-regional/68000.json",
+        "assets/village-elections/2026-mayor-regional/64000.json",
+        "assets/village-elections/2026-mayor-regional/66000.json",
+        "assets/village-elections/2026-mayor-regional/67000.json"
+      ],
+      "new": [
+        "assets/village-elections/2026-mayor-regional/63000.json",
+        "assets/village-elections/2026-mayor-regional/68000.json",
+        "assets/village-elections/2026-mayor-regional/64000.json",
+        "assets/village-elections/2026-mayor-regional/66000.json",
+        "assets/village-elections/2026-mayor-regional/67000.json"
+      ]
+    },
+    "units": 3153,
+    "coreStatistics": 12612,
+    "voteCells": 12734,
+    "geometryAssets": [
+      {
+        "path": "assets/map-villages-current-1.json",
+        "blob": "085057159172a52deaf5da7cda71a16e8c3897b4"
+      },
+      {
+        "path": "assets/map-villages-current-2.json",
+        "blob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+      },
+      {
+        "path": "assets/map-villages-current-4.json",
+        "blob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae"
+      },
+      {
+        "path": "assets/map-villages-current-5.json",
+        "blob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e"
+      }
+    ],
+    "noOtherFormalDataPinsModifiedByExactCommit": true
+  },
+  "retentionRequired": [
+    280,
+    288
+  ],
+  "proofFor347": "Full actual 1989 output equal; scoped official source link exists 24 entries and original narrowed closure and 23 retained task keys unchanged; no geometry implication.",
+  "scopeExclusion": "No other old stale pins (including loader, index, map-v60, reconciliation, geography, old tests) renewed; no modified data shard has a direct current receipt pin."
+}

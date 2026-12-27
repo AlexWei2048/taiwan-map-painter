@@ -3,7 +3,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),A=require('
 const read=p=>require('../'+p),load=async()=>{A.clearPending();return A.load(async p=>({ok:true,json:async()=>read(p)}));};
 const id='national-assembly:1996:regional:03|009|02:1';
 test('1996 Yunlin first political candidacy changes exactly one unknown incumbent field and 12 display rows',async()=>{
- const b=await load(),before=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,10)}),after=A.workspaceSnapshot(b),source=JSON.stringify(b.regional);
+ const b=await load();b.incumbentEvidence=b.incumbentEvidence.slice(0,11);const before=A.workspaceSnapshot({...b,incumbentEvidence:b.incumbentEvidence.slice(0,10)}),after=A.workspaceSnapshot(b),source=JSON.stringify(b.regional);
  const neg=A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence);
  assert.equal(neg.size,6);assert.equal(A.incumbentAdjudications(b.regional,b.incumbentEvidence).size,42);
  assert.deepEqual(new Map([...neg].filter(([k])=>k!=='03|009|02:1')),A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence.slice(0,10)));

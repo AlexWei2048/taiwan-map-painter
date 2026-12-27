@@ -1,0 +1,2326 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_only_not_production",
+  "electionDate": "2012-01-14",
+  "referenceDate": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "interpretation": "Dated 2011 SEGIS atlas only, never election-day legal geometry. Five official stable RIS codes/name bytes in 2010-11 and 2012-12 bracket the election; direct CEC original row names, exact township RIS code and all votes/statistics confirmed. No sourceCode filled, no original votes, stats, whole groups or legal boundary changes. Raw atlas glyph substitutions are matched by exact code/town and local official name corroboration. GEOS old shapes valid, all five new shapes no material overlap (>1e-8) with every old geometry and each other. Two previously admitted Nantou retrace and 12 Pingtung whole-group polygons preserved exactly.",
+  "officialRISArchive": {
+    "path": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "members": [
+      {
+        "member": "101-12.zip",
+        "memberSHA256": "eb1e4992f4cec6058657317d73d8b9e3b58cdb58c5d75d3f8ccebba8e5e0db44",
+        "inner": "vill10112b",
+        "innerSHA256": "0e6205243db07e14635b63c51644b6df3d751d9ee2e33ca625dda61adf159e5d",
+        "rows": [
+          {
+            "code": "10007010030",
+            "rawHex": "31303030373031303033302c31303030373031302cbf6aa1bda8bda1402c",
+            "nameHex": "bf6aa1bda8bda140"
+          },
+          {
+            "code": "10007140010",
+            "rawHex": "31303030373134303031302c31303030373134302ca5cba1bda7f8a1402c",
+            "nameHex": "a5cba1bda7f8a140"
+          },
+          {
+            "code": "10008040005",
+            "rawHex": "31303030383034303030352c31303030383034302ca1bda1bda8bda1402c",
+            "nameHex": "a1bda1bda8bda140"
+          },
+          {
+            "code": "10013170001",
+            "rawHex": "31303031333137303030312c31303031333137302ca5cba1bda7f8a1402c",
+            "nameHex": "a5cba1bda7f8a140"
+          },
+          {
+            "code": "10020020018",
+            "rawHex": "31303032303032303031382c31303032303032302cbf6aa1bda8bda1402c",
+            "nameHex": "bf6aa1bda8bda140"
+          }
+        ]
+      },
+      {
+        "member": "99-11.zip",
+        "memberSHA256": "8830cbe98893cf60ea72ff45655f1f37c43b30b25cf0682545c348b8339d8d36",
+        "inner": "vill9911b",
+        "innerSHA256": "b490a85e646c9bea30d3582c8908e7f867ab73cdb2037b280455b534b8e37d5a",
+        "rows": [
+          {
+            "code": "10007010030",
+            "rawHex": "31303030373031303033302cbf6aa1bda8bda1402c",
+            "nameHex": "bf6aa1bda8bda140"
+          },
+          {
+            "code": "10007140010",
+            "rawHex": "31303030373134303031302ca5cba1bda7f8a1402c",
+            "nameHex": "a5cba1bda7f8a140"
+          },
+          {
+            "code": "10008040005",
+            "rawHex": "31303030383034303030352ca1bda1bda8bda1402c",
+            "nameHex": "a1bda1bda8bda140"
+          },
+          {
+            "code": "10013170001",
+            "rawHex": "31303031333137303030312ca5cba1bda7f8a1402c",
+            "nameHex": "a5cba1bda7f8a140"
+          },
+          {
+            "code": "10020020018",
+            "rawHex": "31303032303032303031382cbf6aa1bda8bda1402c",
+            "nameHex": "bf6aa1bda8bda140"
+          }
+        ]
+      }
+    ]
+  },
+  "localOfficialNameCorroboration": [
+    "https://www.changhua.gov.tw/Content/11",
+    "https://www.puyan.gov.tw/tour/Details.aspx?Parser=13%2C4%2C37%2C%2C%2C%2C46",
+    "https://data.nantou.gov.tw/dataset/b5067e3a-0df8-452c-8aee-66ed9062908a/resource/90309563-1ab7-413d-823a-a03b80b96786/download/557.pdf#page=5",
+    "https://ws.moi.gov.tw/Download.ashx?n=Tlc0NDAyNzcucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9OTFNDL3VwbG9hZGZpbGUvTlc0NDAyNzcucGRm#page=1",
+    "https://ms.schema.gov.tw/gsp/frontstage/resource.download/6da5101b-70ba-4f0a-ab59-3b7fbfa80ef4#page=99",
+    "https://schema.gov.tw/gsp/frontstage/resource.download/0e957059-8fa4-41c1-8908-7c839c7e7e1f#page=112"
+  ],
+  "geometry": {
+    "10007": {
+      "oldFile": "assets/village-history/2011-01-01/10007-2012-stable-reference.json",
+      "oldSHA256": "369b53c1b3efa9bd063271c3fe786a47211b416f880f40e65d6cbfebe1cee9eb",
+      "oldSupplementFile": null,
+      "oldSupplementSHA256": null,
+      "extraFile": "assets/village-history/2011-01-01/10007-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c3b5a14cdf32618d94b4de7432346da1a422a21e3ebb6be0a05534dbbe0efff",
+      "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10007.json",
+      "rawSHA": "1822297ca5d5dc7d298b4768aadbb62b61b89b115bb666a85024b5892f6e6002",
+      "oldShapes": 586,
+      "rawEqual": 586,
+      "sourceMissing": [],
+      "positiveOverlap": 0,
+      "newShapes": [
+        {
+          "id": "10007010030",
+          "name": "磚磘里",
+          "atlasName": "磚瑤里",
+          "box": [
+            200.072814,
+            214.272463,
+            204.829459,
+            217.832828
+          ],
+          "center": [
+            202.6618,
+            216.4408
+          ]
+        },
+        {
+          "id": "10007140010",
+          "name": "瓦磘村",
+          "atlasName": "瓦■村",
+          "box": [
+            194.301136,
+            227.80803,
+            196.868541,
+            229.593618
+          ],
+          "center": [
+            195.5991,
+            228.5733
+          ]
+        }
+      ]
+    },
+    "10008": {
+      "oldFile": "assets/village-history/2011-01-01/10008-2012-reference.json",
+      "oldSHA256": "fb885ca87264cc65ceb7869ed7fb80f616a35c2c409368bd97f4d9f9a2d6b673",
+      "oldSupplementFile": "assets/village-history/2011-01-01/10008-2008-shared-retrace-reference.json",
+      "oldSupplementSHA256": "39376bf8162d30512ae99947914db16c9b908603851657de51850f6495957f4a",
+      "extraFile": "assets/village-history/2011-01-01/10008-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "c339919f9a9f6855a7752b1550a0f3f758fe9a0c666f76fb4d07f6828880c3c8",
+      "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10008.json",
+      "rawSHA": "2fc600636e7cf0dee7859b2634fce182328a413408d9471ef2cd1d81e9130d4f",
+      "oldShapes": 259,
+      "rawEqual": 257,
+      "sourceMissing": [],
+      "positiveOverlap": 0,
+      "newShapes": [
+        {
+          "id": "10008040005",
+          "name": "硘磘里",
+          "atlasName": "洄嗂里",
+          "box": [
+            227.656745,
+            273.055829,
+            229.59981,
+            275.520224
+          ],
+          "center": [
+            228.5328,
+            274.3524
+          ]
+        }
+      ]
+    },
+    "10013": {
+      "oldFile": "assets/village-history/2011-01-01/10013-2012-reference.json",
+      "oldSHA256": "4d83604fa84e696f7b932cfd288b5a60539c74f342afd353335bfe4b5c850c5b",
+      "oldSupplementFile": "assets/village-history/2011-01-01/10013-2012-whole-groups.json",
+      "oldSupplementSHA256": "bc6ee722f9d9ec5a77913bfb86a415b5897d1f95b602a77d923ab62161e30e37",
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10013.json",
+      "rawSHA": "d5dd7d04bbf054d7ec0879df6a606cb9a8f7ccfd9ce66578ab74adecdbe4ecd1",
+      "oldShapes": 446,
+      "rawEqual": 434,
+      "sourceMissing": [
+        "10013010-2012-whole-group-1",
+        "10013010-2012-whole-group-2",
+        "10013010-2012-whole-group-3",
+        "10013010-2012-whole-group-4",
+        "10013010-2012-whole-group-5",
+        "10013010-2012-whole-group-6",
+        "10013010-2012-whole-group-7",
+        "10013010-2012-whole-group-8",
+        "10013010-2012-whole-group-9",
+        "10013010-2012-whole-group-10",
+        "10013010-2012-whole-group-11",
+        "10013010-2012-whole-group-12"
+      ],
+      "positiveOverlap": 0,
+      "newShapes": [
+        {
+          "id": "10013170001",
+          "name": "瓦磘村",
+          "atlasName": "瓦瑤村",
+          "box": [
+            193.727947,
+            481.035618,
+            196.200049,
+            484.880194
+          ],
+          "center": [
+            195.0119,
+            483.1861
+          ]
+        }
+      ]
+    },
+    "10020": {
+      "oldFile": "assets/village-history/2011-01-01/10020-2012-reference.json",
+      "oldSHA256": "7a3278380509d02958bfa0580533237384a489355de93ae03ca9faef11afcfc7",
+      "oldSupplementFile": null,
+      "oldSupplementSHA256": null,
+      "extraFile": "assets/village-history/2011-01-01/10020-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "57e886a3120c739f6ca002f93bf9bd3eb2931c7e401a942b6db54bfd7708ba01",
+      "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10020.json",
+      "rawSHA": "3b6b9f7bdf712735ced16be6886720163c8ec3b6ab6cbb3ce5a6e0db96954efd",
+      "oldShapes": 83,
+      "rawEqual": 83,
+      "sourceMissing": [],
+      "positiveOverlap": 0,
+      "newShapes": [
+        {
+          "id": "10020020018",
+          "name": "磚磘里",
+          "atlasName": "磚■里",
+          "box": [
+            187.478058,
+            321.256969,
+            189.129845,
+            322.230974
+          ],
+          "center": [
+            188.201,
+            321.7219
+          ]
+        }
+      ]
+    }
+  },
+  "shards": {
+    "10007:president-regional": {
+      "path": "assets/village-elections/2012-president-regional/10007.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_005_00_000_0000.json",
+          "sha256": "a8a151a7f31a5837e4185bbd6462205e3002f9466202d4e78cf4c730c6c52aeb",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_005_00_000_0000.json",
+          "sha256": "37cf1bbb019988145cc34e00ec17d90f204ac7e88dc74ded69916c6235d44b96",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/D/06_005_00_000_0000.json",
+          "sha256": "0814666caabb59fb9526ffd75f2e2b3bbb6c1557e35838b807293e9d34435cfe",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10007010030",
+          "id": "06:005:00:007:0154",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "彰化市",
+          "townCode": "10007010",
+          "originalReportingCode": "0154",
+          "originalReportingKey": "06:005:00:007:0154",
+          "referenceReportingKey": "06:005:00:007:0154",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              1008
+            ],
+            [
+              "00:000:01:2",
+              1202
+            ],
+            [
+              "00:000:01:3",
+              66
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 3056,
+            "ballots_cast": 2292,
+            "valid_votes": 2276,
+            "invalid_votes": 16
+          }
+        },
+        {
+          "geoId": "10007140010",
+          "id": "06:005:00:012:0288",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "埔鹽鄉",
+          "townCode": "10007140",
+          "originalReportingCode": "0288",
+          "originalReportingKey": "06:005:00:012:0288",
+          "referenceReportingKey": "06:005:00:012:0288",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              378
+            ],
+            [
+              "00:000:01:2",
+              480
+            ],
+            [
+              "00:000:01:3",
+              20
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1184,
+            "ballots_cast": 886,
+            "valid_votes": 878,
+            "invalid_votes": 8
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-president-regional/10007.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:005:00:007:0154",
+            "name": "磚磘里",
+            "votes": 3,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "010"
+            ],
+            "rawTicketRows": 6
+          },
+          {
+            "id": "06:005:00:012:0288",
+            "name": "瓦磘村",
+            "votes": 3,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "140"
+            ],
+            "rawTicketRows": 6
+          }
+        ]
+      }
+    },
+    "10007:legislative-regional": {
+      "path": "assets/village-elections/2012-legislative-regional/10007.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_005_00_000_0000.json",
+          "sha256": "da84dc6af425a46c89e1199ef4ca3523e4aba23a6c966d1560d0537675cec659",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_005_00_000_0000.json",
+          "sha256": "7b55165fb21eb82836da07e76d558647e1ab93605ad6975397305475b170d55d",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/D/06_005_00_000_0000.json",
+          "sha256": "8367600c74382626f228a29796b3640bd1695fe7ab4e5ff96bb50487377497ca",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10007010030",
+          "id": "06:005:02:007:0154",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "彰化市",
+          "townCode": "10007010",
+          "originalReportingCode": "0154",
+          "originalReportingKey": "06:005:02:007:0154",
+          "referenceReportingKey": "06:005:00:007:0154",
+          "districtCode": "02",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:regional:彰化县:彰化县第02选区:1:黄秀芳",
+              984
+            ],
+            [
+              "legislative:2012:regional:彰化县:彰化县第02选区:2:林沧敏",
+              1258
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 3045,
+            "ballots_cast": 2286,
+            "valid_votes": 2242,
+            "invalid_votes": 44
+          }
+        },
+        {
+          "geoId": "10007140010",
+          "id": "06:005:03:012:0288",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "埔鹽鄉",
+          "townCode": "10007140",
+          "originalReportingCode": "0288",
+          "originalReportingKey": "06:005:03:012:0288",
+          "referenceReportingKey": "06:005:00:012:0288",
+          "districtCode": "03",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:regional:彰化县:彰化县第03选区:1:郑汝芬",
+              486
+            ],
+            [
+              "legislative:2012:regional:彰化县:彰化县第03选区:2:江昭仪",
+              354
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1170,
+            "ballots_cast": 874,
+            "valid_votes": 840,
+            "invalid_votes": 34
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-regional/10007.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:005:02:007:0154",
+            "name": "磚磘里",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "010"
+            ],
+            "rawTicketRows": 2
+          },
+          {
+            "id": "06:005:03:012:0288",
+            "name": "瓦磘村",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "140"
+            ],
+            "rawTicketRows": 2
+          }
+        ]
+      }
+    },
+    "10007:legislative-party": {
+      "path": "assets/village-elections/2012-legislative-party/10007.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_005_00_000_0000.json",
+          "sha256": "74aa8e062afbad6efe1e231e466ab4a7f4fffda0aaa30fb56201ac03732da3d0",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_005_00_000_0000.json",
+          "sha256": "cfb3a70e89fcc769e86ccddf143d3fd5a0aecacd67b66be9538725e66869bd5f",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/D/06_005_00_000_0000.json",
+          "sha256": "ca8970a956d61011207b0f1be6968d2f43a8aac0948718782e210bd55ac931e7",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10007010030",
+          "id": "06:005:00:007:0154",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "彰化市",
+          "townCode": "10007010",
+          "originalReportingCode": "0154",
+          "originalReportingKey": "06:005:00:007:0154",
+          "referenceReportingKey": "06:005:00:007:0154",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              17
+            ],
+            [
+              "00:000:01:2",
+              18
+            ],
+            [
+              "00:000:01:3",
+              767
+            ],
+            [
+              "00:000:01:4",
+              170
+            ],
+            [
+              "00:000:01:5",
+              1037
+            ],
+            [
+              "00:000:01:6",
+              11
+            ],
+            [
+              "00:000:01:7",
+              43
+            ],
+            [
+              "00:000:01:8",
+              38
+            ],
+            [
+              "00:000:01:9",
+              123
+            ],
+            [
+              "00:000:01:10",
+              5
+            ],
+            [
+              "00:000:01:11",
+              5
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 3056,
+            "ballots_cast": 2290,
+            "valid_votes": 2234,
+            "invalid_votes": 56
+          }
+        },
+        {
+          "geoId": "10007140010",
+          "id": "06:005:00:012:0288",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "埔鹽鄉",
+          "townCode": "10007140",
+          "originalReportingCode": "0288",
+          "originalReportingKey": "06:005:00:012:0288",
+          "referenceReportingKey": "06:005:00:012:0288",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              6
+            ],
+            [
+              "00:000:01:2",
+              5
+            ],
+            [
+              "00:000:01:3",
+              303
+            ],
+            [
+              "00:000:01:4",
+              51
+            ],
+            [
+              "00:000:01:5",
+              411
+            ],
+            [
+              "00:000:01:6",
+              2
+            ],
+            [
+              "00:000:01:7",
+              12
+            ],
+            [
+              "00:000:01:8",
+              10
+            ],
+            [
+              "00:000:01:9",
+              43
+            ],
+            [
+              "00:000:01:10",
+              0
+            ],
+            [
+              "00:000:01:11",
+              2
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1183,
+            "ballots_cast": 885,
+            "valid_votes": 845,
+            "invalid_votes": 40
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-party/10007.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:005:00:007:0154",
+            "name": "磚磘里",
+            "votes": 11,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "010"
+            ],
+            "rawTicketRows": 11
+          },
+          {
+            "id": "06:005:00:012:0288",
+            "name": "瓦磘村",
+            "votes": 11,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "140"
+            ],
+            "rawTicketRows": 11
+          }
+        ]
+      }
+    },
+    "10007:legislative-plains": {
+      "path": "assets/village-elections/2012-legislative-plains/10007.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_005_00_000_0000.json",
+          "sha256": "780869769c3cddda0822af2b93c9c9d1bac63a9a99774fee75821e5917c8455e",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_005_00_000_0000.json",
+          "sha256": "658456ec3723c481c66dd60894ee59e8226ab119cd5b4f6749658596ddd27136",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/D/06_005_00_000_0000.json",
+          "sha256": "3c0412d0f009af74d6d9e4a29316d10ec817d10183bf3e2686f85bac8aa59db4",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10007010030",
+          "id": "06:005:00:007:0154",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "彰化市",
+          "townCode": "10007010",
+          "originalReportingCode": "0154",
+          "originalReportingKey": "06:005:00:007:0154",
+          "referenceReportingKey": "06:005:00:007:0154",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10007140010",
+          "id": "06:005:00:012:0288",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "埔鹽鄉",
+          "townCode": "10007140",
+          "originalReportingCode": "0288",
+          "originalReportingKey": "06:005:00:012:0288",
+          "referenceReportingKey": "06:005:00:012:0288",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+              4
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+              1
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+              1
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 7,
+            "ballots_cast": 6,
+            "valid_votes": 6,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-plains/10007.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:005:00:007:0154",
+            "name": "磚磘里",
+            "votes": 10,
+            "pos": false,
+            "ris": [
+              "10",
+              "007",
+              "010"
+            ],
+            "rawTicketRows": 10
+          },
+          {
+            "id": "06:005:00:012:0288",
+            "name": "瓦磘村",
+            "votes": 10,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "140"
+            ],
+            "rawTicketRows": 10
+          }
+        ]
+      }
+    },
+    "10007:legislative-mountain": {
+      "path": "assets/village-elections/2012-legislative-mountain/10007.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_005_00_000_0000.json",
+          "sha256": "9ea280363e44a02fe93ca38a5b7c2e21b1ae996f473091fd2fc19b58684a2b06",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_005_00_000_0000.json",
+          "sha256": "59e7a861905a3679c1a474366cb49071411494928e627d2e58a739751e710e18",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/D/06_005_00_000_0000.json",
+          "sha256": "e9d815dffe6b93032e1af325db1032cf8d04ee32806db574e3dcaa22a2fbe8e9",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10007010030",
+          "id": "06:005:00:007:0154",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "彰化市",
+          "townCode": "10007010",
+          "originalReportingCode": "0154",
+          "originalReportingKey": "06:005:00:007:0154",
+          "referenceReportingKey": "06:005:00:007:0154",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+              1
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+              2
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 3,
+            "valid_votes": 3,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "geoId": "10007140010",
+          "id": "06:005:00:012:0288",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "埔鹽鄉",
+          "townCode": "10007140",
+          "originalReportingCode": "0288",
+          "originalReportingKey": "06:005:00:012:0288",
+          "referenceReportingKey": "06:005:00:012:0288",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+              1
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 2,
+            "valid_votes": 1,
+            "invalid_votes": 1
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-mountain/10007.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:005:00:007:0154",
+            "name": "磚磘里",
+            "votes": 6,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "010"
+            ],
+            "rawTicketRows": 6
+          },
+          {
+            "id": "06:005:00:012:0288",
+            "name": "瓦磘村",
+            "votes": 6,
+            "pos": true,
+            "ris": [
+              "10",
+              "007",
+              "140"
+            ],
+            "rawTicketRows": 6
+          }
+        ]
+      }
+    },
+    "10008:president-regional": {
+      "path": "assets/village-elections/2012-president-regional/10008.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_006_00_000_0000.json",
+          "sha256": "43441e2a225e73043c19cc65c89f4e2eb17d7c91e6c737c5d1a8552b15c05a3a",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_006_00_000_0000.json",
+          "sha256": "8493d77ada50ceae252e4a37b6d8092f414c10c113aef68229d4c3e1ef44a823",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/D/06_006_00_000_0000.json",
+          "sha256": "40829e1d8b2d3926a770853e1f8b1014b372f862ffff8c6737b8f15591c52d7c",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10008040005",
+          "id": "06:006:00:010:0211",
+          "nameOfficial": "硘磘里",
+          "townOfficial": "竹山鎮",
+          "townCode": "10008040",
+          "originalReportingCode": "0211",
+          "originalReportingKey": "06:006:00:010:0211",
+          "referenceReportingKey": "06:006:00:010:0211",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              585
+            ],
+            [
+              "00:000:01:2",
+              510
+            ],
+            [
+              "00:000:01:3",
+              24
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1603,
+            "ballots_cast": 1129,
+            "valid_votes": 1119,
+            "invalid_votes": 10
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-president-regional/10008.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:006:00:010:0211",
+            "name": "硘磘里",
+            "votes": 3,
+            "pos": true,
+            "ris": [
+              "10",
+              "008",
+              "040"
+            ],
+            "rawTicketRows": 6
+          }
+        ]
+      }
+    },
+    "10008:legislative-regional": {
+      "path": "assets/village-elections/2012-legislative-regional/10008.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_006_00_000_0000.json",
+          "sha256": "f0c7120f894e75b40352a04f893f87d97d6756f9535840d9b41246f587d18a27",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_006_00_000_0000.json",
+          "sha256": "3398bfced5508dad440eb2192e1506278c1244126bd7aba0efdaa2c673bf674a",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/D/06_006_00_000_0000.json",
+          "sha256": "4f089a79f503e96bcb7391722634f1efdca9d4b35bda5f8b7c7985fd641b7e30",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10008040005",
+          "id": "06:006:02:010:0211",
+          "nameOfficial": "硘磘里",
+          "townOfficial": "竹山鎮",
+          "townCode": "10008040",
+          "originalReportingCode": "0211",
+          "originalReportingKey": "06:006:02:010:0211",
+          "referenceReportingKey": "06:006:00:010:0211",
+          "districtCode": "02",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:regional:南投县:南投县第02选区:1:赖燕雪",
+              546
+            ],
+            [
+              "legislative:2012:regional:南投县:南投县第02选区:2:林明溱",
+              569
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1593,
+            "ballots_cast": 1129,
+            "valid_votes": 1115,
+            "invalid_votes": 14
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-regional/10008.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:006:02:010:0211",
+            "name": "硘磘里",
+            "votes": 2,
+            "pos": true,
+            "ris": [
+              "10",
+              "008",
+              "040"
+            ],
+            "rawTicketRows": 2
+          }
+        ]
+      }
+    },
+    "10008:legislative-party": {
+      "path": "assets/village-elections/2012-legislative-party/10008.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_006_00_000_0000.json",
+          "sha256": "dcc57b6861eb6d537132c4dfe56fa96eda52078635c11603c50d36c1ff5896ac",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_006_00_000_0000.json",
+          "sha256": "74c3d3e23c39de3aeb3468efb18d883bd00f1d08a54c83f3987282124d0f1d74",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/D/06_006_00_000_0000.json",
+          "sha256": "8c1dca1d529cf443516eef445319802316aff69faf99aee3e69efe3f042bf28e",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10008040005",
+          "id": "06:006:00:010:0211",
+          "nameOfficial": "硘磘里",
+          "townOfficial": "竹山鎮",
+          "townCode": "10008040",
+          "originalReportingCode": "0211",
+          "originalReportingKey": "06:006:00:010:0211",
+          "referenceReportingKey": "06:006:00:010:0211",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              10
+            ],
+            [
+              "00:000:01:2",
+              16
+            ],
+            [
+              "00:000:01:3",
+              449
+            ],
+            [
+              "00:000:01:4",
+              82
+            ],
+            [
+              "00:000:01:5",
+              440
+            ],
+            [
+              "00:000:01:6",
+              7
+            ],
+            [
+              "00:000:01:7",
+              26
+            ],
+            [
+              "00:000:01:8",
+              15
+            ],
+            [
+              "00:000:01:9",
+              39
+            ],
+            [
+              "00:000:01:10",
+              3
+            ],
+            [
+              "00:000:01:11",
+              2
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1603,
+            "ballots_cast": 1129,
+            "valid_votes": 1089,
+            "invalid_votes": 40
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-party/10008.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:006:00:010:0211",
+            "name": "硘磘里",
+            "votes": 11,
+            "pos": true,
+            "ris": [
+              "10",
+              "008",
+              "040"
+            ],
+            "rawTicketRows": 11
+          }
+        ]
+      }
+    },
+    "10008:legislative-plains": {
+      "path": "assets/village-elections/2012-legislative-plains/10008.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_006_00_000_0000.json",
+          "sha256": "89626a29c4ba19794ecf41628e4cb25b402c6968c4a2977f2872b3ed0652db23",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_006_00_000_0000.json",
+          "sha256": "ec9579f17fbdf33ac51845b3636f261c88f9747b8af9e5ed32a9f9814f065cff",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/D/06_006_00_000_0000.json",
+          "sha256": "d4ad89c37e766c891c9357985dab994c66b935cf6c0b8ed0c738d27f9356ee6b",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10008040005",
+          "id": "06:006:00:010:0211",
+          "nameOfficial": "硘磘里",
+          "townOfficial": "竹山鎮",
+          "townCode": "10008040",
+          "originalReportingCode": "0211",
+          "originalReportingKey": "06:006:00:010:0211",
+          "referenceReportingKey": "06:006:00:010:0211",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-plains/10008.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:006:00:010:0211",
+            "name": "硘磘里",
+            "votes": 10,
+            "pos": false,
+            "ris": [
+              "10",
+              "008",
+              "040"
+            ],
+            "rawTicketRows": 10
+          }
+        ]
+      }
+    },
+    "10008:legislative-mountain": {
+      "path": "assets/village-elections/2012-legislative-mountain/10008.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_006_00_000_0000.json",
+          "sha256": "8fb9288c7d19b781bba58b18c703137034bd6f63b1379ff64aec84cc3dd521a6",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_006_00_000_0000.json",
+          "sha256": "a9046bf7f7f2ca3333fc5b1f78ef0349a256133ceabb0e5d0c9d7f0f777f4426",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/D/06_006_00_000_0000.json",
+          "sha256": "197b516a360ad40dc4537523b10b602f5faf8f9ff18cb874f35966167d658f59",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10008040005",
+          "id": "06:006:00:010:0211",
+          "nameOfficial": "硘磘里",
+          "townOfficial": "竹山鎮",
+          "townCode": "10008040",
+          "originalReportingCode": "0211",
+          "originalReportingKey": "06:006:00:010:0211",
+          "referenceReportingKey": "06:006:00:010:0211",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-mountain/10008.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:006:00:010:0211",
+            "name": "硘磘里",
+            "votes": 6,
+            "pos": false,
+            "ris": [
+              "10",
+              "008",
+              "040"
+            ],
+            "rawTicketRows": 6
+          }
+        ]
+      }
+    },
+    "10013:president-regional": {
+      "path": "assets/village-elections/2012-president-regional/10013.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_009_00_000_0000.json",
+          "sha256": "07d6613b97f6c94667161d45282b6e5cadb52e686a1baec6b23edc58f1c29ef7",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_009_00_000_0000.json",
+          "sha256": "4ce6363ca82afc071848bf99fe136d3a65c932031ba68bdb3751690216392311",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/D/06_009_00_000_0000.json",
+          "sha256": "711f09d4aec29b014bc3e909cbba5a98f8384c2de1b10efe9e2fb4ad21be4bfe",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10013170001",
+          "id": "06:009:00:017:0276",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "新園鄉",
+          "townCode": "10013170",
+          "originalReportingCode": "0276",
+          "originalReportingKey": "06:009:00:017:0276",
+          "referenceReportingKey": "06:009:00:017:0276",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              825
+            ],
+            [
+              "00:000:01:2",
+              367
+            ],
+            [
+              "00:000:01:3",
+              22
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1633,
+            "ballots_cast": 1227,
+            "valid_votes": 1214,
+            "invalid_votes": 13
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-president-regional/10013.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:009:00:017:0276",
+            "name": "瓦磘村",
+            "votes": 3,
+            "pos": true,
+            "ris": [
+              "10",
+              "013",
+              "170"
+            ],
+            "rawTicketRows": 6
+          }
+        ]
+      }
+    },
+    "10013:legislative-regional": {
+      "path": "assets/village-elections/2012-legislative-regional/10013.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_009_00_000_0000.json",
+          "sha256": "a6808231a718b1104a0a41fe0fd90f8bce6707e77416ecec36e40560f0b64134",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_009_00_000_0000.json",
+          "sha256": "6cf454409271c1b089ed70ba94e48daf8846b8bbc26b86261539c43ea9cc2251",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/D/06_009_00_000_0000.json",
+          "sha256": "759bd72229ddaba32f2d7ac68889286038ae3efd9edcc3f28b94b796b2f17812",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10013170001",
+          "id": "06:009:03:017:0276",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "新園鄉",
+          "townCode": "10013170",
+          "originalReportingCode": "0276",
+          "originalReportingKey": "06:009:03:017:0276",
+          "referenceReportingKey": "06:009:00:017:0276",
+          "districtCode": "03",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:regional:屏东县:屏东县第03选区:1:龚瑞维",
+              318
+            ],
+            [
+              "legislative:2012:regional:屏东县:屏东县第03选区:2:潘孟安",
+              859
+            ],
+            [
+              "legislative:2012:regional:屏东县:屏东县第03选区:3:潘政治",
+              21
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1624,
+            "ballots_cast": 1224,
+            "valid_votes": 1198,
+            "invalid_votes": 26
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-regional/10013.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:009:03:017:0276",
+            "name": "瓦磘村",
+            "votes": 3,
+            "pos": true,
+            "ris": [
+              "10",
+              "013",
+              "170"
+            ],
+            "rawTicketRows": 3
+          }
+        ]
+      }
+    },
+    "10013:legislative-party": {
+      "path": "assets/village-elections/2012-legislative-party/10013.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_009_00_000_0000.json",
+          "sha256": "de640ac1367bd6ba6170dde3fe06e174a5f05dffd5aeaead3ff7664ff6472952",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_009_00_000_0000.json",
+          "sha256": "9d50475342ecbff3b79ea14c1e156c8c4fab1a6f6b5caef770093cca28f716b4",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/D/06_009_00_000_0000.json",
+          "sha256": "c2993b6ff463d741625aac67cf55610eef9ebe2a039e1cb037ae783885e88a5a",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10013170001",
+          "id": "06:009:00:017:0276",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "新園鄉",
+          "townCode": "10013170",
+          "originalReportingCode": "0276",
+          "originalReportingKey": "06:009:00:017:0276",
+          "referenceReportingKey": "06:009:00:017:0276",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              10
+            ],
+            [
+              "00:000:01:2",
+              12
+            ],
+            [
+              "00:000:01:3",
+              688
+            ],
+            [
+              "00:000:01:4",
+              117
+            ],
+            [
+              "00:000:01:5",
+              303
+            ],
+            [
+              "00:000:01:6",
+              5
+            ],
+            [
+              "00:000:01:7",
+              10
+            ],
+            [
+              "00:000:01:8",
+              6
+            ],
+            [
+              "00:000:01:9",
+              23
+            ],
+            [
+              "00:000:01:10",
+              1
+            ],
+            [
+              "00:000:01:11",
+              12
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 1633,
+            "ballots_cast": 1227,
+            "valid_votes": 1187,
+            "invalid_votes": 40
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-party/10013.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:009:00:017:0276",
+            "name": "瓦磘村",
+            "votes": 11,
+            "pos": true,
+            "ris": [
+              "10",
+              "013",
+              "170"
+            ],
+            "rawTicketRows": 11
+          }
+        ]
+      }
+    },
+    "10013:legislative-plains": {
+      "path": "assets/village-elections/2012-legislative-plains/10013.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_009_00_000_0000.json",
+          "sha256": "aebf9c25045060ece2e43203a8625c268fbf23b58a905e605b13d4585f04f600",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_009_00_000_0000.json",
+          "sha256": "da3e6e66160fcd151c8b1d338852f0e6ad3b27d745ed81a1f042404d2fab71ce",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/D/06_009_00_000_0000.json",
+          "sha256": "d96962d595b212de22c79cddd5298b121f40b9454a61963a5b106b7b301a4656",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10013170001",
+          "id": "06:009:00:017:0276",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "新園鄉",
+          "townCode": "10013170",
+          "originalReportingCode": "0276",
+          "originalReportingKey": "06:009:00:017:0276",
+          "referenceReportingKey": "06:009:00:017:0276",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+              1
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-plains/10013.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:009:00:017:0276",
+            "name": "瓦磘村",
+            "votes": 10,
+            "pos": true,
+            "ris": [
+              "10",
+              "013",
+              "170"
+            ],
+            "rawTicketRows": 10
+          }
+        ]
+      }
+    },
+    "10013:legislative-mountain": {
+      "path": "assets/village-elections/2012-legislative-mountain/10013.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_009_00_000_0000.json",
+          "sha256": "bae0465e42c40fc47d10271473a38923c7fce38990019ba3ca1656b2bc91c533",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_009_00_000_0000.json",
+          "sha256": "a9b36540ef549574a1ee819b0c4b0d2ba9d01d2b07a796e97da032367bb430ea",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/D/06_009_00_000_0000.json",
+          "sha256": "d8a4e6db7607c1782231b855a1aff9944e1bf12e6d314d38f202cf412471a484",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10013170001",
+          "id": "06:009:00:017:0276",
+          "nameOfficial": "瓦磘村",
+          "townOfficial": "新園鄉",
+          "townCode": "10013170",
+          "originalReportingCode": "0276",
+          "originalReportingKey": "06:009:00:017:0276",
+          "referenceReportingKey": "06:009:00:017:0276",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-mountain/10013.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:009:00:017:0276",
+            "name": "瓦磘村",
+            "votes": 6,
+            "pos": false,
+            "ris": [
+              "10",
+              "013",
+              "170"
+            ],
+            "rawTicketRows": 6
+          }
+        ]
+      }
+    },
+    "10020:president-regional": {
+      "path": "assets/village-elections/2012-president-regional/10020.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_015_00_000_0000.json",
+          "sha256": "bfbfbf04c7c89fd355c74d42123c807a0a18e818db8094851b39354f9d9f19ee",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_015_00_000_0000.json",
+          "sha256": "eff995114e1e1519fbf76e2b09ab71dda63d64bc0c559878e497d2841f7ba5ed",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/D/06_015_00_000_0000.json",
+          "sha256": "9dd99170f7b15dbaca71b5b52afbb3b0e200508298acd6e0466db412b0c103b8",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10020020018",
+          "id": "06:015:00:002:0048",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "西區",
+          "townCode": "10020020",
+          "originalReportingCode": "0048",
+          "originalReportingKey": "06:015:00:002:0048",
+          "referenceReportingKey": "06:015:00:002:0048",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              1157
+            ],
+            [
+              "00:000:01:2",
+              881
+            ],
+            [
+              "00:000:01:3",
+              62
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2965,
+            "ballots_cast": 2111,
+            "valid_votes": 2100,
+            "invalid_votes": 11
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-president-regional/10020.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:015:00:002:0048",
+            "name": "磚磘里",
+            "votes": 3,
+            "pos": true,
+            "ris": [
+              "10",
+              "020",
+              "020"
+            ],
+            "rawTicketRows": 6
+          }
+        ]
+      }
+    },
+    "10020:legislative-regional": {
+      "path": "assets/village-elections/2012-legislative-regional/10020.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_015_00_000_0000.json",
+          "sha256": "56fa65bac5070b43bd7bea85c3cc45070a6f236eafbf644b0fa09ce135ddf295",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_015_00_000_0000.json",
+          "sha256": "d739095fd7324419973979ac59eb430f620734e4f9314a0ba0b59d3a3ca2f279",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/D/06_015_00_000_0000.json",
+          "sha256": "dafb01dbda9189a0daaebde35fe0701d9afb51c211883c5886f2db3cc040f34f",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10020020018",
+          "id": "06:015:01:002:0048",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "西區",
+          "townCode": "10020020",
+          "originalReportingCode": "0048",
+          "originalReportingKey": "06:015:01:002:0048",
+          "referenceReportingKey": "06:015:00:002:0048",
+          "districtCode": "01",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:regional:嘉义市:嘉义市第01选区:1:陈建豪",
+              64
+            ],
+            [
+              "legislative:2012:regional:嘉义市:嘉义市第01选区:2:江义雄",
+              892
+            ],
+            [
+              "legislative:2012:regional:嘉义市:嘉义市第01选区:3:李俊俋",
+              1101
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2941,
+            "ballots_cast": 2096,
+            "valid_votes": 2057,
+            "invalid_votes": 39
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-regional/10020.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:015:01:002:0048",
+            "name": "磚磘里",
+            "votes": 3,
+            "pos": true,
+            "ris": [
+              "10",
+              "020",
+              "020"
+            ],
+            "rawTicketRows": 3
+          }
+        ]
+      }
+    },
+    "10020:legislative-party": {
+      "path": "assets/village-elections/2012-legislative-party/10020.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_015_00_000_0000.json",
+          "sha256": "fe5b798f1b7d0fc3e8644c606d2d4ad5a834904c1867dc06a4fc5b2cbed89f6b",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_015_00_000_0000.json",
+          "sha256": "5f46f1686885fb2979e645326477161682adee304b2b14e8fdfba7fa2d3dbad7",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/D/06_015_00_000_0000.json",
+          "sha256": "ddd3e814b00ee2392b97190f0c364f677e8dc964dc8dc7ea967c2a5219b42af9",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10020020018",
+          "id": "06:015:00:002:0048",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "西區",
+          "townCode": "10020020",
+          "originalReportingCode": "0048",
+          "originalReportingKey": "06:015:00:002:0048",
+          "referenceReportingKey": "06:015:00:002:0048",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "00:000:01:1",
+              14
+            ],
+            [
+              "00:000:01:2",
+              9
+            ],
+            [
+              "00:000:01:3",
+              803
+            ],
+            [
+              "00:000:01:4",
+              298
+            ],
+            [
+              "00:000:01:5",
+              717
+            ],
+            [
+              "00:000:01:6",
+              15
+            ],
+            [
+              "00:000:01:7",
+              33
+            ],
+            [
+              "00:000:01:8",
+              42
+            ],
+            [
+              "00:000:01:9",
+              123
+            ],
+            [
+              "00:000:01:10",
+              2
+            ],
+            [
+              "00:000:01:11",
+              2
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2965,
+            "ballots_cast": 2105,
+            "valid_votes": 2058,
+            "invalid_votes": 47
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-party/10020.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:015:00:002:0048",
+            "name": "磚磘里",
+            "votes": 11,
+            "pos": true,
+            "ris": [
+              "10",
+              "020",
+              "020"
+            ],
+            "rawTicketRows": 11
+          }
+        ]
+      }
+    },
+    "10020:legislative-plains": {
+      "path": "assets/village-elections/2012-legislative-plains/10020.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_015_00_000_0000.json",
+          "sha256": "303c527f26310bd8f6f5a5ed6e563284182e1f27b4dbf1b2dfc20926d7905b5b",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_015_00_000_0000.json",
+          "sha256": "7384b950213b2a512bad46d503f6f92d3aa94a642ca7793a77fd205b1352b694",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/D/06_015_00_000_0000.json",
+          "sha256": "525375d5da3aeaf10c123bfa43ec366bce9332cf25a2dbbea134db31f702f972",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10020020018",
+          "id": "06:015:00:002:0048",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "西區",
+          "townCode": "10020020",
+          "originalReportingCode": "0048",
+          "originalReportingKey": "06:015:00:002:0048",
+          "referenceReportingKey": "06:015:00:002:0048",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-plains/10020.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:015:00:002:0048",
+            "name": "磚磘里",
+            "votes": 10,
+            "pos": false,
+            "ris": [
+              "10",
+              "020",
+              "020"
+            ],
+            "rawTicketRows": 10
+          }
+        ]
+      }
+    },
+    "10020:legislative-mountain": {
+      "path": "assets/village-elections/2012-legislative-mountain/10020.json",
+      "sourceRaw": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_015_00_000_0000.json",
+          "sha256": "7c6968a206be5a64084498c96dbcc1013d8d20375e41faeeccec3d560ddb6478",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_015_00_000_0000.json",
+          "sha256": "446a11201deec85c93940b0e33bf0fddeb39ed99a0e5fa9c15d2a73a0aa7aa02",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/D/06_015_00_000_0000.json",
+          "sha256": "0aa4ae4c90509d3424b2eae696546fd46f7319fccbfafc936d3c83ad68f50c2b",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rows": [
+        {
+          "geoId": "10020020018",
+          "id": "06:015:00:002:0048",
+          "nameOfficial": "磚磘里",
+          "townOfficial": "西區",
+          "townCode": "10020020",
+          "originalReportingCode": "0048",
+          "originalReportingKey": "06:015:00:002:0048",
+          "referenceReportingKey": "06:015:00:002:0048",
+          "districtCode": "00",
+          "sourceCode": null,
+          "votes": [
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      ],
+      "directReplay": {
+        "path": "assets/village-elections/2012-legislative-mountain/10020.json",
+        "sources": 3,
+        "rows": [
+          {
+            "id": "06:015:00:002:0048",
+            "name": "磚磘里",
+            "votes": 6,
+            "pos": false,
+            "ris": [
+              "10",
+              "020",
+              "020"
+            ],
+            "rawTicketRows": 6
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "newReferences": 25,
+    "voteCells": 162,
+    "statistics": 100,
+    "positive": 19,
+    "trueZero": 6,
+    "officialDirectSourceFiles": 60,
+    "sourceCodeChanges": 0,
+    "newVotes": 0,
+    "newStats": 0,
+    "legalBoundaryDelta": 0,
+    "wholeGroupDelta": 0,
+    "held": "All other unmatched units and existing whole groups unchanged."
+  }
+}
