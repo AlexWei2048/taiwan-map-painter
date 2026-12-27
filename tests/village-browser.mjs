@@ -1393,10 +1393,19 @@ test('Village scope in combined mode reports coverage for each ballot independen
 });
 
 for(const co of ['09020','10001','10005','10008','10009','10010','10015'])test('2002 regional council '+co+' new whole-village reference actually colors and opens original results',{timeout:90000},async t=>{
- const proof=JSON.parse(await readFile('reports/research-handoffs/20261223-2002-council-same-day-map-candidate.json','utf8')),shard=JSON.parse(await readFile('assets/village-elections/2002-council-regional/'+co+'.json','utf8')),sample=proof.counties[co].towns[0].rows[0],u=shard.units.find(x=>x.id===sample[0]),mapped=Object.keys(shard.historicalReferenceScope.unitCodes).length;
+ const proof=JSON.parse(await readFile('reports/research-handoffs/20261223-2002-council-same-day-map-candidate.json','utf8')),shard=JSON.parse(await readFile('assets/village-elections/2002-council-regional/'+co+'.json','utf8')),sample=proof.counties[co].towns[0].rows[0],u=shard.units.find(x=>x.id===sample[0]),originalCount=Object.keys(shard.historicalReferenceScope.unitCodes).length;
+ const additions=co==='10009'?{'01:009:05:017:0307':'10009180016','01:009:05:017:0308':'10009180021'}:{};
+ if(co==='10009'){
+  assert.equal(originalCount,180);
+  assert.deepEqual(shard.earlierCentralGlyphReference.unitCodes,additions);
+  assert.equal(shard.earlierCentralGlyphReference.exactElectionDayBoundary,false);
+  for(const id of Object.keys(additions))assert.ok(!Object.hasOwn(shard.historicalReferenceScope.unitCodes,id));
+ }
+ const mapped=originalCount+Object.keys(additions).length;
  const p=await page(t,route('council',2002,shard.county,'regional'),co==='10009'?{width:430,height:850}:undefined);
  const extra=({"09020":0,10001:303,10005:99,10008:56,10009:175,10010:105,10015:46})[co];
  await p.waitForFunction(({co,mapped,extra})=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode===co&&s.year===2002)&&d.matches.size===mapped&&d.displayOnly.size===extra&&document.querySelectorAll('#villageMap path[data-unit]').length===mapped+extra&&document.querySelectorAll('#villageMap path[data-location-only=true]').length===extra},{co,mapped,extra});
+ if(co==='10009')assert.deepEqual(await p.evaluate(ids=>ids.map(id=>HistoryVillages.getData().matches.get(id)?.id),Object.keys(additions)),Object.values(additions));
  assert.ok(await p.evaluate(()=>[...HistoryVillages.getData().displayOnly.keys()].every(id=>!HistoryVillages.getData().matches.has(id)&&!HistoryVillages.getData().combined.has(id))));
  const d=await p.evaluate(({co,id})=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get(co);return [d.matches.get(id)?.id,g.status,g.exactElectionDayBoundary]}, {co,id:u.id});assert.deepEqual(d,[sample[2],'historical_reference',false]);
  await p.selectOption('#villageTownFilter',u.townCode);const target=p.locator('#villageMap path[data-unit="'+u.id+'"]');await target.waitFor();await target.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
