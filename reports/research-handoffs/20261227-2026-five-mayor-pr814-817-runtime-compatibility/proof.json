@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "receiptKind": "read_only_runtime_compatibility",
+  "asOf": "2026-12-27",
+  "previousCommit": "85b769f4337afb2f6849e6f4b2e59d8febfdc018",
+  "testedCommit": "ac8d5a8176fccb2ebf53ad94b9e5167c47e306be",
+  "combinedCommit": "cde09bb4073b271e2b772bd6c459f1e6ec3e8c9f",
+  "originalReceipts": [
+    {
+      "number": 814,
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/814",
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "mergeCommit": "3b17e9bd1cc8a918c8d13621aadcbaeaa1082bbc",
+      "githubState": "closed",
+      "scope": "Taipei original 1,632 polling stations in 11 districts; 158 Zhongshan existing #784 excluded from fresh collection; retain 0929 adjudication."
+    },
+    {
+      "number": 815,
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/815",
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "mergeCommit": "da0aedc13069e9eb6d826e4ca08c5e0a8169869c",
+      "githubState": "closed",
+      "scope": "Taoyuan 1,479 polling stations, 2,958 candidate vote cells, 529 village/town aggregate scope."
+    },
+    {
+      "number": 816,
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/816",
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "mergeCommit": "dfa2ca1050b1df9d20a42d3dbad3a28a3363b21f",
+      "githubState": "closed",
+      "scope": "Kaohsiung seven districts 682 polling stations, 3,410 candidate cells, 275 village scope; no overlap #817."
+    },
+    {
+      "number": 817,
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/817",
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "mergeCommit": "0faac1f448ddb4cc730edd876dcc9abde44530aa",
+      "githubState": "closed",
+      "scope": "Kaohsiung remainder, Taichung and Tainan; five-city handoff consolidates 8,901 polling stations, 36,335 vote cells, 35,604 control cells, 3,153 villages, 129 districts. Research/source layer only."
+    }
+  ],
+  "scope": "2026 regular mayor, five audited cities, original whole-village aggregate scope. This directly checks the current formal source shards, actual geometry plan and full matched feature objects; no polling-station official-source replay or fresh adoption is asserted. All new formal votes, statistics, maps and task closure deltas are zero. Exact election-day boundaries are not inferred.",
+  "counts": {
+    "cities": 5,
+    "villageRows": 3153,
+    "candidateVoteCells": 12734,
+    "townScopes": 129,
+    "oldSingleFeatures": 3153,
+    "newSingleFeatures": 3153,
+    "oldCombinedFeatures": 0,
+    "newCombinedFeatures": 0,
+    "validationIssues": 0
+  },
+  "blobPins": [
+    {
+      "path": "history-village-core.js",
+      "oldBlob": "8a978be74cc1232f73db1f96a930a04a4da45f39",
+      "newBlob": "51038eb7e0ae1bc0a51b672c4a082456a16e811c",
+      "combinedBlob": "51038eb7e0ae1bc0a51b672c4a082456a16e811c",
+      "combinedMatchesTested": true
+    },
+    {
+      "path": "history-villages.js",
+      "oldBlob": "52469b127cacd229e8d6cee6a34d7d7e3949237a",
+      "newBlob": "81b8d5e0591ede079c1279ee9357752d9c6eebaf",
+      "combinedBlob": "81b8d5e0591ede079c1279ee9357752d9c6eebaf",
+      "combinedMatchesTested": true
+    },
+    {
+      "path": "assets/village-geography.json",
+      "oldBlob": "0dba0f685c94d00559ba383944ab9b06bdec8572",
+      "newBlob": "321064f067eb0bf2285de1062dee349287deadb9",
+      "combinedBlob": "321064f067eb0bf2285de1062dee349287deadb9",
+      "combinedMatchesTested": true
+    },
+    {
+      "path": "assets/map-villages-current-1.json",
+      "oldBlob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+      "newBlob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+      "combinedBlob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+      "combinedMatchesTested": true
+    },
+    {
+      "path": "assets/map-villages-current-2.json",
+      "oldBlob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+      "newBlob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+      "combinedBlob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+      "combinedMatchesTested": true
+    },
+    {
+      "path": "assets/map-villages-current-4.json",
+      "oldBlob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+      "newBlob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+      "combinedBlob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+      "combinedMatchesTested": true
+    },
+    {
+      "path": "assets/map-villages-current-5.json",
+      "oldBlob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+      "newBlob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+      "combinedBlob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+      "combinedMatchesTested": true
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/63000.json",
+      "oldBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+      "newBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+      "combinedBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+      "combinedMatchesTested": true
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/68000.json",
+      "oldBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+      "newBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+      "combinedBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+      "combinedMatchesTested": true
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/64000.json",
+      "oldBlob": "62752ab9e9422121ede337a69136b93d58145505",
+      "newBlob": "62752ab9e9422121ede337a69136b93d58145505",
+      "combinedBlob": "62752ab9e9422121ede337a69136b93d58145505",
+      "combinedMatchesTested": true
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/66000.json",
+      "oldBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+      "newBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+      "combinedBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+      "combinedMatchesTested": true
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/67000.json",
+      "oldBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+      "newBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+      "combinedBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+      "combinedMatchesTested": true
+    }
+  ],
+  "formalScopes": [
+    {
+      "countyCode": "63000",
+      "county": "台北市",
+      "sourcePath": "assets/village-elections/2026-mayor-regional/63000.json",
+      "sourceBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+      "units": 456,
+      "voteCells": 2736,
+      "townScopes": 12,
+      "officialCandidateRowSourcePointers": [
+        {
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/63000/0163000.json",
+          "sha256": "699a8429da3ca950498ee66e242d333c483781cfb19212b051f5bae1c203469d",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://info.cec.gov.tw/vote2026/static/json/dist/63000_deptLi.json",
+          "sha256": "67df92c719adb563a88b6d67b15a0fc8e50ff60eb6b94e6a4864604ff7a5347f",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv",
+          "sha256": "e86a56d9ff71e1c676aa9f065beeec341bf16d4fe226b59df60b308eca8e592d",
+          "delivery": "public_cec_data_distribution"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/928007a0-606a-472d-94e7-407c26e93f4c.pdf",
+          "sha256": "b70436e036626535d59bf241bc888f1a6de848a81fabc6903f7105e782667a4c",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/0c1bb16c-bff1-43ab-9879-1dc06b5fcf82.pdf",
+          "sha256": "20a6e50789f3d83cf7a3df39bb76d9f0a9f010d15067c8a817c95babc41f397c",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/9bf1bfa9-7f72-4c74-bd82-da49a8b2d794.pdf",
+          "sha256": "74f84ada9786109b63bb522e020caac1a2c91b276736c2db84b05e232a2c9ee2",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+          "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/784",
+          "sha256": "a98aac28bfa388066ec7bb975d8bcb2e1338e5867d09244673862234681af4ca",
+          "delivery": "official_original_transcription"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/784",
+          "sha256": "478d359ecee113b6d51ff914c423b35f425efa4ebbcd3ff470449128fdda4255",
+          "delivery": "official_original_transcription"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/784",
+          "sha256": "ac074e353c67efe4ec969f5363fc2a926f362f6b732ed272815b15653c67eaf9",
+          "delivery": "official_original_transcription"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/784",
+          "sha256": "1271afb95b3455300c4d8c7745bad17d051968d8762ecb4821883e2d05bdd2cc",
+          "delivery": "official_original_transcription"
+        }
+      ],
+      "maps": {
+        "oldSingle": 456,
+        "newSingle": 456,
+        "oldCombined": 0,
+        "newCombined": 0,
+        "allMatchedFeatureObjectsEqual": true,
+        "planEqual": true,
+        "geometryFiles": [
+          "assets/map-villages-current-1.json",
+          "assets/map-villages-current-2.json"
+        ],
+        "validationIssueCount": 0
+      }
+    },
+    {
+      "countyCode": "68000",
+      "county": "桃园市",
+      "sourcePath": "assets/village-elections/2026-mayor-regional/68000.json",
+      "sourceBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+      "units": 529,
+      "voteCells": 1058,
+      "townScopes": 13,
+      "officialCandidateRowSourcePointers": [
+        {
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/68000/0168000.json",
+          "sha256": "a3725ae70422813f3443323fd7b37408fb96286414d8943f0561363a094d04a4",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://info.cec.gov.tw/vote2026/static/json/dist/68000_deptLi.json",
+          "sha256": "4ce53b32b23abd2656ccb912249d2b6c0eb9ba8fb7a725987ae533d83ceb39d3",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv",
+          "sha256": "e2905373bead5fe24933eb8c3fb320b80d1638de33ca0e1d470d7e9dd3f4239a",
+          "delivery": "public_cec_data_distribution"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/e8853648-65b8-44e7-b397-085fb3f23c5c.pdf",
+          "sha256": "3b7fa307bd810690c61a0a70264835c7b13485889d1a3971c68c7f63b8ee2736",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/234a7bea-2308-43f5-a974-ae57481a0c5b.pdf",
+          "sha256": "6b8ddd5b9bf88afe7cbce2d1069404d2d6f5cc9f0c6521f1007bb7332f8cb9bd",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/9c4168ec-ee2f-48b6-b52a-409004cb4b30.pdf",
+          "sha256": "b1da9d109c154dfd03c711b1c110619dab499e023739896c6a61989c99668fd5",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/e7b89958-400a-476a-895d-d0617467928c.pdf",
+          "sha256": "fe807645de0f543c1421507d0755f3ea4fe55ec7314ef9211ef26b5d8f0f69be",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+          "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/68000000000000000.html",
+          "delivery": "official_original_transcription"
+        }
+      ],
+      "maps": {
+        "oldSingle": 529,
+        "newSingle": 529,
+        "oldCombined": 0,
+        "newCombined": 0,
+        "allMatchedFeatureObjectsEqual": true,
+        "planEqual": true,
+        "geometryFiles": [
+          "assets/map-villages-current-4.json",
+          "assets/map-villages-current-5.json"
+        ],
+        "validationIssueCount": 0
+      }
+    },
+    {
+      "countyCode": "64000",
+      "county": "高雄市",
+      "sourcePath": "assets/village-elections/2026-mayor-regional/64000.json",
+      "sourceBlob": "62752ab9e9422121ede337a69136b93d58145505",
+      "units": 893,
+      "voteCells": 4465,
+      "townScopes": 38,
+      "officialCandidateRowSourcePointers": [
+        {
+          "url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv",
+          "sha256": "cb0419895ece27f48af8cbb745cac1a7604e302c03046a916cf1abfb0b6f0cdf",
+          "delivery": "public_cec_data_distribution"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/f32a6a13-5c30-4943-84b6-e88a99ea9047.ods",
+          "sha256": "cfad23cd734b34a4b90d694f26ac288548521a546c447ce37e47c28a99fbc469",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/64000/0164000.json",
+          "sha256": "d558a1fd685b19e4ab28c48233441d18b8c89911bb814ba62827303621a26d38",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://info.cec.gov.tw/vote2026/static/json/dist/64000_deptLi.json",
+          "sha256": "1ac5b3f00ed6d0b2e872cfe4b138b4b067c77032557e26b40972fcb89d76de9c",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+          "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+          "delivery": "official_original"
+        }
+      ],
+      "maps": {
+        "oldSingle": 893,
+        "newSingle": 893,
+        "oldCombined": 0,
+        "newCombined": 0,
+        "allMatchedFeatureObjectsEqual": true,
+        "planEqual": true,
+        "geometryFiles": [
+          "assets/map-villages-current-5.json"
+        ],
+        "validationIssueCount": 0
+      }
+    },
+    {
+      "countyCode": "66000",
+      "county": "台中市",
+      "sourcePath": "assets/village-elections/2026-mayor-regional/66000.json",
+      "sourceBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+      "units": 625,
+      "voteCells": 1875,
+      "townScopes": 29,
+      "officialCandidateRowSourcePointers": [
+        {
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/66000/0166000.json",
+          "sha256": "489af9bcb5ef5177dc520fbe2c741120347467ff6b6ce546c77964849d80defd",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://info.cec.gov.tw/vote2026/static/json/dist/66000_deptLi.json",
+          "sha256": "2d08d7a85f16ba3cfe920129114c58dca81cd8abab876e94dd56948fd6d20f10",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv",
+          "sha256": "f2dfefbbb3e813a8c10c16a73f830d79ebe0e9533b5ced87e001f8c88d416648",
+          "delivery": "public_cec_data_distribution"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/c7660ecc-2a23-4072-98a5-e9d415b6c0a9.pdf",
+          "sha256": "aa62b3a87cff34dc98996a071e9495ba37ccbda04784ea00c08ddc2ce35ae05a",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+          "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/792",
+          "sha256": "391083af424f3734040788ee9a264d752ef59a0aa4d3589776d3f8d14286cccf",
+          "delivery": "official_original_transcription"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/792",
+          "sha256": "0f0994d6672d0d2bb36a3dc7dbba6a3a9f124d1b855c09a077ba0ce22ffee460",
+          "delivery": "official_original_transcription"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/792",
+          "sha256": "41dd3b4e692b6f05f5960453b4e4974f67aad01add13b85a5b47283d12de75d2",
+          "delivery": "official_original_transcription"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/792",
+          "sha256": "61eaf6bf3ea99d2e2e8018bf599a24344644d759bfa1d8cf1b9cd1bec02cd171",
+          "delivery": "official_original_transcription"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/b4189bd9-dd5d-43e3-aa20-9e874d414ac5.pdf",
+          "sha256": "470adb94196d22b7ca64769b373b6b208b0360554493ec4404fead33125460bd",
+          "delivery": "official_original"
+        }
+      ],
+      "maps": {
+        "oldSingle": 625,
+        "newSingle": 625,
+        "oldCombined": 0,
+        "newCombined": 0,
+        "allMatchedFeatureObjectsEqual": true,
+        "planEqual": true,
+        "geometryFiles": [
+          "assets/map-villages-current-1.json"
+        ],
+        "validationIssueCount": 0
+      }
+    },
+    {
+      "countyCode": "67000",
+      "county": "台南市",
+      "sourcePath": "assets/village-elections/2026-mayor-regional/67000.json",
+      "sourceBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+      "units": 650,
+      "voteCells": 2600,
+      "townScopes": 37,
+      "officialCandidateRowSourcePointers": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/3f19f378-e874-4c74-910c-202584ad6c42.pdf",
+          "sha256": "36bb296e252bad5e30865b23a4cde3771a9bbde2074627ce5d965d996117a538",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/67000/0167000.json",
+          "sha256": "7e852f6ccdc6a714e4f5879d3baf9c2caae739785bdf9ee1bb6b459e13ec81a8",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://info.cec.gov.tw/vote2026/static/json/dist/67000_deptLi.json",
+          "sha256": "b6db5a1a82705ce4912cd9567dc39b7ce532693ab18a78252e7ce52f99fea92e",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv",
+          "sha256": "5186e508bd5206b06d8d6ac7a4253813a7a7f05413499e65be19b74d3592b0fa",
+          "delivery": "public_cec_data_distribution"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+          "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+          "delivery": "official_original"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/797",
+          "sha256": "a45a95ce972bd05d2608a2ff9d62b157c0af42e7f146ad915caf68bedecc45fc",
+          "delivery": "official_original_transcription"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/797",
+          "sha256": "ecf13feec64c9a9c06601245e7ca29f20460df60cf46a21e3def9d480b2bbbd8",
+          "delivery": "official_original_transcription"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/797",
+          "sha256": "c6eb3f8262f20d3a5ac0b4027960fb18552f54be277029b28810a39c12ffc393",
+          "delivery": "official_original_transcription"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/797",
+          "sha256": "fbe02f21e4ca100f385014838be81d6971249cda283e6f8c8180a75779a77652",
+          "delivery": "official_original_transcription"
+        }
+      ],
+      "maps": {
+        "oldSingle": 650,
+        "newSingle": 650,
+        "oldCombined": 0,
+        "newCombined": 0,
+        "allMatchedFeatureObjectsEqual": true,
+        "planEqual": true,
+        "geometryFiles": [
+          "assets/map-villages-current-2.json"
+        ],
+        "validationIssueCount": 0
+      }
+    }
+  ],
+  "actualReplay": {
+    "runtime": "V8 evaluated both complete pinned history-village-core.js modules (old and new) and compared actual arrays; no mocked data.",
+    "procedure": [
+      "For each of five formal shard paths, verify old/new Git blob SHA equal.",
+      "Read old/new pinned assets/village-geography.json; invoke old/new shardGeometrySelection(registry, shard), compare complete returned object JSON.",
+      "For each selected geometry file from its plan, load pinned unchanged current map file, flatten the arrays.",
+      "Run each core's usableVillageFeatures(shard,features).filter(f=>f.county===shard.county), shardReferenceMatches(shard,countyFeatures) and shardCombinedReferences(shard,countyFeatures). Compare complete serialized entries arrays, not simply counts.",
+      "Compare validate(shard) output across both cores; each array empty.",
+      "Verify combined commit blobs equal tested candidate blobs."
+    ],
+    "outcome": "PASS",
+    "allPlansEqual": true,
+    "allFeatureEntriesEqual": true,
+    "allCombinedEntriesEqual": true,
+    "allFiveShardBytesUnchanged": true,
+    "allFiveValidationResultsEmpty": true,
+    "combinedPinsEqual": true
+  },
+  "limitations": [
+    "Not a fresh official-workbook replay or proof of adoption of every original intermediate polling-station file.",
+    "Not a Pages-deployment record; no public-site claim in this receipt.",
+    "No new data, geometry, counts, missing-task removal, or PR closure credited."
+  ]
+}

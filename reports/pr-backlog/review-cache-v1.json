@@ -7165,12 +7165,12 @@
         {
           "path": "assets/history-by-elections.json",
           "kind": "production",
-          "blob": "ac3d83886d485ff814ada3d9cd12d60a753f3846"
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a"
         },
         {
           "path": "history-by-election-core.js",
           "kind": "runtime",
-          "blob": "c2f5b22f11601dc23b7d69c8ebc41797e4725e9b"
+          "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601"
         },
         {
           "path": "reports/village-by-election-queue.json",
@@ -7210,6 +7210,11 @@
         {
           "path": "reports/research-handoffs/20261226-1394-legacy-receipt-dependency-kind-corrections.json",
           "blob": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json",
+          "blob": "f10cb2ddef80350e3fc96d9ab20d59c07e2ba997",
           "kind": "audit"
         }
       ],
@@ -15386,7 +15391,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -15462,6 +15467,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -17284,7 +17294,7 @@
         {
           "kind": "production",
           "path": "assets/history-by-elections.json",
-          "blob": "ac3d83886d485ff814ada3d9cd12d60a753f3846"
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a"
         },
         {
           "kind": "evidence",
@@ -17294,7 +17304,7 @@
         {
           "kind": "runtime",
           "path": "history-by-election-core.js",
-          "blob": "c2f5b22f11601dc23b7d69c8ebc41797e4725e9b"
+          "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601"
         },
         {
           "kind": "runtime",
@@ -17324,6 +17334,11 @@
         {
           "path": "reports/research-handoffs/20261226-1394-legacy-receipt-dependency-kind-corrections.json",
           "blob": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json",
+          "blob": "f10cb2ddef80350e3fc96d9ab20d59c07e2ba997",
           "kind": "audit"
         }
       ],
@@ -17427,7 +17442,7 @@
         {
           "kind": "production",
           "path": "assets/history-by-elections.json",
-          "blob": "ac3d83886d485ff814ada3d9cd12d60a753f3846"
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a"
         },
         {
           "kind": "evidence",
@@ -17437,7 +17452,7 @@
         {
           "kind": "runtime",
           "path": "history-by-election-core.js",
-          "blob": "c2f5b22f11601dc23b7d69c8ebc41797e4725e9b"
+          "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601"
         },
         {
           "kind": "runtime",
@@ -17477,6 +17492,11 @@
         {
           "path": "reports/research-handoffs/20261226-1394-legacy-receipt-dependency-kind-corrections.json",
           "blob": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json",
+          "blob": "f10cb2ddef80350e3fc96d9ab20d59c07e2ba997",
           "kind": "audit"
         }
       ],
@@ -18349,7 +18369,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -18600,6 +18620,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -20842,7 +20867,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "52469b127cacd229e8d6cee6a34d7d7e3949237a",
+          "blob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
           "kind": "runtime"
         },
         {
@@ -20857,7 +20882,7 @@
         },
         {
           "path": "history-village-core.js",
-          "blob": "8a978be74cc1232f73db1f96a930a04a4da45f39",
+          "blob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
           "kind": "runtime"
         },
         {
@@ -20999,6 +21024,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-modern-814-817-2012-presidential-cache-scope-compatibility.json",
           "blob": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json",
+          "blob": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -21294,7 +21324,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "52469b127cacd229e8d6cee6a34d7d7e3949237a",
+          "blob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
           "kind": "runtime"
         },
         {
@@ -21309,7 +21339,7 @@
         },
         {
           "path": "history-village-core.js",
-          "blob": "8a978be74cc1232f73db1f96a930a04a4da45f39",
+          "blob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
           "kind": "runtime"
         },
         {
@@ -21451,6 +21481,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-modern-814-817-2012-presidential-cache-scope-compatibility.json",
           "blob": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json",
+          "blob": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -21748,7 +21783,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "52469b127cacd229e8d6cee6a34d7d7e3949237a",
+          "blob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
           "kind": "runtime"
         },
         {
@@ -21763,7 +21798,7 @@
         },
         {
           "path": "history-village-core.js",
-          "blob": "8a978be74cc1232f73db1f96a930a04a4da45f39",
+          "blob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
           "kind": "runtime"
         },
         {
@@ -21905,6 +21940,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-modern-814-817-2012-presidential-cache-scope-compatibility.json",
           "blob": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json",
+          "blob": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -22231,7 +22271,7 @@
         },
         {
           "path": "history-villages.js",
-          "blob": "52469b127cacd229e8d6cee6a34d7d7e3949237a",
+          "blob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
           "kind": "runtime"
         },
         {
@@ -22246,7 +22286,7 @@
         },
         {
           "path": "history-village-core.js",
-          "blob": "8a978be74cc1232f73db1f96a930a04a4da45f39",
+          "blob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
           "kind": "runtime"
         },
         {
@@ -22388,6 +22428,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-modern-814-817-2012-presidential-cache-scope-compatibility.json",
           "blob": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json",
+          "blob": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -32270,7 +32315,7 @@
         {
           "path": "history-coverage.js",
           "kind": "runtime",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "path": "history-early-seat-map.js",
@@ -32411,6 +32456,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -33016,7 +33066,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -33193,6 +33243,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -33316,7 +33371,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -33408,6 +33463,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -33530,7 +33590,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -33622,6 +33682,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -33737,7 +33802,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -33829,6 +33894,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -33927,7 +33997,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -33984,6 +34054,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -34234,7 +34309,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -34331,6 +34406,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -34438,12 +34518,12 @@
         },
         {
           "path": "assets/history-by-elections.json",
-          "blob": "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
           "kind": "production"
         },
         {
           "path": "history-by-election-core.js",
-          "blob": "c2f5b22f11601dc23b7d69c8ebc41797e4725e9b",
+          "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
           "kind": "runtime"
         },
         {
@@ -34454,6 +34534,11 @@
         {
           "path": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
           "blob": "be267727f01ffc449b5d48b8f2bc68c03d6c73ac",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json",
+          "blob": "f10cb2ddef80350e3fc96d9ab20d59c07e2ba997",
           "kind": "audit"
         }
       ],
@@ -34762,7 +34847,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -34864,6 +34949,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -35150,7 +35240,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -35252,6 +35342,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -35504,7 +35599,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -35606,6 +35701,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -35836,7 +35936,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -35938,6 +36038,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -36166,7 +36271,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -36268,6 +36373,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -36504,7 +36614,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -36606,6 +36716,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -36832,7 +36947,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -36934,6 +37049,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -37099,7 +37219,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -37226,6 +37346,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -37441,7 +37566,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -37568,6 +37693,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -37761,7 +37891,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -37883,6 +38013,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -38068,7 +38203,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -38190,6 +38325,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -38357,7 +38497,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -38479,6 +38619,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -38658,7 +38803,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -38780,6 +38925,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -38945,7 +39095,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -39067,6 +39217,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -39232,7 +39387,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -39354,6 +39509,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -39514,12 +39674,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -39661,6 +39821,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -39761,12 +39931,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -39908,6 +40078,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -40066,12 +40246,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -40223,6 +40403,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -40437,12 +40627,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -40594,6 +40784,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -40684,12 +40884,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -40836,6 +41036,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -40924,12 +41134,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -41076,6 +41286,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -41168,12 +41388,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -41320,6 +41540,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -41410,12 +41640,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -41562,6 +41792,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -41654,12 +41894,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -41806,6 +42046,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -41894,12 +42144,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -42041,6 +42291,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -42129,12 +42389,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -42281,6 +42541,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -42371,12 +42641,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -42518,6 +42788,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -42606,12 +42886,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -42753,6 +43033,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -42841,12 +43131,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -42988,6 +43278,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -43078,12 +43378,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -43230,6 +43530,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -43339,7 +43649,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -43411,6 +43721,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -43525,7 +43840,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -43597,6 +43912,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -43768,7 +44088,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -43840,6 +44160,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -43951,7 +44276,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -44033,6 +44358,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -44299,7 +44629,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -44371,6 +44701,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -44464,7 +44799,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -44536,6 +44871,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -44630,7 +44970,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -44702,6 +45042,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -45151,12 +45496,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -45238,6 +45583,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -45346,12 +45701,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -45428,6 +45783,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -45542,12 +45907,12 @@
         },
         {
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
           "kind": "runtime"
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -45629,6 +45994,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -45722,12 +46097,12 @@
         },
         {
           "path": "assets/history-by-elections.json",
-          "blob": "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
           "kind": "production"
         },
         {
           "path": "history-by-election-core.js",
-          "blob": "c2f5b22f11601dc23b7d69c8ebc41797e4725e9b",
+          "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
           "kind": "runtime"
         },
         {
@@ -45764,6 +46139,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-1402-generated-queue-scope-retention.json",
           "blob": "8ab83c62dc3fa68bba7767cea5d75fe1905a50d9"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-by-election-source-replay-five-receipt-scope-compatibility.json",
+          "blob": "f10cb2ddef80350e3fc96d9ab20d59c07e2ba997",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -45897,7 +46277,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -45974,6 +46354,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -46095,7 +46480,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -46172,6 +46557,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -46323,7 +46713,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -46400,6 +46790,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -46515,7 +46910,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -46592,6 +46987,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -46750,7 +47150,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -46827,6 +47227,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -46958,7 +47363,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -47045,6 +47450,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -47176,7 +47586,7 @@
         },
         {
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
           "kind": "runtime"
         },
         {
@@ -47258,6 +47668,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -47663,7 +48078,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -47734,6 +48149,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -47961,7 +48381,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -48032,6 +48452,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -48259,7 +48684,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -48330,6 +48755,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -48557,7 +48987,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -48628,6 +49058,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -48855,7 +49290,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -48926,6 +49361,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -49153,7 +49593,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -49224,6 +49664,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -49451,7 +49896,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -49522,6 +49967,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -49661,7 +50111,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -49732,6 +50182,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -49869,7 +50324,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -49945,6 +50400,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -50080,7 +50540,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -50151,6 +50611,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -50282,7 +50747,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -50353,6 +50818,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -50487,7 +50957,7 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
@@ -50507,7 +50977,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -50583,6 +51053,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -50717,7 +51197,7 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
@@ -50737,7 +51217,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -50813,6 +51293,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -50942,7 +51432,7 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
@@ -50962,7 +51452,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -51038,6 +51528,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -51172,7 +51672,7 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
@@ -51192,7 +51692,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -51268,6 +51768,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -51397,7 +51907,7 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
@@ -51417,7 +51927,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -51493,6 +52003,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -51636,7 +52156,7 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
@@ -51656,7 +52176,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -51732,6 +52252,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -51881,7 +52411,7 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
@@ -51901,7 +52431,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -51977,6 +52507,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -52121,7 +52661,7 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
@@ -52141,7 +52681,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -52217,6 +52757,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -52368,7 +52918,7 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
@@ -52388,7 +52938,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -52464,6 +53014,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -52618,7 +53178,7 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
@@ -52638,7 +53198,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -52714,6 +53274,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -52832,7 +53402,7 @@
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -52883,6 +53453,11 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
         }
       ],
       "review": {
@@ -53043,12 +53618,12 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -53089,6 +53664,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -53240,12 +53825,12 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -53286,6 +53871,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -53450,12 +54045,12 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -53496,6 +54091,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -53676,12 +54281,12 @@
         {
           "kind": "runtime",
           "path": "history-local.js",
-          "blob": "102ebbda962a57eae11ff3438c1f006e717533fb"
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a"
         },
         {
           "kind": "runtime",
           "path": "history-coverage.js",
-          "blob": "0a1170e493886cb4135897972dd8e957c8af89e2"
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3"
         },
         {
           "kind": "audit",
@@ -53722,6 +54327,16 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261227-yilan-post-election-ui-year-guard-replay.json",
           "blob": "1ce40181b529c7eed601b365191b385794b13454"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+          "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-to-next-32-history-local-receipt-scope-compatibility.json",
+          "blob": "e2e3e71d6c20da42df22f8f07899a62cd71099d6",
+          "kind": "audit"
         }
       ],
       "release": {
@@ -53738,6 +54353,402 @@
       "exclusions": [
         "106 original candidate rows (69 overlap #197), 72 mayor township vote cells, 12 district textual scopes. Exact initial results and row-level fields; separate 1998 council source unknown and other genuine geography/boundary pending.",
         "No new data, maps or closure; no full newly read per-page original, no infer unknown votes, no legal boundary or personal tenure promotion."
+      ]
+    },
+    {
+      "number": 236,
+      "head": "6da22fb429fc7f7bdf0adf0f8b77a76dc1d1d7f6",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史研究原范围复用审核）",
+      "reviewId": "20261227-closed-236-actual-adoption-replay",
+      "reviewedAtMain": "77def24380aaa76a40ca069b4cbea23a9ec964b6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Merged",
+      "classification": "previously_adopted_original_narrow_scope_current_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:236:original-delivery"
+      ],
+      "remaining": [
+        "bafc44f17f1ca83667eaddca",
+        "1805d1a76dc28ce76a929923",
+        "22a31eb4bd5b07b480320b3a",
+        "269dc32fcb01b655a1610367",
+        "6b714f87d05449c085851640",
+        "6ddd25b34ffdabd7e6c9098b",
+        "78824af681574617a800a99e",
+        "b3c07713ada5e6dc976aaa84",
+        "cb28a77c16a9604d03b91722",
+        "1e3ed2d9b0d2b6dab4de522d"
+      ],
+      "retainedTaskKeys": [
+        "bafc44f17f1ca83667eaddca",
+        "1805d1a76dc28ce76a929923",
+        "22a31eb4bd5b07b480320b3a",
+        "269dc32fcb01b655a1610367",
+        "6b714f87d05449c085851640",
+        "6ddd25b34ffdabd7e6c9098b",
+        "78824af681574617a800a99e",
+        "b3c07713ada5e6dc976aaa84",
+        "cb28a77c16a9604d03b91722",
+        "1e3ed2d9b0d2b6dab4de522d"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/1990-penghu-lu-gender-adjudication.md",
+          "blob": "e72ad54de161617fe2a7f8971ec120478d77ae83",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json",
+          "blob": "5cec4b7a17545e8e1f584cec0b13b6f5148c8983",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/verify.py",
+          "blob": "295bf5e0621c05aabbcedd5df79c9b5b89cd1f9a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/penghu-1990-review.json",
+          "blob": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+          "blob": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+          "blob": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9",
+          "kind": "evidence"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "95ca840e545df53c28aa14efea39cf425102b9c3",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-236-238-249-adoption-scope-replay.json",
+          "blob": "8e602c485b6202c33c4b8419b0589f12d6ef150a",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1401,
+        "releaseHead": "69107d94a570a355808cfa6b11c4a4c6cfe8b07b",
+        "mergeSha": "77def24380aaa76a40ca069b4cbea23a9ec964b6",
+        "regressionRun": 52032018428,
+        "visualRun": 52032018334,
+        "pagesRun": 52033861506,
+        "verifyLiveRun": 52033863086,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-236-238-249-adoption-scope-replay.json",
+      "exclusions": [
+        "Four original pinned sources re-fetched exact, includes 2005 official bulletin. Direct judicial same-sex evidence URL read but body hash not previously pinned; no new claim. Original male registration conflict preserved; only gender already formally adopted, no new values, no complete original 1990 roster/source or boundary."
+      ]
+    },
+    {
+      "number": 238,
+      "head": "b457b4f3f75821ace9a1570ec6ead3e22ff5ebc2",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史研究原范围复用审核）",
+      "reviewId": "20261227-closed-238-actual-adoption-replay",
+      "reviewedAtMain": "77def24380aaa76a40ca069b4cbea23a9ec964b6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Merged",
+      "classification": "previously_adopted_partial_archive_scope_direct_mailiao_only",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:238:original-delivery"
+      ],
+      "remaining": [
+        "c6f7b7cd81d6db9167c88da5",
+        "771d8130bb3ff29df4b27abe",
+        "83ba7f0aaba63a5e524cb222",
+        "9122c4c321ad7de9b1338941",
+        "d25e28fae57721281108b982",
+        "e74737a34ef0603cd780599a",
+        "ef5033f179d33270bcc38e64",
+        "89344e1c11a09e16a0ba4caf",
+        "c10609e149b901169d340a19"
+      ],
+      "retainedTaskKeys": [
+        "c6f7b7cd81d6db9167c88da5",
+        "771d8130bb3ff29df4b27abe",
+        "83ba7f0aaba63a5e524cb222",
+        "9122c4c321ad7de9b1338941",
+        "d25e28fae57721281108b982",
+        "e74737a34ef0603cd780599a",
+        "ef5033f179d33270bcc38e64",
+        "89344e1c11a09e16a0ba4caf",
+        "c10609e149b901169d340a19"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/1990-yunlin-townships-yearbooks.md",
+          "blob": "595c65e83aba836097bad88a53b78cddcc2f1b7b",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json",
+          "blob": "24d1f51c08754b2b5ac695c6cbee26a17ff8b311",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-yunlin-townships-yearbooks/verify.py",
+          "blob": "d353eb32130887868c23c7e01eaf929d2ebc0a79",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+          "blob": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json",
+          "blob": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+          "blob": "2d26ae0d0ed13999b65565e697588fc79eb370e1",
+          "kind": "evidence"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "95ca840e545df53c28aa14efea39cf425102b9c3",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-236-238-249-adoption-scope-replay.json",
+          "blob": "8e602c485b6202c33c4b8419b0589f12d6ef150a",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1401,
+        "releaseHead": "69107d94a570a355808cfa6b11c4a4c6cfe8b07b",
+        "mergeSha": "77def24380aaa76a40ca069b4cbea23a9ec964b6",
+        "regressionRun": 52032018428,
+        "visualRun": 52032018334,
+        "pagesRun": 52033861506,
+        "verifyLiveRun": 52033863086,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-236-238-249-adoption-scope-replay.json",
+      "exclusions": [
+        "Four reported local winners and four Si-Hu profile totals already adopted in archive. Three other township original values missing, Linnei only term evidence. Three fresh official URLs inaccessible (403/503); Mailiao exact member independently retrieved. No direct source-validation promotion, no formal county total or individual votes. No new data."
+      ]
+    },
+    {
+      "number": 249,
+      "head": "379e90224543468aee64d307f80009cf808f2d68",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史研究原范围复用审核）",
+      "reviewId": "20261227-closed-249-actual-adoption-replay",
+      "reviewedAtMain": "77def24380aaa76a40ca069b4cbea23a9ec964b6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Merged",
+      "classification": "previously_adopted_original_narrow_scope_current_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:249:original-delivery"
+      ],
+      "remaining": [
+        "village:by:council:2007-12-22:台中市:7"
+      ],
+      "retainedTaskKeys": [
+        "village:by:council:2007-12-22:台中市:7"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/2007-taichung-council-by-election-d7-geography.md",
+          "blob": "ee9f879467d743dd52a3e4f0509cf3da7aff7de9",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/registered-by-administrative-unit.csv",
+          "blob": "8bf19125cdbadc4fc5cf4e3a89c5abe7fb35a8dc",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/returns.csv",
+          "blob": "a084d1bc40e6a806352431db7d86430c7e95b59e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/source.json",
+          "blob": "01ad0bd4a6023323b42970dad1fefeda6ce2ea69",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2007-taichung-council-by-election-d7-geography/verify.py",
+          "blob": "3b6ee305fc0518eda1507c5472749b84743ee906",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-236-238-249-adoption-scope-replay.json",
+          "blob": "8e602c485b6202c33c4b8419b0589f12d6ef150a",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1401,
+        "releaseHead": "69107d94a570a355808cfa6b11c4a4c6cfe8b07b",
+        "mergeSha": "77def24380aaa76a40ca069b4cbea23a9ec964b6",
+        "regressionRun": 52032018428,
+        "visualRun": 52032018334,
+        "pagesRun": 52033861506,
+        "verifyLiveRun": 52033863086,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-236-238-249-adoption-scope-replay.json",
+      "exclusions": [
+        "Joint 中西區 source label and 14+83 individual registration electorate counts only. Joint ballots13 and votes11/2 retained unsplit; no legal geometry, village, or precinct mapping. No new values."
       ]
     }
   ],

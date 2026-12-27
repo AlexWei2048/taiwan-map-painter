@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "base": "fb6be98e49560d57a3de4071ded33d395230a847",
+  "prior_legacy_archive_base": "5dbdc1d5d8c39f84c97a9eec367f80c586dfda90",
+  "prior_legacy_archive_canonical_json_sha256": "692210b939a63883e5143ec1cdeb555ca2c88b220540222644d7fcc39eb21e13",
+  "new_legacy_asset_blob": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+  "scope": "1994 original Tainan county regional council only",
+  "changed_runtime_count": 4,
+  "old_new_runtime_candidates": 2167,
+  "actual_runtime_comparison": {
+    "matches": [
+      [
+        "1994-council-counties:台南县:regional:第3选举区:7",
+        "楊麗玉",
+        null,
+        false,
+        false,
+        8024
+      ],
+      [
+        "1994-council-counties:台南县:regional:第9选举区:17",
+        "陳特清",
+        null,
+        false,
+        false,
+        6487
+      ],
+      [
+        "1994-council-counties:台南县:regional:第10选举区:2",
+        "施重男",
+        null,
+        false,
+        false,
+        7205
+      ],
+      [
+        "1994-council-counties:台南县:regional:第10选举区:4",
+        "王敏星",
+        null,
+        false,
+        false,
+        7429
+      ]
+    ],
+    "exact": true,
+    "trend": true
+  },
+  "negative_guards": [
+    "missing target proof",
+    "true target field",
+    "wrong original votes",
+    "wrong secondary fingerprint",
+    "wrong candidate identity"
+  ],
+  "five_negative_guards_passed": true,
+  "prior_legacy_cache_suffix": "keelung1994-wu-baoyu-v1",
+  "new_legacy_cache_suffix": "keelung1994-wu-baoyu-v1-tainan1994-four-biographies-v1",
+  "aggregate_trend_source_version_unchanged": true,
+  "performed": "Evaluated actual old and new full history-local modules using V8 with real OpenCC, history query cache, Jianshi and all 1993, 1994, 1998, 2002 requested exact repository assets. Old and new full runtime JSON identical after resetting only four incumbent fields/sources and their four row flags. Not release/deployment or native CI receipt.",
+  "retained": "63 unknown county candidates including 林丁燦; previous raw scope, votes, seats, official names, party and gender untouched; aggregate trend source unchanged; no claim of additional geographical coverage."
+}

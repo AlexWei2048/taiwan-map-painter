@@ -26953,7 +26953,16 @@
               "locator": "2014 公报 PDF 1页，第8区1号，候选人自报经历第1项",
               "reportedTerms": "14、15、16、17",
               "scope": "later service only; not initial election result",
-              "mainReview": "PDF text and page image"
+              "mainReview": "PDF text and page image",
+              "independentReview": {
+                "date": "2026-12-27",
+                "evidenceReport": "reports/research-handoffs/20261227-open-pr-423-561-664-original-replay.json",
+                "sha256": "6a6c1865bdfc2758dcdce8d21cad523d72e6f2ca776cd57c8467c561a8683e0c",
+                "bytes": 1503476,
+                "pdfPage": 1,
+                "retrieval": "HTTP 200 direct PDF; independent page-text read",
+                "scope": "later self-reported service only, not original 1999 election result"
+              }
             },
             "winnerSourceStatus": "official-council-supplemental-announcement-crosschecked",
             "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json",
@@ -27058,7 +27067,38 @@
             "winnerSourceStatus": "official-council-supplemental-announcement-crosschecked",
             "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json",
             "winnerSourceReplayed": "https://web.archive.org/web/20220621024754/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
-            "winnerSourcePrior": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865"
+            "winnerSourcePrior": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+            "laterServiceCorroboration": {
+              "researchPR": 664,
+              "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/098%E5%B9%B4/23%E5%B1%8F%E6%9D%B1%E7%B8%A3/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC7%E9%81%B8%E8%89%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+              "locator": "2009-12-05第17届选举公报第1页，第7选区2号经历栏",
+              "reportedTerms": "14、16",
+              "scope": "later service only; not initial election result",
+              "mainReview": "independently fetched official 2009 bulletin, PDF text and page image reviewed",
+              "independentReview": {
+                "date": "2026-12-27",
+                "evidenceReport": "reports/research-handoffs/20261227-open-pr-423-561-664-original-replay.json",
+                "sha256": "5b299bfc57cd72752b168e892fa90d7194114fa0613bb5425599710c472c12ef",
+                "bytes": 1663265,
+                "pdfPage": 1,
+                "retrieval": "HTTP 200 direct PDF",
+                "laterTermReplacement": [
+                  {
+                    "source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=8",
+                    "sha256": "c2b559ac26b50081b548037dc4bf162a9290b4aab355daf0fec6b9f4a7c36d9c",
+                    "bytes": 376017,
+                    "pdfPage": 8
+                  },
+                  {
+                    "source": "https://web.cec.gov.tw/api/file/52ec8164-5fcc-4c2f-9790-a409c25c9523.pdf#page=3",
+                    "sha256": "030a4d1de1fda686a6fb2dbb0b3e15ee5a2f3f1e38e620673792713780b9abbf",
+                    "bytes": 285155,
+                    "pdfPage": 3
+                  }
+                ],
+                "not1999Notice": true
+              }
+            }
           }
         ],
         "winnerAdjudication": {
@@ -27186,7 +27226,16 @@
               "locator": "2014 公报 PDF 1页，第5区5号，候选人自报经历第3项",
               "reportedTerms": "14、16、17",
               "scope": "later service only; not initial election result",
-              "mainReview": "PDF text; screenshot failed"
+              "mainReview": "PDF text; screenshot failed",
+              "independentReview": {
+                "date": "2026-12-27",
+                "evidenceReport": "reports/research-handoffs/20261227-open-pr-423-561-664-original-replay.json",
+                "sha256": "175526d3db072319f0111f92590a32c73b592430097057d1897c9cf539150dd0",
+                "bytes": 1152634,
+                "pdfPage": 1,
+                "retrieval": "HTTP 200 direct PDF; independent page-text read",
+                "scope": "later self-reported service only, not original 1999 election result"
+              }
             },
             "winnerSourceStatus": "official-council-supplemental-announcement-crosschecked",
             "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-pingtung-council-by-election-winner-replay.json",
@@ -29100,7 +29149,17 @@
           "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_02.jpg",
           "corroboration": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
           "evidenceReport": "sources/history-expansion/research/20261208-penghu1993-electorate/evidence.json",
-          "researchPR": 423
+          "researchPR": 423,
+          "independentReview": {
+            "date": "2026-12-27",
+            "evidenceReport": "reports/research-handoffs/20261227-open-pr-423-561-664-original-replay.json",
+            "originalsVerified": 3,
+            "printedRowsVerified": 107,
+            "printedCandidateVoteObservations": 214,
+            "countyTownElectorateDiscrepancy": 270,
+            "officialSignedReturnLocated": false,
+            "scope": "original newspaper and county gazetteer exact retained fingerprints; no denominator or candidate-vote promotion"
+          }
         }
       },
       "partial_town_results": [

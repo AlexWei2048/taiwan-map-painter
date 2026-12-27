@@ -1,0 +1,1108 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-27",
+  "baseCommit": "3a9469653a562bb6baa1a0eda607f18e0aaa97ce",
+  "actualPublishedBase": "77def24380aaa76a40ca069b4cbea23a9ec964b6",
+  "sourcePRs": [
+    {
+      "number": 423,
+      "head": "2270dbbb7886f5de59e91e360c05da9b410d799e",
+      "closureApproved": false
+    },
+    {
+      "number": 561,
+      "head": "fdbcf4ef8a5d9f87bf6aa1c19b22d008d5e049ee",
+      "closureApproved": false
+    },
+    {
+      "number": 664,
+      "head": "5efbb61f28fb045fd465558e5d4c65f9bf44b539",
+      "closureApproved": false
+    }
+  ],
+  "sourceVerification": {
+    "penghu1993": [
+      {
+        "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_02.jpg",
+        "key": "press2",
+        "bytes": 9169847,
+        "sha256": "7ac5c27d8e4fab46e50fc4efd409bd50793e8ee77a695a452cb2f72e41d78606",
+        "http": 200,
+        "exactPreviousFingerprint": true
+      },
+      {
+        "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_03.jpg",
+        "key": "press3",
+        "bytes": 8307099,
+        "sha256": "99b62eb981528f70071c109fb776258a1b68ad4ecf4fb058dbfbf22904d6799d",
+        "http": 200,
+        "exactPreviousFingerprint": true
+      },
+      {
+        "source": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+        "key": "countyGazette",
+        "bytes": 256060,
+        "sha256": "e451430e61d1f62df2119f9d287fc3dc408b800604696e83f1c6c85f0dbc9014",
+        "http": 200,
+        "exactPreviousFingerprint": true
+      }
+    ],
+    "penghuReplay": "PASS: 107 distinct printed rows, 214 vote observations, 12 town controls, 2 county candidate controls, 270 electorate discrepancy retained",
+    "pingtung1999": [
+      {
+        "district": 5,
+        "corroboration": {
+          "researchPR": 561,
+          "source": "https://eebulletin.cec.gov.tw/103/14%E5%B1%8F%E6%9D%B1%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC05%E3%80%8106%E3%80%8107%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+          "locator": "2014 公报 PDF 1页，第5区5号，候选人自报经历第3项",
+          "reportedTerms": "14、16、17",
+          "scope": "later service only; not initial election result",
+          "mainReview": "PDF text; screenshot failed",
+          "independentReview": {
+            "date": "2026-12-27",
+            "evidenceReport": "reports/research-handoffs/20261227-open-pr-423-561-664-original-replay.json",
+            "sha256": "175526d3db072319f0111f92590a32c73b592430097057d1897c9cf539150dd0",
+            "bytes": 1152634,
+            "pdfPage": 1,
+            "retrieval": "HTTP 200 direct PDF; independent page-text read",
+            "scope": "later self-reported service only, not original 1999 election result"
+          }
+        }
+      },
+      {
+        "district": 7,
+        "corroboration": {
+          "researchPR": 664,
+          "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/098%E5%B9%B4/23%E5%B1%8F%E6%9D%B1%E7%B8%A3/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC7%E9%81%B8%E8%89%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+          "locator": "2009-12-05第17届选举公报第1页，第7选区2号经历栏",
+          "reportedTerms": "14、16",
+          "scope": "later service only; not initial election result",
+          "mainReview": "independently fetched official 2009 bulletin, PDF text and page image reviewed",
+          "independentReview": {
+            "date": "2026-12-27",
+            "evidenceReport": "reports/research-handoffs/20261227-open-pr-423-561-664-original-replay.json",
+            "sha256": "5b299bfc57cd72752b168e892fa90d7194114fa0613bb5425599710c472c12ef",
+            "bytes": 1663265,
+            "pdfPage": 1,
+            "retrieval": "HTTP 200 direct PDF",
+            "laterTermReplacement": [
+              {
+                "source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=8",
+                "sha256": "c2b559ac26b50081b548037dc4bf162a9290b4aab355daf0fec6b9f4a7c36d9c",
+                "bytes": 376017,
+                "pdfPage": 8
+              },
+              {
+                "source": "https://web.cec.gov.tw/api/file/52ec8164-5fcc-4c2f-9790-a409c25c9523.pdf#page=3",
+                "sha256": "030a4d1de1fda686a6fb2dbb0b3e15ee5a2f3f1e38e620673792713780b9abbf",
+                "bytes": 285155,
+                "pdfPage": 3
+              }
+            ],
+            "not1999Notice": true
+          }
+        }
+      },
+      {
+        "district": 8,
+        "corroboration": {
+          "researchPR": 561,
+          "source": "https://eebulletin.cec.gov.tw/103/14%E5%B1%8F%E6%9D%B1%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC08%E3%80%8109%E3%80%8110%E3%80%8111%E3%80%8112%E3%80%8113%E3%80%8114%E3%80%8115%E3%80%8116%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+          "locator": "2014 公报 PDF 1页，第8区1号，候选人自报经历第1项",
+          "reportedTerms": "14、15、16、17",
+          "scope": "later service only; not initial election result",
+          "mainReview": "PDF text and page image",
+          "independentReview": {
+            "date": "2026-12-27",
+            "evidenceReport": "reports/research-handoffs/20261227-open-pr-423-561-664-original-replay.json",
+            "sha256": "6a6c1865bdfc2758dcdce8d21cad523d72e6f2ca776cd57c8467c561a8683e0c",
+            "bytes": 1503476,
+            "pdfPage": 1,
+            "retrieval": "HTTP 200 direct PDF; independent page-text read",
+            "scope": "later self-reported service only, not original 1999 election result"
+          }
+        }
+      }
+    ],
+    "d9": {
+      "primary": "https://ianthro.ioe.sinica.edu.tw/wp-content/uploads/2018/05/etf025-003.pdf",
+      "http": 401,
+      "alternate": "https://www.titic.cip.gov.tw/public/order/1060111000002/text/%E7%94%B3%E8%AB%8B%E6%9B%B8%E8%A1%A8.pdf#page=10",
+      "alternateHTTP": 403,
+      "searchIndexFootnoteSupportsTerms": "14,15",
+      "claim": "index clue only; not new proof or new adoption"
+    }
+  },
+  "runtime": {
+    "oldManifest": "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+    "newManifest": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+    "core": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+    "validationErrorsBefore": [],
+    "validationErrorsAfter": [],
+    "checks": [
+      {
+        "id": "by:mayor:1993-02-27:澎湖县:all",
+        "candidateRowsExact": true,
+        "overviewMetricsExact": true,
+        "overviewMetrics": {
+          "registeredVoters": null,
+          "ballotsCast": 41035,
+          "validVotes": 40384,
+          "invalidVotes": 651,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": null,
+          "candidateCount": 2,
+          "electedCount": 1
+        },
+        "partialRowsFieldExact": true,
+        "mapStatusUnchanged": true
+      },
+      {
+        "id": "by:council:1999-09-26:屏东县:5",
+        "candidateRowsExact": true,
+        "overviewMetricsExact": true,
+        "overviewMetrics": {
+          "registeredVoters": null,
+          "ballotsCast": null,
+          "validVotes": null,
+          "invalidVotes": null,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": null,
+          "candidateCount": null,
+          "electedCount": null
+        },
+        "partialRowsFieldExact": true,
+        "mapStatusUnchanged": true
+      },
+      {
+        "id": "by:council:1999-09-26:屏东县:7",
+        "candidateRowsExact": true,
+        "overviewMetricsExact": true,
+        "overviewMetrics": {
+          "registeredVoters": null,
+          "ballotsCast": null,
+          "validVotes": null,
+          "invalidVotes": null,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": null,
+          "candidateCount": null,
+          "electedCount": null
+        },
+        "partialRowsFieldExact": true,
+        "mapStatusUnchanged": true
+      },
+      {
+        "id": "by:council:1999-09-26:屏东县:8",
+        "candidateRowsExact": true,
+        "overviewMetricsExact": true,
+        "overviewMetrics": {
+          "registeredVoters": null,
+          "ballotsCast": null,
+          "validVotes": null,
+          "invalidVotes": null,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": null,
+          "candidateCount": null,
+          "electedCount": null
+        },
+        "partialRowsFieldExact": true,
+        "mapStatusUnchanged": true
+      },
+      {
+        "id": "by:council:1999-09-26:屏东县:9",
+        "candidateRowsExact": true,
+        "overviewMetricsExact": true,
+        "overviewMetrics": {
+          "registeredVoters": null,
+          "ballotsCast": null,
+          "validVotes": null,
+          "invalidVotes": null,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": null,
+          "candidateCount": null,
+          "electedCount": null
+        },
+        "partialRowsFieldExact": true,
+        "mapStatusUnchanged": true
+      }
+    ],
+    "metadataOnly": true,
+    "untouchedContestCount": 169,
+    "changedContests": [
+      "by:mayor:1993-02-27:澎湖县:all",
+      "by:council:1999-09-26:屏东县:5",
+      "by:council:1999-09-26:屏东县:7",
+      "by:council:1999-09-26:屏东县:8"
+    ]
+  },
+  "retainedQueues": {
+    "byElection": {
+      "path": "reports/by-election-backfill-queue.json",
+      "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "records": [
+        {
+          "taskId": "by:council:1999-09-26:屏东县:5#tickets",
+          "nature": "by-election",
+          "contestId": "by:council:1999-09-26:屏东县:5",
+          "year": 1999,
+          "date": "1999-09-26",
+          "office": "council",
+          "county": "屏东县",
+          "district": "第5选区",
+          "field": "tickets",
+          "priority": 1,
+          "missingCount": null,
+          "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
+          "research": {
+            "date": "2026-12-08",
+            "state": "pending",
+            "findings": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 已录2名。",
+            "sources": [
+              "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+              "https://web.cec.gov.tw/api/file/9f07a6fd-5435-42a6-84b1-12010718c3fc.pdf#page=1",
+              "https://data.cec.gov.tw/選舉資料庫/votedata.zip"
+            ],
+            "acceptance": "仍需正式公告与完整票表对账，未关闭。"
+          },
+          "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:council:1999-09-26:屏东县:7#tickets",
+          "nature": "by-election",
+          "contestId": "by:council:1999-09-26:屏东县:7",
+          "year": 1999,
+          "date": "1999-09-26",
+          "office": "council",
+          "county": "屏东县",
+          "district": "第7选区",
+          "field": "tickets",
+          "priority": 1,
+          "missingCount": null,
+          "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
+          "research": {
+            "date": "2026-12-08",
+            "state": "pending",
+            "findings": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 已录1名。",
+            "sources": [
+              "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+              "https://web.cec.gov.tw/api/file/9f07a6fd-5435-42a6-84b1-12010718c3fc.pdf#page=1",
+              "https://data.cec.gov.tw/選舉資料庫/votedata.zip"
+            ],
+            "acceptance": "仍需正式公告与完整票表对账，未关闭。"
+          },
+          "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:council:1999-09-26:屏东县:8#tickets",
+          "nature": "by-election",
+          "contestId": "by:council:1999-09-26:屏东县:8",
+          "year": 1999,
+          "date": "1999-09-26",
+          "office": "council",
+          "county": "屏东县",
+          "district": "第8选区",
+          "field": "tickets",
+          "priority": 1,
+          "missingCount": null,
+          "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
+          "research": {
+            "date": "2026-12-08",
+            "state": "pending",
+            "findings": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 已录1名。",
+            "sources": [
+              "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+              "https://web.cec.gov.tw/api/file/9f07a6fd-5435-42a6-84b1-12010718c3fc.pdf#page=1",
+              "https://data.cec.gov.tw/選舉資料庫/votedata.zip"
+            ],
+            "acceptance": "仍需正式公告与完整票表对账，未关闭。"
+          },
+          "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:council:1999-09-26:屏东县:9#tickets",
+          "nature": "by-election",
+          "contestId": "by:council:1999-09-26:屏东县:9",
+          "year": 1999,
+          "date": "1999-09-26",
+          "office": "council",
+          "county": "屏东县",
+          "district": "第9选区",
+          "field": "tickets",
+          "priority": 1,
+          "missingCount": null,
+          "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
+          "research": {
+            "date": "2026-12-08",
+            "state": "pending",
+            "findings": "2026-12-08：中选会第264次会议纪录确认本区当选公告备查；研究交接转录第14届屏东县议会概况表及宣誓记载，原网页本轮未能独立复阅，故仅录部分人名、由同地区1998/2002原始资料交叉支持的性别及报道当选线索，不确认正式当选、现任、应补名额、号次、推荐党籍或票数；完整票表任务保留。 已录1名。",
+            "sources": [
+              "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+              "https://web.cec.gov.tw/api/file/9f07a6fd-5435-42a6-84b1-12010718c3fc.pdf#page=1",
+              "https://data.cec.gov.tw/選舉資料庫/votedata.zip"
+            ],
+            "acceptance": "仍需正式公告与完整票表对账，未关闭。"
+          },
+          "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:mayor:1993-02-27:澎湖县:all#primary-source",
+          "nature": "by-election",
+          "contestId": "by:mayor:1993-02-27:澎湖县:all",
+          "year": 1993,
+          "date": "1993-02-27",
+          "office": "mayor",
+          "county": "澎湖县",
+          "district": "澎湖县",
+          "field": "primary-source",
+          "priority": 2,
+          "missingCount": null,
+          "source": "https://jestw.nccu.edu.tw/uploads/paper/tw/11-2%E8%94%A1%E6%98%8E%E6%83%A0.pdf#page=13",
+          "research": {
+            "date": "2026-12-08",
+            "state": "pending",
+            "findings": "1993-02-28《建国日报》第2版所载县级选举人数63,902与县志县栏一致，实投41,035、无效651及候选票40,384闭合，原印64.22%可复算；六乡合计64,172仍差270人。县级63,902及64.22%作为待原件复核的县级资料单列，不用来覆盖乡级值或认定正式分母。原报及县志原图本轮无法重新打开，沿用研究转录及指纹。",
+            "sources": [
+              "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+              "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_095.jpg",
+              "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
+              "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_02.jpg",
+              "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_03.jpg"
+            ],
+            "acceptance": "取得县选委会正式开票统计，定位乡级270人差额；县级同期报道与县志一致，仍不关闭正式原表及分乡任务。",
+            "researchPR": 423,
+            "evidenceReport": "sources/history-expansion/research/20261208-penghu1993-electorate/evidence.json"
+          },
+          "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:mayor:1993-02-27:澎湖县:all#turnout",
+          "nature": "by-election",
+          "contestId": "by:mayor:1993-02-27:澎湖县:all",
+          "year": 1993,
+          "date": "1993-02-27",
+          "office": "mayor",
+          "county": "澎湖县",
+          "district": "澎湖县",
+          "field": "turnout",
+          "priority": 2,
+          "missingCount": null,
+          "source": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+          "research": {
+            "date": "2026-12-08",
+            "state": "pending",
+            "findings": "1993-02-28《建国日报》第2版所载县级选举人数63,902与县志县栏一致，实投41,035、无效651及候选票40,384闭合，原印64.22%可复算；六乡合计64,172仍差270人。县级63,902及64.22%作为待原件复核的县级资料单列，不用来覆盖乡级值或认定正式分母。原报及县志原图本轮无法重新打开，沿用研究转录及指纹。",
+            "sources": [
+              "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+              "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_095.jpg",
+              "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
+              "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_02.jpg",
+              "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_03.jpg"
+            ],
+            "acceptance": "取得县选委会正式开票统计，定位乡级270人差额；县级同期报道与县志一致，仍不关闭正式原表及分乡任务。",
+            "researchPR": 423,
+            "evidenceReport": "sources/history-expansion/research/20261208-penghu1993-electorate/evidence.json"
+          },
+          "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:mayor:1993-02-27:澎湖县:all#town",
+          "nature": "by-election",
+          "contestId": "by:mayor:1993-02-27:澎湖县:all",
+          "year": 1993,
+          "date": "1993-02-27",
+          "office": "mayor",
+          "county": "澎湖县",
+          "district": "澎湖县",
+          "field": "town",
+          "priority": 3,
+          "missingCount": null,
+          "source": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
+          "research": {
+            "date": "2026-12-08",
+            "state": "pending",
+            "findings": "1993-02-28《建国日报》第2版所载县级选举人数63,902与县志县栏一致，实投41,035、无效651及候选票40,384闭合，原印64.22%可复算；六乡合计64,172仍差270人。县级63,902及64.22%作为待原件复核的县级资料单列，不用来覆盖乡级值或认定正式分母。原报及县志原图本轮无法重新打开，沿用研究转录及指纹。",
+            "sources": [
+              "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+              "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_095.jpg",
+              "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
+              "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_02.jpg",
+              "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_03.jpg"
+            ],
+            "acceptance": "取得县选委会正式开票统计，定位乡级270人差额；县级同期报道与县志一致，仍不关闭正式原表及分乡任务。",
+            "researchPR": 423,
+            "evidenceReport": "sources/history-expansion/research/20261208-penghu1993-electorate/evidence.json"
+          },
+          "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        }
+      ]
+    },
+    "villageByElection": {
+      "path": "reports/village-by-election-queue.json",
+      "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "records": [
+        {
+          "id": "village:by:council:1999-09-26:屏东县:9",
+          "office": "council",
+          "year": 1999,
+          "date": "1999-09-26",
+          "county": "屏东县",
+          "district": "第9选区",
+          "ballot": "mountain",
+          "state": "missing",
+          "expectedVillages": null,
+          "fields": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ]
+        },
+        {
+          "id": "village:by:council:1999-09-26:屏东县:8",
+          "office": "council",
+          "year": 1999,
+          "date": "1999-09-26",
+          "county": "屏东县",
+          "district": "第8选区",
+          "ballot": "plains",
+          "state": "missing",
+          "expectedVillages": null,
+          "fields": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ]
+        },
+        {
+          "id": "village:by:council:1999-09-26:屏东县:7",
+          "office": "council",
+          "year": 1999,
+          "date": "1999-09-26",
+          "county": "屏东县",
+          "district": "第7选区",
+          "ballot": "regional",
+          "state": "missing",
+          "expectedVillages": null,
+          "fields": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ]
+        },
+        {
+          "id": "village:by:council:1999-09-26:屏东县:5",
+          "office": "council",
+          "year": 1999,
+          "date": "1999-09-26",
+          "county": "屏东县",
+          "district": "第5选区",
+          "ballot": "regional",
+          "state": "missing",
+          "expectedVillages": null,
+          "fields": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ]
+        },
+        {
+          "id": "village:by:mayor:1993-02-27:澎湖县:all",
+          "office": "mayor",
+          "year": 1993,
+          "date": "1993-02-27",
+          "county": "澎湖县",
+          "district": "澎湖县",
+          "ballot": "regional",
+          "state": "missing",
+          "expectedVillages": null,
+          "fields": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ]
+        }
+      ]
+    }
+  },
+  "priorReceiptPinCandidates": [
+    {
+      "number": 86,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        }
+      ]
+    },
+    {
+      "number": 108,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        }
+      ]
+    },
+    {
+      "number": 121,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "6cda1433ef1abe87dcff601d25c184070dc18f2c"
+        }
+      ]
+    },
+    {
+      "number": 125,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08"
+        }
+      ]
+    },
+    {
+      "number": 159,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f"
+        }
+      ]
+    },
+    {
+      "number": 173,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "assets/history-by-elections.json",
+          "blob": "11950cade350eb6daa31c17dae04d8596111297e"
+        }
+      ]
+    },
+    {
+      "number": 184,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f"
+        }
+      ]
+    },
+    {
+      "number": 286,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        }
+      ]
+    },
+    {
+      "number": 314,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08"
+        }
+      ]
+    },
+    {
+      "number": 323,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "kind": "production",
+          "blob": "ac3d83886d485ff814ada3d9cd12d60a753f3846"
+        }
+      ]
+    },
+    {
+      "number": 335,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        }
+      ]
+    },
+    {
+      "number": 337,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "e623c8aa981da8cd5a02a7872965ffd1deb80f98"
+        }
+      ]
+    },
+    {
+      "number": 338,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        }
+      ]
+    },
+    {
+      "number": 343,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "1ef3fd9762c2e8374a8a030b9906b11346d43e30"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f"
+        }
+      ]
+    },
+    {
+      "number": 345,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        }
+      ]
+    },
+    {
+      "number": 365,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "a964fd54cefd4c5bc24fe538584e47673a6aad2a"
+        }
+      ]
+    },
+    {
+      "number": 396,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        }
+      ]
+    },
+    {
+      "number": 400,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        }
+      ]
+    },
+    {
+      "number": 406,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "c48f99ba74c55d8f0de49d3f96b7e5ffa11311d6"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "58fefcec98f62b106fc56f5dde678a61b4ae5f82"
+        }
+      ]
+    },
+    {
+      "number": 409,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397"
+        }
+      ]
+    },
+    {
+      "number": 410,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397"
+        }
+      ]
+    },
+    {
+      "number": 411,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397"
+        }
+      ]
+    },
+    {
+      "number": 419,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        }
+      ]
+    },
+    {
+      "number": 436,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        }
+      ]
+    },
+    {
+      "number": 453,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        }
+      ]
+    },
+    {
+      "number": 456,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        }
+      ]
+    },
+    {
+      "number": 461,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        }
+      ]
+    },
+    {
+      "number": 474,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed"
+        }
+      ]
+    },
+    {
+      "number": 476,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed"
+        }
+      ]
+    },
+    {
+      "number": 497,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08"
+        }
+      ]
+    },
+    {
+      "number": 604,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08"
+        }
+      ]
+    },
+    {
+      "number": 605,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "d23cd9f7f33a9f6390e1974bbad9c45fc3b0e74a"
+        }
+      ]
+    },
+    {
+      "number": 622,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9"
+        }
+      ]
+    },
+    {
+      "number": 624,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "ac3d83886d485ff814ada3d9cd12d60a753f3846"
+        }
+      ]
+    },
+    {
+      "number": 627,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "ac3d83886d485ff814ada3d9cd12d60a753f3846"
+        }
+      ]
+    },
+    {
+      "number": 632,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "fa010624ab18107448cd49fe86f65c33b2938ed2"
+        }
+      ]
+    },
+    {
+      "number": 637,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f"
+        }
+      ]
+    },
+    {
+      "number": 655,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "fa010624ab18107448cd49fe86f65c33b2938ed2"
+        }
+      ]
+    },
+    {
+      "number": 786,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "85a5583c77a6e4f1fbc9b2cf2edcf6607c1f9a70"
+        }
+      ]
+    },
+    {
+      "number": 790,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "a4b1da8b05f3866f421cd44d25bed6be6d2bd88c"
+        }
+      ]
+    },
+    {
+      "number": 806,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "3f618d4c61339e688f70bceaafa360d57ce19313"
+        }
+      ]
+    },
+    {
+      "number": 811,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "6cda1433ef1abe87dcff601d25c184070dc18f2c"
+        }
+      ]
+    },
+    {
+      "number": 833,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "1acd28d734804a9c6bc265db20a01dd956a49801"
+        }
+      ]
+    },
+    {
+      "number": 864,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "d1580c3ce17c8f4bbad59a3917a0905401df3f04"
+        }
+      ]
+    },
+    {
+      "number": 873,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "fef34fa967435eb7d74c7d302dcad930ddaed3f2"
+        }
+      ]
+    },
+    {
+      "number": 882,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "3f618d4c61339e688f70bceaafa360d57ce19313"
+        }
+      ]
+    },
+    {
+      "number": 883,
+      "pins": [
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "9e959532a03c88b9fc75caf510885592ac0eab5b"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "blob": "666b1230b913182730b06400d6e5db32ba5b2346"
+        }
+      ]
+    },
+    {
+      "number": 600,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+          "kind": "production"
+        }
+      ]
+    },
+    {
+      "number": 278,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "ac3d83886d485ff814ada3d9cd12d60a753f3846",
+          "kind": "production"
+        }
+      ]
+    }
+  ],
+  "claims": {
+    "newFormalVoteFields": 0,
+    "newFormalStatistics": 0,
+    "newHistoricalMaps": 0,
+    "newWinnerOrIncumbentFields": 0,
+    "remainingTaskReduction": 0,
+    "metadataProvenanceAdded": 1,
+    "existingDirectEvidenceReplayed": 5
+  },
+  "limitations": [
+    "县级选举人数63,902只作来源旁证，正式分母仍null，相差270不归乡不分摊；未获正式签章原表且107原印编号不冒充法定投开票所或村里。",
+    "1999屏东后续任职自报仅旁证，不用于核定1999当选、号次、推荐、现任或票数，也不用于正式统计/边界；2008第16届依法递补非1999公告。",
+    "D9原文及替代直接PDF无法下载，保留旧mainReview，不把检索结果当作复取。",
+    "受控PR结案不得依据此旁证；全部7 core及5 village tasks保留。"
+  ]
+}
