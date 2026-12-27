@@ -1,0 +1,1556 @@
+{
+  "schemaVersion": 1,
+  "receiptKind": "map-runtime-compatibility-and-exact-dependency-pin-delta",
+  "asOf": "2026-12-27",
+  "baseCommit": "f80164251b4e5ef1e133d1bd2d22c0dadb2e9879",
+  "candidateCommit": "58c6607a898b619571dced39cc54bd5f9f524fec",
+  "reviewLedgerPath": "reports/pr-backlog/review-cache-v1.json",
+  "reviewLedgerBaseBlob": "c44ffbbc4b2278c1de17c8ce77ad27c3ced95473",
+  "scope": "Map-only compatibility; no cache ledger update, no publication, no claim of newly verified research fields. Independently executed actual full pinned V8 core with old/new registry and five unchanged original 2026 mayor shards, complete geometry arrays, and extracted exact shard URL branches. Other dependency substitutions are excluded.",
+  "mapChangedPins": [
+    {
+      "path": "assets/village-elections/2009-council-plains/10007.json",
+      "oldBlob": "c2b06e4b74c387a41fb40be50ffb4b7179bd3607",
+      "newBlob": "5909ee2504a1aab090647632a171465f844c1c82"
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10007.json",
+      "oldBlob": "d3b934f1d3975de99d54ff262e9a112a4483294f",
+      "newBlob": "62bba120672dc2020991a7c86ae0ec9fe4924eb6"
+    },
+    {
+      "path": "assets/village-elections/2009-council-regional/10009.json",
+      "oldBlob": "b3c7c78d5e738da6ea2ca3ddafcf50773ab065b2",
+      "newBlob": "a8b71e7699e490d468d31f5ac1db0eeddf2510c8"
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10007.json",
+      "oldBlob": "b4f2a5b3060cdc79d70b3ad209dc945ea48f398c",
+      "newBlob": "53b87f081d44da9f6faaea8f546d4d89d9d37dd7"
+    },
+    {
+      "path": "assets/village-elections/2009-mayor-regional/10009.json",
+      "oldBlob": "76196be27bd2a26441221959643ad578c0c9e9e1",
+      "newBlob": "4b7f5b4a7f205e09920fec2adb7fa9aec092c19f"
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10007.json",
+      "oldBlob": "9c7feb9cf0738ae30267a8270054e3bd548e5582",
+      "newBlob": "61dfd017c77a974cb4317ab21c1c0ea6db225ec2"
+    },
+    {
+      "path": "assets/village-elections/2009-township-regional/10009.json",
+      "oldBlob": "57be5a1f037ede673b15578f2ff14732aa72a0f3",
+      "newBlob": "94babff691f6062419c2b30eba6c64c68324ae4e"
+    },
+    {
+      "path": "assets/village-geography.json",
+      "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+      "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+    },
+    {
+      "path": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+      "oldBlob": null,
+      "newBlob": "d0ac0ec6977b6dcf9961fe70cea36d5d2ab34624"
+    },
+    {
+      "path": "assets/village-history/2011-01-01/10009-2009-verified-glyph-reference.json",
+      "oldBlob": null,
+      "newBlob": "e90af0b434744f60b533873aaaa41703429874b3"
+    },
+    {
+      "path": "history-village-core.js",
+      "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+      "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+    },
+    {
+      "path": "history-villages.js",
+      "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+      "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+    },
+    {
+      "path": "scripts/village-reconciliation.cjs",
+      "oldBlob": "3bdc3aff506dcd7b48d4463cc51739db6c5adee2",
+      "newBlob": "d82503028614561ce68ff7ab40874e8ada0335ca"
+    }
+  ],
+  "existingFiveMayorScope": {
+    "sourceReviewNumbers": [
+      814,
+      815,
+      816,
+      817
+    ],
+    "priorCompatibilityEvidence": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json",
+    "formalBlobPins": [
+      {
+        "path": "assets/map-villages-current-1.json",
+        "oldBlob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+        "newBlob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+        "same": true,
+        "unchangedByExactCommitDiff": true,
+        "candidateFetchedBlob": "085057159172a52deaf5da7cda71a16e8c3897b4"
+      },
+      {
+        "path": "assets/map-villages-current-2.json",
+        "oldBlob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+        "newBlob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+        "same": true,
+        "unchangedByExactCommitDiff": true,
+        "candidateFetchedBlob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+      },
+      {
+        "path": "assets/map-villages-current-4.json",
+        "oldBlob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+        "newBlob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+        "same": true,
+        "unchangedByExactCommitDiff": true,
+        "candidateFetchedBlob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae"
+      },
+      {
+        "path": "assets/map-villages-current-5.json",
+        "oldBlob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+        "newBlob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+        "same": true,
+        "unchangedByExactCommitDiff": true,
+        "candidateFetchedBlob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e"
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/63000.json",
+        "oldBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+        "newBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+        "same": true,
+        "unchangedByExactCommitDiff": true,
+        "candidateFetchedBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6"
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/68000.json",
+        "oldBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+        "newBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+        "same": true,
+        "unchangedByExactCommitDiff": true,
+        "candidateFetchedBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e"
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/64000.json",
+        "oldBlob": "62752ab9e9422121ede337a69136b93d58145505",
+        "newBlob": "62752ab9e9422121ede337a69136b93d58145505",
+        "same": true,
+        "unchangedByExactCommitDiff": true,
+        "candidateFetchedBlob": "62752ab9e9422121ede337a69136b93d58145505"
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/66000.json",
+        "oldBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+        "newBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+        "same": true,
+        "unchangedByExactCommitDiff": true,
+        "candidateFetchedBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4"
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/67000.json",
+        "oldBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+        "newBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+        "same": true,
+        "unchangedByExactCommitDiff": true,
+        "candidateFetchedBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a"
+      }
+    ],
+    "evidenceAndProductionPins": [
+      {
+        "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/build-taipei-intake.py",
+        "ledgerBlob": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+        "oldBlob": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+        "newBlob": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-intake-manifest.json",
+        "ledgerBlob": "414cea94151dfdc2f8b27429b1f06921dc839088",
+        "oldBlob": "414cea94151dfdc2f8b27429b1f06921dc839088",
+        "newBlob": "414cea94151dfdc2f8b27429b1f06921dc839088",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/TAIPEI-INTAKE.md",
+        "ledgerBlob": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+        "oldBlob": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+        "newBlob": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/TAOYUAN-INTAKE.md",
+        "ledgerBlob": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+        "oldBlob": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+        "newBlob": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/SEVEN-DISTRICT-INTAKE.md",
+        "ledgerBlob": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+        "oldBlob": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+        "newBlob": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+        "ledgerBlob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+        "oldBlob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+        "newBlob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/build-taoyuan-intake.py",
+        "ledgerBlob": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+        "oldBlob": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+        "newBlob": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-candidate-votes.csv.gz",
+        "ledgerBlob": "5e682f053bbbaa9738cabbc6f33585672352facd",
+        "oldBlob": "5e682f053bbbaa9738cabbc6f33585672352facd",
+        "newBlob": "5e682f053bbbaa9738cabbc6f33585672352facd",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-intake.json",
+        "ledgerBlob": "8991e1d601682fa9af92c942707586dc4a997b53",
+        "oldBlob": "8991e1d601682fa9af92c942707586dc4a997b53",
+        "newBlob": "8991e1d601682fa9af92c942707586dc4a997b53",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-candidate-votes.csv.gz",
+        "ledgerBlob": "2a9598d7f03ed695648da0937766a393ad54a60a",
+        "oldBlob": "2a9598d7f03ed695648da0937766a393ad54a60a",
+        "newBlob": "2a9598d7f03ed695648da0937766a393ad54a60a",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/build-seven-district-intake.py",
+        "ledgerBlob": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+        "oldBlob": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+        "newBlob": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-station-controls.csv.gz",
+        "ledgerBlob": "8162f286af702b7ced3d67815633074a85009d9d",
+        "oldBlob": "8162f286af702b7ced3d67815633074a85009d9d",
+        "newBlob": "8162f286af702b7ced3d67815633074a85009d9d",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/current-uptake.json",
+        "ledgerBlob": "706ace2e9786eb645aec230293b51ad2d48949c9",
+        "oldBlob": "706ace2e9786eb645aec230293b51ad2d48949c9",
+        "newBlob": "706ace2e9786eb645aec230293b51ad2d48949c9",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-intake-manifest.json",
+        "ledgerBlob": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+        "oldBlob": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+        "newBlob": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-candidate-votes.csv.gz",
+        "ledgerBlob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+        "oldBlob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+        "newBlob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-station-controls.csv.gz",
+        "ledgerBlob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+        "oldBlob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+        "newBlob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/five-mayor-replay.json",
+        "ledgerBlob": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+        "oldBlob": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+        "newBlob": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/PUBLISHED-SCOPE.md",
+        "ledgerBlob": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+        "oldBlob": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+        "newBlob": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-candidate-votes.csv.gz",
+        "ledgerBlob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+        "oldBlob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+        "newBlob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/verify-published.py",
+        "ledgerBlob": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+        "oldBlob": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+        "newBlob": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-candidate-votes.csv.gz",
+        "ledgerBlob": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+        "oldBlob": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+        "newBlob": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/sources.json",
+        "ledgerBlob": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+        "oldBlob": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+        "newBlob": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-candidate-votes.csv.gz",
+        "ledgerBlob": "7d414423ea66b376d6736cd38066bcb930e368fa",
+        "oldBlob": "7d414423ea66b376d6736cd38066bcb930e368fa",
+        "newBlob": "7d414423ea66b376d6736cd38066bcb930e368fa",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/taipei-zhongshan-canonical.csv.gz",
+        "ledgerBlob": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+        "oldBlob": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+        "newBlob": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-station-controls.csv.gz",
+        "ledgerBlob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+        "oldBlob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+        "newBlob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/68000.json",
+        "ledgerBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+        "oldBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+        "newBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-station-controls.csv.gz",
+        "ledgerBlob": "beb2ac478b9750bee5036648b61cd799bad6603b",
+        "oldBlob": "beb2ac478b9750bee5036648b61cd799bad6603b",
+        "newBlob": "beb2ac478b9750bee5036648b61cd799bad6603b",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-station-controls.csv.gz",
+        "ledgerBlob": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+        "oldBlob": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+        "newBlob": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-station-controls.csv.gz",
+        "ledgerBlob": "79622e68236a4bff64921eb867c813c37353f3bc",
+        "oldBlob": "79622e68236a4bff64921eb867c813c37353f3bc",
+        "newBlob": "79622e68236a4bff64921eb867c813c37353f3bc",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/64000.json",
+        "ledgerBlob": "62752ab9e9422121ede337a69136b93d58145505",
+        "oldBlob": "62752ab9e9422121ede337a69136b93d58145505",
+        "newBlob": "62752ab9e9422121ede337a69136b93d58145505",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/66000.json",
+        "ledgerBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+        "oldBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+        "newBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/63000.json",
+        "ledgerBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+        "oldBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+        "newBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/67000.json",
+        "ledgerBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+        "oldBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+        "newBlob": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      },
+      {
+        "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+        "ledgerBlob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+        "oldBlob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+        "newBlob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+        "oldAndNewExact": true,
+        "unchangedByExactCommitDiff": true,
+        "currentReceiptExact": true
+      }
+    ],
+    "actualReplay": [
+      {
+        "countyCode": "63000",
+        "county": "台北市",
+        "sourcePath": "assets/village-elections/2026-mayor-regional/63000.json",
+        "towns": 12,
+        "units": 456,
+        "voteCells": 2736,
+        "coreStatistics": 1824,
+        "oldSingle": 456,
+        "newSingle": 456,
+        "oldCombined": 0,
+        "newCombined": 0,
+        "validationIssuesOld": 0,
+        "validationIssuesNew": 0,
+        "allMatchedObjectsEqual": true,
+        "wholeGroupsExactlyEqual": true,
+        "geometryPlanExactlyEqual": true,
+        "plan": [
+          "assets/map-villages-current-1.json",
+          "assets/map-villages-current-2.json"
+        ]
+      },
+      {
+        "countyCode": "68000",
+        "county": "桃园市",
+        "sourcePath": "assets/village-elections/2026-mayor-regional/68000.json",
+        "towns": 13,
+        "units": 529,
+        "voteCells": 1058,
+        "coreStatistics": 2116,
+        "oldSingle": 529,
+        "newSingle": 529,
+        "oldCombined": 0,
+        "newCombined": 0,
+        "validationIssuesOld": 0,
+        "validationIssuesNew": 0,
+        "allMatchedObjectsEqual": true,
+        "wholeGroupsExactlyEqual": true,
+        "geometryPlanExactlyEqual": true,
+        "plan": [
+          "assets/map-villages-current-4.json",
+          "assets/map-villages-current-5.json"
+        ]
+      },
+      {
+        "countyCode": "64000",
+        "county": "高雄市",
+        "sourcePath": "assets/village-elections/2026-mayor-regional/64000.json",
+        "towns": 38,
+        "units": 893,
+        "voteCells": 4465,
+        "coreStatistics": 3572,
+        "oldSingle": 893,
+        "newSingle": 893,
+        "oldCombined": 0,
+        "newCombined": 0,
+        "validationIssuesOld": 0,
+        "validationIssuesNew": 0,
+        "allMatchedObjectsEqual": true,
+        "wholeGroupsExactlyEqual": true,
+        "geometryPlanExactlyEqual": true,
+        "plan": [
+          "assets/map-villages-current-5.json"
+        ]
+      },
+      {
+        "countyCode": "66000",
+        "county": "台中市",
+        "sourcePath": "assets/village-elections/2026-mayor-regional/66000.json",
+        "towns": 29,
+        "units": 625,
+        "voteCells": 1875,
+        "coreStatistics": 2500,
+        "oldSingle": 625,
+        "newSingle": 625,
+        "oldCombined": 0,
+        "newCombined": 0,
+        "validationIssuesOld": 0,
+        "validationIssuesNew": 0,
+        "allMatchedObjectsEqual": true,
+        "wholeGroupsExactlyEqual": true,
+        "geometryPlanExactlyEqual": true,
+        "plan": [
+          "assets/map-villages-current-1.json"
+        ]
+      },
+      {
+        "countyCode": "67000",
+        "county": "台南市",
+        "sourcePath": "assets/village-elections/2026-mayor-regional/67000.json",
+        "towns": 37,
+        "units": 650,
+        "voteCells": 2600,
+        "coreStatistics": 2600,
+        "oldSingle": 650,
+        "newSingle": 650,
+        "oldCombined": 0,
+        "newCombined": 0,
+        "validationIssuesOld": 0,
+        "validationIssuesNew": 0,
+        "allMatchedObjectsEqual": true,
+        "wholeGroupsExactlyEqual": true,
+        "geometryPlanExactlyEqual": true,
+        "plan": [
+          "assets/map-villages-current-2.json"
+        ]
+      }
+    ],
+    "actualShardRoutes": [
+      {
+        "path": "assets/village-elections/2026-mayor-regional/63000.json",
+        "oldURL": "assets/village-elections/2026-mayor-regional/63000.json",
+        "newURL": "assets/village-elections/2026-mayor-regional/63000.json"
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/68000.json",
+        "oldURL": "assets/village-elections/2026-mayor-regional/68000.json",
+        "newURL": "assets/village-elections/2026-mayor-regional/68000.json"
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/64000.json",
+        "oldURL": "assets/village-elections/2026-mayor-regional/64000.json",
+        "newURL": "assets/village-elections/2026-mayor-regional/64000.json"
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/66000.json",
+        "oldURL": "assets/village-elections/2026-mayor-regional/66000.json",
+        "newURL": "assets/village-elections/2026-mayor-regional/66000.json"
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/67000.json",
+        "oldURL": "assets/village-elections/2026-mayor-regional/67000.json",
+        "newURL": "assets/village-elections/2026-mayor-regional/67000.json"
+      }
+    ],
+    "summary": {
+      "cities": 5,
+      "units": 3153,
+      "voteCells": 12734,
+      "coreStatistics": 12612,
+      "townScopes": 129,
+      "oldSingles": 3153,
+      "newSingles": 3153,
+      "oldCombined": 0,
+      "newCombined": 0,
+      "validationIssues": 0,
+      "all34OriginalReceiptEvidenceAndProductionDependenciesExactlyEqual": true
+    },
+    "limitations": "Prior full-scope evidence/production pins unchanged by exact 45-path candidate commit diff and match all relevant current receipt entries. Existing source scope preserved, not recredited."
+  },
+  "new43Scope": {
+    "sourceProofPath": "reports/research-handoffs/20261227-2009-changhua-yunlin-glyph-reference/proof.json",
+    "sourceProofBlob": "9db309fe6261583d10b92f0f372e1c1d318bd752",
+    "summary": {
+      "n": 43,
+      "votes": 190,
+      "stats": 172,
+      "pos": 40,
+      "zero": 3,
+      "officialSourceFiles": 21,
+      "sourceCodeChanges": 0,
+      "newVotes": 0,
+      "newStats": 0,
+      "legalBoundaryDelta": 0,
+      "wholeGroupDelta": 0,
+      "held": [
+        "彰化員林大峯里 remains held; Yunlin Taixi Township 台西村 remains held. All other unmatched and whole-group scopes unchanged."
+      ]
+    }
+  },
+  "exactReviewCacheDelta": {
+    "affectedReceipts": 47,
+    "eligibleCurrentMapDependencyReceipts": 4,
+    "eligibleMapRuntimeSubstitutions": 8,
+    "alreadyStaleHeldReceipts": 43,
+    "eligible": [
+      {
+        "number": 814,
+        "reviewId": "20261219-814-published-mayor-precinct-scope",
+        "originalHead": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+        "substitutions": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          }
+        ],
+        "preserveAllOtherFields": true,
+        "priorDisposition": "verified",
+        "priorClosureApproved": true,
+        "priorFreezeApproved": true,
+        "priorRemaining": []
+      },
+      {
+        "number": 815,
+        "reviewId": "20261219-815-published-mayor-precinct-scope",
+        "originalHead": "0dca3ae49e05860f2f36a09c82200b0387932592",
+        "substitutions": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          }
+        ],
+        "preserveAllOtherFields": true,
+        "priorDisposition": "verified",
+        "priorClosureApproved": true,
+        "priorFreezeApproved": true,
+        "priorRemaining": []
+      },
+      {
+        "number": 816,
+        "reviewId": "20261219-816-published-mayor-precinct-scope",
+        "originalHead": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+        "substitutions": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          }
+        ],
+        "preserveAllOtherFields": true,
+        "priorDisposition": "verified",
+        "priorClosureApproved": true,
+        "priorFreezeApproved": true,
+        "priorRemaining": []
+      },
+      {
+        "number": 817,
+        "reviewId": "20261219-817-published-mayor-precinct-scope",
+        "originalHead": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+        "substitutions": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          }
+        ],
+        "preserveAllOtherFields": true,
+        "priorDisposition": "verified",
+        "priorClosureApproved": true,
+        "priorFreezeApproved": true,
+        "priorRemaining": []
+      }
+    ],
+    "held": [
+      {
+        "number": 377,
+        "reviewId": "20261221-pr377-datong-recount-and-signed-notice",
+        "pins": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "1bd6579a3593d483ae15b7a7e497019b7656cd50",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "8235eb50cd6ee39a14cee35a4ccee68fbab04104",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 379,
+        "reviewId": "20261225-pr379-penghu-two-original-ballot-scope",
+        "pins": [
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "975e9342df4c1c8e77626027e61b87ad5e0ec4c6",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          },
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "a942a7c81c7ba553f72f34f3ddf428709efa586c",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 459,
+        "reviewId": "20261225-pr459-original-lienchiang-scope",
+        "pins": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "39e765f395d5fa339c5d255f9c7aec74be8deaee",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 761,
+        "reviewId": "20261217-hsinchu-city-761-826-scoped-closure-761",
+        "pins": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "594e147b24d13a079808b8ce883aba148e514cd7",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 777,
+        "reviewId": "20261221-keelung-scope-equivalence-777",
+        "pins": [
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "738067c093b3a61887d2982e7d39f92982737f3b",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "scripts/village-reconciliation.cjs",
+            "receiptBlob": "21c221b62ac418d44ea23c36518cbbb61991df0d",
+            "oldBlob": "3bdc3aff506dcd7b48d4463cc51739db6c5adee2",
+            "newBlob": "d82503028614561ce68ff7ab40874e8ada0335ca"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 786,
+        "reviewId": "20261223-pr786-complete-formal-and-live-verified",
+        "pins": [
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "1b835f9686d416566bd68c840032ae420302fb3f",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "26e8ab78390542f8b4cec7d2207715a99aaad5d1",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "scripts/village-reconciliation.cjs",
+            "receiptBlob": "bf943cd72db350de314d61470638408bbd709211",
+            "oldBlob": "3bdc3aff506dcd7b48d4463cc51739db6c5adee2",
+            "newBlob": "d82503028614561ce68ff7ab40874e8ada0335ca"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 790,
+        "reviewId": "20261225-pr790-original-research-scope-closure",
+        "pins": [
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "48e5bee0e7160c60bc6de10f6c64f87b63c101d9",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "39e765f395d5fa339c5d255f9c7aec74be8deaee",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "scripts/village-reconciliation.cjs",
+            "receiptBlob": "4a83a80a6b60ed9dae68346cf71d17aa97e59fd0",
+            "oldBlob": "3bdc3aff506dcd7b48d4463cc51739db6c5adee2",
+            "newBlob": "d82503028614561ce68ff7ab40874e8ada0335ca"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 798,
+        "reviewId": "20261221-keelung-scope-equivalence-798",
+        "pins": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "738067c093b3a61887d2982e7d39f92982737f3b",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 803,
+        "reviewId": "20261226-pr803-original-research-delivery-narrow",
+        "pins": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "4aac19348362ca78b7099dc4bf5b27058e724edc",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "89a1d44afe39ea0f659efd0b1cd28da9273d85c8",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          },
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "f7b725e5bea6fd69433c22cb6c25522100df9d5c",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 806,
+        "reviewId": "20261224-pr806-complete-formal-and-live-verified",
+        "pins": [
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "9b415a114c61f364b4a20c3660c5fd511c08ce46",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "449de3f810e0f4608db4551fdc5d476c3f084e35",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "scripts/village-reconciliation.cjs",
+            "receiptBlob": "3c9304ac8c69b36ef8772d63c4bf14b3fb486606",
+            "oldBlob": "3bdc3aff506dcd7b48d4463cc51739db6c5adee2",
+            "newBlob": "d82503028614561ce68ff7ab40874e8ada0335ca"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 811,
+        "reviewId": "20261223-pr811-four-town-research-delivery-closure",
+        "pins": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "90a72584e9725e9ce8130fe75afb3d66d54e9a84",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 826,
+        "reviewId": "20261217-hsinchu-city-761-826-scoped-closure-826",
+        "pins": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "594e147b24d13a079808b8ce883aba148e514cd7",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 829,
+        "reviewId": "20261217-kaohsiung-829-printed-scope-closure",
+        "pins": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "594e147b24d13a079808b8ce883aba148e514cd7",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 833,
+        "reviewId": "20261225-pr833-original-research-deliverable-closure",
+        "pins": [
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "202f3322560e8f72cdf67dff827e21e7524ca2a3",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "39e765f395d5fa339c5d255f9c7aec74be8deaee",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "scripts/village-reconciliation.cjs",
+            "receiptBlob": "4a83a80a6b60ed9dae68346cf71d17aa97e59fd0",
+            "oldBlob": "3bdc3aff506dcd7b48d4463cc51739db6c5adee2",
+            "newBlob": "d82503028614561ce68ff7ab40874e8ada0335ca"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 834,
+        "reviewId": "20261219-834-geography-scope-closure",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "edb62805f2d9fe157934552902986c06d6058c44",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 835,
+        "reviewId": "20261219-835-published-neighborhood-parts",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 836,
+        "reviewId": "20261219-836-published-local-neighbor-evidence",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 837,
+        "reviewId": "20261219-837-published-neighborhood-parts",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 838,
+        "reviewId": "20261220-838-scoped-survey-catalogue",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 841,
+        "reviewId": "20261219-841-three-town-published-neighborhood-parts",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 842,
+        "reviewId": "20261219-842-published-local-neighbor-evidence",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 843,
+        "reviewId": "20261226-priority47-evidence-reuse-843",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "369e701e46094f9ae85dc7d0dd6a9d505ad88543",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 844,
+        "reviewId": "20261226-priority47-evidence-reuse-844",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "369e701e46094f9ae85dc7d0dd6a9d505ad88543",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 845,
+        "reviewId": "20261226-priority47-evidence-reuse-845",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "369e701e46094f9ae85dc7d0dd6a9d505ad88543",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 847,
+        "reviewId": "20261219-847-published-local-neighbor-evidence",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 848,
+        "reviewId": "20261219-848-published-neighborhood-parts",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "0983158ec51047611a8c9fe81c2f2263bf029da1",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 850,
+        "reviewId": "20261219-850-published-local-neighbor-evidence",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 851,
+        "reviewId": "20261219-851-leftying-listed-neighbors-scope",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 852,
+        "reviewId": "20261219-852-xinchao-pingshan-published-scope",
+        "pins": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 853,
+        "reviewId": "20261219-853-published-local-neighbor-evidence",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 854,
+        "reviewId": "20261219-854-leftying-listed-neighbors-scope",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 855,
+        "reviewId": "20261219-855-published-neighborhood-parts",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "0983158ec51047611a8c9fe81c2f2263bf029da1",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 856,
+        "reviewId": "20261219-856-geography-scope-closure",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "edb62805f2d9fe157934552902986c06d6058c44",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 857,
+        "reviewId": "20261219-857-leftying-listed-neighbors-scope",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 858,
+        "reviewId": "20261219-858-verified-scope-closure",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "8f092d4a610f5b4ee79070fd4da35942b2d300bb",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 859,
+        "reviewId": "20261219-859-verified-scope-closure",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "8f092d4a610f5b4ee79070fd4da35942b2d300bb",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 860,
+        "reviewId": "20261219-860-leftying-listed-neighbors-scope",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 861,
+        "reviewId": "20261219-861-leftying-listed-neighbors-scope",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 865,
+        "reviewId": "20261219-wanluan-865-nominal-scope",
+        "pins": [
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "ecc7a4e7e134407cde72192af130a759578048bc",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 868,
+        "reviewId": "20261219-868-fixed-paper-scope",
+        "pins": [
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "ecc7a4e7e134407cde72192af130a759578048bc",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 873,
+        "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/873#issuecomment-7741269939",
+        "pins": [
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "594e147b24d13a079808b8ce883aba148e514cd7",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 882,
+        "reviewId": "20261224-pr882-legal-split-originals-and-live-verified",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "a54f8f2316e479dacfab092aab5783260392011f",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "9b415a114c61f364b4a20c3660c5fd511c08ce46",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "449de3f810e0f4608db4551fdc5d476c3f084e35",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "scripts/village-reconciliation.cjs",
+            "receiptBlob": "3c9304ac8c69b36ef8772d63c4bf14b3fb486606",
+            "oldBlob": "3bdc3aff506dcd7b48d4463cc51739db6c5adee2",
+            "newBlob": "d82503028614561ce68ff7ab40874e8ada0335ca"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      },
+      {
+        "number": 889,
+        "reviewId": "20261221-keelung-scope-equivalence-889",
+        "pins": [
+          {
+            "path": "assets/village-geography.json",
+            "receiptBlob": "ed473aca9c9212f406c688d45599144d2406844f",
+            "oldBlob": "45b9341401146486c94630f205d59193bcc058e1",
+            "newBlob": "ba5758448d2d4f464e55625325a89f9c34e01c48"
+          },
+          {
+            "path": "history-villages.js",
+            "receiptBlob": "738067c093b3a61887d2982e7d39f92982737f3b",
+            "oldBlob": "d0760e94fad1a89e01677b36a55212b1ba24f128",
+            "newBlob": "40741603251e73d68d3fc1eba1b1abe9947c258d"
+          },
+          {
+            "path": "history-village-core.js",
+            "receiptBlob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8",
+            "oldBlob": "60a7458c01e6c2ec09a9f5272049236c4a0d5bd9",
+            "newBlob": "421a435f368359812dfe2c383f5ad80f69fbacef"
+          }
+        ],
+        "reason": "pre-existing stale map pins; not renewed"
+      }
+    ]
+  },
+  "publicationStatus": "detached_candidate_not_online"
+}

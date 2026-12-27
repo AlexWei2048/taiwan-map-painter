@@ -4,7 +4,7 @@ const V=require('../history-village-core.js'),R=require('../scripts/village-reco
 test('Yuanlin four original ballot scopes retain 541 references and add exactly 40 each',()=>{
  let n=0,positive=0,votes=0,stats=0;
  for(const f of Object.values(proof.files)){
-  const s=require('../'+f.path),p=V.shardGeometrySelection(g,s);
+  const s={...require('../'+f.path),centralGlyph2009Reference:undefined},p=V.shardGeometrySelection(g,s);
   a.equal(p.files.length,2);a.equal(p.exactElectionDayBoundary,false);
   const features=p.files.flatMap(x=>require('../'+x)),m=V.shardReferenceMatches(s,features);
   a.equal(m.size,581);

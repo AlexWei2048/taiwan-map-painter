@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "base": "f80164251b4e5ef1e133d1bd2d22c0dadb2e9879",
+  "scope": "Three existing adopted closed research scopes; no closure, no new-data credit",
+  "receipts": [
+    {
+      "number": 308,
+      "head": "1cd1690626fb46048a0148dbd8bcbedf6f323150",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-308-actual-adoption-replay",
+      "reviewedAtMain": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:308:original-delivery"
+      ],
+      "remaining": [
+        "5404403b7f47ff179ee5a9a5",
+        "438eea7de1dca14896040380",
+        "4549db21047646b2983e042e"
+      ],
+      "retainedTaskKeys": [
+        "5404403b7f47ff179ee5a9a5",
+        "438eea7de1dca14896040380",
+        "4549db21047646b2983e042e"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-hualien98-wanrong-scope.json",
+          "blob": "3313a4d952ddae912e7f70536735b6d43ee1f3c2",
+          "kind": "audit"
+        },
+        {
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-local.js",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-council-town-1998.json",
+          "blob": "a3b21d276e2574204735859073d311f038b341d1",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-council-town-profiles-1998.json",
+          "blob": "55974305b1df7085364e3f521c2147f1f2402f80",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-council-nccu-town-verification-20261201.json",
+          "blob": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+          "blob": "ad7996984719a7ef76bd1835875cf96e8ffa5fe6",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1402,
+        "releaseHead": "73a3e511a1330ad9d7703a162743ae8ee3e55f41",
+        "mergeSha": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+        "regressionRun": 52048916319,
+        "visualRun": 52048916427,
+        "pagesRun": 52051282514,
+        "verifyLiveRun": 52051284655,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+      "exclusions": [
+        "#308 NCCU D6 direct 503/retry timeout; actual integrated original transcript 45 rows exact, direct CEC source group mismatch and missing ticket observations retained. No legal scope notice or geometry claimed. #308 original archived files absent current main, #309 exact merged adoption report reproduces original findings+73 rows and fixed head."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 336,
+      "head": "e4a05ba37f40e230c941a8a80a9920f9c4d1b4d3",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-336-actual-adoption-replay",
+      "reviewedAtMain": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:336:original-delivery"
+      ],
+      "remaining": [
+        "by:township:2008-01-26:云林县:斗六市#tickets",
+        "by:council:2004-07-17:高雄市:2#tickets",
+        "by:council:2004-07-17:高雄市:3#tickets",
+        "by:council:2004-07-17:高雄市:4#tickets",
+        "by:council:2004-07-17:高雄市:5#tickets",
+        "village:by:township:2008-01-26:云林县:斗六市",
+        "village:by:council:2004-07-17:高雄市:5",
+        "village:by:council:2004-07-17:高雄市:4",
+        "village:by:council:2004-07-17:高雄市:3",
+        "village:by:council:2004-07-17:高雄市:2"
+      ],
+      "retainedTaskKeys": [
+        "by:township:2008-01-26:云林县:斗六市#tickets",
+        "by:council:2004-07-17:高雄市:2#tickets",
+        "by:council:2004-07-17:高雄市:3#tickets",
+        "by:council:2004-07-17:高雄市:4#tickets",
+        "by:council:2004-07-17:高雄市:5#tickets",
+        "village:by:township:2008-01-26:云林县:斗六市",
+        "village:by:council:2004-07-17:高雄市:5",
+        "village:by:council:2004-07-17:高雄市:4",
+        "village:by:council:2004-07-17:高雄市:3",
+        "village:by:council:2004-07-17:高雄市:2"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-kaohsiung2004-ballot-identities-douliu2008.md",
+          "blob": "7f8449d768a9ff1dd3653214acb6d4ca7da89e1e",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/kaohsiung-candidate-numbers.csv",
+          "blob": "41aa95a0bf571d72b448e67a882978c2239a6d92",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/other-evidence.json",
+          "blob": "0f898a263a0ce4e69aff2a60785ece1927ffcb21",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2004-kaohsiung-ballot-identities-2008-douliu/verify.py",
+          "blob": "c7a04f1cca5630a9796d1c2145752009ff87be52",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "d7606b6a61b5c2fef4f8174929d04eca3acc5601",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "31f1a752d232d7e72b5ab6c56f033790691c50f6",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+          "blob": "ad7996984719a7ef76bd1835875cf96e8ffa5fe6",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1402,
+        "releaseHead": "73a3e511a1330ad9d7703a162743ae8ee3e55f41",
+        "mergeSha": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+        "regressionRun": 52048916319,
+        "visualRun": 52048916427,
+        "pagesRun": 52051282514,
+        "verifyLiveRun": 52051284655,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+      "exclusions": [
+        "#336 4 candidate numbers are sourced to party notice, not formal election commission roster. Dynamic web hash differed but actual rows re-read exact. Each number displayed in actual partial table; numberSource not currently displayed in source link list, so no direct-source-link adoption credit. D4 campaign card direct timeout; keep prior party metadata provenance. All five complete original results still missing."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 357,
+      "head": "4099dc10e6b94709cec446619d5dd9836754f3d5",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-357-actual-adoption-replay",
+      "reviewedAtMain": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:357:original-delivery"
+      ],
+      "remaining": [
+        "3beff32ead8bb3c9c160990d",
+        "village:by:council:2024-04-13:台中市:15"
+      ],
+      "retainedTaskKeys": [
+        "3beff32ead8bb3c9c160990d",
+        "village:by:council:2024-04-13:台中市:15"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-taipei2026-winner-notice-glyph-adjudication.md",
+          "blob": "d36d8bc16682f1e573215e4dccc3569647cb2e75",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-council-winner-name-variants/evidence.json",
+          "blob": "e68b9e6eb2e9d757223cb76cb363480dbbb106d1",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-council-winner-name-variants/verify.py",
+          "blob": "51381362b01a13055fca88b9999d27784fea4b50",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-2026-winner-notices.json",
+          "blob": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+          "kind": "production"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "a84ac790efdf9301d86283e3f3d48bd89fea00f3",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "b7cb9584e0ecbe7a7a994ea2d99c8b5967bd0074",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+          "blob": "ad7996984719a7ef76bd1835875cf96e8ffa5fe6",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1402,
+        "releaseHead": "73a3e511a1330ad9d7703a162743ae8ee3e55f41",
+        "mergeSha": "5afdf526a7da996e4db1944985e0b2cb05d7d3e4",
+        "regressionRun": 52048916319,
+        "visualRun": 52048916427,
+        "pagesRun": 52051282514,
+        "verifyLiveRun": 52051284655,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+      "exclusions": [
+        "#357 signed visual variants both preserved; companion PDF and official registration & gazettes corroborate current official names, no administrative correction claimed. Additional 2024 Taichung single-page PDF fresh retrieval timed out, retain village task. Broad Taipei source verification remains open."
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "original strictly bounded actual runtime-adopted portion only",
+        "taskDelta": 0
+      }
+    }
+  ]
+}
