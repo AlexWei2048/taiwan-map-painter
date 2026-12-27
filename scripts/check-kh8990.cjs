@@ -13,7 +13,7 @@ const load=(office,year,change=()=>{})=>C.loadEarlyLocalCoverage(office,year,nor
  assert.equal(k.status,'core');
  assert.equal(k.earlyMayor1989[0].candidates[0].party,'無黨籍');
  assert.equal(k.townRows,81);
- assert.equal(m.all.metrics.find(r=>r.label==='推荐政党').complete,60);
+ assert.equal(m.all.metrics.find(r=>r.label==='推荐政党').complete,66);
  const ph=m.counties.find(e=>e.county==='澎湖县');
  assert.equal(ph.status,'core');
  assert.equal(ph.earlyMayor1989[0].candidates[0].party,'中國國民黨');

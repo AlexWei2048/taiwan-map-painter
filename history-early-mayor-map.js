@@ -7,6 +7,13 @@ const valid=v=>Number.isSafeInteger(v)&&v>=0;
 const norm=v=>String(v??'').trim().replaceAll('臺','台').replaceAll('縣','县').replaceAll('黨','党').replaceAll('無','无');
 const officialPartyCounties=new Set(['台北县','宜兰县','高雄县','屏东县','新竹市']);
 function nominationVerified(county,p){
+ const ev=p?.nominationEvidence;
+ if(ev?.source==='sources/history-expansion/mayor-1989-miaoli-tainan-nominations.json'&&ev.definitionPage===123){
+  const ml=county==='苗栗县',i=p.number-1;
+  const row=(ml?[['張榮顯',14253,'','無黨籍'],['張秋華',147760,'國提','中國國民黨'],['陳秀龍',87633,'','無黨籍']]:
+   county==='台南县'?[['蔡四結',16954,'自提','中國自強黨'],['李宗藩',234237,'民提','民主進步黨'],['李雅樵',243766,'國提','中國國民黨']]:[])[i];
+  return !!row&&Number.isInteger(p.number)&&ev.page===(ml?119:120)&&p.name===row[0]&&p.votes===row[1]&&ev.code===row[2]&&p.party===row[3]&&p.elected===(i===(ml?1:2));
+ }
  return officialPartyCounties.has(county)||(county==='澎湖县'&&p?.name==='王乾同'&&p.votes===34788&&p.elected===true&&
    ['中國國民黨','中国国民党'].includes(p.party)&&p.nominationEvidence?.source==='sources/history-expansion/mayor-penghu-1989-nomination.json'&&p.nominationEvidence.page===142);
 }
