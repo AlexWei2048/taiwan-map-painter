@@ -1,0 +1,4962 @@
+{
+  "schemaVersion": 1,
+  "kind": "exact-existing-historical-receipt-scope-compatibility-no-ledger-edit",
+  "base": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+  "baseTree": "742da5a0934a5b8f0756db9e8d956a1a433b3f44",
+  "candidate": "b41b794633bf7fc503f2bfedfacf375f51c52ee2",
+  "candidateTree": "936e93c937e09834ebe5834a36b8cfc9dee85631",
+  "ledger": {
+    "path": "reports/pr-backlog/review-cache-v1.json",
+    "baseBlob": "19612d7d2dedfbd41c6f9b71b264b2bed3e06941",
+    "total": 277,
+    "coverageMentioned": 137,
+    "eligible": 90,
+    "preexistingStale": 47,
+    "baseTreeFullyResolvedAllDependencyBlobs": true,
+    "candidateLedgerChanged": false,
+    "excludedStale": [
+      {
+        "number": 88,
+        "head": "0d4fb7b244cfdb4d47dc26648b27af8c1e4443f0",
+        "reviewId": "20261225-pr88-kaohsiung-assembly1996-three-incumbents-original-scope",
+        "coverageOldPin": "c438382b6b8bd8c8ff34e6fbfde52d7bf3702af7"
+      },
+      {
+        "number": 112,
+        "head": "0fffaf4d7061732c7617ff4ff599d17ee8e9dcc6",
+        "reviewId": "20261225-pr112-1989-1994-provincial-quota-law-minimum-narrow",
+        "coverageOldPin": "595723ada9b41a8dff524ec98ca744aaa78cec3c"
+      },
+      {
+        "number": 121,
+        "head": "3fb29b7ddfb77d790a70b17f802ddd8feaf7a361",
+        "reviewId": "20261223-pr121-lienchiang1991-archive-closure-path-correction",
+        "coverageOldPin": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e"
+      },
+      {
+        "number": 124,
+        "head": "50c749f45cac7c2220f990803d94218c3729fbb9",
+        "reviewId": "20261225-pr124-1989-statutory-seats-taipei-fujian-narrow",
+        "coverageOldPin": "595723ada9b41a8dff524ec98ca744aaa78cec3c"
+      },
+      {
+        "number": 125,
+        "head": "9bd5e8318afba43c0a54e9a2a44850caecf58724",
+        "reviewId": "20261217-kinmen-lienchiang-absorbed-scope-125",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 127,
+        "head": "db536eed398b3e13e0a8b1af096b9a2c5ee4ee0f",
+        "reviewId": "20261217-kinmen-lienchiang-absorbed-scope-127",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 147,
+        "head": "0766d2eb98afab1ac9d7fcde845cb6ccc3330d9f",
+        "reviewId": "20261225-pr147-original-research-scope-closure",
+        "coverageOldPin": "7d2aa395ffd51f27737306e2aaaebc86fa302890"
+      },
+      {
+        "number": 154,
+        "head": "5d81fc27578523c56977e1e16e55fdbfea5575ee",
+        "reviewId": "20261225-pr154-original-quota-nomination-post1370",
+        "coverageOldPin": "bdd639ff0d2fc878bceb53495569a02eff066ffb"
+      },
+      {
+        "number": 161,
+        "head": "967f83def1c2bf32c722e7015643564c1622031b",
+        "reviewId": "20261225-pr161-guishan-luzhu-5-core-and-1994-internal-narrow",
+        "coverageOldPin": "595723ada9b41a8dff524ec98ca744aaa78cec3c"
+      },
+      {
+        "number": 164,
+        "head": "4900e9fb51c922409f597675c7373d51aec31682",
+        "reviewId": "20261225-pr164-original-city-scope",
+        "coverageOldPin": "5fb843a5714887758d4f8c76a0bd465e2c9e211f"
+      },
+      {
+        "number": 165,
+        "head": "ed2f85fd23d07810e424039c4c60a67ae85cf1c6",
+        "reviewId": "20261218-closure-165-nomination-only",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 166,
+        "head": "06f8b1fd3bba35d3087d5daff427d25c6b845399",
+        "reviewId": "20261218-closure-166-nomination-only",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 167,
+        "head": "0cc50a53f4a5154a0e2fd9923fc22149718d8872",
+        "reviewId": "20261223-closure-167-initial-official-list-complete",
+        "coverageOldPin": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e"
+      },
+      {
+        "number": 171,
+        "head": "af2627b2b5d8f8cfdc007193687d729276aaf805",
+        "reviewId": "20261219-taichung-1993-initial-winners-171",
+        "coverageOldPin": "e2b2f7c22839b8586219ee33c20d6423f2301b6c"
+      },
+      {
+        "number": 172,
+        "head": "508052526edcb096be1272ab71a5ecbe79654d5b",
+        "reviewId": "20261225-pr172-post1355-schema-corrected-narrow-scope",
+        "coverageOldPin": "5fb843a5714887758d4f8c76a0bd465e2c9e211f"
+      },
+      {
+        "number": 173,
+        "head": "10e6231075dc969b2af975ea167ce09ac14e156f",
+        "reviewId": "20261221-pr173-yilan-six-town-original-complete-scope",
+        "coverageOldPin": "39e328d36da9ab4ef64b13fc6e9b1d9da53b5b7f"
+      },
+      {
+        "number": 174,
+        "head": "dbd0f3d5cc74d62c321cfd52c43c18aa0c8f3cc3",
+        "reviewId": "20261225-pr174-kinmen-rule-gender-original-scope",
+        "coverageOldPin": "bdd639ff0d2fc878bceb53495569a02eff066ffb"
+      },
+      {
+        "number": 175,
+        "head": "24586e6d7b42ed56e1d40f99a2e0cfc0c7183fd8",
+        "reviewId": "20261225-pr175-initial-notice-source-archive-delivery",
+        "coverageOldPin": "bdd639ff0d2fc878bceb53495569a02eff066ffb"
+      },
+      {
+        "number": 177,
+        "head": "3c3e9828bc4bed484a13495a09723415fd018bdd",
+        "reviewId": "20261225-pr177-1989-two-municipal-turnout-source-crosscheck-narrow",
+        "coverageOldPin": "595723ada9b41a8dff524ec98ca744aaa78cec3c"
+      },
+      {
+        "number": 182,
+        "head": "70caf6c56b3bdcaa14686a00c4adc354830132b1",
+        "reviewId": "20261225-pr182-unique-1994-taoyuan-sec-data-narrow-crosscheck",
+        "coverageOldPin": "d68ec1340ed34b2f306a4a282fbb93975e10b562"
+      },
+      {
+        "number": 192,
+        "head": "bec311fb0cacabcd3a1c9a567956c67b186f8fa4",
+        "reviewId": "20261225-pr192-original-research-scope-closure",
+        "coverageOldPin": "7d2aa395ffd51f27737306e2aaaebc86fa302890"
+      },
+      {
+        "number": 293,
+        "head": "67b6cca5659843d28d1ed4b0e5e68bf63d337526",
+        "reviewId": "20261225-pr293-hsinchu1989-original-scope-after-winner-notice",
+        "coverageOldPin": "6c3dc9c99048b4a46274ca6e7a60602b56c9df01"
+      },
+      {
+        "number": 297,
+        "head": "53c28e1ae20ec9be27f3e177214a65649671c679",
+        "reviewId": "20261226-pr297-1989-regional-nomination-aggregate-narrow",
+        "coverageOldPin": "fbea5f4da4ed36cc29a03a5fbd7292514d75a035"
+      },
+      {
+        "number": 298,
+        "head": "7c0e7bf065a53f45bb71491a6eb77af69fc981de",
+        "reviewId": "20261225-pr298-six-town-secondary-transcription-only-narrow",
+        "coverageOldPin": "595723ada9b41a8dff524ec98ca744aaa78cec3c"
+      },
+      {
+        "number": 301,
+        "head": "f948b4184c420e69810c624fcdf40c05824dc0b4",
+        "reviewId": "20261217-legacy-closure-301-fixed-scope",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 339,
+        "head": "d1a23443a34bfbd9da6062c91435cfef90608626",
+        "reviewId": "20261225-pr339-original-research-scope-closure",
+        "coverageOldPin": "7d2aa395ffd51f27737306e2aaaebc86fa302890"
+      },
+      {
+        "number": 344,
+        "head": "8dd01a9fa6f1aeda0f17e3ae53d484a223a96cd2",
+        "reviewId": "20261225-pr344-1991-list-original-seat-input-narrow",
+        "coverageOldPin": "c438382b6b8bd8c8ff34e6fbfde52d7bf3702af7"
+      },
+      {
+        "number": 377,
+        "head": "bf72b23e031359d9bac16a5eb35d21d656780c9a",
+        "reviewId": "20261221-pr377-datong-recount-and-signed-notice",
+        "coverageOldPin": "39e328d36da9ab4ef64b13fc6e9b1d9da53b5b7f"
+      },
+      {
+        "number": 389,
+        "head": "d2e480b2eb5d5662a0889c3e6e1a8928e1c368bf",
+        "reviewId": "20261225-pr389-original-research-scope-closure",
+        "coverageOldPin": "7d2aa395ffd51f27737306e2aaaebc86fa302890"
+      },
+      {
+        "number": 418,
+        "head": "8443859f7bc23ce9de52c76026f0c4c4a8f9c5af",
+        "reviewId": "20261218-closure-418-verified-original-scope",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 453,
+        "head": "14658061ab5694e1b95c9da3e19309fcb461e821",
+        "reviewId": "20261225-pr453-kinmen-partial-original-deliverable-closure",
+        "coverageOldPin": "6c3dc9c99048b4a46274ca6e7a60602b56c9df01"
+      },
+      {
+        "number": 454,
+        "head": "af6630faeb243536d19502c4839f54bd94b01fff",
+        "reviewId": "20261217-kinmen-lienchiang-absorbed-scope-454",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 456,
+        "head": "c609247a5c4c1dfc6a47cfcd7f462390c62e8555",
+        "reviewId": "20261218-closure-456-verified-original-scope",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 463,
+        "head": "8f5999b5b305eac0e0f86c03a9c6fbc6856692ae",
+        "reviewId": "20261225-pr463-duplicate-original-winner-deliverable-closure",
+        "coverageOldPin": "6c3dc9c99048b4a46274ca6e7a60602b56c9df01"
+      },
+      {
+        "number": 474,
+        "head": "36c05f1ce9aac21e64f45173231d5f378184a001",
+        "reviewId": "20261218-closure-474-verified-original-scope",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 476,
+        "head": "6571665c9626647dc6e54c2440f148dfd425b010",
+        "reviewId": "20261218-closure-476-verified-original-scope",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 483,
+        "head": "a87501831d18af3d90e3be04f7cd75df04442173",
+        "reviewId": "20261217-yunlin-483-484-490-closure-483",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 484,
+        "head": "dda9008ed0273b5d72739b9b16f552a5a4c54da6",
+        "reviewId": "20261217-yunlin-483-484-490-closure-484",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 490,
+        "head": "c8927db1e1bd42b0a80d65acba2fe2677e6f1546",
+        "reviewId": "20261217-yunlin-483-484-490-closure-490",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 497,
+        "head": "c9525f5459335efa43f4833b34f2d9416beca84f",
+        "reviewId": "20261218-closure-497-verified-original-scope",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 515,
+        "head": "7b31919b82a5468da625d8c18a96a2c446cf5703",
+        "reviewId": "20261223-pr515-seven-winner-only-rosters",
+        "coverageOldPin": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e"
+      },
+      {
+        "number": 557,
+        "head": "8fef776dcf374ad5d49819f74b46c5cb0dcdcf92",
+        "reviewId": "20261218-verified-delivery-557",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 569,
+        "head": "5f1e9cdfaaf8fcdc7bfff38cbd8369659549e0b8",
+        "reviewId": "20261221-569-verified-original-submitted-scope",
+        "coverageOldPin": "39e328d36da9ab4ef64b13fc6e9b1d9da53b5b7f"
+      },
+      {
+        "number": 606,
+        "head": "6f16ba56e96504a1770a80e4b7e9e6c4f51130ac",
+        "reviewId": "20261218-closure-606-verified-original-scope",
+        "coverageOldPin": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "number": 639,
+        "head": "933be4867fb3a3e4f1f16ad37284126a19243287",
+        "reviewId": "20261225-pr639-source-geography-original-scope",
+        "coverageOldPin": "bdd639ff0d2fc878bceb53495569a02eff066ffb"
+      },
+      {
+        "number": 642,
+        "head": "ffa9b254f112ff39d663c45d3fc024ea31738484",
+        "reviewId": "20261226-closed-scope-reuse-642",
+        "coverageOldPin": "b52844f3346f5bbd973a02a0db1f487ce0be7541"
+      },
+      {
+        "number": 873,
+        "head": "284f0e4dad8af4afcd24830d82387af3abb6393e",
+        "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/873#issuecomment-7741269939",
+        "coverageOldPin": "ebd9b3011ff8d6a23afe16209e200c739ccb0b53"
+      }
+    ]
+  },
+  "pins": {
+    "coverage": {
+      "old": "6743540398131eba167bb7f1c22f74012648c086",
+      "new": "5395c38e381e546b70766821ad3635c70458f7d5",
+      "n": 90
+    },
+    "local": {
+      "old": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+      "new": "8f4224598aec145204feb3ccdbcd45bd1133b775",
+      "n": 32
+    }
+  },
+  "intersectionWithCandidateChangedFiles": {
+    "history-coverage.js": [
+      347,
+      564,
+      346,
+      168,
+      518,
+      522,
+      530,
+      563,
+      568,
+      73,
+      74,
+      75,
+      77,
+      79,
+      81,
+      82,
+      181,
+      285,
+      287,
+      288,
+      290,
+      106,
+      185,
+      279,
+      217,
+      218,
+      219,
+      220,
+      222,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      233,
+      234,
+      235,
+      51,
+      53,
+      54,
+      84,
+      107,
+      110,
+      148,
+      274,
+      275,
+      277,
+      280,
+      281,
+      282,
+      283,
+      284,
+      291,
+      292,
+      134,
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      146,
+      150,
+      151,
+      152,
+      240,
+      241,
+      244,
+      245,
+      246,
+      268,
+      270,
+      271,
+      272,
+      273,
+      153,
+      197,
+      253,
+      255,
+      257,
+      236,
+      238,
+      357,
+      340,
+      341,
+      342,
+      415,
+      416
+    ],
+    "history-local.js": [
+      217,
+      218,
+      219,
+      220,
+      222,
+      223,
+      224,
+      226,
+      227,
+      228,
+      229,
+      230,
+      233,
+      234,
+      235,
+      274,
+      275,
+      277,
+      240,
+      241,
+      244,
+      245,
+      246,
+      268,
+      270,
+      271,
+      272,
+      273,
+      197,
+      253,
+      255,
+      257
+    ]
+  },
+  "structuralIsolation": {
+    "historyLocalOnly1994CacheMarkerAndMatchingTrendNormalization": true,
+    "historyLocalExactAfterRemovingOnlyTwoMarkerOccurrences": true,
+    "trendSignatureExact": true,
+    "historyCoverageChangeConfinedTo1989TaipeiHsinchuAnd1990LongtanDaxiAnd2026KinmenCandidateSource": true
+  },
+  "runtime": {
+    "method": "Actual V8 production loaders on old/candidate, exact Git version-pinned inputs; candidate unchanged paths shared only if complete compare lists no change. JSON full scope comparison and explicit narrow PR scope revalidation, no guessed values.",
+    "early": [
+      {
+        "id": "legislative1989",
+        "allExact": true,
+        "oldCounties": 24,
+        "newCounties": 24,
+        "diff": [],
+        "allKeys": []
+      },
+      {
+        "id": "mayor1989",
+        "allExact": false,
+        "oldCounties": 25,
+        "newCounties": 25,
+        "diff": [
+          "新北市／台北县",
+          "新竹市"
+        ],
+        "allKeys": [
+          "metrics",
+          "coverageNotes",
+          "verificationReports",
+          "earlyMayor1989"
+        ]
+      },
+      {
+        "id": "council1989",
+        "allExact": true,
+        "oldCounties": 2,
+        "newCounties": 2,
+        "diff": [],
+        "allKeys": []
+      },
+      {
+        "id": "council1990",
+        "allExact": true,
+        "oldCounties": 17,
+        "newCounties": 17,
+        "diff": [],
+        "allKeys": []
+      },
+      {
+        "id": "township1990",
+        "allExact": false,
+        "oldCounties": 14,
+        "newCounties": 14,
+        "diff": [
+          "桃园市／桃园县"
+        ],
+        "allKeys": [
+          "metrics",
+          "verificationReports",
+          "coverageNotes"
+        ]
+      },
+      {
+        "id": "assembly1991",
+        "allExact": true,
+        "oldCounties": 25,
+        "newCounties": 25,
+        "diff": [],
+        "allKeys": []
+      },
+      {
+        "id": "assembly1996",
+        "allExact": true,
+        "oldCounties": 25,
+        "newCounties": 25,
+        "diff": [],
+        "allKeys": []
+      },
+      {
+        "id": "assembly2005",
+        "allExact": true,
+        "oldCounties": 25,
+        "newCounties": 25,
+        "diff": [],
+        "allKeys": []
+      },
+      {
+        "id": "provincial1989",
+        "allExact": true,
+        "oldCounties": 21,
+        "newCounties": 21,
+        "diff": [],
+        "allKeys": []
+      },
+      {
+        "id": "provincial1994",
+        "allExact": true,
+        "oldCounties": 21,
+        "newCounties": 21,
+        "diff": [],
+        "allKeys": []
+      },
+      {
+        "id": "governor1994",
+        "allExact": true,
+        "oldCounties": 21,
+        "newCounties": 21,
+        "diff": [],
+        "allKeys": []
+      }
+    ],
+    "local": [
+      {
+        "id": "mayor1993",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 25
+      },
+      {
+        "id": "mayor1997",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 25
+      },
+      {
+        "id": "mayor2001",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 25
+      },
+      {
+        "id": "township1998",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 25
+      },
+      {
+        "id": "township2002",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 25
+      },
+      {
+        "id": "council1998",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 25
+      },
+      {
+        "id": "council2002",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 25
+      },
+      {
+        "id": "mayor2005",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 25
+      },
+      {
+        "id": "council2005",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 25
+      },
+      {
+        "id": "township2005",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 23
+      },
+      {
+        "id": "mayor2006",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 25
+      },
+      {
+        "id": "council2006",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 25
+      },
+      {
+        "id": "mayor2009",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 22
+      },
+      {
+        "id": "council2009",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 22
+      },
+      {
+        "id": "township2009",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 17
+      },
+      {
+        "id": "mayor2010",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 22
+      },
+      {
+        "id": "council2010",
+        "coverageExact": true,
+        "snapshotExact": true,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 22
+      },
+      {
+        "id": "township1994",
+        "coverageExact": true,
+        "snapshotExact": false,
+        "councilTownExact": true,
+        "changedCounties": [],
+        "nationalKeys": [],
+        "countyCount": 20
+      }
+    ],
+    "modern": {
+      "snapshotExact": true,
+      "councilTownExact": true,
+      "changedCounties": [
+        "金门县"
+      ],
+      "nationalKeys": [
+        "verificationReports",
+        "verificationChecks",
+        "verificationSummary",
+        "verifiedFieldCount"
+      ],
+      "taipeiExact": true,
+      "kinmenOld": "core",
+      "kinmenNew": "core"
+    },
+    "assemblyByExact": true,
+    "provincialByExact": true
+  },
+  "scopeGroups": [
+    {
+      "prs": [
+        347,
+        291,
+        292
+      ],
+      "proof": "legislative1989 entire actual coverage output exact"
+    },
+    {
+      "prs": [
+        51,
+        53,
+        530
+      ],
+      "proof": "council1989 entire actual coverage exact"
+    },
+    {
+      "prs": [
+        54
+      ],
+      "proof": "provincial1989 entire actual coverage exact"
+    },
+    {
+      "prs": [
+        346,
+        168,
+        518,
+        522,
+        73,
+        74,
+        75,
+        77,
+        79,
+        81,
+        82,
+        84,
+        110
+      ],
+      "proof": "assembly1991 entire actual coverage, assembly1996 entire actual coverage exact"
+    },
+    {
+      "prs": [
+        563,
+        148
+      ],
+      "proof": "assemblyBy entire actual archive scope exact, no new legal boundary interpretation"
+    },
+    {
+      "prs": [
+        564
+      ],
+      "proof": "provincialBy entire actual archive scope exact"
+    },
+    {
+      "prs": [
+        181,
+        285,
+        287,
+        288,
+        290,
+        106,
+        185,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284
+      ],
+      "proof": "assembly1996 entire actual coverage exact"
+    },
+    {
+      "prs": [
+        107,
+        341,
+        342
+      ],
+      "proof": "provincial1994 entire actual coverage exact"
+    },
+    {
+      "prs": [
+        340
+      ],
+      "proof": "governor1994 entire actual coverage exact"
+    },
+    {
+      "prs": [
+        134,
+        136,
+        138,
+        140,
+        141,
+        143,
+        145,
+        146,
+        150,
+        151,
+        152
+      ],
+      "proof": "assembly2005 entire actual coverage exact"
+    },
+    {
+      "prs": [
+        217,
+        218,
+        219,
+        220,
+        222,
+        223,
+        224,
+        226,
+        227,
+        228,
+        229,
+        230,
+        233,
+        234,
+        235
+      ],
+      "proof": "2009/2010 local cycles all exact in actual snapshot, options councilTown, coverage"
+    },
+    {
+      "prs": [
+        240,
+        241,
+        244,
+        245,
+        246,
+        268,
+        270,
+        271,
+        272,
+        273
+      ],
+      "proof": "2005/2006 cycles all exact in actual snapshot, options councilTown, coverage"
+    },
+    {
+      "prs": [
+        274,
+        275,
+        277,
+        197,
+        253,
+        255,
+        257
+      ],
+      "proof": "1993/1997/1998/2001/2002/2005/2006 cycles all exact, including actual old correction, no source change"
+    },
+    {
+      "prs": [
+        568
+      ],
+      "proof": "Miaoli former-county entry entirely exact in 1989 mayor and 1990 township/council; only nonoverlapping Taipei/Hsinchu city and Taoyuan actual entries changed"
+    },
+    {
+      "prs": [
+        153
+      ],
+      "proof": "all 75 fixed original adopted fields and full matching candidate objects exact; target two new core counties outside fixed 75; 3 held nomination and 10 prior pending scope keys unchanged in candidate; no new credit",
+      "oldScopeChecks": [
+        {
+          "key": [
+            "桃園縣",
+            "楊良茂",
+            21836,
+            1,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "桃園縣",
+            "楊良茂",
+            21836,
+            1,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "桃園縣",
+            "張貴木",
+            237026,
+            3,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "桃園縣",
+            "張貴木",
+            237026,
+            3,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "新竹縣",
+            "傅忠雄",
+            94411,
+            2,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "新竹縣",
+            "傅忠雄",
+            94411,
+            2,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "苗栗縣",
+            "張榮顯",
+            14253,
+            1,
+            "number",
+            1
+          ],
+          "old": 1,
+          "new": 1,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "苗栗縣",
+            "張榮顯",
+            14253,
+            1,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "苗栗縣",
+            "張榮顯",
+            14253,
+            1,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "苗栗縣",
+            "張秋華",
+            147760,
+            2,
+            "number",
+            2
+          ],
+          "old": 2,
+          "new": 2,
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "苗栗縣",
+            "陳秀龍",
+            87633,
+            3,
+            "number",
+            3
+          ],
+          "old": 3,
+          "new": 3,
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "苗栗縣",
+            "陳秀龍",
+            87633,
+            3,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "苗栗縣",
+            "陳秀龍",
+            87633,
+            3,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺中縣",
+            "楊嘉猷",
+            237156,
+            1,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺中縣",
+            "楊嘉猷",
+            237156,
+            1,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "彰化縣",
+            "施松輝",
+            285842,
+            1,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "彰化縣",
+            "施松輝",
+            285842,
+            1,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "彰化縣",
+            "白忠信",
+            19710,
+            3,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "彰化縣",
+            "白忠信",
+            19710,
+            3,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "南投縣",
+            "楊國平",
+            2130,
+            3,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "南投縣",
+            "楊國平",
+            2130,
+            3,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "雲林縣",
+            "張清泉",
+            22905,
+            2,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "雲林縣",
+            "張清泉",
+            22905,
+            2,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "雲林縣",
+            "廖大林",
+            89634,
+            3,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "雲林縣",
+            "廖大林",
+            89634,
+            3,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義縣",
+            "何嘉榮",
+            95721,
+            1,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義縣",
+            "何嘉榮",
+            95721,
+            1,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義縣",
+            "侯海熊",
+            57421,
+            2,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義縣",
+            "侯海熊",
+            57421,
+            2,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺南縣",
+            "蔡四結",
+            16954,
+            1,
+            "number",
+            1
+          ],
+          "old": 1,
+          "new": 1,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺南縣",
+            "蔡四結",
+            16954,
+            1,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺南縣",
+            "蔡四結",
+            16954,
+            1,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺南縣",
+            "李雅樵",
+            243766,
+            3,
+            "number",
+            3
+          ],
+          "old": 3,
+          "new": 3,
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺東縣",
+            "宋彥雄",
+            22426,
+            1,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺東縣",
+            "宋彥雄",
+            22426,
+            1,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺東縣",
+            "屠耀生",
+            2956,
+            2,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺東縣",
+            "屠耀生",
+            2956,
+            2,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺東縣",
+            "鄭烈",
+            55193,
+            3,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺東縣",
+            "楊傳廣",
+            8130,
+            4,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 4,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺東縣",
+            "楊傳廣",
+            8130,
+            4,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 4,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺東縣",
+            "許添枝",
+            1158,
+            5,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 5,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺東縣",
+            "許添枝",
+            1158,
+            5,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 5,
+          "exact": true
+        },
+        {
+          "key": [
+            "花蓮縣",
+            "吳國棟",
+            83975,
+            1,
+            "number",
+            1
+          ],
+          "old": 1,
+          "new": 1,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "花蓮縣",
+            "吳國棟",
+            83975,
+            1,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "花蓮縣",
+            "陳清水",
+            48570,
+            2,
+            "number",
+            2
+          ],
+          "old": 2,
+          "new": 2,
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "花蓮縣",
+            "陳清水",
+            48570,
+            2,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "花蓮縣",
+            "陳清水",
+            48570,
+            2,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "基隆市",
+            "王拓",
+            66152,
+            1,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "基隆市",
+            "王拓",
+            66152,
+            1,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "基隆市",
+            "金國凱",
+            2454,
+            2,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "基隆市",
+            "金國凱",
+            2454,
+            2,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "基隆市",
+            "林水木",
+            88338,
+            3,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺中市",
+            "許榮淑",
+            131924,
+            1,
+            "gender",
+            "女"
+          ],
+          "old": "女",
+          "new": "女",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺中市",
+            "許榮淑",
+            131924,
+            1,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺中市",
+            "林柏榕",
+            207959,
+            2,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "張榮藏",
+            11016,
+            1,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "張榮藏",
+            11016,
+            1,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "李宣鋒",
+            634,
+            2,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "李宣鋒",
+            634,
+            2,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "張文英",
+            57627,
+            3,
+            "gender",
+            "女"
+          ],
+          "old": "女",
+          "new": "女",
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "呂秀惠",
+            41571,
+            4,
+            "gender",
+            "女"
+          ],
+          "old": "女",
+          "new": "女",
+          "number": 4,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "呂秀惠",
+            41571,
+            4,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 4,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "龍宜群",
+            156,
+            5,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 5,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "龍宜群",
+            156,
+            5,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 5,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "周哲宇",
+            369,
+            6,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 6,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "周哲宇",
+            369,
+            6,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 6,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "黃福卿",
+            955,
+            7,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 7,
+          "exact": true
+        },
+        {
+          "key": [
+            "嘉義市",
+            "黃福卿",
+            955,
+            7,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 7,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺南市",
+            "陳森茂",
+            83748,
+            1,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺南市",
+            "陳森茂",
+            83748,
+            1,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 1,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺南市",
+            "蘇裕夫",
+            25218,
+            2,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺南市",
+            "蘇裕夫",
+            25218,
+            2,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 2,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺南市",
+            "施治明",
+            171630,
+            3,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 3,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺南市",
+            "陳進興",
+            21775,
+            4,
+            "gender",
+            "男"
+          ],
+          "old": "男",
+          "new": "男",
+          "number": 4,
+          "exact": true
+        },
+        {
+          "key": [
+            "臺南市",
+            "陳進興",
+            21775,
+            4,
+            "elected",
+            false
+          ],
+          "old": false,
+          "new": false,
+          "number": 4,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "prs": [
+        236,
+        238
+      ],
+      "proof": "1990 township Penghu and Yunlin full county entries exact; only Taoyuan new scoped case"
+    },
+    {
+      "prs": [
+        415,
+        416
+      ],
+      "proof": "1990 former Taichung full county entries exact; only Taoyuan new scoped case"
+    },
+    {
+      "prs": [
+        357
+      ],
+      "proof": "2026 actual publication snapshot and councilTown archive exact including recount handling; Taipei exact entire county coverage, new Kinmen source proof is disjoint"
+    }
+  ],
+  "eligibleReceiptPinDelta": [
+    {
+      "number": 347,
+      "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
+      "reviewId": "20261227-pr347-original-march-source-link-online-narrow-closure",
+      "scope": "data",
+      "remainingCount": 0,
+      "remaining": [],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 564,
+      "head": "d2360d809b6e86d2f05c45d89e44256bf28e7525",
+      "reviewId": "20261226-priority47-part2-564",
+      "scope": "research_archive",
+      "remainingCount": 11,
+      "remaining": [
+        "by:provincial-council:1996-05-12:plains-south:candidate_results",
+        "by:provincial-council:1996-05-12:plains-south:ballot_number",
+        "by:provincial-council:1996-05-12:plains-south:party",
+        "by:provincial-council:1996-05-12:plains-south:district_scope",
+        "by:provincial-council:1996-05-12:plains-south:reserved_seats",
+        "by:provincial-council:1996-05-12:plains-south:official_elected_notice",
+        "by:provincial-council:1996-05-12:plains-south:county_returns",
+        "by:provincial-council:1996-05-12:plains-south:town_returns",
+        "by:provincial-council:1996-05-12:plains-south:incumbent_at_election",
+        "by:provincial-council:1996-05-12:plains-south:turnout",
+        "by:provincial-council:1996-05-12:plains-south:source_verification"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 346,
+      "head": "055078b39865e7137268eb913affff30144c7862",
+      "reviewId": "20261226-priority47-part4-346",
+      "scope": "data",
+      "remainingCount": 26,
+      "remaining": [
+        "025f4cf2f7f3aea84882903d",
+        "086b0a86760f18e9b23b2dfe",
+        "1ba355c3a6ba73550b79d0b6",
+        "20abc181024f19a6f97faff5",
+        "24e8592770b1a48e9a7fb6a1",
+        "42ef3ef85da6e429c1cb5516",
+        "50c59fabe2f4755b19858fa5",
+        "5fff7d2e8ab78596701ed731",
+        "64982e32f8f80ccd31854546",
+        "664967b3aad79bf9aa57ab30",
+        "6ddc5c448b04540457a6d1ae",
+        "6fbb2af25af496ca35304ba0",
+        "780cf625417d44ddf67bf043",
+        "9b528d04c55f332d622bc95b",
+        "a879e4b75586064855a041ca",
+        "a9ae3f0d8d1477610ec401df",
+        "ace347997292bea94e1fa301",
+        "af5a436c4418b4f6031f40ff",
+        "b355c62bae3ce6431e1d08c8",
+        "bec987731b82c57458ff0f05",
+        "cb8dc9325cffbf37659a93ac",
+        "cce8f5ca0f7a00928c5e7761",
+        "e714481c7c6dee303810b6af",
+        "ede2277ebc2b00668ba98d3b",
+        "f783b05b31fae24d3dcba20a",
+        "feb4ae875139c634fd944868"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 168,
+      "head": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+      "reviewId": "20261226-168-original-delivery-acceptance",
+      "scope": "data",
+      "remainingCount": 0,
+      "remaining": [],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 518,
+      "head": "b5f0d961a703077a6ad9539c67c97f5ac8386183",
+      "reviewId": "20261226-priority47-part5-518",
+      "scope": "data",
+      "remainingCount": 10,
+      "remaining": [
+        "4a228e324450ed27df180d82",
+        "707cafe9813ec26b1a0a05ce",
+        "91ff0a20ea03df56d509f909",
+        "d6e810188738a9d84593d282",
+        "07ca4e699c845b5fc0f0cf96",
+        "1c0de18853f56d8d87299b8b",
+        "39bd57002e19725a9ecaf72f",
+        "3c12f1f9b61b5765847aa287",
+        "598c165a5e3d6067647689cd",
+        "a879e4b75586064855a041ca"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 522,
+      "head": "937fe17b87724a3f0870e514f0870355a70745e4",
+      "reviewId": "20261226-priority47-part5-522",
+      "scope": "data",
+      "remainingCount": 10,
+      "remaining": [
+        "4a228e324450ed27df180d82",
+        "707cafe9813ec26b1a0a05ce",
+        "91ff0a20ea03df56d509f909",
+        "d6e810188738a9d84593d282",
+        "07ca4e699c845b5fc0f0cf96",
+        "1c0de18853f56d8d87299b8b",
+        "39bd57002e19725a9ecaf72f",
+        "3c12f1f9b61b5765847aa287",
+        "598c165a5e3d6067647689cd",
+        "a879e4b75586064855a041ca"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 530,
+      "head": "17a1d43e5c9cd95aee9ba6b241a00cec0afb57d6",
+      "reviewId": "20261226-priority47-part5-530",
+      "scope": "data",
+      "remainingCount": 4,
+      "remaining": [
+        "2e0b1ccbd14f0315ee3c6a01",
+        "312bd07217a3b870ca93ceab",
+        "7b3eb75d50468cc9c2b713dc",
+        "e48240f2ce4acb9d1e759ce1"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 563,
+      "head": "4ec034235549522bcc5d43126000244e5c255476",
+      "reviewId": "20261226-priority47-part5-563",
+      "scope": "research_archive",
+      "remainingCount": 3,
+      "remaining": [
+        "1993-10-02|臺中縣|第三選舉區:tickets pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:town pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:sourceReview pending (archive scope)"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 568,
+      "head": "e03cb1d1f8587ed4838a98e0016a039150a81bd6",
+      "reviewId": "20261226-priority47-part5-568",
+      "scope": "data",
+      "remainingCount": 4,
+      "remaining": [
+        "31b0e8060843dfcd08eda27c",
+        "6df5317702ff40c61dc5495c",
+        "710983c8634bfdb80755e574",
+        "c9ba504fdc80c45847a9bc08"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 73,
+      "head": "74369867f73ad7c66305768c5593264e36504613",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-73",
+      "scope": "data",
+      "remainingCount": 60,
+      "remaining": [
+        "4a228e324450ed27df180d82",
+        "554d40378665f1ec8b5450f2",
+        "b13c5e95a1d4770091409f14",
+        "159c53f3721271d143cb2155",
+        "4065f98d4628bdd81c257b5c",
+        "5c5bc56ebeee28a566625d48",
+        "6cd448046608555c98fea593",
+        "707cafe9813ec26b1a0a05ce",
+        "91ff0a20ea03df56d509f909",
+        "a95021fa14c4c5210a74a0d1",
+        "ab22472a2b3a38bc0462de4a",
+        "bd50d9a546e4030bf6082a04",
+        "ccc46a7910614ce66a6a7d1b",
+        "d6e810188738a9d84593d282",
+        "d78e5d5fe739ad0b702467af",
+        "de14b451bc1b7004fad5d3b1",
+        "07ca4e699c845b5fc0f0cf96",
+        "0e17fb67f3e2480863cf3732",
+        "1c0de18853f56d8d87299b8b",
+        "1dce30c53491158111642cfe",
+        "20abc181024f19a6f97faff5",
+        "24e8592770b1a48e9a7fb6a1",
+        "288c5b349f9fa9ed672cfeed",
+        "3490e97a6e542413ddd5bafb",
+        "37e2a1bb0c4f8b6c36bdcefa",
+        "39bd57002e19725a9ecaf72f",
+        "3c12f1f9b61b5765847aa287",
+        "4357b0b8422bab85ba47356e",
+        "43d1e3a3d5af7f8c1a72376a",
+        "4ef659bfe63c42a9b713c7e4",
+        "4fa629463c41bf3dd479188f",
+        "547df7ff14078cf10d72ab65",
+        "549015b7be7be7802251db92",
+        "54cf0ab7e6de4b46b0c0a1dc",
+        "553769408a632ae3934fb278",
+        "598c165a5e3d6067647689cd",
+        "5a2778396ca8d346572a3b83",
+        "5b1daab0ea0ffacc70ad17cd",
+        "5b23ad53d03faadc261a30e8",
+        "5fff7d2e8ab78596701ed731",
+        "6476108bccee611bd4727961",
+        "6da414762949642d8efb44bb",
+        "83ddcbeb5605b3b22a27df33",
+        "84af2ca2facdb89052101eb5",
+        "8befdf79881ba2b151e40c76",
+        "8d7b8a17b096be91658d5d2e",
+        "97c402236827729e8b4ce5be",
+        "98462f624bd52d3ca44237d4",
+        "a46c9772026098255d6f5353",
+        "a879e4b75586064855a041ca",
+        "aa288f582e50a8a14a26eded",
+        "ace347997292bea94e1fa301",
+        "baa26759a74148f4aac10a52",
+        "bae0d3993ea726151e9ab338",
+        "bec987731b82c57458ff0f05",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "d9cf05c41d24999786459140",
+        "de3d6b98c691904af497c20b",
+        "e5c840f6219e37e97b87e7fd",
+        "e66c906b6ed97503f2b988d1"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 74,
+      "head": "8339f4482c5f5a7e9f2ad8733a62f480ba986075",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-74",
+      "scope": "data",
+      "remainingCount": 49,
+      "remaining": [
+        "0c87459e0e0cc355bf8d4f76",
+        "34188c3b685d0f2cdb24c203",
+        "62c6a2b18fb367346094b8a7",
+        "70718d77256eb0de3415acc6",
+        "718addcea97a17d70aab3e65",
+        "729eccbe23b9e8c63b041a86",
+        "822728bd525cb97a0cfc1c33",
+        "9c43e022004b6ad99dc6bd03",
+        "a498eb7bd81311db8a3d8bb0",
+        "c1fdc4cd6880d19342543707",
+        "025f4cf2f7f3aea84882903d",
+        "03ef015e0bd49bed19a83dfb",
+        "0e37b7e5624597dbb4e2821c",
+        "119a05a58c766e9fcc79b1e9",
+        "14813aedc320fd39535f829c",
+        "15ff3e4dabb10f5f73b7dd80",
+        "16fa838ddbf131273f061999",
+        "211c7f450642384aad4f3790",
+        "227efe57fdbe4dc163ecd4fd",
+        "246744f3e639d74f6ae6968f",
+        "2da7b30a367217562e21b067",
+        "31122355a2258845be0db2f7",
+        "3d8f6ccda84bb4de6ccb25f7",
+        "4d3ec180ecb9516b95cdf357",
+        "56eed2f221b1e158fe1015f3",
+        "676f7a07b12e341867dc1ce7",
+        "69bce8039f87c6bf26ca77b3",
+        "6d869410317b27a8585593e3",
+        "780cf625417d44ddf67bf043",
+        "799ac3fe3d0eefb026ca7834",
+        "7bef747b41f419d914fd32f5",
+        "a19b1af74059d73fb7659899",
+        "a226a80eefb1c411eb5075ec",
+        "a8a7d744aa9f0d7e78c4c2b1",
+        "ab0bcea678d400417797fdf1",
+        "af5a436c4418b4f6031f40ff",
+        "b355c62bae3ce6431e1d08c8",
+        "b40ba14fe991ed4282744106",
+        "be761658b0988c5e7a280e57",
+        "cb8dc9325cffbf37659a93ac",
+        "cc312a05ce8f61c025e1d074",
+        "cef7322947487837dcf899e3",
+        "d256e05ef058622fbd70d331",
+        "da38a4fa4786befb6cf4e8d4",
+        "e1160b5ee02561510432f311",
+        "e50404fac8ffd582f0dcfc7e",
+        "ebb6e6faea732a3ca8967015",
+        "ec7175139244731885215fbe",
+        "fd01285c781a63f1c07d9ad3"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 75,
+      "head": "5d57a899ab4fa65a76849c1d1de202f6ceb1fdd8",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-75",
+      "scope": "data",
+      "remainingCount": 32,
+      "remaining": [
+        "ee3cdae1bd036ded96bb3d42",
+        "03305a99a1731af8febf4440",
+        "195e9b64cf41acff4167d31f",
+        "3580fc8a4dd0d9d819747ca5",
+        "7838c1c1a8f3320fb12ebd56",
+        "7f8accea33b1f207d749ffdd",
+        "806a30f623a4b6bb1ada3887",
+        "09ae74faea90d5cceb72233b",
+        "277b71771323c0b8552a74d6",
+        "39d00df19e8c07561b63167e",
+        "596a90a791ac618fcbc458bf",
+        "6460a064097798716c3ca618",
+        "662ceed282fca94f5912652d",
+        "6752e0a25db3bdc68c22a703",
+        "6ddc5c448b04540457a6d1ae",
+        "6f89536de7d4e5a5ee582995",
+        "798fad3da7ce7194761ef530",
+        "88f3fe377652d9c8755608ee",
+        "8f870f86a3c037eaaad57c10",
+        "982363ffbc4754f5fb937fae",
+        "9f50532e25d8c76b2897dff5",
+        "a44618a6f0b9006d51d7c4df",
+        "b5f3a95e4f4e3fdaaf56fed3",
+        "bb725df6203b92cf84fc1eee",
+        "caa975f92abce6439c17f17e",
+        "ce912b90607a23683613f847",
+        "db97b74ddb76d808cfb17015",
+        "e714481c7c6dee303810b6af",
+        "e9f0e5b3cc7cb9ba3da371b2",
+        "ede2277ebc2b00668ba98d3b",
+        "f705cadafb3c137513c579d2",
+        "f8d23a1933d1d66b7345a374"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 77,
+      "head": "32c50c44447a35b0d6e8810fdae8dad33625b887",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-77",
+      "scope": "data",
+      "remainingCount": 21,
+      "remaining": [
+        "e05619441ad45a2e8ecf879d",
+        "3b7505d44625f39a7d71b12c",
+        "715829ed986b66590352f6c0",
+        "b6dbdf8d0fef5f89777812c5",
+        "fd9c22b308c3f90d17ca12b2",
+        "07f266cff5ff56c23fbbd44d",
+        "340d8b9f80e8debc7b2a9f04",
+        "384cb0673def56c600d29d09",
+        "3d2aff30a030b2c554dcdac6",
+        "43bf96d574271a885463b5e5",
+        "73cae40f20c5e30616d4ee1d",
+        "93b1e4f6449c236134d6f881",
+        "9e2c750fa2d2ebb8ef3c08be",
+        "a37b9f839b9e4b4a4934ea3a",
+        "abebb1892cf4e4f7bdb2be72",
+        "af94f660ac1949eee5554d5f",
+        "c4af85e98c65a016f35019b1",
+        "e0c13da82b7898869000999e",
+        "f62ac9689a489bc9351fe83f",
+        "f783b05b31fae24d3dcba20a",
+        "feb4ae875139c634fd944868"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 79,
+      "head": "75836e068e2e3d043b5b8f25c24bf2b5e2da3acd",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-79",
+      "scope": "data",
+      "remainingCount": 20,
+      "remaining": [
+        "0d75776d40b007e70f75175a",
+        "abfefaddaee01cc375a2db2a",
+        "dae8de8d84af9bc8a9259ed7",
+        "e47d7e6c0c6e0f8628c02e2c",
+        "f31c073fff147e88e8b8d0d0",
+        "2063212967b257c7316ed19c",
+        "319eec75720aac2ad09f4962",
+        "4fb0f5f78edb74b250226bd8",
+        "50c59fabe2f4755b19858fa5",
+        "79b62e95d4cf78e8243c36b2",
+        "7dd610d5a680a07b0e5bb066",
+        "86535c669192a8e7e1b28d54",
+        "87fff0c1fa6f20c81ae802f7",
+        "98fe6f35394d4ffab982b6db",
+        "a5424524adde16eea1f2124f",
+        "a71dab50e32de6ff68e3ce30",
+        "c2377b452f20ec7be92769ce",
+        "cce8f5ca0f7a00928c5e7761",
+        "e4798ea96a6c5ad464e6facc",
+        "e55d5ada2b106a27fbf12f35"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 81,
+      "head": "77623179bd7305bfd1a65b4c7e46497caedc64b7",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-81",
+      "scope": "data",
+      "remainingCount": 24,
+      "remaining": [
+        "2232c824836bfaaae6b0a7ab",
+        "e1a65d9d9410de01318d42c6",
+        "5dc64580370785f885b90d68",
+        "6ca6a4bebee5b689b050b61e",
+        "714d38dd3a83f89afe18d014",
+        "f4047cebac00078c5a42c254",
+        "086b0a86760f18e9b23b2dfe",
+        "0989773160979e441f29800b",
+        "22b0c6627771a12f83e5c122",
+        "27931c69014794a9fa40d4c6",
+        "2b21f353a8eff9713f0c0755",
+        "4aa8912e4b7cce7dc7cc4c33",
+        "4f167b7d55b03ef2c9d8bc94",
+        "568c3d61b6649cf6f94b0b6f",
+        "6107e1861e92063cb5a8e67b",
+        "664967b3aad79bf9aa57ab30",
+        "6ed1aa25b52d58328d86a331",
+        "9438ba8fe5154d6eddf7b248",
+        "b13d916bfd1ac0397f196568",
+        "b1db0558549e0b7b5b6f9e1d",
+        "be9075079d43ab756acf9199",
+        "d8092b5e414718bc9f139065",
+        "f0ec45c2da32e800dad27134",
+        "f71fb1f2e1a88e1dcd1a1b38"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 82,
+      "head": "8828383a3c75db15fe7882a925d7ddf444cbbef6",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-82",
+      "scope": "data",
+      "remainingCount": 19,
+      "remaining": [
+        "7840b234be7f4cac67d89ec8",
+        "b0b829c42b3c716f764e67cf",
+        "d5eaf4d93f4516b6d1c87627",
+        "03ef1313831cd26539e581f9",
+        "1ba355c3a6ba73550b79d0b6",
+        "26cb06b47f898035393b8f49",
+        "29add8c808cab3593cc191a3",
+        "35fdcc57bfb311ac7f1ba69b",
+        "3a11b31611ac94e4a6b5cb17",
+        "42dce251ae52cff2f0eb6063",
+        "42ef3ef85da6e429c1cb5516",
+        "5038aedd7b52b9a4139e1f3a",
+        "5ef0f3c9b640116eb5495a40",
+        "7d63ff1dac2ebfa1d413fcb5",
+        "858ce54a071f6d9d957f7f73",
+        "9c5dc27107e1e104edf91468",
+        "9dfaf601502bbd990e344140",
+        "b4b59c8b890320168f2b413c",
+        "fe225b082ecbe2063157feff"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-181",
+      "scope": "data",
+      "remainingCount": 6,
+      "remaining": [
+        "6d8610706f42ea2569fb3eda",
+        "189ea2099c4b80c15e8f2bd5",
+        "2d98289ed790ef9e2dba0720",
+        "8949443b0e944ccb9f2e84f6",
+        "e5200d5e63ac53078f1c094e",
+        "3c99af440948a603b41bf5d4"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 285,
+      "head": "7346983cedd24daab20bfea967bd2593cb72f7dc",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-285",
+      "scope": "data",
+      "remainingCount": 31,
+      "remaining": [
+        "0d3a374cd13c0f0bcb4b30fa",
+        "0e5b66b2e8d922d40ae8042b",
+        "134101bc6aee80e0b00baf09",
+        "3f5f1dbabcc93af51964b6f7",
+        "451233b1788dbcd53c3d2539",
+        "4ec02cf38cb362df83bdbc3f",
+        "6c62cce508385a21ab4384ad",
+        "6dad8fd00d5d4d31f084c24a",
+        "739002c06531326fdefde912",
+        "84f690a925d0aaba6abe8e28",
+        "98c85efc9dc75428a334c8f1",
+        "a0e111f9f57d5e51e820bc4c",
+        "c4c1eb228fc9dd86ad5597af",
+        "ca75254b7fcbe3882fe20e6c",
+        "f11f2ee2bb379a87a5ad56f5",
+        "fde5304421f0f2297893c996",
+        "04ad96e409062b0fe46fb551",
+        "0a99cec2dc6d42899b24bd6c",
+        "0edbaea62f923a101be8f451",
+        "1ba5939685174332d6111ec3",
+        "2f45a9f884ed640910d1952e",
+        "36cf493e019550138b381d4a",
+        "4593af481941aeaeaa14e654",
+        "57e31be9268a1de0f7ef7498",
+        "74c896dd21bdff2a06bcf9c3",
+        "7525ad7364bf99aa22e6e88e",
+        "aa2d041ba9c1120f44222bfb",
+        "ba6fbab6b2a4c85fa5168d60",
+        "c5c5fe7a33f110a8cc072b9d",
+        "cde16418fc76b34d8e2be27d",
+        "f6f5cde6a7e9384ae4f0a9b1"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 287,
+      "head": "f34846f57313a3aeffa1f8559c36dcdc2b4df050",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-287",
+      "scope": "data",
+      "remainingCount": 20,
+      "remaining": [
+        "0181c5a7d2bab7f5495e4dac",
+        "0a99cec2dc6d42899b24bd6c",
+        "0edbaea62f923a101be8f451",
+        "1ba5939685174332d6111ec3",
+        "2f45a9f884ed640910d1952e",
+        "3d9ceb933e93b1faf1e9d5d6",
+        "4593af481941aeaeaa14e654",
+        "57e31be9268a1de0f7ef7498",
+        "644bc60c766daf31f667b6bb",
+        "74c896dd21bdff2a06bcf9c3",
+        "ba6fbab6b2a4c85fa5168d60",
+        "c9a5842a74aee65b4430c0d9",
+        "c9b712757c7aed2c03033168",
+        "e2a38e05431c2bf282c623ee",
+        "f6f5cde6a7e9384ae4f0a9b1",
+        "fa7530d9ebc53a59c70b2a0d",
+        "00e798305e64a7dc76222e69",
+        "605fe8c91838988e241fcb37",
+        "a4e7ff741a43d3615edbe991",
+        "e31936a0a4e8ec6e84d2f471"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 288,
+      "head": "542fafde88c14a5d994c9e830551cedb4adfb820",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-288",
+      "scope": "data",
+      "remainingCount": 16,
+      "remaining": [
+        "833b10d06954187f952d88d9",
+        "1903465f51f1f50c0c870537",
+        "1c4a954dd6f79d4ffcc65bac",
+        "4af57d5d888aa3a5b812c06f",
+        "57099cda56e25fac35382cd2",
+        "72d6375213dbc80bfa81f747",
+        "77c4a0bac4e7570f40fd0324",
+        "b209bb955fc9fd405b06f977",
+        "b60f3fdad9b61d168b33b400",
+        "ba4ba57b45ec573e63d5abed",
+        "bfbecf851db3aa48047eb14b",
+        "c9aec0fdf75167cc897b9a08",
+        "f3072c0ad9c7288ae849ad91",
+        "3994bda15b3100fd2b2be9c4",
+        "6d81f94f144d35b0dd28b592",
+        "da8d9f96f6fa0081330ebc61"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 290,
+      "head": "76982e5cbbfbde61dff13de43b093e69a9b35d0d",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-290",
+      "scope": "data",
+      "remainingCount": 7,
+      "remaining": [
+        "016cdcaf2c9acd8e91f423ed",
+        "1d03a88fae48b50acfc553fa",
+        "3cdadd7af4f1b3b900d78cca",
+        "3e07c72dcc96322d399ed8b3",
+        "c7aecb6fb52c60b1b493d033",
+        "e842f056f8d11d8ca598d5ea",
+        "702a8e45c208df2f8733893f"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 106,
+      "head": "b6ae888e3e961d2273c5d4fadc8782fa1f33e919",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-106",
+      "scope": "data",
+      "remainingCount": 13,
+      "remaining": [
+        "2a65222ba787ac3010ba7344",
+        "217b88b94b51c0b69cbaf500",
+        "228c56abb239535b7875f0e0",
+        "27c8bda88942d69c9a8dd8a1",
+        "84b85c47d729231780f62426",
+        "c4af3dcfb55b4a2bbcdb7330",
+        "65526f0f5eb71b59297a8402",
+        "8d3cb63b9c5e88f67760bef6",
+        "a6f9625de49d78815c2eb89a",
+        "a90d289eeeeac8cfb61788f9",
+        "b2f6788ea8d15adce6974916",
+        "c10edc25133b256d3a72c137",
+        "f0d8c6eb7f9a6fd746ee61df"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 185,
+      "head": "f12c314a527d7e64b558f9338dc501f0d39ac00a",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-185",
+      "scope": "data",
+      "remainingCount": 6,
+      "remaining": [
+        "6d8610706f42ea2569fb3eda",
+        "189ea2099c4b80c15e8f2bd5",
+        "2d98289ed790ef9e2dba0720",
+        "8949443b0e944ccb9f2e84f6",
+        "e5200d5e63ac53078f1c094e",
+        "3c99af440948a603b41bf5d4"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "reviewId": "20261226-closed-1991-1996-registration-scope-279",
+      "scope": "data",
+      "remainingCount": 6,
+      "remaining": [
+        "a93b80b06840b67ce1208b4b",
+        "1cf983125fa9f603ad2ee56f",
+        "6f7db7d030a99cd2359be116",
+        "e4f0ff406ade1a1cdb0485be",
+        "f1076935a22d868d7d4b7f62",
+        "41686ae7991bb6eaff0c51b0"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 217,
+      "head": "f108895de7c3a2280b32866726331fea28f508fb",
+      "reviewId": "20261226-closed-2009-2010-original-scope-217",
+      "scope": "data",
+      "remainingCount": 36,
+      "remaining": [
+        "083276e8ae9302f719f8d5f0",
+        "0e2c5886893628eb2ae99a1b",
+        "1a4fedd5012446d39a1eb1aa",
+        "1e507bea16e1f24beebbf828",
+        "2425adefcc29c1e1c6974f84",
+        "276f054276020b03aa88c7ef",
+        "2f4e8901e9fa1aec64d96d31",
+        "3b0ac2dfb8fb4a90f2cc307a",
+        "440cfb82a384f949482e5be4",
+        "4471137eb82f23ec0ccdfc0b",
+        "4ba9ce76c3ddab7463fcc4a0",
+        "530ddc4e14c933769c59b51b",
+        "54e41bdcde7a70b7024865c2",
+        "55f197e7c4b6a93d66c9d930",
+        "57392868037253eebec26907",
+        "642513ffd6bd80c49feca480",
+        "6c3c26d0ac4bc45f967bf38c",
+        "6f006726f40518bd956c94d2",
+        "7ac602a61e15f37d726ca238",
+        "a9c503050f144fd63cd76e0f",
+        "aa428146a7e10fdd6ae618c1",
+        "affa13c047cedf03307686d9",
+        "b3b5af11275c78998c4e5817",
+        "b55c27d4eb77de4bba5360f4",
+        "b5e30095a8db455af6ddb5ab",
+        "b840637f91ff1d351e7b6054",
+        "c2b9bb694e776b6fc4de02a6",
+        "c4d13c21bcc1f1cd6a780581",
+        "c7178fb537cdf5a6e53d78f7",
+        "d4d424fd9616185799097932",
+        "ddf244c95f3cd0ad985eb3da",
+        "e8ae6de96fb243584d3dd772",
+        "ebac52fa9b84919fc001909a",
+        "f3786a679aea4e4863aa9a57",
+        "fc8704aa3397a61250b65623",
+        "fca200bd92959cc8a833f428"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 218,
+      "head": "003d23308af4881762b9ef4be0dac92edddab103",
+      "reviewId": "20261226-closed-2009-2010-original-scope-218",
+      "scope": "data",
+      "remainingCount": 7,
+      "remaining": [
+        "19143dca92da1ef0f2081da3",
+        "34235328f745f9bd32fcaeef",
+        "5160300f9d7f596805a59e0c",
+        "70fe666d8de2b6a05fc9a374",
+        "7bb8ac693af06c80ae29ed11",
+        "b92a2dd12f5c410b8e054520",
+        "cd63df5a6a7dfe4319750dfe"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 219,
+      "head": "467a0387eb70b91f639918ea857364fade5f1996",
+      "reviewId": "20261226-closed-2009-2010-original-scope-219",
+      "scope": "data",
+      "remainingCount": 36,
+      "remaining": [
+        "083276e8ae9302f719f8d5f0",
+        "0e2c5886893628eb2ae99a1b",
+        "1a4fedd5012446d39a1eb1aa",
+        "1e507bea16e1f24beebbf828",
+        "2425adefcc29c1e1c6974f84",
+        "276f054276020b03aa88c7ef",
+        "2f4e8901e9fa1aec64d96d31",
+        "3b0ac2dfb8fb4a90f2cc307a",
+        "440cfb82a384f949482e5be4",
+        "4471137eb82f23ec0ccdfc0b",
+        "4ba9ce76c3ddab7463fcc4a0",
+        "530ddc4e14c933769c59b51b",
+        "54e41bdcde7a70b7024865c2",
+        "55f197e7c4b6a93d66c9d930",
+        "57392868037253eebec26907",
+        "642513ffd6bd80c49feca480",
+        "6c3c26d0ac4bc45f967bf38c",
+        "6f006726f40518bd956c94d2",
+        "7ac602a61e15f37d726ca238",
+        "a9c503050f144fd63cd76e0f",
+        "aa428146a7e10fdd6ae618c1",
+        "affa13c047cedf03307686d9",
+        "b3b5af11275c78998c4e5817",
+        "b55c27d4eb77de4bba5360f4",
+        "b5e30095a8db455af6ddb5ab",
+        "b840637f91ff1d351e7b6054",
+        "c2b9bb694e776b6fc4de02a6",
+        "c4d13c21bcc1f1cd6a780581",
+        "c7178fb537cdf5a6e53d78f7",
+        "d4d424fd9616185799097932",
+        "ddf244c95f3cd0ad985eb3da",
+        "e8ae6de96fb243584d3dd772",
+        "ebac52fa9b84919fc001909a",
+        "f3786a679aea4e4863aa9a57",
+        "fc8704aa3397a61250b65623",
+        "fca200bd92959cc8a833f428"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 220,
+      "head": "c92711d133859c68be6c54416db3c33ec6f70a92",
+      "reviewId": "20261226-closed-2009-2010-original-scope-220",
+      "scope": "data",
+      "remainingCount": 64,
+      "remaining": [
+        "04b0440f2caf500345a33eae",
+        "062b45e87d43beb04c1719b2",
+        "087ddbff1ee82c678387c1d3",
+        "0c638ecfcffe49a51578bc28",
+        "10f25c5040542302374cd336",
+        "26707d670f2925652cb20800",
+        "2a14430da008ffed35930f8e",
+        "2b8c93d4cfb0a1e59ffaebb2",
+        "3ad5ba71b6142efd0b75c3f1",
+        "470bab32a138553374d360c4",
+        "497c321dbbde34e07c0cbce9",
+        "52ac54b256fb1760c726440f",
+        "55e0b2f1cc3ceba908ce8a23",
+        "5661ba0528dbcbc8faaef692",
+        "5913f956ff11df2104cc905c",
+        "5f27dec9d793bc4377d29a4e",
+        "69d11898ae4dd9cf2516b059",
+        "7aeead3a5b7e8ecba3324c48",
+        "7ec9cbf5679666523781149c",
+        "9b134d47e55bc556cb6b1f96",
+        "a3320bfe4ec8864c35fc02e4",
+        "cc7621bf9ee9f245842759ba",
+        "d35af96a769a49b0c98bfe8f",
+        "d37e93450643925f313764f8",
+        "d3bc577ec51e178c5f7ce321",
+        "e10eb9f1def3316d81bb9b28",
+        "ebc5e9772dfdcb413efdee72",
+        "ecd5f74be144776e89c2cfa3",
+        "f3a16e5ccdda93bc4681fb09",
+        "fa5795c209b7042ff771551d",
+        "02ae8b1920b77b9df40a6734",
+        "09bf38a2c6a2c04f67688962",
+        "0f10ad88f921c3cd52932bd8",
+        "0fe10fc46763698e8a3aea26",
+        "11e14a434c9ef96e9b1a6d37",
+        "1249eebd8079d4c0193b0fbe",
+        "1a648f717440215987c4d2f8",
+        "2848444d484a35e35ad1cd8f",
+        "38c6197bc4b22c272e526714",
+        "40b35980e98ac4db66de437d",
+        "4692b79c41dc5e515fcf0b8f",
+        "4b6ea4fd9b7002b537196d57",
+        "52776cd53374c678b5a3e63f",
+        "599fa8a7b4a4868f27d2af99",
+        "5d8eeedc20695133ed42376b",
+        "5d9427575ba1960200914213",
+        "5e6c99f856324722d2e111d2",
+        "63c1c003d38f778d1d4e387e",
+        "6f45839572544d456a8c2fcb",
+        "70d6ae222b0937b4f3820303",
+        "7d88e809d112d6723c2965aa",
+        "9f087cff319ff9f1698336b1",
+        "a7984cb31198b657ef1ae2fc",
+        "ae20e4e52d98a16a9d14b176",
+        "b852cf4608628d77c8450294",
+        "c30508250f64cbb9885562b1",
+        "c507d3f24bfd78454f544619",
+        "c6f25ac54481db75f1772347",
+        "cf24e74c1552c418d1c0a844",
+        "d90378d209946d36df3ad60c",
+        "e8c9f13cc79ea4c698fa1eae",
+        "f08d6d7f6d032932f469d38d",
+        "f48433f0eecb581a33a828ae",
+        "f5e0b5ba878c773323761ac0"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 222,
+      "head": "30bdbc9df8f68b6cb0dc56f78e128a181a059593",
+      "reviewId": "20261226-closed-2009-2010-original-scope-222",
+      "scope": "data",
+      "remainingCount": 2,
+      "remaining": [
+        "19143dca92da1ef0f2081da3",
+        "b92a2dd12f5c410b8e054520"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 223,
+      "head": "7ba16f9c24b732aa19ce7d157dd413e77bc34fac",
+      "reviewId": "20261226-closed-2009-2010-original-scope-223",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "5160300f9d7f596805a59e0c"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 224,
+      "head": "da59e6ed8560ac558ceb4fd18e1ff1a2746dcb0d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-224",
+      "scope": "data",
+      "remainingCount": 3,
+      "remaining": [
+        "7bb8ac693af06c80ae29ed11",
+        "3cbf2997b56c26496d01da87",
+        "8845c2a73dcffbb20ca33bd6"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 226,
+      "head": "3c086d989c42051f65ccad763363405bd13025c2",
+      "reviewId": "20261226-closed-2009-2010-original-scope-226",
+      "scope": "data",
+      "remainingCount": 2,
+      "remaining": [
+        "34235328f745f9bd32fcaeef",
+        "70fe666d8de2b6a05fc9a374"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 227,
+      "head": "d0a77f63afbbde2fbbfd58fb542de3835af2aea5",
+      "reviewId": "20261226-closed-2009-2010-original-scope-227",
+      "scope": "data",
+      "remainingCount": 3,
+      "remaining": [
+        "cd63df5a6a7dfe4319750dfe",
+        "2c1de793c20a5b52271ce753",
+        "c6719cdc81a54288907f2907"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 228,
+      "head": "1fe2b907fa597e9bc6c3716b53f94d2aae667300",
+      "reviewId": "20261226-closed-2009-2010-original-scope-228",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "7bb8ac693af06c80ae29ed11"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 229,
+      "head": "c6e8b64134a4e4b3bf3ef6bf168f5f0bcaa28e38",
+      "reviewId": "20261226-closed-2009-2010-original-scope-229",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "cd63df5a6a7dfe4319750dfe"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 230,
+      "head": "e6669a13378749ed1672e3609c96db96cfa1a676",
+      "reviewId": "20261226-closed-2009-2010-original-scope-230",
+      "scope": "data",
+      "remainingCount": 2,
+      "remaining": [
+        "9fdba699e6119370c2d0702a",
+        "af398c444cd8aa8eb420e65a"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 233,
+      "head": "e8f425810344ccf0f609ebebd0ae9f3091d37c9d",
+      "reviewId": "20261226-closed-2009-2010-original-scope-233",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "cd63df5a6a7dfe4319750dfe"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 234,
+      "head": "8b0a7e2bf4642e765b75a6ff9ba02271c186d173",
+      "reviewId": "20261226-closed-2009-2010-original-scope-234",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "cd63df5a6a7dfe4319750dfe"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 235,
+      "head": "9d7a61c654cf0642275181b147ada7411e934838",
+      "reviewId": "20261226-closed-2009-2010-original-scope-235",
+      "scope": "data",
+      "remainingCount": 2,
+      "remaining": [
+        "34235328f745f9bd32fcaeef",
+        "70fe666d8de2b6a05fc9a374"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 51,
+      "head": "f6c234a3b312351921b925ba1fa8169da964cc9d",
+      "reviewId": "20261226-priority47-remaining-scope-51",
+      "scope": "data",
+      "remainingCount": 4,
+      "remaining": [
+        "2b5f6347953a65d1bd4340e6",
+        "61719866e087ac1003594b9f",
+        "61933ca8ac558641d9beda21",
+        "8a8e450e6677fd4bf0d1bea2"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 53,
+      "head": "4da4a0326b63561fd0e7b7e4f4bc8c019cf0c414",
+      "reviewId": "20261226-priority47-remaining-scope-53",
+      "scope": "data",
+      "remainingCount": 4,
+      "remaining": [
+        "2e0b1ccbd14f0315ee3c6a01",
+        "312bd07217a3b870ca93ceab",
+        "7b3eb75d50468cc9c2b713dc",
+        "e48240f2ce4acb9d1e759ce1"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 54,
+      "head": "2f26cc57c90deaf41faabecbedfa5321efa6d63a",
+      "reviewId": "20261226-priority47-remaining-scope-54",
+      "scope": "data",
+      "remainingCount": 35,
+      "remaining": [
+        "71cf68a8b9ae62f72dd69be5",
+        "2ba2433b10b5a8c52482705b",
+        "df2d003be06bc4fa1ad0ede6",
+        "f7ac936771c939cdd1286d4f",
+        "17d4ab40f7a7b4e62a36c0f8",
+        "27e3d41c9d6216520300b004",
+        "3e4ee2919c8a64f8c1aed8b0",
+        "521f829f104ad898dfbfb384",
+        "7ef747676d4654b918945a62",
+        "8808bbf57496dff1d6b615b6",
+        "897cc9026d28d31fd8229f74",
+        "909bedc158ad8709b6e9f479",
+        "a1765291bb638ff1d185f9f9",
+        "aa4e8e7e55e2c6018b0c71ad",
+        "186ae12b390b5c3f71a500ac",
+        "5c727c573651868674741b50",
+        "ab263d782d5f8b48b92ddd68",
+        "bf3500f8e59021d8a2561d1a",
+        "056c27796bc7e34a630fca7e",
+        "28c927521c6381627e854930",
+        "63658363712d1879f6c2034c",
+        "691b6b38f07a115c3987bcaa",
+        "70e5957944e8cf9924fec0c0",
+        "0976961a07c577fd8def39f3",
+        "bef18ede1b18a4346177aec2",
+        "c1f7a89e8b332f985a140f6f",
+        "fcbb71bc3598e3d5a5263d9c",
+        "19f154f1a62889b7335e3185",
+        "59abfe28a954dcdb3dbfec83",
+        "774158b28eeb60aab23f44a4",
+        "9620c22175d32ff57ee04981",
+        "dcad672a1ef8d09d9ac6b35e",
+        "ee9f08df36bba376e520813e",
+        "064258ec195d2768d899dd92",
+        "dfee7169d186362c31a2df0b"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 84,
+      "head": "468a5b5651654e13c377c052003c86769ce19466",
+      "reviewId": "20261226-priority47-remaining-scope-84",
+      "scope": "data",
+      "remainingCount": 10,
+      "remaining": [
+        "451e26a36f97d4b004d1a12d",
+        "02d5959e1caf98d3361a2b63",
+        "0867f6e02d18687f41b6ef95",
+        "2e88ce3d6b21348003abe542",
+        "3843fddf292a8c4ba4563136",
+        "3f15a765518e559ba4cfb229",
+        "4a5ca92610b0fd591ad26e77",
+        "6fbb2af25af496ca35304ba0",
+        "d0879a98ccaa21b1a98f7304",
+        "f6ffb55e9cdd59538d7ba9a1"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 107,
+      "head": "d5ba85fca71737af4b2d23d27be5d2406b802925",
+      "reviewId": "20261226-priority47-remaining-scope-107",
+      "scope": "data",
+      "remainingCount": 7,
+      "remaining": [
+        "e2c0d686e4ad0871a222b533",
+        "ec487d706d5de44d0b877445",
+        "1b7f088174df7eeb429751ee",
+        "27c52a066c1423619a82318a",
+        "3035d6f832f6738a04ef0f03",
+        "90a4d00efa49b16b6ba25190",
+        "d7ce214641f72d6693190446"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 110,
+      "head": "02a01878a237c25abf8a6782e14dbbe4ca85170e",
+      "reviewId": "20261226-priority47-remaining-scope-110",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "07ca4e699c845b5fc0f0cf96"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 148,
+      "head": "2fc675b61d940800446d684c5fc4b1d21e6d58e6",
+      "reviewId": "20261226-priority47-remaining-scope-148",
+      "scope": "research_archive",
+      "remainingCount": 0,
+      "remaining": [],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 274,
+      "head": "16b67c32a11c3dd97e52d48f2bc015857d8dc9c7",
+      "reviewId": "20261226-priority47-remaining-scope-274",
+      "scope": "data",
+      "remainingCount": 2,
+      "remaining": [
+        "81c15394ce39b73f484d9247",
+        "76091b3d4faf3f5dfd676938"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 275,
+      "head": "64171d248013bdb7300573ff2c0bba3718240115",
+      "reviewId": "20261226-priority47-remaining-scope-275",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "93264583cc45b5aed2c19e92"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 277,
+      "head": "b6e2eca235103fc4c716ee912b54855aa7e50ead",
+      "reviewId": "20261226-priority47-remaining-scope-277",
+      "scope": "data",
+      "remainingCount": 4,
+      "remaining": [
+        "f3a4800b31d06d11b14c1726",
+        "f3fe0b6f070561af830e2665",
+        "21fc5a7699670e72aeeebba6",
+        "a6702b877c3cb243d66dc8ee"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 280,
+      "head": "82ec406e857ae8ed8bcb02350750575ad7f88e41",
+      "reviewId": "20261226-priority47-remaining-scope-280",
+      "scope": "data",
+      "remainingCount": 16,
+      "remaining": [
+        "833b10d06954187f952d88d9",
+        "3994bda15b3100fd2b2be9c4",
+        "6d81f94f144d35b0dd28b592",
+        "da8d9f96f6fa0081330ebc61",
+        "1903465f51f1f50c0c870537",
+        "1c4a954dd6f79d4ffcc65bac",
+        "4af57d5d888aa3a5b812c06f",
+        "57099cda56e25fac35382cd2",
+        "72d6375213dbc80bfa81f747",
+        "77c4a0bac4e7570f40fd0324",
+        "b209bb955fc9fd405b06f977",
+        "b60f3fdad9b61d168b33b400",
+        "ba4ba57b45ec573e63d5abed",
+        "bfbecf851db3aa48047eb14b",
+        "c9aec0fdf75167cc897b9a08",
+        "f3072c0ad9c7288ae849ad91"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 281,
+      "head": "8759365a08eea2bc6ae290ea5ae6aed1b8fd18c9",
+      "reviewId": "20261226-priority47-remaining-scope-281",
+      "scope": "data",
+      "remainingCount": 10,
+      "remaining": [
+        "2621432ddd3564925ce7a94d",
+        "27de2d96e5045c35d47d8a23",
+        "7958857cd0a767acd06ca45c",
+        "9b2a9a5daa6b8785b6855f2f",
+        "a602ea1ee519eb818d7b8c0f",
+        "cd774ab8089140110719518b",
+        "df7de1d0ed44a5b43483e3f4",
+        "fc050c85b1aed5a1e60630a6",
+        "e0cebd1196c048a65b3a0614",
+        "e2d5b14f23f6ae00f44779af"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 282,
+      "head": "1674e227910f90f798ff0bc2e8fd0e688e70f549",
+      "reviewId": "20261226-priority47-remaining-scope-282",
+      "scope": "data",
+      "remainingCount": 25,
+      "remaining": [
+        "0181c5a7d2bab7f5495e4dac",
+        "0a99cec2dc6d42899b24bd6c",
+        "0cc4150c1d9770fff69b4582",
+        "0edbaea62f923a101be8f451",
+        "1ba5939685174332d6111ec3",
+        "2f45a9f884ed640910d1952e",
+        "374f26700664c2484dc2432b",
+        "3d9ceb933e93b1faf1e9d5d6",
+        "3f348396c6a4b0ccf03ea662",
+        "4593af481941aeaeaa14e654",
+        "57e31be9268a1de0f7ef7498",
+        "644bc60c766daf31f667b6bb",
+        "74c896dd21bdff2a06bcf9c3",
+        "ab68cf18d985a19bd9b70540",
+        "ba6fbab6b2a4c85fa5168d60",
+        "c9a5842a74aee65b4430c0d9",
+        "c9b712757c7aed2c03033168",
+        "e2a38e05431c2bf282c623ee",
+        "f6f5cde6a7e9384ae4f0a9b1",
+        "fa7530d9ebc53a59c70b2a0d",
+        "00e798305e64a7dc76222e69",
+        "605fe8c91838988e241fcb37",
+        "95df8d77f72d8686b05ae11c",
+        "a4e7ff741a43d3615edbe991",
+        "e31936a0a4e8ec6e84d2f471"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 283,
+      "head": "eb92a8182f666fcad62bc65c99864a4c0ea35bd5",
+      "reviewId": "20261226-priority47-remaining-scope-283",
+      "scope": "data",
+      "remainingCount": 7,
+      "remaining": [
+        "016cdcaf2c9acd8e91f423ed",
+        "1d03a88fae48b50acfc553fa",
+        "3cdadd7af4f1b3b900d78cca",
+        "3e07c72dcc96322d399ed8b3",
+        "c7aecb6fb52c60b1b493d033",
+        "e842f056f8d11d8ca598d5ea",
+        "702a8e45c208df2f8733893f"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 284,
+      "head": "a5a5c53a5fe64fafe915955d9fef9ae68c284634",
+      "reviewId": "20261226-priority47-remaining-scope-284",
+      "scope": "data",
+      "remainingCount": 26,
+      "remaining": [
+        "95071c69f6749ae75fde728a",
+        "2a65222ba787ac3010ba7344",
+        "217b88b94b51c0b69cbaf500",
+        "228c56abb239535b7875f0e0",
+        "27c8bda88942d69c9a8dd8a1",
+        "84b85c47d729231780f62426",
+        "c4af3dcfb55b4a2bbcdb7330",
+        "04ad96e409062b0fe46fb551",
+        "09bbe780b447845f19428d18",
+        "36cf493e019550138b381d4a",
+        "48cbd7de642f13909004f696",
+        "494e6b40c553f1ef9504bb8b",
+        "65526f0f5eb71b59297a8402",
+        "7525ad7364bf99aa22e6e88e",
+        "8d3cb63b9c5e88f67760bef6",
+        "9885976173b1fa23a8d0a99f",
+        "a6f9625de49d78815c2eb89a",
+        "a90d289eeeeac8cfb61788f9",
+        "aa2d041ba9c1120f44222bfb",
+        "b2f6788ea8d15adce6974916",
+        "b3e223f45b4c3a45a6a1ecb0",
+        "c10edc25133b256d3a72c137",
+        "c5c5fe7a33f110a8cc072b9d",
+        "cde16418fc76b34d8e2be27d",
+        "e266960f0298d44fbeee02c0",
+        "f0d8c6eb7f9a6fd746ee61df"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 291,
+      "head": "ac7bb56e960e1466e39229c12ab4f602cc8486d6",
+      "reviewId": "20261226-priority47-remaining-scope-291",
+      "scope": "data",
+      "remainingCount": 15,
+      "remaining": [
+        "d1f30fa9c36ed515d5bbf71c",
+        "25ef45a45ec837dbc8e9785c",
+        "4affdfb22a1ba26da6755b1d",
+        "0795f5e07c2892d60867bbfe",
+        "0e639931e7aa432c4c76d9be",
+        "4380b73979a0ef35110587cb",
+        "4c379c7a97a8a451d44c28a1",
+        "8bd902376512d6291ec53d45",
+        "b5d52b21d1db5e8f22880bb6",
+        "b715398cf642067bd2e8944a",
+        "bd1870403b360a6435eb077d",
+        "d50a66b86e867d00fff10e36",
+        "fb00ba64a1f5c1d0675bba5d",
+        "31cbff2b5bc6c679d7e88d68",
+        "d689f76bb833e10254abf891"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 292,
+      "head": "81fa6008e1ca81564196dc23dbe7440a644a99e6",
+      "reviewId": "20261226-priority47-remaining-scope-292",
+      "scope": "data",
+      "remainingCount": 15,
+      "remaining": [
+        "d1f30fa9c36ed515d5bbf71c",
+        "25ef45a45ec837dbc8e9785c",
+        "4affdfb22a1ba26da6755b1d",
+        "0795f5e07c2892d60867bbfe",
+        "0e639931e7aa432c4c76d9be",
+        "4380b73979a0ef35110587cb",
+        "4c379c7a97a8a451d44c28a1",
+        "8bd902376512d6291ec53d45",
+        "b5d52b21d1db5e8f22880bb6",
+        "b715398cf642067bd2e8944a",
+        "bd1870403b360a6435eb077d",
+        "d50a66b86e867d00fff10e36",
+        "fb00ba64a1f5c1d0675bba5d",
+        "31cbff2b5bc6c679d7e88d68",
+        "d689f76bb833e10254abf891"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 134,
+      "head": "c543797ce1fc02faa6cf407b9cf54cb29bb30ca0",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-134",
+      "scope": "data",
+      "remainingCount": 55,
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 136,
+      "head": "ce1f742126a015e94e4fc14574bebb685e75e23a",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-136",
+      "scope": "data",
+      "remainingCount": 55,
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 138,
+      "head": "2cd26fe59aa82b553a0517e59cf3fdb5893a0e0f",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-138",
+      "scope": "data",
+      "remainingCount": 55,
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 140,
+      "head": "b84c230d4f965c9fa229e04a37b35c11d5047be5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-140",
+      "scope": "data",
+      "remainingCount": 55,
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 141,
+      "head": "dd659e7a06937db5b9e6f633c9c7be227d46356e",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-141",
+      "scope": "data",
+      "remainingCount": 55,
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 143,
+      "head": "6ef99432997954fc8f3326bd0f062c26f092fc23",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-143",
+      "scope": "data",
+      "remainingCount": 55,
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 145,
+      "head": "ee91727324d2fba726a9639d80f5cde6e444ca77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-145",
+      "scope": "data",
+      "remainingCount": 55,
+      "remaining": [
+        "05adafc921d7c0ce0bf57fbd",
+        "0bb5da38b18435e0049d422a",
+        "195148f407270d2705b6f0c8",
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "221a4d93690935c702759620",
+        "237b71115fdc1f5aea1dfe47",
+        "2435e286c9e8dbd1c0f85f71",
+        "25b4f9c2661fd82dc2ec9ce9",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "3892c29e3132d38f7a23dd58",
+        "41c7e476b0fb3b06199e2e71",
+        "42bf43f3d9d28890031eeb29",
+        "462e94dd541d345b2a5114c2",
+        "47f3c03a8b2249e696dd141e",
+        "4a176df478cd9491bae2862a",
+        "4db446982f7207aa13c3c0a9",
+        "51b29ecac8bcde752bae25be",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "5b1d453ae24d4b92dd4e3a5d",
+        "6646deb1a0d4385144fb303a",
+        "6e433473e6c56382e28f5ec2",
+        "7166bf51954cf3c7bb6a46ef",
+        "71edbb0c253b01bbd2afc573",
+        "7903ed9508d764c6efa185e6",
+        "859f368cc1d3ab991fa970b1",
+        "8a1ed79c74b6bd8a292cff8e",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "8bfb7478d945c3b8d73c2e4d",
+        "8ecdf78b22851b81f4a593b7",
+        "923583be3c4f3684bd689f3f",
+        "93698ad88f5c8ca14f4dcaeb",
+        "967c0cd01f24aa5c2c1b9149",
+        "a837b2c2e159252aed9f6593",
+        "a883119e71fe3ec7367e4558",
+        "ab5ffaa70b44a4d29e45f48d",
+        "ade6ee7d4378e886f9bda74b",
+        "aeabf52be9431d44ec1cbcbf",
+        "b13261ad94f6d16c7c5a428c",
+        "b13d507f0373c3e2ad7cd92e",
+        "b920dfaaae1ec7e7b6722d1e",
+        "b94aa60560cedd96599fc767",
+        "bb65ec1aefbe8bc3e16a18b4",
+        "befd3e0169a827f9d2d51f21",
+        "c12df66ac862a5bba8130806",
+        "c330537ce99f606dd8004ba6",
+        "c8c030711728521da76ced97",
+        "deef8553c3909ffd4c2f3dbb",
+        "e3d296f83f6b1038a36c14d1",
+        "e53ab62e9f7e78217fd0a1ea",
+        "e9504975ee4623a45e121348",
+        "e9a4a16ba8208ff7581fb91d",
+        "ffcf84e3607ed88b30f3e203"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 146,
+      "head": "379b9fc9e7376837307cce5684bd4036ce095878",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-146",
+      "scope": "data",
+      "remainingCount": 11,
+      "remaining": [
+        "1f005726f69b0979597dc7a3",
+        "2435e286c9e8dbd1c0f85f71",
+        "2b8cf366d6ce3e06555826f7",
+        "41c7e476b0fb3b06199e2e71",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "6646deb1a0d4385144fb303a",
+        "8bfb7478d945c3b8d73c2e4d",
+        "a883119e71fe3ec7367e4558",
+        "ade6ee7d4378e886f9bda74b",
+        "b13261ad94f6d16c7c5a428c",
+        "c12df66ac862a5bba8130806"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 150,
+      "head": "ac6382cc1cb5d4de19b1e26f8d3d0291438423a5",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-150",
+      "scope": "data",
+      "remainingCount": 10,
+      "remaining": [
+        "1a2bc41a22075b07e2f7bf82",
+        "1f005726f69b0979597dc7a3",
+        "216facf284a03c129a80dc19",
+        "2435e286c9e8dbd1c0f85f71",
+        "27b2294a2baf7de6db32c70b",
+        "2b8cf366d6ce3e06555826f7",
+        "47f3c03a8b2249e696dd141e",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "b13261ad94f6d16c7c5a428c",
+        "by:council:1995-09-23:台东县:13#tickets"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 151,
+      "head": "48bf5d0679f7f8fd5c634fbbf0b70d0946bd4bd9",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-151",
+      "scope": "data",
+      "remainingCount": 9,
+      "remaining": [
+        "1f005726f69b0979597dc7a3",
+        "221a4d93690935c702759620",
+        "2435e286c9e8dbd1c0f85f71",
+        "2b8cf366d6ce3e06555826f7",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "923583be3c4f3684bd689f3f",
+        "b13261ad94f6d16c7c5a428c",
+        "b920dfaaae1ec7e7b6722d1e"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 152,
+      "head": "07c8df6b290b634a7f0458c407f4b40ce1df5d77",
+      "reviewId": "20261226-closed-pr-2005-assembly-narrow-152",
+      "scope": "data",
+      "remainingCount": 7,
+      "remaining": [
+        "1f005726f69b0979597dc7a3",
+        "221a4d93690935c702759620",
+        "2435e286c9e8dbd1c0f85f71",
+        "2b8cf366d6ce3e06555826f7",
+        "5a7e8bbf3aa897e2e63d08ce",
+        "8a6ab77c9c79c7c3ea1b2a4d",
+        "b13261ad94f6d16c7c5a428c"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 240,
+      "head": "a58608ad34a45a09ebec26f7d2a4395a93bbe20d",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-240",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "804ef67c23a0b9a6d81dec50"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 241,
+      "head": "d41d9eed7b4599f75c9768a5f6c0002869577990",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-241",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "c2b24e23635f7584c3e9295a"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 244,
+      "head": "10e24fddaf508a63cf572bf479fc1bfc42f18b7e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-244",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "c2b24e23635f7584c3e9295a"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 245,
+      "head": "cc78ac2ed76e6f3c28c9ea28025595566175d034",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-245",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "c2b24e23635f7584c3e9295a"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 246,
+      "head": "5602ed9e225e7b2fbc52b876f773b5659df943ed",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-246",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "7e475d63c72267d882fa5588"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 268,
+      "head": "bff8ec53f03ce9e924a97f30fe6e2c11e424d09b",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-268",
+      "scope": "data",
+      "remainingCount": 3,
+      "remaining": [
+        "5f1d83415c406345111045af",
+        "f9767115c79c541530e8846f",
+        "90ba228241f2d59047a6283f"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 270,
+      "head": "aae7a9cf1eff26d291628bf4791630b31dbbb34e",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-270",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "90ba228241f2d59047a6283f"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 271,
+      "head": "72b266292ca2d505a009fd45d2fb2277671a5cef",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-271",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "90ba228241f2d59047a6283f"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 272,
+      "head": "176c9fd8c66bcb7a5902fb594620416f9ae03924",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-272",
+      "scope": "data",
+      "remainingCount": 2,
+      "remaining": [
+        "5f1d83415c406345111045af",
+        "f9767115c79c541530e8846f"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 273,
+      "head": "a46bebbde27f9b39b9c9be439ed2ea801983c0e1",
+      "reviewId": "20261226-closed-pr-2005-local-chiayi-pingtung-narrow-273",
+      "scope": "data",
+      "remainingCount": 1,
+      "remaining": [
+        "f0ff7d3636a7488a8b54dee6"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 153,
+      "head": "25e6dde6494195642583d67293cb6000a7562a4e",
+      "reviewId": "20261226-153-partial-adoption-archive-restoration",
+      "scope": "data",
+      "remainingCount": 10,
+      "remaining": [
+        "4d1aee7a06c8a75f8c26a350",
+        "5c727c573651868674741b50",
+        "6df5317702ff40c61dc5495c",
+        "8ee915a7bea3f195ead5ce3e",
+        "95d2bd087e52a646deb5623e",
+        "a4fd529c815399596b057d87",
+        "a8a0e15a7fb86b320620058d",
+        "bf3500f8e59021d8a2561d1a",
+        "c9ba504fdc80c45847a9bc08",
+        "d446d2b80d4684df8684341a"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 197,
+      "head": "3fbf7f8ae4fe7eb55cf647a76aa5ed4b8e5a36ba",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-197",
+      "scope": "data",
+      "remainingCount": 3,
+      "remaining": [
+        "04c05819b5233da3994fef68",
+        "13ff77e2239eab9f4cf67df5",
+        "5592f282d8fb9f180be8d78f"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 253,
+      "head": "99e88dea24cd83a0890e0c1aec2fb8c9263db458",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-253",
+      "scope": "data",
+      "remainingCount": 2,
+      "remaining": [
+        "beef405403121a8037b553a7",
+        "f776c8d8f09c7f78958a0d6f"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 255,
+      "head": "998d5305cb702d272cad389fc768d6bd1b22667f",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-255",
+      "scope": "data",
+      "remainingCount": 6,
+      "remaining": [
+        "0eab88e9fc5300a0504230ad",
+        "56c34366f2a29e6a91abfb92",
+        "beef405403121a8037b553a7",
+        "f776c8d8f09c7f78958a0d6f",
+        "0059f1b91509e064536b174f",
+        "b1dd7f0080aa811fe452b0b0"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 257,
+      "head": "2f47593472233cd7682c7a34e3f799895f68e009",
+      "reviewId": "20261226-closed-pr-yilan-1997-2005-narrow-257",
+      "scope": "data",
+      "remainingCount": 9,
+      "remaining": [
+        "04c05819b5233da3994fef68",
+        "13ff77e2239eab9f4cf67df5",
+        "5592f282d8fb9f180be8d78f",
+        "4304898d30ebfd333f12c646",
+        "e109cbf88156db5d0653a56f",
+        "082099c7808a182476f98326",
+        "556cd9d25c1c6fedc6dedb8e",
+        "39056d31fe11da384a2e74ab",
+        "723d0935798601b1556a0da8"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-local.js",
+          "oldBlob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "newBlob": "8f4224598aec145204feb3ccdbcd45bd1133b775"
+        },
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 236,
+      "head": "6da22fb429fc7f7bdf0adf0f8b77a76dc1d1d7f6",
+      "reviewId": "20261227-closed-236-actual-adoption-replay",
+      "scope": "data",
+      "remainingCount": 10,
+      "remaining": [
+        "bafc44f17f1ca83667eaddca",
+        "1805d1a76dc28ce76a929923",
+        "22a31eb4bd5b07b480320b3a",
+        "269dc32fcb01b655a1610367",
+        "6b714f87d05449c085851640",
+        "6ddd25b34ffdabd7e6c9098b",
+        "78824af681574617a800a99e",
+        "b3c07713ada5e6dc976aaa84",
+        "cb28a77c16a9604d03b91722",
+        "1e3ed2d9b0d2b6dab4de522d"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 238,
+      "head": "b457b4f3f75821ace9a1570ec6ead3e22ff5ebc2",
+      "reviewId": "20261227-closed-238-actual-adoption-replay",
+      "scope": "data",
+      "remainingCount": 9,
+      "remaining": [
+        "c6f7b7cd81d6db9167c88da5",
+        "771d8130bb3ff29df4b27abe",
+        "83ba7f0aaba63a5e524cb222",
+        "9122c4c321ad7de9b1338941",
+        "d25e28fae57721281108b982",
+        "e74737a34ef0603cd780599a",
+        "ef5033f179d33270bcc38e64",
+        "89344e1c11a09e16a0ba4caf",
+        "c10609e149b901169d340a19"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 357,
+      "head": "4099dc10e6b94709cec446619d5dd9836754f3d5",
+      "reviewId": "20261227-closed-357-actual-adoption-replay",
+      "scope": "data",
+      "remainingCount": 2,
+      "remaining": [
+        "3beff32ead8bb3c9c160990d",
+        "village:by:council:2024-04-13:台中市:15"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 340,
+      "head": "ebc8cebec0da30c89e892ad6ff6a321e55705f8f",
+      "reviewId": "20261227-closed-340-narrow-actual-use",
+      "scope": "data",
+      "remainingCount": 2,
+      "remaining": [
+        "86464cc5797703bdd1a6ffc2",
+        "b3740deac675f4d39c0a89cb"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 341,
+      "head": "4e8ed081225d1dd3b8d6d9473f4acd2cfaa87662",
+      "reviewId": "20261227-closed-341-narrow-actual-use",
+      "scope": "data",
+      "remainingCount": 18,
+      "remaining": [
+        "1b7f088174df7eeb429751ee",
+        "27c52a066c1423619a82318a",
+        "90a4d00efa49b16b6ba25190",
+        "1393c8a373082e6fc23ca568",
+        "516133b2848e3698b8bbcc08",
+        "563a3502c8561b6fbdc074c7",
+        "6fa18d193a83e337651bb81a",
+        "891f71e0f27d58f62c0a07b8",
+        "9067f1bd290a2debd5fd8ab4",
+        "ae3a2e18c97d5842639e83fd",
+        "aed0a99ce702d0d3846ab8da",
+        "be2c532936de9b936084ca46",
+        "d8b01f9ec9d59a56843f0682",
+        "dc91d3ea6f01e21e0012c51f",
+        "e5fc9affabc5046540854609",
+        "06328d0936c266bddfaca56e",
+        "090652915e0664ccca17a8ca",
+        "2696f1bc6df44f7538bc8780"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 342,
+      "head": "5cb22e83320a3835deab8bec5bede5b54842e523",
+      "reviewId": "20261227-closed-342-narrow-actual-use",
+      "scope": "data",
+      "remainingCount": 36,
+      "remaining": [
+        "1a0166aacc7c5aa474395a75",
+        "1ec587622dab17c0597456a8",
+        "28845bce0fa69ce5138f06b6",
+        "3257973b5f43e69b358c5e1f",
+        "36b2f1f1b3e18df9d470e0f3",
+        "41b42b13d672e5b25c3c3e55",
+        "460f1315150813fe0aeb63fe",
+        "473853f89ac6d77311659451",
+        "538d8a477e523925e5db3709",
+        "7290a05f7c6ef0871f4c5260",
+        "77f9d32b9ea79718cb8687b8",
+        "782158e7670a2e99f20b6ecc",
+        "7ab165a4fc015a60f1408e3d",
+        "7c2fcb92edb984a46d5d59ee",
+        "7c9812b203907819b3cb8395",
+        "80d92cbff21c80550d7aea10",
+        "82121f12878cda14ad80cf16",
+        "8476963675968d184cc64e49",
+        "8484d6952bc17862c179d9ae",
+        "849abd78127895a1467e2c07",
+        "859dc02d7fe2a44b156dc523",
+        "8cecebc15c2559e1c3f5c045",
+        "93230a5cd4030d44ce46c85b",
+        "9e4fe453c7d38716687e6434",
+        "a13f92f17251600155244e6c",
+        "a63819485bbd44c04c06689b",
+        "a6c7086f8456f0908a4b0f1f",
+        "bc70567c5cee8e934d6f58ab",
+        "bcd947f750022da3b0c9beb3",
+        "bd9c725b4682cacc0f6341a0",
+        "c3f597b3ba47567eca4c21fc",
+        "d1ec5cb69b2b6bb83ea8f7ec",
+        "d7dbbf58ba04e501f76ff696",
+        "f447278a156c745cc7d8b550",
+        "f92eced783632cde368063a4",
+        "fa6291fd01b043cfd74dd4b2"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 415,
+      "head": "3c0660b0478218ecb876610d18203a5cad603ff4",
+      "reviewId": "20261227-closed-415-narrow-actual-use",
+      "scope": "data",
+      "remainingCount": 3,
+      "remaining": [
+        "aef5b6277ec6e7709f901a2a",
+        "209dea10f1ca17f5544b5ee8",
+        "bb16257672f458ba69568ea9"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    },
+    {
+      "number": 416,
+      "head": "32bc00df93c404754294e0f568e98a3ebd69e55d",
+      "reviewId": "20261227-closed-416-narrow-actual-use",
+      "scope": "data",
+      "remainingCount": 6,
+      "remaining": [
+        "209dea10f1ca17f5544b5ee8",
+        "187688f60f9a018ceb386f6a",
+        "f00f5ac2dce0619989d4047e",
+        "45cbaca82893504400cdc81a",
+        "67ab5fd8b9e9d4cca96ba1e7",
+        "c1b8ded51618f35fdac8b529"
+      ],
+      "pinChanges": [
+        {
+          "path": "history-coverage.js",
+          "oldBlob": "6743540398131eba167bb7f1c22f74012648c086",
+          "newBlob": "5395c38e381e546b70766821ad3635c70458f7d5"
+        }
+      ],
+      "decision": "same_prior_narrow_scope_only"
+    }
+  ],
+  "decision": {
+    "scopeExpansion": 0,
+    "oldReceiptNetNew": 0,
+    "staleRepin": 0,
+    "oldReceiptClosures": 0,
+    "queueFinalGenerationStillPending": true,
+    "queueInstructions": "本候选未改正式任务库，生成后需逐旧任务键核对是否保留；如出现对应任务删除或状态变化，不得自动沿旧回执更新有关的queue pin。不得使用本报告续签47旧stale，或变更冻结、结案授权。"
+  },
+  "noReleaseClaim": true
+}
