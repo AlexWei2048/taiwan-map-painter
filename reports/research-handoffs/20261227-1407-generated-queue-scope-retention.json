@@ -1,0 +1,2771 @@
+{
+  "schemaVersion": 1,
+  "scope": "Actual successfully generated candidate reports compared to #1406 formal current four queues and all current receipt task IDs. Existing #1406 seven resolutions preserved.",
+  "baseMain": "df4b6905ef16d57d662f11009136387bd2101942",
+  "publicFilesExact": 116,
+  "queues": {
+    "backfill-task-library.json": {
+      "before": 5454,
+      "after": 5454,
+      "oldBlob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "removed": [],
+      "added": [],
+      "changed": [
+        {
+          "id": "2a65222ba787ac3010ba7344",
+          "changedFields": [
+            "notes"
+          ]
+        },
+        {
+          "id": "833b10d06954187f952d88d9",
+          "changedFields": [
+            "notes"
+          ]
+        },
+        {
+          "id": "da8d9f96f6fa0081330ebc61",
+          "changedFields": [
+            "notes"
+          ]
+        }
+      ],
+      "fields": {
+        "notes": 3
+      },
+      "unitGapDelta": {}
+    },
+    "by-election-backfill-queue.json": {
+      "before": 101,
+      "after": 101,
+      "oldBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "newBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "removed": [],
+      "added": [],
+      "changed": [],
+      "fields": {},
+      "unitGapDelta": {}
+    },
+    "village-backfill-queue.json": {
+      "before": 26641,
+      "after": 26641,
+      "oldBlob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "newBlob": "ff0f2332aab881ad52ee6a638b8364a6c055bf25",
+      "removed": [],
+      "added": [],
+      "changed": [
+        {
+          "id": "village:2012-legislative-mountain:10007:10007010",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-mountain:10007:10007140",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-mountain:10008:10008040",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-mountain:10013:10013170",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-mountain:10020:10020020",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-party:10007:10007010",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-party:10007:10007140",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-party:10008:10008040",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-party:10013:10013170",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-party:10020:10020020",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-plains:10007:10007010",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-plains:10007:10007140",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-plains:10008:10008040",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-plains:10013:10013170",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-plains:10020:10020020",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-regional:10007:10007010",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-regional:10007:10007140",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-regional:10008:10008040",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-regional:10013:10013170",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-legislative-regional:10020:10020020",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-president-regional:10007:10007010",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-president-regional:10007:10007140",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-president-regional:10008:10008040",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-president-regional:10013:10013170",
+          "changedFields": [
+            "unitGaps"
+          ]
+        },
+        {
+          "id": "village:2012-president-regional:10020:10020020",
+          "changedFields": [
+            "unitGaps"
+          ]
+        }
+      ],
+      "fields": {
+        "unitGaps": 25
+      },
+      "unitGapDelta": {
+        "removed:reference_geometry_match": 25,
+        "added:official_village_code": 25
+      }
+    },
+    "village-by-election-queue.json": {
+      "before": 175,
+      "after": 175,
+      "oldBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "newBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "removed": [],
+      "added": [],
+      "changed": [],
+      "fields": {},
+      "unitGapDelta": {}
+    }
+  },
+  "retention": {
+    "totalActual": 1407,
+    "gone": [],
+    "changed": [
+      "2a65222ba787ac3010ba7344",
+      "833b10d06954187f952d88d9",
+      "da8d9f96f6fa0081330ebc61"
+    ],
+    "perReceipt": {
+      "51": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "53": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "54": {
+        "actual": 35,
+        "gone": [],
+        "changed": []
+      },
+      "73": {
+        "actual": 60,
+        "gone": [],
+        "changed": []
+      },
+      "74": {
+        "actual": 49,
+        "gone": [],
+        "changed": []
+      },
+      "75": {
+        "actual": 32,
+        "gone": [],
+        "changed": []
+      },
+      "77": {
+        "actual": 21,
+        "gone": [],
+        "changed": []
+      },
+      "79": {
+        "actual": 20,
+        "gone": [],
+        "changed": []
+      },
+      "81": {
+        "actual": 24,
+        "gone": [],
+        "changed": []
+      },
+      "82": {
+        "actual": 19,
+        "gone": [],
+        "changed": []
+      },
+      "84": {
+        "actual": 10,
+        "gone": [],
+        "changed": []
+      },
+      "86": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "87": {
+        "actual": 3,
+        "gone": [],
+        "changed": [
+          "da8d9f96f6fa0081330ebc61"
+        ]
+      },
+      "88": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "104": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "106": {
+        "actual": 13,
+        "gone": [],
+        "changed": [
+          "2a65222ba787ac3010ba7344"
+        ]
+      },
+      "107": {
+        "actual": 7,
+        "gone": [],
+        "changed": []
+      },
+      "108": {
+        "actual": 7,
+        "gone": [],
+        "changed": []
+      },
+      "110": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "112": {
+        "actual": 39,
+        "gone": [],
+        "changed": []
+      },
+      "121": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "124": {
+        "actual": 41,
+        "gone": [],
+        "changed": []
+      },
+      "125": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "127": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "131": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "134": {
+        "actual": 55,
+        "gone": [],
+        "changed": []
+      },
+      "136": {
+        "actual": 55,
+        "gone": [],
+        "changed": []
+      },
+      "138": {
+        "actual": 55,
+        "gone": [],
+        "changed": []
+      },
+      "140": {
+        "actual": 55,
+        "gone": [],
+        "changed": []
+      },
+      "141": {
+        "actual": 55,
+        "gone": [],
+        "changed": []
+      },
+      "143": {
+        "actual": 55,
+        "gone": [],
+        "changed": []
+      },
+      "145": {
+        "actual": 55,
+        "gone": [],
+        "changed": []
+      },
+      "146": {
+        "actual": 11,
+        "gone": [],
+        "changed": []
+      },
+      "147": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "148": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "150": {
+        "actual": 10,
+        "gone": [],
+        "changed": []
+      },
+      "151": {
+        "actual": 9,
+        "gone": [],
+        "changed": []
+      },
+      "152": {
+        "actual": 7,
+        "gone": [],
+        "changed": []
+      },
+      "153": {
+        "actual": 10,
+        "gone": [],
+        "changed": []
+      },
+      "154": {
+        "actual": 10,
+        "gone": [],
+        "changed": []
+      },
+      "159": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "161": {
+        "actual": 8,
+        "gone": [],
+        "changed": []
+      },
+      "164": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "165": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "166": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "167": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "168": {
+        "actual": 12,
+        "gone": [],
+        "changed": []
+      },
+      "169": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "170": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "171": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "172": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "173": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "174": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "175": {
+        "actual": 13,
+        "gone": [],
+        "changed": []
+      },
+      "176": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "177": {
+        "actual": 27,
+        "gone": [],
+        "changed": []
+      },
+      "181": {
+        "actual": 6,
+        "gone": [],
+        "changed": []
+      },
+      "182": {
+        "actual": 19,
+        "gone": [],
+        "changed": []
+      },
+      "184": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "185": {
+        "actual": 6,
+        "gone": [],
+        "changed": []
+      },
+      "189": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "190": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "192": {
+        "actual": 5,
+        "gone": [],
+        "changed": []
+      },
+      "197": {
+        "actual": 3,
+        "gone": [],
+        "changed": []
+      },
+      "199": {
+        "actual": 6,
+        "gone": [],
+        "changed": []
+      },
+      "203": {
+        "actual": 78,
+        "gone": [],
+        "changed": []
+      },
+      "217": {
+        "actual": 36,
+        "gone": [],
+        "changed": []
+      },
+      "218": {
+        "actual": 7,
+        "gone": [],
+        "changed": []
+      },
+      "219": {
+        "actual": 36,
+        "gone": [],
+        "changed": []
+      },
+      "220": {
+        "actual": 64,
+        "gone": [],
+        "changed": []
+      },
+      "222": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "223": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "224": {
+        "actual": 3,
+        "gone": [],
+        "changed": []
+      },
+      "226": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "227": {
+        "actual": 3,
+        "gone": [],
+        "changed": []
+      },
+      "228": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "229": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "230": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "233": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "234": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "235": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "236": {
+        "actual": 10,
+        "gone": [],
+        "changed": []
+      },
+      "238": {
+        "actual": 9,
+        "gone": [],
+        "changed": []
+      },
+      "240": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "241": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "244": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "245": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "246": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "249": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "253": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "255": {
+        "actual": 6,
+        "gone": [],
+        "changed": []
+      },
+      "257": {
+        "actual": 9,
+        "gone": [],
+        "changed": []
+      },
+      "268": {
+        "actual": 3,
+        "gone": [],
+        "changed": []
+      },
+      "270": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "271": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "272": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "273": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "274": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "275": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "277": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "278": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "279": {
+        "actual": 6,
+        "gone": [],
+        "changed": []
+      },
+      "280": {
+        "actual": 16,
+        "gone": [],
+        "changed": [
+          "833b10d06954187f952d88d9",
+          "da8d9f96f6fa0081330ebc61"
+        ]
+      },
+      "281": {
+        "actual": 10,
+        "gone": [],
+        "changed": []
+      },
+      "282": {
+        "actual": 25,
+        "gone": [],
+        "changed": []
+      },
+      "283": {
+        "actual": 7,
+        "gone": [],
+        "changed": []
+      },
+      "284": {
+        "actual": 26,
+        "gone": [],
+        "changed": [
+          "2a65222ba787ac3010ba7344"
+        ]
+      },
+      "285": {
+        "actual": 31,
+        "gone": [],
+        "changed": []
+      },
+      "286": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "287": {
+        "actual": 20,
+        "gone": [],
+        "changed": []
+      },
+      "288": {
+        "actual": 16,
+        "gone": [],
+        "changed": [
+          "833b10d06954187f952d88d9",
+          "da8d9f96f6fa0081330ebc61"
+        ]
+      },
+      "290": {
+        "actual": 7,
+        "gone": [],
+        "changed": []
+      },
+      "291": {
+        "actual": 15,
+        "gone": [],
+        "changed": []
+      },
+      "292": {
+        "actual": 15,
+        "gone": [],
+        "changed": []
+      },
+      "293": {
+        "actual": 14,
+        "gone": [],
+        "changed": []
+      },
+      "294": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "297": {
+        "actual": 27,
+        "gone": [],
+        "changed": []
+      },
+      "298": {
+        "actual": 15,
+        "gone": [],
+        "changed": []
+      },
+      "301": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "303": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "306": {
+        "actual": 21,
+        "gone": [],
+        "changed": []
+      },
+      "308": {
+        "actual": 3,
+        "gone": [],
+        "changed": []
+      },
+      "310": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "313": {
+        "actual": 3,
+        "gone": [],
+        "changed": []
+      },
+      "314": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "319": {
+        "actual": 3,
+        "gone": [],
+        "changed": []
+      },
+      "320": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "323": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "335": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "336": {
+        "actual": 10,
+        "gone": [],
+        "changed": []
+      },
+      "337": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "338": {
+        "actual": 3,
+        "gone": [],
+        "changed": []
+      },
+      "339": {
+        "actual": 5,
+        "gone": [],
+        "changed": []
+      },
+      "343": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "344": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "345": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "346": {
+        "actual": 26,
+        "gone": [],
+        "changed": []
+      },
+      "347": {
+        "actual": 23,
+        "gone": [],
+        "changed": []
+      },
+      "350": {
+        "actual": 26,
+        "gone": [],
+        "changed": []
+      },
+      "352": {
+        "actual": 6,
+        "gone": [],
+        "changed": []
+      },
+      "357": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "362": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "365": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "371": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "377": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "379": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "383": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "389": {
+        "actual": 55,
+        "gone": [],
+        "changed": []
+      },
+      "390": {
+        "actual": 57,
+        "gone": [],
+        "changed": []
+      },
+      "391": {
+        "actual": 55,
+        "gone": [],
+        "changed": []
+      },
+      "396": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "400": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "403": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "406": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "409": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "410": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "411": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "413": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "414": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "418": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "419": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "436": {
+        "actual": 3,
+        "gone": [],
+        "changed": []
+      },
+      "453": {
+        "actual": 13,
+        "gone": [],
+        "changed": []
+      },
+      "454": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "456": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "459": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "461": {
+        "actual": 6,
+        "gone": [],
+        "changed": []
+      },
+      "463": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "474": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "476": {
+        "actual": 11,
+        "gone": [],
+        "changed": []
+      },
+      "483": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "484": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "490": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "497": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "515": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "518": {
+        "actual": 10,
+        "gone": [],
+        "changed": []
+      },
+      "522": {
+        "actual": 10,
+        "gone": [],
+        "changed": []
+      },
+      "530": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "551": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "552": {
+        "actual": 18,
+        "gone": [],
+        "changed": []
+      },
+      "553": {
+        "actual": 18,
+        "gone": [],
+        "changed": []
+      },
+      "557": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "560": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "563": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "564": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "568": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "569": {
+        "actual": 6,
+        "gone": [],
+        "changed": []
+      },
+      "570": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "571": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "572": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "576": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "582": {
+        "actual": 10,
+        "gone": [],
+        "changed": []
+      },
+      "600": {
+        "actual": 5,
+        "gone": [],
+        "changed": []
+      },
+      "604": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "605": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "606": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "614": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "615": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "619": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "620": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "622": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "624": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "627": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "632": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "637": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "638": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "639": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "641": {
+        "actual": 1,
+        "gone": [],
+        "changed": []
+      },
+      "642": {
+        "actual": 2,
+        "gone": [],
+        "changed": []
+      },
+      "655": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "761": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "777": {
+        "actual": 3,
+        "gone": [],
+        "changed": []
+      },
+      "786": {
+        "actual": 24,
+        "gone": [],
+        "changed": []
+      },
+      "790": {
+        "actual": 26,
+        "gone": [],
+        "changed": []
+      },
+      "798": {
+        "actual": 72,
+        "gone": [],
+        "changed": []
+      },
+      "803": {
+        "actual": 76,
+        "gone": [],
+        "changed": []
+      },
+      "806": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "811": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "814": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "815": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "816": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "817": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "820": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "822": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "824": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "825": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "826": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "828": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "829": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "830": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "831": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "832": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "833": {
+        "actual": 30,
+        "gone": [],
+        "changed": []
+      },
+      "834": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "835": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "836": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "837": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "838": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "841": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "842": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "843": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "844": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "845": {
+        "actual": 4,
+        "gone": [],
+        "changed": []
+      },
+      "847": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "848": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "850": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "851": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "852": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "853": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "854": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "855": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "856": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "857": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "858": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "859": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "860": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "861": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "864": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "865": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "868": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "869": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "871": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "873": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "882": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "883": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "887": {
+        "actual": 0,
+        "gone": [],
+        "changed": []
+      },
+      "889": {
+        "actual": 14,
+        "gone": [],
+        "changed": []
+      },
+      "899": {
+        "actual": 87,
+        "gone": [],
+        "changed": []
+      }
+    }
+  },
+  "notesChanges": {
+    "2a65222ba787ac3010ba7344": {
+      "year": 1996,
+      "office": "national-assembly",
+      "county": "全部地区",
+      "field": "source_conflict",
+      "before": [
+        "1996年区域档案逐级对账通过，仍待政大原表独立复核和历史边界核查。；区域228席、少数民族6席、不分区80席、侨选20席。1996年不分区及侨选为旧制，个人无独立名单票；159人提名公报文本及100名二手当选记录尚待最终原件核验。；山地选区候选人性别原镜像与统计汇总存在异文；正式裁定另列，现任冲突仍待核。；1996年区域代表已纳入历史地图工作台；少数民族及旧制名单不开放地图，原始边界仍待核查。；宜兰1996年两区8人、48条乡镇票按姓名与现有档案完全相同；按官方清册采用张庆文性别为男（旧转换档女值保留作校勘）。罗东镇原表号次与姓名对调，按县级正式号次关联，不改变候选人票。；第254次会议回述四组83席及16名当选者，第225次另证王智初始当选、一审无效及拟上诉。17人非83人；另有2025年法学论文引1997年同期报道记二审阶段撤诉，法院原件待核；保留初始结果，完整正式公告仍待核。；第225次会议印刷16–17页回述当届民进党侨选6席，第7号女性保障当选，第6、8、9号未当选；9名候选人的性别顺序已核，截图与完整正式当选公告仍待取得。仅计原始选举结果，其余名单仍待核。；冯宝成原镜像女，公报与政大均为男，正式采用男；山地候选人5男、当选3男。原值、出处及哈希保留。政大14个地方链接返回无资料，不能推定为零。山地现任冲突仍待核。；政大25县市当选席次及男女合计全部相符；县级现任当选人数合计镜像4、政大45，17县市323名候选人涉及来源冲突。山地少数民族5名候选人另有现任冲突，原始值保留、展示待核。政大福建省、侨选现任汇总另有内部不闭合，不能由合计反推个人。；政大C1996006政党席次表数字图像：25县市、2少数民族、2名单和直接选举总计共540格与档案数值一致。中文表头缺字，列名与地区行按数值对应，未据此认定正式逐人名单已核。直接432人234席，名单159人100席。；原高雄县选委会清册印380–384页原图核验：4区26名候选人、12名当选者及27乡镇归属均与既有数据一致；推荐政党空白保留，原件不含现任及分乡得票统计，不解决现任冲突。；原台北县1996代表原图：7区33名正式当选者的姓名、性别和票数一致，31项明确推荐、2项原空栏保留。新增两类少数民族县内348格地方票及58组四项统计，不分配地方席次、不加到法定选区票数。山地第5号原印县合计150、29乡镇相加159，县有效1978与逐乡相符；原印和明细并存，不补减9票，不改变全区候选人票或性别／现任冲突。；区域56区369个报告地区，政大已刊2726格与中选会资料镜像逐项一致；屏东3格两来源未刊，独立核验保留空值，不按原印零票处理。头份镇、阿里山乡、三地门乡采用投票日名称；既有地名映射另有出处佐证，不能代替历史测绘边界。；公报原印空白不当作明确无党籍；徐志仁公报及结果表为新党、政大为民进党，保留现用新党与异文；李金亿公报为李金忆，保留现用姓名。并非正式结果公告。；本批逐人证据确认 38 名当届现任，原镜像否值留档。其他候选人仍按原冲突处理，不由汇总差额反推。；台北市两源当选现任汇总相同不代表逐人相符；三项原否裁定为是，庄胜荣原是裁定为否（公开任期履历与政大逐人项交叉核验），五项反向冲突仍待核，刘正文原是获得补证。不推定全县候选现任已核。；六批登记196人及原台北县既有33名当选人逐键对账；仅16县市，未认证全域、少数民族或旧制名单。；仅核验八县市区域候选成员；原台南市一处异文经政大、当届报道及档案索引交叉核对后认定同人，不提升全国独立名录。；1996原高雄市两区8、7席，全市15席共用1名妇女保障名额；29候选票及15当选标记一致，个人现任冲突仍保留。；1996年3月《马祖日报》南竿平地第1号廖国栋两所原印1、0票，乡小计1票；仅此候选人单格可核，其他乡栏空白不当作零，不形成完整乡级或县级票表，不着色、不推统计或地方席次，法定全区得票不改。；市志少数民族市级候选票12格及8项选举人数；山地1号77票按当届公报及其他四名候选人号次姓名逐键对应，归入林益陸，保留市志原印林益隆；市级有效、实投及无效票不推定。 仅地方志转录，非当届签章实录；主聊天已确认馆藏入口但未能重阅扫描，不增加席次或认证正式分乡票表。；当届公报、同期报道、地方志及独立从政经历回述与政大逐人N交叉核实，蔡永常非现任；出生年异文及其余现任冲突保留。；1996年25县市56区228席依法计算20个共享妇保名额；旧制名单按票种及党计算不分区7、侨选2，2组会议原件核验，其他配额保留独立原件核验任务。；两届平地、山地少数民族不适用该届妇保条款，不填零或计入缺档分母。法定妇保与实际女性当选数、当选标记分别保存。；统一标准：妇女保障以当届法定名额及来源为准，未录统一字段不等于零，也不等于尚无任何局部原件。"
+      ],
+      "after": [
+        "1996年区域档案逐级对账通过，仍待政大原表独立复核和历史边界核查。；区域228席、少数民族6席、不分区80席、侨选20席。1996年不分区及侨选为旧制，个人无独立名单票；159人提名公报文本及100名二手当选记录尚待最终原件核验。；山地选区候选人性别原镜像与统计汇总存在异文；正式裁定另列，现任冲突仍待核。；1996年区域代表已纳入历史地图工作台；少数民族及旧制名单不开放地图，原始边界仍待核查。；宜兰1996年两区8人、48条乡镇票按姓名与现有档案完全相同；按官方清册采用张庆文性别为男（旧转换档女值保留作校勘）。罗东镇原表号次与姓名对调，按县级正式号次关联，不改变候选人票。；第254次会议回述四组83席及16名当选者，第225次另证王智初始当选、一审无效及拟上诉。17人非83人；另有2025年法学论文引1997年同期报道记二审阶段撤诉，法院原件待核；保留初始结果，完整正式公告仍待核。；第225次会议印刷16–17页回述当届民进党侨选6席，第7号女性保障当选，第6、8、9号未当选；9名候选人的性别顺序已核，截图与完整正式当选公告仍待取得。仅计原始选举结果，其余名单仍待核。；冯宝成原镜像女，公报与政大均为男，正式采用男；山地候选人5男、当选3男。原值、出处及哈希保留。政大14个地方链接返回无资料，不能推定为零。山地现任冲突仍待核。；政大25县市当选席次及男女合计全部相符；县级现任当选人数合计镜像4、政大45，17县市323名候选人涉及来源冲突。山地少数民族5名候选人另有现任冲突，原始值保留、展示待核。政大福建省、侨选现任汇总另有内部不闭合，不能由合计反推个人。；政大C1996006政党席次表数字图像：25县市、2少数民族、2名单和直接选举总计共540格与档案数值一致。中文表头缺字，列名与地区行按数值对应，未据此认定正式逐人名单已核。直接432人234席，名单159人100席。；原高雄县选委会清册印380–384页原图核验：4区26名候选人、12名当选者及27乡镇归属均与既有数据一致；推荐政党空白保留，原件不含现任及分乡得票统计，不解决现任冲突。；原台北县1996代表原图：7区33名正式当选者的姓名、性别和票数一致，31项明确推荐、2项原空栏保留。新增两类少数民族县内348格地方票及58组四项统计，不分配地方席次、不加到法定选区票数。山地第5号原印县合计150、29乡镇相加159，县有效1978与逐乡相符；原印和明细并存，不补减9票，不改变全区候选人票或性别／现任冲突。；区域56区369个报告地区，政大已刊2726格与中选会资料镜像逐项一致；屏东3格两来源未刊，独立核验保留空值，不按原印零票处理。头份镇、阿里山乡、三地门乡采用投票日名称；既有地名映射另有出处佐证，不能代替历史测绘边界。；公报原印空白不当作明确无党籍；徐志仁公报及结果表为新党、政大为民进党，保留现用新党与异文；李金亿公报为李金忆，保留现用姓名。并非正式结果公告。；本批逐人证据确认 38 名当届现任，原镜像否值留档。其他候选人仍按原冲突处理，不由汇总差额反推。；台北市两源当选现任汇总相同不代表逐人相符；三项原否裁定为是，庄胜荣原是裁定为否（公开任期履历与政大逐人项交叉核验），五项反向冲突仍待核，刘正文原是获得补证。不推定全县候选现任已核。；六批登记196人及原台北县既有33名当选人逐键对账；仅16县市，未认证全域、少数民族或旧制名单。；仅核验八县市区域候选成员；原台南市一处异文经政大、当届报道及档案索引交叉核对后认定同人，不提升全国独立名录。；1996原高雄市两区8、7席，全市15席共用1名妇女保障名额；29候选票及15当选标记一致，个人现任冲突仍保留。；1996年3月《马祖日报》南竿平地第1号廖国栋两所原印1、0票，乡小计1票；仅此候选人单格可核，其他乡栏空白不当作零，不形成完整乡级或县级票表，不着色、不推统计或地方席次，法定全区得票不改。；市志少数民族市级候选票12格及8项选举人数；山地1号77票按当届公报及其他四名候选人号次姓名逐键对应，归入林益陸，保留市志原印林益隆；市级有效、实投及无效票不推定。 仅地方志转录，非当届签章实录；主聊天已确认馆藏入口但未能重阅扫描，不增加席次或认证正式分乡票表。；当届公报、本人及同次选举对手独立回述仅任一届、立法院第三届履历与政大N确认湯火聖非现任；其余现任及来源冲突保留。；当届公报、同期报道、地方志及独立从政经历回述与政大逐人N交叉核实，蔡永常非现任；出生年异文及其余现任冲突保留。；1996年25县市56区228席依法计算20个共享妇保名额；旧制名单按票种及党计算不分区7、侨选2，2组会议原件核验，其他配额保留独立原件核验任务。；两届平地、山地少数民族不适用该届妇保条款，不填零或计入缺档分母。法定妇保与实际女性当选数、当选标记分别保存。；统一标准：妇女保障以当届法定名额及来源为准，未录统一字段不等于零，也不等于尚无任何局部原件。"
+      ]
+    },
+    "833b10d06954187f952d88d9": {
+      "year": 1996,
+      "office": "national-assembly",
+      "county": "南投县",
+      "field": "source_conflict",
+      "before": [
+        "1996年区域档案逐级对账通过，仍待政大原表独立复核和历史边界核查。；1996年区域代表已纳入历史地图工作台；少数民族及旧制名单不开放地图，原始边界仍待核查。；政大当选人资历汇总：席次及男女总数相符；现任数镜像 0、政大 2。两来源冲突，本县候选人现任标待核，不反推个人。；政大逐乡票与中选会资料镜像按选区、乡镇编码及候选号次对账：2区、13个报告地区、72个已刊票格一致。不重复增加现有得票；不代表法定范围、投票统计或历史边界已核。；本批逐人证据确认 1 名当届现任，原镜像否值留档。其他候选人仍按原冲突处理，不由汇总差额反推。；当届登记原件转录与当前姓名、号次逐键相符；原台北县另复用既有33名当选人。仅名录成员核验，不认证完整票表、现任、推荐或历史边界；宜兰张庆文性别异文继续保留。；当届县市组 6 席，法定妇保 1 名。已对账席次＋法条计算；各分区共享，不预分给任何一个选区。"
+      ],
+      "after": [
+        "1996年区域档案逐级对账通过，仍待政大原表独立复核和历史边界核查。；1996年区域代表已纳入历史地图工作台；少数民族及旧制名单不开放地图，原始边界仍待核查。；政大当选人资历汇总：席次及男女总数相符；现任数镜像 0、政大 2。两来源冲突，本县候选人现任标待核，不反推个人。；政大逐乡票与中选会资料镜像按选区、乡镇编码及候选号次对账：2区、13个报告地区、72个已刊票格一致。不重复增加现有得票；不代表法定范围、投票统计或历史边界已核。；本批逐人证据确认 1 名当届现任，原镜像否值留档。其他候选人仍按原冲突处理，不由汇总差额反推。；当届登记原件转录与当前姓名、号次逐键相符；原台北县另复用既有33名当选人。仅名录成员核验，不认证完整票表、现任、推荐或历史边界；宜兰张庆文性别异文继续保留。；当届公报、本人及同次选举对手独立回述仅任一届、立法院第三届履历与政大N确认湯火聖非现任；其余现任及来源冲突保留。；当届县市组 6 席，法定妇保 1 名。已对账席次＋法条计算；各分区共享，不预分给任何一个选区。"
+      ]
+    },
+    "da8d9f96f6fa0081330ebc61": {
+      "year": 1996,
+      "office": "national-assembly",
+      "county": "南投县",
+      "field": "incumbent_at_election",
+      "before": [
+        "区域候选人现任（含逐人证据裁定）：1 / 11；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "after": [
+        "区域候选人现任（含逐人证据裁定）：2 / 11；专项统计及来源核查，不等同缺失候选人数。"
+      ]
+    }
+  },
+  "pinRenewals": [
+    {
+      "number": 310,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 2,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 551,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 2,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 552,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 18,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 553,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 18,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 620,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 641,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 642,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 2,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 814,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "actual1406Blob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "newBlob": "ff0f2332aab881ad52ee6a638b8364a6c055bf25",
+      "actualTasks": 0,
+      "notesOnly": [],
+      "chain": false
+    },
+    {
+      "number": 815,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "actual1406Blob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "newBlob": "ff0f2332aab881ad52ee6a638b8364a6c055bf25",
+      "actualTasks": 0,
+      "notesOnly": [],
+      "chain": false
+    },
+    {
+      "number": 816,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "actual1406Blob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "newBlob": "ff0f2332aab881ad52ee6a638b8364a6c055bf25",
+      "actualTasks": 0,
+      "notesOnly": [],
+      "chain": false
+    },
+    {
+      "number": 817,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "actual1406Blob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "newBlob": "ff0f2332aab881ad52ee6a638b8364a6c055bf25",
+      "actualTasks": 0,
+      "notesOnly": [],
+      "chain": false
+    },
+    {
+      "number": 843,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "actual1406Blob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "newBlob": "ff0f2332aab881ad52ee6a638b8364a6c055bf25",
+      "actualTasks": 4,
+      "notesOnly": [],
+      "chain": false
+    },
+    {
+      "number": 844,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "actual1406Blob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "newBlob": "ff0f2332aab881ad52ee6a638b8364a6c055bf25",
+      "actualTasks": 4,
+      "notesOnly": [],
+      "chain": false
+    },
+    {
+      "number": 845,
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "actual1406Blob": "91fb5243b10db56ab7fb58804786381a685e290e",
+      "newBlob": "ff0f2332aab881ad52ee6a638b8364a6c055bf25",
+      "actualTasks": 4,
+      "notesOnly": [],
+      "chain": false
+    },
+    {
+      "number": 303,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 4,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 306,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 21,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 346,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 26,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 350,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 26,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 352,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 6,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 168,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 12,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 518,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 10,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 522,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 10,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 530,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 4,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 568,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 4,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 73,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 60,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 74,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 49,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 75,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 32,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 77,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 21,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 79,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 20,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 81,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 24,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 82,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 19,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 181,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 6,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 285,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 31,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 287,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 20,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 288,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 16,
+      "notesOnly": [
+        "833b10d06954187f952d88d9",
+        "da8d9f96f6fa0081330ebc61"
+      ],
+      "chain": true
+    },
+    {
+      "number": 290,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 7,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 106,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 13,
+      "notesOnly": [
+        "2a65222ba787ac3010ba7344"
+      ],
+      "chain": true
+    },
+    {
+      "number": 185,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 6,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 279,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 6,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 217,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 36,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 218,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 7,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 219,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 36,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 220,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 64,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 222,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 2,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 223,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 224,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 3,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 226,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 2,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 227,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 3,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 228,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 229,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 230,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 2,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 233,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 234,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 235,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 2,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 51,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 4,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 53,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 4,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 54,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 35,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 84,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 10,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 104,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 4,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 107,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 7,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 110,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 148,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 0,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 203,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 78,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 274,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 2,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 275,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 277,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 4,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 278,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 280,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 16,
+      "notesOnly": [
+        "833b10d06954187f952d88d9",
+        "da8d9f96f6fa0081330ebc61"
+      ],
+      "chain": true
+    },
+    {
+      "number": 281,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 10,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 282,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 25,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 283,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 7,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 284,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 26,
+      "notesOnly": [
+        "2a65222ba787ac3010ba7344"
+      ],
+      "chain": true
+    },
+    {
+      "number": 291,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 15,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 292,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 15,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 582,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 10,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 134,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 55,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 136,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 55,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 138,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 55,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 140,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 55,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 141,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 55,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 143,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 55,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 145,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 55,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 146,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 11,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 150,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 10,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 151,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 9,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 152,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 7,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 240,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 241,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 244,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 245,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 246,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 268,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 3,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 270,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 271,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 272,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 2,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 273,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 1,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 153,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 10,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 197,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 3,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 253,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 2,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 255,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 6,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 257,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 9,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 236,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 10,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 238,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 9,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 308,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 3,
+      "notesOnly": [],
+      "chain": true
+    },
+    {
+      "number": 357,
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "e17f5a587f8e130dc5b09e56afb86c5af710bea8",
+      "actual1406Blob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89",
+      "newBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9",
+      "actualTasks": 2,
+      "notesOnly": [],
+      "chain": true
+    }
+  ],
+  "heldQueuePins": [
+    {
+      "number": 164,
+      "path": "reports/backfill-task-library.json",
+      "blob": "9049474251446335cb72ee1d7ede63d688a1c68e",
+      "reason": "preexisting stale or scope not exact"
+    },
+    {
+      "number": 297,
+      "path": "reports/backfill-task-library.json",
+      "blob": "13c93f490b96cb929f4cdbaeb0bc3ad3a92321ed",
+      "reason": "preexisting stale or scope not exact"
+    },
+    {
+      "number": 390,
+      "path": "reports/backfill-task-library.json",
+      "blob": "f3e50407352f54f6baa0a1b2f132df269e79f123",
+      "reason": "preexisting stale or scope not exact"
+    },
+    {
+      "number": 391,
+      "path": "reports/backfill-task-library.json",
+      "blob": "f3e50407352f54f6baa0a1b2f132df269e79f123",
+      "reason": "preexisting stale or scope not exact"
+    },
+    {
+      "number": 459,
+      "path": "reports/backfill-task-library.json",
+      "blob": "9049474251446335cb72ee1d7ede63d688a1c68e",
+      "reason": "preexisting stale or scope not exact"
+    },
+    {
+      "number": 560,
+      "path": "reports/backfill-task-library.json",
+      "blob": "1f1a24ee81e0384b44ba9815290bb9362c9e2fe0",
+      "reason": "preexisting stale or scope not exact"
+    },
+    {
+      "number": 761,
+      "path": "reports/village-backfill-queue.json",
+      "blob": "f9aba9b08802bf3a0946dba865d379344f2e34db",
+      "reason": "preexisting stale or scope not exact"
+    },
+    {
+      "number": 803,
+      "path": "reports/village-backfill-queue.json",
+      "blob": "c67ede42c6494d137c4278a8123479969478dadc",
+      "reason": "preexisting stale or scope not exact"
+    },
+    {
+      "number": 826,
+      "path": "reports/village-backfill-queue.json",
+      "blob": "f9aba9b08802bf3a0946dba865d379344f2e34db",
+      "reason": "preexisting stale or scope not exact"
+    },
+    {
+      "number": 829,
+      "path": "reports/village-backfill-queue.json",
+      "blob": "f9aba9b08802bf3a0946dba865d379344f2e34db",
+      "reason": "preexisting stale or scope not exact"
+    }
+  ],
+  "actualArtifacts": {
+    "base": "actual #1406 raw Git blobs",
+    "newId": 17960373451,
+    "newDigest": "5cb721eb34bbdc925cf06d8e447118e72956f9f934aee66eb7fe7beeff55c1fa",
+    "generatedHead": "be46340b3f0141aa7e346a71223718e8f6e171bf",
+    "generatedTree": "379a5421892ccb5c07faf4ec3d603dd8e9ab57d8",
+    "reportFiles": 116
+  },
+  "pr347": {
+    "retained23": {
+      "actual": 23,
+      "gone": [],
+      "changed": []
+    },
+    "closureScope": "original March source only",
+    "freezeApproved": true
+  }
+}
