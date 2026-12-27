@@ -20,3 +20,16 @@ test('Yuanlin four original ballot scopes retain 541 references and add exactly 
  }
  a.deepEqual([n,positive,votes,stats],[160,136,680,640]);
 });
+
+test('Yuanlin immutable base and newer disjoint central glyph scope both remain independently fail-closed',()=>{
+ for(const f of Object.values(proof.files)){
+  const s=structuredClone(require('../'+f.path)),old={...s};delete old.centralGlyph2009Reference;
+  a.equal(Object.keys(s.centralGlyph2009Reference.unitCodes).length,7);
+  a.deepEqual(R.reconcile(s),R.reconcile(old));a.deepEqual(R.reconcile(s).issues,[]);
+  const uid=Object.keys(f.mapRows)[0],gid=Object.keys(s.centralGlyph2009Reference.unitCodes)[0];
+  const wrongOld=structuredClone(s);wrongOld.units.find(u=>u.id===uid).votes[0][1]++;a.equal(R.reconcile(wrongOld).issues[0].field,'changhua2009_yuanlin_reference');
+  const wrongNew=structuredClone(s);wrongNew.units.find(u=>u.id===gid).votes[0][1]++;a.equal(R.reconcile(wrongNew).issues[0].field,'central_glyph_2009_reference');
+  const falseOverlap=structuredClone(s);falseOverlap.centralGlyph2009Reference.unitCodes[gid]=f.mapRows[uid][0];a.equal(R.reconcile(falseOverlap).issues[0].field,'central_glyph_2009_reference');
+  const arbitrary=structuredClone(s);arbitrary.unverifiedSupplement={unitCodes:{}};a.equal(R.reconcile(arbitrary).issues[0].field,'changhua2009_yuanlin_reference');
+ }
+});

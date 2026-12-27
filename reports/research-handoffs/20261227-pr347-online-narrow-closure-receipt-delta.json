@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "receipt": {
+    "reviewActor": "main-chat",
+    "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+    "reviewedAtMain": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+    "disposition": "verified",
+    "closureApproved": true,
+    "freezeApproved": false,
+    "number": 347,
+    "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
+    "reviewId": "20261227-pr347-original-march-source-link-online-narrow-closure",
+    "scope": "data",
+    "taskKeys": [
+      "regular:17d4ab40f7a7b4e62a36c0f8",
+      "regular:1aeb45ca3509cca7b965dd25",
+      "regular:22f179eb168224e08d1d1432",
+      "regular:2f591360b6b11bc283960542",
+      "regular:3298057d17ecead11ab2642c",
+      "regular:46e27e49f73d5c383eae9800",
+      "regular:48446bc0c3ce64762d875c09",
+      "regular:5030117d796e612d214b329b",
+      "regular:56cbf56fb1dbf5c56e6a3f9b",
+      "regular:6bf14157ff456006ceb08ef2",
+      "regular:76f18cae415dd544d2379582",
+      "regular:9b00342bc5347b73ffd513eb",
+      "regular:b3b221b8569221083a51167d",
+      "regular:be6c51f9503a03faa812bbd4",
+      "regular:bf21cbe876b3b3a5f94064d5",
+      "regular:bf6fa5bf8c0f8ac8dc0979d2",
+      "regular:bfb613cfcad9fe97796f02c8",
+      "regular:cb7888435417f7232c8571f3",
+      "regular:cf14adba07a873152dedb594",
+      "regular:d6160cea80444f28ad350e19",
+      "regular:dcb270c75bdccf282567d36a",
+      "regular:e58ee4e8826503045c2352c1",
+      "regular:e8d39cb57d970084faff5da4",
+      "supplemental:1989-03-06:legislative:regional:march-notice-runtime-source-link"
+    ],
+    "remaining": [],
+    "dependencies": [
+      {
+        "kind": "rule",
+        "path": "AGENTS.md",
+        "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/election-data-standard.md",
+        "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "kind": "rule",
+        "path": "config/election-data-requirements.json",
+        "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/collaboration-v2.md",
+        "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/release-process.md",
+        "blob": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/village-elections.md",
+        "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+      },
+      {
+        "kind": "rule",
+        "path": "scripts/pr_review_cache.py",
+        "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261207-legislative-1989-march-scope-notice.md",
+        "blob": "f25d738bccef0b960b39da1027f14c6c5f33b7e5"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/raw/march-notice.pdf",
+        "blob": "07818322024ce3f8f8112c33f223930a349fe43d"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/regions.csv",
+        "blob": "5fd769f50e7a0c6d29ec0b9b63176a831eac8a64"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/remaining.json",
+        "blob": "56007c6ceaf3edbbc70228d17feff3c0d787075b"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/research-package.json",
+        "blob": "3c9faee1474b066108be1b7ea5d2e56376ea8724"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/scope-archive.json",
+        "blob": "cbc26ede09bfcb572b924658c72d374dfa708f44"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/september-fixed-comparison.csv",
+        "blob": "a8373e5e1fef076530bf30a120dab037729da567"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/source.json",
+        "blob": "3fa26cd4fa556d9c65141988ffaf6b3fe3b58312"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/verify.py",
+        "blob": "07de3a945f6947306d5896c8c5596614bd31d72b"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json",
+        "blob": "98052d0867ba1212cf71dffa83b1729e43d27b7c"
+      },
+      {
+        "kind": "production",
+        "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+        "blob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354"
+      },
+      {
+        "kind": "runtime",
+        "path": "history-coverage.js",
+        "blob": "b0b286caaad5557a0281ab8c7e9106b0cc72785b"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261227-pr347-march-original-deliverable-narrow-proof.json",
+        "blob": "d292f0927bae5a8cd836a63974dbdbacc7d0420d"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261227-pr347-coverage-scope-pin-compatibility.json",
+        "blob": "b919f2b350d6c71414e47fcf167a7c70eb112a59"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261227-1403-to-next-assembly96-yunlin-84-exact-receipt-pins.json",
+        "blob": "cc920ab90c126ac17037eeb98d1f44d7dceb1b97"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261227-pr347-adopted-original-online-closure-scope.json",
+        "blob": "beb413c395bf583435c346dd83adb695038c89d6"
+      }
+    ],
+    "review": {
+      "source": {
+        "agency": "中央選舉委員會",
+        "issueDate": "1989-03-06",
+        "noticeNumber": "七十八中選一字第二三七九六號",
+        "printedIn": "司法院公報第31卷第4期",
+        "publishedIssue": "1989-04",
+        "pages": [
+          32,
+          33
+        ],
+        "url": "https://www.judicial.gov.tw/tw/communique/dl-29794-87c82802f1ff433fbda4871882b598cd.html",
+        "indexUrl": "https://www.judicial.gov.tw/tw/lp-1386-1-397-40.html",
+        "sha256": "23f5896b5bda629b1431dd0d4131cf0d3fdd11d26831f22686228fd2dfd18b48"
+      },
+      "laterNotice": {
+        "date": "1989-09-20",
+        "noticeNumber": "七十八中選一字第二五九九〇號",
+        "url": "https://www.judicial.gov.tw/tw/communique/dl-30689-9fd6fc4d12e24f9aa73ea032f476cac9.html#page=2",
+        "printedPageForOverlap": 29,
+        "existingPR": 175,
+        "fixedComparisonCsv": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/d482facdc2b1730af2dc9f38a626b5519f0b8973/sources/history-expansion/research/1989-september-original-seat-announcement/district-seats-and-reservations.csv",
+        "comparisonSha256": "c1a78fc6abe9f28361d8a838cb7819af62be04f087638c8df3d3603aea735340"
+      },
+      "exactArchiveFiles": 9,
+      "districtScopesMatched": 25,
+      "citySubdivisions": 27,
+      "netNew": 0,
+      "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json",
+      "proof": "reports/research-handoffs/20261227-pr347-march-original-deliverable-narrow-proof.json",
+      "formalScope": "25 scope labels textual verified and 27 city parts; original source link deployed and actual browser verified. No map boundaries or numerical fields promoted.",
+      "currentMarchSourceRuntimeLink": "online-verified",
+      "actualPublic": "85/85 public exact; one unique Yunlin 1989 exact archived-original link verified by release executor",
+      "retainedTaskKeys": [
+        "17d4ab40f7a7b4e62a36c0f8",
+        "1aeb45ca3509cca7b965dd25",
+        "22f179eb168224e08d1d1432",
+        "2f591360b6b11bc283960542",
+        "3298057d17ecead11ab2642c",
+        "46e27e49f73d5c383eae9800",
+        "48446bc0c3ce64762d875c09",
+        "5030117d796e612d214b329b",
+        "56cbf56fb1dbf5c56e6a3f9b",
+        "6bf14157ff456006ceb08ef2",
+        "76f18cae415dd544d2379582",
+        "9b00342bc5347b73ffd513eb",
+        "b3b221b8569221083a51167d",
+        "be6c51f9503a03faa812bbd4",
+        "bf21cbe876b3b3a5f94064d5",
+        "bf6fa5bf8c0f8ac8dc0979d2",
+        "bfb613cfcad9fe97796f02c8",
+        "cb7888435417f7232c8571f3",
+        "cf14adba07a873152dedb594",
+        "d6160cea80444f28ad350e19",
+        "dcb270c75bdccf282567d36a",
+        "e58ee4e8826503045c2352c1",
+        "e8d39cb57d970084faff5da4"
+      ],
+      "taskDelta": 0
+    },
+    "exclusions": [
+      "No fresh direct judicial PDFs, 503 both; actual exact officially-originated archived PDF visually reread, and fixed September comparison bytes matched existing official extraction.",
+      "No March enumeration of Fujian joint constituency, minority or occupational groups; September scope independently retained.",
+      "23 boundary_verification tasks all pending and byte/deep-equal; no legal geometry, ticket, result, seat, rate or task count promoted.",
+      "This scope validates extant formal district names against original archive; 27 city components are archive text corroboration, not asserted loaded legal GIS boundaries or direct March runtime source link.",
+      "Original source delivery complete; all 23 separate pending county legal-boundary tasks retained unchanged, not treated as PR delivery remainder. Final generated task retention proof must be added before controlled closure."
+    ],
+    "release": {
+      "releasePR": 1403,
+      "releaseHead": "f80164251b4e5ef1e133d1bd2d22c0dadb2e9879",
+      "mergeSha": "f9c8f5c3184c258182d0ff26d99473fc9a418045",
+      "regressionRun": 52054170393,
+      "visualRun": 52054170412,
+      "pagesRun": 52056477083,
+      "verifyLiveRun": 52056479058
+    },
+    "retainedTaskKeys": [
+      "17d4ab40f7a7b4e62a36c0f8",
+      "1aeb45ca3509cca7b965dd25",
+      "22f179eb168224e08d1d1432",
+      "2f591360b6b11bc283960542",
+      "3298057d17ecead11ab2642c",
+      "46e27e49f73d5c383eae9800",
+      "48446bc0c3ce64762d875c09",
+      "5030117d796e612d214b329b",
+      "56cbf56fb1dbf5c56e6a3f9b",
+      "6bf14157ff456006ceb08ef2",
+      "76f18cae415dd544d2379582",
+      "9b00342bc5347b73ffd513eb",
+      "b3b221b8569221083a51167d",
+      "be6c51f9503a03faa812bbd4",
+      "bf21cbe876b3b3a5f94064d5",
+      "bf6fa5bf8c0f8ac8dc0979d2",
+      "bfb613cfcad9fe97796f02c8",
+      "cb7888435417f7232c8571f3",
+      "cf14adba07a873152dedb594",
+      "d6160cea80444f28ad350e19",
+      "dcb270c75bdccf282567d36a",
+      "e58ee4e8826503045c2352c1",
+      "e8d39cb57d970084faff5da4"
+    ],
+    "classification": "original_deliverable_adopted_and_online_verified",
+    "initialRelease": {
+      "releasePR": 1118,
+      "releaseHead": "ec072aad2865b5fd9e1f96ff2516d146f92ac3cc",
+      "mergeSha": "07982de30d48fd9f0dc89d8bfbd4ceed1bd76b0a",
+      "regressionRun": 50500798112,
+      "visualRun": 50500798086,
+      "pagesRun": 50502192531,
+      "verifyLiveRun": 50502194329
+    },
+    "proof": "reports/research-handoffs/20261227-pr347-adopted-original-online-closure-scope.json"
+  },
+  "applyOnlyAfter": "Final generated 23 records exact and protected #1404 deployment/verify-live; then existing guarded dispatcher executes, no direct manual close."
+}

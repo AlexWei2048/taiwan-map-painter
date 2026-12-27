@@ -583,7 +583,17 @@ function checkedChanghua2009YuanlinReference(s){
  const q=read('reports/research-handoffs/20261224-changhua2009-yuanlin-reference/proof.json',f=>{const b=fs.readFileSync(f);if(hash(b)!==proofSHA)throw Error('Yuanlin proof digest');return JSON.parse(b)});
  const p=q.files[s.office+'-'+s.ballot],m=s.changhua2009YuanlinReference;
  if(!p||s.year!==2009||s.electionDate!=='2009-12-05'||s.nature!=='regular'||s.countyCode!=='10007'||!eq(m,{schemaVersion:1,proofSHA256:proofSHA,date:'2011-01-01',exactElectionDayBoundary:false,mapRows:p.mapRows})||q.exactElectionDayBoundary!==false||q.summary.links!==160||q.stableFullRoster!==41||q.sourcePins.length!==8||q.townAlias.officialRosterCode!=='10007100'||q.townAlias.sourceElectionTownCode!=='1000710A')return false;
- const raw={...s};delete raw.changhua2009YuanlinReference;if(Object.hasOwn(raw,'file')){if(raw.file!==p.path)return false;delete raw.file;}const bytes=Buffer.from(JSON.stringify(raw)+'\n');
+ const raw={...s};delete raw.changhua2009YuanlinReference;
+ // The newer independently pinned seven-glyph supplement is separate metadata.
+ // Admit only its fully checked, disjoint scope before reconstructing the exact
+ // original Yuanlin base blob; all other fields still participate in that hash.
+ if(raw.centralGlyph2009Reference){
+  if(!checkedCentralGlyph2009Proof(s))return false;
+  const central=Object.entries(raw.centralGlyph2009Reference.unitCodes),yuanlinIDs=new Set(Object.values(p.mapRows).map(r=>r[0]));
+  if(central.length!==7||central.some(([uid,id])=>Object.hasOwn(p.mapRows,uid)||yuanlinIDs.has(id)||s.units.find(u=>u.id===uid)?.townCode==='1000710A'))return false;
+  delete raw.centralGlyph2009Reference;
+ }
+ if(Object.hasOwn(raw,'file')){if(raw.file!==p.path)return false;delete raw.file;}const bytes=Buffer.from(JSON.stringify(raw)+'\n');
  if(crypto.createHash('sha1').update(Buffer.concat([Buffer.from('blob '+bytes.length+'\0'),bytes])).digest('hex')!==p.baseBlob||read(p.sourcePath,f=>hash(fs.readFileSync(f)))!==p.sourceSHA256||read(q.officialRosterArchive,f=>hash(fs.readFileSync(f)))!==q.officialRosterArchiveSHA256)return false;
  if(read('reports/research-handoffs/20261224-changhua2009-yuanlin-reference/raw/rawgeo-10007.json',f=>hash(fs.readFileSync(f)))!==q.geometry.sourceSHA256||read(q.geometry.oldPath,f=>hash(fs.readFileSync(f)))!==q.geometry.oldSHA256)return false;
  const extra=read(q.geometry.candidatePath,f=>{const b=fs.readFileSync(f);if(hash(b)!==q.geometry.candidateSHA256)throw Error('Yuanlin geometry digest');return JSON.parse(b)});
