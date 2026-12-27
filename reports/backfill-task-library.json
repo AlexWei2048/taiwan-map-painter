@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "d020777cc6c8cfe1b4818c105dea7f39895b96d7",
+  "revision": "4580cc75b1e87654f2193cb77b63e480f2ec96fe",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5420,
+  "taskCount": 5418,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 193,
-    "P3": 3684,
+    "P3": 3682,
     "P4": 745
   },
   "byYear": {
@@ -39,12 +39,12 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 157
+    "2026": 155
   },
   "byOffice": {
     "legislative": 1127,
     "provincial-council": 294,
-    "council": 1721,
+    "council": 1719,
     "township": 835,
     "national-assembly": 458,
     "mayor": 656,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 48,
     "missing": 1034,
-    "unverified": 4098,
+    "unverified": 4096,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -115291,30 +115291,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "1db21eb3f73328ecea549caf",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "20f544c62f4a9988a8563c0a",
       "year": 2026,
       "office": "council",
@@ -116453,30 +116429,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f7fa18748f9c1f5621d72a69",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
