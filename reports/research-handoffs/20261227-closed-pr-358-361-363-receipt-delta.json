@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "baseline": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+  "status": "待串行发布合并，候选不计上线；生成后按实际剩余任务和运行时逐范围更新依赖",
+  "receipts": [
+    {
+      "number": 358,
+      "head": "8ac96f94625942fc3bdf965fad70e5234432b466",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-358-actual-adoption-replay",
+      "reviewedAtMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:358:original-delivery"
+      ],
+      "remaining": [
+        "8ccc02aacf0c8c8c2a507672",
+        "1b0092b4cc9ac243e8c5d1b4",
+        "a187f86f28da81fb6474e6e3",
+        "53120929cfb0e527c3f5bdc6",
+        "eb79aa34b5984645e6797727",
+        "0a8815e5c76156987e211805",
+        "1db21eb3f73328ecea549caf",
+        "57570fb0b25938cc349c9530",
+        "a3619577574831a4e04fbb74",
+        "f17d9d0aa0b8aefce41dd482",
+        "991512e01af0128271c502e1",
+        "4c525a1e8f855ac64ab9174d",
+        "f7fa18748f9c1f5621d72a69",
+        "56f10b72daa3a7f7c3ac46bd",
+        "3beff32ead8bb3c9c160990d",
+        "83bc81174dcac20a5a933595",
+        "320a397d7c7186bc19fe93e8"
+      ],
+      "retainedTaskKeys": [
+        "8ccc02aacf0c8c8c2a507672",
+        "1b0092b4cc9ac243e8c5d1b4",
+        "a187f86f28da81fb6474e6e3",
+        "53120929cfb0e527c3f5bdc6",
+        "eb79aa34b5984645e6797727",
+        "0a8815e5c76156987e211805",
+        "1db21eb3f73328ecea549caf",
+        "57570fb0b25938cc349c9530",
+        "a3619577574831a4e04fbb74",
+        "f17d9d0aa0b8aefce41dd482",
+        "991512e01af0128271c502e1",
+        "4c525a1e8f855ac64ab9174d",
+        "f7fa18748f9c1f5621d72a69",
+        "56f10b72daa3a7f7c3ac46bd",
+        "3beff32ead8bb3c9c160990d",
+        "83bc81174dcac20a5a933595",
+        "320a397d7c7186bc19fe93e8"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-2026-council-post-election-turnout.md",
+          "blob": "86440a43de7baf2746c039c9060fc51a8340b843",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-council-post-election-turnout/district-turnout.json",
+          "blob": "9cf0b13f96ce3a9808b213a1a62f70e3d99db1ce",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-council-post-election-turnout/verify.py",
+          "blob": "50a21368356a9d59a152bac4c895d12e9acc9705",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-council-post-election-turnout/cec-overviews.zip",
+          "blob": "f74187c0b83ea43ee002b21bd176fc749b9f4a97",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "kind": "production"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-2022.js",
+          "blob": "561a5828d1840448dc5a06adc2ce1d55595944ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-cec-2026-recount.js",
+          "blob": "b65873692a9532731e60d3e986a78cef954bd096",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+          "blob": "ea71b77bae31173f5cbb40bccfb76ce2f2c5e682",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-post1409-pr358-361-363-actual-scope-revalidation.json",
+          "blob": "2c546fd46200e5bbae87e5911698fd548b71f291",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1409,
+        "releaseHead": "9ec0e095ecf8e74ee39aea14fb1fb255e369d9ec",
+        "mergeSha": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "regressionRun": 52082436098,
+        "visualRun": 52082436112,
+        "pagesRun": 52084485289,
+        "verifyLiveRun": 52084487118,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+      "exclusions": [
+        "161行四项选后原表已正式引用，初开快照166行全部复验。台中D4以12-18重行审定运行时数据优先，初开原表保留；来源任务其他身份、三源、地域、地图和完整度范围不据此关。",
+        "核验以前正式使用范围，不重复计新增；法定边界、其余来源与未公布下级重计数据保留。"
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "actual current narrow original records; later certified recount overrides opening values",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 361,
+      "head": "26a8efa5e92bbb5239ac8cdcdb42e3c7e2f36d45",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-361-actual-adoption-replay",
+      "reviewedAtMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:361:original-delivery"
+      ],
+      "remaining": [
+        "49133034a244d72e9de47afe",
+        "6d62b926e4431d27f278e8e2",
+        "c11edbe1da2058a049d2b48e",
+        "ece5cc77e8a491c7d3267a0d",
+        "2e088863097e3fa5c5685346",
+        "57a99a7c64dd00352be2acfc",
+        "4cae4908bab6afd8e4c9f974",
+        "f5cca0c03290dbcc81b31e9b",
+        "edb1760194e5b5656d52814c",
+        "fef8e45b27226a7b9eb99e4d",
+        "2ec4e343a652d6b3feae9e7e",
+        "5b784766b09526b0a0b795dd",
+        "49cb45b43baecef6d210ce8a",
+        "7c52992d47dbcf87ef801e6d",
+        "2fad1fcd77d030571e6c144f",
+        "f86d5500e8508c3d1edb9907",
+        "d058f6e89bb419b0d1aee4c3",
+        "e785849294bfbc537812d029",
+        "16bece6e03686d10497a423d",
+        "b5c53017be3590ee74415dcb",
+        "5714da455625b072d1a239c4",
+        "8673ec266bf3f9d12a4a9626",
+        "082c7fa616b759718ff4d045",
+        "0a98f0410e566b691bfad9fd",
+        "fadff953f4234e4da3b29d5a",
+        "fe05e79d2ef47687b55d3666",
+        "0b3410541f7b7459e895834e",
+        "d6d6943ac84abc938c8b85ab",
+        "020540e0b515be8251c468a9",
+        "c789612f91674567831791f5",
+        "1b43d7c503bce104be65e73d",
+        "40418e7969c30dd07f4560c3",
+        "0f1847d8218692c9dcc9f3ae",
+        "cfa835d9892af5869bcf04e3",
+        "2b3f9997362043924bec86a3",
+        "cf7535204915e6931a2ca4b7",
+        "bcc183d09f2af392182fd2ae",
+        "ff278d27c710741280947650",
+        "093ec373177b2253ef2990b1",
+        "8ecf6e5bc54f2fd1ce66fe0d",
+        "5f815539ce85d6fcf8d97fe4",
+        "5ff8b431cc3530fb0e3ed63a",
+        "0402125f1a28538000ec9cf9",
+        "35ee55bb1457be8502dc22e5",
+        "3bbaf37b9f5170c8236cf5b7",
+        "65889c9345603c30233ebebc",
+        "294f31b254775f383ad4a39a",
+        "8d4bdcff1a5c2c639aff971a",
+        "0faa76a6b5c1059d4e10e501",
+        "fe0a48853678c10f79c2961f",
+        "4a038094ea0f36473e889e85",
+        "f5a476cb9613944a07a6fd7f",
+        "24c59c9a2d5d408788f22f42",
+        "6b7d30c47656893b5be6ee11",
+        "c4a33256df239d42c56bca7f",
+        "cf44176c2227a4cc6f32209b"
+      ],
+      "retainedTaskKeys": [
+        "49133034a244d72e9de47afe",
+        "6d62b926e4431d27f278e8e2",
+        "c11edbe1da2058a049d2b48e",
+        "ece5cc77e8a491c7d3267a0d",
+        "2e088863097e3fa5c5685346",
+        "57a99a7c64dd00352be2acfc",
+        "4cae4908bab6afd8e4c9f974",
+        "f5cca0c03290dbcc81b31e9b",
+        "edb1760194e5b5656d52814c",
+        "fef8e45b27226a7b9eb99e4d",
+        "2ec4e343a652d6b3feae9e7e",
+        "5b784766b09526b0a0b795dd",
+        "49cb45b43baecef6d210ce8a",
+        "7c52992d47dbcf87ef801e6d",
+        "2fad1fcd77d030571e6c144f",
+        "f86d5500e8508c3d1edb9907",
+        "d058f6e89bb419b0d1aee4c3",
+        "e785849294bfbc537812d029",
+        "16bece6e03686d10497a423d",
+        "b5c53017be3590ee74415dcb",
+        "5714da455625b072d1a239c4",
+        "8673ec266bf3f9d12a4a9626",
+        "082c7fa616b759718ff4d045",
+        "0a98f0410e566b691bfad9fd",
+        "fadff953f4234e4da3b29d5a",
+        "fe05e79d2ef47687b55d3666",
+        "0b3410541f7b7459e895834e",
+        "d6d6943ac84abc938c8b85ab",
+        "020540e0b515be8251c468a9",
+        "c789612f91674567831791f5",
+        "1b43d7c503bce104be65e73d",
+        "40418e7969c30dd07f4560c3",
+        "0f1847d8218692c9dcc9f3ae",
+        "cfa835d9892af5869bcf04e3",
+        "2b3f9997362043924bec86a3",
+        "cf7535204915e6931a2ca4b7",
+        "bcc183d09f2af392182fd2ae",
+        "ff278d27c710741280947650",
+        "093ec373177b2253ef2990b1",
+        "8ecf6e5bc54f2fd1ce66fe0d",
+        "5f815539ce85d6fcf8d97fe4",
+        "5ff8b431cc3530fb0e3ed63a",
+        "0402125f1a28538000ec9cf9",
+        "35ee55bb1457be8502dc22e5",
+        "3bbaf37b9f5170c8236cf5b7",
+        "65889c9345603c30233ebebc",
+        "294f31b254775f383ad4a39a",
+        "8d4bdcff1a5c2c639aff971a",
+        "0faa76a6b5c1059d4e10e501",
+        "fe0a48853678c10f79c2961f",
+        "4a038094ea0f36473e889e85",
+        "f5a476cb9613944a07a6fd7f",
+        "24c59c9a2d5d408788f22f42",
+        "6b7d30c47656893b5be6ee11",
+        "c4a33256df239d42c56bca7f",
+        "cf44176c2227a4cc6f32209b"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-2026-mayor-township-post-election-turnout.md",
+          "blob": "a8df54693e6758b4881973667b87a890d50d56c8",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/sources.json",
+          "blob": "c73090b246a44c515c37f39baaa8f5fcb01aeb27",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/turnout-evidence.csv",
+          "blob": "d39193fe4d4d3095fda1e3353dcbc8cdfe07aeee",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/verify.py",
+          "blob": "a8663dd6de472c29a5ae14dbb89df1b92aeb5574",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/cec-overviews.zip",
+          "blob": "27d2359d17600291f0fb79d119e32a90a19fd415",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "kind": "production"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-2022.js",
+          "blob": "561a5828d1840448dc5a06adc2ce1d55595944ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-cec-2026-recount.js",
+          "blob": "b65873692a9532731e60d3e986a78cef954bd096",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+          "blob": "ea71b77bae31173f5cbb40bccfb76ce2f2c5e682",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-post1409-pr358-361-363-actual-scope-revalidation.json",
+          "blob": "2c546fd46200e5bbae87e5911698fd548b71f291",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1409,
+        "releaseHead": "9ec0e095ecf8e74ee39aea14fb1fb255e369d9ec",
+        "mergeSha": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "regressionRun": 52082436098,
+        "visualRun": 52082436112,
+        "pagesRun": 52084485289,
+        "verifyLiveRun": 52084487118,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+      "exclusions": [
+        "129行来源实际已采用。东引原建议两值早已上线，不重复入库；大同初开保留且12-14公告及法院重计为现行值。云林、花莲县级12-18重计覆盖初开票，下级和缺项不逆推。3份SD直取503仅从SHA不变原档重放，其他25份本轮直取精确。",
+        "核验以前正式使用范围，不重复计新增；法定边界、其余来源与未公布下级重计数据保留。"
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "actual current narrow original records; later certified recount overrides opening values",
+        "taskDelta": 0
+      }
+    },
+    {
+      "number": 363,
+      "head": "e75591a5b284f0d34037ab3e42687bca97f302fd",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（历史原成果核验）",
+      "reviewId": "20261227-closed-363-actual-adoption-replay",
+      "reviewedAtMain": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "Closed",
+      "classification": "previously_adopted_closed_original_narrow_scope_actual_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:363:original-delivery"
+      ],
+      "remaining": [
+        "8ccc02aacf0c8c8c2a507672",
+        "c4130db547caf7ca04ea1ba2"
+      ],
+      "retainedTaskKeys": [
+        "8ccc02aacf0c8c8c2a507672",
+        "c4130db547caf7ca04ea1ba2"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-kinmen2026-council-county-original.md",
+          "blob": "2602cb3e92309a996c9a4d8a5d9cfa32d7204ccc",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json",
+          "blob": "80fa61175799d73d25d967bd35759f903f1498c2",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-council-county-original/verify.py",
+          "blob": "b392b2f7455c9bd4c21d557384cafb98c59d861f",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "kind": "production"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-2022.js",
+          "blob": "561a5828d1840448dc5a06adc2ce1d55595944ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-local.js",
+          "blob": "dcc7b4a1ec2c60505aaaf42a2584d1cb9eb8009a",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/election-2026/results-staging/council-town-st-remaining-20261204.json",
+          "blob": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+          "kind": "production"
+        },
+        {
+          "path": "history-cec-2026-recount.js",
+          "blob": "b65873692a9532731e60d3e986a78cef954bd096",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+          "blob": "ea71b77bae31173f5cbb40bccfb76ce2f2c5e682",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-post1409-pr358-361-363-actual-scope-revalidation.json",
+          "blob": "2c546fd46200e5bbae87e5911698fd548b71f291",
+          "kind": "audit"
+        }
+      ],
+      "release": {
+        "releasePR": 1409,
+        "releaseHead": "9ec0e095ecf8e74ee39aea14fb1fb255e369d9ec",
+        "mergeSha": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+        "regressionRun": 52082436098,
+        "visualRun": 52082436112,
+        "pagesRun": 52084485289,
+        "verifyLiveRun": 52084487118,
+        "status": "success"
+      },
+      "proof": "reports/research-handoffs/20261227-pr358-361-363-narrow-live-adoption-drafts.json",
+      "exclusions": [
+        "地方PDF及逐站票数重新解析，正式实际采用的同范围83乡镇、34选区票格及36四项统计均一致；实际运行时使用中选会原表，金门县选委会原PDF仅交叉核验，不将其称作新引用/新数据；法定边界、身份、当选及三源其余缺口不触动。",
+        "核验以前正式使用范围，不重复计新增；法定边界、其余来源与未公布下级重计数据保留。"
+      ],
+      "review": {
+        "netNew": 0,
+        "actualDirectEvidenceReview": true,
+        "scope": "actual current narrow original records; later certified recount overrides opening values",
+        "taskDelta": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,4393 @@
+{
+  "scope": "historical adoption replay; no writes to refs or production",
+  "baseline": "06ba7ef3",
+  "receiptsBefore": 277,
+  "originalPrs": [
+    {
+      "number": 89,
+      "state": "closed",
+      "merged": false,
+      "head": "f27f646eff858da089c5410552dbb3b4a33d7d75"
+    },
+    {
+      "number": 90,
+      "state": "closed",
+      "merged": false,
+      "head": "edcda16a01dce6e5d41a43611b7e6e8bc6f4bfae"
+    },
+    {
+      "number": 91,
+      "state": "closed",
+      "merged": false,
+      "head": "6d70978b0eb74c116596b7f4733c8e5fcdab097f"
+    }
+  ],
+  "originalFiles": [
+    {
+      "n": 89,
+      "path": "reports/research-handoffs/1996-assembly-changhua-incumbency.md",
+      "head": "f27f646eff858da089c5410552dbb3b4a33d7d75",
+      "original": "ca04baa3408caecb683486dd80e8c792c676de2a",
+      "current": "ca04baa3408caecb683486dd80e8c792c676de2a",
+      "exact": true
+    },
+    {
+      "n": 89,
+      "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.csv",
+      "head": "f27f646eff858da089c5410552dbb3b4a33d7d75",
+      "original": "a4d7b1a59be93be6fad7d36bd9258753d5dfa07d",
+      "current": "a4d7b1a59be93be6fad7d36bd9258753d5dfa07d",
+      "exact": true
+    },
+    {
+      "n": 89,
+      "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+      "head": "f27f646eff858da089c5410552dbb3b4a33d7d75",
+      "original": "e46a160e803661d1d39f954083906623351bb852",
+      "current": "e46a160e803661d1d39f954083906623351bb852",
+      "exact": true
+    },
+    {
+      "n": 89,
+      "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/extract.py",
+      "head": "f27f646eff858da089c5410552dbb3b4a33d7d75",
+      "original": "f4f8536f973c3256c20b342ac7bdd5b75371d597",
+      "current": "f4f8536f973c3256c20b342ac7bdd5b75371d597",
+      "exact": true
+    },
+    {
+      "n": 89,
+      "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/nccu-town-vote-crosscheck.csv",
+      "head": "f27f646eff858da089c5410552dbb3b4a33d7d75",
+      "original": "29963ad186aa106ec5ee9a2fa0b4e299c6261d8c",
+      "current": "29963ad186aa106ec5ee9a2fa0b4e299c6261d8c",
+      "exact": true
+    },
+    {
+      "n": 90,
+      "path": "reports/research-handoffs/1996-assembly-tainan-regional-evidence.md",
+      "head": "edcda16a01dce6e5d41a43611b7e6e8bc6f4bfae",
+      "original": "fac0b908abad0e6fcffbd022b66cef795c5a7267",
+      "current": "fac0b908abad0e6fcffbd022b66cef795c5a7267",
+      "exact": true
+    },
+    {
+      "n": 90,
+      "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.csv",
+      "head": "edcda16a01dce6e5d41a43611b7e6e8bc6f4bfae",
+      "original": "71daf5d798f593dafb31684f8f125936edf66049",
+      "current": "71daf5d798f593dafb31684f8f125936edf66049",
+      "exact": true
+    },
+    {
+      "n": 90,
+      "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+      "head": "edcda16a01dce6e5d41a43611b7e6e8bc6f4bfae",
+      "original": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+      "current": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+      "exact": true
+    },
+    {
+      "n": 90,
+      "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/extract.py",
+      "head": "edcda16a01dce6e5d41a43611b7e6e8bc6f4bfae",
+      "original": "e86311fa98c246286144244e38c9d5b5e71443f3",
+      "current": "e86311fa98c246286144244e38c9d5b5e71443f3",
+      "exact": true
+    },
+    {
+      "n": 90,
+      "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/nccu-town-vote-crosscheck.csv",
+      "head": "edcda16a01dce6e5d41a43611b7e6e8bc6f4bfae",
+      "original": "5baec3654a6c820e4692fc31b316df7cf03f0110",
+      "current": "5baec3654a6c820e4692fc31b316df7cf03f0110",
+      "exact": true
+    },
+    {
+      "n": 91,
+      "path": "reports/research-handoffs/1996-assembly-nccu-town-vote-crosscheck.md",
+      "head": "6d70978b0eb74c116596b7f4733c8e5fcdab097f",
+      "original": "75da70f2d0df2d52b941caac37cc02c8cfa2f793",
+      "current": "75da70f2d0df2d52b941caac37cc02c8cfa2f793",
+      "exact": true
+    },
+    {
+      "n": 91,
+      "path": "sources/history-expansion/research/1996-assembly-nccu-town-vote-crosscheck/extract.py",
+      "head": "6d70978b0eb74c116596b7f4733c8e5fcdab097f",
+      "original": "7b451883f270ea743096052ea174afb7de7d2f56",
+      "current": "7b451883f270ea743096052ea174afb7de7d2f56",
+      "exact": true
+    },
+    {
+      "n": 91,
+      "path": "sources/history-expansion/research/1996-assembly-nccu-town-vote-crosscheck/nccu-town-vote-crosscheck.csv",
+      "head": "6d70978b0eb74c116596b7f4733c8e5fcdab097f",
+      "original": "c7b57698daf4676237073181cdc51164ce4794ca",
+      "current": "c7b57698daf4676237073181cdc51164ce4794ca",
+      "exact": true
+    },
+    {
+      "n": 91,
+      "path": "sources/history-expansion/research/1996-assembly-nccu-town-vote-crosscheck/verification-summary.json",
+      "head": "6d70978b0eb74c116596b7f4733c8e5fcdab097f",
+      "original": "ee1ee83b2e2fe4f18372124b4263a71aa96e742c",
+      "current": "ee1ee83b2e2fe4f18372124b4263a71aa96e742c",
+      "exact": true
+    }
+  ],
+  "directSourceReplay": "{\"n\": 89, \"key\": \"cec_1\", \"http\": 200, \"bytes\": 8671396, \"sha256\": \"c1bc44650016e3b90502ec66db8c495be8b73809fa1be4d31258b9d69694cfe0\", \"exact\": true, \"pages\": 1, \"textLen\": 0}\n{\"n\": 89, \"key\": \"cec_2\", \"http\": 200, \"bytes\": 7715103, \"sha256\": \"925db0ea48aafbaeb61b60e3edf29166d51c884f85947a0d84bf92b054d868b6\", \"exact\": true, \"pages\": 1, \"textLen\": 0}\n{\"n\": 89, \"key\": \"cec_3\", \"http\": 200, \"bytes\": 7747740, \"sha256\": \"1a860c10a78832f1298b925103a93f96de9f60fdde6b4dd0b89876758c77e4df\", \"exact\": true, \"pages\": 1, \"textLen\": 0}\n{\"n\": 89, \"key\": \"cec_4\", \"http\": 200, \"bytes\": 7592135, \"sha256\": \"f935930f0f725233287a64bb05fe3d9464c5697b9e8cbb7f56c4de54bfd078c3\", \"exact\": true, \"pages\": 1, \"textLen\": 0}\n{\"n\": 90, \"key\": \"alumni_reelection\", \"http\": 200, \"bytes\": 21935223, \"sha256\": \"f70f55083fdab57c7b64362f2f60725ec7e65faccfa097a3f3c4827bb35913ab\", \"exact\": true, \"pages\": 56, \"textLen\": 60}\n{\"n\": 90, \"key\": \"cec_city1\", \"http\": 200, \"bytes\": 8275477, \"sha256\": \"5e62b3a4f76b61c3b2333b394fe6be0f08d71a01168b067bad74b85e5d60cd3d\", \"exact\": true, \"pages\": 1, \"textLen\": 0}\n{\"n\": 90, \"key\": \"cec_city2\", \"http\": 200, \"bytes\": 8777008, \"sha256\": \"43269ff1460a38db471c3a30eb9a9c3f8cce1b7ef2c4b120c410a2c9c59d418c\", \"exact\": true, \"pages\": 1, \"textLen\": 0}\n{\"n\": 90, \"key\": \"cec_county1\", \"http\": 200, \"bytes\": 6866538, \"sha256\": \"78201a053cdcfd41f030cadfc84dfe32f626f61fa052b2f1abd69e4a289f86d6\", \"exact\": true, \"pages\": 1, \"textLen\": 0}\n{\"n\": 90, \"key\": \"cec_county2\", \"http\": 200, \"bytes\": 6860110, \"sha256\": \"e1643bf2b2b05a6d1635ea910684301e492ed08797a738e98455568652d041b1\", \"exact\": true, \"pages\": 1, \"textLen\": 0}\n",
+  "runtimePins": [
+    [
+      "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+      "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+    ],
+    [
+      "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+      "7afcf8902049510f317b4f9b32b1a3c2bd2339b0"
+    ],
+    [
+      "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+      "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+    ],
+    [
+      "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+      "6ab93dd92f910000d9481ea68ffa4664bbd270d1"
+    ],
+    [
+      "sources/history-expansion/national-assembly-1996-list-election-evidence.json",
+      "870e3854a5a476f15fbb78f3da05c218831e5309"
+    ],
+    [
+      "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+      "e46a160e803661d1d39f954083906623351bb852"
+    ],
+    [
+      "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+      "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+    ],
+    [
+      "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+      "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+    ],
+    [
+      "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+      "8614a6bc4e97943aea501330161512c6db4a2f90"
+    ],
+    [
+      "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json",
+      "1711f6a8b12a64515bd47506bbdcefc2452c1d41"
+    ],
+    [
+      "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json",
+      "c4f943fe5933717cc3e33a542564b2b99418e896"
+    ],
+    [
+      "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json",
+      "840a71ec09b174e8e22ecd3c949e5d23ce9b5956"
+    ],
+    [
+      "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json",
+      "1a2f30af0c70d55eef54fcd84396376d1b424879"
+    ],
+    [
+      "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json",
+      "709b9f743d3efa1fe69f625d02e6b8d44c7d380a"
+    ],
+    [
+      "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json",
+      "5fe5565392d378bf9d66e1ba2b4124bfe02ff644"
+    ],
+    [
+      "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json",
+      "c144b6d0786e69df798f2654d366cf64a61b7338"
+    ],
+    [
+      "reports/research-handoffs/20261227-assembly96-nantou-single-term.json",
+      "b937eea0ad35516173ed9a07a5d182425f771729"
+    ],
+    [
+      "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+      "048b81cc15d7558fb6f34c886a6ef38eea852115"
+    ]
+  ],
+  "runtime": {
+    "assembly": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+    "coverage": "6743540398131eba167bb7f1c22f74012648c086",
+    "queue": "9ee3904482123c2b9d4b7404f5d841c2d103e612",
+    "verification": "ccb000eef60ed686fe914d8460fe0f032408b11f"
+  },
+  "townChecks": [
+    {
+      "n": 89,
+      "rows": 160,
+      "exact": 160,
+      "aliases": [],
+      "unmatched": []
+    },
+    {
+      "n": 90,
+      "rows": 330,
+      "exact": 330,
+      "aliases": [
+        "區西區→西區",
+        "區北區→北區"
+      ],
+      "unmatched": []
+    },
+    {
+      "n": 91,
+      "rows": 2236,
+      "exact": 2236,
+      "aliases": [
+        "樹林市→樹林鎮",
+        "蘆洲市→蘆洲鄉",
+        "汐止市→汐止鎮",
+        "太平市→太平鄉"
+      ],
+      "unmatched": []
+    }
+  ],
+  "identity": [
+    {
+      "n": 89,
+      "rows": [
+        {
+          "id": "national-assembly:1996:regional:03|007|01:1",
+          "raw": "張世良",
+          "expectedName": "張世良",
+          "actualName": "張世良",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:2",
+          "raw": "吳綺美",
+          "expectedName": "吳綺美",
+          "actualName": "吳綺美",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "confirmed_current",
+          "proposedIncumbent": true,
+          "actualIncumbent": true,
+          "incumbentVerification": "original-bulletin-adjudicated",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:3",
+          "raw": "陳明益",
+          "expectedName": "陳明益",
+          "actualName": "陳明益",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "綠色本土清新黨",
+          "actualParty": "綠色本土清新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:4",
+          "raw": "趙淑媛",
+          "expectedName": "趙淑媛",
+          "actualName": "趙淑媛",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:5",
+          "raw": "溫錫金",
+          "expectedName": "溫錫金",
+          "actualName": "溫錫金",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:6",
+          "raw": "王國章",
+          "expectedName": "王國章",
+          "actualName": "王國章",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:7",
+          "raw": "邱志成",
+          "expectedName": "邱志成",
+          "actualName": "邱志成",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "term_role_corroborates_nccu",
+          "proposedIncumbent": null,
+          "actualIncumbent": true,
+          "incumbentVerification": "original-bulletin-adjudicated",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:8",
+          "raw": "楊文彬",
+          "expectedName": "楊文彬",
+          "actualName": "楊文彬",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "prior_election_only",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:9",
+          "raw": "丁詠蓀",
+          "expectedName": "丁詠蓀",
+          "actualName": "丁詠蓀",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|02:1",
+          "raw": "陳重熙",
+          "expectedName": "陳重熙",
+          "actualName": "陳重熙",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "term_role_corroborates_nccu",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|02:2",
+          "raw": "陳進丁",
+          "expectedName": "陳進丁",
+          "actualName": "陳進丁",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|02:3",
+          "raw": "陳美子",
+          "expectedName": "陳美子",
+          "actualName": "陳美子",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "dated_second_term_nccu_conflict",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|02:4",
+          "raw": "粘永和",
+          "expectedName": "粘永和",
+          "actualName": "粘永和",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:1",
+          "raw": "劉永福",
+          "expectedName": "劉永福",
+          "actualName": "劉永福",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:2",
+          "raw": "劉楚傑",
+          "expectedName": "劉楚傑",
+          "actualName": "劉楚傑",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "無",
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:3",
+          "raw": "張良銘",
+          "expectedName": "張良銘",
+          "actualName": "張良銘",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:4",
+          "raw": "游國相",
+          "expectedName": "游國相",
+          "actualName": "游國相",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "先進黨",
+          "actualParty": "先進黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:5",
+          "raw": "陳麗伶",
+          "expectedName": "陳麗伶",
+          "actualName": "陳麗伶",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "confirmed_current",
+          "proposedIncumbent": true,
+          "actualIncumbent": true,
+          "incumbentVerification": "original-bulletin-adjudicated",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:6",
+          "raw": "賴宗炘",
+          "expectedName": "賴宗炘",
+          "actualName": "賴宗炘",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:7",
+          "raw": "賴儀松",
+          "expectedName": "賴儀松",
+          "actualName": "賴儀松",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|04:1",
+          "raw": "賴國安",
+          "expectedName": "賴國安",
+          "actualName": "賴國安",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|04:2",
+          "raw": "謝東松",
+          "expectedName": "謝東松",
+          "actualName": "謝東松",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|04:3",
+          "raw": "張勝華",
+          "expectedName": "張勝華",
+          "actualName": "張勝華",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|04:4",
+          "raw": "陳繁雄",
+          "expectedName": "陳繁雄",
+          "actualName": "陳繁雄",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "term_role_corroborates_nccu",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|04:5",
+          "raw": "林勝利",
+          "expectedName": "林勝利",
+          "actualName": "林勝利",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        }
+      ],
+      "identityExact": 25,
+      "proposed": [
+        {
+          "id": "national-assembly:1996:regional:03|007|01:2",
+          "raw": "吳綺美",
+          "expectedName": "吳綺美",
+          "actualName": "吳綺美",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "confirmed_current",
+          "proposedIncumbent": true,
+          "actualIncumbent": true,
+          "incumbentVerification": "original-bulletin-adjudicated",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:5",
+          "raw": "陳麗伶",
+          "expectedName": "陳麗伶",
+          "actualName": "陳麗伶",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "confirmed_current",
+          "proposedIncumbent": true,
+          "actualIncumbent": true,
+          "incumbentVerification": "original-bulletin-adjudicated",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        }
+      ],
+      "partyDifferences": [
+        {
+          "id": "national-assembly:1996:regional:03|007|01:6",
+          "raw": "王國章",
+          "expectedName": "王國章",
+          "actualName": "王國章",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:2",
+          "raw": "劉楚傑",
+          "expectedName": "劉楚傑",
+          "actualName": "劉楚傑",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "無",
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|04:1",
+          "raw": "賴國安",
+          "expectedName": "賴國安",
+          "actualName": "賴國安",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        }
+      ],
+      "unknown": [
+        {
+          "id": "national-assembly:1996:regional:03|007|01:1",
+          "raw": "張世良",
+          "expectedName": "張世良",
+          "actualName": "張世良",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:3",
+          "raw": "陳明益",
+          "expectedName": "陳明益",
+          "actualName": "陳明益",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "綠色本土清新黨",
+          "actualParty": "綠色本土清新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:4",
+          "raw": "趙淑媛",
+          "expectedName": "趙淑媛",
+          "actualName": "趙淑媛",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:5",
+          "raw": "溫錫金",
+          "expectedName": "溫錫金",
+          "actualName": "溫錫金",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:6",
+          "raw": "王國章",
+          "expectedName": "王國章",
+          "actualName": "王國章",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:8",
+          "raw": "楊文彬",
+          "expectedName": "楊文彬",
+          "actualName": "楊文彬",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "prior_election_only",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|01:9",
+          "raw": "丁詠蓀",
+          "expectedName": "丁詠蓀",
+          "actualName": "丁詠蓀",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|02:1",
+          "raw": "陳重熙",
+          "expectedName": "陳重熙",
+          "actualName": "陳重熙",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "term_role_corroborates_nccu",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|02:2",
+          "raw": "陳進丁",
+          "expectedName": "陳進丁",
+          "actualName": "陳進丁",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|02:3",
+          "raw": "陳美子",
+          "expectedName": "陳美子",
+          "actualName": "陳美子",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "dated_second_term_nccu_conflict",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|02:4",
+          "raw": "粘永和",
+          "expectedName": "粘永和",
+          "actualName": "粘永和",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:1",
+          "raw": "劉永福",
+          "expectedName": "劉永福",
+          "actualName": "劉永福",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:2",
+          "raw": "劉楚傑",
+          "expectedName": "劉楚傑",
+          "actualName": "劉楚傑",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "無",
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:3",
+          "raw": "張良銘",
+          "expectedName": "張良銘",
+          "actualName": "張良銘",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:4",
+          "raw": "游國相",
+          "expectedName": "游國相",
+          "actualName": "游國相",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "先進黨",
+          "actualParty": "先進黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:6",
+          "raw": "賴宗炘",
+          "expectedName": "賴宗炘",
+          "actualName": "賴宗炘",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|03:7",
+          "raw": "賴儀松",
+          "expectedName": "賴儀松",
+          "actualName": "賴儀松",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|04:1",
+          "raw": "賴國安",
+          "expectedName": "賴國安",
+          "actualName": "賴國安",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|04:2",
+          "raw": "謝東松",
+          "expectedName": "謝東松",
+          "actualName": "謝東松",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|04:3",
+          "raw": "張勝華",
+          "expectedName": "張勝華",
+          "actualName": "張勝華",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|04:4",
+          "raw": "陳繁雄",
+          "expectedName": "陳繁雄",
+          "actualName": "陳繁雄",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "term_role_corroborates_nccu",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|007|04:5",
+          "raw": "林勝利",
+          "expectedName": "林勝利",
+          "actualName": "林勝利",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        }
+      ]
+    },
+    {
+      "n": 90,
+      "rows": [
+        {
+          "id": "national-assembly:1996:regional:03|021|01:1",
+          "raw": "王明隆",
+          "expectedName": "王明隆",
+          "actualName": "王明隆",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|01:2",
+          "raw": "陳進益",
+          "expectedName": "陳進益",
+          "actualName": "陳進益",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|01:3",
+          "raw": "徐守志",
+          "expectedName": "徐守志",
+          "actualName": "徐守志",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|01:4",
+          "raw": "賴清德",
+          "expectedName": "賴清德",
+          "actualName": "賴清德",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": false,
+          "incumbentVerification": "first-candidacy-crosschecked",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|01:5",
+          "raw": "唐碧娥",
+          "expectedName": "唐碧娥",
+          "actualName": "唐碧娥",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": true,
+          "incumbentVerification": "original-bulletin-adjudicated",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|01:6",
+          "raw": "陳進成",
+          "expectedName": "陳進成",
+          "actualName": "陳進成",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:1",
+          "raw": "吳映卿",
+          "expectedName": "吳映卿",
+          "actualName": "吳映卿",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:2",
+          "raw": "林瑞成",
+          "expectedName": "林瑞成",
+          "actualName": "林瑞成",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:3",
+          "raw": "林正國",
+          "expectedName": "林正國",
+          "actualName": "林正國",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:4",
+          "raw": "錢橙山",
+          "expectedName": "錢橙山",
+          "actualName": "錢橙山",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:5",
+          "raw": "李金憶",
+          "expectedName": "李金億",
+          "actualName": "李金億",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:6",
+          "raw": "涂韶芳",
+          "expectedName": "涂韶芳",
+          "actualName": "涂韶芳",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:7",
+          "raw": "高家俊",
+          "expectedName": "高家俊",
+          "actualName": "高家俊",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:8",
+          "raw": "王國清",
+          "expectedName": "王國清",
+          "actualName": "王國清",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:9",
+          "raw": "白海立",
+          "expectedName": "白海立",
+          "actualName": "白海立",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:1",
+          "raw": "翁章梁",
+          "expectedName": "翁章梁",
+          "actualName": "翁章梁",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": false,
+          "incumbentVerification": "first-candidacy-crosschecked",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:2",
+          "raw": "徐志仁",
+          "expectedName": "徐志仁",
+          "actualName": "徐志仁",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:3",
+          "raw": "顏耀星",
+          "expectedName": "顏耀星",
+          "actualName": "顏耀星",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:4",
+          "raw": "劉輝雄",
+          "expectedName": "劉輝雄",
+          "actualName": "劉輝雄",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "無",
+          "actualParty": "无党籍",
+          "priorSourceStatus": "confirmed_current",
+          "proposedIncumbent": true,
+          "actualIncumbent": true,
+          "incumbentVerification": "original-bulletin-adjudicated",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:5",
+          "raw": "謝清文",
+          "expectedName": "謝清文",
+          "actualName": "謝清文",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:6",
+          "raw": "洪秀菊",
+          "expectedName": "洪秀菊",
+          "actualName": "洪秀菊",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:7",
+          "raw": "翁興旺",
+          "expectedName": "翁興旺",
+          "actualName": "翁興旺",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "corroborated_reelection",
+          "proposedIncumbent": true,
+          "actualIncumbent": true,
+          "incumbentVerification": "reelection-crosschecked",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:8",
+          "raw": "黃偉哲",
+          "expectedName": "黃偉哲",
+          "actualName": "黃偉哲",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:9",
+          "raw": "楊榮明",
+          "expectedName": "楊榮明",
+          "actualName": "楊榮明",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:1",
+          "raw": "侯水盛",
+          "expectedName": "侯水盛",
+          "actualName": "侯水盛",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:2",
+          "raw": "吳俊明",
+          "expectedName": "吳俊明",
+          "actualName": "吳俊明",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:3",
+          "raw": "李榮堂",
+          "expectedName": "李榮堂",
+          "actualName": "李榮堂",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:4",
+          "raw": "陳進發",
+          "expectedName": "陳進發",
+          "actualName": "陳進發",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:5",
+          "raw": "仉桂美",
+          "expectedName": "仉桂美",
+          "actualName": "仉桂美",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:6",
+          "raw": "王湘莉",
+          "expectedName": "王湘莉",
+          "actualName": "王湘莉",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:7",
+          "raw": "王振廷",
+          "expectedName": "王振廷",
+          "actualName": "王振廷",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "term_role_corroborates_nccu",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:8",
+          "raw": "林岡欽",
+          "expectedName": "林岡欽",
+          "actualName": "林岡欽",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:9",
+          "raw": "盧憶萱",
+          "expectedName": "盧憶萱",
+          "actualName": "盧憶萱",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        }
+      ],
+      "identityExact": 33,
+      "proposed": [
+        {
+          "id": "national-assembly:1996:regional:03|011|01:4",
+          "raw": "劉輝雄",
+          "expectedName": "劉輝雄",
+          "actualName": "劉輝雄",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "無",
+          "actualParty": "无党籍",
+          "priorSourceStatus": "confirmed_current",
+          "proposedIncumbent": true,
+          "actualIncumbent": true,
+          "incumbentVerification": "original-bulletin-adjudicated",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:7",
+          "raw": "翁興旺",
+          "expectedName": "翁興旺",
+          "actualName": "翁興旺",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "corroborated_reelection",
+          "proposedIncumbent": true,
+          "actualIncumbent": true,
+          "incumbentVerification": "reelection-crosschecked",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        }
+      ],
+      "partyDifferences": [
+        {
+          "id": "national-assembly:1996:regional:03|021|01:2",
+          "raw": "陳進益",
+          "expectedName": "陳進益",
+          "actualName": "陳進益",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:3",
+          "raw": "林正國",
+          "expectedName": "林正國",
+          "actualName": "林正國",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:4",
+          "raw": "錢橙山",
+          "expectedName": "錢橙山",
+          "actualName": "錢橙山",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:9",
+          "raw": "白海立",
+          "expectedName": "白海立",
+          "actualName": "白海立",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:4",
+          "raw": "劉輝雄",
+          "expectedName": "劉輝雄",
+          "actualName": "劉輝雄",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "無",
+          "actualParty": "无党籍",
+          "priorSourceStatus": "confirmed_current",
+          "proposedIncumbent": true,
+          "actualIncumbent": true,
+          "incumbentVerification": "original-bulletin-adjudicated",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:6",
+          "raw": "王湘莉",
+          "expectedName": "王湘莉",
+          "actualName": "王湘莉",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:8",
+          "raw": "林岡欽",
+          "expectedName": "林岡欽",
+          "actualName": "林岡欽",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        }
+      ],
+      "unknown": [
+        {
+          "id": "national-assembly:1996:regional:03|021|01:1",
+          "raw": "王明隆",
+          "expectedName": "王明隆",
+          "actualName": "王明隆",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|01:2",
+          "raw": "陳進益",
+          "expectedName": "陳進益",
+          "actualName": "陳進益",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|01:3",
+          "raw": "徐守志",
+          "expectedName": "徐守志",
+          "actualName": "徐守志",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|01:6",
+          "raw": "陳進成",
+          "expectedName": "陳進成",
+          "actualName": "陳進成",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:1",
+          "raw": "吳映卿",
+          "expectedName": "吳映卿",
+          "actualName": "吳映卿",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:2",
+          "raw": "林瑞成",
+          "expectedName": "林瑞成",
+          "actualName": "林瑞成",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:3",
+          "raw": "林正國",
+          "expectedName": "林正國",
+          "actualName": "林正國",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:4",
+          "raw": "錢橙山",
+          "expectedName": "錢橙山",
+          "actualName": "錢橙山",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:5",
+          "raw": "李金憶",
+          "expectedName": "李金億",
+          "actualName": "李金億",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:6",
+          "raw": "涂韶芳",
+          "expectedName": "涂韶芳",
+          "actualName": "涂韶芳",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:7",
+          "raw": "高家俊",
+          "expectedName": "高家俊",
+          "actualName": "高家俊",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:8",
+          "raw": "王國清",
+          "expectedName": "王國清",
+          "actualName": "王國清",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|021|02:9",
+          "raw": "白海立",
+          "expectedName": "白海立",
+          "actualName": "白海立",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:2",
+          "raw": "徐志仁",
+          "expectedName": "徐志仁",
+          "actualName": "徐志仁",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:3",
+          "raw": "顏耀星",
+          "expectedName": "顏耀星",
+          "actualName": "顏耀星",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:5",
+          "raw": "謝清文",
+          "expectedName": "謝清文",
+          "actualName": "謝清文",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:6",
+          "raw": "洪秀菊",
+          "expectedName": "洪秀菊",
+          "actualName": "洪秀菊",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:8",
+          "raw": "黃偉哲",
+          "expectedName": "黃偉哲",
+          "actualName": "黃偉哲",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|01:9",
+          "raw": "楊榮明",
+          "expectedName": "楊榮明",
+          "actualName": "楊榮明",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:1",
+          "raw": "侯水盛",
+          "expectedName": "侯水盛",
+          "actualName": "侯水盛",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:2",
+          "raw": "吳俊明",
+          "expectedName": "吳俊明",
+          "actualName": "吳俊明",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:3",
+          "raw": "李榮堂",
+          "expectedName": "李榮堂",
+          "actualName": "李榮堂",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:4",
+          "raw": "陳進發",
+          "expectedName": "陳進發",
+          "actualName": "陳進發",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "民主進步黨",
+          "actualParty": "民主進步黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:5",
+          "raw": "仉桂美",
+          "expectedName": "仉桂美",
+          "actualName": "仉桂美",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "新黨",
+          "actualParty": "新黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:6",
+          "raw": "王湘莉",
+          "expectedName": "王湘莉",
+          "actualName": "王湘莉",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:7",
+          "raw": "王振廷",
+          "expectedName": "王振廷",
+          "actualName": "王振廷",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "term_role_corroborates_nccu",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:8",
+          "raw": "林岡欽",
+          "expectedName": "林岡欽",
+          "actualName": "林岡欽",
+          "expectedGender": "男",
+          "actualGender": "男",
+          "expectedElected": false,
+          "actualElected": false,
+          "partyOriginal": null,
+          "actualParty": "无党籍",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        },
+        {
+          "id": "national-assembly:1996:regional:03|011|02:9",
+          "raw": "盧憶萱",
+          "expectedName": "盧憶萱",
+          "actualName": "盧憶萱",
+          "expectedGender": "女",
+          "actualGender": "女",
+          "expectedElected": true,
+          "actualElected": true,
+          "partyOriginal": "中國國民黨",
+          "actualParty": "中國國民黨",
+          "priorSourceStatus": "not_independently_adjudicated",
+          "proposedIncumbent": null,
+          "actualIncumbent": null,
+          "incumbentVerification": "source-conflict",
+          "exactIdentity": true,
+          "incumbencyExact": true
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "relevant": [
+      {
+        "county": "全部地区",
+        "status": "conflict",
+        "metrics": [
+          {
+            "group": "core",
+            "label": "区域候选人完整票表",
+            "complete": 56,
+            "total": 56
+          },
+          {
+            "group": "statistics",
+            "label": "区域选区投票统计",
+            "complete": 56,
+            "total": 56
+          },
+          {
+            "group": "geography",
+            "label": "区域乡镇投票数据",
+            "complete": 369,
+            "total": 369
+          },
+          {
+            "group": "geography",
+            "label": "少数民族分地区票表",
+            "complete": 58,
+            "total": null
+          },
+          {
+            "group": "core",
+            "label": "宜兰官方候选人及乡镇票逐项核对",
+            "complete": 56,
+            "total": 56
+          },
+          {
+            "group": "identity",
+            "label": "少数民族当届公报性别核验",
+            "complete": 12,
+            "total": 12
+          },
+          {
+            "group": "core",
+            "label": "少数民族政大逐人得票核验",
+            "complete": 12,
+            "total": 12
+          },
+          {
+            "group": "identity",
+            "label": "少数民族政大当选标记核验",
+            "complete": 6,
+            "total": 6
+          },
+          {
+            "group": "geography",
+            "label": "原台北县少数民族地方候选人票格",
+            "complete": 348,
+            "total": 348
+          },
+          {
+            "group": "geography",
+            "label": "政大逐乡候选票刊载值独立核验",
+            "complete": 2726,
+            "total": 2729,
+            "auditField": "regional_town_printed_vote_verification",
+            "auditState": "unverified"
+          },
+          {
+            "group": "identity",
+            "label": "本批当届公报名录姓名号次相符",
+            "complete": 57,
+            "total": 58
+          },
+          {
+            "group": "identity",
+            "label": "本批公报登记性别原值相符",
+            "complete": 57,
+            "total": 58
+          },
+          {
+            "group": "identity",
+            "label": "本批公报推荐与结果及政大一致",
+            "complete": 48,
+            "total": 58
+          },
+          {
+            "group": "identity",
+            "label": "现任冲突逐人裁定",
+            "complete": 38,
+            "total": 38
+          },
+          {
+            "group": "identity",
+            "label": "台北市现任身份差异逐人核验",
+            "complete": 4,
+            "total": 9
+          },
+          {
+            "group": "geography",
+            "label": "连江南竿平地地方候选票（同期原印部分格）",
+            "complete": 1,
+            "total": 7
+          },
+          {
+            "group": "geography",
+            "label": "新竹市地方候选票（市志转录待原表）",
+            "complete": 12,
+            "total": 12
+          },
+          {
+            "group": "identity",
+            "label": "当届公报职业逐人证据裁定（原台南市）",
+            "complete": 1,
+            "total": 1
+          },
+          {
+            "key": "minority_town_returns",
+            "label": "少数民族选区完整县市及乡镇候选人票",
+            "complete": 0,
+            "total": null,
+            "group": "geography",
+            "auditField": "minority_town_returns",
+            "auditState": "unverified"
+          },
+          {
+            "key": "minority_turnout",
+            "label": "少数民族县市及乡镇四项投票统计",
+            "complete": 0,
+            "total": null,
+            "group": "statistics",
+            "auditField": "minority_turnout",
+            "auditState": "unverified"
+          },
+          {
+            "key": "reserved_seats_list",
+            "label": "旧制名单妇保法定配额（按票种及政党）",
+            "complete": 7,
+            "total": 7,
+            "group": "statistics",
+            "auditField": "reserved_seats_list",
+            "auditState": "unverified"
+          },
+          {
+            "key": "minority_incumbent",
+            "label": "少数民族候选人现任（无已知来源冲突）",
+            "complete": 7,
+            "total": 12,
+            "group": "identity",
+            "auditField": "minority_incumbent",
+            "auditState": "conflict"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1996年彰化及原台南县市公报名录核验",
+            "rows": 58,
+            "headers": [
+              "选区",
+              "号次",
+              "结果姓名",
+              "公报姓名",
+              "公报性别",
+              "结果政党",
+              "公报推荐",
+              "政大推荐异文"
+            ]
+          },
+          {
+            "title": "1996年现任身份逐人裁定",
+            "rows": 38,
+            "headers": [
+              "选区",
+              "号次",
+              "姓名",
+              "原值",
+              "裁定",
+              "证据"
+            ]
+          },
+          {
+            "title": "1996年南投县非现任逐人裁定",
+            "rows": 1,
+            "headers": [
+              "选区",
+              "号次",
+              "姓名",
+              "原镜像",
+              "裁定",
+              "证据"
+            ]
+          },
+          {
+            "title": "1996年云林县非现任逐人裁定",
+            "rows": 1,
+            "headers": [
+              "选区",
+              "号次",
+              "姓名",
+              "原镜像",
+              "裁定",
+              "证据"
+            ]
+          },
+          {
+            "title": "1996年原台南市当届现任逐人裁定",
+            "rows": 1,
+            "headers": [
+              "选区",
+              "号次",
+              "姓名",
+              "原镜像",
+              "裁定",
+              "证据"
+            ]
+          },
+          {
+            "title": "1996年区域妇保县市共享组（各组只计一次）",
+            "rows": 25,
+            "headers": [
+              "县市",
+              "应选席次",
+              "选区数",
+              "法定妇保",
+              "暂算妇保",
+              "证据状态"
+            ]
+          },
+          {
+            "title": "1996年旧制名单与少数民族妇保",
+            "rows": 9,
+            "headers": [
+              "票种",
+              "政党",
+              "应选席次",
+              "法定妇保",
+              "暂算妇保",
+              "证据状态"
+            ]
+          }
+        ]
+      },
+      {
+        "county": "彰化县",
+        "status": "conflict",
+        "metrics": [
+          {
+            "group": "core",
+            "label": "区域候选人完整票表",
+            "complete": 4,
+            "total": 4
+          },
+          {
+            "group": "statistics",
+            "label": "区域选区投票统计",
+            "complete": 4,
+            "total": 4
+          },
+          {
+            "group": "geography",
+            "label": "区域乡镇投票数据",
+            "complete": 26,
+            "total": 26
+          },
+          {
+            "group": "geography",
+            "label": "政大逐乡候选票刊载值独立核验",
+            "complete": 160,
+            "total": 160,
+            "auditField": "regional_town_printed_vote_verification",
+            "auditState": "unverified"
+          },
+          {
+            "group": "identity",
+            "label": "本批当届公报名录姓名号次相符",
+            "complete": 25,
+            "total": 25
+          },
+          {
+            "group": "identity",
+            "label": "本批公报登记性别原值相符",
+            "complete": 25,
+            "total": 25
+          },
+          {
+            "group": "identity",
+            "label": "本批公报推荐与结果及政大一致",
+            "complete": 23,
+            "total": 25
+          },
+          {
+            "group": "identity",
+            "label": "现任冲突逐人裁定",
+            "complete": 2,
+            "total": 2
+          },
+          {
+            "key": "incumbent_at_election",
+            "label": "区域候选人现任（含逐人证据裁定）",
+            "complete": 3,
+            "total": 25,
+            "group": "identity",
+            "auditField": "incumbent_at_election",
+            "auditState": "conflict"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1996年政大逐乡候选票独立核验",
+            "rows": 4,
+            "headers": [
+              "选区",
+              "报告地区",
+              "一致票格",
+              "双方未刊"
+            ]
+          },
+          {
+            "title": "1996年彰化及原台南县市公报名录核验",
+            "rows": 25,
+            "headers": [
+              "选区",
+              "号次",
+              "结果姓名",
+              "公报姓名",
+              "公报性别",
+              "结果政党",
+              "公报推荐",
+              "政大推荐异文"
+            ]
+          },
+          {
+            "title": "1996年现任身份逐人裁定",
+            "rows": 2,
+            "headers": [
+              "选区",
+              "号次",
+              "姓名",
+              "原值",
+              "裁定",
+              "证据"
+            ]
+          },
+          {
+            "title": "1996年追加独立登记名录",
+            "rows": 25,
+            "headers": [
+              "选区代码",
+              "号次",
+              "姓名",
+              "原印性别",
+              "原印推荐"
+            ]
+          },
+          {
+            "title": "1996年法定妇女保障名额（县市共享组）",
+            "rows": 1,
+            "headers": [
+              "县市组",
+              "应选席次",
+              "法定妇保",
+              "暂算妇保",
+              "依据"
+            ]
+          }
+        ]
+      },
+      {
+        "county": "原台南县",
+        "status": "conflict",
+        "metrics": [
+          {
+            "group": "core",
+            "label": "区域候选人完整票表",
+            "complete": 2,
+            "total": 2
+          },
+          {
+            "group": "statistics",
+            "label": "区域选区投票统计",
+            "complete": 2,
+            "total": 2
+          },
+          {
+            "group": "geography",
+            "label": "区域乡镇投票数据",
+            "complete": 31,
+            "total": 31
+          },
+          {
+            "group": "geography",
+            "label": "政大逐乡候选票刊载值独立核验",
+            "complete": 279,
+            "total": 279,
+            "auditField": "regional_town_printed_vote_verification",
+            "auditState": "unverified"
+          },
+          {
+            "group": "identity",
+            "label": "本批当届公报名录姓名号次相符",
+            "complete": 18,
+            "total": 18
+          },
+          {
+            "group": "identity",
+            "label": "本批公报登记性别原值相符",
+            "complete": 18,
+            "total": 18
+          },
+          {
+            "group": "identity",
+            "label": "本批公报推荐与结果及政大一致",
+            "complete": 15,
+            "total": 18
+          },
+          {
+            "group": "identity",
+            "label": "现任冲突逐人裁定",
+            "complete": 2,
+            "total": 2
+          },
+          {
+            "key": "incumbent_at_election",
+            "label": "区域候选人现任（含逐人证据裁定）",
+            "complete": 3,
+            "total": 18,
+            "group": "identity",
+            "auditField": "incumbent_at_election",
+            "auditState": "conflict"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1996年政大逐乡候选票独立核验",
+            "rows": 2,
+            "headers": [
+              "选区",
+              "报告地区",
+              "一致票格",
+              "双方未刊"
+            ]
+          },
+          {
+            "title": "1996年彰化及原台南县市公报名录核验",
+            "rows": 18,
+            "headers": [
+              "选区",
+              "号次",
+              "结果姓名",
+              "公报姓名",
+              "公报性别",
+              "结果政党",
+              "公报推荐",
+              "政大推荐异文"
+            ]
+          },
+          {
+            "title": "1996年现任身份逐人裁定",
+            "rows": 2,
+            "headers": [
+              "选区",
+              "号次",
+              "姓名",
+              "原值",
+              "裁定",
+              "证据"
+            ]
+          },
+          {
+            "title": "1996年追加独立登记名录",
+            "rows": 18,
+            "headers": [
+              "选区代码",
+              "号次",
+              "姓名",
+              "原印性别",
+              "原印推荐"
+            ]
+          },
+          {
+            "title": "1996年法定妇女保障名额（县市共享组）",
+            "rows": 1,
+            "headers": [
+              "县市组",
+              "应选席次",
+              "法定妇保",
+              "暂算妇保",
+              "依据"
+            ]
+          }
+        ]
+      },
+      {
+        "county": "原台南市",
+        "status": "conflict",
+        "metrics": [
+          {
+            "group": "core",
+            "label": "区域候选人完整票表",
+            "complete": 2,
+            "total": 2
+          },
+          {
+            "group": "statistics",
+            "label": "区域选区投票统计",
+            "complete": 2,
+            "total": 2
+          },
+          {
+            "group": "geography",
+            "label": "区域乡镇投票数据",
+            "complete": 7,
+            "total": 7
+          },
+          {
+            "group": "geography",
+            "label": "政大逐乡候选票刊载值独立核验",
+            "complete": 51,
+            "total": 51,
+            "auditField": "regional_town_printed_vote_verification",
+            "auditState": "unverified"
+          },
+          {
+            "group": "identity",
+            "label": "本批当届公报名录姓名号次相符",
+            "complete": 14,
+            "total": 15
+          },
+          {
+            "group": "identity",
+            "label": "本批公报登记性别原值相符",
+            "complete": 14,
+            "total": 15
+          },
+          {
+            "group": "identity",
+            "label": "本批公报推荐与结果及政大一致",
+            "complete": 10,
+            "total": 15
+          },
+          {
+            "group": "identity",
+            "label": "当届公报职业逐人证据裁定（原台南市）",
+            "complete": 1,
+            "total": 1
+          },
+          {
+            "key": "incumbent_at_election",
+            "label": "区域候选人现任（含逐人证据裁定）",
+            "complete": 2,
+            "total": 15,
+            "group": "identity",
+            "auditField": "incumbent_at_election",
+            "auditState": "conflict"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1996年政大逐乡候选票独立核验",
+            "rows": 2,
+            "headers": [
+              "选区",
+              "报告地区",
+              "一致票格",
+              "双方未刊"
+            ]
+          },
+          {
+            "title": "1996年彰化及原台南县市公报名录核验",
+            "rows": 15,
+            "headers": [
+              "选区",
+              "号次",
+              "结果姓名",
+              "公报姓名",
+              "公报性别",
+              "结果政党",
+              "公报推荐",
+              "政大推荐异文"
+            ]
+          },
+          {
+            "title": "1996年追加独立登记名录",
+            "rows": 15,
+            "headers": [
+              "选区代码",
+              "号次",
+              "姓名",
+              "原印性别",
+              "原印推荐"
+            ]
+          },
+          {
+            "title": "1996年原台南市当届现任逐人裁定",
+            "rows": 1,
+            "headers": [
+              "选区",
+              "号次",
+              "姓名",
+              "原镜像",
+              "裁定",
+              "证据"
+            ]
+          },
+          {
+            "title": "1996年法定妇女保障名额（县市共享组）",
+            "rows": 1,
+            "headers": [
+              "县市组",
+              "应选席次",
+              "法定妇保",
+              "暂算妇保",
+              "依据"
+            ]
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      [
+        "config/election-data-requirements.json",
+        "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+        "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+        "7afcf8902049510f317b4f9b32b1a3c2bd2339b0"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+        "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+      ],
+      [
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "6ab93dd92f910000d9481ea68ffa4664bbd270d1"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json",
+        "870e3854a5a476f15fbb78f3da05c218831e5309"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json",
+        "12d68bc3678bdb5656cec5918336d24de970341c"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-nccu-party-count-review.json",
+        "368e78627e87d336f69415eef810699cd8558483"
+      ],
+      [
+        "sources/history-expansion/national-assembly-1996-kaohsiung-county-original-review.json",
+        "06e287c8a530f6ccae06dd84f14991b465eaab59"
+      ],
+      [
+        "sources/history-expansion/national-assembly-taipei-1996-original-review.json",
+        "3af640d78bd06a574442fcdc4cdc54d804d6275e"
+      ],
+      [
+        "reports/history-expansion-1996-assembly-nccu-town-verification.json",
+        "ccb000eef60ed686fe914d8460fe0f032408b11f"
+      ],
+      [
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "e46a160e803661d1d39f954083906623351bb852"
+      ],
+      [
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+      ],
+      [
+        "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+        "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+      ],
+      [
+        "reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+        "89dfac6983928322f68bbe1a908120ed67a256f3"
+      ],
+      [
+        "reports/research-handoffs/20261207-assembly96-four-additional-rosters.json",
+        "501799380545b2ef2824f6eb33cb885b5cd55a86"
+      ],
+      [
+        "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json",
+        "3c18ff6545422af3bf68521eb1eec4fa87ba33f0"
+      ],
+      [
+        "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/nangan-plains-candidate.json",
+        "084281088dc28924bdc2216982c4eb0a3d33c5f2"
+      ],
+      [
+        "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json",
+        "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae"
+      ],
+      [
+        "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json",
+        "a98c96813944835571555372ff1016c228fe8131"
+      ],
+      [
+        "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+        "8614a6bc4e97943aea501330161512c6db4a2f90"
+      ],
+      [
+        "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json",
+        "1711f6a8b12a64515bd47506bbdcefc2452c1d41"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json",
+        "c4f943fe5933717cc3e33a542564b2b99418e896"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json",
+        "840a71ec09b174e8e22ecd3c949e5d23ce9b5956"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json",
+        "1a2f30af0c70d55eef54fcd84396376d1b424879"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json",
+        "709b9f743d3efa1fe69f625d02e6b8d44c7d380a"
+      ],
+      [
+        "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json",
+        "5fe5565392d378bf9d66e1ba2b4124bfe02ff644"
+      ],
+      [
+        "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json",
+        "c144b6d0786e69df798f2654d366cf64a61b7338"
+      ],
+      [
+        "reports/research-handoffs/20261227-assembly96-nantou-single-term.json",
+        "b937eea0ad35516173ed9a07a5d182425f771729"
+      ],
+      [
+        "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+        "048b81cc15d7558fb6f34c886a6ef38eea852115"
+      ],
+      [
+        "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json",
+        "df8d95cf7a3552c2c4d05d0fb6fad067816737b6"
+      ]
+    ]
+  },
+  "printedOmitted": [
+    {
+      "x": {
+        "district": "屏東縣第一選區",
+        "district_code": "03|013|01",
+        "town": "霧臺鄉",
+        "town_code": "03|013|01|011|0000",
+        "number": 2,
+        "name": "李景雯",
+        "value": null,
+        "status": "not_printed_in_either_source"
+      },
+      "rows": [
+        {
+          "type": "national-assembly",
+          "electorate": "regional",
+          "county": "屏東縣",
+          "district": "屏東縣第一選區",
+          "number": "2",
+          "name": "李景雯",
+          "party": "无党籍",
+          "gender": "男",
+          "incumbent": null,
+          "incumbent_source_variant": false,
+          "incumbent_verification": "source-conflict",
+          "elected": false,
+          "candidacy_id": "national-assembly:1996:regional:03|013|01:2",
+          "contest_id": "national-assembly:1996:regional:03|013|01",
+          "level": "town",
+          "town": "霧臺鄉",
+          "votes": 0,
+          "vote_provenance": "zero-confirmed-by-town-and-candidate-rollup",
+          "source_cell": "omitted"
+        }
+      ]
+    },
+    {
+      "x": {
+        "district": "屏東縣第一選區",
+        "district_code": "03|013|01",
+        "town": "霧臺鄉",
+        "town_code": "03|013|01|011|0000",
+        "number": 3,
+        "name": "林啟鴻",
+        "value": null,
+        "status": "not_printed_in_either_source"
+      },
+      "rows": [
+        {
+          "type": "national-assembly",
+          "electorate": "regional",
+          "county": "屏東縣",
+          "district": "屏東縣第一選區",
+          "number": "3",
+          "name": "林啟鴻",
+          "party": "民主進步黨",
+          "gender": "男",
+          "incumbent": null,
+          "incumbent_source_variant": false,
+          "incumbent_verification": "source-conflict",
+          "elected": false,
+          "candidacy_id": "national-assembly:1996:regional:03|013|01:3",
+          "contest_id": "national-assembly:1996:regional:03|013|01",
+          "level": "town",
+          "town": "霧臺鄉",
+          "votes": 0,
+          "vote_provenance": "zero-confirmed-by-town-and-candidate-rollup",
+          "source_cell": "omitted"
+        }
+      ]
+    },
+    {
+      "x": {
+        "district": "屏東縣第二選區",
+        "district_code": "03|013|02",
+        "town": "春日鄉",
+        "town_code": "03|013|02|031|0000",
+        "number": 6,
+        "name": "吳應文",
+        "value": null,
+        "status": "not_printed_in_either_source"
+      },
+      "rows": [
+        {
+          "type": "national-assembly",
+          "electorate": "regional",
+          "county": "屏東縣",
+          "district": "屏東縣第二選區",
+          "number": "6",
+          "name": "吳應文",
+          "party": "民主進步黨",
+          "gender": "男",
+          "incumbent": null,
+          "incumbent_source_variant": false,
+          "incumbent_verification": "source-conflict",
+          "elected": false,
+          "candidacy_id": "national-assembly:1996:regional:03|013|02:6",
+          "contest_id": "national-assembly:1996:regional:03|013|02",
+          "level": "town",
+          "town": "春日鄉",
+          "votes": 0,
+          "vote_provenance": "zero-confirmed-by-town-and-candidate-rollup",
+          "source_cell": "omitted"
+        }
+      ]
+    }
+  ],
+  "actualLiveGET": [
+    {
+      "path": "history-assembly-1996.js",
+      "http": 200,
+      "bytes": 68911,
+      "blob": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a"
+    },
+    {
+      "path": "history-coverage.js",
+      "http": 200,
+      "bytes": 922732,
+      "blob": "6743540398131eba167bb7f1c22f74012648c086"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+      "http": 200,
+      "bytes": 210636,
+      "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+      "http": 200,
+      "bytes": 22001,
+      "blob": "e46a160e803661d1d39f954083906623351bb852"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+      "http": 200,
+      "bytes": 32028,
+      "blob": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+    },
+    {
+      "path": "assets/history-by-elections.json",
+      "http": 200,
+      "bytes": 1138568,
+      "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a"
+    }
+  ],
+  "remainingAssemblyTasks": [
+    {
+      "id": "016cdcaf2c9acd8e91f423ed",
+      "county": "新北市／台北县",
+      "field": "source_conflict",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "2a65222ba787ac3010ba7344",
+      "county": "全部地区",
+      "field": "source_conflict",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "4d74b79120be3ffd2f376cec",
+      "county": "原台南县",
+      "field": "source_conflict",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "4fa25bee58c7d410ead4a5c8",
+      "county": "彰化县",
+      "field": "source_conflict",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "c17fbd608d65e272762d8024",
+      "county": "原台南市",
+      "field": "source_conflict",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "217b88b94b51c0b69cbaf500",
+      "county": "全部地区",
+      "field": "minority_incumbent",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "228c56abb239535b7875f0e0",
+      "county": "全部地区",
+      "field": "town_returns",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "27c8bda88942d69c9a8dd8a1",
+      "county": "全部地区",
+      "field": "regional_town_printed_vote_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "6d8610706f42ea2569fb3eda",
+      "county": "台北市",
+      "field": "source_conflict",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "833b10d06954187f952d88d9",
+      "county": "南投县",
+      "field": "source_conflict",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "84b85c47d729231780f62426",
+      "county": "全部地区",
+      "field": "minority_town_returns",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "a93b80b06840b67ce1208b4b",
+      "county": "屏东县",
+      "field": "regional_town_printed_vote_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "c4af3dcfb55b4a2bbcdb7330",
+      "county": "全部地区",
+      "field": "minority_turnout",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "000ea642143e94f9d7f6b970",
+      "county": "原台南市",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "0181c5a7d2bab7f5495e4dac",
+      "county": "新竹县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "04968a63fac6f09f63e8cb67",
+      "county": "原台中县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "04ad96e409062b0fe46fb551",
+      "county": "花莲县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "05f9177eeab460bd034afca8",
+      "county": "彰化县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "09bbe780b447845f19428d18",
+      "county": "花莲县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "0a99cec2dc6d42899b24bd6c",
+      "county": "基隆市",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "0cc4150c1d9770fff69b4582",
+      "county": "宜兰县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "0d3a374cd13c0f0bcb4b30fa",
+      "county": "嘉义市",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "0e5b66b2e8d922d40ae8042b",
+      "county": "连江县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "0edbaea62f923a101be8f451",
+      "county": "新竹县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "134101bc6aee80e0b00baf09",
+      "county": "澎湖县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "176cd2728d256b57f2df8e6c",
+      "county": "原台南市",
+      "field": "party",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "189ea2099c4b80c15e8f2bd5",
+      "county": "台北市",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "1903465f51f1f50c0c870537",
+      "county": "云林县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "1ba5939685174332d6111ec3",
+      "county": "新竹县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "1c4a954dd6f79d4ffcc65bac",
+      "county": "南投县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "1cf983125fa9f603ad2ee56f",
+      "county": "屏东县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "1d03a88fae48b50acfc553fa",
+      "county": "新北市／台北县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "21d6ee107ee38d73729f3dd3",
+      "county": "彰化县",
+      "field": "party",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "2621432ddd3564925ce7a94d",
+      "county": "原高雄县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "27de2d96e5045c35d47d8a23",
+      "county": "原高雄县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "2d0046c4b389e798742dfd40",
+      "county": "原台中县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "2d98289ed790ef9e2dba0720",
+      "county": "台北市",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "2f45a9f884ed640910d1952e",
+      "county": "新竹市",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "36cf493e019550138b381d4a",
+      "county": "花莲县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "374f26700664c2484dc2432b",
+      "county": "宜兰县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "3ab9264a559c7e8698222678",
+      "county": "原台南市",
+      "field": "ballot_number",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "3cdadd7af4f1b3b900d78cca",
+      "county": "新北市／台北县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "3d9ceb933e93b1faf1e9d5d6",
+      "county": "桃园市／桃园县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "3e07c72dcc96322d399ed8b3",
+      "county": "新北市／台北县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "3f348396c6a4b0ccf03ea662",
+      "county": "宜兰县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "3f5f1dbabcc93af51964b6f7",
+      "county": "金门县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "451233b1788dbcd53c3d2539",
+      "county": "连江县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "4593af481941aeaeaa14e654",
+      "county": "新竹县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "48cbd7de642f13909004f696",
+      "county": "原高雄市",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "494e6b40c553f1ef9504bb8b",
+      "county": "台东县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "4af57d5d888aa3a5b812c06f",
+      "county": "苗栗县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "4ec02cf38cb362df83bdbc3f",
+      "county": "澎湖县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "57099cda56e25fac35382cd2",
+      "county": "南投县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "57e31be9268a1de0f7ef7498",
+      "county": "基隆市",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "644bc60c766daf31f667b6bb",
+      "county": "新竹市",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "65526f0f5eb71b59297a8402",
+      "county": "全部地区",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "6c62cce508385a21ab4384ad",
+      "county": "嘉义市",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "6dad8fd00d5d4d31f084c24a",
+      "county": "嘉义市",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "6f3b9ce39e6a3cd955605ac9",
+      "county": "原台南市",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "6f7db7d030a99cd2359be116",
+      "county": "屏东县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "72d6375213dbc80bfa81f747",
+      "county": "云林县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "739002c06531326fdefde912",
+      "county": "嘉义市",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "74c896dd21bdff2a06bcf9c3",
+      "county": "基隆市",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "7525ad7364bf99aa22e6e88e",
+      "county": "台东县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "77c4a0bac4e7570f40fd0324",
+      "county": "苗栗县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "783e058aa5e10836813c44fd",
+      "county": "原台南县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "7958857cd0a767acd06ca45c",
+      "county": "原高雄县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "82ae6434651e160abcac6bd9",
+      "county": "原台南县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "842d1b97b54fbec9432316a7",
+      "county": "原台中县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "84f690a925d0aaba6abe8e28",
+      "county": "澎湖县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "8618a0756fb273e3b77c5a76",
+      "county": "原台南市",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "8949443b0e944ccb9f2e84f6",
+      "county": "台北市",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "8d3cb63b9c5e88f67760bef6",
+      "county": "全部地区",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "9885976173b1fa23a8d0a99f",
+      "county": "原高雄市",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "98c85efc9dc75428a334c8f1",
+      "county": "金门县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "9b2a9a5daa6b8785b6855f2f",
+      "county": "嘉义县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "9f0bc420a65890f083bcecc6",
+      "county": "彰化县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "a0e111f9f57d5e51e820bc4c",
+      "county": "连江县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "a602ea1ee519eb818d7b8c0f",
+      "county": "原高雄县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "a6ea9ed58bd99a3beb6ae969",
+      "county": "原台中市",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "a6f9625de49d78815c2eb89a",
+      "county": "全部地区",
+      "field": "reserved_seats_original_notice",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "a90d289eeeeac8cfb61788f9",
+      "county": "全部地区",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "a98ae654eb1fdf0edd64d82a",
+      "county": "原台中市",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "a98e38df58faec0392d62953",
+      "county": "原台南县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "aa2d041ba9c1120f44222bfb",
+      "county": "花莲县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "ab68cf18d985a19bd9b70540",
+      "county": "宜兰县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "adedef5d4b3a26bd00283693",
+      "county": "彰化县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "b209bb955fc9fd405b06f977",
+      "county": "苗栗县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "b2f6788ea8d15adce6974916",
+      "county": "全部地区",
+      "field": "reserved_seats_list_original",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "b352f68042f3691b1f158f52",
+      "county": "彰化县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "b3e223f45b4c3a45a6a1ecb0",
+      "county": "原高雄市",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "b60f3fdad9b61d168b33b400",
+      "county": "云林县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "b755977c9bcd4255dfceff51",
+      "county": "原台南市",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "ba4ba57b45ec573e63d5abed",
+      "county": "云林县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "ba6fbab6b2a4c85fa5168d60",
+      "county": "新竹市",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "bfbecf851db3aa48047eb14b",
+      "county": "苗栗县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "c10edc25133b256d3a72c137",
+      "county": "全部地区",
+      "field": "independent_roster",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "c22dbfbf91593482488cdb69",
+      "county": "原台中市",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "c4c1eb228fc9dd86ad5597af",
+      "county": "澎湖县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "c5c5fe7a33f110a8cc072b9d",
+      "county": "台东县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "c7aecb6fb52c60b1b493d033",
+      "county": "新北市／台北县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "c9a5842a74aee65b4430c0d9",
+      "county": "桃园市／桃园县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "c9aec0fdf75167cc897b9a08",
+      "county": "南投县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "c9b712757c7aed2c03033168",
+      "county": "基隆市",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "ca75254b7fcbe3882fe20e6c",
+      "county": "金门县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "cc0855cb58c3e427061ce4aa",
+      "county": "原台中县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "cd774ab8089140110719518b",
+      "county": "嘉义县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "cde16418fc76b34d8e2be27d",
+      "county": "台东县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "d81ec90eeccf1bb3911e20f5",
+      "county": "原台南县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "df7de1d0ed44a5b43483e3f4",
+      "county": "嘉义县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "e266960f0298d44fbeee02c0",
+      "county": "原高雄市",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "e2a38e05431c2bf282c623ee",
+      "county": "桃园市／桃园县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "e4f0ff406ade1a1cdb0485be",
+      "county": "屏东县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "e5200d5e63ac53078f1c094e",
+      "county": "台北市",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "e5b484fa4d8e51f55daefd1d",
+      "county": "原台南县",
+      "field": "party",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "e842f056f8d11d8ca598d5ea",
+      "county": "新北市／台北县",
+      "field": "party",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "f007677143b0f5f4955e99ab",
+      "county": "原台中市",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "f0d8c6eb7f9a6fd746ee61df",
+      "county": "全部地区",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "f1076935a22d868d7d4b7f62",
+      "county": "屏东县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "f11f2ee2bb379a87a5ad56f5",
+      "county": "连江县",
+      "field": "geography_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "f3072c0ad9c7288ae849ad91",
+      "county": "南投县",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "f6f5cde6a7e9384ae4f0a9b1",
+      "county": "新竹市",
+      "field": "boundary_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "fa7530d9ebc53a59c70b2a0d",
+      "county": "桃园市／桃园县",
+      "field": "historical_boundary",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "fc050c85b1aed5a1e60630a6",
+      "county": "嘉义县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "fde5304421f0f2297893c996",
+      "county": "金门县",
+      "field": "source_verification",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "00e798305e64a7dc76222e69",
+      "county": "桃园市／桃园县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "2844a0eae17bbf9b5c4c8155",
+      "county": "原台南市",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "37db20aba4674d1c7ee20e3a",
+      "county": "彰化县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "3994bda15b3100fd2b2be9c4",
+      "county": "苗栗县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "3c99af440948a603b41bf5d4",
+      "county": "台北市",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "41686ae7991bb6eaff0c51b0",
+      "county": "屏东县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "605fe8c91838988e241fcb37",
+      "county": "基隆市",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "6d81f94f144d35b0dd28b592",
+      "county": "云林县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "702a8e45c208df2f8733893f",
+      "county": "新北市／台北县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "95071c69f6749ae75fde728a",
+      "county": "原高雄市",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "95df8d77f72d8686b05ae11c",
+      "county": "宜兰县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "9ede648e7aee465fc44761cb",
+      "county": "原台南市",
+      "field": "gender",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "a3a7e45c0d1a88f0a558ad9f",
+      "county": "原台中县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "a4e7ff741a43d3615edbe991",
+      "county": "新竹市",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "cb71ba57b7f814b070f95427",
+      "county": "原台南县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "da8d9f96f6fa0081330ebc61",
+      "county": "南投县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "e0cebd1196c048a65b3a0614",
+      "county": "原高雄县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "e2d5b14f23f6ae00f44779af",
+      "county": "嘉义县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    },
+    {
+      "id": "e31936a0a4e8ec6e84d2f471",
+      "county": "新竹县",
+      "field": "incumbent_at_election",
+      "year": 1996,
+      "office": "national-assembly"
+    }
+  ],
+  "newCandidateFields": 0,
+  "newVoteCells": 0,
+  "newMapAssociations": 0,
+  "newQueueRemovals": 0,
+  "open447": {
+    "head": "d87775ee537d30c98f76b830bcc8cae98d988ce8",
+    "disposition": "hold",
+    "scope": "three prior winner flags already formal; 1997 沙本賞 reported only, no new verified field; all three ticket tasks remain; 11th and 13th council archival GETs 503, prior proof not invalidated",
+    "remainingKeys": [
+      "by:council:1987-08-15:屏东县:5#tickets",
+      "by:council:1988-08-06:屏东县:13#tickets",
+      "by:council:1997-01-19:屏东县:16#tickets"
+    ]
+  },
+  "limitations": [
+    "No independent direct printed zero in three omitted source cells, double roll-up zero only.",
+    "Nine PDFs freshly byte-exact but not all freshly visually reviewed; no claim of new candidates.",
+    "Map legal scope and actual coloring not newly verified or claimed; source scope pertains town votes and identity/coverage.",
+    "No new incumbent inferred from prior term or occupation alone."
+  ]
+}
