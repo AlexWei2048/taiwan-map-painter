@@ -48,7 +48,8 @@
     "本表明示12條中國國民黨推薦；其他21個原空格不視作無黨籍。",
     "羅東鎮志另印第11屆鎮長投票資料，不能與同日縣議員第4區互用；未由票數差額倒填有效或無效票。",
     "本檔不推斷當屆現任與精確繪圖邊界，不作為整個1990年度資料完整的證明。",
-    "2026-12-08：罗东镇志表4.3.13明列黄义联任期1982.3–1990.3；1990-01-20三名正式候选人均非黄义联。单独验收三项现任身份，不修改原印逐人字段、推荐或票数。"
+    "2026-12-08：罗东镇志表4.3.13明列黄义联任期1982.3–1990.3；1990-01-20三名正式候选人均非黄义联。单独验收三项现任身份，不修改原印逐人字段、推荐或票数。",
+    "2026-12-27：苏澳及头城官方历任/大事记明确同一届任职日期覆盖投票日，候选清册原件独立目验；只补七项投票日现任身份（六否一是），不改原印、投票统计、地图、正式推荐或其他县域。政府HTML通过搜索索引完整正文读取，独立原HTTP 503，未声称保存HTML原件指纹。头城前后届同人交接由1986、1990两条明确事件确定。"
   ],
   "towns": [
     {
@@ -419,6 +420,78 @@
         }
       ],
       "candidate_vote_sum": 2381
+    }
+  ],
+  "incumbent_term_reviews_20261227": [
+    {
+      "town": "蘇澳鎮",
+      "source_url": "https://www.suao.gov.tw/cp.aspx?n=6509",
+      "locator": "薪火相傳，第9,10屆及第11,12屆",
+      "election_date": "1990-01-20",
+      "officeholder": "林文吉",
+      "term_start": "1982-03-01",
+      "term_end": "1990-02-28",
+      "next_officeholder": "林棋山",
+      "next_term_start": "1990-03-01",
+      "method": "published_exact_term_crosschecked_with_complete_official_candidate_register",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "胡世中",
+          "votes": 4154,
+          "incumbent": false
+        },
+        {
+          "number": 2,
+          "name": "林欣賢",
+          "votes": 6154,
+          "incumbent": false
+        },
+        {
+          "number": 3,
+          "name": "陳宏雄",
+          "votes": 2468,
+          "incumbent": false
+        },
+        {
+          "number": 4,
+          "name": "林棋山",
+          "votes": 10042,
+          "incumbent": false
+        }
+      ]
+    },
+    {
+      "town": "頭城鎮",
+      "source_url": "https://toucheng.e-land.gov.tw/cp.aspx?n=6835&s=2405",
+      "locator": "大事記，民國75年3月1日第十屆及79年3月1日第十一屆交接",
+      "election_date": "1990-01-20",
+      "officeholder": "林樂善",
+      "term_start": "1986-03-01",
+      "term_end": "1990-02-28",
+      "next_officeholder": "林樂善",
+      "next_term_start": "1990-03-01",
+      "method": "published_exact_term_crosschecked_with_complete_official_candidate_register",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "陳忠茂",
+          "votes": 7602,
+          "incumbent": false
+        },
+        {
+          "number": 2,
+          "name": "林樂善",
+          "votes": 7960,
+          "incumbent": true
+        },
+        {
+          "number": 3,
+          "name": "吳劍埥",
+          "votes": 610,
+          "incumbent": false
+        }
+      ]
     }
   ]
 }

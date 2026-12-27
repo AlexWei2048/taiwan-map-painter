@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "base": "06ba7ef3e8970e17cd9ca7bfa2737260b0d1a29e",
+  "candidate_data_path": "sources/history-expansion/township-yilan-1990-official.json",
+  "previous_blob": "f794d1173417f6f9deac6a176e9995be3e9a7b3f",
+  "election_date": "1990-01-20",
+  "scope": [
+    "蘇澳鎮",
+    "頭城鎮"
+  ],
+  "official_candidate_register": {
+    "url": "https://web.cec.gov.tw/api/file/a3109aef-d5d1-493b-b60a-38853d8d5808.pdf",
+    "sha256": "5383e22ead398274f416291e95e6f0c6ea9076ecf0dfbb17e7f9cedb932090cd",
+    "new_direct_http_status": 200,
+    "bytes": 109695,
+    "visually_checked_page": 1,
+    "all_rows_text_checked": true,
+    "prior_sha_exact": true
+  },
+  "independent_officeholding_sources": [
+    {
+      "town": "蘇澳鎮",
+      "source_url": "https://www.suao.gov.tw/cp.aspx?n=6509",
+      "locator": "薪火相傳，第9,10屆及第11,12屆",
+      "election_date": "1990-01-20",
+      "officeholder": "林文吉",
+      "term_start": "1982-03-01",
+      "term_end": "1990-02-28",
+      "next_officeholder": "林棋山",
+      "next_term_start": "1990-03-01",
+      "method": "published_exact_term_crosschecked_with_complete_official_candidate_register",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "胡世中",
+          "votes": 4154,
+          "incumbent": false
+        },
+        {
+          "number": 2,
+          "name": "林欣賢",
+          "votes": 6154,
+          "incumbent": false
+        },
+        {
+          "number": 3,
+          "name": "陳宏雄",
+          "votes": 2468,
+          "incumbent": false
+        },
+        {
+          "number": 4,
+          "name": "林棋山",
+          "votes": 10042,
+          "incumbent": false
+        }
+      ],
+      "actual_access": "official site indexed complete content read using web open/find, direct HTTP 503; no byte digest claimed"
+    },
+    {
+      "town": "頭城鎮",
+      "source_url": "https://toucheng.e-land.gov.tw/cp.aspx?n=6835&s=2405",
+      "locator": "大事記，民國75年3月1日第十屆及79年3月1日第十一屆交接",
+      "election_date": "1990-01-20",
+      "officeholder": "林樂善",
+      "term_start": "1986-03-01",
+      "term_end": "1990-02-28",
+      "next_officeholder": "林樂善",
+      "next_term_start": "1990-03-01",
+      "method": "published_exact_term_crosschecked_with_complete_official_candidate_register",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "陳忠茂",
+          "votes": 7602,
+          "incumbent": false
+        },
+        {
+          "number": 2,
+          "name": "林樂善",
+          "votes": 7960,
+          "incumbent": true
+        },
+        {
+          "number": 3,
+          "name": "吳劍埥",
+          "votes": 610,
+          "incumbent": false
+        }
+      ],
+      "actual_access": "official site indexed complete content read using web open/find, direct HTTP 503; no byte digest claimed"
+    }
+  ],
+  "actual_vote_total_unchanged": 189642,
+  "net_added": {
+    "candidate_incumbent_fields": 7,
+    "true": 1,
+    "false": 6,
+    "candidate_votes": 0,
+    "statistics": 0,
+    "maps": 0,
+    "core_county_status": 0
+  },
+  "runtime": {
+    "changes": [
+      {
+        "town": "苏澳镇",
+        "n": "胡世中",
+        "i": false
+      },
+      {
+        "town": "苏澳镇",
+        "n": "林欣贤",
+        "i": false
+      },
+      {
+        "town": "苏澳镇",
+        "n": "陈宏雄",
+        "i": false
+      },
+      {
+        "town": "苏澳镇",
+        "n": "林棋山",
+        "i": false
+      },
+      {
+        "town": "头城镇",
+        "n": "陈忠茂",
+        "i": false
+      },
+      {
+        "town": "头城镇",
+        "n": "林乐善",
+        "i": true
+      },
+      {
+        "town": "头城镇",
+        "n": "吴剑埥",
+        "i": false
+      }
+    ],
+    "dif": [
+      "宜兰县"
+    ],
+    "allExact": true,
+    "wholeRestExact": true,
+    "rejection": [
+      "宜兰乡镇市长现任证据范围错误",
+      "宜兰乡镇市长现任证据不符",
+      "宜兰乡镇市长现任证据不符",
+      "宜兰乡镇市长现任证据不符",
+      "宜兰乡镇市长现任逐人身份不符",
+      "宜兰乡镇市长现任逐人身份不符",
+      "宜兰乡镇市长现任逐人身份不符",
+      "宜兰乡镇市长现任证据不符"
+    ]
+  },
+  "archive_rows": [
+    {
+      "name": "林玉惠",
+      "votes": 5493,
+      "incumbent": false,
+      "officeholder": "黃義聯"
+    },
+    {
+      "name": "陳國賢",
+      "votes": 9245,
+      "incumbent": false,
+      "officeholder": "黃義聯"
+    },
+    {
+      "name": "黃壁楨",
+      "votes": 8548,
+      "incumbent": false,
+      "officeholder": "黃義聯"
+    },
+    {
+      "name": "胡世中",
+      "votes": 4154,
+      "incumbent": false,
+      "officeholder": "林文吉"
+    },
+    {
+      "name": "林欣賢",
+      "votes": 6154,
+      "incumbent": false,
+      "officeholder": "林文吉"
+    },
+    {
+      "name": "陳宏雄",
+      "votes": 2468,
+      "incumbent": false,
+      "officeholder": "林文吉"
+    },
+    {
+      "name": "林棋山",
+      "votes": 10042,
+      "incumbent": false,
+      "officeholder": "林文吉"
+    },
+    {
+      "name": "陳忠茂",
+      "votes": 7602,
+      "incumbent": false,
+      "officeholder": "林樂善"
+    },
+    {
+      "name": "林樂善",
+      "votes": 7960,
+      "incumbent": true,
+      "officeholder": "林樂善"
+    },
+    {
+      "name": "吳劍埥",
+      "votes": 610,
+      "incumbent": false,
+      "officeholder": "林樂善"
+    }
+  ],
+  "holds": {
+    "remaining_incumbent_fields": 23,
+    "nomination_missing": 21,
+    "gender_missing": 1,
+    "town_complete_statistics": 0,
+    "county_status": "partial_verified",
+    "tasks": [
+      {
+        "taskId": "1ad882cf03991526b06dd962",
+        "year": 1990,
+        "office": "township",
+        "electorate": "",
+        "level": "county",
+        "county": "宜兰县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "boundary_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "1b13a8234cb431bf28d95043",
+        "year": 1990,
+        "office": "township",
+        "electorate": "",
+        "level": "county",
+        "county": "宜兰县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "independent_roster",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "b6cb96c26f02b5f03963c62a",
+        "year": 1990,
+        "office": "township",
+        "electorate": "",
+        "level": "county",
+        "county": "宜兰县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "source_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "f9ffa7a845cd37dc5cbd4743",
+        "year": 1990,
+        "office": "township",
+        "electorate": "",
+        "level": "county",
+        "county": "宜兰县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "geography_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      }
+    ],
+    "no_map_or_pr_closure": true
+  },
+  "excluded1989": [
+    {
+      "name": "花蓮縣",
+      "reason": "何金铭原印121第11届县市长表两人國准非國提；吴重礼1998另证党内不能决定推荐人选、报准，县志开放提名。正式推荐仍缺，不能推党籍。",
+      "source": "https://jestw.nccu.edu.tw/uploads/paper/tw/1998%20%E5%90%B3%E9%87%8D%E7%A6%AE%E3%80%88%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%88%9D%E9%81%B8%E5%88%B6%E5%BA%A6%E6%95%88%E6%87%89%E7%9A%84%E5%86%8D%E8%A9%95%E4%BC%B0%E3%80%89.pdf#page=7"
+    },
+    {
+      "name": "宜蘭縣、新竹縣、彰化縣、嘉義縣、臺東縣、原臺中市",
+      "reason": "未取得新增独立的完整县级四项统计；保留现有核心待核，不按候选合计推断。"
+    }
+  ],
+  "marker": "-yilan1990-suao-toucheng-tenure7-v1"
+}

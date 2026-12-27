@@ -1146,13 +1146,29 @@ function yilanTownship1990Coverage(a,normalize=defaultNorm){
  if(sum(cs,c=>c.votes)!==189642||cs.filter(c=>c.nomination_as_printed==='中國國民黨').length!==12||cs.filter(c=>c.gender!==null).length!==32||ts[1].candidates.find(c=>c.elected)?.name!==proof.elected_name||ts[1].candidate_vote_sum!==23286||proof.ballots_cast<ts[1].candidate_vote_sum)throw Error('宜兰逐人档案合计不符');
  const review=proof.incumbent_review;
  if(review?.source_url!==proof.url||review.printed_page!==179||review.table!=='4.3.13'||review.election_date!==a.date||review.officeholder!=='黃義聯'||review.term!=='1982.3–1990.3'||review.incumbent!==false||review.method!=='published_town_term_roster_crosschecked_with_complete_official_candidate_register'||review.candidate_names?.join('|')!=='林玉惠|陳國賢|黃壁楨'||ts[1].candidates.map(c=>c.name).join('|')!==review.candidate_names.join('|')||ts[1].candidates.some(c=>c.name===review.officeholder))throw Error('宜兰罗东镇长现任证据不符');
+ const reviewed=a.incumbent_term_reviews_20261227;
+ const custody=[
+  ['蘇澳鎮','https://www.suao.gov.tw/cp.aspx?n=6509','薪火相傳，第9,10屆及第11,12屆','林文吉','1982-03-01','林棋山',[[1,'胡世中',4154,false],[2,'林欣賢',6154,false],[3,'陳宏雄',2468,false],[4,'林棋山',10042,false]]],
+  ['頭城鎮','https://toucheng.e-land.gov.tw/cp.aspx?n=6835&s=2405','大事記，民國75年3月1日第十屆及79年3月1日第十一屆交接','林樂善','1986-03-01','林樂善',[[1,'陳忠茂',7602,false],[2,'林樂善',7960,true],[3,'吳劍埥',610,false]]]
+ ];
+ const termByTown=new Map();
+ if(!Array.isArray(reviewed)||reviewed.length!==custody.length)throw Error('宜兰乡镇市长现任证据范围错误');
+ custody.forEach(([town,url,locator,holder,start,next,exact],i)=>{
+  const x=reviewed[i],official=ts.find(t=>t.town===town);
+  if(!x||x.town!==town||x.source_url!==url||x.locator!==locator||x.election_date!==a.date||x.officeholder!==holder||x.term_start!==start||x.term_end!=='1990-02-28'||x.next_officeholder!==next||x.next_term_start!=='1990-03-01'||x.method!=='published_exact_term_crosschecked_with_complete_official_candidate_register'||!(x.term_start<=a.date&&a.date<=x.term_end)||x.candidates?.length!==exact.length||official?.candidates.length!==exact.length)throw Error('宜兰乡镇市长现任证据不符');
+  for(const [j,[number,name,votes,incumbent]] of exact.entries()){
+   const q=x.candidates[j],c=official.candidates[j];
+   if(q?.number!==number||q.name!==name||q.votes!==votes||q.incumbent!==incumbent||c.number!==number||c.name!==name||c.votes!==votes||incumbent!==(name===holder))throw Error('宜兰乡镇市长现任逐人身份不符');
+  }
+  termByTown.set(town,x);
+ });
  const metric=(group,label,complete,total)=>({group,label,complete,total});
  const county=countyKey(normalize(a.county).replace('蘭','兰'),year);
- const archiveTownships=ts.map(t=>({...t,town:normalize(t.town),candidates:t.candidates.map(c=>({...c,name:normalize(c.name),nomination_as_printed:c.nomination_as_printed==null?null:normalize(c.nomination_as_printed),...(t.town===proof.town?{incumbent:false,incumbentSource:review}: {})}))}));
+ const archiveTownships=ts.map(t=>({...t,town:normalize(t.town),candidates:t.candidates.map(c=>({...c,name:normalize(c.name),nomination_as_printed:c.nomination_as_printed==null?null:normalize(c.nomination_as_printed),...(t.town===proof.town?{incumbent:false,incumbentSource:review}:termByTown.has(t.town)?{incumbent:termByTown.get(t.town).candidates.find(q=>q.number===c.number).incumbent,incumbentSource:termByTown.get(t.town)}: {})}))}));
  return {county,status:'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'partial_verified',rosterVerified:true,contests:12,candidates:33,townRows:0,towns:0,
-  metrics:[metric('coverage','原宜兰县已录乡镇市选区',12,12),metric('core','原表候选人票数',33,33),metric('identity','候选人姓名与号次',33,33),metric('identity','性别',32,33),metric('identity','明示推荐政党',12,33),metric('identity','原表当选席次',12,12),metric('identity','现任身份',3,33),metric('statistics','已获选举人数、投票人数的乡镇市选区',1,12),metric('statistics','四项独立投票统计',0,12)],
+  metrics:[metric('coverage','原宜兰县已录乡镇市选区',12,12),metric('core','原表候选人票数',33,33),metric('identity','候选人姓名与号次',33,33),metric('identity','性别',32,33),metric('identity','明示推荐政党',12,33),metric('identity','原表当选席次',12,12),metric('identity','现任身份',3+reviewed.reduce((n,r)=>n+r.candidates.length,0),33),metric('statistics','已获选举人数、投票人数的乡镇市选区',1,12),metric('statistics','四项独立投票统计',0,12)],
   verificationReports:[yilanTownship1990Path],archiveTownships,archiveSource:src.url,archiveSecondarySource:proof.url+'#page='+proof.pdf_page,archiveDisplay:{title:'查看宜兰县逐选区候选人结果',secondary:'查看罗东镇志（当届镇长投票资料）',party:'推荐政党',partyField:'nomination_as_printed'},
-  coverageNotes:['1990-01-20 宜兰县选委会原件第1–2页。名录推荐政党原印空白21处；壮围第1号陈富莲性别未载，不作推断。','《罗东镇志》印179：镇长选举人数 '+proof.registered_voters.toLocaleString('zh-CN')+'、投票人数 '+proof.ballots_cast.toLocaleString('zh-CN')+'、公布投票率 '+proof.published_turnout_percent+'%。不与同日县议员第四区概况混用。','罗东镇志表4.3.13记黄义联任期1982.3–1990.3，三名正式候选人均非在任镇长，现任字段3项另据镇志核验；其余30人待核。未取得独立有效票、无效票及其他乡镇投票概况，不以候选人票差倒填。不使用现代地图。']};
+  coverageNotes:['1990-01-20 宜兰县选委会原件第1–2页。名录推荐政党原印空白21处；壮围第1号陈富莲性别未载，不作推断。','《罗东镇志》印179：镇长选举人数 '+proof.registered_voters.toLocaleString('zh-CN')+'、投票人数 '+proof.ballots_cast.toLocaleString('zh-CN')+'、公布投票率 '+proof.published_turnout_percent+'%。不与同日县议员第四区概况混用。','罗东镇志表4.3.13记黄义联任期1982.3–1990.3，三名正式候选人均非在任镇长，现任字段3项另据镇志核验；苏澳镇政府历任表确认林文吉在任，4名候选均非现任；头城镇政府两届交接大事记确认林乐善连任，3名候选中一是二否。合计10人已核，其余23人待核。未取得独立有效票、无效票及其他乡镇投票概况，不以候选人票差倒填。不使用现代地图。']};
 }
 const penghu1990ChroniclePath='sources/history-expansion/penghu-1990-review.json';
 function penghu1990ChronicleEntry(a,office,normalize){
@@ -1394,6 +1410,11 @@ function appendTaitung1990Chronicle(out,e,office,normalize){
     c?.lanyu?.source_name!=='謝失明'||c.lanyu.officeholder_name!=='謝朱明'||c.lanyu.officeholder_date!=='1992-05-14'||c.lanyu.resolution!=='unresolved_original_election_name'||c.lanyu.url!=='https://www.president.gov.tw/NEWS/22784'||
     c.green_island?.source_town!=='綠島鎮'||c.green_island.town!=='綠島鄉'||c.green_island.url!=='https://nchdb.boch.gov.tw/city/TAITUNG/assets/overview/historicalBuilding/20031231000006/'||
     c.haiduan?.town!=='海端鄉'||c.haiduan.name!=='黃字務'||c.haiduan.url!=='https://www.haiduau.gov.tw/home/attachments/article/1502/%E7%B0%A1%E4%BB%8B.pdf#page=1')bad();
+ const inauguration=c.lanyu.inauguration_evidence;
+ if(inauguration){
+  const z=inauguration.source;
+  if(inauguration.event!=='inauguration_and_handover'||inauguration.office!=='township'||inauguration.town!=='蘭嶼鄉'||inauguration.term!==11||inauguration.date!=='1990-03-01'||inauguration.local_time!=='15:00'||inauguration.venue!=='鄉公所會議室'||inauguration.incoming_surname!=='謝'||inauguration.outgoing_surname!=='周'||inauguration.incoming_full_name!==null||inauguration.outgoing_full_name!==null||inauguration.election_winner!==null||inauguration.party!==null||inauguration.votes!==null||z?.publisher!=='蘭恩文教基金會'||z.periodical!=='蘭嶼雙週刊'||z.issue!==77||z.page!==1||z.published!=='1990-03-11'||z.catalog_url!=='https://catalog.digitalarchives.tw/item/00/11/a2/dc.html'||z.image_url!=='https://image.digitalarchives.tw/ImageCache/00/27/7d/66.jpg'||z.image_retrieval!=='search_proxy_visual_scan_origin_direct_http_403'||z.retrieved_image_bytes!==190798||z.retrieved_image_sha256!=='52c66d7fd7f8547e03164be0f00e4160a2812383f841b0ddb213e419f250f056')bad();
+ }
  const names=new Set();
  for(const [i,g] of council.groups.entries()){
   if(g?.group_number!==i+1||g.source_group!=='第'+numerals[i]+'選區'||g.winners?.length!==expected[i])bad();
@@ -1417,6 +1438,10 @@ function appendTaitung1990Chronicle(out,e,office,normalize){
     contests:0,candidates:0,towns:0,townRows:0,taitung1990Chronicle:{evidence:e,office},metrics:[m],
     verificationReports:[taitung1990ChroniclePath],
     coverageNotes:[isCouncil?'台东县史按14个选区报告30名当选人，非当届正式候选人票表；不据赢家表推定法定选区边界、应选名额、个人性别或正式推荐政党。':'台东县史列16个乡镇市的当选记载，其中15条姓名没有发现异文；兰屿原写谢失明，1992年任内官方资料作谢朱明，先保留两种写法，不计入确定姓名。绿岛地方名称依正式沿革更正为绿岛乡；未取得票数、号次或正式推荐。']};
+ if(!isCouncil&&inauguration){
+  addArchiveReview(countyRow,[],'同期报刊原图证实兰屿第11届乡长于1990年3月1日15:00在乡公所会议室宣誓及交接；原图只指新任谢、卸任周，不裁定全名、选举日当选或票数。',[taitung1990ChroniclePath],{title:'1990兰屿乡长就职交接旁证',headers:['事件日期','时间','地点','新任／卸任','姓名裁定'],rows:[[inauguration.date,inauguration.local_time,normalize(inauguration.venue),'谢姓／周姓','仍待当届公告']],links:[['当期报刊影像',inauguration.source.image_url],['典藏目录',inauguration.source.catalog_url]]});
+  out.all.coverageNotes.push('兰屿第11届乡长1990年3月1日交接日期有同期报刊旁证，姓名仍待核。');
+ }
  out.all.metrics.push(m);out.all.verificationReports.push(taitung1990ChroniclePath);
  out.all.coverageNotes.push(isCouncil?'另收录台东县史30名议员当选人姓名，不计入正式票表。':'另收录台东县史16地乡镇市长开票名单，兰屿姓名待核，不计入正式票表。');
  return {...out,counties:[...out.counties.filter(x=>x.county!==county),countyRow]};
@@ -3758,6 +3783,30 @@ function appendYilan2005PostElection(snapshot,office,evidence,p){
   return {...base,entries:base.entries.map(e=>e===matches[0]?{...e,sourceVerified:true,voteVerificationReport:kinmen2026CandidatePath,note:[e.note,note].filter(Boolean).join('；')}:e),verifiedChecks:[...(base.verifiedChecks||[]).filter(c=>c.report!==kinmen2026CandidatePath),{year:2026,office:'council',county:'金门县',electorate:'regional',kind:'candidate_records',label:'金门34名官方逐人结果完整复核',source:[p.candidateExport.url,p.registration.url,p.winningNotice.url].join('；'),report:kinmen2026CandidatePath,note,expected}]};
  }
  const penghu2026OriginalPath='sources/history-expansion/research/2026-penghu-council-county-original/evidence.json';
+ const penghu2026CandidatePath='sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json';
+ function appendPenghu2026CandidateSource(snapshot,evidence,p){
+  const base=evidence||{},rows=p?.rows,ds=(snapshot.contests||[]).filter(d=>d.election_id==='2026-council'&&d.county_name==='澎湖县'),ids=new Set(ds.map(d=>d.contest_id)),cs=(snapshot.candidacies||[]).filter(c=>ids.has(c.contest_id)),byId=new Map(cs.map(c=>[c.candidacy_id,c]));
+  const fs=['registered_voters','ballots_cast','valid_votes','invalid_votes'],sum=(xs,key)=>xs.reduce((a,x)=>a+x[key],0),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+  if(snapshot.year!==2026||p?.schemaVersion!==1||p.year!==2026||p.office!=='council'||p.county!=='澎湖县'||p.pollingDate!=='2026-11-28'||ds.length!==6||cs.length!==36||byId.size!==36||rows?.length!==36||p.contests?.length!==6)return base;
+  if(p.candidateExport?.sha256!=='a7d938a5e958943919b6989615abce1d4aabeefc06e5f6a69f41f1a94182daa0'||p.candidateExport?.sheetXmlSha256!=='aa5de28df89cd7b140fc44d1327fc1b735139f1a29453651f211c2000fc9d82a'||!p.candidateExport?.url?.startsWith('https://db.cec.gov.tw/ElecTable/Election/ElecTickets?')||p.registration?.sha256!=='ecc625c8996d6bf960a41c9c641989a8d23b1c198ab0af7f8035f322d0ff4395'||p.registration?.url!=='https://web.cec.gov.tw/api/file/bdf856d5-67ea-4fbd-924f-ecbfcb5aac3b.pdf'||p.winningNotice?.sha256!=='0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794'||p.winningNotice?.url!=='https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf'||p.winningNotice?.document!=='中选务字第1153150417号'||!same(p.winningNotice.pages,[30,31])||p.originalGeography?.path!==penghu2026OriginalPath||p.originalGeography?.table2Sha256!=='d2da2de59da386f58b7ec17a2ba5473c7539d64dd1b6af23582eb114bf68a7ba'||p.originalGeography?.table3Sha256!=='66736ed4f2b6d1242829547df55783e89bae602459734f0c2e6a9f45d9b9b2b1')return base;
+  const matches=(base.entries||[]).filter(e=>e.year===2026&&e.office==='council'&&e.county==='澎湖县');
+  // The pre-existing independently replayed 121-station geography proof must also pass.
+  if(matches.length!==1||matches[0].sourceConflict||matches[0].rosterVerified!==true||matches[0].geographyVerified!==true||!exactIds(matches[0].contestIds,ids)||!exactIds(matches[0].candidateIds,new Set(byId.keys()))||!exactIds(p.contests.map(x=>x.id),ids)||!exactIds(rows.map(x=>x.candidacyId),new Set(byId.keys()))||new Set(rows.map(r=>r.workbookRow)).size!==36||!same(rows.map(r=>r.workbookRow).sort((a,b)=>a-b),Array.from({length:36},(_,i)=>i+2)))return base;
+  const normalizeParty=x=>({'無黨籍及未經政黨推薦':'无党籍','民主進步黨':'民主进步党','台灣民眾黨':'台湾民众党','中國國民黨':'中国国民党','新黨':'新党'})[x];
+  for(const r of rows){
+   const c=byId.get(r.candidacyId),d=ds.find(d=>d.contest_id===r.contestId);
+   if(!c||!d||c.contest_id!==r.contestId||r.table2PhysicalPage!==(r.contestId.endsWith(':01')?(r.ballot<=13?3:4):Number(r.contestId.slice(-2))+4)||Number(c.ballot_number)!==r.ballot||!Number.isSafeInteger(r.ballot)||c.candidate_name_official!==r.name||c.gender!==r.gender||c.party_name_official!==r.party||normalizeParty(r.originalParty)!==r.party||c.incumbent_at_election!==r.incumbent||typeof r.incumbent!=='boolean'||c.elected_official!==r.elected||typeof r.elected!=='boolean'||c.votes!==r.votes||!valid(r.votes)||typeof r.rate!=='string'||!/^[0-9]+\.[0-9]{2}%$/.test(r.rate)||Number(r.rate.slice(0,-1))!==Number((r.votes*100/d.valid_votes).toFixed(2))||Math.abs(c.vote_share-r.votes*100/d.valid_votes)>0.000001)return base;
+  }
+  for(const q of p.contests){
+   const d=ds.find(x=>x.contest_id===q.id),rr=rows.filter(r=>r.contestId===q.id);
+   if(!d||!['seats',...fs].every(k=>valid(q[k])&&q[k]===d[k])||q.registered_voters<q.ballots_cast||q.ballots_cast!==q.valid_votes+q.invalid_votes||sum(rr,'votes')!==q.valid_votes||rr.filter(x=>x.elected).length!==q.seats||new Set(rr.map(x=>x.ballot)).size!==rr.length)return base;
+  }
+  if(sum(ds,'seats')!==19||rows.filter(x=>x.elected).length!==19||rows.filter(x=>x.incumbent).length!==16||sum(rows,'votes')!==51405||!same(fs.map(k=>sum(ds,k)),[92166,52648,51405,1243]))return base;
+  const norm=(root.OpenCC||(typeof module!=='undefined'&&module.exports?require('./assets/opencc.js'):null))?.Converter({from:'t',to:'cn'});if(!norm)return base;
+  const expected=rows.map(r=>[r.candidacyId,norm(r.name.normalize('NFKC')).replace(/\s+/g,'').replaceAll('．','·'),String(r.ballot),r.party,r.gender,r.incumbent,r.elected,r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);
+  const note='澎湖县官方数据库导出36名逐人结果，县选委候选人公告36人、12月4日正式当选公告19人及县表2-2、3-2逐键复核。仅本县议员来源核验，不认证法定边界、不改变2026全台发布状态或验票后的有效结果。';
+  return {...base,entries:base.entries.map(e=>e===matches[0]?{...e,sourceVerified:true,voteVerificationReport:penghu2026CandidatePath,note:[e.note,note].filter(Boolean).join('；')}:e),verifiedChecks:[...(base.verifiedChecks||[]).filter(c=>c.report!==penghu2026CandidatePath),{year:2026,office:'council',county:'澎湖县',electorate:'regional',kind:'candidate_records',label:'澎湖36名官方逐人结果完整复核',source:[p.candidateExport.url,p.registration.url,p.winningNotice.url].join('；'),report:penghu2026CandidatePath,note,expected}]};
+ }
  function appendPenghu2026Original(snapshot,evidence,archive,proof){
   const fs=['registered_voters','ballots_cast','valid_votes','invalid_votes'],base=evidence||{},same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sum=xs=>xs.reduce((n,x)=>n+x,0);
   const towns=proof?.townAndDistricts,ss=proof?.sources;
@@ -4147,6 +4196,37 @@ function verifyPenghu2020(snapshot,office,turnout,p){
   for(const c of previous){const k=key(c);if(checks.some(x=>key(x)===k)){if(existing.has(k)||!eq(c.expected,checks.find(x=>key(x)===k).expected))return evidence;existing.set(k,c)}}
   const add=checks.filter(c=>!existing.has(key(c)));return add.length?{...evidence,verifiedChecks:[...previous,...add]}:evidence;
  }
+ const countyMayor2026ProofPath='sources/history-expansion/research/2026-county-mayor-cec-results-replay/evidence.json';
+ function appendCountyMayor2026ResultSource(snapshot,office,evidence,p){
+  const base=evidence||{},sha=s=>/^[a-f0-9]{64}$/.test(s||''),fs=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  if(office!=='mayor'||snapshot.year!==2026||p?.schemaVersion!==1||p.year!==2026||p.office!=='mayor'||p.pollingDate!=='2026-11-28'||p.scopes?.length!==22||p.candidateExport?.rows!==58||p.profileExport?.rows!==16||p.originalArchive?.files!==44||p.metroCandidateExport?.rows!==23||p.metroProfileExport?.rows!==6)return base;
+  if(p.candidateExport.sha256!=='b7b59e76e623c5215939e389c4d1647a70ee9b28a507ebfa00ffc72bc22937b9'||p.candidateExport.sheetXmlSha256!=='25808d54aeea7008d67236b7d7ff8d917696d3ab060f451b1ebdb14a382c553a'||p.profileExport.sha256!=='5d4a0c0407a8ad3487e10c50ad8b96b4633f87e2db7f3fe21a726d8af94a653a'||p.profileExport.sheetXmlSha256!=='df6cdf12857e0eb0704881008549d3ec1af5aaaccaae47b4486b2c8adfdf782b'||p.originalArchive.sha256!=='04ed6c0bede3da28f43040e2e53e510a72eae19db88564787a9a4eb0165ee229'||p.winningNotice?.url!=='https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf'||p.winningNotice?.sha256!=='0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794'||JSON.stringify(p.winningNotice?.pages)!=='[1,2]'||p.winningNotice?.document!=='中选务字第1153150417号')return base;
+  const officialDB='https://db.cec.gov.tw/ElecTable/Election/',countyQuery='&deptCode=000&legisId=00&liCode=0000&prvCode=00&subjectId=C2&themeId=a6c6cd25c412b6f615fd67cf86a33ca1&typeId=ELC',metroQuery='&deptCode=000&legisId=00&liCode=0000&prvCode=00&subjectId=C1&themeId=30c6d409ffd4adbb8c006ce93b1527a1&typeId=ELC',prefix='?areaCode=00&cityCode=000&dataLevel=C&dataType=';
+  if(p.candidateExport.url!==officialDB+'ElecTickets'+prefix+'tickets'+countyQuery||p.profileExport.url!==officialDB+'ElecProfiles'+prefix+'profiles'+countyQuery||p.metroCandidateExport.url!==officialDB+'ElecTickets'+prefix+'tickets'+metroQuery||p.metroProfileExport.url!==officialDB+'ElecProfiles'+prefix+'profiles'+metroQuery||p.metroCandidateExport.sha256!=='2ee1b940c8262af43dd59df2403e9d0cd99a8255fa9f546c165dcec0a646922a'||p.metroCandidateExport.sheetXmlSha256!=='311195720a8e5f4e03b2a806cac57b1ecc8d2af281b6d9fa84029f74bd517ed2'||p.metroProfileExport.sha256!=='bf2f71ebd167a9e1c2c6ec1f84af29c99628ec1644d571ce046784c9c154cdf2'||p.metroProfileExport.sheetXmlSha256!=='bcaed9d59c3fe4799780e5ea90ec079724c59b9acdea89384a4586ceef8dad65')return base;
+  const codes=['09007','09020','10002','10004','10005','10007','10008','10009','10010','10013','10014','10015','10016','10017','10018','10020','63000','64000','65000','66000','67000','68000'],held=new Set(['10009','10015']);
+  if(!exactIds(p.scopes.map(x=>x.contestId),new Set(codes.map(x=>'mayor:'+x)))||!exactIds(p.scopes.filter(s=>s.sourceVerificationEligible===false).map(s=>s.contestId),new Set([...held].map(x=>'mayor:'+x)))||!exactIds(p.scopes.filter(s=>s.sourceVerificationEligible===true).map(s=>s.contestId),new Set(codes.filter(x=>!held.has(x)).map(x=>'mayor:'+x)))||p.scopes.reduce((n,x)=>n+(x.candidates?.length||0),0)!==81)return base;
+  const norm=(root.OpenCC||(typeof module!=='undefined'&&module.exports?require('./assets/opencc.js'):null))?.Converter({from:'t',to:'cn'});if(!norm)return base;
+  const normText=v=>norm(String(v??'').normalize('NFKC')).replace(/\s+/g,'').replaceAll('．','·');
+  const party=x=>({'無黨籍及未經政黨推薦':'无党籍','民主進步黨':'民主进步党','中國國民黨':'中国国民党','台灣民眾黨':'台湾民众党','台聯黨':'台联党','台灣團結聯盟':'台湾团结联盟','時代力量':'时代力量','新黨':'新党','親民黨':'亲民党','台灣基進':'台湾基进','台灣工黨':'台湾工党','台灣麻將最大黨':'台湾麻将最大党','臺灣SoR無法黨':'台湾SoR无法党','三勢團結促進聯盟':'三势团结促进联盟','司法正義黨':'司法正义党','司法改革黨':'司法改革党'})[x];
+  const accepted=new Map(),checks=[];
+  for(const q of p.scopes){
+   const code=q.contestId.slice(6),metro=Number(code)>=63000;if(held.has(code)||q.sourceVerificationEligible!==true||q.exportGroup!==(metro?'metro':'county'))continue;
+   const ds=(snapshot.contests||[]).filter(d=>d.election_id==='2026-mayor'&&d.contest_id===q.contestId),d=ds[0],cs=(snapshot.candidacies||[]).filter(c=>c.contest_id===q.contestId),rows=q.candidates,byId=new Map(cs.map(c=>[c.candidacy_id,c]));
+   const entry=(base.entries||[]).filter(e=>e.year===2026&&e.office==='mayor'&&e.county===q.county);
+   if(ds.length!==1||d.county_name!==q.county||d.seats!==1||q.seats!==1||entry.length!==1||entry[0].sourceConflict||entry[0].rosterVerified!==true||!exactIds(entry[0].contestIds,new Set([q.contestId]))||!exactIds(entry[0].candidateIds,new Set(byId.keys()))||!rows?.length||rows.length!==cs.length||byId.size!==cs.length||!exactIds(rows.map(r=>r.candidacyId),new Set(byId.keys()))||new Set(rows.map(r=>r.ballot)).size!==rows.length||new Set(rows.map(r=>r.workbookRow)).size!==rows.length)continue;
+   if(q.tc?.url!=='https://vote.cec.gov.tw/2026-local/zh-TW/TC/'+code+'000000000000.html'||q.sc?.url!=='https://vote.cec.gov.tw/2026-local/zh-TW/SC/'+code+'000000000000.html'||!sha(q.tc.sha256)||!sha(q.sc.sha256)||q.winnerNoticePhysicalPage!==(metro?1:2)||q.profileWorkbookRow<3||q.profileWorkbookRow>(metro?8:18)||!fs.every(f=>valid(q.stats?.[f])&&q.stats[f]===d[f])||d.registered_voters<d.ballots_cast||d.ballots_cast!==d.valid_votes+d.invalid_votes)continue;
+   if(code==='65000'){if(d.turnout_source!=null||q.priorTurnoutSource!==null||q.sc.sha256!=='98526cbc436b90c5512097d2f6f8245b75d8703c9d3e4c45d09c6408a13c8d7a')continue;}else if(code==='64000'){if(d.turnout_source?.url!=='https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf'||p.kaohsiungPriorOriginal?.sha256!=='20756234220a7c04848b9054159cd8757dbf037aa566bfb1fe534915495589c3'||p.kaohsiungPriorOriginal?.imageReviewed!==true||q.sc.sha256!=='cef37986a685318619e464f95af4ccfd69206b4584091331ee73306968bfc052'||JSON.stringify(p.kaohsiungPriorOriginal?.stats)!==JSON.stringify(fs.map(f=>q.stats[f])))continue;}else if(d.turnout_source?.sha256!==q.sc.sha256)continue;
+   if(rows.some(r=>{const c=byId.get(r.candidacyId);return !c||r.contestId!==q.contestId||Number(c.ballot_number)!==r.ballot||r.originalTCRow!==r.ballot||r.workbookRow<2||r.workbookRow>(metro?24:59)||c.candidate_name_official!==r.name||normText(c.candidate_name)!==normText(r.name)||c.gender!==r.gender||c.party_name_official!==r.party||party(r.originalParty)!==r.party||c.incumbent_at_election!==r.incumbent||typeof r.incumbent!=='boolean'||c.elected_official!==r.elected||typeof r.elected!=='boolean'||c.votes!==r.votes||!valid(r.votes)||typeof r.rate!=='string'||!/^[0-9]+\.[0-9]{2}%$/.test(r.rate)||Number(r.rate.slice(0,-1))!==Number((r.votes*100/d.valid_votes).toFixed(2))||Math.abs(c.vote_share-r.votes*100/d.valid_votes)>0.000001}))continue;
+   if(rows.reduce((n,r)=>n+r.votes,0)!==d.valid_votes||rows.filter(r=>r.elected).length!==d.seats)continue;
+   const note='本县市长当届 CEC 官方逐人导出、原计票TC/SC表及12月4日正式当选公告逐键核对；仅确认本县候选人及县级四项统计来源。不认证分乡票、法定边界或全台正式发布状态。云林、花莲重计例外由原有正式重计规则处理，本批不覆盖。'+(code==='65000'?'新北资产缺独立投票统计来源指针，本次直接SC与官方导出一致。':code==='64000'?'高雄县表8-1印刷原图四项一致，保留原来源。':'');
+   accepted.set(entry[0],note);
+   const meta={year:2026,office:'mayor',county:q.county,electorate:'regional',source:[(metro?p.metroCandidateExport:p.candidateExport).url,(metro?p.metroProfileExport:p.profileExport).url,q.tc.url,q.sc.url,p.winningNotice.url].join('；'),report:countyMayor2026ProofPath,note};
+   checks.push({...meta,kind:'candidate_records',label:'县市长所有候选人官方结果逐人核对',expected:rows.map(r=>[r.candidacyId,normText(r.name),String(r.ballot),r.party,r.gender,r.incumbent,r.elected,r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0)});
+   checks.push({...meta,kind:'regional_profile',label:'县市长县级四项统计官方原表核对',expected:fs.map(f=>q.stats[f])});
+  }
+  if(!accepted.size)return base;
+  return {...base,entries:base.entries.map(e=>accepted.has(e)?{...e,sourceVerified:true,voteVerificationReport:countyMayor2026ProofPath,note:[e.note,accepted.get(e)].filter(Boolean).join('；')}:e),verifiedChecks:[...(base.verifiedChecks||[]).filter(c=>c.report!==countyMayor2026ProofPath),...checks]};
+ }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
   if(services.fetcher&&Number(snapshot.year)===2022&&office==='council'&&options.evidence){try{const p=await services.fetcher(lienchiang2022CouncilTownPath,{cache:'no-cache'});if(p.ok)options.evidence=appendLienchiang2022CouncilTown(snapshot,office,options.evidence,await p.json());}catch{/* preserve prior scope */}}
@@ -4246,6 +4326,7 @@ function verifyPenghu2020(snapshot,office,turnout,p){
     }
    }catch{/* unavailable supplementary evidence must not be counted */}
   }
+  if(office==='mayor'&&Number(snapshot.year)===2026&&services.fetcher&&options.evidence)try{const r=await services.fetcher(countyMayor2026ProofPath,{cache:'no-cache'});if(r.ok)options.evidence=appendCountyMayor2026ResultSource(snapshot,office,options.evidence,await r.json());}catch{/* partial original proof never promotes unread or conflicting scope */}
   // The published 2026 winner notices already contain the full roster. Compare
   // all elected rows by stable IDs, not the older partial text extraction.
   if(Number(snapshot.year)===2026&&['mayor','council','township'].includes(office)&&services.fetcher&&options.evidence){
@@ -4293,6 +4374,7 @@ function verifyPenghu2020(snapshot,office,turnout,p){
   if(office==='council'&&Number(snapshot.year)===2026&&services.fetcher){
    try{const fetcher=services.fetcher,response=await fetcher(districtNoticeFile,{cache:'no-cache'});if(response.ok)options.councilDistrictNotice=await response.json()}catch{/* supplemental evidence is optional */}
    if(options.councilTown)try{const response=await services.fetcher(penghu2026OriginalPath,{cache:'no-cache'});if(response.ok)options.evidence=appendPenghu2026Original(snapshot,options.evidence,options.councilTown,await response.json());}catch{/* unavailable or invalid evidence is not counted */}
+   if(options.councilTown)try{const response=await services.fetcher(penghu2026CandidatePath,{cache:'no-cache'});if(response.ok)options.evidence=appendPenghu2026CandidateSource(snapshot,options.evidence,await response.json());}catch{/* unavailable or invalid candidate evidence never promotes source */}
    if(options.councilTown)try{const response=await services.fetcher(kinmen2026OriginalPath,{cache:'no-cache'});if(response.ok)options.evidence=appendKinmen2026Original(snapshot,options.evidence,options.councilTown,await response.json());}catch{/* unavailable or invalid evidence is not counted */}
    if(options.councilTown)try{const response=await services.fetcher(kinmen2026CandidatePath,{cache:'no-cache'});if(response.ok)options.evidence=appendKinmen2026CandidateSource(snapshot,options.evidence,await response.json());}catch{/* unavailable or invalid candidate evidence never promotes source */}
   }
