@@ -202,6 +202,12 @@
  versions['history-villages.js']+='-taipei-newtaipei2020-stable5-v1';
  versions['history-assembly-1996.js']+='-kh96-term-v1';
  versions['history-local.js']+='-hsinchu1994-bridged-tenure6-v1-keelung1994-nonincumbent2-v1';
+ versions['history-village-core.js']+='-2012-four-county-old-glyph65-v1';
+ versions['history-villages.js']+='-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1';
+ versions['history-coverage.js']+='-yilan2005-d8-post-election-v1-research-context-20261227-v1';
+ versions['history-local.js']+='-yunlin1994-liao-career-v1';
+ versions['history-by-election-core.js']+='-research-context-20261227-v1';
+ versions['history-by-election-ui.js']+='-research-context-20261227-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
