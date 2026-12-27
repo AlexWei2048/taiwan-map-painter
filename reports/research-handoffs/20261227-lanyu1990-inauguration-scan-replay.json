@@ -1,0 +1,149 @@
+{
+  "baseline": "06ba7ef3",
+  "fixedHead": "99ed53515a22c0d44789eace7b1b5734903640c6",
+  "scope": "1990-03-01 Lanyu township inauguration and handover witness only",
+  "source": {
+    "publisher": "蘭恩文教基金會",
+    "periodical": "蘭嶼雙週刊",
+    "issue": 77,
+    "page": 1,
+    "published": "1990-03-11",
+    "catalog_url": "https://catalog.digitalarchives.tw/item/00/11/a2/dc.html",
+    "image_url": "https://image.digitalarchives.tw/ImageCache/00/27/7d/66.jpg",
+    "image_retrieval": "search_proxy_visual_scan_origin_direct_http_403",
+    "retrieved_image_bytes": 190798,
+    "retrieved_image_sha256": "52c66d7fd7f8547e03164be0f00e4160a2812383f841b0ddb213e419f250f056"
+  },
+  "actualImageReview": {
+    "readable": true,
+    "observed": "第十一届新任乡长宣誓就职暨前任乡长交接；3月1日下午3时在乡公所会议室。照片说明仅新任谢姓卸任周姓。",
+    "notAdjudicated": [
+      "candidate identity",
+      "official election winner",
+      "official vote",
+      "party",
+      "ballot number"
+    ]
+  },
+  "proofTest": {
+    "old": [
+      {
+        "group": "identity",
+        "label": "台东县史所列无异文乡镇市长当选人姓名",
+        "complete": 15,
+        "total": 16
+      }
+    ],
+    "new": [
+      {
+        "group": "identity",
+        "label": "台东县史所列无异文乡镇市长当选人姓名",
+        "complete": 15,
+        "total": 16
+      }
+    ],
+    "status": [
+      "partial_verified",
+      "partial_verified"
+    ],
+    "section": [
+      {
+        "title": "1990兰屿乡长就职交接旁证",
+        "headers": [
+          "事件日期",
+          "时间",
+          "地点",
+          "新任／卸任",
+          "姓名裁定"
+        ],
+        "rows": [
+          [
+            "1990-03-01",
+            "15:00",
+            "鄉公所會議室",
+            "谢姓／周姓",
+            "仍待当届公告"
+          ]
+        ],
+        "links": [
+          [
+            "当期报刊影像",
+            "https://image.digitalarchives.tw/ImageCache/00/27/7d/66.jpg"
+          ],
+          [
+            "典藏目录",
+            "https://catalog.digitalarchives.tw/item/00/11/a2/dc.html"
+          ]
+        ]
+      }
+    ],
+    "councilEvent": null,
+    "negative": [
+      {
+        "k": "date",
+        "rejected": true
+      },
+      {
+        "k": "incoming_full_name",
+        "rejected": true
+      },
+      {
+        "k": "votes",
+        "rejected": true
+      },
+      {
+        "k": "office",
+        "rejected": true
+      },
+      {
+        "k": "town",
+        "rejected": true
+      },
+      {
+        "k": "local_time",
+        "rejected": true
+      }
+    ]
+  },
+  "existingConflictTask": "f5985dbf29c23ca9ec87fee8",
+  "otherOpenPR": {
+    "number": 580,
+    "head": "95fc3eef93763db47ce16f0870b9e52828c8c53b",
+    "existingConflictTask": "1cbdc9b38ea3642b5e0b3a11",
+    "holdReason": "interview supports officeholder but yearbook contradicts official result; no formal notice or by-election mechanism,date; preserve existing votes and no personal attribution"
+  },
+  "originalFiles": [
+    {
+      "n": 580,
+      "path": "reports/research-handoffs/20261210-1990-luye-mayor-succession.md",
+      "old": "d8354fb9bac80341b063eeaff1b887bc9265ec7e",
+      "error": true
+    },
+    {
+      "n": 580,
+      "path": "sources/history-expansion/research/1990-luye-mayor-succession/evidence.json",
+      "old": "2338ac8725abd475c0d11b8751261e48fe665600",
+      "error": true
+    },
+    {
+      "n": 581,
+      "path": "reports/research-handoffs/20261210-1990-lanyu-mayor-inauguration.md",
+      "old": "3ba33d42cd052e9d8c76e0e45279905dba7bccd8",
+      "error": true
+    },
+    {
+      "n": 581,
+      "path": "sources/history-expansion/research/1990-lanyu-mayor-inauguration/evidence.json",
+      "old": "39bb327d54bc2731fd03b248b3afd55160604aaf",
+      "error": true
+    }
+  ],
+  "netFormalElectionFields": 0,
+  "netVisibleEventWitness": 1,
+  "taskDelta": 0,
+  "approval": {
+    "closure": false,
+    "freeze": false
+  },
+  "pending": "independent full main scope replay/protected release required"
+}

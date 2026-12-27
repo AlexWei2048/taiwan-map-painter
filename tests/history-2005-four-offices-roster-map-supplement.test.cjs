@@ -1,7 +1,8 @@
 const test=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto');
 const C=require('../history-village-core.js'),G=require('../assets/village-geography.json');
 const proof=require('../reports/research-handoffs/20261224-2005-four-offices-roster-maps/proof.json');
-const read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+// Preserve the original proof scope; the independent 46-map supplement is separately verified.
+const read=p=>{const d=JSON.parse(fs.readFileSync(p));if(d?.earlyCentralGlyphReference)delete d.earlyCentralGlyphReference;return d;};const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 test('2005 four office 2141 exact reference links, votes and legal boundaries remain unchanged',()=>{
  a.equal(sha(proof.sourceRoster),proof.rosterSha256);a.equal(proof.sourceSnapshotCount,13);a.equal(proof.exactElectionDayBoundary,false);for(const x of Object.values(proof.scopeIndexUpdates))a.equal(sha(x.path),x.afterSha256);
  let n=0,v=0,s=0,net=0,upgraded=0;

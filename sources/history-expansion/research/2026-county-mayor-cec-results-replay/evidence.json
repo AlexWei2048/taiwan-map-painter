@@ -1,0 +1,2195 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "office": "mayor",
+  "pollingDate": "2026-11-28",
+  "candidateExport": {
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=000&dataLevel=C&dataType=tickets&deptCode=000&legisId=00&liCode=0000&prvCode=00&subjectId=C2&themeId=a6c6cd25c412b6f615fd67cf86a33ca1&typeId=ELC",
+    "sha256": "b7b59e76e623c5215939e389c4d1647a70ee9b28a507ebfa00ffc72bc22937b9",
+    "sheetXmlSha256": "25808d54aeea7008d67236b7d7ff8d917696d3ab060f451b1ebdb14a382c553a",
+    "rows": 58,
+    "filename": "candidate-results-20261227.xlsx"
+  },
+  "profileExport": {
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecProfiles?areaCode=00&cityCode=000&dataLevel=C&dataType=profiles&deptCode=000&legisId=00&liCode=0000&prvCode=00&subjectId=C2&themeId=a6c6cd25c412b6f615fd67cf86a33ca1&typeId=ELC",
+    "sha256": "5d4a0c0407a8ad3487e10c50ad8b96b4633f87e2db7f3fe21a726d8af94a653a",
+    "sheetXmlSha256": "df6cdf12857e0eb0704881008549d3ec1af5aaaccaae47b4486b2c8adfdf782b",
+    "rows": 16,
+    "filename": "county-profiles-20261227.xlsx"
+  },
+  "winningNotice": {
+    "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+    "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+    "document": "中选务字第1153150417号",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  "primarySourceReview": {
+    "CEC": "record:官方11/28开票、12/4时点概况、12/27实际导出、12/4正式当选公告逐县逐人核对。",
+    "NCCU": "未检得本场可直接独立复核的2026逐人数据，不等于无记录",
+    "TaiwanVotes": "未检得本场可直接独立复核的2026逐人数据，不等于无记录",
+    "adjudication": "只认证20个无重计差异县市级候选结果及上级四项统计；云林及花莲旧数据库导出仍初开，保留但不认证最终数据、不逆推缺失下级。乡镇地理及边界另核。新北正式资产原无turnout_source，本次SC及DB统计直接对齐；高雄既有地方县表8-1原图独立复核，不覆盖原来源。"
+  },
+  "scopes": [
+    {
+      "county": "台北市",
+      "contestId": "mayor:63000",
+      "candidates": [
+        {
+          "candidacyId": "mayor:63000:003",
+          "contestId": "mayor:63000",
+          "ballot": 1,
+          "name": "郭璽",
+          "gender": "男",
+          "party": "台湾麻将最大党",
+          "originalParty": "台灣麻將最大黨",
+          "votes": 2547,
+          "rate": "0.18%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 2,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:63000:006",
+          "contestId": "mayor:63000",
+          "ballot": 2,
+          "name": "林志成",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 1035,
+          "rate": "0.07%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 3,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:63000:002",
+          "contestId": "mayor:63000",
+          "ballot": 3,
+          "name": "沈伯洋",
+          "gender": "男",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 664586,
+          "rate": "45.69%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 4,
+          "originalTCRow": 3
+        },
+        {
+          "candidacyId": "mayor:63000:004",
+          "contestId": "mayor:63000",
+          "ballot": 4,
+          "name": "蕭文乾",
+          "gender": "男",
+          "party": "台湾SoR无法党",
+          "originalParty": "臺灣SoR無法黨",
+          "votes": 1664,
+          "rate": "0.11%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 5,
+          "originalTCRow": 4
+        },
+        {
+          "candidacyId": "mayor:63000:001",
+          "contestId": "mayor:63000",
+          "ballot": 5,
+          "name": "蔣萬安",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 781665,
+          "rate": "53.74%",
+          "elected": true,
+          "incumbent": true,
+          "workbookRow": 6,
+          "originalTCRow": 5
+        },
+        {
+          "candidacyId": "mayor:63000:005",
+          "contestId": "mayor:63000",
+          "ballot": 6,
+          "name": "唐新民",
+          "gender": "男",
+          "party": "三势团结促进联盟",
+          "originalParty": "三勢團結促進聯盟",
+          "votes": 2911,
+          "rate": "0.20%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 7,
+          "originalTCRow": 6
+        }
+      ],
+      "stats": {
+        "registered_voters": 2031431,
+        "ballots_cast": 1465498,
+        "valid_votes": 1454408,
+        "invalid_votes": 11090
+      },
+      "profileWorkbookRow": 3,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000000000000.html",
+        "sha256": "941961ca816272b922edd360703f337e07d8a920ce9c3c26aefc12204175f766",
+        "filename": "TC-63000.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/63000000000000000.html",
+        "sha256": "043ee22ec714dcaef7d6ded86438e4a682b4f4400373153dd0484458351839de",
+        "filename": "SC-63000.html"
+      },
+      "townStatsOriginalCount": 12,
+      "winnerNoticePhysicalPage": 1,
+      "exportGroup": "metro",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/63000000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "043ee22ec714dcaef7d6ded86438e4a682b4f4400373153dd0484458351839de"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "新北市",
+      "contestId": "mayor:65000",
+      "candidates": [
+        {
+          "candidacyId": "mayor:65000:002",
+          "contestId": "mayor:65000",
+          "ballot": 1,
+          "name": "蘇巧慧",
+          "gender": "女",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 1055630,
+          "rate": "48.25%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 8,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:65000:003",
+          "contestId": "mayor:65000",
+          "ballot": 2,
+          "name": "蘇輝湟",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 11833,
+          "rate": "0.54%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 9,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:65000:001",
+          "contestId": "mayor:65000",
+          "ballot": 3,
+          "name": "李四川",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 1120555,
+          "rate": "51.21%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 10,
+          "originalTCRow": 3
+        }
+      ],
+      "stats": {
+        "registered_voters": 3434625,
+        "ballots_cast": 2208656,
+        "valid_votes": 2188018,
+        "invalid_votes": 20638
+      },
+      "profileWorkbookRow": 4,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/65000000000000000.html",
+        "sha256": "f08615a787676133d414c4e084a1bbd729122f23d6aeecd07d4d74d67178dc82",
+        "filename": "TC-65000.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/65000000000000000.html",
+        "sha256": "98526cbc436b90c5512097d2f6f8245b75d8703c9d3e4c45d09c6408a13c8d7a",
+        "filename": "SC-65000.html"
+      },
+      "townStatsOriginalCount": 29,
+      "winnerNoticePhysicalPage": 1,
+      "exportGroup": "metro",
+      "priorTurnoutSource": null,
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "桃园市",
+      "contestId": "mayor:68000",
+      "candidates": [
+        {
+          "candidacyId": "mayor:68000:002",
+          "contestId": "mayor:68000",
+          "ballot": 1,
+          "name": "黃世杰",
+          "gender": "男",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 515453,
+          "rate": "44.32%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 11,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:68000:001",
+          "contestId": "mayor:68000",
+          "ballot": 2,
+          "name": "張善政",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 647498,
+          "rate": "55.68%",
+          "elected": true,
+          "incumbent": true,
+          "workbookRow": 12,
+          "originalTCRow": 2
+        }
+      ],
+      "stats": {
+        "registered_voters": 1943537,
+        "ballots_cast": 1174528,
+        "valid_votes": 1162951,
+        "invalid_votes": 11577
+      },
+      "profileWorkbookRow": 5,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/68000000000000000.html",
+        "sha256": "893397f55c487d01f8b5ffe5ac7f1c6f264b50679a5593df45e554a51b7ff9e2",
+        "filename": "TC-68000.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/68000000000000000.html",
+        "sha256": "2c3dda8e6c579544fe419cb535aef86bbf80e5462afe43267e1aeaae7adf84fe",
+        "filename": "SC-68000.html"
+      },
+      "townStatsOriginalCount": 13,
+      "winnerNoticePhysicalPage": 1,
+      "exportGroup": "metro",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/68000000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "2c3dda8e6c579544fe419cb535aef86bbf80e5462afe43267e1aeaae7adf84fe"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "台中市",
+      "contestId": "mayor:66000",
+      "candidates": [
+        {
+          "candidacyId": "mayor:66000:002",
+          "contestId": "mayor:66000",
+          "ballot": 1,
+          "name": "何欣純",
+          "gender": "女",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 776310,
+          "rate": "50.68%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 13,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:66000:003",
+          "contestId": "mayor:66000",
+          "ballot": 2,
+          "name": "洪麗華",
+          "gender": "女",
+          "party": "司法正义党",
+          "originalParty": "司法正義黨",
+          "votes": 14113,
+          "rate": "0.92%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 14,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:66000:001",
+          "contestId": "mayor:66000",
+          "ballot": 3,
+          "name": "江啟臣",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 741231,
+          "rate": "48.39%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 15,
+          "originalTCRow": 3
+        }
+      ],
+      "stats": {
+        "registered_voters": 2376502,
+        "ballots_cast": 1545945,
+        "valid_votes": 1531654,
+        "invalid_votes": 14291
+      },
+      "profileWorkbookRow": 6,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/66000000000000000.html",
+        "sha256": "ee273a3d7250232ac1dfb8116fc12bb1a4590efd3cf8f76c93032c546cc0ab2f",
+        "filename": "TC-66000.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/66000000000000000.html",
+        "sha256": "a406cb463c53c42efa2c1ce0aee95321f37c7c6b0ea719c2398c7d759056c47b",
+        "filename": "SC-66000.html"
+      },
+      "townStatsOriginalCount": 29,
+      "winnerNoticePhysicalPage": 1,
+      "exportGroup": "metro",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/66000000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "a406cb463c53c42efa2c1ce0aee95321f37c7c6b0ea719c2398c7d759056c47b"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "台南市",
+      "contestId": "mayor:67000",
+      "candidates": [
+        {
+          "candidacyId": "mayor:67000:003",
+          "contestId": "mayor:67000",
+          "ballot": 1,
+          "name": "蕭燐洪",
+          "gender": "男",
+          "party": "台湾SoR无法党",
+          "originalParty": "臺灣SoR無法黨",
+          "votes": 5260,
+          "rate": "0.53%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 16,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:67000:001",
+          "contestId": "mayor:67000",
+          "ballot": 2,
+          "name": "謝龍介",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 444098,
+          "rate": "44.70%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 17,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:67000:002",
+          "contestId": "mayor:67000",
+          "ballot": 3,
+          "name": "陳亭妃",
+          "gender": "女",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 521419,
+          "rate": "52.49%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 18,
+          "originalTCRow": 3
+        },
+        {
+          "candidacyId": "mayor:67000:004",
+          "contestId": "mayor:67000",
+          "ballot": 4,
+          "name": "葉人文",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 22664,
+          "rate": "2.28%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 19,
+          "originalTCRow": 4
+        }
+      ],
+      "stats": {
+        "registered_voters": 1568248,
+        "ballots_cast": 1006880,
+        "valid_votes": 993441,
+        "invalid_votes": 13439
+      },
+      "profileWorkbookRow": 7,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/67000000000000000.html",
+        "sha256": "c41abf767bb14620a08d532e7103a5b22190bf16eb66149892dc767843e87268",
+        "filename": "TC-67000.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/67000000000000000.html",
+        "sha256": "e92d04340f96c8c93dca93f8cb11b9767ca264530c8e87b94df6ad7eb5207a2d",
+        "filename": "SC-67000.html"
+      },
+      "townStatsOriginalCount": 37,
+      "winnerNoticePhysicalPage": 1,
+      "exportGroup": "metro",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/67000000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "e92d04340f96c8c93dca93f8cb11b9767ca264530c8e87b94df6ad7eb5207a2d"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "高雄市",
+      "contestId": "mayor:64000",
+      "candidates": [
+        {
+          "candidacyId": "mayor:64000:003",
+          "contestId": "mayor:64000",
+          "ballot": 1,
+          "name": "張靜",
+          "gender": "男",
+          "party": "司法改革党",
+          "originalParty": "司法改革黨",
+          "votes": 7245,
+          "rate": "0.49%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 20,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:64000:004",
+          "contestId": "mayor:64000",
+          "ballot": 2,
+          "name": "王肇民",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 5564,
+          "rate": "0.38%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 21,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:64000:001",
+          "contestId": "mayor:64000",
+          "ballot": 3,
+          "name": "柯志恩",
+          "gender": "女",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 670728,
+          "rate": "45.79%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 22,
+          "originalTCRow": 3
+        },
+        {
+          "candidacyId": "mayor:64000:005",
+          "contestId": "mayor:64000",
+          "ballot": 4,
+          "name": "洪方隆",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 6452,
+          "rate": "0.44%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 23,
+          "originalTCRow": 4
+        },
+        {
+          "candidacyId": "mayor:64000:002",
+          "contestId": "mayor:64000",
+          "ballot": 5,
+          "name": "賴瑞隆",
+          "gender": "男",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 774882,
+          "rate": "52.90%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 24,
+          "originalTCRow": 5
+        }
+      ],
+      "stats": {
+        "registered_voters": 2307917,
+        "ballots_cast": 1484602,
+        "valid_votes": 1464871,
+        "invalid_votes": 19731
+      },
+      "profileWorkbookRow": 8,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/64000000000000000.html",
+        "sha256": "22df5b92071e9e45b3e9c1d1d0b3ee6d05347c819cd425cf9729188d306a1124",
+        "filename": "TC-64000.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/64000000000000000.html",
+        "sha256": "cef37986a685318619e464f95af4ccfd69206b4584091331ee73306968bfc052",
+        "filename": "SC-64000.html"
+      },
+      "townStatsOriginalCount": 38,
+      "winnerNoticePhysicalPage": 1,
+      "exportGroup": "metro",
+      "priorTurnoutSource": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 1,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "基隆市",
+      "contestId": "mayor:10017",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10017:002",
+          "contestId": "mayor:10017",
+          "ballot": 1,
+          "name": "童子瑋",
+          "gender": "男",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 92790,
+          "rate": "47.61%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 49,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10017:003",
+          "contestId": "mayor:10017",
+          "ballot": 2,
+          "name": "魏造文",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 2200,
+          "rate": "1.13%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 50,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:10017:001",
+          "contestId": "mayor:10017",
+          "ballot": 3,
+          "name": "謝國樑",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 99915,
+          "rate": "51.26%",
+          "elected": true,
+          "incumbent": true,
+          "workbookRow": 51,
+          "originalTCRow": 3
+        }
+      ],
+      "stats": {
+        "registered_voters": 310951,
+        "ballots_cast": 197069,
+        "valid_votes": 194905,
+        "invalid_votes": 2164
+      },
+      "profileWorkbookRow": 16,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10017000000000000.html",
+        "sha256": "b5b3040c244be57c7abb4d713cd480e9e21603616736f5b574588addd4fa7318",
+        "filename": "TC-10017.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10017000000000000.html",
+        "sha256": "8f457a6e0bf32768bdfa8ae73798a7843f701cee7d998d5053e279ff4655ceb1",
+        "filename": "SC-10017.html"
+      },
+      "townStatsOriginalCount": 7,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10017000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "8f457a6e0bf32768bdfa8ae73798a7843f701cee7d998d5053e279ff4655ceb1"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "新竹市",
+      "contestId": "mayor:10018",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10018:002",
+          "contestId": "mayor:10018",
+          "ballot": 1,
+          "name": "高虹安",
+          "gender": "女",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 129159,
+          "rate": "57.44%",
+          "elected": true,
+          "incumbent": true,
+          "workbookRow": 52,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10018:003",
+          "contestId": "mayor:10018",
+          "ballot": 2,
+          "name": "何志勇",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 6422,
+          "rate": "2.86%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 53,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:10018:001",
+          "contestId": "mayor:10018",
+          "ballot": 3,
+          "name": "莊競程",
+          "gender": "男",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 89261,
+          "rate": "39.70%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 54,
+          "originalTCRow": 3
+        }
+      ],
+      "stats": {
+        "registered_voters": 363638,
+        "ballots_cast": 227292,
+        "valid_votes": 224842,
+        "invalid_votes": 2450
+      },
+      "profileWorkbookRow": 17,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10018000000000000.html",
+        "sha256": "f4a27b713215b4b9249a9f41096413248d2385073a5b2cd29ad6fdf013f3eed7",
+        "filename": "TC-10018.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10018000000000000.html",
+        "sha256": "4722671bd1a9271f537e1f8b5121818d7c4e41688d5689f577ac472110db4fcb",
+        "filename": "SC-10018.html"
+      },
+      "townStatsOriginalCount": 3,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10018000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "4722671bd1a9271f537e1f8b5121818d7c4e41688d5689f577ac472110db4fcb"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "新竹县",
+      "contestId": "mayor:10004",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10004:002",
+          "contestId": "mayor:10004",
+          "ballot": 1,
+          "name": "鄭朝方",
+          "gender": "男",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 174384,
+          "rate": "57.35%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 7,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10004:001",
+          "contestId": "mayor:10004",
+          "ballot": 2,
+          "name": "徐欣瑩",
+          "gender": "女",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 122785,
+          "rate": "40.38%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 8,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:10004:003",
+          "contestId": "mayor:10004",
+          "ballot": 3,
+          "name": "朱定瑀",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 6888,
+          "rate": "2.27%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 9,
+          "originalTCRow": 3
+        }
+      ],
+      "stats": {
+        "registered_voters": 479908,
+        "ballots_cast": 310435,
+        "valid_votes": 304057,
+        "invalid_votes": 6378
+      },
+      "profileWorkbookRow": 4,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10004000000000000.html",
+        "sha256": "c6677ffcdbdce45bbf1d8aa895dc9b595fdd7113035285b8b213b92e221ee010",
+        "filename": "TC-10004.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10004000000000000.html",
+        "sha256": "d32a7d605356be675faf42c289489348ea04688919ee26013b6f26489c18c9e2",
+        "filename": "SC-10004.html"
+      },
+      "townStatsOriginalCount": 13,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10004000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "d32a7d605356be675faf42c289489348ea04688919ee26013b6f26489c18c9e2"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "苗栗县",
+      "contestId": "mayor:10005",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10005:002",
+          "contestId": "mayor:10005",
+          "ballot": 1,
+          "name": "陳品安",
+          "gender": "女",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 107461,
+          "rate": "37.79%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 10,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10005:001",
+          "contestId": "mayor:10005",
+          "ballot": 2,
+          "name": "鍾東錦",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 176917,
+          "rate": "62.21%",
+          "elected": true,
+          "incumbent": true,
+          "workbookRow": 11,
+          "originalTCRow": 2
+        }
+      ],
+      "stats": {
+        "registered_voters": 446401,
+        "ballots_cast": 290239,
+        "valid_votes": 284378,
+        "invalid_votes": 5861
+      },
+      "profileWorkbookRow": 5,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10005000000000000.html",
+        "sha256": "94662618a57308befd89119df89c2df2c1dab6791f334160962909562a3edcb8",
+        "filename": "TC-10005.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10005000000000000.html",
+        "sha256": "14d07df228505764a5290284a531c6a00bd2efda9f4a7626bbf25c53650e8328",
+        "filename": "SC-10005.html"
+      },
+      "townStatsOriginalCount": 18,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10005000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "14d07df228505764a5290284a531c6a00bd2efda9f4a7626bbf25c53650e8328"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "彰化县",
+      "contestId": "mayor:10007",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10007:002",
+          "contestId": "mayor:10007",
+          "ballot": 1,
+          "name": "陳素月",
+          "gender": "女",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 300929,
+          "rate": "46.24%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 12,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10007:001",
+          "contestId": "mayor:10007",
+          "ballot": 2,
+          "name": "魏平政",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 265486,
+          "rate": "40.79%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 13,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:10007:004",
+          "contestId": "mayor:10007",
+          "ballot": 3,
+          "name": "邱建富",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 75633,
+          "rate": "11.62%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 14,
+          "originalTCRow": 3
+        },
+        {
+          "candidacyId": "mayor:10007:003",
+          "contestId": "mayor:10007",
+          "ballot": 4,
+          "name": "陳重嘉",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 8785,
+          "rate": "1.35%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 15,
+          "originalTCRow": 4
+        }
+      ],
+      "stats": {
+        "registered_voters": 1013875,
+        "ballots_cast": 668039,
+        "valid_votes": 650833,
+        "invalid_votes": 17206
+      },
+      "profileWorkbookRow": 6,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10007000000000000.html",
+        "sha256": "4e8d34cb39654a3717359b228fe3c12249d0fd2cd846d7dafa5afc5ddcdfdf43",
+        "filename": "TC-10007.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10007000000000000.html",
+        "sha256": "ef896d24cdd5ad2f0838a4d1bb6e83ddd15bb8f209d995c11d6b46f52968d48f",
+        "filename": "SC-10007.html"
+      },
+      "townStatsOriginalCount": 26,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10007000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "ef896d24cdd5ad2f0838a4d1bb6e83ddd15bb8f209d995c11d6b46f52968d48f"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "南投县",
+      "contestId": "mayor:10008",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10008:001",
+          "contestId": "mayor:10008",
+          "ballot": 1,
+          "name": "許淑華",
+          "gender": "女",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 169905,
+          "rate": "62.50%",
+          "elected": true,
+          "incumbent": true,
+          "workbookRow": 16,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10008:002",
+          "contestId": "mayor:10008",
+          "ballot": 2,
+          "name": "温世政",
+          "gender": "男",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 101958,
+          "rate": "37.50%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 17,
+          "originalTCRow": 2
+        }
+      ],
+      "stats": {
+        "registered_voters": 400204,
+        "ballots_cast": 276683,
+        "valid_votes": 271863,
+        "invalid_votes": 4820
+      },
+      "profileWorkbookRow": 7,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10008000000000000.html",
+        "sha256": "6f45660af39c6eeca36320305616de2496d362056c7ef080567b5df7f0f77dc2",
+        "filename": "TC-10008.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10008000000000000.html",
+        "sha256": "b4c6767280d4d3ff5b685a65777f4c78558f8cccdb4eb1edbf6a68a412c3a88f",
+        "filename": "SC-10008.html"
+      },
+      "townStatsOriginalCount": 13,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10008000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "b4c6767280d4d3ff5b685a65777f4c78558f8cccdb4eb1edbf6a68a412c3a88f"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "云林县",
+      "contestId": "mayor:10009",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10009:003",
+          "contestId": "mayor:10009",
+          "ballot": 1,
+          "name": "吳炳輝",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 3103,
+          "rate": "0.86%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 18,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10009:001",
+          "contestId": "mayor:10009",
+          "ballot": 2,
+          "name": "張嘉郡",
+          "gender": "女",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 178184,
+          "rate": "49.16%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 19,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:10009:002",
+          "contestId": "mayor:10009",
+          "ballot": 3,
+          "name": "劉建國",
+          "gender": "男",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 178357,
+          "rate": "49.21%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 20,
+          "originalTCRow": 3
+        },
+        {
+          "candidacyId": "mayor:10009:004",
+          "contestId": "mayor:10009",
+          "ballot": 4,
+          "name": "林佳瑜",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 2829,
+          "rate": "0.78%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 21,
+          "originalTCRow": 4
+        }
+      ],
+      "stats": {
+        "registered_voters": 551747,
+        "ballots_cast": 371358,
+        "valid_votes": 362473,
+        "invalid_votes": 8885
+      },
+      "profileWorkbookRow": 8,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10009000000000000.html",
+        "sha256": "cff9395afb27ce0390de51889c55a46ef0bf69159de55acbaf87a1d1a9bd5a83",
+        "filename": "TC-10009.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10009000000000000.html",
+        "sha256": "e8fcfd90c43254226e80a93dbfe02a811be359fe5df6a4b39953e201987948a1",
+        "filename": "SC-10009.html"
+      },
+      "townStatsOriginalCount": 20,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10009000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "e8fcfd90c43254226e80a93dbfe02a811be359fe5df6a4b39953e201987948a1"
+      },
+      "sourceVerificationEligible": false
+    },
+    {
+      "county": "嘉义市",
+      "contestId": "mayor:10020",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10020:005",
+          "contestId": "mayor:10020",
+          "ballot": 1,
+          "name": "王義成",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 440,
+          "rate": "0.34%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 55,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10020:004",
+          "contestId": "mayor:10020",
+          "ballot": 2,
+          "name": "陳愷璜",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 2240,
+          "rate": "1.71%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 56,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:10020:002",
+          "contestId": "mayor:10020",
+          "ballot": 3,
+          "name": "張啓楷",
+          "gender": "男",
+          "party": "台湾民众党",
+          "originalParty": "台灣民眾黨",
+          "votes": 55364,
+          "rate": "42.25%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 57,
+          "originalTCRow": 3
+        },
+        {
+          "candidacyId": "mayor:10020:001",
+          "contestId": "mayor:10020",
+          "ballot": 4,
+          "name": "王美惠",
+          "gender": "女",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 69815,
+          "rate": "53.28%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 58,
+          "originalTCRow": 4
+        },
+        {
+          "candidacyId": "mayor:10020:003",
+          "contestId": "mayor:10020",
+          "ballot": 5,
+          "name": "黃宏成台灣阿成世界偉人財神總統",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 3175,
+          "rate": "2.42%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 59,
+          "originalTCRow": 5
+        }
+      ],
+      "stats": {
+        "registered_voters": 217540,
+        "ballots_cast": 133582,
+        "valid_votes": 131034,
+        "invalid_votes": 2548
+      },
+      "profileWorkbookRow": 18,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10020000000000000.html",
+        "sha256": "27424879eaa26831157ba54ef010c68ebb1f80fe06596c84143cf9046a4b446a",
+        "filename": "TC-10020.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10020000000000000.html",
+        "sha256": "d4248136e5097fc7ada89d1925209970fd2682877df2f069026d1ce531de412e",
+        "filename": "SC-10020.html"
+      },
+      "townStatsOriginalCount": 2,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10020000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "d4248136e5097fc7ada89d1925209970fd2682877df2f069026d1ce531de412e"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "嘉义县",
+      "contestId": "mayor:10010",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10010:002",
+          "contestId": "mayor:10010",
+          "ballot": 1,
+          "name": "吳品叡",
+          "gender": "女",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 117743,
+          "rate": "44.13%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 22,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10010:001",
+          "contestId": "mayor:10010",
+          "ballot": 2,
+          "name": "蔡易餘",
+          "gender": "男",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 149040,
+          "rate": "55.87%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 23,
+          "originalTCRow": 2
+        }
+      ],
+      "stats": {
+        "registered_voters": 413028,
+        "ballots_cast": 274977,
+        "valid_votes": 266783,
+        "invalid_votes": 8194
+      },
+      "profileWorkbookRow": 9,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10010000000000000.html",
+        "sha256": "2983fca59b213e46368931abbab97cefa1501784375a75171640e96cacd7727d",
+        "filename": "TC-10010.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10010000000000000.html",
+        "sha256": "61afcc0e6a4814cb5e8a9b13e904a6b2fedc667718e0c7d6c3555f55cb0e6076",
+        "filename": "SC-10010.html"
+      },
+      "townStatsOriginalCount": 18,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10010000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "61afcc0e6a4814cb5e8a9b13e904a6b2fedc667718e0c7d6c3555f55cb0e6076"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "屏东县",
+      "contestId": "mayor:10013",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10013:001",
+          "contestId": "mayor:10013",
+          "ballot": 1,
+          "name": "蘇清泉",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 169953,
+          "rate": "38.54%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 24,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10013:002",
+          "contestId": "mayor:10013",
+          "ballot": 2,
+          "name": "周春米",
+          "gender": "女",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 271019,
+          "rate": "61.46%",
+          "elected": true,
+          "incumbent": true,
+          "workbookRow": 25,
+          "originalTCRow": 2
+        }
+      ],
+      "stats": {
+        "registered_voters": 670027,
+        "ballots_cast": 451890,
+        "valid_votes": 440972,
+        "invalid_votes": 10918
+      },
+      "profileWorkbookRow": 10,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10013000000000000.html",
+        "sha256": "2af9beb045dfa2b5076fbf4af1d140f6606e63553ae2324c19b07a96c1e72fed",
+        "filename": "TC-10013.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10013000000000000.html",
+        "sha256": "002e0f485b5586d965db92f518d13c02857a377975bcefaee960f30c16019b03",
+        "filename": "SC-10013.html"
+      },
+      "townStatsOriginalCount": 33,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10013000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "002e0f485b5586d965db92f518d13c02857a377975bcefaee960f30c16019b03"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "澎湖县",
+      "contestId": "mayor:10016",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10016:004",
+          "contestId": "mayor:10016",
+          "ballot": 1,
+          "name": "許智富",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 2106,
+          "rate": "4.07%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 34,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10016:003",
+          "contestId": "mayor:10016",
+          "ballot": 2,
+          "name": "周倪安",
+          "gender": "女",
+          "party": "台联党",
+          "originalParty": "台聯黨",
+          "votes": 790,
+          "rate": "1.53%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 35,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:10016:006",
+          "contestId": "mayor:10016",
+          "ballot": 3,
+          "name": "葉竹林",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 10313,
+          "rate": "19.95%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 36,
+          "originalTCRow": 3
+        },
+        {
+          "candidacyId": "mayor:10016:002",
+          "contestId": "mayor:10016",
+          "ballot": 4,
+          "name": "吳淑瑾",
+          "gender": "女",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 16198,
+          "rate": "31.34%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 37,
+          "originalTCRow": 4
+        },
+        {
+          "candidacyId": "mayor:10016:001",
+          "contestId": "mayor:10016",
+          "ballot": 5,
+          "name": "陳振中",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 21832,
+          "rate": "42.24%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 38,
+          "originalTCRow": 5
+        },
+        {
+          "candidacyId": "mayor:10016:005",
+          "contestId": "mayor:10016",
+          "ballot": 6,
+          "name": "陳盡川",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 449,
+          "rate": "0.87%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 39,
+          "originalTCRow": 6
+        }
+      ],
+      "stats": {
+        "registered_voters": 92310,
+        "ballots_cast": 52691,
+        "valid_votes": 51688,
+        "invalid_votes": 1003
+      },
+      "profileWorkbookRow": 13,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10016000000000000.html",
+        "sha256": "d9d181eca27c39a6781814bada45a5ceca554aeff0efca5185d79780f0dc469c",
+        "filename": "TC-10016.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10016000000000000.html",
+        "sha256": "7c8f6d988d2ff4f6616eafd221090b57d9213ad034b03fa72d64302752c16dac",
+        "filename": "SC-10016.html"
+      },
+      "townStatsOriginalCount": 6,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10016000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "7c8f6d988d2ff4f6616eafd221090b57d9213ad034b03fa72d64302752c16dac"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "宜兰县",
+      "contestId": "mayor:10002",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10002:002",
+          "contestId": "mayor:10002",
+          "ballot": 1,
+          "name": "林國漳",
+          "gender": "男",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 131828,
+          "rate": "53.74%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 2,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10002:003",
+          "contestId": "mayor:10002",
+          "ballot": 2,
+          "name": "陳宏毅",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 1570,
+          "rate": "0.64%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 3,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:10002:001",
+          "contestId": "mayor:10002",
+          "ballot": 3,
+          "name": "吳宗憲",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 108735,
+          "rate": "44.33%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 4,
+          "originalTCRow": 3
+        },
+        {
+          "candidacyId": "mayor:10002:004",
+          "contestId": "mayor:10002",
+          "ballot": 4,
+          "name": "劉燦輝",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 877,
+          "rate": "0.36%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 5,
+          "originalTCRow": 4
+        },
+        {
+          "candidacyId": "mayor:10002:005",
+          "contestId": "mayor:10002",
+          "ballot": 5,
+          "name": "楊鉯婷",
+          "gender": "女",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 2278,
+          "rate": "0.93%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 6,
+          "originalTCRow": 5
+        }
+      ],
+      "stats": {
+        "registered_voters": 380310,
+        "ballots_cast": 249762,
+        "valid_votes": 245288,
+        "invalid_votes": 4474
+      },
+      "profileWorkbookRow": 3,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10002000000000000.html",
+        "sha256": "231d17509fc5b1f1735782d1fd4c660f297b921711e01b1ffb8e48f4ec25796a",
+        "filename": "TC-10002.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10002000000000000.html",
+        "sha256": "ed05528fb537d4aa34f885c1fefb458edf1cc05ce660af9a2d60580dd681ae9b",
+        "filename": "SC-10002.html"
+      },
+      "townStatsOriginalCount": 12,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10002000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "ed05528fb537d4aa34f885c1fefb458edf1cc05ce660af9a2d60580dd681ae9b"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "花莲县",
+      "contestId": "mayor:10015",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10015:004",
+          "contestId": "mayor:10015",
+          "ballot": 1,
+          "name": "魏嘉賢",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 41013,
+          "rate": "24.51%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 30,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10015:003",
+          "contestId": "mayor:10015",
+          "ballot": 2,
+          "name": "張峻",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 62656,
+          "rate": "37.45%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 31,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:10015:001",
+          "contestId": "mayor:10015",
+          "ballot": 3,
+          "name": "游淑貞",
+          "gender": "女",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 63013,
+          "rate": "37.66%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 32,
+          "originalTCRow": 3
+        },
+        {
+          "candidacyId": "mayor:10015:002",
+          "contestId": "mayor:10015",
+          "ballot": 4,
+          "name": "羅佩秦",
+          "gender": "男",
+          "party": "台湾工党",
+          "originalParty": "台灣工黨",
+          "votes": 620,
+          "rate": "0.37%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 33,
+          "originalTCRow": 4
+        }
+      ],
+      "stats": {
+        "registered_voters": 264472,
+        "ballots_cast": 169944,
+        "valid_votes": 167302,
+        "invalid_votes": 2642
+      },
+      "profileWorkbookRow": 12,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10015000000000000.html",
+        "sha256": "0402289f9359e08d361472065e446d5e4c2ffc834dba2a912166896496be9725",
+        "filename": "TC-10015.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10015000000000000.html",
+        "sha256": "7dc4569470439c31c1711835dda47782a7eae138238f6320f79040f0b2dba31d",
+        "filename": "SC-10015.html"
+      },
+      "townStatsOriginalCount": 13,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10015000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "7dc4569470439c31c1711835dda47782a7eae138238f6320f79040f0b2dba31d"
+      },
+      "sourceVerificationEligible": false
+    },
+    {
+      "county": "台东县",
+      "contestId": "mayor:10014",
+      "candidates": [
+        {
+          "candidacyId": "mayor:10014:003",
+          "contestId": "mayor:10014",
+          "ballot": 1,
+          "name": "李吳穎智",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 1374,
+          "rate": "1.22%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 26,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:10014:002",
+          "contestId": "mayor:10014",
+          "ballot": 2,
+          "name": "陳瑩",
+          "gender": "女",
+          "party": "民主进步党",
+          "originalParty": "民主進步黨",
+          "votes": 40832,
+          "rate": "36.39%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 27,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:10014:004",
+          "contestId": "mayor:10014",
+          "ballot": 3,
+          "name": "王志偉",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 1162,
+          "rate": "1.04%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 28,
+          "originalTCRow": 3
+        },
+        {
+          "candidacyId": "mayor:10014:001",
+          "contestId": "mayor:10014",
+          "ballot": 4,
+          "name": "吳秀華",
+          "gender": "女",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 68845,
+          "rate": "61.35%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 29,
+          "originalTCRow": 4
+        }
+      ],
+      "stats": {
+        "registered_voters": 176528,
+        "ballots_cast": 114833,
+        "valid_votes": 112213,
+        "invalid_votes": 2620
+      },
+      "profileWorkbookRow": 11,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10014000000000000.html",
+        "sha256": "d0389243a96dc90d6618f18f4426411952128c1658da287f4ecbf9d5b85230c7",
+        "filename": "TC-10014.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10014000000000000.html",
+        "sha256": "8de171df913b0f40b4dc8387011b7f60e4e8268fddb212c36f389685d11effad",
+        "filename": "SC-10014.html"
+      },
+      "townStatsOriginalCount": 16,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10014000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "8de171df913b0f40b4dc8387011b7f60e4e8268fddb212c36f389685d11effad"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "金门县",
+      "contestId": "mayor:09020",
+      "candidates": [
+        {
+          "candidacyId": "mayor:09020:005",
+          "contestId": "mayor:09020",
+          "ballot": 1,
+          "name": "張國威",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 1040,
+          "rate": "2.30%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 42,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:09020:003",
+          "contestId": "mayor:09020",
+          "ballot": 2,
+          "name": "李文良",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 13253,
+          "rate": "29.27%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 43,
+          "originalTCRow": 2
+        },
+        {
+          "candidacyId": "mayor:09020:002",
+          "contestId": "mayor:09020",
+          "ballot": 3,
+          "name": "洪和成",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 606,
+          "rate": "1.34%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 44,
+          "originalTCRow": 3
+        },
+        {
+          "candidacyId": "mayor:09020:007",
+          "contestId": "mayor:09020",
+          "ballot": 4,
+          "name": "張火木",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 145,
+          "rate": "0.32%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 45,
+          "originalTCRow": 4
+        },
+        {
+          "candidacyId": "mayor:09020:001",
+          "contestId": "mayor:09020",
+          "ballot": 5,
+          "name": "陳玉珍",
+          "gender": "女",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 28750,
+          "rate": "63.50%",
+          "elected": true,
+          "incumbent": false,
+          "workbookRow": 46,
+          "originalTCRow": 5
+        },
+        {
+          "candidacyId": "mayor:09020:006",
+          "contestId": "mayor:09020",
+          "ballot": 6,
+          "name": "梁文韜",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 763,
+          "rate": "1.69%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 47,
+          "originalTCRow": 6
+        },
+        {
+          "candidacyId": "mayor:09020:004",
+          "contestId": "mayor:09020",
+          "ballot": 7,
+          "name": "黃世團",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 720,
+          "rate": "1.59%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 48,
+          "originalTCRow": 7
+        }
+      ],
+      "stats": {
+        "registered_voters": 121150,
+        "ballots_cast": 46761,
+        "valid_votes": 45277,
+        "invalid_votes": 1484
+      },
+      "profileWorkbookRow": 15,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/09020000000000000.html",
+        "sha256": "a3cdd384305e5c4863469ff89bff61480f03129db080e57c1c7063d76ea686b5",
+        "filename": "TC-09020.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/09020000000000000.html",
+        "sha256": "16c06333acc5ecf0baad81a4d8d5aac92dbda6e2b2f593a9992b9198700ae3ae",
+        "filename": "SC-09020.html"
+      },
+      "townStatsOriginalCount": 6,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/09020000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "16c06333acc5ecf0baad81a4d8d5aac92dbda6e2b2f593a9992b9198700ae3ae"
+      },
+      "sourceVerificationEligible": true
+    },
+    {
+      "county": "连江县",
+      "contestId": "mayor:09007",
+      "candidates": [
+        {
+          "candidacyId": "mayor:09007:001",
+          "contestId": "mayor:09007",
+          "ballot": 1,
+          "name": "王忠銘",
+          "gender": "男",
+          "party": "中国国民党",
+          "originalParty": "中國國民黨",
+          "votes": 4494,
+          "rate": "58.33%",
+          "elected": true,
+          "incumbent": true,
+          "workbookRow": 40,
+          "originalTCRow": 1
+        },
+        {
+          "candidacyId": "mayor:09007:002",
+          "contestId": "mayor:09007",
+          "ballot": 2,
+          "name": "曹爾元",
+          "gender": "男",
+          "party": "无党籍",
+          "originalParty": "無黨籍及未經政黨推薦",
+          "votes": 3211,
+          "rate": "41.67%",
+          "elected": false,
+          "incumbent": false,
+          "workbookRow": 41,
+          "originalTCRow": 2
+        }
+      ],
+      "stats": {
+        "registered_voters": 11679,
+        "ballots_cast": 7926,
+        "valid_votes": 7705,
+        "invalid_votes": 221
+      },
+      "profileWorkbookRow": 14,
+      "seats": 1,
+      "tc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/09007000000000000.html",
+        "sha256": "49844e4ff3ac1fe1560b7e9b9635d15e9917275a6f8d5743f535d000a05e72e9",
+        "filename": "TC-09007.html"
+      },
+      "sc": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/09007000000000000.html",
+        "sha256": "8a203b1ac8439bcf124d189fae51cd1c115bc8fd24603455f28554fc76d376a1",
+        "filename": "SC-09007.html"
+      },
+      "townStatsOriginalCount": 4,
+      "winnerNoticePhysicalPage": 2,
+      "exportGroup": "county",
+      "priorTurnoutSource": {
+        "kind": "official_cec_counting_overview",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/09007000000000000.html",
+        "sourceDate": "2026-12-04",
+        "retrievedOn": "2026-12-07",
+        "sourceTimeLiteral": "12/04 13:02",
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "valid_plus_invalid"
+        ],
+        "sha256": "8a203b1ac8439bcf124d189fae51cd1c115bc8fd24603455f28554fc76d376a1"
+      },
+      "sourceVerificationEligible": true
+    }
+  ],
+  "originalArchive": {
+    "filename": "initial-tc-sc-20261227.zip",
+    "sha256": "04ed6c0bede3da28f43040e2e53e510a72eae19db88564787a9a4eb0165ee229",
+    "files": 44
+  },
+  "metroCandidateExport": {
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=000&dataLevel=C&dataType=tickets&deptCode=000&legisId=00&liCode=0000&prvCode=00&subjectId=C1&themeId=30c6d409ffd4adbb8c006ce93b1527a1&typeId=ELC",
+    "sha256": "2ee1b940c8262af43dd59df2403e9d0cd99a8255fa9f546c165dcec0a646922a",
+    "sheetXmlSha256": "311195720a8e5f4e03b2a806cac57b1ecc8d2af281b6d9fa84029f74bd517ed2",
+    "rows": 23,
+    "filename": "metro-candidate-results-20261227.xlsx"
+  },
+  "metroProfileExport": {
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecProfiles?areaCode=00&cityCode=000&dataLevel=C&dataType=profiles&deptCode=000&legisId=00&liCode=0000&prvCode=00&subjectId=C1&themeId=30c6d409ffd4adbb8c006ce93b1527a1&typeId=ELC",
+    "sha256": "bf2f71ebd167a9e1c2c6ec1f84af29c99628ec1644d571ce046784c9c154cdf2",
+    "sheetXmlSha256": "bcaed9d59c3fe4799780e5ea90ec079724c59b9acdea89384a4586ceef8dad65",
+    "rows": 6,
+    "filename": "metro-profiles-20261227.xlsx"
+  },
+  "kaohsiungPriorOriginal": {
+    "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+    "sha256": "20756234220a7c04848b9054159cd8757dbf037aa566bfb1fe534915495589c3",
+    "page": 1,
+    "table": "縣表8-1",
+    "imageReviewed": true,
+    "stats": [
+      2307917,
+      1484602,
+      1464871,
+      19731
+    ]
+  }
+}

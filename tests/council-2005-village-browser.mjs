@@ -1,7 +1,7 @@
 import {test,before,after} from 'node:test';import assert from 'node:assert/strict';import {chromium} from 'playwright';import {readFile} from 'node:fs/promises';
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8936/';let b;before(async()=>b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH,args:['--no-sandbox','--disable-dev-shm-usage']}));after(()=>b?.close());
 for(const co of ['10001','10007','10014','10020'])test('2005 regional council '+co+' actual village figures and dated map',{timeout:90000},async t=>{
- const s=JSON.parse(await readFile(new URL('../assets/village-elections/2005-council-regional/'+co+'.json',import.meta.url))),maps=Object.keys(s.historicalReferenceScope.unitCodes).length;
+ const s=JSON.parse(await readFile(new URL('../assets/village-elections/2005-council-regional/'+co+'.json',import.meta.url))),maps=Object.keys(s.historicalReferenceScope.unitCodes).length+Object.keys(s.earlyCentralGlyphReference?.unitCodes||{}).length;
  const p=await b.newPage({viewport:{width:co==='10007'?430:1200,height:840}});t.after(()=>p.close());const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/council/2006/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(()=>window.HistoryVillages?.getData()?.shards?.[0]?.year===2005);
  const d=await p.evaluate(co=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get(co);return [d.units.length,d.matches.size,g?.status,g?.exactElectionDayBoundary]},co);assert.equal(d[0],s.units.length);assert.equal(d[1],maps);assert.equal(d[2],maps?'historical_reference':'boundary_pending');
