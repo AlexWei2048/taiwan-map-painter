@@ -1,10 +1,10 @@
 # 数据完整性审计
 
-数据基准：`c198f4b283349e015a37491eae148afe6e21ab3d`。行数为任务记录数，非缺失候选人总数。
+数据基准：`20ff4515ec4bad9753642c9559ecc9488025dc7b`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
-- unverified: 805
+- unverified: 802
 - conflict: 50
 - partial: 239
 - missing: 848
@@ -18,10 +18,10 @@
 
 ## 字段
 
-- incumbent_at_election: 600
+- incumbent_at_election: 599
 - candidate_results: 246
-- party: 177
-- gender: 149
+- party: 176
+- gender: 148
 - council_town_returns: 134
 - source_verification: 121
 - independent_roster: 78
