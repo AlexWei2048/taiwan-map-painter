@@ -8,6 +8,20 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
  const o=await H.loadEarlyLocalCoverage('mayor',1989,norm,read),cs=o.all.earlyMayor1989,records=M.records(cs,norm);
  assert.equal(cs.length,21);assert.equal(records.length,69);
  const restored=JSON.parse(JSON.stringify(cs)),changes=[];
+ for(const [region,names,parties,codes,page] of [
+  ['臺北縣',['陳進炮','王精明','卓定俊','李錫錕','李華京','尤清'],['無黨籍','無黨籍','中國復興黨','中國國民黨','無黨籍','民主進步黨'],['','','復提','國提','','民提'],118],
+  ['新竹市',['施性融','施姬美','林聖崇','童勝男'],['民主進步黨','無黨籍','無黨籍','中國國民黨'],['民提','','','國提'],121]
+ ]){
+  const xs=restored.find(x=>x.county===region).candidates;
+  assert.equal(xs.length,names.length);
+  for(const [i,x] of xs.entries()){
+   assert.deepEqual([x.name,x.number,x.gender,x.party],[names[i],i+1,x.name==='施姬美'?'女':'男',parties[i]]);
+   assert.deepEqual(x.nominationEvidence,{source:'sources/history-expansion/mayor-1989-taipei-hsinchu-table1.json',page,code:codes[i],definitionPage:123});
+   delete x.nominationEvidence;
+   if(region==='臺北縣'){x.number=null;x.party=null;if(i!==5)x.gender=null;}
+   else if(i===1||i===2)x.party=null;
+  }
+ }
  for(const [county,name,party,evidence] of [
   ['高雄縣','蔡明耀','無黨籍',{source:'sources/history-expansion/mayor-kaohsiung-1989-nomination.json',asPrinted:'無黨籍(脫黨)'}],
   ['澎湖縣','王乾同','中國國民黨',{source:'sources/history-expansion/mayor-penghu-1989-nomination.json',page:142}]
@@ -31,7 +45,7 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
   assert.equal(c.incumbentEvidence.source,source);assert.equal(c.incumbentEvidence.officeHolder,r.holder);delete c.incumbentEvidence;delete c.publishedStudyFields;
  }
  assert.equal(changes.length,7);assert.deepEqual(restored,baseline);
- for(const [label,n] of [['号次',69],['性别',68],['现任身份',67],['正式当选人',21],['推荐政党',55]])assert.equal(o.all.metrics.find(m=>m.label===label).complete,n);
+ for(const [label,n] of [['号次',69],['性别',68],['现任身份',67],['正式当选人',21],['推荐政党',60]])assert.equal(o.all.metrics.find(m=>m.label===label).complete,n);
  assert.equal(records.filter(c=>c.elected===true).length,21);assert.equal(records.filter(c=>c.incumbent===false).length,62);
  assert.deepEqual(cs.flatMap(c=>c.candidates.filter(x=>x.incumbent===null).map(x=>[c.county,x.name])),[['桃園縣','曾宗振'],['雲林縣','呂耀旒']]);
 });

@@ -5108,6 +5108,62 @@ function appendChiayi1989NominationConflict(out,p,norm=defaultNorm){
 // party records, including independent status, and require exact agreement.
 const khMayorProofPath='sources/history-expansion/mayor-kaohsiung-1989-nomination.json';
 const khTownProofPath='sources/history-expansion/township-kaohsiung-1990-official.json';
+const table1Mayor1989Path='sources/history-expansion/mayor-1989-taipei-hsinchu-table1.json';
+function reconcileTaipeiHsinchu1989(out,p,norm){
+ const expected=[["臺北縣",118,1,"陳進炮","男",10889,""],["臺北縣",118,2,"王精明","男",6806,""],["臺北縣",118,3,"卓定俊","男",6842,"復提"],["臺北縣",118,4,"李錫錕","男",622248,"國提"],["臺北縣",118,5,"李華京","男",11323,""],["臺北縣",118,6,"尤清","男",626333,"民提"],["新竹市",121,1,"施性融","男",42897,"民提"],["新竹市",121,2,"施姬美","女",12744,""],["新竹市",121,3,"林聖崇","男",2973,""],["新竹市",121,4,"童勝男","男",76456,"國提"]];
+ const bad=()=>{throw Error('1989台北县、新竹市表1提名与原件核对未通过')};
+ if(out.year!==1989||out.office!=='mayor'||p?.office!=='mayor'||p.year!==1989||p.date!=='1989-12-02'||p.nature!=='regular'||
+    p.study?.definitionPage!==123||p.study.definition!=='印117–123：表1提名一列的空格由作者明确界定为自行参选。仅逐行使用该表列定义，不适用于公报、市志或其他空栏，也不采用研究模型的二分法。'||p.study.sha256!=='26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f'||
+    p.study.url!=='https://jestw.nccu.edu.tw/uploads/paper/tw/1994%20%E4%BD%95%E9%87%91%E9%8A%98%E3%80%88%E5%80%99%E9%81%B8%E4%BA%BA%E5%8B%9D%E9%81%B8%E5%9B%A0%E7%B4%A0%E5%88%86%E6%9E%90%E6%A8%A1%E5%9E%8B%E5%88%9D%E6%8E%A2%EF%BC%9A%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%B8%A3%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E7%9A%84%E5%80%8B%E6%A1%88%E7%A0%94%E7%A9%B6%E3%80%89.pdf'||JSON.stringify(p.rows)!==JSON.stringify(expected)||
+    JSON.stringify(p.sources)!==JSON.stringify([taipei1989BulletinPath,taipeiMayor1989OriginalPath,mayorHsinchuAdjudicationsPath]))bad();
+ const names={'復提':'中國復興黨','國提':'中國國民黨','民提':'民主進步黨','':'無黨籍'};
+ const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+ const metric=(e,label)=>e.metrics.find(m=>m.label===label);
+ for(const [name,counts,holder] of [['臺北縣',[1771296,1319949,1284441,35508],'林豐正'],['新竹市',[198937,139340,135070,4270],'任富勇']]){
+  const tp=name==='臺北縣',rows=p.rows.filter(r=>r[0]===name);
+  const e=out.counties.find(x=>x.earlyMayor1989?.[0]?.county===name),d=e?.earlyMayor1989[0];
+  if(!e||e.status!=='partial_verified'||e.verificationStatus==='conflict'||e.dataStatus==='conflict'||e.partialArchives||
+    e.earlyAuditGaps.some(g=>g.status==='conflict')||e.metrics.some(m=>m.group==='core'&&m.complete!==m.total))continue;
+  const roster=metric(e,'已存候选人'),pm=metric(e,'推荐政党');
+  if(e.contests!==1||e.candidates!==rows.length||d.candidates.length!==rows.length||!out.all.earlyMayor1989.includes(d)||
+    !e.verificationReports.includes(tp?taipeiMayor1989OriginalPath:mayorHsinchuAdjudicationsPath)||
+    (tp&&(!e.rosterVerified||!e.verificationReports.includes(taipei1989BulletinPath)||e.towns!==29||e.townRows!==174))||
+    roster?.complete!==rows.length||(roster.total!=null&&roster.total!==rows.length)||pm?.complete!==(tp?3:2)||pm.total!==rows.length||
+    fields.some((f,i)=>d[f]!==counts[i])||d.valid_votes+d.invalid_votes!==d.ballots_cast||d.sourceVoteSum!==d.valid_votes||
+    rows.reduce((s,r)=>s+r[5],0)!==d.valid_votes)bad();
+  const patches=rows.map(([,page,number,person,gender,votes,code],i)=>{
+   const x=d.candidates[i],party=names[code];
+   if(x.name!==person||x.votes!==votes||x.elected!==(number===rows.length)||x.incumbent!==false||
+      x.incumbentEvidence?.officeHolder!==holder||x.number!=null&&x.number!==number||x.gender!=null&&x.gender!==gender||
+      x.party!=null&&x.party!==party)bad();
+   if(tp){
+    const a=e.mayorTaipeiTownArchive?.candidates[i];
+    if(a?.name!==person||a.votes!==votes||a.number!==number||a.gender!==gender||a.elected!==x.elected||
+       a.printed_nomination!==(code?party:'無'))bad();
+   }else if(x.number!==number||x.gender!==gender||x.source_review!==mayorHsinchuAdjudicationsPath||
+     x.source_party_as_printed!==(code?party+'推薦':null))bad();
+   return {x,number,gender,party,nominationEvidence:{source:table1Mayor1989Path,page,code,definitionPage:123}};
+  });
+  for(const {x,...data} of patches)Object.assign(x,data);
+  const count=rows.filter(r=>r[6]==='').length;
+  for(const a of [e,out.all]){
+   const m=metric(a,'推荐政党');
+   if(m.complete+count>m.total)bad();
+   m.complete+=count;
+   a.verificationReports=[...new Set([...a.verificationReports,table1Mayor1989Path])];
+   a.coverageNotes=a.coverageNotes.map(n=>n.replace('候选人号次、性别及三项正式推荐按同届公报，现任待核。','候选人号次、性别及三项正式推荐按同届公报。').replace('未公布有效或无效票，不以次级候选人总票反推，候选人姓名异文仍保留。','有效和无效票另据市志核实。').replace('两空白推荐栏及现任身份不推断；','市志原空栏保留，参选身份另据表1及其说明核定；'));
+   a.coverageNotes.push((tp?'原台北县公报及29乡镇结果':'新竹市志印877–879登记和结果表')+'与何金铭表1印'+rows[0][1]+'页逐人核对。按印123页对该表提名栏的明确定义，'+count+'人自行参选，显示为无党籍。原件栏位原样保留。');
+  }
+  roster.total=rows.length;e.rosterVerified=e.rosterCountVerified=true;e.status='core';
+  e.evidenceDimensions={...e.evidenceDimensions,roster:true};
+  e.metrics.push({group:'core',label:'名册、参选身份、得票及当选逐人对账',complete:rows.length,total:rows.length});
+  e.coverageNotes=e.coverageNotes.filter(n=>n!=='完整候选人名录及官方票表待核。'&&!n.startsWith('现有票表来自二手资料'));
+  e.centralEarlySections=[...(e.centralEarlySections||[]),{title:'1989年县市长参选身份核对',headers:['号次','姓名','参选身份','得票'],
+   rows:patches.map(({x})=>[x.number,norm(x.name),norm(x.party),x.votes]),
+   links:[['表1逐人记录',p.study.url+'#page='+(tp?8:11)],['提名栏定义',p.study.url+'#page=13']]}];
+ }
+ return out;
+}
 function verifyKhMayor(out,proof){
  const entry=out.counties.find(e=>e.county==='原高雄县'),d=entry?.earlyMayor1989?.[0];
  const rows=[['蔡明耀','無黨籍(脫黨)',21359,false],['陳義秋','中國國民黨',211690,false],['余陳月瑛','民主進步黨',299713,true]];
@@ -5274,7 +5330,7 @@ async function loadEarlyLocalCoverage(office,year,norm=defaultNorm,fetch=root.fe
  if(year===1989&&office==='council'){const [k,t,p]=await Promise.all([kaohsiungCity1989Path,taipeiCity1989Path,city1989RosterPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1989市议员档案读取失败');return r.json();}));return appendInitial1989QuotaProvenance(appendEarlyQuotaEvidence(appendTaipei1989Turnout(council1989Coverage(k,t,p),await (async()=>{const r=await fetch('sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json',{cache:'no-cache'});if(!r.ok)throw Error('1989台北市实投公告读取失败');return r.json();})(),t),await read(earlyQuotaPath),k.districts,norm),await read(original1989QuotaPath),norm);}
 if(year===1990&&office==='council'){const sources=await Promise.all([yilanCouncil1990Path,taipeiCouncil1990Path,kaohsiungCouncil1990Path,taipeiCouncil1990ResultsPath,penghu1990ChroniclePath,keelungEarlyYearbookPath,tainanEarlyYearbookPath,keelung1990WinnersPath,taitung1990ChroniclePath,tainan1990CouncilTermRosterPath,changhuaEarlyPath,miaoliEarlyPath,hsinchuCity1990CouncilPath,chiayiCity1990CouncilPath,hualien1990CouncilPath,nantou1990ResearchPath,yunlin1990ResearchPath,taoyuanEarlyPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990县议员原件读取失败');return r.json();}));return appendTaichung1990Followup(appendPenghu1990Gender(appendNantou1990CountyProfile(appendHsinchu1990Returns(appendPenghu1990Period(appendCentralEarly(appendTaoyuanEarly(council1990Coverage(sources[0],sources[1],norm,sources[2],sources[3],sources[4],sources[5],sources[6],sources[7],sources[8],sources[9],sources[10],sources[11],sources[12],sources[13],sources[14],sources[15],sources[16]),sources[17],null,norm),central,hl,w,null,norm),await read(penghu1990PeriodPath),norm,await read(penghu1990ReviewedPath)),await read(hsinchu1990ReturnsPath),await read(hsinchu1990EvidencePath),norm),await read(nantouCouncilYearbookPath),norm),await read(penghu1990GenderPath),norm),await read(taichung1990TownFollowupPath),central,null,norm);}
 if(year===1990&&office==='township'){const [t,y,p,d,c,m,u,v]=await Promise.all([taipeiTownship1990Path,yilanTownship1990Path,penghu1990ChroniclePath,taitung1990ChroniclePath,changhuaEarlyPath,miaoliEarlyPath,yunlin1990ResearchPath,taoyuanEarlyPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990乡镇市长原件读取失败');return r.json();}));return appendKhTown(appendYunlin1990Douliu(appendTaichung1990Followup(appendNantou1990TownshipYearbook(appendKinmen1990Partial(appendLienchiang1990Returns(appendYunlin1990Followup(appendYunlin1990FourTowns(appendPenghu1990Period(appendEastDaren1990(appendEastCityTown(appendEastLocal(appendCentralEarly(appendTaoyuanEarly(township1990Coverage(t,y,norm,p,d,c,m,u),v,null,norm),central,hl,w,null,norm),east[0],east[1],null,norm),await read(eastCityTownPath),norm),await read(eastDaren1990Path),norm),await read(penghu1990PeriodPath),norm,await read(penghu1990ReviewedPath)),await read(yunlin1990FourTownPath),norm),await read(yunlin1990FollowupPath),norm),await read(lienchiang1990Path),norm,await read(lienchiang1990GenderPath),await read(lienchiang1990ElectoratePath)),await read(kinmen1990PartialPath),norm),await read(nantou1990TownshipPath),norm),await read(taichung1990TownFollowupPath),central,await read(taichung1990WaipuPath),norm),await read(yunlin1990DouliuPath),norm),await read(khTownProofPath),norm);}
-if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath,pingtungMayor1989Path,incumbentMayor1989Path,penghuMayorChroniclePath,mayor1989LocalWinnerPath,mayor1989FinalWinnerPath,keelungEarlyYearbookPath,tainanEarlyYearbookPath,changhuaEarlyPath,miaoliEarlyPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok||!g.ok||!i.ok||!h.ok||!l.ok||!f.ok||!b.ok||!n.ok||!c.ok||!m.ok)throw Error('1989历史档案读取失败');const raw=await r.json(),hs=await read(mayorHsinchuAdjudicationsPath),nt=await read(nantouExecutiveYearbookPath),snapshot=adjudicateTainanMayor1989Name(adjudicateNantouMayor1989(adjudicateHsinchuMayor1989(raw,hs),nt),await read(mayorTainan1989NamePath)),extra=await fetch(taoyuanEarlyPath,{cache:'no-cache'});if(!extra.ok)throw Error('桃园早期档案读取失败');return verifyPenghuMayor(verifyKhMayor(reconcileMayor1989Rosters(appendMayor1989TaoyuanGender(appendMayor1989VariantFields(appendMayor1989RemainingTenureReview(appendMayor1989TenureReview(appendChiayi1989NominationConflict(appendMayor1989StudyFields(appendNantouMayor1989Profile(appendHsinchuMayor1989Review(appendEastLocal(appendCentralEarly(appendTaoyuanEarly(earlyLocalCoverage(snapshot,office,norm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json(),await g.json(),await i.json(),await h.json(),await l.json(),await f.json(),await b.json(),await n.json(),await c.json(),await m.json()),await extra.json(),snapshot,norm),central,hl,w,snapshot,norm),east[0],east[1],snapshot,norm),hs,norm),nt,norm),await read(mayor1989StudyPath),norm),await read(mayor1989ChiayiNominationPath),norm),await read(mayor1989TenurePath),norm),await read(mayor1989RemainingTenurePath),norm),await read(mayor1989VariantPath),norm),await read(mayor1989TaoyuanGenderPath),norm),central),await read(khMayorProofPath)),await read(penghuNominationPath));}
+if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath,pingtungMayor1989Path,incumbentMayor1989Path,penghuMayorChroniclePath,mayor1989LocalWinnerPath,mayor1989FinalWinnerPath,keelungEarlyYearbookPath,tainanEarlyYearbookPath,changhuaEarlyPath,miaoliEarlyPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok||!g.ok||!i.ok||!h.ok||!l.ok||!f.ok||!b.ok||!n.ok||!c.ok||!m.ok)throw Error('1989历史档案读取失败');const raw=await r.json(),hs=await read(mayorHsinchuAdjudicationsPath),nt=await read(nantouExecutiveYearbookPath),snapshot=adjudicateTainanMayor1989Name(adjudicateNantouMayor1989(adjudicateHsinchuMayor1989(raw,hs),nt),await read(mayorTainan1989NamePath)),extra=await fetch(taoyuanEarlyPath,{cache:'no-cache'});if(!extra.ok)throw Error('桃园早期档案读取失败');return reconcileTaipeiHsinchu1989(verifyPenghuMayor(verifyKhMayor(reconcileMayor1989Rosters(appendMayor1989TaoyuanGender(appendMayor1989VariantFields(appendMayor1989RemainingTenureReview(appendMayor1989TenureReview(appendChiayi1989NominationConflict(appendMayor1989StudyFields(appendNantouMayor1989Profile(appendHsinchuMayor1989Review(appendEastLocal(appendCentralEarly(appendTaoyuanEarly(earlyLocalCoverage(snapshot,office,norm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json(),await g.json(),await i.json(),await h.json(),await l.json(),await f.json(),await b.json(),await n.json(),await c.json(),await m.json()),await extra.json(),snapshot,norm),central,hl,w,snapshot,norm),east[0],east[1],snapshot,norm),hs,norm),nt,norm),await read(mayor1989StudyPath),norm),await read(mayor1989ChiayiNominationPath),norm),await read(mayor1989TenurePath),norm),await read(mayor1989RemainingTenurePath),norm),await read(mayor1989VariantPath),norm),await read(mayor1989TaoyuanGenderPath),norm),central),await read(khMayorProofPath)),await read(penghuNominationPath)),await read(table1Mayor1989Path),norm);}
  throw Error('早期地方选举范围错误');
 }
 
