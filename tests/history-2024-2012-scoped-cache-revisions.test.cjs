@@ -12,7 +12,7 @@ test('40 exact independently revised ballot shards and four historical geometry 
  a.equal((ui.match(/assets\/village-geography\.json\?v=[^'"]+2012-four-county-old-glyph65-v1/g)||[]).length,2);
  const seen=[],pre=[],doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{seen.push(n.src);n.onload()}}},files=["history-village-core.js","history-villages.js","history-coverage.js","history-local.js","history-by-election-core.js","history-by-election-ui.js"];
  L.domScriptPreloader(doc)(files);for(const f of files)await L.domScriptLoader(doc)(f);a.deepEqual(pre,seen);
- const suffixes=["-2012-four-county-old-glyph65-v1","-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1","-yilan2005-d8-post-election-v1-research-context-20261227-v1","-yunlin1994-liao-career-v1","-research-context-20261227-v1","-research-context-20261227-v1"];
+ const suffixes=["-2012-four-county-old-glyph65-v1","-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1","-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2","-yunlin1994-liao-career-v1","-research-context-20261227-v1","-research-context-20261227-v1"];
  seen.forEach((url,i)=>a.ok(url.endsWith(suffixes[i]),url));
- const entries=['index.html','map-v60.html'].map(p=>fs.readFileSync(p,'utf8').match(/history-loader[.]js[?]v=([^"']+)/)[1]);a.equal(entries[0],entries[1]);a.ok(entries[0].endsWith('-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1'));
+ const entries=['index.html','map-v60.html'].map(p=>fs.readFileSync(p,'utf8').match(/history-loader[.]js[?]v=([^"']+)/)[1]);a.equal(entries[0],entries[1]);a.ok(entries[0].endsWith('-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2'));
 });

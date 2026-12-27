@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "scope": "Yilan 2005 D8 post-election events user-visible official source link; no data or coverage result revision",
+  "parent": "85b769f4337afb2f6849e6f4b2e59d8febfdc018",
+  "originalCoverageBlob": "1379ac1f60e1fdf557175dbde3bcbb26ce400c6f",
+  "newCoverageBlob": "0a1170e493886cb4135897972dd8e957c8af89e2",
+  "changedToken": {
+    "before": "Number(y)",
+    "after": "Number(year)"
+  },
+  "reversal": "Exact content reversal",
+  "test": {
+    "old": "ReferenceError: y is not defined",
+    "fixed": "Actual verificationReports source block evaluated in V8, official PDF link displayed; 4 negative fixtures preserved",
+    "browser": "Existing browser scenario not changed; actual CI rerun required",
+    "cache": "Actual domScriptPreloader/domScriptLoader replay succeeded: 6 independent suffixes, exact preloader/loader URLs, both HTML entrances exact equal"
+  },
+  "priorScopedProofs": [
+    "reports/research-handoffs/20261227-yilan-post-election-coverage-exact-main-rebase.json",
+    "reports/research-handoffs/20261227-yilan-post-election-rebase-guard-replay.json",
+    "reports/research-handoffs/20261227-held16-assembly-coverage-mainchat-compatibility.json"
+  ],
+  "scopePins": "All original fixed heads, old exact scope pins and prior proof conditions remain required. Only coverage UI link guard changed; no metric, original results, event values, archive/source or status changes.",
+  "cacheSuffix": "-yilan2005-link-year-guard-v2"
+}
