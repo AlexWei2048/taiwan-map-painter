@@ -97,7 +97,7 @@
 | 1994-council-regional | 901 | 901 | 0 | 0 | 20564 | 600 | 0 |
 | 2006-council-regional | 908 | 908 | 0 | 0 | 14557 | 731 | 0 |
 | 1991-national-assembly-regional | 13 | 6 | 7 | 0 | 39 | 6 | 0 |
-| 1993-mayor-regional | 6513 | 6506 | 7 | 0 | 24411 | 2760 | 0 |
+| 1993-mayor-regional | 6513 | 6506 | 7 | 0 | 24411 | 2771 | 0 |
 | 2001-legislative-mountain | 412 | 391 | 21 | 0 | 4944 | 332 | 0 |
 | 2001-legislative-plains | 372 | 351 | 21 | 0 | 3348 | 295 | 0 |
 | 2004-president-regional | 7772 | 7732 | 27 | 13 | 15544 | 5224 | 0 |

@@ -1,0 +1,1214 @@
+{
+  "schemaVersion": 1,
+  "base": "110f281d3ec78630c092721333a5676570d3f138",
+  "year": 1993,
+  "electionDate": "1993-11-27",
+  "exactElectionDayBoundary": false,
+  "scope": "1993县长6乡11村；原始票统计不改，2011历史参考非法定边界",
+  "priorGeometryEvidence": {
+    "file": "reports/research-handoffs/20261227-1994-provincial-glyph22/proof.json",
+    "sha256": "bff4fc8e55c68d7ea08670c03177d7902bd1d1ef5e7fb6aba72fa9ea16f1dcef"
+  },
+  "sources": {
+    "10001": {
+      "priorSourceProof": "reports/research-handoffs/20261223-1993-mayor-six-county/proof.json",
+      "originals": [
+        {
+          "pin": [
+            "taiwanvotes",
+            "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_1993_%E8%87%BA%E5%8C%97%E7%B8%A3.csv?v=20261222132123",
+            "cdc0635cad50b546777c79335992ae16135569421798b465f42c1fe9f6d6a8ee"
+          ],
+          "bytes": 485582,
+          "httpStatus": 200
+        },
+        {
+          "pin": [
+            "nccu-village-direct",
+            "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=N9AA;I%3E:89888989",
+            "d4e7e6c3999084c17276856b05326740bf380d8ad20e34e63729247e0d1e56d4"
+          ],
+          "bytes": 28864,
+          "httpStatus": 200
+        },
+        {
+          "pin": [
+            "nccu-village-direct-12",
+            "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=N9AA;I%3E:8988899:",
+            "6b96d0efa287c66eb6bb6f864e6a83df24d0ef1d4b2cfbe089c37699d828d73b"
+          ],
+          "bytes": 10124,
+          "httpStatus": 200
+        },
+        {
+          "pin": [
+            "nccu-village-direct-28",
+            "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=N9AA;I%3E:898889:%40",
+            "3dee77227f63a3ad1b975f2ea26398a45308c48dc5867828337f00976d0712cf"
+          ],
+          "bytes": 3814,
+          "httpStatus": 200
+        }
+      ],
+      "towns": {
+        "板橋市": {
+          "units": 100,
+          "votesCompared": 500,
+          "statisticsCompared": 400,
+          "formalParent": {
+            "formalParentTown": "板桥市",
+            "units": 100,
+            "stats": [
+              329799,
+              224107,
+              220697,
+              3410
+            ],
+            "votes": {
+              "1": 1476,
+              "2": 113742,
+              "3": 31849,
+              "4": 69802,
+              "5": 3828
+            },
+            "sameRoster": false
+          }
+        },
+        "瑞芳鎮": {
+          "units": 33,
+          "votesCompared": 165,
+          "statisticsCompared": 132,
+          "formalParent": {
+            "formalParentTown": "瑞芳镇",
+            "units": 33,
+            "stats": [
+              36544,
+              22023,
+              21677,
+              346
+            ],
+            "votes": {
+              "1": 185,
+              "2": 9269,
+              "3": 1923,
+              "4": 10160,
+              "5": 140
+            },
+            "sameRoster": true
+          }
+        },
+        "萬里鄉": {
+          "units": 10,
+          "votesCompared": 50,
+          "statisticsCompared": 40,
+          "formalParent": {
+            "formalParentTown": "万里乡",
+            "units": 10,
+            "stats": [
+              13101,
+              8466,
+              8368,
+              98
+            ],
+            "votes": {
+              "1": 61,
+              "2": 4222,
+              "3": 681,
+              "4": 3343,
+              "5": 61
+            },
+            "sameRoster": false
+          }
+        }
+      },
+      "derivedZeroOriginal": [
+        [
+          "nccu:1993:10001:817e0b1b433d1a15d4d8",
+          [
+            "瑞芳鎮",
+            "弓橋里",
+            "10001120",
+            "瑞芳镇",
+            [
+              349,
+              191,
+              191,
+              0
+            ],
+            [
+              [
+                "1993-mayor:台北县:regional:台北县:1",
+                2
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:2",
+                87
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:3",
+                12
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:4",
+                90
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:5",
+                0
+              ]
+            ],
+            "derived_from_printed_cast_minus_valid",
+            "--",
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        [
+          "nccu:1993:10001:870929606de66fcb2730",
+          [
+            "瑞芳鎮",
+            "碩仁里",
+            "10001120",
+            "瑞芳镇",
+            [
+              106,
+              61,
+              61,
+              0
+            ],
+            [
+              [
+                "1993-mayor:台北县:regional:台北县:1",
+                3
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:2",
+                19
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:3",
+                5
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:4",
+                34
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:5",
+                0
+              ]
+            ],
+            "derived_from_printed_cast_minus_valid",
+            "--",
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        [
+          "nccu:1993:10001:d6b5b38ead9ee671417f",
+          [
+            "萬里鄉",
+            "溪底村",
+            "10001280",
+            "万里乡",
+            [
+              486,
+              284,
+              284,
+              0
+            ],
+            [
+              [
+                "1993-mayor:台北县:regional:台北县:1",
+                1
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:2",
+                171
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:3",
+                13
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:4",
+                99
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:5",
+                0
+              ]
+            ],
+            "derived_from_printed_cast_minus_valid",
+            "--",
+            null,
+            null,
+            null,
+            null
+          ]
+        ]
+      ]
+    },
+    "10007": {
+      "priorSourceProof": "reports/research-handoffs/20261223-1993-mayor-six-county/proof.json",
+      "originals": [
+        {
+          "pin": [
+            "taiwanvotes",
+            "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_1993_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv?v=20261222132123",
+            "db027d48a4470b5fb8fef771d3ad9681cacea7b36d65eef91b69712e55f34e48"
+          ],
+          "bytes": 260790,
+          "httpStatus": 200
+        },
+        {
+          "pin": [
+            "nccu-village-direct-15",
+            "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=N9AA;I%3E:8?888?9=",
+            "86903442fd644f292a1a1fe8874b4150a272939ec41473f7158b3bc1c437f721"
+          ],
+          "bytes": 6565,
+          "httpStatus": 200
+        }
+      ],
+      "towns": {
+        "埔心鄉": {
+          "units": 20,
+          "votesCompared": 80,
+          "statisticsCompared": 80,
+          "formalParent": {
+            "formalParentTown": "埔心乡",
+            "units": 20,
+            "stats": [
+              21827,
+              16211,
+              15969,
+              242
+            ],
+            "votes": {
+              "1": 7860,
+              "2": 459,
+              "3": 213,
+              "4": 7437
+            },
+            "sameRoster": true
+          }
+        }
+      },
+      "derivedZeroOriginal": []
+    },
+    "10009": {
+      "priorSourceProof": "reports/research-handoffs/20261223-1993-mayor-sixteen-county/proof.json",
+      "originals": [
+        {
+          "pin": [
+            "taiwanvotes",
+            "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_1993_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv?v=20261222132123",
+            "602294157277103f5f4efb91ade3a155df34c53af8ba11cfe217c0e8f4f0346d"
+          ],
+          "bytes": 121849,
+          "httpStatus": 200
+        },
+        {
+          "pin": [
+            "nccu-village-direct-18",
+            "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=N9AA;I%3E:8A888A9%40",
+            "8064335f6870d5fcef9857aa34b726287c0d717a2605a4a7d4405d1b4ca8f886"
+          ],
+          "bytes": 6827,
+          "httpStatus": 200
+        }
+      ],
+      "towns": {
+        "四湖鄉": {
+          "units": 21,
+          "votesCompared": 63,
+          "statisticsCompared": 84,
+          "formalParent": {
+            "formalParentTown": "四湖乡",
+            "units": 21,
+            "stats": [
+              23335,
+              11282,
+              11100,
+              182
+            ],
+            "votes": {
+              "1": 366,
+              "2": 4486,
+              "3": 6248
+            },
+            "sameRoster": true
+          }
+        }
+      },
+      "derivedZeroOriginal": []
+    },
+    "10011": {
+      "priorSourceProof": "reports/research-handoffs/20261223-1993-mayor-six-county/proof.json",
+      "originals": [
+        {
+          "pin": [
+            "taiwanvotes",
+            "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_1993_%E8%87%BA%E5%8D%97%E7%B8%A3.csv?v=20261222132123",
+            "bbf5b3e7e6dd020dba95adb9535adda336dfe4a64a87b745a104873211b9acd1"
+          ],
+          "bytes": 171331,
+          "httpStatus": 200
+        },
+        {
+          "pin": [
+            "nccu-village-direct-14",
+            "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=N9AA;I%3E:9988999%3C",
+            "4ac55878ecf78d2e444870f28cc9740ac5d7af661f1cb92920432ca370b06a76"
+          ],
+          "bytes": 4438,
+          "httpStatus": 200
+        }
+      ],
+      "towns": {
+        "西港鄉": {
+          "units": 12,
+          "votesCompared": 36,
+          "statisticsCompared": 48,
+          "formalParent": {
+            "formalParentTown": "西港乡",
+            "units": 12,
+            "stats": [
+              16145,
+              12486,
+              12348,
+              138
+            ],
+            "votes": {
+              "1": 4585,
+              "2": 610,
+              "3": 7153
+            },
+            "sameRoster": true
+          }
+        }
+      },
+      "derivedZeroOriginal": []
+    }
+  },
+  "shards": {
+    "10001:1993-mayor-regional": {
+      "electionDate": "1993-11-27",
+      "version": "atlas-segis-201101-1993-mayor-bracketed-rosters",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1994-governor-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1994省长历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10001-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json",
+      "extraSHA256": "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568",
+      "rows": [
+        {
+          "unit": {
+            "id": "nccu:1993:10001:56dc106be580f1b87e01",
+            "county": "台北县",
+            "countyOfficial": "臺北縣",
+            "countyCode": "10001",
+            "town": "板桥市",
+            "townOfficial": "板橋市",
+            "formalParentTown": "板桥市",
+            "townCode": "10001010",
+            "name": "公馆里",
+            "nameOfficial": "公館里",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "臺北縣|板橋市",
+            "districtCode": "00",
+            "contestId": "1993-mayor:台北县:regional:台北县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 3097,
+              "ballots_cast": 2246,
+              "valid_votes": 2207,
+              "invalid_votes": 39
+            },
+            "votes": [
+              [
+                "1993-mayor:台北县:regional:台北县:1",
+                16
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:2",
+                1179
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:3",
+                264
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:4",
+                679
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:5",
+                69
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10001010021"
+        },
+        {
+          "unit": {
+            "id": "nccu:1993:10001:9319c389d21f00336e7f",
+            "county": "台北县",
+            "countyOfficial": "臺北縣",
+            "countyCode": "10001",
+            "town": "瑞芳镇",
+            "townOfficial": "瑞芳鎮",
+            "formalParentTown": "瑞芳镇",
+            "townCode": "10001120",
+            "name": "濂新里",
+            "nameOfficial": "濂新里",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "臺北縣|瑞芳鎮",
+            "districtCode": "00",
+            "contestId": "1993-mayor:台北县:regional:台北县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 408,
+              "ballots_cast": 228,
+              "valid_votes": 226,
+              "invalid_votes": 2
+            },
+            "votes": [
+              [
+                "1993-mayor:台北县:regional:台北县:1",
+                3
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:2",
+                103
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:3",
+                14
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:4",
+                105
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:5",
+                1
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10001120027"
+        },
+        {
+          "unit": {
+            "id": "nccu:1993:10001:23833b0eedac45d6d47e",
+            "county": "台北县",
+            "countyOfficial": "臺北縣",
+            "countyCode": "10001",
+            "town": "瑞芳镇",
+            "townOfficial": "瑞芳鎮",
+            "formalParentTown": "瑞芳镇",
+            "townCode": "10001120",
+            "name": "濂洞里",
+            "nameOfficial": "濂洞里",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "臺北縣|瑞芳鎮",
+            "districtCode": "00",
+            "contestId": "1993-mayor:台北县:regional:台北县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 853,
+              "ballots_cast": 517,
+              "valid_votes": 509,
+              "invalid_votes": 8
+            },
+            "votes": [
+              [
+                "1993-mayor:台北县:regional:台北县:1",
+                7
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:2",
+                170
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:3",
+                61
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:4",
+                269
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:5",
+                2
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10001120028"
+        },
+        {
+          "unit": {
+            "id": "nccu:1993:10001:0f69e5ba8ca248ca322e",
+            "county": "台北县",
+            "countyOfficial": "臺北縣",
+            "countyCode": "10001",
+            "town": "万里乡",
+            "townOfficial": "萬里鄉",
+            "formalParentTown": "万里乡",
+            "townCode": "10001280",
+            "name": "崁脚村",
+            "nameOfficial": "崁腳村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "臺北縣|萬里鄉",
+            "districtCode": "00",
+            "contestId": "1993-mayor:台北县:regional:台北县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 572,
+              "ballots_cast": 389,
+              "valid_votes": 384,
+              "invalid_votes": 5
+            },
+            "votes": [
+              [
+                "1993-mayor:台北县:regional:台北县:1",
+                4
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:2",
+                216
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:3",
+                31
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:4",
+                132
+              ],
+              [
+                "1993-mayor:台北县:regional:台北县:5",
+                1
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10001280008"
+        }
+      ]
+    },
+    "10007:1993-mayor-regional": {
+      "electionDate": "1993-11-27",
+      "version": "atlas-segis-201101-1993-mayor-bracketed-rosters",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1994-governor-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1994省长历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10007-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": null,
+      "extraSHA256": null,
+      "rows": [
+        {
+          "unit": {
+            "id": "nccu:1993:10007:90ddbc06b562b5c410fa",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "formalParentTown": "埔心乡",
+            "townCode": "10007150",
+            "name": "旧馆村",
+            "nameOfficial": "舊館村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "彰化縣|埔心鄉",
+            "districtCode": "00",
+            "contestId": "1993-mayor:彰化县:regional:彰化县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 954,
+              "ballots_cast": 708,
+              "valid_votes": 697,
+              "invalid_votes": 11
+            },
+            "votes": [
+              [
+                "1993-mayor:彰化县:regional:彰化县:1",
+                317
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:2",
+                15
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:3",
+                3
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:4",
+                362
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10007150012"
+        },
+        {
+          "unit": {
+            "id": "nccu:1993:10007:34c7ff0c9b0eedc1a8e8",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "formalParentTown": "埔心乡",
+            "townCode": "10007150",
+            "name": "南馆村",
+            "nameOfficial": "南館村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "彰化縣|埔心鄉",
+            "districtCode": "00",
+            "contestId": "1993-mayor:彰化县:regional:彰化县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 666,
+              "ballots_cast": 479,
+              "valid_votes": 472,
+              "invalid_votes": 7
+            },
+            "votes": [
+              [
+                "1993-mayor:彰化县:regional:彰化县:1",
+                244
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:2",
+                9
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:3",
+                9
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:4",
+                210
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10007150013"
+        },
+        {
+          "unit": {
+            "id": "nccu:1993:10007:7562fe8e5e915722972e",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "formalParentTown": "埔心乡",
+            "townCode": "10007150",
+            "name": "新馆村",
+            "nameOfficial": "新館村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "彰化縣|埔心鄉",
+            "districtCode": "00",
+            "contestId": "1993-mayor:彰化县:regional:彰化县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 733,
+              "ballots_cast": 535,
+              "valid_votes": 525,
+              "invalid_votes": 10
+            },
+            "votes": [
+              [
+                "1993-mayor:彰化县:regional:彰化县:1",
+                277
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:2",
+                14
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:3",
+                4
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:4",
+                230
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10007150014"
+        },
+        {
+          "unit": {
+            "id": "nccu:1993:10007:e1f52ce88b548e2a8555",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔心乡",
+            "townOfficial": "埔心鄉",
+            "formalParentTown": "埔心乡",
+            "townCode": "10007150",
+            "name": "埤脚村",
+            "nameOfficial": "埤腳村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "彰化縣|埔心鄉",
+            "districtCode": "00",
+            "contestId": "1993-mayor:彰化县:regional:彰化县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 803,
+              "ballots_cast": 609,
+              "valid_votes": 603,
+              "invalid_votes": 6
+            },
+            "votes": [
+              [
+                "1993-mayor:彰化县:regional:彰化县:1",
+                306
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:2",
+                13
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:3",
+                9
+              ],
+              [
+                "1993-mayor:彰化县:regional:彰化县:4",
+                275
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10007150020"
+        }
+      ]
+    },
+    "10009:1993-mayor-regional": {
+      "electionDate": "1993-11-27",
+      "version": "atlas-segis-201101-1993-mayor-bracketed-rosters",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1994-governor-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1994省长历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10009-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10009-2004-2005-glyph-reference-2.json",
+      "extraSHA256": "611886053617bfdb48568dca907c5d860304e21a6592870c369615afaa343034",
+      "rows": [
+        {
+          "unit": {
+            "id": "nccu:1993:10009:9e30dcc3d1c737b33fdd",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "四湖乡",
+            "townOfficial": "四湖鄉",
+            "formalParentTown": "四湖乡",
+            "townCode": "10009180",
+            "name": "箔子村",
+            "nameOfficial": "箔子村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "雲林縣|四湖鄉",
+            "districtCode": "00",
+            "contestId": "1993-mayor:云林县:regional:云林县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1052,
+              "ballots_cast": 438,
+              "valid_votes": 431,
+              "invalid_votes": 7
+            },
+            "votes": [
+              [
+                "1993-mayor:云林县:regional:云林县:1",
+                16
+              ],
+              [
+                "1993-mayor:云林县:regional:云林县:2",
+                331
+              ],
+              [
+                "1993-mayor:云林县:regional:云林县:3",
+                84
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10009180016"
+        },
+        {
+          "unit": {
+            "id": "nccu:1993:10009:5241f058f70a528c9127",
+            "county": "云林县",
+            "countyOfficial": "雲林縣",
+            "countyCode": "10009",
+            "town": "四湖乡",
+            "townOfficial": "四湖鄉",
+            "formalParentTown": "四湖乡",
+            "townCode": "10009180",
+            "name": "箔东村",
+            "nameOfficial": "箔東村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "雲林縣|四湖鄉",
+            "districtCode": "00",
+            "contestId": "1993-mayor:云林县:regional:云林县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1170,
+              "ballots_cast": 496,
+              "valid_votes": 491,
+              "invalid_votes": 5
+            },
+            "votes": [
+              [
+                "1993-mayor:云林县:regional:云林县:1",
+                7
+              ],
+              [
+                "1993-mayor:云林县:regional:云林县:2",
+                347
+              ],
+              [
+                "1993-mayor:云林县:regional:云林县:3",
+                137
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10009180021"
+        }
+      ]
+    },
+    "10011:1993-mayor-regional": {
+      "electionDate": "1993-11-27",
+      "version": "atlas-segis-201101-1993-mayor-bracketed-rosters",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1994-governor-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1994省长历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10011-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "b4af59af254921d523ee7bbf11985df0325a69314a6598736309c55dd4aeaec9",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10011-1996-1998-metro-glyph-reference.json",
+      "extraSHA256": "21ae4ec5032e508576737b2df9217a69808fd8ff4959b184b1dc5075cf3b8621",
+      "rows": [
+        {
+          "unit": {
+            "id": "nccu:1993:10011:754dd7a047dd7a2fc17b",
+            "county": "台南县",
+            "countyOfficial": "臺南縣",
+            "countyCode": "10011",
+            "town": "西港乡",
+            "townOfficial": "西港鄉",
+            "formalParentTown": "西港乡",
+            "townCode": "10011140",
+            "name": "檨林村",
+            "nameOfficial": "檨林村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "臺南縣|西港鄉",
+            "districtCode": "00",
+            "contestId": "1993-mayor:台南县:regional:台南县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1450,
+              "ballots_cast": 1123,
+              "valid_votes": 1112,
+              "invalid_votes": 11
+            },
+            "votes": [
+              [
+                "1993-mayor:台南县:regional:台南县:1",
+                440
+              ],
+              [
+                "1993-mayor:台南县:regional:台南县:2",
+                37
+              ],
+              [
+                "1993-mayor:台南县:regional:台南县:3",
+                635
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10011140004"
+        }
+      ]
+    }
+  },
+  "topology": {
+    "10001": {
+      "10001010021": {
+        "id": "10001010021",
+        "valid": true,
+        "exactShape": true,
+        "existing": false,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10001-2008-verified-old-glyph-reference.json",
+        "sourceSHA256": "4ed0a562ea05bc9ebe5fe6decfb404e6cfa8a3f92594428d6629848979a47d17",
+        "invalid": [],
+        "oldSHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee"
+      },
+      "10001120027": {
+        "id": "10001120027",
+        "valid": true,
+        "exactShape": true,
+        "existing": false,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10001-2008-verified-old-glyph-reference.json",
+        "sourceSHA256": "4ed0a562ea05bc9ebe5fe6decfb404e6cfa8a3f92594428d6629848979a47d17",
+        "invalid": [],
+        "oldSHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee"
+      },
+      "10001120028": {
+        "id": "10001120028",
+        "valid": true,
+        "exactShape": true,
+        "existing": false,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10001-2008-verified-old-glyph-reference.json",
+        "sourceSHA256": "4ed0a562ea05bc9ebe5fe6decfb404e6cfa8a3f92594428d6629848979a47d17",
+        "invalid": [],
+        "oldSHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee"
+      },
+      "10001280008": {
+        "id": "10001280008",
+        "valid": true,
+        "exactShape": true,
+        "existing": false,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10001-2008-verified-old-glyph-reference.json",
+        "sourceSHA256": "4ed0a562ea05bc9ebe5fe6decfb404e6cfa8a3f92594428d6629848979a47d17",
+        "invalid": [],
+        "oldSHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee"
+      }
+    },
+    "10007": {
+      "10007150012": {
+        "id": "10007150012",
+        "valid": true,
+        "exactShape": true,
+        "existing": true,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+        "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+        "invalid": [],
+        "oldSHA256": "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b"
+      },
+      "10007150013": {
+        "id": "10007150013",
+        "valid": true,
+        "exactShape": true,
+        "existing": true,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+        "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+        "invalid": [],
+        "oldSHA256": "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b"
+      },
+      "10007150014": {
+        "id": "10007150014",
+        "valid": true,
+        "exactShape": true,
+        "existing": true,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+        "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+        "invalid": [],
+        "oldSHA256": "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b"
+      },
+      "10007150020": {
+        "id": "10007150020",
+        "valid": true,
+        "exactShape": true,
+        "existing": true,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+        "sourceSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2",
+        "invalid": [],
+        "oldSHA256": "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b"
+      }
+    },
+    "10009": {
+      "10009180016": {
+        "id": "10009180016",
+        "valid": true,
+        "exactShape": true,
+        "existing": false,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10009-2009-verified-glyph-reference.json",
+        "sourceSHA256": "43078d7cd3362f9a0a22c427ec9e208638f9f250956d16dcb30d50f84ac7816d",
+        "invalid": [],
+        "oldSHA256": "b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b"
+      },
+      "10009180021": {
+        "id": "10009180021",
+        "valid": true,
+        "exactShape": true,
+        "existing": false,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10009-2009-verified-glyph-reference.json",
+        "sourceSHA256": "43078d7cd3362f9a0a22c427ec9e208638f9f250956d16dcb30d50f84ac7816d",
+        "invalid": [],
+        "oldSHA256": "b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b"
+      }
+    },
+    "10011": {
+      "10011140004": {
+        "id": "10011140004",
+        "valid": true,
+        "exactShape": true,
+        "existing": false,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10011-2008-verified-old-glyph-reference.json",
+        "sourceSHA256": "8556d2911c576c824baa784b27fa4faf7b4b5eaf9aa47038dc30e4b2382bf937",
+        "invalid": [],
+        "oldSHA256": "b4af59af254921d523ee7bbf11985df0325a69314a6598736309c55dd4aeaec9"
+      }
+    }
+  }
+}

@@ -5297,11 +5297,12 @@ async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
      for(const target of [e,result.all])addArchiveReview(target,[{group:'identity',label:'当届公报职业逐人证据裁定（原台南市）',complete:1,total:1}],'唐碧娥当届职业明确国大代表；官方履历与1991当时当选报道交叉核实。政大N异文与其余13人现任冲突保留。',[A.incumbentEvidencePaths[12]],{title:'1996年原台南市当届现任逐人裁定',headers:['选区','号次','姓名','原镜像','裁定','证据'],rows:[[norm('臺南市第一選區'),5,norm('唐碧娥'),'否','是',meta.incumbent_evidence]],links:[['当届公报',meta.incumbent_source],['立法院任期履历',meta.incumbent_additional_source]]});
     }
     if(e.county===key('臺北縣')&&resolved.has('03|001|02:4')){
-     if(complete!==13||cs.length!==59||currentElected!==13)throw Error('1996原台北县林鸿池现任范围错误');
+     const newcomers=nonIncumbents.has('03|001|02:5');
+     if(complete!==(newcomers?18:13)||cs.length!==59||currentElected!==13)throw Error('1996原台北县林鸿池现任范围错误');
      e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';
-     const note='林鸿池当届公报经历、第二届国大正式提案及任期条文确认投票日现任，政大逐人N异文保留；13/59现任已逐人裁定，其余46人仍待核，汇总闭合不代表个体来源冲突消除。';
+     const note='林鸿池当届公报经历、第二届国大正式提案及任期条文确认投票日现任，政大逐人N异文保留；'+(newcomers?'当届公报、政大N及同期中央社完整转载另核五名非现任，18/59身份已裁定，其余41人仍待核；同期11人汇总异文保留':'13/59现任已逐人裁定，其余46人仍待核')+'，汇总闭合不代表个体来源冲突消除。';
      e.sourceConflictNote=[e.sourceConflictNote,note].filter(Boolean).join('；');e.coverageNotes.push(note);
-     for(const target of [e,result.all])target.verificationReports=[...new Set([...(target.verificationReports||[]),A.incumbentEvidencePaths[13]])];
+     for(const target of [e,result.all])target.verificationReports=[...new Set([...(target.verificationReports||[]),A.incumbentEvidencePaths[13],...(newcomers?[A.incumbentEvidencePaths[14]]:[])])];
     }
     // A separate local minority name/return ambiguity remains in Hsinchu City.
     if(e.county===key('新竹市')&&e.coverageNotes.some(t=>t.includes('77票暂不归属'))){
@@ -5312,12 +5313,12 @@ async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
     const metric=e.metrics.find(m=>m.key==='incumbent_at_election');if(metric)Object.assign(metric,{complete,total:cs.length,auditState:state,label:'区域候选人现任（含逐人证据裁定）'});
     if(e.county===key('南投縣')&&nonIncumbents.has('03|008|02:3')){
      const meta=nonIncumbents.get('03|008|02:3');
-     if(nonIncumbents.size!==7||complete!==2||cs.length!==11)throw Error('1996南投非现任覆盖范围错误');
+     if(nonIncumbents.size!==(nonIncumbents.has('03|001|02:5')?12:7)||complete!==2||cs.length!==11)throw Error('1996南投非现任覆盖范围错误');
      for(const target of [e,result.all])addArchiveReview(target,[{group:'identity',label:'任期逐人证据裁定（南投县）',complete:1,total:1}],'当届公报、本人及同次选举对手独立回述仅任一届、立法院第三届履历与政大N确认湯火聖非现任；其余现任及来源冲突保留。',[A.incumbentEvidencePaths[11]],{title:'1996年南投县非现任逐人裁定',headers:['选区','号次','姓名','原镜像','裁定','证据'],rows:[[norm('南投縣第二選區'),3,norm('湯火聖'),'否','否',meta.incumbent_evidence]],links:[['本人任期回述',meta.incumbent_source],['同次选举对手回述',meta.incumbent_additional_source]]});
     }
     if(e.county===key('雲林縣')&&nonIncumbents.has('03|009|02:1')){
      const meta=nonIncumbents.get('03|009|02:1');
-     if(![6,7].includes(nonIncumbents.size)||complete!==2||cs.length!==16)throw Error('1996云林非现任覆盖范围错误');
+     if(!(nonIncumbents.has('03|001|02:5')?[12]:[6,7]).includes(nonIncumbents.size)||complete!==2||cs.length!==16)throw Error('1996云林非现任覆盖范围错误');
      for(const target of [e,result.all])addArchiveReview(target,[{group:'identity',label:'首次从政逐人证据裁定（云林县）',complete:1,total:1}],
       '当届公报、同期报道、地方志及独立从政经历回述与政大逐人N交叉核实，蔡永常非现任；出生年异文及其余现任冲突保留。',[A.incumbentEvidencePaths[10]],{title:'1996年云林县非现任逐人裁定',headers:['选区','号次','姓名','原镜像','裁定','证据'],
       rows:[[norm('雲林縣第二選區'),1,norm('蔡永常'),'否','否',meta.incumbent_evidence]],links:[['从政经历回述',meta.incumbent_source],['官方地方志',meta.incumbent_additional_source]]});

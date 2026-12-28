@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "56079a17c6e0bb85828a597ae13bba19af95cddb",
+  "candidate": "110f281d3ec78630c092721333a5676570d3f138",
+  "status": "Draft only; no formal ledger pin or closure/freeze authorization; repin after next release queue regeneration",
+  "proofPath": "reports/research-handoffs/20261228-open-pr-772-807-823-actual-replay.json",
+  "proofBlob": "099cc88b81df003c45383ff76bb1720d9d608563",
+  "receiptDrafts": [
+    {
+      "number": 772,
+      "head": "837dec817c4afcef8958ad6adcda6f5097ac3f2b",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-open-772-bounded-original-runtime-replay",
+      "reviewedAtMain": "56079a17c6e0bb85828a597ae13bba19af95cddb",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "classification": "previously_adopted_original_station_and_partial_whole_villages",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:朴子市",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:民雄鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:新港鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:梅山鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:番路鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:大埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:中埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:布袋鎮",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:東石鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:溪口鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:義竹鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:阿里山鄉"
+      ],
+      "remaining": [
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:朴子市",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:民雄鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:新港鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:梅山鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:番路鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:大埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:中埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:布袋鎮",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:東石鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:溪口鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:義竹鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:阿里山鄉"
+      ],
+      "retainedTaskKeys": [
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:朴子市",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:民雄鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:新港鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:梅山鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:番路鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:大埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:中埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:布袋鎮",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:東石鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:溪口鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:義竹鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:阿里山鄉"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "9b0a101824a77b34ac5171ed03fe44eb52093099",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "1000db114dd637309390d08f6ba46585c83768ce",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "5df8325a7496a3b60a4075caf00fea4bdb840dd9",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "b8bff37e432feec265bae07b1dfdfdf8d2c2cdee",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-open-pr-772-807-823-actual-replay.json",
+          "blob": "099cc88b81df003c45383ff76bb1720d9d608563",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/village-elections/2026-council-mountain/10010.json",
+          "blob": "b57a433c35543d208cf89e3c90469ff10eb39565",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10010-mountain.json",
+          "blob": "a88f4f880603463824b1421e75802a4c4fcda602",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-mountain-10010.json",
+          "blob": "47021593aa9b37b1794ad3e0df9d887c5b69d9a5",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10010-mountain-762-772-original.json",
+          "blob": "d22a939113b864b581f3520d08f6f18e1190191c",
+          "kind": "production"
+        },
+        {
+          "path": "scripts/council-reporting-chiayi-772-intake-audit.cjs",
+          "blob": "a46fa20aed88ade6a9927cc5efdca927dafcd84c",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/villages/chiayi-county-2026-mountain/chiayi-772-replay.json",
+          "blob": "224a0a00685967370d0ac6144ee749ee3ca57d70",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261223-chiayi-823-direct/proof.json",
+          "blob": "5168f227d1f84e81f4b436dd12aaeb6896eeeba9",
+          "kind": "audit"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-open-pr-772-807-823-actual-replay.json",
+      "release": {
+        "releasePR": 1415,
+        "releaseHead": "12df36d64e8329f8e1e67721ccfec6059d0c6f9d",
+        "mergeSha": "56079a17c6e0bb85828a597ae13bba19af95cddb",
+        "regressionRun": 52126385504,
+        "visualRun": 52126385523,
+        "pagesRun": 52209614645,
+        "verifyLiveRun": 52209616529,
+        "status": "success"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "scope": "42 village runtime (31 original 772); original station archive exact, but no complete district or village mapping claim; retain 12 queue keys.",
+        "currentCandidate": "110f281d3ec78630c092721333a5676570d3f138",
+        "sourceEvidenceAndSiteReplay": true
+      },
+      "exclusions": [
+        "No further original statistical or geographic fields claimed; no closure, no exact election-day legal mapping, held source remains."
+      ]
+    },
+    {
+      "number": 823,
+      "head": "a6e737f07f9381309cbbdb1a3f3fea51477c7562",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-open-823-bounded-original-runtime-replay",
+      "reviewedAtMain": "56079a17c6e0bb85828a597ae13bba19af95cddb",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "classification": "all_148_original_reporting_groups_adopted_11_visible_villages_partial_legal_scope",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:朴子市",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:民雄鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:新港鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:梅山鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:番路鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:大埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:中埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:布袋鎮",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:東石鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:溪口鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:義竹鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:阿里山鄉"
+      ],
+      "remaining": [
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:朴子市",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:民雄鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:新港鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:梅山鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:番路鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:大埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:中埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:布袋鎮",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:東石鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:溪口鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:義竹鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:阿里山鄉"
+      ],
+      "retainedTaskKeys": [
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:朴子市",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:民雄鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:新港鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:梅山鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:番路鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:大埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:中埔鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:布袋鎮",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:東石鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:溪口鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:義竹鄉",
+        "village:2026-council-mountain:10010:source:2026-mayor:10010:阿里山鄉"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "9b0a101824a77b34ac5171ed03fe44eb52093099",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "1000db114dd637309390d08f6ba46585c83768ce",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "5df8325a7496a3b60a4075caf00fea4bdb840dd9",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "b8bff37e432feec265bae07b1dfdfdf8d2c2cdee",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-open-pr-772-807-823-actual-replay.json",
+          "blob": "099cc88b81df003c45383ff76bb1720d9d608563",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/village-elections/2026-council-mountain/10010.json",
+          "blob": "b57a433c35543d208cf89e3c90469ff10eb39565",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10010-mountain.json",
+          "blob": "a88f4f880603463824b1421e75802a4c4fcda602",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-mountain-10010.json",
+          "blob": "47021593aa9b37b1794ad3e0df9d887c5b69d9a5",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10010-mountain-762-772-original.json",
+          "blob": "d22a939113b864b581f3520d08f6f18e1190191c",
+          "kind": "production"
+        },
+        {
+          "path": "scripts/council-reporting-chiayi-772-intake-audit.cjs",
+          "blob": "a46fa20aed88ade6a9927cc5efdca927dafcd84c",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/villages/chiayi-county-2026-mountain/chiayi-772-replay.json",
+          "blob": "224a0a00685967370d0ac6144ee749ee3ca57d70",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261223-chiayi-823-direct/proof.json",
+          "blob": "5168f227d1f84e81f4b436dd12aaeb6896eeeba9",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/council-reporting-extension-audit.cjs",
+          "blob": "cd19ba6a8a3b5e9b019cac3e3e188a1ff3dfa155",
+          "kind": "runtime"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-open-pr-772-807-823-actual-replay.json",
+      "release": {
+        "releasePR": 1415,
+        "releaseHead": "12df36d64e8329f8e1e67721ccfec6059d0c6f9d",
+        "mergeSha": "56079a17c6e0bb85828a597ae13bba19af95cddb",
+        "regressionRun": 52126385504,
+        "visualRun": 52126385523,
+        "pagesRun": 52209614645,
+        "verifyLiveRun": 52209616529,
+        "status": "success"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "scope": "All 148 original printed statistics groups present and exact in formal original-reporting layer; 11 directly visible through runtime, 137 not separately colored. Narrow adoption receipt; closure not approved until repository maintainer confirms archive-layer scope.",
+        "currentCandidate": "110f281d3ec78630c092721333a5676570d3f138",
+        "sourceEvidenceAndSiteReplay": true
+      },
+      "exclusions": [
+        "No further original statistical or geographic fields claimed; no closure, no exact election-day legal mapping, held source remains."
+      ]
+    },
+    {
+      "number": 807,
+      "head": "7f5df6a0cc62024431deef97d450a46dfbc3d7c8",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-open-807-bounded-original-runtime-replay",
+      "reviewedAtMain": "56079a17c6e0bb85828a597ae13bba19af95cddb",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "classification": "previously_adopted_431_of_451_original_units_20_held",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:2026-council-mountain:10002:10002060",
+        "village:2026-council-mountain:10002:10002110",
+        "village:2026-council-mountain:10002:10002010",
+        "village:2026-council-mountain:10002:10002050",
+        "village:2026-council-mountain:10002:10002040",
+        "village:2026-council-mountain:10002:10002080",
+        "village:2026-council-mountain:10002:10002030",
+        "village:2026-council-mountain:10002:10002100",
+        "village:2026-council-mountain:10002:10002070",
+        "village:2026-council-mountain:10002:10002090",
+        "village:2026-council-mountain:10002:10002020",
+        "village:2026-council-mountain:10002:10002120",
+        "village:2026-council-mountain:10002:remaining-print-scope",
+        "village:2026-council-plains:10002:10002100",
+        "village:2026-council-plains:10002:10002080",
+        "village:2026-council-plains:10002:10002070",
+        "village:2026-council-plains:10002:10002060",
+        "village:2026-council-plains:10002:10002110",
+        "village:2026-council-plains:10002:10002010",
+        "village:2026-council-plains:10002:10002020",
+        "village:2026-council-plains:10002:10002030",
+        "village:2026-council-plains:10002:10002040",
+        "village:2026-council-plains:10002:10002090",
+        "village:2026-council-plains:10002:10002050",
+        "village:2026-council-plains:10002:10002120",
+        "village:2026-council-plains:10002:remaining-print-scope"
+      ],
+      "remaining": [
+        "village:2026-council-mountain:10002:10002060",
+        "village:2026-council-mountain:10002:10002110",
+        "village:2026-council-mountain:10002:10002010",
+        "village:2026-council-mountain:10002:10002050",
+        "village:2026-council-mountain:10002:10002040",
+        "village:2026-council-mountain:10002:10002080",
+        "village:2026-council-mountain:10002:10002030",
+        "village:2026-council-mountain:10002:10002100",
+        "village:2026-council-mountain:10002:10002070",
+        "village:2026-council-mountain:10002:10002090",
+        "village:2026-council-mountain:10002:10002020",
+        "village:2026-council-mountain:10002:10002120",
+        "village:2026-council-mountain:10002:remaining-print-scope",
+        "village:2026-council-plains:10002:10002100",
+        "village:2026-council-plains:10002:10002080",
+        "village:2026-council-plains:10002:10002070",
+        "village:2026-council-plains:10002:10002060",
+        "village:2026-council-plains:10002:10002110",
+        "village:2026-council-plains:10002:10002010",
+        "village:2026-council-plains:10002:10002020",
+        "village:2026-council-plains:10002:10002030",
+        "village:2026-council-plains:10002:10002040",
+        "village:2026-council-plains:10002:10002090",
+        "village:2026-council-plains:10002:10002050",
+        "village:2026-council-plains:10002:10002120",
+        "village:2026-council-plains:10002:remaining-print-scope"
+      ],
+      "retainedTaskKeys": [
+        "village:2026-council-mountain:10002:10002060",
+        "village:2026-council-mountain:10002:10002110",
+        "village:2026-council-mountain:10002:10002010",
+        "village:2026-council-mountain:10002:10002050",
+        "village:2026-council-mountain:10002:10002040",
+        "village:2026-council-mountain:10002:10002080",
+        "village:2026-council-mountain:10002:10002030",
+        "village:2026-council-mountain:10002:10002100",
+        "village:2026-council-mountain:10002:10002070",
+        "village:2026-council-mountain:10002:10002090",
+        "village:2026-council-mountain:10002:10002020",
+        "village:2026-council-mountain:10002:10002120",
+        "village:2026-council-mountain:10002:remaining-print-scope",
+        "village:2026-council-plains:10002:10002100",
+        "village:2026-council-plains:10002:10002080",
+        "village:2026-council-plains:10002:10002070",
+        "village:2026-council-plains:10002:10002060",
+        "village:2026-council-plains:10002:10002110",
+        "village:2026-council-plains:10002:10002010",
+        "village:2026-council-plains:10002:10002020",
+        "village:2026-council-plains:10002:10002030",
+        "village:2026-council-plains:10002:10002040",
+        "village:2026-council-plains:10002:10002090",
+        "village:2026-council-plains:10002:10002050",
+        "village:2026-council-plains:10002:10002120",
+        "village:2026-council-plains:10002:remaining-print-scope"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "9b0a101824a77b34ac5171ed03fe44eb52093099",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "1000db114dd637309390d08f6ba46585c83768ce",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "5df8325a7496a3b60a4075caf00fea4bdb840dd9",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "b8bff37e432feec265bae07b1dfdfdf8d2c2cdee",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-open-pr-772-807-823-actual-replay.json",
+          "blob": "099cc88b81df003c45383ff76bb1720d9d608563",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/village-elections/2026-council-mountain/10002.json",
+          "blob": "ae37c55ee162c0f0000364fed088a74eefda826d",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-council-plains/10002.json",
+          "blob": "82e121bc2c0c311e305687e9ba64aa5d174cc41e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10002-mountain-807-original-expanded.json",
+          "blob": "b34e3a84ba853e94d4f88fe8bd926e68563c4caa",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10002-plains-807-original-expanded.json",
+          "blob": "129e07224be2d8f38407f1349349eb5818353133",
+          "kind": "production"
+        },
+        {
+          "path": "scripts/council-reporting-yilan-807-intake-audit.cjs",
+          "blob": "ec7a0754f26c4397c98ca24b4b81155e06eb45d7",
+          "kind": "runtime"
+        },
+        {
+          "path": "scripts/council-reporting-yilan-66-exact.cjs",
+          "blob": "0d7c0c7d38827ad9872ce8132b3f6c3e12ae808d",
+          "kind": "runtime"
+        },
+        {
+          "path": "scripts/council-reporting-yilan-75-exact.cjs",
+          "blob": "3affeea8fe3b025c4efc7b8273db04fe1914306d",
+          "kind": "runtime"
+        },
+        {
+          "path": "scripts/council-reporting-hcyl-whole-groups.cjs",
+          "blob": "baaaf44ce03dfa1a2996fdd05945ac73bab94ac9",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261221-yilan-indigenous-village-proof/reconcile-result.json",
+          "blob": "4e6b3a951fc26d23f0ccf826d36d2ab0e56bb938",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261223-yilan-807-extension/proof.json",
+          "blob": "bb52c1b6c94ef8734923b73e48f1abfa6d1a8d6c",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-hsinchu-yilan-whole-groups/proof.json",
+          "blob": "870868987b05c747c0f30edc60a6bfce8c53ea41",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261225-yilan-mountain-seventyfive/proof.json",
+          "blob": "8f0218180762dbcd5c87a7c67a6816890f0f627c",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261225-yilan-plains-sixtysix/proof.json",
+          "blob": "f8a30aa674b0abca58f3b9480b6b40180dd029f1",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/council-reporting-hsinchu-six-scopes.cjs",
+          "blob": "2efb4a7e84a911f6206e33e8ee6a2ddfe80177b4",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/villages/2026-yilan-original-scope-807/scope-plains.json.gz",
+          "blob": "4833e1ba9c0c7e9ebe1b91aeec94b597d8add980",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/villages/2026-council-reporting-control-919-920.json",
+          "blob": "69253c3db023b7a22ff8eab48407fd689f7dca68",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/villages/2026-yilan-original-scope-807/20261218-807-ballot-scope-replay.json",
+          "blob": "6cd90d10134eda759eea2c8af8aa6a5ba07d1535",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261221-yilan-indigenous-village-proof/geometry-result.json",
+          "blob": "812ba64b83da2d5ca97d7ba7e4490edb26c668f0",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10002-plains.json",
+          "blob": "bbbe436740e26b62d6b92bb21df44c1f866a6764",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-council-regional/10002.json",
+          "blob": "1af4d3889d4dc3cff49a463a8f7029f738c7f503",
+          "kind": "production"
+        },
+        {
+          "path": "sources/villages/2026-yilan-original-scope-807/scope-mountain.json.gz",
+          "blob": "666727b88d36046a21f3352246313b8690799e14",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10002-mountain.json",
+          "blob": "315a1b5bce20a6465b7a4fd3689d36502bf6c531",
+          "kind": "production"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-open-pr-772-807-823-actual-replay.json",
+      "release": {
+        "releasePR": 1415,
+        "releaseHead": "12df36d64e8329f8e1e67721ccfec6059d0c6f9d",
+        "mergeSha": "56079a17c6e0bb85828a597ae13bba19af95cddb",
+        "regressionRun": 52126385504,
+        "visualRun": 52126385523,
+        "pagesRun": 52209614645,
+        "verifyLiveRun": 52209616529,
+        "status": "success"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "scope": "431/451 original units and 640/672 candidate cells formal; all 26 keys remain, 20 source groups and historical/legal mapping unresolved.",
+        "currentCandidate": "110f281d3ec78630c092721333a5676570d3f138",
+        "sourceEvidenceAndSiteReplay": true
+      },
+      "exclusions": [
+        "No further original statistical or geographic fields claimed; no closure, no exact election-day legal mapping, held source remains."
+      ]
+    }
+  ]
+}
