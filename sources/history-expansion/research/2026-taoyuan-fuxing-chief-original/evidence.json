@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "office": "township",
+  "county": "桃园市",
+  "pollingDate": "2026-11-28",
+  "candidateBase": "3d0b24a8766e8f7d5cfdabe52a545af805e25a9d",
+  "sourceVerified": true,
+  "geographyVerified": false,
+  "boundaryVerified": false,
+  "taskId": "b803691296a15e060e1e772b",
+  "contestId": "township:68000:68000130",
+  "candidateId": "township:68000:68000130:001",
+  "candidateWorkbook": {
+    "bytes": 17143,
+    "sha256": "76f42e01fcdf69a59089cb51d855e8e95a0b9012d88a7e381239be0450036f61",
+    "sheetSha256": "7f79144136ebad3e0ce539da2ac9d4fc9e64dd843a0aceb4fa87a56afb763a99",
+    "rows": [
+      [
+        "1",
+        [
+          "地區",
+          "姓名",
+          "號次",
+          "性別",
+          "出生年次",
+          "推薦政黨",
+          "得票數",
+          "得票率",
+          "當選",
+          "現任"
+        ]
+      ],
+      [
+        "2",
+        [
+          "復興區",
+          "蘇佐璽",
+          "1",
+          "男",
+          "1972",
+          "無黨籍及未經政黨推薦",
+          "6,571",
+          "100.00%",
+          "*",
+          "是"
+        ]
+      ]
+    ],
+    "gitBlob": "f193459dc855e21076eba95cb1b7afd25c594d14",
+    "path": "sources/history-expansion/research/2026-taoyuan-fuxing-chief-original/candidate-result.xlsx",
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=000&dataLevel=D&dataType=tickets&deptCode=000&legisId=00&liCode=0000&prvCode=68&subjectId=D1&themeId=42a30ef9836076765d94370770b437e7&typeId=ELC"
+  },
+  "profileWorkbook": {
+    "bytes": 18492,
+    "sha256": "ecac8bc7a0f36b7c0633b3d3dbac0514f5756d0ca6cf2abf676c02bf35f2d342",
+    "sheetSha256": "f3b5f00b2f1e4a6f4584fa92758a2b10b2e511c573a51951f42743d7b5721015",
+    "rows": [
+      [
+        "1",
+        [
+          "地區別",
+          "人口數",
+          "選舉人數",
+          "候選人數",
+          "候選人數",
+          "候選人數",
+          "當選人數",
+          "當選人數",
+          "當選人數",
+          "投票數",
+          "投票數",
+          "投票數",
+          "選舉人數/人口數",
+          "投票數/選舉人數",
+          "當選人數/候選人數"
+        ]
+      ],
+      [
+        "2",
+        [
+          "地區別",
+          "人口數",
+          "選舉人數",
+          "計",
+          "男",
+          "女",
+          "計",
+          "男",
+          "女",
+          "合計",
+          "有效票數",
+          "無效票數",
+          "選舉人數/人口數",
+          "投票數/選舉人數",
+          "當選人數/候選人數"
+        ]
+      ],
+      [
+        "3",
+        [
+          "復興區",
+          "13,272",
+          "10,505",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "7,144",
+          "6,571",
+          "573",
+          "79.15%",
+          "68.01%",
+          "100.00%"
+        ]
+      ]
+    ],
+    "gitBlob": "c25170bf19fa9d4989f1c34fbac9ed62a95af556",
+    "path": "sources/history-expansion/research/2026-taoyuan-fuxing-chief-original/district-profile.xlsx",
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecProfiles?areaCode=00&cityCode=000&dataLevel=D&dataType=profiles&deptCode=000&legisId=00&liCode=0000&prvCode=68&subjectId=D1&themeId=42a30ef9836076765d94370770b437e7&typeId=ELC"
+  },
+  "originalCounting": {
+    "time": "12/04 13:02",
+    "TD": {
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/68000001300000000.html",
+      "bytes": 3198,
+      "sha256": "bb40aa3111cfa7afdbc248b4eb41ed1c695c446d9bfd95c780a71da2f47f985c",
+      "row": [
+        "蘇佐璽",
+        1,
+        "男",
+        "無黨籍及未經政黨推薦",
+        6571,
+        100,
+        true
+      ],
+      "seats": 1
+    },
+    "SD": {
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/68000000000000000.html",
+      "bytes": 1784,
+      "sha256": "823ca620e657b2aad36da7b787aa97bd01135b108376eff31913290121161639",
+      "stats": [
+        10505,
+        7144,
+        6571,
+        573
+      ]
+    }
+  },
+  "electorateNotice": {
+    "url": "https://web.cec.gov.tw/api/file/2004444e-fdaa-4a67-8b39-2d0ae9025058.pdf",
+    "bytes": 349393,
+    "sha256": "7119361b35fbd0c6ed72574b062f84921a66b13339099ea2e838019889b71783",
+    "page": 2,
+    "visualReviewed": true,
+    "registered": [
+      10505,
+      5433,
+      5072
+    ]
+  },
+  "registration": {
+    "url": "https://web.cec.gov.tw/api/file/1278f66e-1d15-4ecf-aeeb-9ea5cba61f00.pdf",
+    "bytes": 60298,
+    "sha256": "4fc59f8d50a7c1ebe7e3e7e477a5ebce6fc01c3f9718aa604db4b7d036a910a4",
+    "date": "2026-09-07",
+    "row": [
+      "桃園市復興區",
+      "2026-08-31",
+      "蘇佐璽",
+      "無"
+    ],
+    "page": 1,
+    "visualReviewed": true
+  },
+  "drawing": {
+    "url": "https://web.cec.gov.tw/api/file/ead5858d-0c79-4aaf-b139-a58e3bd41d81.pdf",
+    "bytes": 74489,
+    "sha256": "cdcfb1dce0a153b08bb39396678a4b94c4f8ed4bca1e671e74693475a3256aa2",
+    "date": "2026-11-02",
+    "row": [
+      "桃園市復興區",
+      "蘇佐璽",
+      1,
+      "無"
+    ],
+    "page": 1
+  },
+  "winningNotice": {
+    "url": "https://web.cec.gov.tw/api/file/60b7e3ce-5448-49ea-9f7a-5e413735e148.pdf",
+    "bytes": 332190,
+    "sha256": "41480d2137d66aede8a489ca3bb01dad89766467fb1f8683f14d21f093fdbf42",
+    "date": "2026-12-04",
+    "document": "桃選一字第11531504281號",
+    "page": 1,
+    "visualReviewed": true,
+    "row": [
+      "復興區",
+      "蘇佐璽",
+      "男",
+      "無",
+      6571
+    ]
+  },
+  "sourceReview": [
+    "官方选举数据库原候选和概况工作簿实际下载、12/04 13:02计票TD及SD原字节；12/4用印正式当选公告图1、11/24选举人公告图2、9/7登记表图1及11/2号次表逐键对齐。",
+    "搜索摘要一处误读登记表苏佐璽为苏佐豐；实际同一PDF图1及原文字均为蘇佐璽，不构成候选原件差异。",
+    "未获得政大及TaiwanVotes同期独立原始候选票表，不宣称独立三源一致；只核此市区长唯一候选和适用四统计，保留地域和边界未核。"
+  ]
+}

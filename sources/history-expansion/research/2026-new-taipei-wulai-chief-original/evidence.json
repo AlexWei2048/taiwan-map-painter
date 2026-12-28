@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "office": "township",
+  "county": "新北市",
+  "pollingDate": "2026-11-28",
+  "candidateBase": "0d3dfc8621e387821ba86c767ba4a45e99aeb615",
+  "sourceVerified": true,
+  "geographyVerified": false,
+  "boundaryVerified": false,
+  "taskId": "18dee42b3fbddcba1a19d3d9",
+  "contestId": "township:65000:65000290",
+  "candidateRows": [
+    [
+      "township:65000:65000290:002",
+      "周志國",
+      "周志国",
+      1,
+      316,
+      false,
+      false,
+      8.87
+    ],
+    [
+      "township:65000:65000290:003",
+      "施俊雄",
+      "施俊雄",
+      2,
+      1986,
+      true,
+      false,
+      55.77
+    ],
+    [
+      "township:65000:65000290:001",
+      "周至剛",
+      "周至刚",
+      3,
+      1259,
+      false,
+      true,
+      35.36
+    ]
+  ],
+  "candidateWorkbook": {
+    "bytes": 18038,
+    "sha256": "2097969ee139333863efb62dbb96d125d2c183e0d3bde27aa167274f60b0fb60",
+    "sheetSha256": "64fd2f4fa1416e52671a8419826fb0a7ab992a5ba50b6d78103e10c792750e4c",
+    "rows": [
+      [
+        "1",
+        [
+          "地區",
+          "姓名",
+          "號次",
+          "性別",
+          "出生年次",
+          "推薦政黨",
+          "得票數",
+          "得票率",
+          "當選",
+          "現任"
+        ]
+      ],
+      [
+        "2",
+        [
+          "烏來區",
+          "周志國",
+          "1",
+          "男",
+          "1959",
+          "無黨籍及未經政黨推薦",
+          "316",
+          "8.87%",
+          " ",
+          ""
+        ]
+      ],
+      [
+        "3",
+        [
+          "烏來區",
+          "施俊雄",
+          "2",
+          "男",
+          "1969",
+          "無黨籍及未經政黨推薦",
+          "1,986",
+          "55.77%",
+          "*",
+          ""
+        ]
+      ],
+      [
+        "4",
+        [
+          "烏來區",
+          "周至剛",
+          "3",
+          "男",
+          "1977",
+          "無黨籍及未經政黨推薦",
+          "1,259",
+          "35.36%",
+          " ",
+          "是"
+        ]
+      ]
+    ],
+    "gitBlob": "892d5efeb15b2d1f247252f768b41fe6f45acfc3",
+    "path": "sources/history-expansion/research/2026-new-taipei-wulai-chief-original/candidate-results.xlsx",
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=000&dataLevel=D&dataType=tickets&deptCode=000&legisId=00&liCode=0000&prvCode=65&subjectId=D1&themeId=42a30ef9836076765d94370770b437e7&typeId=ELC"
+  },
+  "profileWorkbook": {
+    "bytes": 18489,
+    "sha256": "318ae7bacfb790643d884b695330a8262363e997b5ffce0082b01fc711953f39",
+    "sheetSha256": "f6d5a724897da1e355e0061f344a5de9ce786e51aaa98ba05938d56030358670",
+    "rows": [
+      [
+        "1",
+        [
+          "地區別",
+          "人口數",
+          "選舉人數",
+          "候選人數",
+          "候選人數",
+          "候選人數",
+          "當選人數",
+          "當選人數",
+          "當選人數",
+          "投票數",
+          "投票數",
+          "投票數",
+          "選舉人數/人口數",
+          "投票數/選舉人數",
+          "當選人數/候選人數"
+        ]
+      ],
+      [
+        "2",
+        [
+          "地區別",
+          "人口數",
+          "選舉人數",
+          "計",
+          "男",
+          "女",
+          "計",
+          "男",
+          "女",
+          "合計",
+          "有效票數",
+          "無效票數",
+          "選舉人數/人口數",
+          "投票數/選舉人數",
+          "當選人數/候選人數"
+        ]
+      ],
+      [
+        "3",
+        [
+          "烏來區",
+          "6,136",
+          "5,016",
+          "3",
+          "3",
+          "0",
+          "1",
+          "1",
+          "0",
+          "3,666",
+          "3,561",
+          "105",
+          "81.75%",
+          "73.09%",
+          "33.33%"
+        ]
+      ]
+    ],
+    "gitBlob": "b954777c8338849ce0d4904ce75ba1eb0ae0e997",
+    "path": "sources/history-expansion/research/2026-new-taipei-wulai-chief-original/district-profile.xlsx",
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecProfiles?areaCode=00&cityCode=000&dataLevel=D&dataType=profiles&deptCode=000&legisId=00&liCode=0000&prvCode=65&subjectId=D1&themeId=42a30ef9836076765d94370770b437e7&typeId=ELC"
+  },
+  "originalCounting": {
+    "time": "12/04 13:02",
+    "TD": {
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/65000002900000000.html",
+      "sha256": "791e942150694648bf6dbf91d14f1e6f08c68ed2a0fa8e26c9dd9d1e133e52b9",
+      "bytes": 4177,
+      "seats": 1,
+      "rows": [
+        [
+          "周志國",
+          1,
+          "男",
+          "無黨籍及未經政黨推薦",
+          316,
+          8.87,
+          false
+        ],
+        [
+          "施俊雄",
+          2,
+          "男",
+          "無黨籍及未經政黨推薦",
+          1986,
+          55.77,
+          true
+        ],
+        [
+          "周至剛",
+          3,
+          "男",
+          "無黨籍及未經政黨推薦",
+          1259,
+          35.36,
+          false
+        ]
+      ]
+    },
+    "SD": {
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/65000000000000000.html",
+      "sha256": "1a5f0fd13ca376f701d6c5070d3e5104ba4ad3e64851182d1df5d77da88a53bb",
+      "bytes": 1783,
+      "stats": [
+        5016,
+        3666,
+        3561,
+        105
+      ]
+    }
+  },
+  "localStats": {
+    "url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+    "sha256": "c09a86839a6d9710c573e128c413ea9a9b5d8b723b58b7b8cfdd965f7205a84b",
+    "bytes": 1071485,
+    "page": 3,
+    "table": "縣表8-3",
+    "row": [
+      "烏來區",
+      5016,
+      3666,
+      3561,
+      105
+    ]
+  },
+  "electorateNotice": {
+    "url": "https://web.cec.gov.tw/api/file/11daecde-f85f-4814-8d05-1fce567652df.pdf",
+    "sha256": "3efaaa9ddcce596ffe808b3129c273e6de32b22a468bb6c7160f6da498f7bf23",
+    "bytes": 192467,
+    "page": 1,
+    "registered": [
+      5016,
+      2420,
+      2596
+    ]
+  },
+  "registration": {
+    "url": "https://web.cec.gov.tw/api/file/1278f66e-1d15-4ecf-aeeb-9ea5cba61f00.pdf",
+    "bytes": 60298,
+    "sha256": "4fc59f8d50a7c1ebe7e3e7e477a5ebce6fc01c3f9718aa604db4b7d036a910a4",
+    "date": "2026-09-07",
+    "page": 1,
+    "visualReviewed": true,
+    "names": [
+      "周志國",
+      "周至剛",
+      "施俊雄"
+    ]
+  },
+  "finalCandidateNotice": {
+    "url": "https://www.wulai.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202611190921161.pdf&filedisplay=%E5%85%AC%E5%91%8A%E6%96%B0%E5%8C%97%E5%B8%82%E7%83%8F%E4%BE%86%E5%8D%80%E7%AC%AC4%E5%B1%86%E5%8D%80%E9%95%B7%E5%80%99%E9%81%B8%E4%BA%BA%E5%90%8D%E5%96%AE%E3%80%8D%E7%AB%B6%E9%81%B8%E6%B4%BB%E5%8B%95%E6%9C%9F%E9%96%93%E4%B9%8B%E8%B5%B7%E3%80%81%E6%AD%A2%E6%97%A5%E6%9C%9F%E5%8F%8A%E6%AF%8F%E6%97%A5%E7%AB%B6%E9%81%B8%E6%B4%BB%E5%8B%95%E4%B9%8B%E8%B5%B7%E3%80%81%E6%AD%A2%E6%99%82%E9%96%93.pdf&flag=doc#page=1",
+    "date": "2026-11-17",
+    "document": "新北選一字第1153150421號",
+    "names": [
+      "周志國",
+      "施俊雄",
+      "周至剛"
+    ],
+    "page": 1,
+    "actualTextReviewed": true
+  },
+  "winnersNotice": {
+    "url": "https://web.cec.gov.tw/api/file/9d48443f-d5fe-4491-a480-638d2af8df80.pdf",
+    "sha256": "9979735bd2fb2b8b052365c9f0e3217ff3d0af28adef720ec2b63bc474705669",
+    "bytes": 190703,
+    "page": 1,
+    "visualReviewed": true,
+    "date": "2026-12-04",
+    "document": "新北選一字第1153150469號",
+    "attachment": {
+      "url": "https://web.cec.gov.tw/api/file/2292f3df-7cb2-435e-9aff-9fb7dcb20f00.pdf",
+      "sha256": "d40c88131abda6bc6924a18e93262392467eb7bb620fa216bb7a270186fa42bf",
+      "bytes": 63606,
+      "table": "縣表12-3",
+      "page": 1,
+      "row": [
+        "烏來區",
+        "施俊雄",
+        "男",
+        "無",
+        1986
+      ]
+    }
+  },
+  "incumbencies": [
+    {
+      "url": "https://udn.com/vote2026/story/124652/9766917",
+      "date": "2026-09-21",
+      "location": "全文 L9,15–18",
+      "fact": "现任周至刚争取连任；施俊雄为退休警职、周志国为合作社主席，两人为挑战者。"
+    },
+    {
+      "url": "https://news.ipcf.org.tw/216656",
+      "date": "2026-11-30",
+      "location": "全文 L64,70,75",
+      "fact": "选举日现任周至刚连任失利，施俊雄首次接下区政。"
+    },
+    {
+      "url": "https://www.moi.gov.tw/LocalOfficial_Content.aspx?TYP=KND0009&_PARENT_ID=MYR11112FK0002&_TYP=MYR&n=581",
+      "location": "全文 L244–254",
+      "fact": "内政部111年度直辖市原住民区长名册：新北乌来区 周至刚。"
+    }
+  ],
+  "limitations": [
+    "空白工作簿现任原格保留，周志国与施俊雄非现任由选前同期明确挑战者身份和任内周至刚官方资料佐证；不从空白或选举上届得票推断。",
+    "选举结果、当地官方表8-3及12/4正式附表完全一致；未获得政大/TaiwanVotes同届独立原票表，未称独立三源。地理、边界仍待核，正式候选、统计和地图原数据不改。"
+  ]
+}

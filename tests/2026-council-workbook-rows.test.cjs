@@ -21,5 +21,5 @@ test('2026 council source rows are same-source, exact member locators and existi
   A.notEqual(fn({...u,districtCode:'00'})?.delivery,'verified_council_workbook');
   const prior=structuredClone(s);prior.provenance.push({id:'prior-direct',url:'https://example.invalid/old-original'});A.equal(source(prior)({...u,sourceId:'prior-direct'}).url,'https://example.invalid/old-original');
  }
- A.deepEqual([shards,counties.size,units,cells,4*units,rowRefs],[27,14,6316,20717,25264,8681]);
+ A.deepEqual([shards,counties.size,units,cells,4*units,rowRefs],[27,14,6317,20719,25268,8683]);
 });

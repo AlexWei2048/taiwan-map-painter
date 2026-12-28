@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "bcfa2fbf94d58f9620435cf0dae819f2560e0a31",
+  "revision": "cdd9f73b0d31ee472dac98d3a4710aeb74bf2747",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5411,
+  "taskCount": 5407,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 193,
-    "P3": 3675,
+    "P3": 3671,
     "P4": 745
   },
   "byYear": {
@@ -39,13 +39,13 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 149
+    "2026": 145
   },
   "byOffice": {
     "legislative": 1127,
     "provincial-council": 294,
     "council": 1714,
-    "township": 833,
+    "township": 829,
     "national-assembly": 458,
     "mayor": 656,
     "governor": 89,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 48,
     "missing": 1033,
-    "unverified": 4090,
+    "unverified": 4086,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -117549,30 +117549,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "18dee42b3fbddcba1a19d3d9",
-      "year": 2026,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "19a5d7034144d4f557db6bec",
       "year": 2026,
       "office": "township",
@@ -117723,30 +117699,6 @@
       "electorate": "",
       "level": "county",
       "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "3472bcbeb90a8bf168e3511c",
-      "year": 2026,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "台中市",
       "district": "",
       "recordId": "",
       "name": "",
@@ -118077,30 +118029,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "74989e012479d8dea0f9a80a",
-      "year": 2026,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "802675551bfcbab2fafb09f5",
       "year": 2026,
       "office": "township",
@@ -118255,30 +118183,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "b803691296a15e060e1e772b",
-      "year": 2026,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",

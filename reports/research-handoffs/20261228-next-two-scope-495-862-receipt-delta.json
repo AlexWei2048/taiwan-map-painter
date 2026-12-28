@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 1,
+  "candidate": "c8c23fc4814a240f03017a6296e5ae06cf35324b",
+  "baseLedgerCount": 352,
+  "expectedLedgerCount": 354,
+  "proof": "reports/research-handoffs/20261228-next-133-scope-three-chief-sources-five-map-495-862-compatibility.json",
+  "proofBlob": "32bad0d133ae836348cb7c394e9447bad1f7413f",
+  "supersedes": "1e06ed78375c0572f1c328001b78d80ec53ce5a4",
+  "receipts": [
+    {
+      "number": 495,
+      "head": "6ac0d3370d8691873321f38ec3b7e505396b9022",
+      "reviewActor": "dot",
+      "reviewId": "20261228-closed495-actual-township-candidate-gender-aggregate-display",
+      "reviewedAtMain": "e5aa2b80bef38592c11b9e58216aeca59ba336a5",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_aggregate_new_runtime_visibility_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "005bc1a5212c9c40a524d713",
+        "0b50932c28bcd512fc649657",
+        "188228402f198cd19130fd0d",
+        "263a140c190ea8451026642b",
+        "26fe35ab8c251ba8f9787e4d",
+        "3792052dc9a88d7943e528e2",
+        "3e1325262a39f5d367caaa46",
+        "4b03a109106e6a294f1cecac",
+        "5086f5806b53c481445a7188",
+        "55a27ffb6b7a99ef3a78c879",
+        "683b185a755b60310616a52e",
+        "78f8fc2904e0c9184eaf2805",
+        "79962d12773960a29c3e32a9",
+        "7bef21c28fdcab883af35a5e",
+        "835f0993d42afaa291b2923d",
+        "9132595947a26d6f84fb3b3b",
+        "97969e87afe053445642778b",
+        "a1da8fdf4d0eb106681cf261",
+        "ae42574a8536ac096439f149",
+        "af59d552ae5f9db014566815",
+        "b531f8c4e12e82aa2291a4fe",
+        "b6d8e7e5d1973dedf0f38153",
+        "c0755ff0457aaccdf19fecce",
+        "cd58784967110ba278d6284d",
+        "ce481cd69f3ae8599da5fdcf",
+        "d6d8df6d571c288885a75440",
+        "e526f2b9da194218b21d929f",
+        "e8c86636ac2138ad0bd58907",
+        "f6af2e22c889ae1cac1a2fc8",
+        "fa5556b77321c9cfbeaf4377"
+      ],
+      "remaining": [
+        "005bc1a5212c9c40a524d713",
+        "0b50932c28bcd512fc649657",
+        "188228402f198cd19130fd0d",
+        "263a140c190ea8451026642b",
+        "26fe35ab8c251ba8f9787e4d",
+        "3792052dc9a88d7943e528e2",
+        "3e1325262a39f5d367caaa46",
+        "4b03a109106e6a294f1cecac",
+        "5086f5806b53c481445a7188",
+        "55a27ffb6b7a99ef3a78c879",
+        "683b185a755b60310616a52e",
+        "78f8fc2904e0c9184eaf2805",
+        "79962d12773960a29c3e32a9",
+        "7bef21c28fdcab883af35a5e",
+        "835f0993d42afaa291b2923d",
+        "9132595947a26d6f84fb3b3b",
+        "97969e87afe053445642778b",
+        "a1da8fdf4d0eb106681cf261",
+        "ae42574a8536ac096439f149",
+        "af59d552ae5f9db014566815",
+        "b531f8c4e12e82aa2291a4fe",
+        "b6d8e7e5d1973dedf0f38153",
+        "c0755ff0457aaccdf19fecce",
+        "cd58784967110ba278d6284d",
+        "ce481cd69f3ae8599da5fdcf",
+        "d6d8df6d571c288885a75440",
+        "e526f2b9da194218b21d929f",
+        "e8c86636ac2138ad0bd58907",
+        "f6af2e22c889ae1cac1a2fc8",
+        "fa5556b77321c9cfbeaf4377"
+      ],
+      "retainedTaskKeys": [
+        "005bc1a5212c9c40a524d713",
+        "0b50932c28bcd512fc649657",
+        "188228402f198cd19130fd0d",
+        "263a140c190ea8451026642b",
+        "26fe35ab8c251ba8f9787e4d",
+        "3792052dc9a88d7943e528e2",
+        "3e1325262a39f5d367caaa46",
+        "4b03a109106e6a294f1cecac",
+        "5086f5806b53c481445a7188",
+        "55a27ffb6b7a99ef3a78c879",
+        "683b185a755b60310616a52e",
+        "78f8fc2904e0c9184eaf2805",
+        "79962d12773960a29c3e32a9",
+        "7bef21c28fdcab883af35a5e",
+        "835f0993d42afaa291b2923d",
+        "9132595947a26d6f84fb3b3b",
+        "97969e87afe053445642778b",
+        "a1da8fdf4d0eb106681cf261",
+        "ae42574a8536ac096439f149",
+        "af59d552ae5f9db014566815",
+        "b531f8c4e12e82aa2291a4fe",
+        "b6d8e7e5d1973dedf0f38153",
+        "c0755ff0457aaccdf19fecce",
+        "cd58784967110ba278d6284d",
+        "ce481cd69f3ae8599da5fdcf",
+        "d6d8df6d571c288885a75440",
+        "e526f2b9da194218b21d929f",
+        "e8c86636ac2138ad0bd58907",
+        "f6af2e22c889ae1cac1a2fc8",
+        "fa5556b77321c9cfbeaf4377"
+      ],
+      "proof": "reports/research-handoffs/20261228-closed495-changhua-1994-gender-counts-actual-coverage.json",
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "kind": "audit",
+          "blob": "2f702cb9246d019435cc52bb8d4effed86e959e8"
+        },
+        {
+          "path": "reports/1994-township-backfill-queue.json",
+          "kind": "audit",
+          "blob": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff"
+        },
+        {
+          "path": "reports/coverage-evidence-v2.json",
+          "kind": "audit",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51"
+        },
+        {
+          "path": "sources/history-1994-township.json",
+          "kind": "production",
+          "blob": "f8cd674b82aff6535d43b6094fc112d9c973c9d6"
+        },
+        {
+          "path": "assets/history-local-1994.json",
+          "kind": "production",
+          "blob": "41960b454cea19a88e44326d0690c8b8212ad149"
+        },
+        {
+          "path": "assets/history-local-council-supplement.json",
+          "kind": "production",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "path": "history-coverage.js",
+          "kind": "runtime",
+          "blob": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "16675806099b9768ba01c171b71224b9abd1adb6"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "2c58252653722a7b31884ccb7da512dc0efd6b54"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "blob": "f9167dbe1c29082a9cb5605eebfdd60c57d96b6a"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-closed495-changhua-1994-gender-counts-actual-coverage.json",
+          "kind": "audit",
+          "blob": "4e7ebc84cfdeab3d156e8dcc849617afc1c56ba0"
+        },
+        {
+          "path": "tests/history-1994-changhua-gender-aggregate-coverage.test.cjs",
+          "kind": "runtime",
+          "blob": "3ea49864c6cb6fda2f92e9b5214bf89e7111ccdb"
+        },
+        {
+          "path": "reports/research-handoffs/1994-changhua-township-gender.md",
+          "kind": "audit",
+          "blob": "0059372fe1c13b947055c9ef370fdf2ca98ca076"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json",
+          "kind": "evidence",
+          "blob": "7b66df8075a6f82eb72a881335a7e4594d721ee0"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-changhua-township-gender/town-candidate-counts.csv",
+          "kind": "evidence",
+          "blob": "aa143d583c1c8d12492d33d3bf4688308fb90b25"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-changhua-township-gender/verify.py",
+          "kind": "evidence",
+          "blob": "b88be67ac0697f588feac52423a9315e89fbda6c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-133-scope-three-chief-sources-five-map-495-862-compatibility.json",
+          "blob": "32bad0d133ae836348cb7c394e9447bad1f7413f"
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceLinksCandidateIncrement": 0,
+        "newlyVisibleScopeCount": 26,
+        "previouslyStoredAggregateCellsNewlyReadable": 78,
+        "formalDataIncrement": 0,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualCandidateRuntimeVerified": true,
+        "scope": "1994年彰化县26乡镇性别候选人数原件复验及正式聚合资料逐乡显示；原来只显示县合计。",
+        "currentCandidate": "c8c23fc4814a240f03017a6296e5ae06cf35324b",
+        "generatedTaskKeysRetained": 30
+      },
+      "exclusions": [
+        "现有正式78个聚合值已入库，不计新增数据；旧4实名性别已存在，不重复计。",
+        "只增加26个逐乡可见聚合面板行，不填花坛/二水个体未知性别，不关闭20逐人名册缺口，6推荐、4证据任务均保留。",
+        "田尾原印实投16464、现库14464源差异保持原始记录及原裁定；不以聚合性别核验完整票务或法定边界。",
+        "待保护发布及线上实测。"
+      ],
+      "releasePending": {
+        "candidatePR": null,
+        "generatedHead": null,
+        "preparedHead": "c8c23fc4814a240f03017a6296e5ae06cf35324b",
+        "status": "no-ref-candidate-pending-integration-protection-deployment-online-verification"
+      },
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-133-scope-three-chief-sources-five-map-495-862-compatibility.json"
+    },
+    {
+      "number": 862,
+      "head": "05d58b276b44d9c6da9c2253dbefb78265dcae55",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-open862-tongde-mountain-bounded-adoption",
+      "reviewedAtMain": "e5aa2b80bef38592c11b9e58216aeca59ba336a5",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "classification": "bounded_candidate_scope_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:左營區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:田寮區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鼓山區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:三民區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:內門區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:六龜區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:前金區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:新興區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:茄萣區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鼓山區"
+      ],
+      "remaining": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:左營區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:田寮區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鼓山區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:三民區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:內門區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:六龜區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:前金區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:新興區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:茄萣區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鼓山區"
+      ],
+      "retainedTaskKeys": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:左營區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:田寮區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鼓山區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:三民區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:內門區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:六龜區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:前金區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:新興區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:茄萣區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鼓山區"
+      ],
+      "proof": "reports/research-handoffs/20261228-kaohsiung-862-tongde/proof.json",
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "blob": "e212191bde9480a9c5ea5ae95c37e21e98dedc76"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/64000.json",
+          "blob": "2a8357563340f9ff3efeb1b6b3881a250593116b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261225-kaohsiung-mountain-161-exact/proof.json",
+          "blob": "e73b561060bb7eead1b77fffd271d3c24d61e859"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/64000.json",
+          "blob": "e21c728bbb9b29ecc7ab149a80457d0ed093dcfe"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/manifest.json",
+          "blob": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+          "blob": "4b54db29b942b0671aa12eeef288bef7932e953b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "16675806099b9768ba01c171b71224b9abd1adb6"
+        },
+        {
+          "kind": "runtime",
+          "path": "map-v60.html",
+          "blob": "f9167dbe1c29082a9cb5605eebfdd60c57d96b6a"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "2c58252653722a7b31884ccb7da512dc0efd6b54"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "0d7920f45963ec5dbbca0128ba529d35908c0a1a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-kaohsiung-862-tongde/proof.json",
+          "blob": "1988f0a4202d1a4bd10076f22231073a71b3b632"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "b311b768558a72b62574df83eacfbb0e3e8fb850"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-backfill-queue.json",
+          "blob": "785c3d7fcb0d543d1912a4a53d3876bd32d82b55"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/CHECKSUMS.sha256",
+          "blob": "107bae7e05b66bbd4e60e69cfeabcb95060e684a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/HANDOFF.md",
+          "blob": "15f9a955f3260433daa4fd18f0b78439b206f6e7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/MOVE-REVIEW.md",
+          "blob": "6d4b64b56c359f9c905478fb727085c687a71564"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/NOTICE-SCOPE.md",
+          "blob": "784b22a3f3ec933150440d259e14bbf81b5e86e8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/build-move-review.py",
+          "blob": "c786d8b28a348c2201aab111fdcbd7f06b80902f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/layout-corrections.json",
+          "blob": "c461f2bd00746c576837c5229b3a33a6634a9a9e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/move-review.json",
+          "blob": "b76fd8617be30c08bcc913fa03262bf1f152ce6a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/notice-moves.tsv",
+          "blob": "c05a356aa9e6a2e68c9625202d693fcb33e5935b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/precinct-notice-scope-receipt.json",
+          "blob": "6b6e0718e6aabc40f2782afd833509e250fef12d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/published-kaohsiung-station-receipt.json",
+          "blob": "4c3409ac2f659525d7135849b138b5df48c6aaee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/routing.json",
+          "blob": "fc5aa0f0691255c22de89020902e9d9cafaa9a08"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/sources.json",
+          "blob": "168282be5fe436e439f42790a12e580ef3d738d2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-layout-corrections.py",
+          "blob": "9ef76b24dcb3b81b1b976f72839347ef822be580"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-notice-scope.py",
+          "blob": "892a37b9bc5faee4fe97a1e8e55cc7de2a85a61f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-published-kaohsiung-stations.py",
+          "blob": "0470c78d630783882b205192d8c7a9a622f93c28"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify.py",
+          "blob": "5fea5e8c8f7c196affc9bd8da627b6dda97b798e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-133-scope-three-chief-sources-five-map-495-862-compatibility.json",
+          "blob": "32bad0d133ae836348cb7c394e9447bad1f7413f"
+        }
+      ],
+      "review": {
+        "scope": "2026高雄第13选区三民区同德里山地原住民议员，正式原列及参考地图，非当届准确边界；完全保留异票种及其他村的原档。",
+        "netNew": 0,
+        "taskDelta": 0,
+        "formalOriginalReportingUnitsCandidateIncrement": 1,
+        "formalCandidateVoteCellsCandidateIncrement": 2,
+        "formalStatisticsCellsCandidateIncrement": 4,
+        "formalReferenceMapsCandidateIncrement": 1,
+        "archiveOnlyCandidateDelta": -1,
+        "countyParentNumericIncrement": 0,
+        "taskKeyReduction": 0,
+        "legalGeometryTaskReduction": 0,
+        "exactParentTask": "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+        "exactUnitId": "2026-11-28:council:64000:13:三民區:同德里",
+        "formalFields": [
+          "candidate:council:64000:13:001",
+          "candidate:council:64000:13:002",
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "referenceGap": {
+          "previouslyUnlisted": true,
+          "newActualMapAssociation": "64000050052",
+          "historicalReferenceOnly": true,
+          "generatedQueueNotYetUpdated": true
+        },
+        "oldQueueTongdeUnitGapsAbsent": true,
+        "retainedTaskFields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "originalArchiveFilesExact": 16,
+        "originalArchiveFilesTotal": 16,
+        "actualAdoptionPending": true,
+        "currentCandidate": "c8c23fc4814a240f03017a6296e5ae06cf35324b",
+        "candidateTests": {
+          "passed": 3,
+          "failed": 0,
+          "native": true
+        },
+        "retainedTaskKeys": 14,
+        "archiveOnlyCountyBefore": 27,
+        "archiveOnlyCountyAfter": 26,
+        "archiveOnlySanminBefore": 8,
+        "archiveOnlySanminAfter": 7,
+        "generatedTaskKeysRetained": 14
+      },
+      "exclusions": [
+        "不重复计算既有原列归档、父层原总票、旧747地图及40组。",
+        "安生1211不挪票；1205为原表真零。其他7组统计17/11/11/0保留未正式接入，并且全县另26组继续hold。",
+        "不把候选人的行政参考图视为山地法定当届区划；源村镇正式代码、可比性、当届边界未核。",
+        "同德原单元在旧队列未列，新增原列6格和1参考覆盖是实际数据增量，不声称旧队列任务净减少；生成队列后需要重放。",
+        "3个其他已正式单村不重复计，11个合报保持整组，3个真零原票不分配，2个目的标签矛盾与独立内兴问题不裁定。"
+      ],
+      "releasePending": {
+        "candidateHead": "135abb15bea8fb1c3cf116f6a513b6b3458d5151",
+        "status": "no-ref-candidate-pending-integration-protection-deployment-online-verification",
+        "preparedHead": "c8c23fc4814a240f03017a6296e5ae06cf35324b"
+      },
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-133-scope-three-chief-sources-five-map-495-862-compatibility.json"
+    }
+  ],
+  "realUniqueRemainingKeys": 44
+}

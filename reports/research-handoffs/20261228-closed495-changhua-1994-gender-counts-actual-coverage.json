@@ -1,0 +1,1193 @@
+{
+  "schemaVersion": 1,
+  "scope": "1994 Changhua 26-town candidacy gender aggregate public coverage display only",
+  "formerMain": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+  "candidateBase": "b4aea58af2f5941f7f7f52d71b35563fe5f4d53f",
+  "oldResearchPR": {
+    "number": 495,
+    "head": "6ac0d3370d8691873321f38ec3b7e505396b9022",
+    "state": "closed",
+    "merged": false,
+    "files": [
+      {
+        "path": "reports/research-handoffs/1994-changhua-township-gender.md",
+        "original": "0059372fe1c13b947055c9ef370fdf2ca98ca076",
+        "current": "0059372fe1c13b947055c9ef370fdf2ca98ca076",
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json",
+        "original": "7b66df8075a6f82eb72a881335a7e4594d721ee0",
+        "current": "7b66df8075a6f82eb72a881335a7e4594d721ee0",
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/1994-changhua-township-gender/town-candidate-counts.csv",
+        "original": "aa143d583c1c8d12492d33d3bf4688308fb90b25",
+        "current": "aa143d583c1c8d12492d33d3bf4688308fb90b25",
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/1994-changhua-township-gender/verify.py",
+        "original": "b88be67ac0697f588feac52423a9315e89fbda6c",
+        "current": "b88be67ac0697f588feac52423a9315e89fbda6c",
+        "exact": true
+      }
+    ]
+  },
+  "source": {
+    "url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+    "name": "83年彰化縣統計要覽第44期",
+    "attribution": "彰化縣選委會",
+    "table": "3-14",
+    "printed_pages": [
+      122,
+      123
+    ],
+    "pdf_pages": [
+      163,
+      164
+    ],
+    "sha256": "ff887a5faa1ebf1d15c7362ee9c769eaf4e62067caedf7f42034567ab270620e",
+    "HTTP200": true,
+    "bytes": 13226068,
+    "visualRead": {
+      "pages": [
+        163,
+        164
+      ],
+      "renderedLongEdgePixels": 1600,
+      "tianweiCropLongEdgePixels": 3200,
+      "all26CandidateAggregateRowsExact": true,
+      "officialFooter": "根據本縣選委會提供資料編製",
+      "printedCountyTotals": [
+        55,
+        53,
+        2,
+        804094,
+        643674,
+        614539,
+        29135
+      ],
+      "printedTownTotals": [
+        55,
+        53,
+        2,
+        804094,
+        645674,
+        614539,
+        29135
+      ],
+      "formalTownTotals": [
+        55,
+        53,
+        2,
+        804094,
+        643674,
+        614539,
+        29135
+      ],
+      "printedFemaleDashCount": 24,
+      "printedNonzeroFemaleTowns": [
+        "花壇鄉",
+        "二水鄉"
+      ]
+    }
+  },
+  "columns": [
+    "town",
+    "candidate_count",
+    "male_candidates",
+    "female_candidates",
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "rowsAsPrinted": [
+    [
+      "彰化市",
+      3,
+      3,
+      0,
+      134567,
+      107113,
+      103099,
+      4014
+    ],
+    [
+      "鹿港鎮",
+      2,
+      2,
+      0,
+      49554,
+      40657,
+      39764,
+      893
+    ],
+    [
+      "和美鎮",
+      3,
+      3,
+      0,
+      48441,
+      39588,
+      38373,
+      1215
+    ],
+    [
+      "線西鄉",
+      3,
+      3,
+      0,
+      9950,
+      8696,
+      8490,
+      206
+    ],
+    [
+      "伸港鄉",
+      1,
+      1,
+      0,
+      19028,
+      15276,
+      13932,
+      1344
+    ],
+    [
+      "福興鄉",
+      2,
+      2,
+      0,
+      28425,
+      22889,
+      22268,
+      621
+    ],
+    [
+      "秀水鄉",
+      2,
+      2,
+      0,
+      21500,
+      17104,
+      16581,
+      523
+    ],
+    [
+      "花壇鄉",
+      4,
+      3,
+      1,
+      26782,
+      23040,
+      22664,
+      376
+    ],
+    [
+      "芬園鄉",
+      1,
+      1,
+      0,
+      17409,
+      14685,
+      12474,
+      2211
+    ],
+    [
+      "員林鎮",
+      2,
+      2,
+      0,
+      74913,
+      59010,
+      56209,
+      2801
+    ],
+    [
+      "溪湖鎮",
+      2,
+      2,
+      0,
+      32744,
+      27781,
+      27123,
+      658
+    ],
+    [
+      "田中鎮",
+      1,
+      1,
+      0,
+      30853,
+      23437,
+      19517,
+      3920
+    ],
+    [
+      "大村鄉",
+      2,
+      2,
+      0,
+      21416,
+      18206,
+      17883,
+      323
+    ],
+    [
+      "埔鹽鄉",
+      1,
+      1,
+      0,
+      22840,
+      18608,
+      18043,
+      565
+    ],
+    [
+      "埔心鄉",
+      1,
+      1,
+      0,
+      21558,
+      16475,
+      15089,
+      1386
+    ],
+    [
+      "永靖鄉",
+      4,
+      4,
+      0,
+      25140,
+      20039,
+      19042,
+      997
+    ],
+    [
+      "社頭鄉",
+      1,
+      1,
+      0,
+      27557,
+      21838,
+      18481,
+      3357
+    ],
+    [
+      "二水鄉",
+      2,
+      1,
+      1,
+      13561,
+      10752,
+      10542,
+      210
+    ],
+    [
+      "北斗鎮",
+      3,
+      3,
+      0,
+      20592,
+      15914,
+      15500,
+      414
+    ],
+    [
+      "二林鎮",
+      2,
+      2,
+      0,
+      37446,
+      28534,
+      27528,
+      1006
+    ],
+    [
+      "田尾鄉",
+      2,
+      2,
+      0,
+      18612,
+      16464,
+      14053,
+      411
+    ],
+    [
+      "埤頭鄉",
+      3,
+      3,
+      0,
+      21796,
+      17180,
+      16843,
+      337
+    ],
+    [
+      "芳苑鄉",
+      2,
+      2,
+      0,
+      28082,
+      22448,
+      21963,
+      485
+    ],
+    [
+      "大城鄉",
+      2,
+      2,
+      0,
+      15916,
+      11907,
+      11684,
+      223
+    ],
+    [
+      "竹塘鄉",
+      2,
+      2,
+      0,
+      12592,
+      9923,
+      9738,
+      185
+    ],
+    [
+      "溪州鄉",
+      2,
+      2,
+      0,
+      22820,
+      18110,
+      17656,
+      454
+    ]
+  ],
+  "existingFormalRows": [
+    [
+      "彰化市",
+      3,
+      3,
+      0,
+      134567,
+      107113,
+      103099,
+      4014
+    ],
+    [
+      "鹿港鎮",
+      2,
+      2,
+      0,
+      49554,
+      40657,
+      39764,
+      893
+    ],
+    [
+      "和美鎮",
+      3,
+      3,
+      0,
+      48441,
+      39588,
+      38373,
+      1215
+    ],
+    [
+      "線西鄉",
+      3,
+      3,
+      0,
+      9950,
+      8696,
+      8490,
+      206
+    ],
+    [
+      "伸港鄉",
+      1,
+      1,
+      0,
+      19028,
+      15276,
+      13932,
+      1344
+    ],
+    [
+      "福興鄉",
+      2,
+      2,
+      0,
+      28425,
+      22889,
+      22268,
+      621
+    ],
+    [
+      "秀水鄉",
+      2,
+      2,
+      0,
+      21500,
+      17104,
+      16581,
+      523
+    ],
+    [
+      "花壇鄉",
+      4,
+      3,
+      1,
+      26782,
+      23040,
+      22664,
+      376
+    ],
+    [
+      "芬園鄉",
+      1,
+      1,
+      0,
+      17409,
+      14685,
+      12474,
+      2211
+    ],
+    [
+      "員林鎮",
+      2,
+      2,
+      0,
+      74913,
+      59010,
+      56209,
+      2801
+    ],
+    [
+      "溪湖鎮",
+      2,
+      2,
+      0,
+      32744,
+      27781,
+      27123,
+      658
+    ],
+    [
+      "田中鎮",
+      1,
+      1,
+      0,
+      30853,
+      23437,
+      19517,
+      3920
+    ],
+    [
+      "大村鄉",
+      2,
+      2,
+      0,
+      21416,
+      18206,
+      17883,
+      323
+    ],
+    [
+      "埔鹽鄉",
+      1,
+      1,
+      0,
+      22840,
+      18608,
+      18043,
+      565
+    ],
+    [
+      "埔心鄉",
+      1,
+      1,
+      0,
+      21558,
+      16475,
+      15089,
+      1386
+    ],
+    [
+      "永靖鄉",
+      4,
+      4,
+      0,
+      25140,
+      20039,
+      19042,
+      997
+    ],
+    [
+      "社頭鄉",
+      1,
+      1,
+      0,
+      27557,
+      21838,
+      18481,
+      3357
+    ],
+    [
+      "二水鄉",
+      2,
+      1,
+      1,
+      13561,
+      10752,
+      10542,
+      210
+    ],
+    [
+      "北斗鎮",
+      3,
+      3,
+      0,
+      20592,
+      15914,
+      15500,
+      414
+    ],
+    [
+      "二林鎮",
+      2,
+      2,
+      0,
+      37446,
+      28534,
+      27528,
+      1006
+    ],
+    [
+      "田尾鄉",
+      2,
+      2,
+      0,
+      18612,
+      14464,
+      14053,
+      411
+    ],
+    [
+      "埤頭鄉",
+      3,
+      3,
+      0,
+      21796,
+      17180,
+      16843,
+      337
+    ],
+    [
+      "芳苑鄉",
+      2,
+      2,
+      0,
+      28082,
+      22448,
+      21963,
+      485
+    ],
+    [
+      "大城鄉",
+      2,
+      2,
+      0,
+      15916,
+      11907,
+      11684,
+      223
+    ],
+    [
+      "竹塘鄉",
+      2,
+      2,
+      0,
+      12592,
+      9923,
+      9738,
+      185
+    ],
+    [
+      "溪州鄉",
+      2,
+      2,
+      0,
+      22820,
+      18110,
+      17656,
+      454
+    ]
+  ],
+  "sourceConflict": {
+    "town": "田尾鄉",
+    "printedBallots": 16464,
+    "existingFormalBallots": 14464,
+    "valid": 14053,
+    "invalid": 411,
+    "reportedTurnoutPercent": "77.71",
+    "decision": "Existing source_correction preserved; this batch only exposes aggregated candidate-sex count, does not re-adjudicate ballots."
+  },
+  "existingDataStatus": {
+    "alreadyStoredTownAggregateCells": 78,
+    "alreadyDisplayedCountyAggregate": [
+      55,
+      53,
+      2
+    ],
+    "alreadyStoredFourWinnerGenderFields": 4,
+    "newVisibleTownAggregateCells": 78,
+    "individualCandidateFieldIncrement": 0,
+    "formalDataIncrement": 0,
+    "mapIncrement": 0,
+    "taskDelta": 0
+  },
+  "runtime": {
+    "raw": {
+      "exactOldAfterRemovingOneSection": true,
+      "scopeStatus": "partial",
+      "rows": [
+        [
+          "全县",
+          55,
+          53,
+          2
+        ],
+        [
+          "彰化市",
+          3,
+          3,
+          0
+        ],
+        [
+          "鹿港鎮",
+          2,
+          2,
+          0
+        ],
+        [
+          "和美鎮",
+          3,
+          3,
+          0
+        ],
+        [
+          "線西鄉",
+          3,
+          3,
+          0
+        ],
+        [
+          "伸港鄉",
+          1,
+          1,
+          0
+        ],
+        [
+          "福興鄉",
+          2,
+          2,
+          0
+        ],
+        [
+          "秀水鄉",
+          2,
+          2,
+          0
+        ],
+        [
+          "花壇鄉",
+          4,
+          3,
+          1
+        ],
+        [
+          "芬园鄉",
+          1,
+          1,
+          0
+        ],
+        [
+          "員林鎮",
+          2,
+          2,
+          0
+        ],
+        [
+          "溪湖鎮",
+          2,
+          2,
+          0
+        ],
+        [
+          "田中鎮",
+          1,
+          1,
+          0
+        ],
+        [
+          "大村鄉",
+          2,
+          2,
+          0
+        ],
+        [
+          "埔鹽鄉",
+          1,
+          1,
+          0
+        ],
+        [
+          "埔心鄉",
+          1,
+          1,
+          0
+        ],
+        [
+          "永靖鄉",
+          4,
+          4,
+          0
+        ],
+        [
+          "社頭鄉",
+          1,
+          1,
+          0
+        ],
+        [
+          "二水鄉",
+          2,
+          1,
+          1
+        ],
+        [
+          "北斗鎮",
+          3,
+          3,
+          0
+        ],
+        [
+          "二林鎮",
+          2,
+          2,
+          0
+        ],
+        [
+          "田尾鄉",
+          2,
+          2,
+          0
+        ],
+        [
+          "埤頭鄉",
+          3,
+          3,
+          0
+        ],
+        [
+          "芳苑鄉",
+          2,
+          2,
+          0
+        ],
+        [
+          "大城鄉",
+          2,
+          2,
+          0
+        ],
+        [
+          "竹塘鄉",
+          2,
+          2,
+          0
+        ],
+        [
+          "溪州鄉",
+          2,
+          2,
+          0
+        ]
+      ],
+      "negative": 9,
+      "source": "actual fixed raw production snapshot",
+      "allOtherOfficesUnchanged": true
+    },
+    "fullLoaded": {
+      "fullLoaded": true,
+      "actualDataPaths": {
+        "assets/history-local-council-supplement.json": "72966e76bb558091e8b66207282441490ded1db7",
+        "assets/history-local-1994.json": "41960b454cea19a88e44326d0690c8b8212ad149",
+        "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+        "sources/history-expansion/research/1994-lienchiang-published-candidate-rosters/evidence.json": "9d83910c6aadd8eb5731fface671eb141031c48f",
+        "reports/research-handoffs/20261207-pingtung-five-returns-acceptance.json": "d7569595183b3e40afa2439ba57477e7387061d4",
+        "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json": "090e8893f69ab0eeb26b6700356cb1f1a0f5684c"
+      },
+      "scopeStatus": "partial",
+      "sourceState": "unverified",
+      "oldAndNewOptionsExact": true,
+      "resultExactExceptOneTable": true,
+      "tableRows": [
+        [
+          "全县",
+          55,
+          53,
+          2
+        ],
+        [
+          "彰化市",
+          3,
+          3,
+          0
+        ],
+        [
+          "鹿港镇",
+          2,
+          2,
+          0
+        ],
+        [
+          "和美镇",
+          3,
+          3,
+          0
+        ],
+        [
+          "线西乡",
+          3,
+          3,
+          0
+        ],
+        [
+          "伸港乡",
+          1,
+          1,
+          0
+        ],
+        [
+          "福兴乡",
+          2,
+          2,
+          0
+        ],
+        [
+          "秀水乡",
+          2,
+          2,
+          0
+        ],
+        [
+          "花坛乡",
+          4,
+          3,
+          1
+        ],
+        [
+          "芬园乡",
+          1,
+          1,
+          0
+        ],
+        [
+          "员林镇",
+          2,
+          2,
+          0
+        ],
+        [
+          "溪湖镇",
+          2,
+          2,
+          0
+        ],
+        [
+          "田中镇",
+          1,
+          1,
+          0
+        ],
+        [
+          "大村乡",
+          2,
+          2,
+          0
+        ],
+        [
+          "埔盐乡",
+          1,
+          1,
+          0
+        ],
+        [
+          "埔心乡",
+          1,
+          1,
+          0
+        ],
+        [
+          "永靖乡",
+          4,
+          4,
+          0
+        ],
+        [
+          "社头乡",
+          1,
+          1,
+          0
+        ],
+        [
+          "二水乡",
+          2,
+          1,
+          1
+        ],
+        [
+          "北斗镇",
+          3,
+          3,
+          0
+        ],
+        [
+          "二林镇",
+          2,
+          2,
+          0
+        ],
+        [
+          "田尾乡",
+          2,
+          2,
+          0
+        ],
+        [
+          "埤头乡",
+          3,
+          3,
+          0
+        ],
+        [
+          "芳苑乡",
+          2,
+          2,
+          0
+        ],
+        [
+          "大城乡",
+          2,
+          2,
+          0
+        ],
+        [
+          "竹塘乡",
+          2,
+          2,
+          0
+        ],
+        [
+          "溪州乡",
+          2,
+          2,
+          0
+        ]
+      ],
+      "allCoreMetricsExact": true,
+      "individualCandidateRows": 515,
+      "source": "HistoryLocal.loadCycle/HistoryCoverage.prepareOptions/analyze actual production read immutable baseline"
+    }
+  },
+  "actualRetainedTasks": [
+    {
+      "id": "005bc1a5212c9c40a524d713",
+      "field": "candidate_results",
+      "record": "彰化縣|溪州鄉"
+    },
+    {
+      "id": "0b50932c28bcd512fc649657",
+      "field": "candidate_results",
+      "record": "彰化縣|田尾鄉"
+    },
+    {
+      "id": "188228402f198cd19130fd0d",
+      "field": "party",
+      "record": "1994-township:彰化县:regional:埔心乡:1"
+    },
+    {
+      "id": "263a140c190ea8451026642b",
+      "field": "candidate_results",
+      "record": "彰化縣|員林鎮"
+    },
+    {
+      "id": "26fe35ab8c251ba8f9787e4d",
+      "field": "candidate_results",
+      "record": "彰化縣|福興鄉"
+    },
+    {
+      "id": "3792052dc9a88d7943e528e2",
+      "field": "party",
+      "record": "1994-township:彰化县:regional:田中镇:1"
+    },
+    {
+      "id": "3e1325262a39f5d367caaa46",
+      "field": "candidate_results",
+      "record": "彰化縣|溪湖鎮"
+    },
+    {
+      "id": "4b03a109106e6a294f1cecac",
+      "field": "candidate_results",
+      "record": "彰化縣|線西鄉"
+    },
+    {
+      "id": "5086f5806b53c481445a7188",
+      "field": "candidate_results",
+      "record": "彰化縣|二林鎮"
+    },
+    {
+      "id": "55a27ffb6b7a99ef3a78c879",
+      "field": "geography_verification",
+      "record": ""
+    },
+    {
+      "id": "683b185a755b60310616a52e",
+      "field": "candidate_results",
+      "record": "彰化縣|大城鄉"
+    },
+    {
+      "id": "78f8fc2904e0c9184eaf2805",
+      "field": "candidate_results",
+      "record": "彰化縣|芳苑鄉"
+    },
+    {
+      "id": "79962d12773960a29c3e32a9",
+      "field": "candidate_results",
+      "record": "彰化縣|鹿港鎮"
+    },
+    {
+      "id": "7bef21c28fdcab883af35a5e",
+      "field": "candidate_results",
+      "record": "彰化縣|和美鎮"
+    },
+    {
+      "id": "835f0993d42afaa291b2923d",
+      "field": "candidate_results",
+      "record": "彰化縣|彰化市"
+    },
+    {
+      "id": "9132595947a26d6f84fb3b3b",
+      "field": "candidate_results",
+      "record": "彰化縣|大村鄉"
+    },
+    {
+      "id": "97969e87afe053445642778b",
+      "field": "candidate_results",
+      "record": "彰化縣|秀水鄉"
+    },
+    {
+      "id": "a1da8fdf4d0eb106681cf261",
+      "field": "candidate_results",
+      "record": "彰化縣|埤頭鄉"
+    },
+    {
+      "id": "ae42574a8536ac096439f149",
+      "field": "candidate_results",
+      "record": "彰化縣|竹塘鄉"
+    },
+    {
+      "id": "af59d552ae5f9db014566815",
+      "field": "party",
+      "record": "1994-township:彰化县:regional:伸港乡:1"
+    },
+    {
+      "id": "b531f8c4e12e82aa2291a4fe",
+      "field": "source_verification",
+      "record": ""
+    },
+    {
+      "id": "b6d8e7e5d1973dedf0f38153",
+      "field": "candidate_results",
+      "record": "彰化縣|花壇鄉"
+    },
+    {
+      "id": "c0755ff0457aaccdf19fecce",
+      "field": "party",
+      "record": "1994-township:彰化县:regional:芬园乡:1"
+    },
+    {
+      "id": "cd58784967110ba278d6284d",
+      "field": "party",
+      "record": "1994-township:彰化县:regional:埔盐乡:1"
+    },
+    {
+      "id": "ce481cd69f3ae8599da5fdcf",
+      "field": "candidate_results",
+      "record": "彰化縣|二水鄉"
+    },
+    {
+      "id": "d6d8df6d571c288885a75440",
+      "field": "independent_roster",
+      "record": ""
+    },
+    {
+      "id": "e526f2b9da194218b21d929f",
+      "field": "party",
+      "record": "1994-township:彰化县:regional:社头乡:1"
+    },
+    {
+      "id": "e8c86636ac2138ad0bd58907",
+      "field": "candidate_results",
+      "record": "彰化縣|北斗鎮"
+    },
+    {
+      "id": "f6af2e22c889ae1cac1a2fc8",
+      "field": "boundary_verification",
+      "record": ""
+    },
+    {
+      "id": "fa5556b77321c9cfbeaf4377",
+      "field": "candidate_results",
+      "record": "彰化縣|永靖鄉"
+    }
+  ],
+  "remainingNote": "20 complete candidate results, six party recommendation, four core evidence scopes retained; aggregate counts do not certify named candidate roster, individual gender, formal votes or legal boundaries.",
+  "releaseStatus": "no-ref pending protection/online verification",
+  "rebase": {
+    "priorCandidate": "e05af4450e44c48246545776b40ede5949ad04bd",
+    "parent": "3d0b24a8766e8f7d5cfdabe52a545af805e25a9d",
+    "parentTree": "fe37716114cef159c52f563cd02e226661c8765f",
+    "actualPublishedMain": "e5aa2b80bef38592c11b9e58216aeca59ba336a5",
+    "runtimeIndependentV8": {
+      "snapshotsExact": true,
+      "optionsExact": true,
+      "oldAfterRemoveExact": true,
+      "rows": 27,
+      "candidates": 515,
+      "scopeStatus": "partial",
+      "seen": [
+        "assets/history-local-1994.json",
+        "assets/history-local-council-supplement.json",
+        "sources/history-expansion/research/1994-lienchiang-published-candidate-rosters/evidence.json",
+        "reports/research-handoffs/20261207-pingtung-five-returns-acceptance.json",
+        "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json"
+      ],
+      "outputsEqualOldProof": true
+    },
+    "oldScopeSourceAndTaskDependenciesExact": true,
+    "unchangedJianshiAndLienchiangLogic": true,
+    "newOnly": "helper, analyze-tail invocation, export; new final cache marker after previous marks",
+    "strictCacheTests": [
+      "tests/closed-pr291-jianshi1998-shared-cache.test.cjs",
+      "tests/history-assembly-1996-yunlin-cache.test.cjs",
+      "tests/history-2024-2012-scoped-cache-revisions.test.cjs"
+    ]
+  }
+}

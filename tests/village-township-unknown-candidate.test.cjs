@@ -39,12 +39,37 @@ test('known, mixed, zero unknown, tied candidates and cross-contest scopes stay 
  ({api,state}=setup(raw,{metric:'party',metricExplicit:false,party:'',candidate:''},raw.units,'council'));api.results();A.equal(state.unknownTownshipScope,null);
 });
 
-test('2026 Kaohsiung official #803 mountain and plains old party/candidate metrics and map scopes remain unchanged',()=>{
+test('2026 Kaohsiung official #803 mountain and plains old party/candidate metrics and map scopes remain unchanged; #862 independent single unit is exact',()=>{
  const registry=read('assets/village-geography.json'),features=read('assets/village-history/2026-11-26-council-canonical/64000.json');
- for(const [ballot,n,combined]of [['mountain',787,40],['plains',781,34]]){
+ const sha=x=>require('node:crypto').createHash('sha256').update(JSON.stringify(x)).digest('hex');
+ const tongdeId='2026-11-28:council:64000:13:三民區:同德里',tongdeSource='20261228-kaohsiung-862-tongde';
+ for(const [ballot,n,combined,unitsSha,candidateSha]of [
+  ['mountain',787,40,'06779a8455ce69e9309194b391f44bd8c2bee91c58f878def9dfd1c7746f57f7','3e3188c658e4b53bb6e68f9c020bc9c4c9452f6bfb261b34398f242ec52a98b8'],
+  ['plains',781,34,'3bd72e8dca9ebaedc11ed22be6fee225c2f5da93abf6beb1a85c274abab6f9d1','61395431788f9badd8472af76e084acb1e1050a940614169faed9df11c566c4e']
+ ]){
   const shard=read('assets/village-elections/2026-council-'+ballot+'/64000.json'),plan=C.shardGeometrySelection(registry,shard);
-  A.deepEqual(plan.files,['assets/village-history/2026-11-26-council-canonical/64000.json']);A.equal(plan.exactElectionDayBoundary,false);
-  A.equal(shard.units.length,n);A.equal(C.shardReferenceMatches(shard,features).size,747);A.equal(C.shardCombinedReferences(shard,features).size,combined);
+  const old=ballot==='mountain'?{...shard,units:shard.units.filter(u=>u.id!==tongdeId),mountain862Reference:undefined}:shard;
+  const oldPlan=C.shardGeometrySelection(registry,old),oldRefs=C.shardReferenceMatches(old,features),fullRefs=C.shardReferenceMatches(shard,features);
+  A.deepEqual(plan.files,['assets/village-history/2026-11-26-council-canonical/64000.json']);A.equal(plan.exactElectionDayBoundary,false);A.deepEqual(plan,oldPlan);
+  A.equal(old.units.length,n);A.equal(oldRefs.size,747);A.equal(C.shardCombinedReferences(old,features).size,combined);
+  // Frozen 4791ff4 #803 baseline: every old unit, vote, statistic, candidate and scope must be byte-equivalent under JSON serialization.
+  A.equal(sha(old.units),unitsSha);A.equal(sha(old.candidates),candidateSha);A.deepEqual(C.shardCombinedReferences(shard,features),C.shardCombinedReferences(old,features));
+  const extension=shard.units.filter(u=>u.id===tongdeId||u.sourceId===tongdeSource);
+  if(ballot==='mountain'){
+   A.equal(shard.units.length,788);A.equal(extension.length,1);const u=extension[0];
+   A.equal(u.id,tongdeId);A.equal(u.sourceId,tongdeSource);A.equal(u.sourceCode,null);A.equal(u.boundaryStatus,'missing');A.equal(u.unitType,'village');
+   A.deepEqual([u.townOfficial,u.nameOfficial,u.referenceMapId,u.contestId],['三民區','同德里','64000050052','council:64000:13']);
+   A.deepEqual(u.stationIds,['1204','1205']);A.deepEqual(u.sourceRows,[725,726]);A.deepEqual(u.statistics,{registered_voters:4,ballots_cast:3,valid_votes:3,invalid_votes:0});
+   A.deepEqual(u.votes,[['council:64000:13:001',1],['council:64000:13:002',2]]);
+   A.equal(fullRefs.size,748);A.equal(fullRefs.get(tongdeId).id,'64000050052');
+   A.deepEqual(new Map([...fullRefs].filter(([id])=>id!==tongdeId)),oldRefs);
+   const wrong=structuredClone(shard);wrong.units.find(v=>v.id===tongdeId).votes[0][1]=2;
+   A.deepEqual(C.shardReferenceMatches(wrong,features),oldRefs);
+   const falseLegal=structuredClone(shard);falseLegal.mountain862Reference.electionDayLegalBoundary=true;
+   A.deepEqual(C.shardReferenceMatches(falseLegal,features),oldRefs);
+  }else{
+   A.equal(shard.units.length,781);A.equal(extension.length,0);A.equal(fullRefs.size,747);A.deepEqual(fullRefs,oldRefs);
+  }
   const original=JSON.stringify(shard);
   for(const metric of ['party','candidate','share','votes','turnout','validRate']){
    const {api,state,loaded}=setup(shard,{metric,metricExplicit:true,party:'',candidate:''},shard.units,'council');
@@ -52,6 +77,12 @@ test('2026 Kaohsiung official #803 mountain and plains old party/candidate metri
    A.equal(state.unknownTownshipScope,null);A.equal(state.basis,basis);A.equal(state.metric,metric);
    A.deepEqual(rs,shard.units.map(u=>C.result(u,loaded.candidates,{basis,candidate:'',party:''})));
    A.deepEqual(rs.map(r=>api.townshipLeadingMetric(r,metric,null)),rs.map(r=>C.mapMetric(r,mapMetric)));
+   const legacy=setup(old,{metric,metricExplicit:true,party:'',candidate:''},old.units,'council');
+   const oldResults=legacy.api.results();
+   A.equal(legacy.state.unknownTownshipScope,null);A.equal(legacy.state.basis,basis);A.equal(legacy.state.metric,metric);
+   A.deepEqual(oldResults,old.units.map(u=>C.result(u,legacy.loaded.candidates,{basis,candidate:'',party:''})));
+   A.deepEqual(oldResults.map(r=>legacy.api.townshipLeadingMetric(r,metric,null)),oldResults.map(r=>C.mapMetric(r,mapMetric)));
+   A.deepEqual(ballot==='mountain'?rs.filter(r=>r.unit.id!==tongdeId):rs,oldResults);
   }
   A.equal(JSON.stringify(shard),original);
  }
