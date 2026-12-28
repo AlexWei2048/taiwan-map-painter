@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib'),V=require('../history-village-core.js'),rec=require('../scripts/village-reconciliation.cjs');
 // This file pins the original pre-supplement proof scope; the independently validated 46-map supplement is tested in history-2004-2005-central-glyph-reference.test.cjs.
-const read=p=>{const d=JSON.parse(fs.readFileSync(path.join(__dirname,'..',p)));if(d?.earlyCentralGlyphReference)delete d.earlyCentralGlyphReference;if(d?.pingtungEarlyWayaoReference)delete d.pingtungEarlyWayaoReference;return d;};
+const read=p=>{const d=JSON.parse(fs.readFileSync(path.join(__dirname,'..',p)));if(d?.earlyCentralGlyphReference)delete d.earlyCentralGlyphReference;if(d?.pingtungEarlyWayaoReference)delete d.pingtungEarlyWayaoReference;if(d?.westNorth2004HistoricalReference)delete d.westNorth2004HistoricalReference;return d;};
 const manifest=read('assets/village-elections/manifest.json'),registry=read('assets/village-geography.json'),proof=JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(__dirname,'../reports/research-handoffs/20261223-president2004-initial-village-and-judicial-preflight/proof-expanded.json.gz'))));
 const d=manifest.datasets.find(d=>d.id==='2004-president-regional');
 test('2004 bracketed roster audit hashes raw bytes after legislative parsed-cache reuse in a single process',()=>{

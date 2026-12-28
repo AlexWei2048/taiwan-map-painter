@@ -1,7 +1,7 @@
 const test=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),C=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),G=require('../assets/village-geography.json');
 const P=require('../reports/research-handoffs/20261224-president2004-wanli-zhongpu-reference/proof.json');
 const broad=require('../reports/research-handoffs/20261224-president2004-broad-ris-reference/proof.json');
-const read=p=>JSON.parse(fs.readFileSync(p));const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const read=p=>{const d=JSON.parse(fs.readFileSync(p));if(d?.westNorth2004HistoricalReference)delete d.westNorth2004HistoricalReference;return d;};const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 test('2004 Wanli and Zhongpu authentic original returns get 29 bracketed reference links, no changes to votes or judicial totals',()=>{
  let n=0,newDisplay=0,upgraded=0;
  for(const [co,x] of Object.entries(P.counties)){

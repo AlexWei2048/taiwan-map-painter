@@ -1,0 +1,1115 @@
+{
+  "schemaVersion": 1,
+  "basisHead": "48dcd02e5d02d44581e319f20d146f9f3b30ba68",
+  "status": "detached scope drafts before generation and release",
+  "sourceFiveOriginalProof": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+  "sourceFiveOriginalDelta": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-receipt-delta.json",
+  "receiptDrafts": [
+    {
+      "number": 163,
+      "head": "4f3bc0266fcc39fc2643f410d97b2622411858b3",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-163-actual-adoption-chain-replay",
+      "reviewedAtMain": "d12e434b549982c9d738c2d3b56af2d9e2b67818",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:163:original-delivery"
+      ],
+      "remaining": [
+        "e6c3dc77f9e355dc7d707993",
+        "120835fc382a0ac8ba4cfe94",
+        "1d3cc710aca72b7fc40509fd",
+        "237d55ea16490a8e0a7a9df5",
+        "342ad00bd76267d628d11ca5",
+        "48beca3b8e91eb42d5facf63",
+        "4b21d2f28d3ad40b5e47b11e",
+        "4ec076f7d1d0bdf5abb86f8e",
+        "57b00d6eb6c7525863880ec8",
+        "5da4962e371964a8d1a7a123",
+        "79a0e72263afcaa162a59cb8",
+        "83f4d097ae5cf4c8afb5a747",
+        "9ee73164966557b515b59a44",
+        "ad056beb7d4817057800b535",
+        "ddffaa8ccf60fdbfb9951bcc",
+        "f55eb3adbde525628830adb7",
+        "f928065716f7d65a22747c04"
+      ],
+      "retainedTaskKeys": [
+        "e6c3dc77f9e355dc7d707993",
+        "120835fc382a0ac8ba4cfe94",
+        "1d3cc710aca72b7fc40509fd",
+        "237d55ea16490a8e0a7a9df5",
+        "342ad00bd76267d628d11ca5",
+        "48beca3b8e91eb42d5facf63",
+        "4b21d2f28d3ad40b5e47b11e",
+        "4ec076f7d1d0bdf5abb86f8e",
+        "57b00d6eb6c7525863880ec8",
+        "5da4962e371964a8d1a7a123",
+        "79a0e72263afcaa162a59cb8",
+        "83f4d097ae5cf4c8afb5a747",
+        "9ee73164966557b515b59a44",
+        "ad056beb7d4817057800b535",
+        "ddffaa8ccf60fdbfb9951bcc",
+        "f55eb3adbde525628830adb7",
+        "f928065716f7d65a22747c04"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-legislative-1992.json",
+          "blob": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-legislative-1992-local.json",
+          "blob": "8213099b14b8381f8547a75319a14a5ad727775d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/history-legislative-candidates.js",
+          "blob": "f6815c1834737a36dd535781680af6d9c54bf596"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/1992-original-regional-and-minority-bulletins.md",
+          "blob": "58269f45ec27a9665bb879bd5d080bd61e65ee21"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-regional-and-minority-original-bulletin-identity/EFFECTIVE-IDENTITY-REPLAY.md",
+          "blob": "9ccf80b1abeb6be3482dde15ee442a7d77667fbe"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-regional-and-minority-original-bulletin-identity/effective-identity-receipt.json",
+          "blob": "82f67ea2358a0100dfb28faebdf32f3f1ae8580d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-regional-and-minority-original-bulletin-identity/evidence.json",
+          "blob": "73e6bd7c05a807db2edb0169765021a1e880a1fa"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-regional-and-minority-original-bulletin-identity/replay-effective-identities.cjs",
+          "blob": "fb0f49ae99b4f1cd4ef5cfef168057488c0d73b1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-regional-and-minority-original-bulletin-identity/verify-and-structure.cjs",
+          "blob": "891720c0c4aeb9ef4ce24e5fcfd7388bfeb1bf26"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+          "blob": "b7d2b8e08743f9165f66a19302860481b09e22dc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "79806c2d042c63f193b2bafabc519d29c46ab508"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json",
+          "blob": "476c47b71cedd733badd7ddff99efbc3bf5da89f",
+          "kind": "audit"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+      "release": {
+        "releasePR": 1419,
+        "releaseHead": "f705ebc5d76ebd0296d4e49bd6945568c1fc9cc9",
+        "mergeSha": "d12e434b549982c9d738c2d3b56af2d9e2b67818",
+        "regressionRun": 52227630512,
+        "visualRun": 52227630433,
+        "pagesRun": 52230218009,
+        "verifyLiveRun": 52230219799,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 957,
+        "mergeSha": "84aaaaf8a4ef98ca568a2e1a15bac94bf381f36c"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "56 candidate genders and ten positive same-office incumbent fields actual 1992 runtime; formal values already present, #957 archived source. No inferred false or recommendation.",
+        "currentCandidate": "48dcd02e5d02d44581e319f20d146f9f3b30ba68"
+      },
+      "exclusions": [
+        "No new formal data or map claim, no broader source completion or legal geometry verification."
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json"
+    },
+    {
+      "number": 202,
+      "head": "dc07b45fabff431eddfcd51a6e2a17a3ceda8980",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-202-actual-adoption-chain-replay",
+      "reviewedAtMain": "d12e434b549982c9d738c2d3b56af2d9e2b67818",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:202:original-delivery"
+      ],
+      "remaining": [
+        "16628a0b2fa549ddab88212a",
+        "1d24cab93e7349f29a871ab0",
+        "20f4f395c68ab5030b4a2183",
+        "32212d3b36090b91ee410c0a",
+        "35399ada887a1e9e30febe78",
+        "3c8c5dbd3baf6f0964ef6ae4",
+        "3e792eeb88f35747fdba27aa",
+        "55ffed6895e17c0a12c24ebe",
+        "57bd04430a9c6fb8e2fe24db",
+        "5c5edee80fca072dc7c082e7",
+        "6b6273eeb8cb415b11aa5c81",
+        "718bd71d45c374d921b7d059",
+        "830b5ad66dbbf1b499267411",
+        "98c6d148233d6c5e99020e9e",
+        "aa8606f92d8de7c6cba19753",
+        "ad2715e9e6e55351135966eb",
+        "b7910579332331a0d450942e",
+        "c20e4d51c3f6a2b3e6a3e185",
+        "c7b3830d69a050b22d35889a",
+        "c9988bf78ef0b9203ceb4595",
+        "da97460873eaefd22f3cbf8a",
+        "dc3bfe95d617c73e0d7dffd4",
+        "e4a156faf60c57b8155ae386",
+        "efeff8b5c406e0825744003c",
+        "f99e5d15cd22777e30e735ed",
+        "fd8c0dfa67872ea91314e9ed"
+      ],
+      "retainedTaskKeys": [
+        "16628a0b2fa549ddab88212a",
+        "1d24cab93e7349f29a871ab0",
+        "20f4f395c68ab5030b4a2183",
+        "32212d3b36090b91ee410c0a",
+        "35399ada887a1e9e30febe78",
+        "3c8c5dbd3baf6f0964ef6ae4",
+        "3e792eeb88f35747fdba27aa",
+        "55ffed6895e17c0a12c24ebe",
+        "57bd04430a9c6fb8e2fe24db",
+        "5c5edee80fca072dc7c082e7",
+        "6b6273eeb8cb415b11aa5c81",
+        "718bd71d45c374d921b7d059",
+        "830b5ad66dbbf1b499267411",
+        "98c6d148233d6c5e99020e9e",
+        "aa8606f92d8de7c6cba19753",
+        "ad2715e9e6e55351135966eb",
+        "b7910579332331a0d450942e",
+        "c20e4d51c3f6a2b3e6a3e185",
+        "c7b3830d69a050b22d35889a",
+        "c9988bf78ef0b9203ceb4595",
+        "da97460873eaefd22f3cbf8a",
+        "dc3bfe95d617c73e0d7dffd4",
+        "e4a156faf60c57b8155ae386",
+        "efeff8b5c406e0825744003c",
+        "f99e5d15cd22777e30e735ed",
+        "fd8c0dfa67872ea91314e9ed"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/history-legislative-candidates.js",
+          "blob": "f6815c1834737a36dd535781680af6d9c54bf596"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-legislative-2004.json",
+          "blob": "2de620dc399719d387c38f4c6b668fc5329ff984"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-legislative-runtime-dedup-acceptance.json",
+          "blob": "f5ed5717c5930d5547011eb98c7ad2c7a43270c3"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/2004-legislative-registration.md",
+          "blob": "d0261f0daae4c09f2100e5405aade199248144b3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2004-legislative-registration/reconcile.cjs",
+          "blob": "5a80c7cdfdb08beb0f2f9e3f45ee82aae425a77a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2004-legislative-registration/registry-p1-3.csv",
+          "blob": "4782f50267323312265ab3a66b6de89afec0dab2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2004-legislative-registration/registry-p4-6.csv",
+          "blob": "1fee184c0924271c96d6a9601db15a36614f0912"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2004-legislative-registration/registry-p7-9.csv",
+          "blob": "7ef8eb8b344fb66c05806fd0a7a19ae6181869ab"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2004-legislative-registration/source-task-ids.csv",
+          "blob": "fb824a5937ee514598b5844146b8de0e3d203b70"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+          "blob": "b7d2b8e08743f9165f66a19302860481b09e22dc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "79806c2d042c63f193b2bafabc519d29c46ab508"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json",
+          "blob": "476c47b71cedd733badd7ddff99efbc3bf5da89f",
+          "kind": "audit"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+      "release": {
+        "releasePR": 1419,
+        "releaseHead": "f705ebc5d76ebd0296d4e49bd6945568c1fc9cc9",
+        "mergeSha": "d12e434b549982c9d738c2d3b56af2d9e2b67818",
+        "regressionRun": 52227630512,
+        "visualRun": 52227630433,
+        "pagesRun": 52230218009,
+        "verifyLiveRun": 52230219799,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 204,
+        "mergeSha": "298b8158fc29420f47edd4d178267b51f17ffdef"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "386 unique 2004 gender matches, 270 printed recommendation matches, 116 blanks preserved; Wu Wen Zhong qualification excluded and no new candidate.",
+        "currentCandidate": "48dcd02e5d02d44581e319f20d146f9f3b30ba68"
+      },
+      "exclusions": [
+        "No new formal data or map claim, no broader source completion or legal geometry verification."
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json"
+    },
+    {
+      "number": 198,
+      "head": "90d61c7d81b69be2cd61e814fcf1f812ff7678bb",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-198-actual-adoption-chain-replay",
+      "reviewedAtMain": "d12e434b549982c9d738c2d3b56af2d9e2b67818",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:198:original-delivery"
+      ],
+      "remaining": [
+        "04c05819b5233da3994fef68",
+        "13ff77e2239eab9f4cf67df5",
+        "5592f282d8fb9f180be8d78f",
+        "082099c7808a182476f98326",
+        "556cd9d25c1c6fedc6dedb8e"
+      ],
+      "retainedTaskKeys": [
+        "04c05819b5233da3994fef68",
+        "13ff77e2239eab9f4cf67df5",
+        "5592f282d8fb9f180be8d78f",
+        "082099c7808a182476f98326",
+        "556cd9d25c1c6fedc6dedb8e"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1997.json",
+          "blob": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json",
+          "blob": "3621715ebbed7d4424103799a895dc16310acff4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/1997-1998-yilan-local.md",
+          "blob": "ae37a25c37c142a73cbcf056e24cf775b46a48a4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-1998-yilan-local/1997-town-vote-crosscheck.csv",
+          "blob": "2b14b5721813fd1ba662915ba5f10fc8f9aa1978"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-1998-yilan-local/1998-council-scope-crosscheck.csv",
+          "blob": "70df24ebb79b4bb48e3744dc2a05dc048084c8e2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-1998-yilan-local/candidate-crosscheck.csv",
+          "blob": "e329573f1257ee2f5452bfb42d82bb1fd9a03656"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-1998-yilan-local/reconcile.py",
+          "blob": "70d69aab1e874ad1aef6cc11af71cd9d8bda64ce"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+          "blob": "b7d2b8e08743f9165f66a19302860481b09e22dc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "79806c2d042c63f193b2bafabc519d29c46ab508"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json",
+          "blob": "476c47b71cedd733badd7ddff99efbc3bf5da89f",
+          "kind": "audit"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+      "release": {
+        "releasePR": 1419,
+        "releaseHead": "f705ebc5d76ebd0296d4e49bd6945568c1fc9cc9",
+        "mergeSha": "d12e434b549982c9d738c2d3b56af2d9e2b67818",
+        "regressionRun": 52227630512,
+        "visualRun": 52227630433,
+        "pagesRun": 52230218009,
+        "verifyLiveRun": 52230219799,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 256,
+        "mergeSha": "e97ecf804bf0e330f3987d2d1af5bb20b953c718"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "1997 mayor two +24 town votes and 1998 township31 candidates unchanged, 12 1998 council written geography scope matches; no legal boundary.",
+        "currentCandidate": "48dcd02e5d02d44581e319f20d146f9f3b30ba68"
+      },
+      "exclusions": [
+        "No new formal data or map claim, no broader source completion or legal geometry verification."
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json"
+    },
+    {
+      "number": 259,
+      "head": "735908bc2577794878f597c9f4b5759e2a2e8210",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-259-actual-adoption-chain-replay",
+      "reviewedAtMain": "d12e434b549982c9d738c2d3b56af2d9e2b67818",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:259:original-delivery"
+      ],
+      "remaining": [
+        "0c917d48f563521135ff066a",
+        "0dd4fd7b71c8028055f0c36e",
+        "22485ed9a7505213d47dfb18",
+        "ad545efd231dfd76b17a9cac",
+        "e0b56568415880ea8260d878",
+        "by:council:2004-02-21:宜兰县:2#turnout",
+        "by:council:2004-02-21:宜兰县:2#town",
+        "by:council:2004-02-21:宜兰县:2#party",
+        "village:by:council:2004-02-21:宜兰县:2"
+      ],
+      "retainedTaskKeys": [
+        "0c917d48f563521135ff066a",
+        "0dd4fd7b71c8028055f0c36e",
+        "22485ed9a7505213d47dfb18",
+        "ad545efd231dfd76b17a9cac",
+        "e0b56568415880ea8260d878",
+        "by:council:2004-02-21:宜兰县:2#turnout",
+        "by:council:2004-02-21:宜兰县:2#town",
+        "by:council:2004-02-21:宜兰县:2#party",
+        "village:by:council:2004-02-21:宜兰县:2"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2002.json",
+          "blob": "9c25813d230886641d87b3914c833bc3b3d6869b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "3305efb914e5de381789b17ad2749933ab794277"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json",
+          "blob": "3621715ebbed7d4424103799a895dc16310acff4"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261206-2002-2004-yilan-council-returns.md",
+          "blob": "af1d0d1770feec442b714b71fab95b670a8f9fd9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-2004-yilan-council-returns/by-election-staging.json",
+          "blob": "a0a1c3cc38d6118c891bd7b9f28f7e48f720a59d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-2004-yilan-council-returns/regular-candidate-returns.csv",
+          "blob": "a54fd295200ca69cd277e8cc3451bd679b7c032e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-2004-yilan-council-returns/regular-council-scope.csv",
+          "blob": "0dec9299b8cd90343c72a40ffa81713a67abd341"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-2004-yilan-council-returns/regular-differences.json",
+          "blob": "21ff0dc873ec1d64a6b2507877de09da9e7d2c42"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-2004-yilan-council-returns/sources.json",
+          "blob": "94b6956b0353f392b11023b5f126712d4bf6a0e1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-2004-yilan-council-returns/verify.py",
+          "blob": "ae14141d0e814d4c80bc815a6887b05b2c6e98d0"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+          "blob": "b7d2b8e08743f9165f66a19302860481b09e22dc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "79806c2d042c63f193b2bafabc519d29c46ab508"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json",
+          "blob": "476c47b71cedd733badd7ddff99efbc3bf5da89f",
+          "kind": "audit"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+      "release": {
+        "releasePR": 1419,
+        "releaseHead": "f705ebc5d76ebd0296d4e49bd6945568c1fc9cc9",
+        "mergeSha": "d12e434b549982c9d738c2d3b56af2d9e2b67818",
+        "regressionRun": 52227630512,
+        "visualRun": 52227630433,
+        "pagesRun": 52230218009,
+        "verifyLiveRun": 52230219799,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 263,
+        "mergeSha": "a1a248cd2f72b70eaba102871fd12fc43ed8bb60",
+        "regularReleasePR": 264,
+        "regularMergeSha": "3f226c10833c2d9c16d527c2840421daf7da740c"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "2002 98 formal candidate rows/12 written scopes, 2004 Toucheng one existing event/three candidates 12660 votes, one winner. Blank ballot and recommendation preserved; no independent turnout.",
+        "currentCandidate": "48dcd02e5d02d44581e319f20d146f9f3b30ba68"
+      },
+      "exclusions": [
+        "No new formal data or map claim, no broader source completion or legal geometry verification."
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json"
+    },
+    {
+      "number": 260,
+      "head": "f46c0b23bba663b051f6652071aeca2b6aec049a",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-260-actual-adoption-chain-replay",
+      "reviewedAtMain": "d12e434b549982c9d738c2d3b56af2d9e2b67818",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:260:original-delivery"
+      ],
+      "remaining": [
+        "village:by:township:2012-11-10:宜兰县:三星鄉",
+        "village:by:township:2012-09-08:宜兰县:礁溪鄉"
+      ],
+      "retainedTaskKeys": [
+        "village:by:township:2012-11-10:宜兰县:三星鄉",
+        "village:by:township:2012-09-08:宜兰县:礁溪鄉"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "3305efb914e5de381789b17ad2749933ab794277"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+          "blob": "a0ed8d607a9767039b3070c470cdcc8e2be0cb7e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-yilan-1998-2012-by-election-acceptance.json",
+          "blob": "6e76f02582c514edd333969568dd5e5278bc145b"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261206-1998-2012-yilan-by-election-books.md",
+          "blob": "043264ce238085c5d8c27b956d57e113e7209156"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-2012-yilan-by-election-books/1998-provincial-date-evidence.json",
+          "blob": "adc3fbc017b71c9374e036885e073ff4ec134bf6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-2012-yilan-by-election-books/candidate-returns.csv",
+          "blob": "47ec678113db19282757bb4107e8bafa42b72063"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-2012-yilan-by-election-books/electorate-by-station.csv",
+          "blob": "6d9b7958a900ce92efe139651cded0a862806f13"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-2012-yilan-by-election-books/metadata.json",
+          "blob": "3bc492dfde6401a174b7690a9e662d6bcd186b5b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-2012-yilan-by-election-books/verify.py",
+          "blob": "a9c455dd02b1aa48de8d0656fabd62204d996560"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+          "blob": "b7d2b8e08743f9165f66a19302860481b09e22dc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-yilan2012-announced-station-electorate-and-winner-links.json",
+          "blob": "0fe6823b95765351fbf340cd4821e9f3b96aee97"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json",
+          "blob": "476c47b71cedd733badd7ddff99efbc3bf5da89f",
+          "kind": "audit"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+      "release": {
+        "releasePR": 1419,
+        "releaseHead": "f705ebc5d76ebd0296d4e49bd6945568c1fc9cc9",
+        "mergeSha": "d12e434b549982c9d738c2d3b56af2d9e2b67818",
+        "regressionRun": 52227630512,
+        "visualRun": 52227630433,
+        "pagesRun": 52230218009,
+        "verifyLiveRun": 52230219799,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 269,
+        "mergeSha": "ee1ef36e1978c97e168514ab6e421ed7a3c418ff"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "已上线既有候选票/统计与2012公告原件44注册所证据；本候选新增实际4来源链接、44公告所名义注册元数据，未验投票日对应/正式所票/村里或法定界；1998省议员补选仍为独立已有archive范围。",
+        "sourceLinksCandidateIncrement": 4,
+        "announcedStationElectorateRowsCandidateIncrement": 44,
+        "currentCandidate": "48dcd02e5d02d44581e319f20d146f9f3b30ba68"
+      },
+      "exclusions": [
+        "No new formal data or map claim, no broader source completion or legal geometry verification.",
+        "Five actual specialized provincial archive tasks separate from four queues, no fabricated task counts; source metadata expansion is an independent candidate not deployed.",
+        "44个选前公告名义所并非投票日实际映射，独立原始票表/村里/法界未确认。新增4个来源链接待部署验证。"
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json"
+    },
+    {
+      "number": 186,
+      "head": "ed3f3512d4810cce45f2492393b0d65e430c9217",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-open186-actual-map-download-printed-cell-replay",
+      "reviewedAtMain": "d12e434b549982c9d738c2d3b56af2d9e2b67818",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "classification": "bounded_candidate_scope_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "e5a09525aed150939e1c8066",
+        "ba1c46bd2b02c53f5c2dabfd",
+        "7a427563f673de559c07163f",
+        "ef4c5d84be772fdc4103dc4c",
+        "1d9ad01d451017cb026c81a2",
+        "51df2e9fcf8f97d031a7ae80"
+      ],
+      "remaining": [
+        "e5a09525aed150939e1c8066",
+        "ba1c46bd2b02c53f5c2dabfd",
+        "7a427563f673de559c07163f",
+        "ef4c5d84be772fdc4103dc4c",
+        "1d9ad01d451017cb026c81a2",
+        "51df2e9fcf8f97d031a7ae80"
+      ],
+      "retainedTaskKeys": [
+        "e5a09525aed150939e1c8066",
+        "ba1c46bd2b02c53f5c2dabfd",
+        "7a427563f673de559c07163f",
+        "ef4c5d84be772fdc4103dc4c",
+        "1d9ad01d451017cb026c81a2",
+        "51df2e9fcf8f97d031a7ae80"
+      ],
+      "proof": "reports/research-handoffs/20261228-open186-penghu-printed-map-download-adoption.json",
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "79806c2d042c63f193b2bafabc519d29c46ab508"
+        },
+        {
+          "path": "tests/history-1989-penghu-press-precinct-returns.test.cjs",
+          "blob": "071515936f32dddc7db117f877b948863f6c8661",
+          "kind": "test"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-186-penghu-1989-printed-town-corrections/proof.json",
+          "blob": "94000414afed4af9634a566759de1f6d46379941",
+          "kind": "audit"
+        },
+        {
+          "path": "tests/history-1989-penghu-town-map.test.cjs",
+          "blob": "e390bff00bbbd70af691dbd5b98b4cd90a3ba613",
+          "kind": "test"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "d965f1f1542612148d9dd9f97b387e0c130969b9",
+          "kind": "runtime"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "blob": "3960c7fa219a8d5a8fda9fc1dc057fd936a699dd",
+          "kind": "test"
+        },
+        {
+          "path": "history-election-catalog.js",
+          "blob": "8b77623fe643e3a9b280298424526ad58a256745",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "c1bcb2c77c860acd7e607952cef32b4f38195c16",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json",
+          "blob": "1f1aedc3508c617ebf2d3fc13ff406e4b56d1ba5",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-open186-penghu-printed-map-download-adoption.json",
+          "blob": "b4b43aad7308a6d99972f194fa00d4ba31e48a30",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json",
+          "blob": "eaf8e4d82f75ff10ef3eef8de72d5335ce0191b6",
+          "kind": "production"
+        },
+        {
+          "path": "history-early-workspace.js",
+          "blob": "88a36737cfad0c52e6d491db1bbeef7eaa4cd8c2",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "blob": "2e96280570e2bc5668f4046880888f58f6b409e0",
+          "kind": "production"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "12d4443439b1a28e94330526a06296f656431ee0",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "566a5da5452a66ef36ba20f4a3c085142778ddcf",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-candidate-archive.js",
+          "blob": "c1edf4f5fac70d6bfc951ad850937681a4eb3719",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-history/2011-01-01/10016-six-town-reference.json",
+          "blob": "09a94520d7da7d205910cfb3c086ca59b14cbeea",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json",
+          "blob": "476c47b71cedd733badd7ddff99efbc3bf5da89f",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "correctedExistingPrintedDownloadCells": 6,
+        "correctedExistingDisplayedTownRows": 3,
+        "scope": "既有staging原件六格在实际地图/下载中使用修复，原县数据、范围、地图不变；不是新正式票/新增地图。",
+        "currentCandidate": "48dcd02e5d02d44581e319f20d146f9f3b30ba68"
+      },
+      "exclusions": [
+        "Current formal release coordinator must publish and independently verify real browser effect; no deployment claimed",
+        "PR186 remaining full county 10-vote source discrepancy, official precinct report/map legal-boundary scope and other identity issues not closed",
+        "Both press sources are the same contemporary printed tally version, not independent official ballots",
+        "Magong remains missing in the five-town partial map; 2011 boundary remains historical reference only",
+        "Original PR and staging proofs retained; no new official ballot values counted"
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json"
+    }
+  ],
+  "compatibilityProof": "reports/research-handoffs/20261228-next-136-scope-nantou-penghu-yilan-twelve-maps-compatibility.json",
+  "counts": {
+    "newClosed": 5,
+    "newOpen": 1,
+    "totalRemainingUnique": 65
+  },
+  "limits": [
+    "This is an unreleased detached candidate, candidate counts not actual online yet.",
+    "No old stale object may change or be revived.",
+    "No formal ledger update before actual generated queue keys verified.",
+    "Source verified is separate from geography and legal boundary; 12 historical references do not certify legal boundary.",
+    "Six #186 corrected display/download cells already existing staging values; no new formal vote count.",
+    "#260 announced 44 station electorates are nominal pre-election notices, not actual polling-day mapping or new ballots."
+  ],
+  "compatibilityProofBlob": "476c47b71cedd733badd7ddff99efbc3bf5da89f"
+}

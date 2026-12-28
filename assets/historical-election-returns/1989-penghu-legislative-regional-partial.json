@@ -573,7 +573,7 @@
       "scope": "polling-place-only",
       "votes": [
         70,
-        12
+        22
       ]
     },
     {
@@ -582,7 +582,7 @@
       "scope": "polling-place-only",
       "votes": [
         49,
-        22
+        23
       ]
     },
     {
@@ -603,5 +603,33 @@
         48
       ]
     }
-  ]
+  ],
+  "sourceCorrectionEvidence": {
+    "sourcePR": 186,
+    "researchHead": "ed3f3512d4810cce45f2492393b0d65e430c9217",
+    "proofPath": "reports/research-handoffs/20261227-186-penghu-1989-printed-town-corrections/proof.json",
+    "oldArchiveBlob": "8c9ac0fbe7e4cf2aa2dd9ec7461b3de8e012b9f9",
+    "scope": "contemporary-press-transcription-correction-only",
+    "independentOfficialReturn": false,
+    "cells": [
+      {
+        "town": "七美鄉",
+        "station": 102,
+        "number": 2,
+        "name": "洪條根",
+        "old": 12,
+        "next": 22,
+        "printed": "二二"
+      },
+      {
+        "town": "七美鄉",
+        "station": 103,
+        "number": 2,
+        "name": "洪條根",
+        "old": 22,
+        "next": 23,
+        "printed": "二三"
+      }
+    ]
+  }
 }

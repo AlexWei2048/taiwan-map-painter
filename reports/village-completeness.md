@@ -75,7 +75,7 @@
 | 2001-legislative-regional | 7458 | 7407 | 43 | 8 | 127236 | 3897 | 0 |
 | 1995-legislative-regional | 7510 | 7487 | 7 | 16 | 122242 | 3522 | 0 |
 | 2002-township-regional | 5577 | 5570 | 7 | 0 | 16396 | 2829 | 0 |
-| 2005-township-regional | 5991 | 5975 | 0 | 16 | 15484 | 3615 | 0 |
+| 2005-township-regional | 5991 | 5975 | 0 | 16 | 15484 | 3621 | 0 |
 | 1994-governor-regional | 6563 | 6563 | 0 | 0 | 32815 | 2991 | 0 |
 | 2002-mayor-regional | 912 | 912 | 0 | 0 | 3213 | 731 | 0 |
 | 2006-mayor-regional | 906 | 906 | 0 | 0 | 4979 | 731 | 0 |
@@ -100,7 +100,7 @@
 | 1993-mayor-regional | 6513 | 6506 | 7 | 0 | 24411 | 2772 | 0 |
 | 2001-legislative-mountain | 412 | 391 | 21 | 0 | 4944 | 332 | 0 |
 | 2001-legislative-plains | 372 | 351 | 21 | 0 | 3348 | 295 | 0 |
-| 2004-president-regional | 7772 | 7732 | 27 | 13 | 15544 | 5225 | 0 |
+| 2004-president-regional | 7772 | 7732 | 27 | 13 | 15544 | 5231 | 0 |
 | 1994-township-regional | 4 | 4 | 0 | 0 | 8 | 4 | 0 |
 | 1994-council-mountain | 4 | 4 | 0 | 0 | 8 | 4 | 0 |
 
