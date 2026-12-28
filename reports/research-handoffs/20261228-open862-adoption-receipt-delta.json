@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "kind": "pr-adoption-receipt-delta",
+  "baseLedger": {
+    "commit": "3d0b24a8766e8f7d5cfdabe52a545af805e25a9d",
+    "receiptCount": 348,
+    "existingMatchingPR862": 0
+  },
+  "candidate": {
+    "head": "135abb15bea8fb1c3cf116f6a513b6b3458d5151",
+    "tree": "ae06f79a1999fb2bbfc1f978774acc30ffaf77f0",
+    "parent": "3d0b24a8766e8f7d5cfdabe52a545af805e25a9d"
+  },
+  "operation": "append one if no current same number/head/scope; refresh dependencies after compatibility replay, preserve all task keys; no actual adoption before protected deploy and online actual source/data/map verification",
+  "actualAdoptionDelta": 0,
+  "potentialAdoptionReceiptDelta": 1,
+  "prFiles": [
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/CHECKSUMS.sha256",
+      "prBlob": "107bae7e05b66bbd4e60e69cfeabcb95060e684a",
+      "currentBlob": "107bae7e05b66bbd4e60e69cfeabcb95060e684a",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/HANDOFF.md",
+      "prBlob": "15f9a955f3260433daa4fd18f0b78439b206f6e7",
+      "currentBlob": "15f9a955f3260433daa4fd18f0b78439b206f6e7",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/MOVE-REVIEW.md",
+      "prBlob": "6d4b64b56c359f9c905478fb727085c687a71564",
+      "currentBlob": "6d4b64b56c359f9c905478fb727085c687a71564",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/NOTICE-SCOPE.md",
+      "prBlob": "784b22a3f3ec933150440d259e14bbf81b5e86e8",
+      "currentBlob": "784b22a3f3ec933150440d259e14bbf81b5e86e8",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/build-move-review.py",
+      "prBlob": "c786d8b28a348c2201aab111fdcbd7f06b80902f",
+      "currentBlob": "c786d8b28a348c2201aab111fdcbd7f06b80902f",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/layout-corrections.json",
+      "prBlob": "c461f2bd00746c576837c5229b3a33a6634a9a9e",
+      "currentBlob": "c461f2bd00746c576837c5229b3a33a6634a9a9e",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/move-review.json",
+      "prBlob": "b76fd8617be30c08bcc913fa03262bf1f152ce6a",
+      "currentBlob": "b76fd8617be30c08bcc913fa03262bf1f152ce6a",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/notice-moves.tsv",
+      "prBlob": "c05a356aa9e6a2e68c9625202d693fcb33e5935b",
+      "currentBlob": "c05a356aa9e6a2e68c9625202d693fcb33e5935b",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/precinct-notice-scope-receipt.json",
+      "prBlob": "6b6e0718e6aabc40f2782afd833509e250fef12d",
+      "currentBlob": "6b6e0718e6aabc40f2782afd833509e250fef12d",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/published-kaohsiung-station-receipt.json",
+      "prBlob": "4c3409ac2f659525d7135849b138b5df48c6aaee",
+      "currentBlob": "4c3409ac2f659525d7135849b138b5df48c6aaee",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/routing.json",
+      "prBlob": "fc5aa0f0691255c22de89020902e9d9cafaa9a08",
+      "currentBlob": "fc5aa0f0691255c22de89020902e9d9cafaa9a08",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/sources.json",
+      "prBlob": "168282be5fe436e439f42790a12e580ef3d738d2",
+      "currentBlob": "168282be5fe436e439f42790a12e580ef3d738d2",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-layout-corrections.py",
+      "prBlob": "9ef76b24dcb3b81b1b976f72839347ef822be580",
+      "currentBlob": "9ef76b24dcb3b81b1b976f72839347ef822be580",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-notice-scope.py",
+      "prBlob": "892a37b9bc5faee4fe97a1e8e55cc7de2a85a61f",
+      "currentBlob": "892a37b9bc5faee4fe97a1e8e55cc7de2a85a61f",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-published-kaohsiung-stations.py",
+      "prBlob": "0470c78d630783882b205192d8c7a9a622f93c28",
+      "currentBlob": "0470c78d630783882b205192d8c7a9a622f93c28",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify.py",
+      "prBlob": "5fea5e8c8f7c196affc9bd8da627b6dda97b798e",
+      "currentBlob": "5fea5e8c8f7c196affc9bd8da627b6dda97b798e",
+      "exact": true,
+      "status": "read"
+    }
+  ],
+  "receipt": {
+    "number": 862,
+    "head": "05d58b276b44d9c6da9c2253dbefb78265dcae55",
+    "reviewActor": "dot",
+    "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+    "reviewId": "20261228-open862-tongde-mountain-bounded-adoption",
+    "reviewedAtMain": "e5aa2b80bef38592c11b9e58216aeca59ba336a5",
+    "scope": "data",
+    "disposition": "verified",
+    "githubStateAtReview": "open",
+    "classification": "bounded_candidate_scope_pending_protected_release",
+    "closureApproved": false,
+    "freezeApproved": false,
+    "taskKeys": [
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:左營區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:田寮區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:鼓山區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:三民區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:內門區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:六龜區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:前金區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:新興區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:茄萣區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:鹽埕區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:鼓山區"
+    ],
+    "remaining": [
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:左營區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:田寮區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:鼓山區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:三民區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:內門區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:六龜區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:前金區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:新興區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:茄萣區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:鹽埕區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:鼓山區"
+    ],
+    "retainedTaskKeys": [
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:左營區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:田寮區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:鼓山區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:三民區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:內門區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:六龜區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:前金區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:新興區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:茄萣區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:鹽埕區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:鼓山區"
+    ],
+    "proof": "reports/research-handoffs/20261228-kaohsiung-862-tongde/proof.json",
+    "dependencies": [
+      {
+        "kind": "rule",
+        "path": "AGENTS.md",
+        "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/election-data-standard.md",
+        "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "kind": "rule",
+        "path": "config/election-data-requirements.json",
+        "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/collaboration-v2.md",
+        "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/release-process.md",
+        "blob": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/village-elections.md",
+        "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+      },
+      {
+        "kind": "rule",
+        "path": "scripts/pr_review_cache.py",
+        "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "kind": "production",
+        "path": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+        "blob": "e212191bde9480a9c5ea5ae95c37e21e98dedc76"
+      },
+      {
+        "kind": "production",
+        "path": "assets/village-history/2026-11-26-council-canonical/64000.json",
+        "blob": "2a8357563340f9ff3efeb1b6b3881a250593116b"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261225-kaohsiung-mountain-161-exact/proof.json",
+        "blob": "e73b561060bb7eead1b77fffd271d3c24d61e859"
+      },
+      {
+        "kind": "production",
+        "path": "assets/village-elections/2026-council-mountain/64000.json",
+        "blob": "e21c728bbb9b29ecc7ab149a80457d0ed093dcfe"
+      },
+      {
+        "kind": "production",
+        "path": "assets/village-elections/manifest.json",
+        "blob": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e"
+      },
+      {
+        "kind": "runtime",
+        "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+        "blob": "6e0660d7c6efd19ceedb74e0239dd4fe3ed35d01"
+      },
+      {
+        "kind": "runtime",
+        "path": "history-loader.js",
+        "blob": "47fd8381dada43e2b9cb61d86bbf3d0842e5c5fe"
+      },
+      {
+        "kind": "runtime",
+        "path": "map-v60.html",
+        "blob": "377c18bdd1fc1d1d459622fd0a8c17c2d31ac89a"
+      },
+      {
+        "kind": "runtime",
+        "path": "index.html",
+        "blob": "de95dc4716a9a91b57cd91bf8d90736a865a16f0"
+      },
+      {
+        "kind": "runtime",
+        "path": "history-villages.js",
+        "blob": "4e7d37a6d1284cef9d642c6c04f41e1f43c3735a"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261228-kaohsiung-862-tongde/proof.json",
+        "blob": "1988f0a4202d1a4bd10076f22231073a71b3b632"
+      },
+      {
+        "kind": "runtime",
+        "path": "history-village-core.js",
+        "blob": "dc6d92de9841eaacd92648e428d276e5d232e75c"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/village-backfill-queue.json",
+        "blob": "b8bc4f5c45305aa6f1bfc44bbe8609f5a59a846d"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/CHECKSUMS.sha256",
+        "blob": "107bae7e05b66bbd4e60e69cfeabcb95060e684a"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/HANDOFF.md",
+        "blob": "15f9a955f3260433daa4fd18f0b78439b206f6e7"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/MOVE-REVIEW.md",
+        "blob": "6d4b64b56c359f9c905478fb727085c687a71564"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/NOTICE-SCOPE.md",
+        "blob": "784b22a3f3ec933150440d259e14bbf81b5e86e8"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/build-move-review.py",
+        "blob": "c786d8b28a348c2201aab111fdcbd7f06b80902f"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/layout-corrections.json",
+        "blob": "c461f2bd00746c576837c5229b3a33a6634a9a9e"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/move-review.json",
+        "blob": "b76fd8617be30c08bcc913fa03262bf1f152ce6a"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/notice-moves.tsv",
+        "blob": "c05a356aa9e6a2e68c9625202d693fcb33e5935b"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/precinct-notice-scope-receipt.json",
+        "blob": "6b6e0718e6aabc40f2782afd833509e250fef12d"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/published-kaohsiung-station-receipt.json",
+        "blob": "4c3409ac2f659525d7135849b138b5df48c6aaee"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/routing.json",
+        "blob": "fc5aa0f0691255c22de89020902e9d9cafaa9a08"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/sources.json",
+        "blob": "168282be5fe436e439f42790a12e580ef3d738d2"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-layout-corrections.py",
+        "blob": "9ef76b24dcb3b81b1b976f72839347ef822be580"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-notice-scope.py",
+        "blob": "892a37b9bc5faee4fe97a1e8e55cc7de2a85a61f"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-published-kaohsiung-stations.py",
+        "blob": "0470c78d630783882b205192d8c7a9a622f93c28"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify.py",
+        "blob": "5fea5e8c8f7c196affc9bd8da627b6dda97b798e"
+      }
+    ],
+    "review": {
+      "scope": "2026高雄第13选区三民区同德里山地原住民议员，正式原列及参考地图，非当届准确边界；完全保留异票种及其他村的原档。",
+      "netNew": 0,
+      "taskDelta": 0,
+      "formalOriginalReportingUnitsCandidateIncrement": 1,
+      "formalCandidateVoteCellsCandidateIncrement": 2,
+      "formalStatisticsCellsCandidateIncrement": 4,
+      "formalReferenceMapsCandidateIncrement": 1,
+      "archiveOnlyCandidateDelta": -1,
+      "countyParentNumericIncrement": 0,
+      "taskKeyReduction": 0,
+      "legalGeometryTaskReduction": 0,
+      "exactParentTask": "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+      "exactUnitId": "2026-11-28:council:64000:13:三民區:同德里",
+      "formalFields": [
+        "candidate:council:64000:13:001",
+        "candidate:council:64000:13:002",
+        "registered_voters",
+        "ballots_cast",
+        "valid_votes",
+        "invalid_votes"
+      ],
+      "referenceGap": {
+        "previouslyUnlisted": true,
+        "newActualMapAssociation": "64000050052",
+        "historicalReferenceOnly": true,
+        "generatedQueueNotYetUpdated": true
+      },
+      "oldQueueTongdeUnitGapsAbsent": true,
+      "retainedTaskFields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review",
+        "official_town_code"
+      ],
+      "originalArchiveFilesExact": 16,
+      "originalArchiveFilesTotal": 16,
+      "actualAdoptionPending": true,
+      "currentCandidate": "135abb15bea8fb1c3cf116f6a513b6b3458d5151",
+      "candidateTests": {
+        "passed": 3,
+        "failed": 0,
+        "native": true
+      },
+      "retainedTaskKeys": 14,
+      "archiveOnlyCountyBefore": 27,
+      "archiveOnlyCountyAfter": 26,
+      "archiveOnlySanminBefore": 8,
+      "archiveOnlySanminAfter": 7
+    },
+    "exclusions": [
+      "不重复计算既有原列归档、父层原总票、旧747地图及40组。",
+      "安生1211不挪票；1205为原表真零。其他7组统计17/11/11/0保留未正式接入，并且全县另26组继续hold。",
+      "不把候选人的行政参考图视为山地法定当届区划；源村镇正式代码、可比性、当届边界未核。",
+      "同德原单元在旧队列未列，新增原列6格和1参考覆盖是实际数据增量，不声称旧队列任务净减少；生成队列后需要重放。",
+      "3个其他已正式单村不重复计，11个合报保持整组，3个真零原票不分配，2个目的标签矛盾与独立内兴问题不裁定。"
+    ],
+    "releasePending": {
+      "candidateHead": "135abb15bea8fb1c3cf116f6a513b6b3458d5151",
+      "status": "no-ref-candidate-pending-serial-integration-protection-deployment-online-verification"
+    }
+  }
+}

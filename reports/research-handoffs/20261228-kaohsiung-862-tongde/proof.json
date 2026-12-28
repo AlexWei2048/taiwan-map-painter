@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "parent": "3d0b24a8766e8f7d5cfdabe52a545af805e25a9d",
+  "researchPR": 862,
+  "researchHead": "05d58b276b44d9c6da9c2253dbefb78265dcae55",
+  "scope": "2026 Kaohsiung mountain council D13/Sanmin Tongde village, original reporting cells only; nonlegal 2026-11-26 reference",
+  "sources": {
+    "officialArchive": {
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "bytes": 10201964,
+      "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+      "member": "全國投開票所一覽表/計票/64000高雄市/縣表3-2-64000(高雄市)-115年高雄市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "memberBytes": 1638400,
+      "memberSha256": "8470e1739da64e77b00e308355d1f55ac88cfa09e67e8e2da9275e17bc70c350"
+    },
+    "amendment": {
+      "sha256": "1593da8a75139f9a88ec72a28c565685922174682504277252f579363972b252",
+      "url": "https://web.cec.gov.tw/api/file/d94fe10e-91a2-4fce-8fbb-dd6cee3687a4.pdf"
+    },
+    "october": {
+      "sha256": "cfad23cd734b34a4b90d694f26ac288548521a546c447ce37e47c28a99fbc469",
+      "url": "https://web.cec.gov.tw/api/file/f32a6a13-5c30-4943-84b6-e88a99ea9047.ods"
+    },
+    "finalElectorate": {
+      "sha256": "88da18ae2d5d8dc8294f5f7a6a3ba0a78f8dff675d731ea208f97f10e69d55fc",
+      "url": "https://web.cec.gov.tw/api/file/f022cf17-e582-4fa1-9a5b-cc9cd3ce6407.ods"
+    },
+    "fixedDerivedOriginal": {
+      "sha256": "1bc9157de267e72ac774931477d83a1bb2f8ebf99befd28d7c9bc90b412681ce",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-13-precinct.json.gz"
+    }
+  },
+  "replayedRows": [
+    {
+      "row": 725,
+      "station": "1204",
+      "label": "同德里",
+      "ballot": [
+        2,
+        1
+      ],
+      "registered_voters": 4,
+      "ballots_cast": 3,
+      "valid_votes": 3,
+      "invalid_votes": 0
+    },
+    {
+      "row": 726,
+      "station": "1205",
+      "label": "同德里",
+      "ballot": [
+        0,
+        0
+      ],
+      "registered_voters": 0,
+      "ballots_cast": 0,
+      "valid_votes": 0,
+      "invalid_votes": 0
+    },
+    {
+      "row": 732,
+      "station": "1211",
+      "label": "安生里",
+      "ballot": [
+        4,
+        1
+      ],
+      "registered_voters": 5,
+      "ballots_cast": 5,
+      "valid_votes": 5,
+      "invalid_votes": 0
+    }
+  ],
+  "ballotOrder": [
+    {
+      "number": 1,
+      "id": "council:64000:13:002",
+      "name": "陳幸富"
+    },
+    {
+      "number": 2,
+      "id": "council:64000:13:001",
+      "name": "葛姵瑩"
+    }
+  ],
+  "scopeRule": "November amendment explicitly returns mountain full Tongde from 1211 to 1204. Final same-ballot electorate ODS 1204=4,1205=0,1211=5. Original row 1205 is true zero; 1211 is Ansheng only, not shifted.",
+  "parentTotals": {
+    "district13": {
+      "stations": 736,
+      "ballot": [
+        2148,
+        1700
+      ],
+      "statistics": [
+        6229,
+        3923,
+        3848,
+        75
+      ]
+    },
+    "sanmin": {
+      "stations": 231,
+      "ballot": [
+        181,
+        216
+      ],
+      "statistics": [
+        783,
+        410,
+        397,
+        13
+      ]
+    }
+  },
+  "statisticsOrder": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "formalTownPrior": {
+    "units": 73,
+    "statistics": [
+      762,
+      396,
+      383,
+      13
+    ]
+  },
+  "formalTownAfter": {
+    "units": 74,
+    "statistics": [
+      766,
+      399,
+      386,
+      13
+    ]
+  },
+  "unallocatedTownPrior": {
+    "groups": 8,
+    "statistics": [
+      21,
+      14,
+      14,
+      0
+    ]
+  },
+  "unallocatedTownAfter": {
+    "groups": 7,
+    "statistics": [
+      17,
+      11,
+      11,
+      0
+    ]
+  },
+  "formalCounty": {
+    "before": 787,
+    "after": 788,
+    "singleBefore": 747,
+    "singleAfter": 748,
+    "whole": 40
+  },
+  "archive": {
+    "path": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+    "rows": 294,
+    "archiveOnlyBefore": 27,
+    "archiveOnlyAfter": 26,
+    "row": {
+      "ballot": "mountain",
+      "boundaryNotProposed": true,
+      "candidateVotesControlOnly": {
+        "council:64000:13:001": 1,
+        "council:64000:13:002": 2
+      },
+      "contestId": "council:64000:13",
+      "countyCode": "64000",
+      "electionDate": "2026-11-28",
+      "fullyMappedStatisticsBefore": null,
+      "mappingNotProposed": true,
+      "nature": "regular",
+      "office": "council",
+      "oldPartialDifferences": {},
+      "originalMembers": [
+        "同德里"
+      ],
+      "originalWorkbook": "全國投開票所一覽表/計票/64000高雄市/縣表3-2-64000(高雄市)-115年高雄市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "priorCandidateSource": {
+        "file": "山地原住民議員.csv",
+        "rows": {
+          "council:64000:13:001": 414,
+          "council:64000:13:002": 413
+        }
+      },
+      "priorPartialStatistics": null,
+      "researchHead": "366ca206e424e778fa3ecdacbd786b31b10e933c",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_single_village_reporting_unit",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "同德里"
+          ],
+          "rows": [
+            725
+          ],
+          "scopeEvidenceStatus": "unresolved_ballot_scope",
+          "sheet": "第13選舉區",
+          "station": "1204"
+        },
+        {
+          "originalLabelLines": [
+            "同德里"
+          ],
+          "rows": [
+            726
+          ],
+          "scopeEvidenceStatus": "zero_electorate",
+          "sheet": "第13選舉區",
+          "station": "1205"
+        }
+      ],
+      "statisticsAfter": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 3
+      },
+      "targetFields": [
+        "registered_voters",
+        "ballots_cast",
+        "valid_votes",
+        "invalid_votes"
+      ],
+      "taskId": "village:2026-council-mountain:64000",
+      "townOfficial": "三民區",
+      "unitId": null,
+      "workbookSha256": "8470e1739da64e77b00e308355d1f55ac88cfa09e67e8e2da9275e17bc70c350"
+    }
+  },
+  "delta": {
+    "formalUnits": 1,
+    "formalVoteCells": 2,
+    "formalStatistics": 4,
+    "referenceMaps": 1,
+    "parentNumericIncrement": 0,
+    "taskKey": "village:2026-council-mountain:64000",
+    "taskRemain": true
+  },
+  "geometry": {
+    "path": "assets/village-history/2026-11-26-council-canonical/64000.json",
+    "blob": "2a8357563340f9ff3efeb1b6b3881a250593116b",
+    "id": "64000050052",
+    "canonicalSource": "nlsc-2026-11-26-unsimplified",
+    "electionDayLegalBoundary": false
+  },
+  "unit": {
+    "county": "高雄市",
+    "countyOfficial": "高雄市",
+    "countyCode": "64000",
+    "town": "三民区",
+    "townOfficial": "三民區",
+    "townCode": "source:2026-mayor:64000:三民區",
+    "townCodeStatus": "internal_source_key_not_official_code",
+    "name": "同德里",
+    "nameOfficial": "同德里",
+    "sourceCode": null,
+    "sourceCodeStatus": "not_in_source_pending",
+    "cecTownId": "050",
+    "cecVillageId": "052",
+    "referenceMapId": "64000050052",
+    "unitType": "village",
+    "boundaryStatus": "missing",
+    "comparability": "unverified",
+    "id": "2026-11-28:council:64000:13:三民區:同德里",
+    "contestId": "council:64000:13",
+    "districtCode": "13",
+    "statistics": {
+      "ballots_cast": 3,
+      "invalid_votes": 0,
+      "registered_voters": 4,
+      "valid_votes": 3
+    },
+    "votes": [
+      [
+        "council:64000:13:001",
+        1
+      ],
+      [
+        "council:64000:13:002",
+        2
+      ]
+    ],
+    "stationIds": [
+      "1204",
+      "1205"
+    ],
+    "sourceRows": [
+      725,
+      726
+    ],
+    "sourceId": "20261228-kaohsiung-862-tongde",
+    "sourceGrain": "original_single_village_reporting_unit",
+    "verification": "source_and_parent_reconciled",
+    "printedVillageLabels": [
+      "同德里"
+    ],
+    "stationEvidence": [
+      {
+        "id": "1204",
+        "sourcePR": 862,
+        "originalWorkbookSha256": "8470e1739da64e77b00e308355d1f55ac88cfa09e67e8e2da9275e17bc70c350",
+        "worksheet": "第13選舉區",
+        "workbookRows": [
+          725
+        ],
+        "scopeFile": "reports/research-handoffs/20261228-kaohsiung-862-tongde/proof.json",
+        "scopeStatus": "amended_same_ballot_whole_village"
+      },
+      {
+        "id": "1205",
+        "sourcePR": 862,
+        "originalWorkbookSha256": "8470e1739da64e77b00e308355d1f55ac88cfa09e67e8e2da9275e17bc70c350",
+        "worksheet": "第13選舉區",
+        "workbookRows": [
+          726
+        ],
+        "scopeFile": "reports/research-handoffs/20261228-kaohsiung-862-tongde/proof.json",
+        "scopeStatus": "zero_electorate_original_no_active_scope"
+      }
+    ]
+  },
+  "holds": [
+    "Ansheng station1211 original retained; no independent whole mapping acceptance in this candidate",
+    "All other 26 archive-only scopes remain; no allocation or inference",
+    "Election-day legal geometry and exact official source code remain unverified",
+    "PR #862 stays open; only this narrow scope adopted after release/live verification"
+  ]
+}

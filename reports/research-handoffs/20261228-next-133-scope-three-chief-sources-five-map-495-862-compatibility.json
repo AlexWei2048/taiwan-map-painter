@@ -1,0 +1,2785 @@
+{
+  "schemaVersion": 1,
+  "scope": "Actual fixed no-ref compatibility of 352 old receipt scopes and two bounded new historical/current research adoption scopes. No generated queue update or online claim.",
+  "baselineCommit": "d5729eaa55281478b3081896c249e3d4735ab266",
+  "baselineLedgerBlob": "1afae68b640fcc81ec50db40fe072d1f489f69c7",
+  "candidate": "c8c23fc4814a240f03017a6296e5ae06cf35324b",
+  "candidateTree": "18afe8abac2559c703a7c5cacf38cdadbf85a5c2",
+  "counts": {
+    "old": 352,
+    "valid": 188,
+    "affected": 133,
+    "unchanged": 55,
+    "stale": 164,
+    "plannedNew": 2,
+    "expectedLedger": 354,
+    "realRemainingKeys": 44
+  },
+  "affected": [
+    {
+      "number": 347,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 564,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 346,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 168,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 518,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 522,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 530,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 563,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 568,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 285,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 287,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 288,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 290,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 185,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 279,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 217,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 218,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 219,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 220,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 222,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 223,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 224,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 226,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 227,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 228,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 229,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 230,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 234,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 235,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 107,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 148,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 274,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 275,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 277,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 280,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 281,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 282,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 283,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 284,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 291,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 292,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 134,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 136,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 138,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 140,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 141,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 143,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 145,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 146,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 150,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 151,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 152,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 240,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 241,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 244,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 245,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 246,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 268,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 270,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 271,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 272,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 273,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 153,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 197,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 255,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 257,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 236,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 238,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 357,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 340,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 341,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 342,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 415,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 416,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 158,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 101,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 122,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 129,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 149,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 772,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "920a17d258eeb3718a02a72c7e0e1f608e43041a",
+          "new": "b311b768558a72b62574df83eacfbb0e3e8fb850"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "6cb993c2c1f022fc8f12bc519abb9ac01d29a198",
+          "new": "0d7920f45963ec5dbbca0128ba529d35908c0a1a"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "5df8325a7496a3b60a4075caf00fea4bdb840dd9",
+          "new": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e"
+        }
+      ]
+    },
+    {
+      "number": 823,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "920a17d258eeb3718a02a72c7e0e1f608e43041a",
+          "new": "b311b768558a72b62574df83eacfbb0e3e8fb850"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "6cb993c2c1f022fc8f12bc519abb9ac01d29a198",
+          "new": "0d7920f45963ec5dbbca0128ba529d35908c0a1a"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "5df8325a7496a3b60a4075caf00fea4bdb840dd9",
+          "new": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e"
+        }
+      ]
+    },
+    {
+      "number": 807,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "920a17d258eeb3718a02a72c7e0e1f608e43041a",
+          "new": "b311b768558a72b62574df83eacfbb0e3e8fb850"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "6cb993c2c1f022fc8f12bc519abb9ac01d29a198",
+          "new": "0d7920f45963ec5dbbca0128ba529d35908c0a1a"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "5df8325a7496a3b60a4075caf00fea4bdb840dd9",
+          "new": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e"
+        }
+      ]
+    },
+    {
+      "number": 160,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 213,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 214,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 295,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 260,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 186,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "old": "17f8b053ca25e9ec7bbcd8a131bbd97af1c08dbc",
+          "new": "7cdd74a260e59887a10c97af20eb30bb5ab06012"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "2686d55bdac14a037457a573a27447a79f2c2ba7",
+          "new": "f9167dbe1c29082a9cb5605eebfdd60c57d96b6a"
+        },
+        {
+          "path": "index.html",
+          "old": "7b59e762968b1512fb9f3da1b05dce5b530ed1e5",
+          "new": "2c58252653722a7b31884ccb7da512dc0efd6b54"
+        }
+      ]
+    },
+    {
+      "number": 180,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+        }
+      ]
+    },
+    {
+      "number": 191,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+        }
+      ]
+    },
+    {
+      "number": 299,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+        }
+      ]
+    },
+    {
+      "number": 300,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+        }
+      ]
+    },
+    {
+      "number": 302,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+        }
+      ]
+    },
+    {
+      "number": 119,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+          "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        }
+      ]
+    },
+    {
+      "number": 537,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+        },
+        {
+          "path": "index.html",
+          "old": "7b59e762968b1512fb9f3da1b05dce5b530ed1e5",
+          "new": "2c58252653722a7b31884ccb7da512dc0efd6b54"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "2686d55bdac14a037457a573a27447a79f2c2ba7",
+          "new": "f9167dbe1c29082a9cb5605eebfdd60c57d96b6a"
+        }
+      ]
+    },
+    {
+      "number": 549,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+        },
+        {
+          "path": "index.html",
+          "old": "7b59e762968b1512fb9f3da1b05dce5b530ed1e5",
+          "new": "2c58252653722a7b31884ccb7da512dc0efd6b54"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "2686d55bdac14a037457a573a27447a79f2c2ba7",
+          "new": "f9167dbe1c29082a9cb5605eebfdd60c57d96b6a"
+        }
+      ]
+    },
+    {
+      "number": 584,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+        },
+        {
+          "path": "index.html",
+          "old": "7b59e762968b1512fb9f3da1b05dce5b530ed1e5",
+          "new": "2c58252653722a7b31884ccb7da512dc0efd6b54"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "2686d55bdac14a037457a573a27447a79f2c2ba7",
+          "new": "f9167dbe1c29082a9cb5605eebfdd60c57d96b6a"
+        }
+      ]
+    },
+    {
+      "number": 440,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+        },
+        {
+          "path": "index.html",
+          "old": "7b59e762968b1512fb9f3da1b05dce5b530ed1e5",
+          "new": "2c58252653722a7b31884ccb7da512dc0efd6b54"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "2686d55bdac14a037457a573a27447a79f2c2ba7",
+          "new": "f9167dbe1c29082a9cb5605eebfdd60c57d96b6a"
+        }
+      ]
+    }
+  ],
+  "untouched": [
+    199,
+    323,
+    371,
+    572,
+    615,
+    619,
+    620,
+    624,
+    627,
+    887,
+    350,
+    600,
+    104,
+    203,
+    278,
+    249,
+    336,
+    313,
+    319,
+    320,
+    412,
+    445,
+    441,
+    358,
+    361,
+    363,
+    155,
+    156,
+    97,
+    102,
+    116,
+    212,
+    215,
+    205,
+    207,
+    208,
+    209,
+    210,
+    162,
+    261,
+    262,
+    265,
+    266,
+    200,
+    650,
+    163,
+    202,
+    198,
+    259,
+    232,
+    325,
+    326,
+    327,
+    329,
+    540
+  ],
+  "staleHeld": [
+    86,
+    87,
+    88,
+    108,
+    112,
+    121,
+    124,
+    125,
+    127,
+    131,
+    147,
+    154,
+    159,
+    161,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    182,
+    184,
+    189,
+    190,
+    192,
+    286,
+    293,
+    294,
+    297,
+    298,
+    301,
+    310,
+    314,
+    335,
+    337,
+    338,
+    339,
+    343,
+    344,
+    345,
+    362,
+    365,
+    377,
+    379,
+    383,
+    389,
+    390,
+    391,
+    396,
+    400,
+    403,
+    406,
+    409,
+    410,
+    411,
+    413,
+    414,
+    418,
+    419,
+    436,
+    453,
+    454,
+    456,
+    459,
+    461,
+    463,
+    474,
+    476,
+    483,
+    484,
+    490,
+    497,
+    515,
+    551,
+    552,
+    553,
+    557,
+    560,
+    569,
+    570,
+    571,
+    576,
+    604,
+    605,
+    606,
+    614,
+    622,
+    632,
+    637,
+    638,
+    639,
+    641,
+    642,
+    655,
+    761,
+    777,
+    786,
+    790,
+    798,
+    803,
+    806,
+    811,
+    814,
+    815,
+    816,
+    817,
+    820,
+    822,
+    824,
+    825,
+    826,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    841,
+    842,
+    843,
+    844,
+    845,
+    847,
+    848,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    864,
+    865,
+    868,
+    869,
+    871,
+    873,
+    882,
+    883,
+    889,
+    899,
+    303,
+    306,
+    352,
+    582,
+    308,
+    420
+  ],
+  "oldExactSharedRuntimeInverse": {
+    "history-coverage.js": {
+      "old": "e5aadc635eda00d2bb6689ac21d0be055936a7d7",
+      "new": "876cdcd1861a82a0c389d34fb9038e7e901b1ab6",
+      "hunks": 4,
+      "inverse": true
+    },
+    "history-village-core.js": {
+      "old": "920a17d258eeb3718a02a72c7e0e1f608e43041a",
+      "new": "3fc9efcd23d9d38abd0a4208e081f2344255e2e6",
+      "hunks": 7,
+      "inverse": true
+    },
+    "history-villages.js": {
+      "old": "6cb993c2c1f022fc8f12bc519abb9ac01d29a198",
+      "new": "b2d4a1fe1b6d01101e5da5dad4be8fd5618d03b9",
+      "hunks": 5,
+      "inverse": true
+    },
+    "history-loader.js": {
+      "old": "6cac955c160c97deda36800085b85a7a258c06cf",
+      "new": "cc7d45c4d2ada84852d25feda3864e2bad946e94",
+      "hunks": 2,
+      "inverse": true
+    },
+    "scripts/village-reconciliation.cjs": {
+      "old": "450ab63aca8c9a6567613d4ec8fb647193a68012",
+      "new": "fb2f2fe801c589c802d6872f88ab1b72c47b1f92",
+      "hunks": 3,
+      "inverse": true
+    },
+    "scripts/council-reporting-kaohsiung-803-mountain-audit.cjs": {
+      "old": "636ba5691a52e86c0590a2570f4f66211ad2572b",
+      "new": "14f3b12fe92affe93a84c8669dcae90bcab67d7a",
+      "hunks": 1,
+      "inverse": true
+    }
+  },
+  "cache186": {
+    "old": "17f8b053ca25e9ec7bbcd8a131bbd97af1c08dbc",
+    "new": "b4dafbcc26f95b0e76b9b979536cc289c68e7033",
+    "added": "-2005-central-council-glyph4-v1-taoyuan2026-fuxing-chief-source-v1-newtaipei2026-wulai-chief-source-v1-taichung2026-heping-chief-source-v1-changhua1994-gender-aggregate-v1-kh862-tongde-v1",
+    "exactReverse": true
+  },
+  "runtime": {
+    "changhua1994": {
+      "counties": 20,
+      "onlyChangedCounty": "彰化县",
+      "allOldMetricsExact": true,
+      "nationalObjectExact": true,
+      "fullInverseRemoveOneSectionExact": true,
+      "oldStatus": "partial",
+      "newStatus": "partial",
+      "rows": 27,
+      "newVisibleTownScopes": 26,
+      "existingAggregateCells": 78,
+      "countyAggregate": [
+        55,
+        53,
+        2
+      ],
+      "existingIndividualDataUnchanged": true,
+      "conflictPreserved": {
+        "town": "田尾鄉",
+        "printedBallots": 16464,
+        "existingFormalBallots": 14464,
+        "valid": 14053,
+        "invalid": 411
+      }
+    },
+    "chief2026": {
+      "countyCount": 22,
+      "other19Exact": true,
+      "snapshotEqual": true,
+      "onlyChanged": [
+        [
+          "新北市／台北县",
+          "乌来区",
+          3
+        ],
+        [
+          "桃园市／桃园县",
+          "复兴区",
+          1
+        ],
+        [
+          "台中市",
+          "和平区",
+          5
+        ]
+      ],
+      "oldSourceFalseNewTrueEach": true,
+      "otherDimensionsUnchanged": {
+        "roster": true,
+        "geography": false,
+        "boundary": false
+      },
+      "twoChecksEach": [
+        "candidate_records",
+        "regional_profile"
+      ],
+      "allPass6": true,
+      "formalValuesUnchanged": true
+    },
+    "historicalMaps": {
+      "registryInverseExact": true,
+      "rows": [
+        {
+          "county": "10007",
+          "old": 439,
+          "new": 442,
+          "keys": [
+            "01:007:01:001:0042",
+            "01:007:05:014:0340",
+            "01:007:08:025:0574"
+          ]
+        },
+        {
+          "county": "10009",
+          "old": 279,
+          "new": 280,
+          "keys": [
+            "01:009:05:013:0255"
+          ]
+        }
+      ],
+      "allOldSinglesGroupsLocationsDeepEqual": true,
+      "shardInverseExact": true,
+      "validationErrors": [],
+      "exactElectionDayBoundary": false
+    },
+    "kaohsiung862": {
+      "oldUnits": 787,
+      "newUnits": 788,
+      "oldFullShardExactInverse": true,
+      "newUnit": "2026-11-28:council:64000:13:三民區:同德里",
+      "twoVotes": [
+        [
+          "council:64000:13:001",
+          1
+        ],
+        [
+          "council:64000:13:002",
+          2
+        ]
+      ],
+      "fourStats": [
+        4,
+        3,
+        3,
+        0
+      ],
+      "stationIds": [
+        "1204",
+        "1205"
+      ],
+      "actualOld747New748Singles": true,
+      "old40New40GroupsExact": true,
+      "allOldReferenceValuesExact": true,
+      "originalArchiveRowExact": true,
+      "formalTownPrior": [
+        762,
+        396,
+        383,
+        13
+      ],
+      "formalTownAfter": [
+        766,
+        399,
+        386,
+        13
+      ],
+      "unallocatedPrior": [
+        21,
+        14,
+        14,
+        0
+      ],
+      "unallocatedAfter": [
+        17,
+        11,
+        11,
+        0
+      ],
+      "parentTownOldAndNew": [
+        783,
+        410,
+        397,
+        13
+      ],
+      "formalTownCount": [
+        73,
+        74
+      ],
+      "unallocatedTownCount": [
+        8,
+        7
+      ],
+      "actualVotesAndParent": {
+        "districtParentVotes": [
+          2148,
+          1700
+        ],
+        "rawDistrictCount": 736,
+        "rawDistrictVotes": [
+          2148,
+          1700
+        ],
+        "rawTownCount": 231,
+        "rawTownVotes": [
+          181,
+          216
+        ],
+        "townOld": {
+          "sums": [
+            172,
+            211
+          ],
+          "archive": [
+            9,
+            5
+          ]
+        },
+        "townNew": {
+          "sums": [
+            174,
+            212
+          ],
+          "archive": [
+            7,
+            4
+          ]
+        },
+        "townParent": [
+          [
+            181,
+            216
+          ],
+          [
+            181,
+            216
+          ]
+        ],
+        "districtOld": {
+          "sums": [
+            2128,
+            1689
+          ],
+          "archive": [
+            20,
+            11
+          ]
+        },
+        "districtNew": {
+          "sums": [
+            2130,
+            1690
+          ],
+          "archive": [
+            18,
+            10
+          ]
+        },
+        "districtParent": [
+          [
+            2148,
+            1700
+          ],
+          [
+            2148,
+            1700
+          ]
+        ],
+        "stationRows": [
+          {
+            "station": "1204",
+            "row": 725,
+            "label": "同德里",
+            "votes": [
+              2,
+              1
+            ],
+            "stats": {
+              "valid_votes": 3,
+              "invalid_votes": 0,
+              "ballots_cast": 3,
+              "registered_voters": 4
+            }
+          },
+          {
+            "station": "1205",
+            "row": 726,
+            "label": "同德里",
+            "votes": [
+              0,
+              0
+            ],
+            "stats": {
+              "valid_votes": 0,
+              "invalid_votes": 0,
+              "ballots_cast": 0,
+              "registered_voters": 0
+            }
+          },
+          {
+            "station": "1211",
+            "row": 732,
+            "label": "安生里",
+            "votes": [
+              4,
+              1
+            ],
+            "stats": {
+              "valid_votes": 5,
+              "invalid_votes": 0,
+              "ballots_cast": 5,
+              "registered_voters": 5
+            }
+          }
+        ],
+        "allCountyArchiveOnlyPrior": 27,
+        "allCountyArchiveOnlyAfter": 26
+      },
+      "mapReference": "64000050052",
+      "legalBoundary": "missing",
+      "officialSourceCode": null,
+      "validationErrors": [],
+      "newExposedGapFieldsRetained": true
+    },
+    "manifestOnlyFourLeafChanges": [
+      [
+        "/datasets/0/counties/13/units",
+        787,
+        788
+      ],
+      [
+        "/datasets/0/counties/13/villages",
+        747,
+        748
+      ],
+      [
+        "/datasets/0/unitCount",
+        6198,
+        6199
+      ],
+      [
+        "/datasets/0/candidateVoteCells",
+        25264,
+        25266
+      ]
+    ],
+    "old772823807ActualRuntime": [
+      {
+        "path": "assets/village-elections/2026-council-mountain/10010.json",
+        "geometryExact": true,
+        "old": 42,
+        "new": 42,
+        "singleExact": true,
+        "groupCounts": [
+          0,
+          0
+        ],
+        "groupExact": true,
+        "validation": [
+          [],
+          []
+        ]
+      },
+      {
+        "path": "assets/village-elections/2026-council-mountain/10002.json",
+        "geometryExact": true,
+        "old": 199,
+        "new": 199,
+        "singleExact": true,
+        "groupCounts": [
+          10,
+          10
+        ],
+        "groupExact": true,
+        "validation": [
+          [],
+          []
+        ]
+      },
+      {
+        "path": "assets/village-elections/2026-council-plains/10002.json",
+        "geometryExact": true,
+        "old": 218,
+        "new": 218,
+        "singleExact": true,
+        "groupCounts": [
+          4,
+          4
+        ],
+        "groupExact": true,
+        "validation": [
+          [],
+          []
+        ]
+      },
+      {
+        "path": "assets/village-elections/2026-council-regional/10002.json",
+        "geometryExact": true,
+        "old": 237,
+        "new": 237,
+        "singleExact": true,
+        "groupCounts": [
+          0,
+          0
+        ],
+        "groupExact": true,
+        "validation": [
+          [],
+          []
+        ]
+      }
+    ]
+  },
+  "queuePreGeneration": {
+    "coreBlob": "2f702cb9246d019435cc52bb8d4effed86e959e8",
+    "coreCount": 5411,
+    "villageBlob": "785c3d7fcb0d543d1912a4a53d3876bd32d82b55",
+    "villageCount": 26641,
+    "all44RealKeysInActualOldQueues": true,
+    "expectedCoreSourceOnlyKeys": [
+      "18dee42b3fbddcba1a19d3d9",
+      "3472bcbeb90a8bf168e3511c",
+      "b803691296a15e060e1e772b",
+      "74989e012479d8dea0f9a80a"
+    ],
+    "noneOfTheseInAnyExistingReceiptRemaining": true,
+    "newUnitMustExposeRealGapNotPretendTaskClosed": true,
+    "newScopes": [
+      {
+        "number": 495,
+        "keys": [
+          "005bc1a5212c9c40a524d713",
+          "0b50932c28bcd512fc649657",
+          "188228402f198cd19130fd0d",
+          "263a140c190ea8451026642b",
+          "26fe35ab8c251ba8f9787e4d",
+          "3792052dc9a88d7943e528e2",
+          "3e1325262a39f5d367caaa46",
+          "4b03a109106e6a294f1cecac",
+          "5086f5806b53c481445a7188",
+          "55a27ffb6b7a99ef3a78c879",
+          "683b185a755b60310616a52e",
+          "78f8fc2904e0c9184eaf2805",
+          "79962d12773960a29c3e32a9",
+          "7bef21c28fdcab883af35a5e",
+          "835f0993d42afaa291b2923d",
+          "9132595947a26d6f84fb3b3b",
+          "97969e87afe053445642778b",
+          "a1da8fdf4d0eb106681cf261",
+          "ae42574a8536ac096439f149",
+          "af59d552ae5f9db014566815",
+          "b531f8c4e12e82aa2291a4fe",
+          "b6d8e7e5d1973dedf0f38153",
+          "c0755ff0457aaccdf19fecce",
+          "cd58784967110ba278d6284d",
+          "ce481cd69f3ae8599da5fdcf",
+          "d6d8df6d571c288885a75440",
+          "e526f2b9da194218b21d929f",
+          "e8c86636ac2138ad0bd58907",
+          "f6af2e22c889ae1cac1a2fc8",
+          "fa5556b77321c9cfbeaf4377"
+        ]
+      },
+      {
+        "number": 862,
+        "keys": [
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:左營區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:田寮區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+          "village:2026-council-mountain:64000:source:2026-mayor:64000:鼓山區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:三民區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:內門區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:六龜區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:前金區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:新興區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:茄萣區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:鹽埕區",
+          "village:2026-council-plains:64000:source:2026-mayor:64000:鼓山區"
+        ]
+      }
+    ]
+  },
+  "limits": [
+    "No closure, freeze or legal boundary claim. Actual future generator must validate precisely three source keys and historical-reference gaps; any newly exposed source/roster/official code/legal gap remains.",
+    "One genuine formal unit, two vote cells, four stats and a reference map, drawn from previously archive-only original returns; parent vote/stat totals never increase or duplicate. #495 only display adoption, no new formal values.",
+    "164 old stale preserved; original records and old scopes never widened."
+  ],
+  "supersedes": {
+    "priorCandidate": "72388aa11bba09667f0fd5501cda4d6747e6d121",
+    "priorProofBlob": "28d61841fb0d785e121221be2d9b311350c65112",
+    "priorReceiptDeltaBlob": "1e06ed78375c0572f1c328001b78d80ec53ce5a4"
+  },
+  "lateExactCacheRepair": {
+    "candidate": "dec3ece1a50486a1ab12773a5bd0f56135369551",
+    "tree": "656de5b664f780ed8b7138d3ef499b522afe6a15",
+    "onlyThreePathDifferencesFromPriorTree": {
+      "history-villages.js": {
+        "old": "b2d4a1fe1b6d01101e5da5dad4be8fd5618d03b9",
+        "new": "41c8d66eeeac44bac57e5ba9b5847a52bb628ab2"
+      },
+      "tests/candidate-name-normalization.test.cjs": {
+        "old": "75d3338d3b68a65a58952bc5ebb8f5ae8e1d8b6c",
+        "new": "32eb2df7ab88569c2dfbb51c01ba7f2a1032337c"
+      },
+      "tests/history-2024-2012-scoped-cache-revisions.test.cjs": {
+        "old": "fe635e3eb8b3abac0bf0362c166500e548679f5a",
+        "new": "0f8db3405c609b5a8f40fdc0b583048600c213f9"
+      }
+    },
+    "oneUIHunkInverseToPriorExact": true,
+    "actualExtractedSelectorExhaustive": {
+      "count": 1619,
+      "oldToFinal": [
+        {
+          "path": "assets/village-elections/2026-council-mountain/64000.json",
+          "old": "?v=20261226-council-rows1",
+          "pre": "?v=20261226-council-rows1",
+          "new": "?v=20261225-kaohsiung2026-mountain161-v1-20261228-kh862-tongde-v1"
+        },
+        {
+          "path": "assets/village-elections/2005-council-regional/10007.json",
+          "old": "?v=20261227-2004-2005-central-glyph46-v1",
+          "pre": "?v=20261228-2005-central-council-glyph4-v1",
+          "new": "?v=20261227-2004-2005-central-glyph46-v1-20261228-2005-central-council-glyph4-v1"
+        },
+        {
+          "path": "assets/village-elections/2005-council-regional/10009.json",
+          "old": "?v=20261227-2004-2005-central-glyph46-v1",
+          "pre": "?v=20261228-2005-central-council-glyph4-v1",
+          "new": "?v=20261227-2004-2005-central-glyph46-v1-20261228-2005-central-council-glyph4-v1"
+        }
+      ],
+      "late": [
+        {
+          "path": "assets/village-elections/2026-council-mountain/64000.json",
+          "old": "?v=20261226-council-rows1",
+          "new": "?v=20261225-kaohsiung2026-mountain161-v1-20261228-kh862-tongde-v1"
+        },
+        {
+          "path": "assets/village-elections/2005-council-regional/10007.json",
+          "old": "?v=20261228-2005-central-council-glyph4-v1",
+          "new": "?v=20261227-2004-2005-central-glyph46-v1-20261228-2005-central-council-glyph4-v1"
+        },
+        {
+          "path": "assets/village-elections/2005-council-regional/10009.json",
+          "old": "?v=20261228-2005-central-council-glyph4-v1",
+          "new": "?v=20261227-2004-2005-central-glyph46-v1-20261228-2005-central-council-glyph4-v1"
+        }
+      ],
+      "oldScopes": [
+        {
+          "path": "assets/village-elections/2026-council-mountain/10010.json",
+          "old": "?v=20261226-council-rows1",
+          "new": "?v=20261226-council-rows1",
+          "exact": true
+        },
+        {
+          "path": "assets/village-elections/2026-council-mountain/10002.json",
+          "old": "?v=20261226-council-rows1",
+          "new": "?v=20261226-council-rows1",
+          "exact": true
+        },
+        {
+          "path": "assets/village-elections/2026-council-plains/10002.json",
+          "old": "?v=20261226-council-rows1",
+          "new": "?v=20261226-council-rows1",
+          "exact": true
+        },
+        {
+          "path": "assets/village-elections/2026-council-regional/10002.json",
+          "old": "",
+          "new": "",
+          "exact": true
+        }
+      ],
+      "oldTaipei10001Exact": true
+    },
+    "strictCacheAgentIndependent52AssertionsPass": true,
+    "actualOldScopesGeometryAndCacheBothExact": true,
+    "scopeTestNotPinnedByExistingLedger": true,
+    "candidateNameTestNotPinnedByExistingLedger": true,
+    "allPriorRuntimeBusinessObjectsAndNewSourceDataUnchanged": true
+  },
+  "addedFinalScopes": {
+    "exactTreeChangesFromPrior": {
+      "assets/village-elections/2005-council-regional/10003.json": {
+        "old": "6f4e1753d8e960ea90fb127e39c9899227646b94",
+        "new": "97a3ddc48f9828cd69e6e818ea7682c4c3edd3be"
+      },
+      "assets/village-geography.json": {
+        "old": "43ebbb55c7f8be09ecb9cbd2d9445b6768673cde",
+        "new": "1d4be9539c2309818e97153c281e107d340bc80f"
+      },
+      "assets/village-history/2011-01-01/10003-2005-council-stable195-reference.json": {
+        "old": null,
+        "new": "ec029675fe0429d127a88a37d27caf318f89a337"
+      },
+      "history-coverage.js": {
+        "old": "876cdcd1861a82a0c389d34fb9038e7e901b1ab6",
+        "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+      },
+      "history-loader.js": {
+        "old": "cc7d45c4d2ada84852d25feda3864e2bad946e94",
+        "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+      },
+      "history-village-core.js": {
+        "old": "3fc9efcd23d9d38abd0a4208e081f2344255e2e6",
+        "new": "b311b768558a72b62574df83eacfbb0e3e8fb850"
+      },
+      "history-villages.js": {
+        "old": "41c8d66eeeac44bac57e5ba9b5847a52bb628ab2",
+        "new": "0d7920f45963ec5dbbca0128ba529d35908c0a1a"
+      },
+      "index.html": {
+        "old": "e309cd2ccce737944d21f8810c1adda545404dd3",
+        "new": "2c58252653722a7b31884ccb7da512dc0efd6b54"
+      },
+      "map-v60.html": {
+        "old": "fef548f004760a00e5fe8c2259d1ddfcb57602dc",
+        "new": "f9167dbe1c29082a9cb5605eebfdd60c57d96b6a"
+      },
+      "reports/research-handoffs/20261228-2005-taoyuan-council-stable195/proof.json": {
+        "old": null,
+        "new": "659363ba2e22a4348f93993e60085bc45c0d3187"
+      },
+      "reports/research-handoffs/20261228-2005-taoyuan-council-stable195/replay.py": {
+        "old": null,
+        "new": "082946138a48c00cc121698772410aa876b49b38"
+      },
+      "scripts/village-reconciliation.cjs": {
+        "old": "fb2f2fe801c589c802d6872f88ab1b72c47b1f92",
+        "new": "e9a8408d8ec4349a87801647a780b29e3ef10f45"
+      },
+      "sources/history-expansion/research/2026-kaohsiung-indigenous-chief-original/candidate-results.xlsx": {
+        "old": null,
+        "new": "6bf24566ac1ad38b60996e6b885531926199e319"
+      },
+      "sources/history-expansion/research/2026-kaohsiung-indigenous-chief-original/district-profile.xlsx": {
+        "old": null,
+        "new": "8462af4a00f590d9c41edc8cd5c95436fb3bb243"
+      },
+      "sources/history-expansion/research/2026-kaohsiung-indigenous-chief-original/evidence.json": {
+        "old": null,
+        "new": "573162cc8ac9c506bf48ab64915922a44ed88d8c"
+      },
+      "tests/closed-pr291-jianshi1998-shared-cache.test.cjs": {
+        "old": "47d196c2e15ecb65a23a3cd2e96b4152968ddc35",
+        "new": "29e203e90e8be285aa26984fd5dad371fb114fea"
+      },
+      "tests/helpers/penghu-original-reference.cjs": {
+        "old": "7188699ad6cc1ed5e6297d18da91362cb225563f",
+        "new": "22ff15351f32665a495e2509f6ae5673045cff0d"
+      },
+      "tests/history-1989-penghu-map-replay-cache.test.cjs": {
+        "old": "b4dafbcc26f95b0e76b9b979536cc289c68e7033",
+        "new": "7cdd74a260e59887a10c97af20eb30bb5ab06012"
+      },
+      "tests/history-2008-metro-stable-roster-reference.test.cjs": {
+        "old": "1af12871190ce56bfef33ab4bfbb8d41459f6b9e",
+        "new": "d820bedb1e36c0cb54f1231384d0d21d61c6a616"
+      },
+      "tests/history-2009-miaoli-penghu-cache.test.cjs": {
+        "old": "29ecf358ed8e673f1eaef120c2cdaad3444dc2a3",
+        "new": "4d70e79a62cce026e2e806a872fdfcdf91f45df3"
+      },
+      "tests/history-2010-metro-glyph18.test.cjs": {
+        "old": "4a9b23cefaf0907a39ce4f39827ac08a086375a3",
+        "new": "a27084f0f5b513ffe00f405417e89f8f606e01a5"
+      },
+      "tests/history-2020-taipei-newtaipei-stable-unlisted-villages.test.cjs": {
+        "old": "fae4ccc4cfea585743772408b875732ebd18b7f0",
+        "new": "cfbdc77f04f990e56731b2d2b11c986e89410ed0"
+      },
+      "tests/history-2024-2012-scoped-cache-revisions.test.cjs": {
+        "old": "0f8db3405c609b5a8f40fdc0b583048600c213f9",
+        "new": "327800c74e7a96df72d906bdcc7f20baf0e901d3"
+      },
+      "tests/history-2024-keelung-president-source-verification.test.cjs": {
+        "old": "81395bb9bf47fca5f71b9a3fff80b8026719c338",
+        "new": "6ee479f9c378463a77ec85a5ce5385ee3242be8e"
+      },
+      "tests/history-assembly-1996-changhua-current-occupation.test.cjs": {
+        "old": "1b5a5456fab77ae06f14589195bbd3abfa736b56",
+        "new": "69c2d1dda95f91359069b99590444a3c6286f4a6"
+      },
+      "tests/history-assembly-1996-yunlin-cache.test.cjs": {
+        "old": "43db74584d35cb6367f7fc32361df0ce139f8aeb",
+        "new": "1702deeb2e299a8d9494d37fa4507be51eed3f6e"
+      },
+      "tests/history-by-election-legislative-original-notices.test.cjs": {
+        "old": "ee7307b2915c36317c77166d7c82ccbfe4e23dee",
+        "new": "d27025dcfd85eb1297afdc5475369ae5fe53f367"
+      },
+      "tests/history-city-council-1989-incumbency.test.cjs": {
+        "old": "0a97a7498c37bb333ab794f1b9a0f6f58d3b9678",
+        "new": "da54044153139f44eb7895f7420d85c1893d35e0"
+      },
+      "tests/history-council-town-coverage-count.test.cjs": {
+        "old": "f6bf7f657ea173f0e8516787249cb4c47ad941c0",
+        "new": "10a55acc61320bfc36583695c05371464b755cfb"
+      },
+      "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs": {
+        "old": "6e0660d7c6efd19ceedb74e0239dd4fe3ed35d01",
+        "new": "4b54db29b942b0671aa12eeef288bef7932e953b"
+      },
+      "tests/history-taitung-lugu-retrospective-winners.test.cjs": {
+        "old": "ec8c65766060af487c69e35305388f39bae5484a",
+        "new": "b0f0b4b59be4eddd2c756b40529c4a117e0b2b7d"
+      },
+      "tests/history-taoyuan2012-stable-roster-reference.test.cjs": {
+        "old": "9674a4e1d0ea7965e9493f0d76681b77072ffa98",
+        "new": "43734b7fb16513be471949b65003ee444a87cd11"
+      },
+      "tests/kaohsiung-2026-mountain161-assets-version.test.cjs": {
+        "old": "2bbc3dc7f56e6a495808744ddc2d87ea3158d942",
+        "new": "6c6b3de8b5f7a6c69465e2b211265c96c9b1400e"
+      },
+      "tests/kaohsiung-2026-plains112-assets-version.test.cjs": {
+        "old": "f78cec8704e7ca0718ab59280bd0258707c1d202",
+        "new": "7887d72a94179a9148d5e47db49cd35cda80a927"
+      },
+      "tests/tainan-2026-eight-assets-version.test.cjs": {
+        "old": "db7c3fef30f2a72adc3bc3a6eaae23046b49beb5",
+        "new": "41ae245fcdb8b6dc0034bad46580505f53d1929d"
+      },
+      "tests/taoyuan-2014-name-display.test.cjs": {
+        "old": "09d9c4303c7988e65df452b5185697a30f1f28ae",
+        "new": "7865b3c66600134a66759d44fb11c27afe93f2f7"
+      },
+      "tests/taoyuan-2026-bade-assets-version.test.cjs": {
+        "old": "aebd51bf09f847b81ecb0dea8ee6c7ed37c66bc8",
+        "new": "8cf0ac424439e3cf49c71e788d22acbc8e14372f"
+      },
+      "tests/taoyuan-2026-mountain137-assets-version.test.cjs": {
+        "old": "3ca07555c8c976cf082165990802fe2e7f07db11",
+        "new": "95216cb46a1504658520ee59ded29d540d351e55"
+      },
+      "tests/yunlin-village-assets-version.test.cjs": {
+        "old": "69e9c462e28311304f9778b59e764962a9916b9b",
+        "new": "24bb39d362d2d92b3f2cd4ed8b4e395a4bb72cdd"
+      },
+      "tests/history-2005-taoyuan-council-stable195.test.cjs": {
+        "old": null,
+        "new": "f3c1ac1d056b9f6a3c7fb184b470b510d1118147"
+      },
+      "tests/history-2026-kaohsiung-indigenous-chief-source.test.cjs": {
+        "old": null,
+        "new": "8ee9d57af2ccf27cc0d5f3a1130a548ef578c2cd"
+      }
+    },
+    "exactFullProductionInverse": {
+      "history-coverage.js": {
+        "finalToMid": true,
+        "midToOld": true,
+        "old": "876cdcd1861a82a0c389d34fb9038e7e901b1ab6",
+        "new": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+      },
+      "history-village-core.js": {
+        "finalToMid": true,
+        "midToOld": true,
+        "old": "3fc9efcd23d9d38abd0a4208e081f2344255e2e6",
+        "new": "b311b768558a72b62574df83eacfbb0e3e8fb850"
+      },
+      "history-villages.js": {
+        "finalToMid": true,
+        "midToOld": true,
+        "old": "41c8d66eeeac44bac57e5ba9b5847a52bb628ab2",
+        "new": "0d7920f45963ec5dbbca0128ba529d35908c0a1a"
+      },
+      "history-loader.js": {
+        "finalToMid": true,
+        "midToOld": true,
+        "old": "cc7d45c4d2ada84852d25feda3864e2bad946e94",
+        "new": "16675806099b9768ba01c171b71224b9abd1adb6"
+      },
+      "scripts/village-reconciliation.cjs": {
+        "finalToMid": true,
+        "midToOld": true,
+        "old": "fb2f2fe801c589c802d6872f88ab1b72c47b1f92",
+        "new": "e9a8408d8ec4349a87801647a780b29e3ef10f45"
+      }
+    },
+    "nativePriorIndependentTests": "Kaohsiung source 13/13 and Taoyuan stable reference 1/1 independently passed; V8 final exact comparisons below.",
+    "kaohsiungChiefActual": {
+      "snapshotEqual": true,
+      "countyCount": 22,
+      "changed": [
+        {
+          "county": "高雄市",
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "oldSummary": {
+            "passed": 1,
+            "conflicts": 0,
+            "unread": 0,
+            "total": 1
+          },
+          "newSummary": {
+            "passed": 3,
+            "conflicts": 0,
+            "unread": 0,
+            "total": 3
+          },
+          "checks": [
+            [
+              "candidate_records",
+              true
+            ],
+            [
+              "township_district_profiles",
+              true
+            ],
+            [
+              "formal_winner_roster",
+              true
+            ]
+          ]
+        }
+      ],
+      "added": [
+        [
+          "candidate_records",
+          6
+        ],
+        [
+          "township_district_profiles",
+          3
+        ]
+      ],
+      "sourcePins": {
+        "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+        "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+        "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+        "candidate-name-normalization.js": "16ff781e8578ab819276afb1837a5830a4343283",
+        "history-core.js": "18febda1071ddfc1c618cb754fee35c2b81cf2fb",
+        "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+        "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+        "sources/history-expansion/research/2026-lienchiang-township-original/evidence.json": "0981e97705a5db8cf150fc6ea597280968b20906",
+        "sources/history-expansion/research/2026-new-taipei-wulai-chief-original/evidence.json": "0c3b556456948762aa3031f8c3d7202e49d3f6a5",
+        "sources/history-expansion/research/2026-taichung-heping-chief-original/evidence.json": "cbfc2c407fd4729f20466b6cc5705d0ac103d3f4",
+        "sources/history-expansion/research/2026-taoyuan-fuxing-chief-original/evidence.json": "eaf0365d26271ba8dbc8b4fc5ec1644f7d3b04e6",
+        "sources/history-expansion/research/2026-kaohsiung-indigenous-chief-original/evidence.json": "573162cc8ac9c506bf48ab64915922a44ed88d8c"
+      }
+    },
+    "taoyuan2005CouncilActual": {
+      "old": 73,
+      "new": 268,
+      "oldExact": true,
+      "groupsExact": true,
+      "locationsExact": true,
+      "locationCounts": [
+        69,
+        69
+      ],
+      "newKeys": [
+        "01:003:07:008:0225",
+        "01:003:07:008:0226",
+        "01:003:07:008:0228",
+        "01:003:07:008:0229",
+        "01:003:07:008:0230",
+        "01:003:07:008:0231",
+        "01:003:07:008:0232",
+        "01:003:07:008:0233",
+        "01:003:07:008:0234",
+        "01:003:07:008:0235",
+        "01:003:07:008:0236",
+        "01:003:07:008:0237",
+        "01:003:07:008:0238",
+        "01:003:07:008:0239",
+        "01:003:07:008:0240",
+        "01:003:07:008:0241",
+        "01:003:07:008:0242",
+        "01:003:07:008:0243",
+        "01:003:07:008:0244",
+        "01:003:07:008:0245",
+        "01:003:07:008:0246",
+        "01:003:07:008:0247",
+        "01:003:07:008:0248",
+        "01:003:07:008:0249",
+        "01:003:07:008:0250",
+        "01:003:07:008:0251",
+        "01:003:07:008:0252",
+        "01:003:07:008:0253",
+        "01:003:07:008:0254",
+        "01:003:07:008:0255",
+        "01:003:07:008:0256",
+        "01:003:07:008:0257",
+        "01:003:07:008:0258",
+        "01:003:07:008:0260",
+        "01:003:07:008:0261",
+        "01:003:07:008:0262",
+        "01:003:07:008:0263",
+        "01:003:07:008:0264",
+        "01:003:07:008:0265",
+        "01:003:07:008:0266",
+        "01:003:07:008:0267",
+        "01:003:07:008:0268",
+        "01:003:07:008:0269",
+        "01:003:07:008:0270",
+        "01:003:07:008:0271",
+        "01:003:07:008:0272",
+        "01:003:07:008:0273",
+        "01:003:07:008:0274",
+        "01:003:07:008:0276",
+        "01:003:07:008:0277",
+        "01:003:07:008:0278",
+        "01:003:07:008:0280",
+        "01:003:07:008:0281",
+        "01:003:07:008:0282",
+        "01:003:07:008:0283",
+        "01:003:07:008:0284",
+        "01:003:07:008:0285",
+        "01:003:07:008:0286",
+        "01:003:07:008:0287",
+        "01:003:07:008:0288",
+        "01:003:07:008:0289",
+        "01:003:07:008:0290",
+        "01:003:07:008:0291",
+        "01:003:07:008:0292",
+        "01:003:07:008:0293",
+        "01:003:07:008:0294",
+        "01:003:07:008:0295",
+        "01:003:07:008:0296",
+        "01:003:07:008:0297",
+        "01:003:07:008:0298",
+        "01:003:07:008:0299",
+        "01:003:07:008:0300",
+        "01:003:07:008:0301",
+        "01:003:07:008:0302",
+        "01:003:07:008:0303",
+        "01:003:07:008:0304",
+        "01:003:07:008:0305",
+        "01:003:02:002:0070",
+        "01:003:02:002:0071",
+        "01:003:02:002:0072",
+        "01:003:02:002:0073",
+        "01:003:02:002:0074",
+        "01:003:02:002:0075",
+        "01:003:02:002:0076",
+        "01:003:02:002:0077",
+        "01:003:02:002:0078",
+        "01:003:02:002:0079",
+        "01:003:02:002:0080",
+        "01:003:02:002:0081",
+        "01:003:02:002:0082",
+        "01:003:02:002:0083",
+        "01:003:02:002:0084",
+        "01:003:02:002:0085",
+        "01:003:02:002:0086",
+        "01:003:02:002:0087",
+        "01:003:02:002:0088",
+        "01:003:02:002:0089",
+        "01:003:02:002:0090",
+        "01:003:02:002:0091",
+        "01:003:02:002:0092",
+        "01:003:02:002:0093",
+        "01:003:02:002:0094",
+        "01:003:02:002:0095",
+        "01:003:02:002:0096",
+        "01:003:02:002:0097",
+        "01:003:02:002:0098",
+        "01:003:02:002:0099",
+        "01:003:12:013:0440",
+        "01:003:12:013:0441",
+        "01:003:12:013:0442",
+        "01:003:12:013:0443",
+        "01:003:12:013:0444",
+        "01:003:12:013:0445",
+        "01:003:12:013:0446",
+        "01:003:12:013:0447",
+        "01:003:12:013:0448",
+        "01:003:12:013:0449",
+        "01:003:12:013:0450",
+        "01:003:12:013:0451",
+        "01:003:12:013:0452",
+        "01:003:12:013:0453",
+        "01:003:12:013:0454",
+        "01:003:12:013:0455",
+        "01:003:12:013:0456",
+        "01:003:12:013:0457",
+        "01:003:12:013:0458",
+        "01:003:12:013:0459",
+        "01:003:12:013:0460",
+        "01:003:12:013:0461",
+        "01:003:12:013:0462",
+        "01:003:06:007:0215",
+        "01:003:06:007:0216",
+        "01:003:06:007:0217",
+        "01:003:06:007:0218",
+        "01:003:06:007:0219",
+        "01:003:06:007:0220",
+        "01:003:06:007:0221",
+        "01:003:06:007:0222",
+        "01:003:06:007:0223",
+        "01:003:06:007:0224",
+        "01:003:04:004:0143",
+        "01:003:04:004:0144",
+        "01:003:04:004:0145",
+        "01:003:04:004:0146",
+        "01:003:04:004:0147",
+        "01:003:04:004:0148",
+        "01:003:04:004:0149",
+        "01:003:04:004:0150",
+        "01:003:04:004:0151",
+        "01:003:04:004:0152",
+        "01:003:04:004:0153",
+        "01:003:04:004:0154",
+        "01:003:04:004:0155",
+        "01:003:04:004:0156",
+        "01:003:04:004:0157",
+        "01:003:04:004:0158",
+        "01:003:04:004:0159",
+        "01:003:04:004:0160",
+        "01:003:04:004:0161",
+        "01:003:04:004:0162",
+        "01:003:04:004:0163",
+        "01:003:04:004:0164",
+        "01:003:04:004:0165",
+        "01:003:04:004:0166",
+        "01:003:04:004:0167",
+        "01:003:04:004:0168",
+        "01:003:09:010:0352",
+        "01:003:09:010:0353",
+        "01:003:09:010:0354",
+        "01:003:09:010:0355",
+        "01:003:09:010:0356",
+        "01:003:09:010:0357",
+        "01:003:09:010:0358",
+        "01:003:09:010:0359",
+        "01:003:09:010:0362",
+        "01:003:09:010:0364",
+        "01:003:09:010:0365",
+        "01:003:09:010:0366",
+        "01:003:09:010:0367",
+        "01:003:09:010:0368",
+        "01:003:09:010:0369",
+        "01:003:09:010:0370",
+        "01:003:09:010:0371",
+        "01:003:09:010:0372",
+        "01:003:09:010:0373",
+        "01:003:09:010:0374",
+        "01:003:09:010:0376",
+        "01:003:09:010:0378",
+        "01:003:09:010:0379",
+        "01:003:09:010:0381",
+        "01:003:09:010:0382",
+        "01:003:09:010:0383",
+        "01:003:09:010:0384",
+        "01:003:09:010:0385",
+        "01:003:09:010:0386"
+      ],
+      "fields": [
+        "taoyuan2005CouncilReference"
+      ],
+      "regFields": [
+        "taoyuan2005CouncilReference"
+      ],
+      "shardInverse": true,
+      "registryInverse": true,
+      "legal": false,
+      "validation": [
+        [],
+        []
+      ],
+      "units": 462,
+      "voteCells": 6261,
+      "statCells": 1848
+    },
+    "actualCacheSelector": {
+      "count": 1619,
+      "changes": [
+        {
+          "path": "assets/village-elections/2005-council-regional/10003.json",
+          "old": "",
+          "new": "?v=20261228-taoyuan2005-council195-v1"
+        }
+      ],
+      "otherExact": 1618
+    },
+    "expectedAdditionalSourceKey": "74989e012479d8dea0f9a80a",
+    "oldThreeMapScopesCacheSelectionUnchanged": true,
+    "oldPriorBusinessPinsOtherThanSharedGatesUnchanged": true,
+    "oldTaoyuanOfficialCode195Remains": true,
+    "expectedNewHistoricalReferenceAssociations": 195
+  }
+}

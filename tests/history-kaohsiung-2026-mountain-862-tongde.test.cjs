@@ -1,0 +1,37 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
+const C=require('../history-village-core.js'),read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const p='assets/village-elections/2026-council-mountain/64000.json',id="2026-11-28:council:64000:13:三民區:同德里",s=read(p),proof=read('reports/research-handoffs/20261228-kaohsiung-862-tongde/proof.json'),g=read(proof.geometry.path);
+test('862 official D13 whole Tongde uses 1204, true zero 1205, never moves Ansheng 1211',()=>{
+ assert.deepEqual(C.validate(s),[]);
+ const u=s.units.find(u=>u.id===id);assert.deepEqual(u,proof.unit);
+ assert.deepEqual(u.votes,[['council:64000:13:001',1],['council:64000:13:002',2]]);
+ assert.deepEqual(u.stationIds,['1204','1205']);assert.equal(s.units.filter(x=>x.stationIds.some(z=>['1204','1205'].includes(z))).length,1);
+ assert.equal(s.units.some(x=>x.stationIds.includes('1211')),false);
+ assert.equal(u.boundaryStatus,'missing');assert.equal(u.comparability,'unverified');assert.equal(u.sourceCode,null);
+ const r=C.result(u,s.candidates);assert.equal(r.rows[0].votes,2);
+ const h=s.units.filter(x=>x.contestId==='council:64000:13'&&x.townOfficial==='三民區');
+ const fields=proof.statisticsOrder, totals=xs=>fields.map(f=>xs.reduce((n,x)=>n+x.statistics[f],0));
+ assert.equal(h.length,74);assert.deepEqual(totals(h),[766,399,386,13]);
+ const a=read(proof.archive.path);assert.equal(a.units.length,294);assert.deepEqual(a.units.find(x=>x.originalMembers?.includes('同德里')&&x.townOfficial==='三民區'),proof.archive.row);
+ const ids=new Set(h.flatMap(x=>x.stationIds)),rem=a.units.filter(x=>x.contestId==='council:64000:13'&&x.townOfficial==='三民區'&&!x.stationEvidence.every(e=>ids.has(e.station)));
+ assert.equal(rem.length,7);assert.deepEqual(fields.map(f=>rem.reduce((n,x)=>n+x.statisticsAfter[f],0)),[17,11,11,0]);
+ assert.deepEqual(totals(h).map((v,i)=>v+proof.unallocatedTownAfter.statistics[i]),proof.parentTotals.sanmin.statistics);
+ const d=read('assets/village-elections/manifest.json').datasets.find(x=>x.id==='2026-council-mountain').counties.find(x=>x.code==='64000');assert.equal(d.units,788);assert.equal(d.villages,748);assert.equal(d.combined,40);
+});
+test('862 exact reference addition leaves 747 prior singles and 40 original whole groups, rejects tampering',()=>{
+ const old={...s,units:s.units.filter(x=>x.id!==id),mountain862Reference:undefined};
+ const a=C.shardReferenceMatches(old,g),b=C.shardReferenceMatches(s,g),c=C.shardCombinedReferences(old,g),d=C.shardCombinedReferences(s,g);
+ assert.equal(a.size,747);assert.equal(b.size,748);assert.equal(b.get(id).id,'64000050052');assert.equal(b.get(id).canonicalSource,'nlsc-2026-11-26-unsimplified');assert.equal(c.size,40);assert.deepEqual(d,c);
+ for(const [k,v] of a)assert.deepEqual(b.get(k),v);
+ for(const edit of [x=>x.units.at(-1).votes[0][1]=2,x=>x.units.at(-1).stationIds.push('1211'),x=>x.mountain862Reference.electionDayLegalBoundary=true,x=>x.mountain862Reference.unitCodes[id][0]='64000050053']){
+  const x=structuredClone(s);edit(x);assert.equal(C.shardReferenceMatches(x,g).size,747);assert.deepEqual(C.shardCombinedReferences(x,g),c);
+ }
+});
+test('862 data and exact lazy cache are synchronized for both public entries',async()=>{
+ const view=fs.readFileSync('history-villages.js','utf8');assert.match(view,/20261225-kaohsiung2026-mountain161-v1-20261228-kh862-tongde-v1/);assert.match(view,/788 个统计单元/);assert.match(view,/26 组原印统计/);
+ for(const p of ['index.html','map-v60.html'])assert.match(fs.readFileSync(p,'utf8'),/history-loader\.js\?v=[^"]+-kh862-tongde-v1-kaohsiung2026-indigenous-chief-source-v1-taoyuan2005-council195-v1-spectrum-detail2-jianshi1998-dialog-denominator-v1"/);
+ const L=require('../history-loader.js'), nodes=[],doc={querySelector(){return null},createElement(){return{dataset:{}}},head:{append(x){nodes.push(x);if(x.onload)x.onload()}},body:{append(x){nodes.push(x);if(x.onload)x.onload()}}};
+ const paths=['history-village-core.js','history-villages.js'];L.domScriptPreloader(doc)(paths);await Promise.all(paths.map(x=>L.domScriptLoader(doc)(x)));
+ for(let i=0;i<2;i++){assert.match(nodes[i].href,i===0?/-kh862-tongde-v1-taoyuan2005-council195-v1$/:/-kh862-tongde-v1-taoyuan2005-council195-v1-spectrum-detail2$/);assert.equal(nodes[i].href,nodes[i+2].src);}
+});

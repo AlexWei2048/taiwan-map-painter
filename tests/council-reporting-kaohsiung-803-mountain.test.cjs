@@ -1,7 +1,7 @@
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const spec=require('../scripts/council-reporting-kaohsiung-803-mountain-audit.cjs');
 const core=require('../history-village-core.js'),v=require('../scripts/village-reconciliation.cjs');
-const read=f=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',f))),s=read(spec.dataFile),p=read('assets/history-2026.json');
+const read=f=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',f))),full=read(spec.dataFile),s=spec.prior862(full),p=read('assets/history-2026.json');
 test('official station return, 787 disjoint reporting units and 27 held original groups close all parents',()=>{
  a.deepEqual(core.validate(s),[]);a.equal(s.units.filter(x=>x.unitType==='combined').length,40);
  a.equal(s.units.reduce((n,x)=>n+x.votes.length,0),1771);

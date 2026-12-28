@@ -29,6 +29,12 @@
  }
  function localContest(f,district){
   if(councilTownView())return null;
+  // The normal 1998 snapshot has neither cycleYears nor partial coverage.
+  // Resolve only the exact adjudicated constituency before the legacy guard.
+  if(!presidentialMode&&!legislativeMode&&kind==='township'&&localYear===1998&&f.county==='新竹县'&&f.name==='尖石乡'){
+   const c=snapshotData?.contests?.find(c=>c.contest_id==='1998-township:新竹县:regional:尖石乡'&&c.judicial_result_pending===true&&c.tally_basis==='judicial_final_partial');
+   if(c)return c;
+  }
   if(!snapshotData?.cycleYears&&!partialTownship())return null;
   const contests=snapshotData.contests;
   if(district)return contests.find(c=>c.contest_id===district.id);
@@ -536,6 +542,9 @@
    const total=entries.every(r=>Number.isSafeInteger(r.votes)&&r.votes>=0)?entries.reduce((n,r)=>n+r.votes,0):null,ranked=[...entries].sort((a,b)=>(b.votes??-1)-(a.votes??-1)),winners=ranked.filter(r=>r.elected);
    const leadingMode=allLegislative()?legislativeTownView()||entries[0].electorate!=='regional':areaLeading();
    const partyAggregate=councilTownView()&&metric!=='candidate'||legislativeMode&&leadingMode&&entries[0].electorate!=='party'&&(['party','elected'].includes(metric)||voteMetric()&&candidateScope==='party');
+   // Known candidate tallies are not the published final denominator in this judicial scope.
+   const judicialResultPending=entries.some(r=>r.judicial_result_pending===true&&r.tally_basis==='judicial_final_partial');
+   const shareTotal=judicialResultPending?null:total;
    const voteRows=partyAggregate&&total>0?aggregateMapPartyVotes(entries):ranked;
    const leaders=total>0?HistoryCore.voteLeaders(voteRows):[],leading=leaders.length===1?leaders[0]:null;
    const voteTie=leaders.length>1&&(voteMetric()?candidateScope!=='candidate':leadingMode&&(metric==='party'||metric==='candidate'));
@@ -546,8 +555,8 @@
    const party=dominant.length&&(!dominant[1]||dominant[0][1]>dominant[1][1])?dominant[0][0]:null;
    const displayed=candidateScope==='candidate'&&voteMetric()&&total!==null?(councilTownView()?voteRows.find(r=>r.party===selectedCandidate):entries.find(r=>candidateKey(r)===selectedCandidate)):metric==='party'&&!leadingMode&&winners.length===1?winners[0]:leading;
    const winnerVotes=displayed?.votes??(voteTie?leaders[0].votes:null);
-   regions.set(key,{judicialResultPending:entries.some(r=>r.judicial_result_pending===true),party:voteMetric()?(displayed?.party||null):party,partyCounts:winnerParties,leaders:chosen,top:displayed,voteTie,voteLeaders:leaders,share:total>0&&Number.isFinite(winnerVotes)?winnerVotes/total*100:null,votes:total,voteBased:leadingMode||voteMetric(),seatCount:winners.length,tie:dominant.length>1&&dominant[0][1]===dominant[1][1]});
-   for(const r of entries)r._share=total>0&&Number.isFinite(r.votes)?r.votes/total*100:null;
+   regions.set(key,{judicialResultPending,party:voteMetric()?(displayed?.party||null):party,partyCounts:winnerParties,leaders:chosen,top:displayed,voteTie,voteLeaders:leaders,share:shareTotal>0&&Number.isFinite(winnerVotes)?winnerVotes/shareTotal*100:null,votes:shareTotal,voteBased:leadingMode||voteMetric(),seatCount:winners.length,tie:dominant.length>1&&dominant[0][1]===dominant[1][1]});
+   for(const r of entries)r._share=shareTotal>0&&Number.isFinite(r.votes)?r.votes/shareTotal*100:null;
   }
   const values=[...regions.values()].filter(r=>r.party||r.voteTie).map(r=>metric==='votes'?(r.top?.votes??r.voteLeaders?.[0]?.votes??0):r.share).sort((a,b)=>a-b);
   const {min,max}=historicalVoteRange(metric,values);
@@ -601,7 +610,11 @@
  const displayedGender=row=>presidentialTicketMode()?[row.gender,row.deputyGender].map(s=>s||'—').join(' / '):(row.gender||'—');
  function legendLabel(entry){return entry.name?legendCandidateName(entry.name)+'｜'+entry.party:entry.party}
  const legendBallots={regional:'区域',party:'政党票',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）'};
- function legendShare(result,entry){return HistoryCore.resultLegendShare(result.rows,entry,{ballotLabels:allLegislative()?legendBallots:null})}
+ function legendShare(result,entry){
+  // A wider scope containing this partial judicial result also lacks a complete denominator.
+  if(result.rows.some(r=>r.judicial_result_pending===true&&r.tally_basis==='judicial_final_partial'))return '得票率暂无资料';
+  return HistoryCore.resultLegendShare(result.rows,entry,{ballotLabels:allLegislative()?legendBallots:null})
+ }
  function legendAreaLevel(){
   if(councilTownView()||legislativeTownView()||mayorTownView()||kind==='township'||presidentialMode&&scale==='town')return 'town';
   if(legislativeMode)return regionalCountySummary()?'county':legislativeBallot==='regional'?'district':'county';
@@ -785,7 +798,7 @@
    return {...entry,lines,detail,height:Math.max(geometry.rowHeight,lines.length*font*1.4+detail.length*font*1.25+10)};
   });
   const gradientEntries=gradientParties(result),gradients=(gradientEntries.length&&gradientEntries.every(e=>e.name)?namedLegendEntries(result,gradientEntries):gradientEntries).map(entry=>{const lines=legendTextLines(legendOutcomeLabel(entry)+(mixed?'':'（'+legendShare(result,entry)+'）'),width-36-font*1.35,font*.88);return {...entry,lines,extra:Math.max(0,lines.length-1)*font*1.2}});
-  const voteSegments=!gradients.length&&!mixed&&typeof HistoryCore!=='undefined'&&HistoryCore.voteLegendComposition?HistoryCore.voteLegendComposition(result.rows,entries):[];
+  const voteSegments=!result.rows.some(r=>r.judicial_result_pending===true&&r.tally_basis==='judicial_final_partial')&&!gradients.length&&!mixed&&typeof HistoryCore!=='undefined'&&HistoryCore.voteLegendComposition?HistoryCore.voteLegendComposition(result.rows,entries):[];
   const composition=voteSegments.length>0;
   const seatChart=(seatMode||combinedSeats?.complete&&!combinedSeats.local)&&entries.reduce((n,e)=>n+e.count,0)>1&&entries.every(e=>!e.name);
   const remainderRows=seatChart?[]:HistoryCore.voteLegendRemainders(voteSegments).map(r=>{const lines=legendTextLines(r.text,width-geometry.labelX-18,font);return {...r,lines,height:Math.max(geometry.rowHeight,lines.length*font*1.4+10)}});
