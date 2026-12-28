@@ -913,7 +913,24 @@ test('National council overview labels counties while county views retain all of
  await page.locator('#zoomIn').click();await page.locator('#fit').click();
  for(const q of await national())assert.match(q.text,/(?:[县市]|金门|马祖)$/);
  const saved=await page.evaluate(()=>JSON.stringify(state.predictions));
- await page.locator('#regions path[aria-label^="高雄市"]').click({force:true,noWaitAfter:true});
+ // The bounding-box center of a concave SVG path may be outside its fill or covered by a label.
+ // Locate a visible point that actually hit-tests to the same Kaohsiung path, then click it physically.
+ const kaohsiung=page.locator('#regions path[aria-label^="高雄市"]');
+ await kaohsiung.scrollIntoViewIfNeeded();
+ const target=await kaohsiung.evaluate(path=>{
+  const b=path.getBoundingClientRect(),left=Math.max(0,b.left),right=Math.min(innerWidth,b.right),top=Math.max(0,b.top),bottom=Math.min(innerHeight,b.bottom);
+  if(right<=left||bottom<=top)return null;
+  const points=[];
+  for(let iy=0;iy<31;iy++)for(let ix=0;ix<31;ix++){
+   const x=left+(ix+.5)*(right-left)/31,y=top+(iy+.5)*(bottom-top)/31;
+   if(document.elementFromPoint(x,y)===path)points.push({x,y});
+  }
+  const cx=(b.left+b.right)/2,cy=(b.top+b.bottom)/2;
+  return points.sort((a,z)=>(a.x-cx)**2+(a.y-cy)**2-((z.x-cx)**2+(z.y-cy)**2))[0]||null;
+ });
+ assert.ok(target,'Kaohsiung polygon must have a physically clickable point in the viewport');
+ assert.equal(await kaohsiung.evaluate((path,point)=>document.elementFromPoint(point.x,point.y)===path,target),true);
+ await page.mouse.click(target.x,target.y);
  await page.waitForFunction(()=>document.querySelector('#county')?.value==='高雄市');
  assert.equal(await page.locator('#county').inputValue(),'高雄市');
  assert.equal(await page.locator('#predictionDialog').isVisible(),false);
