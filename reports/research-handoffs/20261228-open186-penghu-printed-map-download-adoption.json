@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "scope": "Open #186 bounded actual map/download adoption of six already audited printed historical cells; no new formal votes or coverage; candidate-only",
+  "researchPR": 186,
+  "researchHead": "ed3f3512d4810cce45f2492393b0d65e430c9217",
+  "baseline": "8082a396162c5fe1008a7810fa45284f7c6940db",
+  "baselineTree": "89b6879e13eb11c097c27e887c39534eddd6b0e5",
+  "candidate": "cf2427f0f513f05f0134d2ea83a9af4fb7f89f11",
+  "candidateTree": "c8f231735665a874a77e6d13dab793f120f1187c",
+  "parentLedgerBlob": "71da556703fef54664ca2a58c1eb1ccfc81b63cf",
+  "priorStageProof": {
+    "path": "reports/research-handoffs/20261227-186-penghu-1989-printed-town-corrections/proof.json",
+    "blob": "94000414afed4af9634a566759de1f6d46379941",
+    "sourceStageLegislative": "c1bcb2c77c860acd7e607952cef32b4f38195c16",
+    "sourceStageProvincial": "2e96280570e2bc5668f4046880888f58f6b409e0",
+    "sourceStageUnchanged": true
+  },
+  "directOriginals": [
+    {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+      "bytes": 1514686,
+      "sha256": "1a5e21539c97b4c28b3cb90ab602c4dbc5c0c313aeaa83175629cdfc52332c81",
+      "exactPriorFingerprint": true
+    },
+    {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891225_89/rb19891225_20.jpg",
+      "bytes": 936269,
+      "sha256": "37172ad535e4ddeca1419bbadda441893a885eaa8c0b1448b58944b81255bb6f",
+      "exactPriorFingerprint": true
+    }
+  ],
+  "productionChanges": [
+    {
+      "path": "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json",
+      "newBlob": "eaf8e4d82f75ff10ef3eef8de72d5335ce0191b6"
+    },
+    {
+      "path": "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json",
+      "newBlob": "1f1aedc3508c617ebf2d3fc13ff406e4b56d1ba5"
+    },
+    {
+      "path": "history-early-workspace.js",
+      "newBlob": "88a36737cfad0c52e6d491db1bbeef7eaa4cd8c2"
+    },
+    {
+      "path": "history-loader.js",
+      "newBlob": "35d3dd3672676c2dc009c236ec5aa33873ce1b42"
+    },
+    {
+      "path": "index.html",
+      "newBlob": "52621b760b67c801d431254f0c850daea4d2e09f"
+    },
+    {
+      "path": "map-v60.html",
+      "newBlob": "001e1c5cfb97ea710116eb86cb646c1466fc6118"
+    }
+  ],
+  "actualNative": {
+    "pinnedFileCount": 31,
+    "passed": 8,
+    "failed": 0,
+    "tests": [
+      "history-1989-penghu-town-map.test.cjs",
+      "history-1989-penghu-press-precinct-returns.test.cjs",
+      "history-1989-penghu-map-replay-cache.test.cjs"
+    ],
+    "oldProductionArchiveHashesExactlyReconstructed": [
+      "8c9ac0fbe7e4cf2aa2dd9ec7461b3de8e012b9f9",
+      "6f04d8ebdfedf9c0fce79fdd4e1b44c32d5f9fff"
+    ],
+    "actualRuntimeRowsCorrected": [
+      {
+        "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+        "office": "legislative",
+        "town": "七美鄉",
+        "number": 2,
+        "name": "洪條根",
+        "old": 116,
+        "next": 127,
+        "priorBlob": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354",
+        "oldScopeSum": 10048,
+        "nextScopeSum": 10059
+      },
+      {
+        "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+        "office": "provincial-council",
+        "town": "西嶼鄉",
+        "number": 1,
+        "name": "許素葉",
+        "old": 2902,
+        "next": 2922,
+        "priorBlob": "6a206949fd20a67976a4099d2e20ce3051734ef6",
+        "oldScopeSum": 17218,
+        "nextScopeSum": 17249
+      },
+      {
+        "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+        "office": "provincial-council",
+        "town": "西嶼鄉",
+        "number": 2,
+        "name": "許麗音",
+        "old": 1060,
+        "next": 1071,
+        "priorBlob": "6a206949fd20a67976a4099d2e20ce3051734ef6",
+        "oldScopeSum": 17218,
+        "nextScopeSum": 17249
+      }
+    ],
+    "actualPrintedDownloadCellsCorrected": [
+      {
+        "town": "七美鄉",
+        "station": 102,
+        "stationName": "中和村",
+        "office": "legislative",
+        "number": 2,
+        "name": "洪條根",
+        "old": 12,
+        "next": 22,
+        "printed": "二二"
+      },
+      {
+        "town": "七美鄉",
+        "station": 103,
+        "stationName": "平和村",
+        "office": "legislative",
+        "number": 2,
+        "name": "洪條根",
+        "old": 22,
+        "next": 23,
+        "printed": "二三"
+      },
+      {
+        "town": "西嶼鄉",
+        "station": 81,
+        "stationName": "竹篙村",
+        "office": "provincial-council",
+        "number": 2,
+        "name": "許麗音",
+        "old": 216,
+        "next": 226,
+        "printed": "二二六"
+      },
+      {
+        "town": "西嶼鄉",
+        "station": 83,
+        "stationName": "大池村",
+        "office": "provincial-council",
+        "number": 1,
+        "name": "許素葉",
+        "old": 223,
+        "next": 233,
+        "printed": "二三三"
+      },
+      {
+        "town": "西嶼鄉",
+        "station": 85,
+        "stationName": "池東村",
+        "office": "provincial-council",
+        "number": 1,
+        "name": "許素葉",
+        "old": 210,
+        "next": 220,
+        "printed": "二二〇"
+      },
+      {
+        "town": "西嶼鄉",
+        "station": 87,
+        "stationName": "赤馬村",
+        "office": "provincial-council",
+        "number": 2,
+        "name": "許麗音",
+        "old": 131,
+        "next": 132,
+        "printed": "一三二"
+      }
+    ],
+    "oldGeometryNoChange": true,
+    "oldMapMembers": 96,
+    "oldMapTownFeatures": 6,
+    "oldMappedTowns": 5,
+    "oldStationCoverage": 64,
+    "firstOfficialCountyTotalsUnchanged": [
+      [
+        19516,
+        6210
+      ],
+      [
+        25657,
+        13348
+      ]
+    ],
+    "publishedCorrectionAlreadyCountedInStaging": true,
+    "countyGapRetained": {
+      "candidate": "許素葉",
+      "countyFormal": 25657,
+      "pressCounty": 25647,
+      "delta": 10
+    }
+  },
+  "receiptDependencyAudit": {
+    "affected": 35,
+    "allAffectedOldPinMismatch": true,
+    "nonePromoted": [
+      86,
+      121,
+      159,
+      176,
+      184,
+      286,
+      294,
+      343,
+      345,
+      365,
+      396,
+      400,
+      406,
+      409,
+      410,
+      411,
+      456,
+      474,
+      476,
+      497,
+      569,
+      570,
+      571,
+      614,
+      637,
+      786,
+      790,
+      806,
+      811,
+      833,
+      864,
+      873,
+      882,
+      883,
+      420
+    ],
+    "eligibleOldPinReanchors": 0
+  },
+  "counts": {
+    "newFormalVotes": 0,
+    "newFormalCandidates": 0,
+    "newFormalStats": 0,
+    "newMapCoverage": 0,
+    "correctedExistingPrintedDownloadCells": 6,
+    "correctedExistingDisplayedTownRows": 3,
+    "sourceTierRemainsPress": true,
+    "taskKeysRemoved": 0
+  },
+  "remainingTaskIds": [
+    "e5a09525aed150939e1c8066",
+    "ba1c46bd2b02c53f5c2dabfd",
+    "7a427563f673de559c07163f",
+    "ef4c5d84be772fdc4103dc4c",
+    "1d9ad01d451017cb026c81a2",
+    "51df2e9fcf8f97d031a7ae80"
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "limits": [
+    "Current formal release coordinator must publish and independently verify real browser effect; no deployment claimed",
+    "PR186 remaining full county 10-vote source discrepancy, official precinct report/map legal-boundary scope and other identity issues not closed",
+    "Both press sources are the same contemporary printed tally version, not independent official ballots",
+    "Magong remains missing in the five-town partial map; 2011 boundary remains historical reference only",
+    "Original PR and staging proofs retained; no new official ballot values counted"
+  ]
+}

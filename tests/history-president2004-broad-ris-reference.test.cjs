@@ -1,7 +1,7 @@
 const test=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),C=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),G=require('../assets/village-geography.json');
 const P=require('../reports/research-handoffs/20261224-president2004-broad-ris-reference/proof.json');
 // Preserve the original proof scope; the independent 46-map supplement is separately verified.
-const read=p=>{const d=JSON.parse(fs.readFileSync(p));if(d?.earlyCentralGlyphReference)delete d.earlyCentralGlyphReference;if(d?.pingtungEarlyWayaoReference)delete d.pingtungEarlyWayaoReference;return d;};const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const read=p=>{const d=JSON.parse(fs.readFileSync(p));if(d?.earlyCentralGlyphReference)delete d.earlyCentralGlyphReference;if(d?.pingtungEarlyWayaoReference)delete d.pingtungEarlyWayaoReference;if(d?.westNorth2004HistoricalReference)delete d.westNorth2004HistoricalReference;return d;};const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 test('672 independent whole-town bracketed source references, 50 new displays, 622 existing display upgrades, no vote rewrites',()=>{
  let n=0,net=0,upgrade=0,votes=0,stats=0;
  for(const [co,x] of Object.entries(P.counties)){

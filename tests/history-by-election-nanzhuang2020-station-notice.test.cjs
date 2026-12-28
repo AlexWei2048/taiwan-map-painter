@@ -14,8 +14,13 @@ test('南庄2020签章设所公告仅增加现有结果的可复核原件链接�
  assert.equal(t.candidates.find(x=>x.number===3).gender,null);assert.equal(proof.closureApproved,false);assert.equal(proof.freezeApproved,false);
  assert.deepEqual(proof.remainingCore.map(x=>x.taskId).sort(),[id+'#primary-source',tid+'#primary-source',tid+'#gender'].sort());
  assert.deepEqual(proof.remainingVillage.map(x=>x.id).sort(),['village:'+id,'village:'+tid].sort());
- // Preserve all 173 prior production objects and source metadata byte-for-byte after excluding the two additions.
- const old=JSON.parse(JSON.stringify(a)),prior=old.contests.find(x=>x.id===id);delete prior.town_scope_source;delete prior.town_scope_notice;
+ // Preserve all 173 prior production objects and source metadata byte-for-byte after excluding scoped proven additions.
+ const old=JSON.parse(JSON.stringify(a)),yilan=require('../reports/research-handoffs/20261228-yilan2012-announced-station-electorate-and-winner-links.json');
+ // Independently validated later notice additions: remove only the three known fields from precisely two scopes.
+ assert.deepEqual(yilan.contexts.map(z=>z.id),['by:township:2012-09-08:宜兰县:礁溪鄉','by:township:2012-11-10:宜兰县:三星鄉']);
+ for(const z of yilan.contexts){const y=old.contests.find(x=>x.id===z.id),n=y.town_scope_notice;assert.equal(y.town_scope_source,n.source);assert.equal(core.winnerAnnouncementLink(y).source,n.winnerNotice.source);assert.equal(n.electorateNotice.announcedStationElectorateRows.reduce((t,r)=>t+r.registered,0),y.turnout.electorate);assert.deepEqual([n.actualElectionDayMappingVerified,n.geometryCertified,n.originalReturnsObtained],[false,false,false]);delete y.town_scope_source;delete y.winner_source;delete y.town_scope_notice;}
+ const preYilan=Buffer.from(JSON.stringify(old,null,2)+'\n');assert.equal(crypto.createHash('sha1').update(Buffer.from('blob '+preYilan.length+'\0')).update(preYilan).digest('hex'),yilan.oldManifestBlob);
+ const prior=old.contests.find(x=>x.id===id);delete prior.town_scope_source;delete prior.town_scope_notice;
  const bytes=Buffer.from(JSON.stringify(old,null,2)+'\n'),oldBlob=crypto.createHash('sha1').update(Buffer.from('blob '+bytes.length+'\0')).update(bytes).digest('hex');
  assert.equal(oldBlob,proof.onlineBaseline.exactPublicFiles['assets/history-by-elections.json']);
 });

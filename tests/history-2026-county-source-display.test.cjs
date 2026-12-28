@@ -22,7 +22,7 @@ test('county source labels show independent verified scope without changing prov
   assert.equal(C.coverageSourceDisplay({...entry,sourceState:'conflict'},county),'来源冲突');
   assert.equal(C.coverageSourceDisplay(entry,'全部地区'),pending);
  }
- const unverified=result.counties.find(c=>c.county==='南投县');assert.equal(unverified.evidenceDimensions.source,false);assert.equal(C.coverageSourceDisplay(unverified,'南投县'),pending);
+ const unverified=result.counties.find(c=>c.county==='宜兰县');assert.equal(unverified.evidenceDimensions.source,false);assert.equal(C.coverageSourceDisplay(unverified,'宜兰县'),pending);
  assert.notEqual(C.coverageSourceDisplay(result.all,'全部地区'),local);assert.equal(C.coverageSourceDisplayNote(result.all,'全部地区',note),note);assert.deepEqual(result,before);
  const src=fs.readFileSync(path.join(root,'history-coverage.js'),'utf8');assert(src.includes("来源核验：'+coverageSourceDisplay(entry,county)"));assert(src.includes('publicCoverageNote(coverageSourceDisplayNote(entry,county,note))'));
 });

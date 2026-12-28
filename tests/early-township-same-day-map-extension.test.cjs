@@ -6,7 +6,7 @@ const added={
  '10013':[['01:013:00:017:0310','10:013:00:170:0310','10013170001','瓦窯村']]
 };
 for(const [co,p] of Object.entries(P.counties))test(co+' new same-election-day mayor-township references preserve all votes, scoped dates and names',()=>{
- const t=require('../assets/village-elections/2005-township-regional/'+co+'.json'),m=require('../assets/village-elections/2005-mayor-regional/'+co+'.json');a.deepEqual(C.validate(t),[]);a.deepEqual(R.reconcile(t).issues,[]);
+ const t0=require('../assets/village-elections/2005-township-regional/'+co+'.json'),t={...t0};delete t.westNorth2004HistoricalReference;const m=require('../assets/village-elections/2005-mayor-regional/'+co+'.json');a.deepEqual(C.validate(t),[]);a.deepEqual(R.reconcile(t).issues,[]);
  const plan=C.shardGeometrySelection(G,t),geo=plan.files.flatMap(x=>require('../'+x)),map=C.shardReferenceMatches(t,geo);
  a.equal(plan.status,'historical_reference');a.equal(plan.date,'2011-01-01');a.equal(plan.exactElectionDayBoundary,false);const originalCount=p.newMapCount+(supplement.files['assets/village-elections/2005-township-regional/'+co+'.json']?.newCount||0),expected=added[co]||[];
  a.equal(map.size,originalCount+expected.length);

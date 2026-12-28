@@ -1,0 +1,3398 @@
+{
+  "schemaVersion": 1,
+  "scope": "Detached fixed-tree compatibility verification and bounded six-scope history adoption drafts; no formal ledger/task changes until official generation",
+  "baselineHead": "8082a396162c5fe1008a7810fa45284f7c6940db",
+  "baselineTree": "89b6879e13eb11c097c27e887c39534eddd6b0e5",
+  "baselineLedgerBlob": "71da556703fef54664ca2a58c1eb1ccfc81b63cf",
+  "candidate": "48dcd02e5d02d44581e319f20d146f9f3b30ba68",
+  "candidateTree": "e34b7ab0d7b2fc01a7f8fc0186e2a623be2dc131",
+  "treeChanges": {
+    "history-coverage.js": {
+      "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+      "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+    },
+    "history-early-workspace.js": {
+      "old": "a27be9bfc2c0953e99f86adb506e4cae7dd27146",
+      "new": "88a36737cfad0c52e6d491db1bbeef7eaa4cd8c2"
+    },
+    "history-loader.js": {
+      "old": "e4c0b94943361e391ea0ff60b39b9a19d151e3e4",
+      "new": "d965f1f1542612148d9dd9f97b387e0c130969b9"
+    },
+    "history-village-core.js": {
+      "old": "d294d0b75985ca0a22f92eb1d1beebae2f6cee25",
+      "new": "d8c74158aef7fd64307c3899371a80acc260a047"
+    },
+    "history-villages.js": {
+      "old": "c61f26840527536a94b0820b7acfb5280a34f797",
+      "new": "897718af515082c0fad46b3d3611d8dce61805d0"
+    },
+    "index.html": {
+      "old": "83f8108b5f85b444da129ed5652febbdc52edb3a",
+      "new": "566a5da5452a66ef36ba20f4a3c085142778ddcf"
+    },
+    "map-v60.html": {
+      "old": "626112ceadb57befaef610af75aa394f1c04694f",
+      "new": "12d4443439b1a28e94330526a06296f656431ee0"
+    },
+    "assets/history-by-elections.json": {
+      "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+      "new": "3305efb914e5de381789b17ad2749933ab794277"
+    },
+    "assets/village-geography.json": {
+      "old": "712929ce8ba6cabc9039334365ed080329330d9a",
+      "new": "8b282da88d0e388ce0f465b12125249219a75fb5"
+    },
+    "tests/closed-pr291-jianshi1998-shared-cache.test.cjs": {
+      "old": "95fcef84aa9a4295464a00d477264f073cf3e9c8",
+      "new": "c1ba32292a6dba711952fab1a85d5308365c6143"
+    },
+    "tests/early-township-same-day-map-extension.test.cjs": {
+      "old": "88a46eb8e287292cf3fe722fac19cdc16bcda98a",
+      "new": "32471142443b97656e7bb56fba0122c039dc628e"
+    },
+    "tests/early-township-villages.test.cjs": {
+      "old": "982df1a84e2990391e47559ec020dd00b7024f41",
+      "new": "c9fcfc26dd4197ed68a9ddff5b6ac5033a480914"
+    },
+    "tests/history-1989-penghu-press-precinct-returns.test.cjs": {
+      "old": "3d25586365cb02bd274c169f0e346cf72f1bddbd",
+      "new": "071515936f32dddc7db117f877b948863f6c8661"
+    },
+    "tests/history-1989-penghu-town-map.test.cjs": {
+      "old": "991939639c793551f7051860823ae026573df403",
+      "new": "e390bff00bbbd70af691dbd5b98b4cd90a3ba613"
+    },
+    "tests/history-2004-2005-central-glyph-reference.test.cjs": {
+      "old": "34f30254ed465ef87390f360ef6691c1bf53a69e",
+      "new": "328c4048121dd88fab0b64ff1c8e4aea484b66f2"
+    },
+    "tests/history-2005-four-offices-roster-map-supplement.test.cjs": {
+      "old": "3c2dfec67375c4721f1856cac47d76cb13e76c23",
+      "new": "c67909af26305ed90270747bb13867ee0b7d30dc"
+    },
+    "tests/history-2008-metro-stable-roster-reference.test.cjs": {
+      "old": "683d54c2d1169169471add306f94a31de589f38b",
+      "new": "876d05fe7b4e78bc0875477338dd361da502f7eb"
+    },
+    "tests/history-2009-miaoli-penghu-cache.test.cjs": {
+      "old": "ddd4c0bdf428305e4a33c5c660832048b2b8e8b1",
+      "new": "d6ec2e1e703a6bf0360d02bc376af0964d1d24bb"
+    },
+    "tests/history-2010-metro-glyph18.test.cjs": {
+      "old": "367fc3079690da6477aabc07ea4178c4f323e48a",
+      "new": "435af7ff9df6f3eb32183f16d68c084c829fe62d"
+    },
+    "tests/history-2020-taipei-newtaipei-stable-unlisted-villages.test.cjs": {
+      "old": "5cf2e8a3434b528e69854be23b7aa8423f4deac6",
+      "new": "d04e9f084ef873fccaf22c7caf0067e58c8d7179"
+    },
+    "tests/history-2024-2012-scoped-cache-revisions.test.cjs": {
+      "old": "9cc36cdf0cea3cb9ced5df32928aa94f28cf0004",
+      "new": "216a873de534ec2342cced3891bccd1b76e01fc3"
+    },
+    "tests/history-2024-keelung-president-source-verification.test.cjs": {
+      "old": "ac024d787c1e0cd4617ce334c142c06f11b29a19",
+      "new": "b6cb8f317e0354c89026c73f04a86192e7be2b94"
+    },
+    "tests/history-2026-county-source-display.test.cjs": {
+      "old": "0d34e7f9274bdf73501f90166247746bf41d4c8f",
+      "new": "9f52dc847347e6862a986c1884a7e1a919143e7b"
+    },
+    "tests/history-2026-nantou-council-public-incumbent4.test.cjs": {
+      "old": "dc3720e787f5849cebd74353c14a9d00b41c8c92",
+      "new": "eb2c1102b62541e0a2ee112b9da2ee77105a3d4b"
+    },
+    "tests/history-assembly-1996-changhua-current-occupation.test.cjs": {
+      "old": "2103170c2f2b2a98a04999bce1cb18a83ce5083c",
+      "new": "d78aac485559b610e9f94f012a5974b812f1b7df"
+    },
+    "tests/history-assembly-1996-yunlin-cache.test.cjs": {
+      "old": "4f7323c85b39d70f618307db6abb917f093cd65e",
+      "new": "476c8d213f0a1a3021e1db0a1e2112532cef149e"
+    },
+    "tests/history-by-election-nanzhuang2020-station-notice.test.cjs": {
+      "old": "0de24007db729a658ae0a723f1f807d73222dd44",
+      "new": "1d210c8c18bfb7d7581fa85e0104fc6b8f19de56"
+    },
+    "tests/history-city-council-1989-incumbency.test.cjs": {
+      "old": "1d7c350fde350dbf0d23c71362458dc93a8ea3e1",
+      "new": "321a28fdf3413dd57ee63e08fb055a78fb5d2334"
+    },
+    "tests/history-council-town-coverage-count.test.cjs": {
+      "old": "79ee4b5438664aec96cb2267e4089103b7844dba",
+      "new": "66bfeee95782f539a799b3b7baadc6b9f9c54e0c"
+    },
+    "tests/history-dated-village-map.test.cjs": {
+      "old": "546d5b556f6f595e51f0276df02918bbe245f19f",
+      "new": "d1528e74fc0376804af4e32b1ea408efd66dcd11"
+    },
+    "tests/history-president2004-broad-ris-reference.test.cjs": {
+      "old": "03270b7c8b4fe9a0822280beda343ed446be265c",
+      "new": "ef07b992648eacb7d04e95680893c2a8c63979c2"
+    },
+    "tests/history-president2004-initial-villages.test.cjs": {
+      "old": "da9a10c14584d62169d51918ec6bdab3daebd17c",
+      "new": "0637ddef5b89cb8c7333d77c5e1a2b438a00c833"
+    },
+    "tests/history-president2004-wanli-zhongpu-reference.test.cjs": {
+      "old": "3f89d11c424103a4d12858c62d42710d031eed2f",
+      "new": "c1a080e97e0ca06d91fde49bb0654173bc42390e"
+    },
+    "tests/history-taitung-lugu-retrospective-winners.test.cjs": {
+      "old": "64f3fe203063d2c79a63f84fbf0e15c81bddf7c5",
+      "new": "523886a40fbedd2e407068d143225963ca97598c"
+    },
+    "tests/history-taoyuan2012-stable-roster-reference.test.cjs": {
+      "old": "dd1e7277c0d1e6ee35ed72df1060c31661bad1a3",
+      "new": "9f826e8656a9b4ad1f3c9175886aca99f759ef5b"
+    },
+    "tests/kaohsiung-2026-mountain161-assets-version.test.cjs": {
+      "old": "2291cf45f61c9e9e86e30024b06bf24a24a76c0a",
+      "new": "267e96d2424e720639b550fb3f667d0062203166"
+    },
+    "tests/kaohsiung-2026-plains112-assets-version.test.cjs": {
+      "old": "119fddb186f806589de9fe67adbdd7c93c3b598f",
+      "new": "8f856ee5c80e62c2b29167caa4ffc54ecdf135f7"
+    },
+    "tests/tainan-2026-eight-assets-version.test.cjs": {
+      "old": "b94eee15b8b782470f708cf46fccd6b970fcdb50",
+      "new": "ca6ef29f32b63cb40df59e8258ecbd19e999fc16"
+    },
+    "tests/taoyuan-2014-name-display.test.cjs": {
+      "old": "5a01d48b2f6829eccc6e4b6a6fe9cdc26bd41c42",
+      "new": "c30d8c02e0085096a10c931c91f9c8ad5308035e"
+    },
+    "tests/taoyuan-2026-bade-assets-version.test.cjs": {
+      "old": "605cbaeef1031dec754daadd686eeb6a12db4233",
+      "new": "50913ce8afded19f603ad5514a09e4c08192ed41"
+    },
+    "tests/taoyuan-2026-mountain137-assets-version.test.cjs": {
+      "old": "2cf1b59e27fda1cc9e8d385f7df949ce045854d2",
+      "new": "7f80ffcbaa6a1682f7694585d090284a789bf1b4"
+    },
+    "tests/wanli-zhongpu-notice-asset-versions.test.cjs": {
+      "old": "7f66545a78e0a556378197802191aa73fad9ee94",
+      "new": "d87255f89f5907c71ff1b9584b0eb732e41f3743"
+    },
+    "tests/yunlin-village-assets-version.test.cjs": {
+      "old": "6e8f951755b68361b79049cc05b902803b780253",
+      "new": "3fae7d7f8763f3f9226dc5dcecf1debd781d40e5"
+    },
+    "tests/history-1989-penghu-map-replay-cache.test.cjs": {
+      "old": null,
+      "new": "3960c7fa219a8d5a8fda9fc1dc057fd936a699dd"
+    },
+    "tests/history-2004-2005-west-north-glyph12.test.cjs": {
+      "old": null,
+      "new": "25d78959c26cadbc5c81297092d63f72f3e05725"
+    },
+    "tests/history-2026-nantou-council-original-source-replay.test.cjs": {
+      "old": null,
+      "new": "5f50fbb786ac29e2f39a1efbe6e8791ef8734dce"
+    },
+    "tests/history-by-election-yilan2012-notice-links.test.cjs": {
+      "old": null,
+      "new": "b201f1f7f85c0f58bc944ee51de225953820ba29"
+    },
+    "scripts/village-reconciliation.cjs": {
+      "old": "7152c8aabc0ab18b3b3b3e8bfd2fb11c6dda2c3e",
+      "new": "ccbcb794f6f7825ddb6941dd14a2cf36550f1a0f"
+    },
+    "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json": {
+      "old": "8c9ac0fbe7e4cf2aa2dd9ec7461b3de8e012b9f9",
+      "new": "eaf8e4d82f75ff10ef3eef8de72d5335ce0191b6"
+    },
+    "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json": {
+      "old": "6f04d8ebdfedf9c0fce79fdd4e1b44c32d5f9fff",
+      "new": "1f1aedc3508c617ebf2d3fc13ff406e4b56d1ba5"
+    },
+    "tests/helpers/penghu-original-reference.cjs": {
+      "old": "2fe3091df4d4fed5581532cb1d00f1312e828b44",
+      "new": "f814b4e3321f212f4f94bf471cd2d5e59f63cb17"
+    },
+    "assets/village-elections/2004-president-regional/10001.json": {
+      "old": "f1bb693f479a2c84c1a9fa73f60379ecda870e88",
+      "new": "0381716617f3c25fb7b13bb5e59e8ec20e22e508"
+    },
+    "assets/village-elections/2004-president-regional/10007.json": {
+      "old": "98ebe7215bff69d0767367767be7b4be2c7b8eb2",
+      "new": "2f2793a221b69ae05bf1a6e210a5d9b26e9b47ca"
+    },
+    "assets/village-elections/2004-president-regional/10011.json": {
+      "old": "0c1b3e16b45cb9fc1711ce33bb05c32242db58fb",
+      "new": "7a9d713cd89f5d0205e83a2fed2692c1a27d7ed3"
+    },
+    "assets/village-elections/2005-township-regional/10001.json": {
+      "old": "9a9b9ba50fb98d9186a37c94b6b2d770a141368a",
+      "new": "e3924356bf8f161559e071f33a381ed2141c6522"
+    },
+    "assets/village-elections/2005-township-regional/10007.json": {
+      "old": "97397dfd623f4e8b765e14cc3b335ae35ed522af",
+      "new": "c21b4ba8e36cd11a87e0e5e41be8cb179a40bd89"
+    },
+    "assets/village-elections/2005-township-regional/10011.json": {
+      "old": "b6682d992b1c713220a1f2fab79f1222a745a488",
+      "new": "15586c93fb516acd42c46ec48f70465777491990"
+    },
+    "sources/history-expansion/research/2026-nantou-council-original/complete-original-source-replay-20261228.json": {
+      "old": null,
+      "new": "5626db52a7a16ea42b30611c6c174f39d21552ee"
+    },
+    "sources/history-expansion/research/2026-nantou-council-original/mountain-candidates.xlsx": {
+      "old": null,
+      "new": "ee29ef9c015c59285b405c5beec6f01fb8646714"
+    },
+    "sources/history-expansion/research/2026-nantou-council-original/official-precinct-workbook-10008.xls.gz": {
+      "old": null,
+      "new": "669f140d16924015eed88f4e0ca967b1726f4ef0"
+    },
+    "sources/history-expansion/research/2026-nantou-council-original/plains-candidates.xlsx": {
+      "old": null,
+      "new": "68ad155e0026ae7fd4bde7e2229bb89d8176ec43"
+    },
+    "sources/history-expansion/research/2026-nantou-council-original/regional-candidates.xlsx": {
+      "old": null,
+      "new": "2a8ac2ea1be6df64ae2b552c3454e77426ab2d4c"
+    },
+    "sources/history-expansion/research/2026-nantou-council-original/verify-complete-original-source.py": {
+      "old": null,
+      "new": "2398144b9224deec3bc4628a75a2105dbb891392"
+    },
+    "reports/research-handoffs/20261228-open186-penghu-printed-map-download-adoption.json": {
+      "old": null,
+      "new": "b4b43aad7308a6d99972f194fa00d4ba31e48a30"
+    },
+    "reports/research-handoffs/20261228-yilan2012-announced-station-electorate-and-winner-links.json": {
+      "old": null,
+      "new": "0fe6823b95765351fbf340cd4821e9f3b96aee97"
+    },
+    "reports/research-handoffs/20261228-2004-2005-west-north-glyph12/proof.json": {
+      "old": null,
+      "new": "b7b9d3a5a39abdf8db0573f75cc12000dc0c8ac9"
+    }
+  },
+  "counts": {
+    "oldLedger": 330,
+    "valid": 166,
+    "affected": 136,
+    "untouched": 30,
+    "stale": 164,
+    "newPreviouslyAdoptedClosed": 5,
+    "newBoundedOpen": 1,
+    "plannedLedger": 336,
+    "actualDependencyPathsChecked": 2765,
+    "newScopeRemainingUniqueKeys": 65
+  },
+  "affected": [
+    {
+      "number": 323,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 347,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 564,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 624,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 627,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 346,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 168,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 518,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 522,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 530,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 563,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 568,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 600,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 285,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 287,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 288,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 290,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 185,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 279,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 217,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 218,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 219,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 220,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 222,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 223,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 224,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 226,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 227,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 228,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 229,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 230,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 234,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 235,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 107,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 148,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 274,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 275,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 277,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 278,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 280,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 281,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 282,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 283,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 284,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 291,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 292,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 134,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 136,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 138,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 140,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 141,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 143,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 145,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 146,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 150,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 151,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 152,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 240,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 241,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 244,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 245,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 246,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 268,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 270,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 271,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 272,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 273,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 153,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 197,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 255,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 257,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 236,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 238,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 249,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 336,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 357,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 313,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 319,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 320,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 340,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 341,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 342,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 415,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 416,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 412,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 445,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 441,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 158,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 101,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 116,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 122,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 129,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 149,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 772,
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "d294d0b75985ca0a22f92eb1d1beebae2f6cee25",
+          "new": "d8c74158aef7fd64307c3899371a80acc260a047"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "c61f26840527536a94b0820b7acfb5280a34f797",
+          "new": "897718af515082c0fad46b3d3611d8dce61805d0"
+        }
+      ]
+    },
+    {
+      "number": 823,
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "d294d0b75985ca0a22f92eb1d1beebae2f6cee25",
+          "new": "d8c74158aef7fd64307c3899371a80acc260a047"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "c61f26840527536a94b0820b7acfb5280a34f797",
+          "new": "897718af515082c0fad46b3d3611d8dce61805d0"
+        }
+      ]
+    },
+    {
+      "number": 807,
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "d294d0b75985ca0a22f92eb1d1beebae2f6cee25",
+          "new": "d8c74158aef7fd64307c3899371a80acc260a047"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "c61f26840527536a94b0820b7acfb5280a34f797",
+          "new": "897718af515082c0fad46b3d3611d8dce61805d0"
+        }
+      ]
+    },
+    {
+      "number": 160,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 213,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    },
+    {
+      "number": 214,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 650,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "new": "3305efb914e5de381789b17ad2749933ab794277"
+        }
+      ]
+    },
+    {
+      "number": 295,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "new": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+        }
+      ]
+    }
+  ],
+  "untouched": [
+    199,
+    371,
+    572,
+    615,
+    619,
+    620,
+    887,
+    350,
+    104,
+    203,
+    358,
+    361,
+    363,
+    155,
+    156,
+    97,
+    102,
+    212,
+    215,
+    205,
+    207,
+    208,
+    209,
+    210,
+    162,
+    261,
+    262,
+    265,
+    266,
+    200
+  ],
+  "staleHeld": [
+    86,
+    87,
+    88,
+    108,
+    112,
+    121,
+    124,
+    125,
+    127,
+    131,
+    147,
+    154,
+    159,
+    161,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    182,
+    184,
+    189,
+    190,
+    192,
+    286,
+    293,
+    294,
+    297,
+    298,
+    301,
+    310,
+    314,
+    335,
+    337,
+    338,
+    339,
+    343,
+    344,
+    345,
+    362,
+    365,
+    377,
+    379,
+    383,
+    389,
+    390,
+    391,
+    396,
+    400,
+    403,
+    406,
+    409,
+    410,
+    411,
+    413,
+    414,
+    418,
+    419,
+    436,
+    453,
+    454,
+    456,
+    459,
+    461,
+    463,
+    474,
+    476,
+    483,
+    484,
+    490,
+    497,
+    515,
+    551,
+    552,
+    553,
+    557,
+    560,
+    569,
+    570,
+    571,
+    576,
+    604,
+    605,
+    606,
+    614,
+    622,
+    632,
+    637,
+    638,
+    639,
+    641,
+    642,
+    655,
+    761,
+    777,
+    786,
+    790,
+    798,
+    803,
+    806,
+    811,
+    814,
+    815,
+    816,
+    817,
+    820,
+    822,
+    824,
+    825,
+    826,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    841,
+    842,
+    843,
+    844,
+    845,
+    847,
+    848,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    864,
+    865,
+    868,
+    869,
+    871,
+    873,
+    882,
+    883,
+    889,
+    899,
+    303,
+    306,
+    352,
+    582,
+    308,
+    420
+  ],
+  "staleCoincidence": [],
+  "actualCompatibleRuntime": {
+    "coverageSourceExactLineInsertion": {
+      "adds": [
+        {
+          "line": 4020,
+          "lines": 25,
+          "text": " const nantou2026CompleteSourcePath=\"sources/history-expansion/research/2026-nantou-council-original/complete-original-source-replay-20261228.json\";\n function appendNantou2026Compl"
+        },
+        {
+          "line": 4848,
+          "lines": 1,
+          "text": "   if(options.councilTown)try{const response=await services.fetcher(nantou2026CompleteSourcePath,{cache:'no-cache'});if(response.ok)options.evidence=appendNantou2026CompleteSource("
+        }
+      ],
+      "rem": [],
+      "remaining": [
+        0,
+        0
+      ]
+    },
+    "actualBrowserNormalizationCouncil2026": {
+      "snapshotEqual": true,
+      "changed": [
+        {
+          "county": "南投县",
+          "equal": false,
+          "keys": [
+            "coverageNotes",
+            "verificationReports",
+            "verificationChecks",
+            "verificationSummary",
+            "evidenceDimensions",
+            "sourceConflictNote",
+            "verifiedFieldCount"
+          ],
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "oldSummary": {
+            "passed": 5,
+            "conflicts": 0,
+            "unread": 0,
+            "total": 5
+          },
+          "newSummary": {
+            "passed": 8,
+            "conflicts": 0,
+            "unread": 0,
+            "total": 8
+          }
+        }
+      ],
+      "national": {
+        "old": {
+          "passed": 90,
+          "conflicts": 2,
+          "unread": 0,
+          "total": 92
+        },
+        "new": {
+          "passed": 93,
+          "conflicts": 2,
+          "unread": 0,
+          "total": 95
+        },
+        "diffKeys": [
+          "verificationReports",
+          "verificationChecks",
+          "verificationSummary",
+          "verifiedFieldCount"
+        ]
+      },
+      "pins": [
+        {
+          "history-coverage.js": "b06f2727bb08b7e544126e4844893f0ca8153610",
+          "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+          "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+          "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "candidate-name-normalization.js": "16ff781e8578ab819276afb1837a5830a4343283",
+          "app.js": "14496452b6031347eb1b588385f40001a61064ed",
+          "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+          "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+          "sources/history-council-town-profiles-2026-new-taipei.json": "8eb45ef19315d3d99e6402564c087adb9391afe0",
+          "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json": "3ece3649143c82354a19377a152685a5791df472",
+          "sources/election-2026/results-staging/tainan-council-overview-20261129.json": "4af30d8f0e367a261a91eeda25aff97bd021c2e7",
+          "sources/election-2026/results-staging/council-town-st-20261204.json": "8066b6a7b28bab3ad7e7e2cd57bba7b6d8ccb1e3",
+          "sources/election-2026/results-staging/council-town-st-remaining-20261204.json": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+          "reports/2026-council-district-notice.json": "682345b1d00a77721fb6ccab929763695e7e96ec",
+          "sources/history-expansion/research/2026-penghu-council-county-original/evidence.json": "ed005a771141a62d834a81a36370d8d8101f089c",
+          "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json": "b4f54e1d13565ca64e9872524a4ab2471764a28b",
+          "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json": "80fa61175799d73d25d967bd35759f903f1498c2",
+          "sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json": "43be699a263a15cdf406ad36cc06fd089f246f2a",
+          "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31",
+          "sources/history-expansion/research/2026-chiayi-city-council-original/candidate-verification-20261227.json": "162ff232f952d325dbc3010d2bd50bc7a5928022",
+          "sources/history-expansion/research/2026-yilan-council-original/public-workbook-incumbent-replay-20261227.json": "0247d0336e3b4506c67a16f50ae9106d6eab5e3a",
+          "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json": "5cd868fef8d55518d98c9e56f8eb093bdf9126c5",
+          "sources/history-expansion/research/2026-hualien-council-original/complete-original-source-replay-20261228.json": "0d76245261edfe363ebfd9e804e95b828f321ceb",
+          "sources/history-expansion/research/2026-nantou-council-original/public-result-incumbent-replay-20261227.json": "e328df19f8ad0339e247d942a5a4cfb4ab2b94c0",
+          "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json": "4354ed299f33c50db7a175484578c6af46d28750",
+          "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json": "7ac7ea7bc550652e88dd27d2b90056d7c6a692e5",
+          "sources/history-expansion/research/2026-miaoli-council-original/complete-original-source-replay-20261228.json": "3472ddc5494fc8d88f9df92148ae055c197c8752",
+          "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json": "262bcacbda4f71a3374ed550c6448b6b65fc51a4",
+          "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json": "5c5230628cfe3563052a0c163719b9dc8af9265a",
+          "sources/history-expansion/research/2026-keelung-city-council-original/complete-original-source-replay-20261228.json": "4796bcdad08ce376806b7c11fc674487944e6568",
+          "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json": "3b46f982bd7d72dad52eb69557645b7c86ea8396"
+        },
+        {
+          "history-coverage.js": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+          "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+          "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "candidate-name-normalization.js": "16ff781e8578ab819276afb1837a5830a4343283",
+          "app.js": "14496452b6031347eb1b588385f40001a61064ed",
+          "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+          "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+          "sources/history-council-town-profiles-2026-new-taipei.json": "8eb45ef19315d3d99e6402564c087adb9391afe0",
+          "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json": "3ece3649143c82354a19377a152685a5791df472",
+          "sources/election-2026/results-staging/tainan-council-overview-20261129.json": "4af30d8f0e367a261a91eeda25aff97bd021c2e7",
+          "sources/election-2026/results-staging/council-town-st-20261204.json": "8066b6a7b28bab3ad7e7e2cd57bba7b6d8ccb1e3",
+          "sources/election-2026/results-staging/council-town-st-remaining-20261204.json": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+          "reports/2026-council-district-notice.json": "682345b1d00a77721fb6ccab929763695e7e96ec",
+          "sources/history-expansion/research/2026-penghu-council-county-original/evidence.json": "ed005a771141a62d834a81a36370d8d8101f089c",
+          "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json": "b4f54e1d13565ca64e9872524a4ab2471764a28b",
+          "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json": "80fa61175799d73d25d967bd35759f903f1498c2",
+          "sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json": "43be699a263a15cdf406ad36cc06fd089f246f2a",
+          "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31",
+          "sources/history-expansion/research/2026-chiayi-city-council-original/candidate-verification-20261227.json": "162ff232f952d325dbc3010d2bd50bc7a5928022",
+          "sources/history-expansion/research/2026-yilan-council-original/public-workbook-incumbent-replay-20261227.json": "0247d0336e3b4506c67a16f50ae9106d6eab5e3a",
+          "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json": "5cd868fef8d55518d98c9e56f8eb093bdf9126c5",
+          "sources/history-expansion/research/2026-hualien-council-original/complete-original-source-replay-20261228.json": "0d76245261edfe363ebfd9e804e95b828f321ceb",
+          "sources/history-expansion/research/2026-nantou-council-original/public-result-incumbent-replay-20261227.json": "e328df19f8ad0339e247d942a5a4cfb4ab2b94c0",
+          "sources/history-expansion/research/2026-nantou-council-original/complete-original-source-replay-20261228.json": "5626db52a7a16ea42b30611c6c174f39d21552ee",
+          "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json": "4354ed299f33c50db7a175484578c6af46d28750",
+          "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json": "7ac7ea7bc550652e88dd27d2b90056d7c6a692e5",
+          "sources/history-expansion/research/2026-miaoli-council-original/complete-original-source-replay-20261228.json": "3472ddc5494fc8d88f9df92148ae055c197c8752",
+          "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json": "262bcacbda4f71a3374ed550c6448b6b65fc51a4",
+          "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json": "5c5230628cfe3563052a0c163719b9dc8af9265a",
+          "sources/history-expansion/research/2026-keelung-city-council-original/complete-original-source-replay-20261228.json": "4796bcdad08ce376806b7c11fc674487944e6568",
+          "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json": "3b46f982bd7d72dad52eb69557645b7c86ea8396"
+        }
+      ]
+    },
+    "existingHualienProtectedNameChecksPreserved": true,
+    "byElection": {
+      "validate": [
+        [],
+        []
+      ],
+      "total": 173,
+      "other171Unchanged": true,
+      "candidateRowsEqual": true,
+      "coverageEqual": true,
+      "completenessEqual": true,
+      "overviewEqual": true,
+      "newLinks": [
+        {
+          "id": "by:township:2012-11-10:宜兰县:三星鄉",
+          "url": "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=418",
+          "link": {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=428"
+          },
+          "old": null,
+          "notice": {
+            "issuer": "宜蘭縣選舉委員會",
+            "issueDate": "2012-09-14",
+            "documentNumber": "宜選一字第1013150166號",
+            "source": "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=418",
+            "sourceSha256": "7738780e6ef87d4c3b01c5829c01e9b7763b208af2b3e7c28aa6259c553dcb4b",
+            "legalScopeText": "宜蘭縣三星鄉行政區域",
+            "seats": 1,
+            "pollDate": "2012-11-10",
+            "evidenceReport": "reports/research-handoffs/20261228-yilan2012-announced-station-electorate-and-winner-links.json",
+            "sourceEvidenceLevel": "official-election-book-pre-election-notice-text-checked",
+            "electorateNotice": {
+              "issueDate": "2012-11-06",
+              "documentNumber": "宜選二字第1013250027號",
+              "source": "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=424",
+              "pages": [
+                424,
+                425
+              ],
+              "registered": 17230,
+              "male": 9384,
+              "female": 7846,
+              "announcedStationElectorateRows": [
+                {
+                  "station": 1,
+                  "scopeAsPrinted": "員山村(1~9 鄰)",
+                  "registered": 222,
+                  "male": 123,
+                  "female": 99,
+                  "page": 424
+                },
+                {
+                  "station": 2,
+                  "scopeAsPrinted": "天山村(1~13 鄰)",
+                  "registered": 526,
+                  "male": 289,
+                  "female": 237,
+                  "page": 424
+                },
+                {
+                  "station": 3,
+                  "scopeAsPrinted": "天福村(1~11 鄰)",
+                  "registered": 734,
+                  "male": 404,
+                  "female": 330,
+                  "page": 424
+                },
+                {
+                  "station": 4,
+                  "scopeAsPrinted": "萬德村(1~9 鄰)",
+                  "registered": 564,
+                  "male": 318,
+                  "female": 246,
+                  "page": 424
+                },
+                {
+                  "station": 5,
+                  "scopeAsPrinted": "貴林村(1~7 鄰)",
+                  "registered": 450,
+                  "male": 229,
+                  "female": 221,
+                  "page": 424
+                },
+                {
+                  "station": 6,
+                  "scopeAsPrinted": "萬富村(1~13 鄰)",
+                  "registered": 697,
+                  "male": 400,
+                  "female": 297,
+                  "page": 424
+                },
+                {
+                  "station": 7,
+                  "scopeAsPrinted": "雙賢村(1~11 鄰)",
+                  "registered": 571,
+                  "male": 326,
+                  "female": 245,
+                  "page": 424
+                },
+                {
+                  "station": 8,
+                  "scopeAsPrinted": "人和村(1~6 鄰)",
+                  "registered": 436,
+                  "male": 236,
+                  "female": 200,
+                  "page": 425
+                },
+                {
+                  "station": 9,
+                  "scopeAsPrinted": "義德村(1~10 鄰)",
+                  "registered": 1134,
+                  "male": 602,
+                  "female": 532,
+                  "page": 425
+                },
+                {
+                  "station": 10,
+                  "scopeAsPrinted": "集慶村(1~9 鄰)",
+                  "registered": 1137,
+                  "male": 571,
+                  "female": 566,
+                  "page": 425
+                },
+                {
+                  "station": 11,
+                  "scopeAsPrinted": "月眉村(1~8 鄰)",
+                  "registered": 843,
+                  "male": 456,
+                  "female": 387,
+                  "page": 425
+                },
+                {
+                  "station": 12,
+                  "scopeAsPrinted": "拱照村(1~12 鄰)",
+                  "registered": 1200,
+                  "male": 710,
+                  "female": 490,
+                  "page": 425
+                },
+                {
+                  "station": 13,
+                  "scopeAsPrinted": "行健村(1~8 鄰)",
+                  "registered": 739,
+                  "male": 391,
+                  "female": 348,
+                  "page": 425
+                },
+                {
+                  "station": 14,
+                  "scopeAsPrinted": "大隱村(1~9 鄰)",
+                  "registered": 1262,
+                  "male": 677,
+                  "female": 585,
+                  "page": 425
+                },
+                {
+                  "station": 15,
+                  "scopeAsPrinted": "大隱村(10-19 鄰)",
+                  "registered": 1233,
+                  "male": 640,
+                  "female": 593,
+                  "page": 425
+                },
+                {
+                  "station": 16,
+                  "scopeAsPrinted": "大隱村(20~28 鄰)",
+                  "registered": 994,
+                  "male": 543,
+                  "female": 451,
+                  "page": 425
+                },
+                {
+                  "station": 17,
+                  "scopeAsPrinted": "大義村(1~12 鄰)",
+                  "registered": 1121,
+                  "male": 625,
+                  "female": 496,
+                  "page": 425
+                },
+                {
+                  "station": 18,
+                  "scopeAsPrinted": "尚武村(1~11 鄰)",
+                  "registered": 750,
+                  "male": 417,
+                  "female": 333,
+                  "page": 425
+                },
+                {
+                  "station": 19,
+                  "scopeAsPrinted": "大洲村(1~17 鄰)",
+                  "registered": 1375,
+                  "male": 758,
+                  "female": 617,
+                  "page": 425
+                },
+                {
+                  "station": 20,
+                  "scopeAsPrinted": "尾塹村(1~15 鄰)",
+                  "registered": 1242,
+                  "male": 669,
+                  "female": 573,
+                  "page": 425
+                }
+              ],
+              "registeredOnly": true
+            },
+            "winnerNotice": {
+              "issueDate": "2012-11-15",
+              "documentNumber": "宜選一字第1013150196號",
+              "source": "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=428",
+              "winner": "黃錫墉",
+              "votes": 4968
+            },
+            "actualElectionDayMappingVerified": false,
+            "geometryCertified": false,
+            "originalReturnsObtained": false
+          }
+        },
+        {
+          "id": "by:township:2012-09-08:宜兰县:礁溪鄉",
+          "url": "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=375",
+          "link": {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=386"
+          },
+          "old": null,
+          "notice": {
+            "issuer": "宜蘭縣選舉委員會",
+            "issueDate": "2012-07-16",
+            "documentNumber": "宜選一字第1013150138號",
+            "source": "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=375",
+            "sourceSha256": "7738780e6ef87d4c3b01c5829c01e9b7763b208af2b3e7c28aa6259c553dcb4b",
+            "legalScopeText": "宜蘭縣礁溪鄉行政區域",
+            "seats": 1,
+            "pollDate": "2012-09-08",
+            "evidenceReport": "reports/research-handoffs/20261228-yilan2012-announced-station-electorate-and-winner-links.json",
+            "sourceEvidenceLevel": "official-election-book-pre-election-notice-text-checked",
+            "electorateNotice": {
+              "issueDate": "2012-08-31",
+              "documentNumber": "宜選二字第1013250020號",
+              "source": "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=381",
+              "pages": [
+                381,
+                382,
+                383
+              ],
+              "registered": 28568,
+              "male": 14942,
+              "female": 13626,
+              "announcedStationElectorateRows": [
+                {
+                  "station": 1,
+                  "scopeAsPrinted": "白雲村(1~17 鄰)",
+                  "registered": 1464,
+                  "male": 788,
+                  "female": 676,
+                  "page": 381
+                },
+                {
+                  "station": 2,
+                  "scopeAsPrinted": "玉石村(1~16 鄰)",
+                  "registered": 1742,
+                  "male": 914,
+                  "female": 828,
+                  "page": 381
+                },
+                {
+                  "station": 3,
+                  "scopeAsPrinted": "德陽村(1~6 鄰、14~23 鄰)",
+                  "registered": 1744,
+                  "male": 876,
+                  "female": 868,
+                  "page": 381
+                },
+                {
+                  "station": 4,
+                  "scopeAsPrinted": "德陽村(7~13 鄰、24~31 鄰)",
+                  "registered": 1847,
+                  "male": 879,
+                  "female": 968,
+                  "page": 381
+                },
+                {
+                  "station": 5,
+                  "scopeAsPrinted": "大忠村(7~10 鄰、13~17 鄰)",
+                  "registered": 1558,
+                  "male": 745,
+                  "female": 813,
+                  "page": 381
+                },
+                {
+                  "station": 6,
+                  "scopeAsPrinted": "大忠村(1~6 鄰、11~12 鄰)",
+                  "registered": 789,
+                  "male": 417,
+                  "female": 372,
+                  "page": 381
+                },
+                {
+                  "station": 7,
+                  "scopeAsPrinted": "大義村(1~12 鄰)",
+                  "registered": 661,
+                  "male": 324,
+                  "female": 337,
+                  "page": 381
+                },
+                {
+                  "station": 8,
+                  "scopeAsPrinted": "六結村(1~13 鄰)",
+                  "registered": 1393,
+                  "male": 720,
+                  "female": 673,
+                  "page": 382
+                },
+                {
+                  "station": 9,
+                  "scopeAsPrinted": "二龍村(1~16 鄰)",
+                  "registered": 1146,
+                  "male": 626,
+                  "female": 520,
+                  "page": 382
+                },
+                {
+                  "station": 10,
+                  "scopeAsPrinted": "時潮村(1~16 鄰)",
+                  "registered": 1391,
+                  "male": 763,
+                  "female": 628,
+                  "page": 382
+                },
+                {
+                  "station": 11,
+                  "scopeAsPrinted": "玉田村(1~10 鄰)",
+                  "registered": 825,
+                  "male": 457,
+                  "female": 368,
+                  "page": 382
+                },
+                {
+                  "station": 12,
+                  "scopeAsPrinted": "玉田村(11~20 鄰)",
+                  "registered": 1105,
+                  "male": 594,
+                  "female": 511,
+                  "page": 382
+                },
+                {
+                  "station": 13,
+                  "scopeAsPrinted": "三民村(1~10 鄰)",
+                  "registered": 1427,
+                  "male": 758,
+                  "female": 669,
+                  "page": 382
+                },
+                {
+                  "station": 14,
+                  "scopeAsPrinted": "三民村(11~23 鄰)",
+                  "registered": 943,
+                  "male": 508,
+                  "female": 435,
+                  "page": 382
+                },
+                {
+                  "station": 15,
+                  "scopeAsPrinted": "林美村(1-16 鄰)",
+                  "registered": 1101,
+                  "male": 565,
+                  "female": 536,
+                  "page": 382
+                },
+                {
+                  "station": 16,
+                  "scopeAsPrinted": "白鵝村(1~11 鄰)",
+                  "registered": 742,
+                  "male": 423,
+                  "female": 319,
+                  "page": 382
+                },
+                {
+                  "station": 17,
+                  "scopeAsPrinted": "玉光村(1~13 鄰)",
+                  "registered": 943,
+                  "male": 511,
+                  "female": 432,
+                  "page": 382
+                },
+                {
+                  "station": 18,
+                  "scopeAsPrinted": "光武村(1~14 鄰)",
+                  "registered": 1147,
+                  "male": 613,
+                  "female": 534,
+                  "page": 382
+                },
+                {
+                  "station": 19,
+                  "scopeAsPrinted": "吳沙村(1~12 鄰)",
+                  "registered": 1144,
+                  "male": 580,
+                  "female": 564,
+                  "page": 382
+                },
+                {
+                  "station": 20,
+                  "scopeAsPrinted": "吳沙村(13~27 鄰)",
+                  "registered": 1199,
+                  "male": 639,
+                  "female": 560,
+                  "page": 383
+                },
+                {
+                  "station": 21,
+                  "scopeAsPrinted": "龍潭村(1~8 鄰)",
+                  "registered": 1580,
+                  "male": 808,
+                  "female": 772,
+                  "page": 383
+                },
+                {
+                  "station": 22,
+                  "scopeAsPrinted": "龍潭村(9~18 鄰)",
+                  "registered": 1375,
+                  "male": 713,
+                  "female": 662,
+                  "page": 383
+                },
+                {
+                  "station": 23,
+                  "scopeAsPrinted": "匏崙村(1~13 鄰)",
+                  "registered": 924,
+                  "male": 505,
+                  "female": 419,
+                  "page": 383
+                },
+                {
+                  "station": 24,
+                  "scopeAsPrinted": "二結村(1~8 鄰)",
+                  "registered": 378,
+                  "male": 216,
+                  "female": 162,
+                  "page": 383
+                }
+              ],
+              "registeredOnly": true
+            },
+            "winnerNotice": {
+              "issueDate": "2012-09-13",
+              "documentNumber": "宜選一字第1013150164號",
+              "source": "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=386",
+              "winner": "林錫忠",
+              "votes": 5424
+            },
+            "actualElectionDayMappingVerified": false,
+            "geometryCertified": false,
+            "originalReturnsObtained": false
+          }
+        }
+      ],
+      "pins": [
+        {
+          "assets/history-by-elections.json": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+          "history-by-election-core.js": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        },
+        {
+          "assets/history-by-elections.json": "3305efb914e5de381789b17ad2749933ab794277",
+          "history-by-election-core.js": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        }
+      ],
+      "inverseExact": true
+    },
+    "villageMap": {
+      "result": [
+        {
+          "path": "assets/village-elections/2026-council-mountain/10010.json",
+          "oldRefs": 42,
+          "nextRefs": 42,
+          "added": [],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": true,
+          "inverseShardExact": true,
+          "planEqual": true,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2026-council-mountain/10002.json",
+          "oldRefs": 199,
+          "nextRefs": 199,
+          "added": [],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": true,
+          "inverseShardExact": true,
+          "planEqual": true,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2026-council-plains/10002.json",
+          "oldRefs": 218,
+          "nextRefs": 218,
+          "added": [],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": true,
+          "inverseShardExact": true,
+          "planEqual": true,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2026-council-regional/10002.json",
+          "oldRefs": 237,
+          "nextRefs": 237,
+          "added": [],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": true,
+          "inverseShardExact": true,
+          "planEqual": true,
+          "issues": [
+            [],
+            []
+          ]
+        },
+        {
+          "path": "assets/village-elections/2004-president-regional/10001.json",
+          "oldRefs": 380,
+          "nextRefs": 384,
+          "added": [
+            [
+              "10:001:00:010:0026",
+              "10001010021"
+            ],
+            [
+              "10:001:00:280:1007",
+              "10001280008"
+            ],
+            [
+              "10:001:00:120:0833",
+              "10001120028"
+            ],
+            [
+              "10:001:00:120:0834",
+              "10001120027"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2004-president-regional/10007.json",
+          "oldRefs": 417,
+          "nextRefs": 418,
+          "added": [
+            [
+              "10:007:00:240:0574",
+              "10007240011"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2004-president-regional/10011.json",
+          "oldRefs": 441,
+          "nextRefs": 442,
+          "added": [
+            [
+              "10:011:00:140:0258",
+              "10011140004"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2005-township-regional/10001.json",
+          "oldRefs": 389,
+          "nextRefs": 393,
+          "added": [
+            [
+              "01:001:00:001:0026",
+              "10001010021"
+            ],
+            [
+              "01:001:00:020:0843",
+              "10001280008"
+            ],
+            [
+              "01:001:00:021:0872",
+              "10001120028"
+            ],
+            [
+              "01:001:00:021:0873",
+              "10001120027"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2005-township-regional/10007.json",
+          "oldRefs": 372,
+          "nextRefs": 373,
+          "added": [
+            [
+              "01:007:00:025:0574",
+              "10007240011"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2005-township-regional/10011.json",
+          "oldRefs": 339,
+          "nextRefs": 340,
+          "added": [
+            [
+              "01:011:00:014:0259",
+              "10011140004"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        }
+      ],
+      "oldPins": {
+        "history-village-core.js": "d294d0b75985ca0a22f92eb1d1beebae2f6cee25",
+        "assets/village-geography.json": "712929ce8ba6cabc9039334365ed080329330d9a",
+        "assets/village-elections/2026-council-mountain/10010.json": "b57a433c35543d208cf89e3c90469ff10eb39565",
+        "assets/map-villages-current-2.json": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+        "assets/village-elections/2026-council-mountain/10002.json": "ae37c55ee162c0f0000364fed088a74eefda826d",
+        "assets/village-history/2026-11-26-council-canonical/10002.json": "2db5360a3fac83f35b4dad79f4bd71eb0804fcce",
+        "assets/village-elections/2026-council-plains/10002.json": "82e121bc2c0c311e305687e9ba64aa5d174cc41e",
+        "assets/village-elections/2026-council-regional/10002.json": "1af4d3889d4dc3cff49a463a8f7029f738c7f503",
+        "assets/map-villages-current-3.json": "0cc00af71070b24f7cf7a40d56f46e81c2c7005a",
+        "assets/village-elections/2004-president-regional/10001.json": "f1bb693f479a2c84c1a9fa73f60379ecda870e88",
+        "assets/village-history/2011-01-01/10001-2008-reference.json": "95b3fc450656f0160d8e48fa6189e623f967dcc7",
+        "assets/village-elections/2004-president-regional/10007.json": "98ebe7215bff69d0767367767be7b4be2c7b8eb2",
+        "assets/village-history/2011-01-01/10007-2008-reference.json": "c4d8aecbd8b837e05fb9994fe61ddb05a4c0a4f0",
+        "assets/village-elections/2004-president-regional/10011.json": "0c1b3e16b45cb9fc1711ce33bb05c32242db58fb",
+        "assets/village-history/2011-01-01/10011-2008-reference.json": "bb7bbb854eaa6b3fdefd619de51bc2f7b2b411dc",
+        "assets/village-elections/2005-township-regional/10001.json": "9a9b9ba50fb98d9186a37c94b6b2d770a141368a",
+        "assets/village-elections/2005-township-regional/10007.json": "97397dfd623f4e8b765e14cc3b335ae35ed522af",
+        "assets/village-elections/2005-township-regional/10011.json": "b6682d992b1c713220a1f2fab79f1222a745a488"
+      },
+      "newPins": {
+        "history-village-core.js": "d8c74158aef7fd64307c3899371a80acc260a047",
+        "assets/village-geography.json": "8b282da88d0e388ce0f465b12125249219a75fb5",
+        "assets/village-elections/2026-council-mountain/10010.json": "b57a433c35543d208cf89e3c90469ff10eb39565",
+        "assets/map-villages-current-2.json": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+        "assets/village-elections/2026-council-mountain/10002.json": "ae37c55ee162c0f0000364fed088a74eefda826d",
+        "assets/village-history/2026-11-26-council-canonical/10002.json": "2db5360a3fac83f35b4dad79f4bd71eb0804fcce",
+        "assets/village-elections/2026-council-plains/10002.json": "82e121bc2c0c311e305687e9ba64aa5d174cc41e",
+        "assets/village-elections/2026-council-regional/10002.json": "1af4d3889d4dc3cff49a463a8f7029f738c7f503",
+        "assets/map-villages-current-3.json": "0cc00af71070b24f7cf7a40d56f46e81c2c7005a",
+        "assets/village-elections/2004-president-regional/10001.json": "0381716617f3c25fb7b13bb5e59e8ec20e22e508",
+        "assets/village-history/2011-01-01/10001-2008-reference.json": "95b3fc450656f0160d8e48fa6189e623f967dcc7",
+        "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json": "abfa1f6b281fe40b55f534a64861358a522ff520",
+        "assets/village-elections/2004-president-regional/10007.json": "2f2793a221b69ae05bf1a6e210a5d9b26e9b47ca",
+        "assets/village-history/2011-01-01/10007-2008-reference.json": "c4d8aecbd8b837e05fb9994fe61ddb05a4c0a4f0",
+        "assets/village-history/2011-01-01/10007-1996-1998-glyph-reference-1.json": "b3f59d7ffa0ef51dbeec92c710af001d09bdb7ca",
+        "assets/village-elections/2004-president-regional/10011.json": "7a9d713cd89f5d0205e83a2fed2692c1a27d7ed3",
+        "assets/village-history/2011-01-01/10011-2008-reference.json": "bb7bbb854eaa6b3fdefd619de51bc2f7b2b411dc",
+        "assets/village-history/2011-01-01/10011-1996-1998-metro-glyph-reference.json": "01d74ce05bb40819b3ff6d2d3a0497b835e3251a",
+        "assets/village-elections/2005-township-regional/10001.json": "e3924356bf8f161559e071f33a381ed2141c6522",
+        "assets/village-elections/2005-township-regional/10007.json": "c21b4ba8e36cd11a87e0e5e41be8cb179a40bd89",
+        "assets/village-elections/2005-township-regional/10011.json": "15586c93fb516acd42c46ec48f70465777491990"
+      }
+    },
+    "penghuMapAndDownload": {
+      "results": [
+        {
+          "office": "legislative",
+          "countyEqual": true,
+          "townsEqual": true,
+          "mapRows": [
+            10,
+            10
+          ],
+          "changedTownVotes": [
+            {
+              "town": "七美乡",
+              "number": 2,
+              "old": 116,
+              "next": 127
+            }
+          ],
+          "overviewEqual": true,
+          "downloadCells": [
+            {
+              "station": "0102",
+              "ballot": 2,
+              "old": 12,
+              "next": 22
+            },
+            {
+              "station": "0103",
+              "ballot": 2,
+              "old": 22,
+              "next": 23
+            }
+          ],
+          "oldStationCount": 64,
+          "newStationCount": 64
+        },
+        {
+          "office": "provincial-council",
+          "countyEqual": true,
+          "townsEqual": true,
+          "mapRows": [
+            10,
+            10
+          ],
+          "changedTownVotes": [
+            {
+              "town": "西屿乡",
+              "number": 1,
+              "old": 2902,
+              "next": 2922
+            },
+            {
+              "town": "西屿乡",
+              "number": 2,
+              "old": 1060,
+              "next": 1071
+            }
+          ],
+          "overviewEqual": true,
+          "downloadCells": [
+            {
+              "station": "0081",
+              "ballot": 2,
+              "old": 216,
+              "next": 226
+            },
+            {
+              "station": "0083",
+              "ballot": 1,
+              "old": 223,
+              "next": 233
+            },
+            {
+              "station": "0085",
+              "ballot": 1,
+              "old": 210,
+              "next": 220
+            },
+            {
+              "station": "0087",
+              "ballot": 2,
+              "old": 131,
+              "next": 132
+            }
+          ],
+          "oldStationCount": 64,
+          "newStationCount": 64
+        }
+      ],
+      "pins": [
+        {
+          "history-early-workspace.js": "a27be9bfc2c0953e99f86adb506e4cae7dd27146",
+          "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "history-candidate-archive.js": "c1edf4f5fac70d6bfc951ad850937681a4eb3719",
+          "history-election-catalog.js": "8b77623fe643e3a9b280298424526ad58a256745",
+          "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "assets/village-history/2011-01-01/10016-six-town-reference.json": "09a94520d7da7d205910cfb3c086ca59b14cbeea",
+          "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json": "8c9ac0fbe7e4cf2aa2dd9ec7461b3de8e012b9f9",
+          "sources/history-expansion/legislative-1989-secondary-staging.json": "c1bcb2c77c860acd7e607952cef32b4f38195c16",
+          "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json": "6f04d8ebdfedf9c0fce79fdd4e1b44c32d5f9fff",
+          "sources/history-expansion/provincial-council-1989-secondary-staging.json": "2e96280570e2bc5668f4046880888f58f6b409e0"
+        },
+        {
+          "history-early-workspace.js": "88a36737cfad0c52e6d491db1bbeef7eaa4cd8c2",
+          "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "history-candidate-archive.js": "c1edf4f5fac70d6bfc951ad850937681a4eb3719",
+          "history-election-catalog.js": "8b77623fe643e3a9b280298424526ad58a256745",
+          "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "assets/village-history/2011-01-01/10016-six-town-reference.json": "09a94520d7da7d205910cfb3c086ca59b14cbeea",
+          "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json": "eaf8e4d82f75ff10ef3eef8de72d5335ce0191b6",
+          "sources/history-expansion/legislative-1989-secondary-staging.json": "c1bcb2c77c860acd7e607952cef32b4f38195c16",
+          "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json": "1f1aedc3508c617ebf2d3fc13ff406e4b56d1ba5",
+          "sources/history-expansion/provincial-council-1989-secondary-staging.json": "2e96280570e2bc5668f4046880888f58f6b409e0"
+        }
+      ]
+    },
+    "historyScopesEvidenceUnchanged": {
+      "fiveClosedProof": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+      "blob": "b7d2b8e08743f9165f66a19302860481b09e22dc",
+      "receiptDelta": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-receipt-delta.json",
+      "deltaBlob": "3f22cf10b2c77e4f6c8bacab31055ee3db48724e",
+      "changedDependencies": [
+        {
+          "number": 163,
+          "pins": []
+        },
+        {
+          "number": 202,
+          "pins": []
+        },
+        {
+          "number": 198,
+          "pins": []
+        },
+        {
+          "number": 259,
+          "pins": [
+            {
+              "path": "assets/history-by-elections.json",
+              "blob": "3305efb914e5de381789b17ad2749933ab794277"
+            }
+          ]
+        },
+        {
+          "number": 260,
+          "pins": [
+            {
+              "path": "assets/history-by-elections.json",
+              "blob": "3305efb914e5de381789b17ad2749933ab794277"
+            },
+            {
+              "path": "history-coverage.js",
+              "blob": "50a5304ed5e6547646cc03172420a0e7c2a6f950"
+            },
+            {
+              "path": "reports/research-handoffs/20261228-yilan2012-announced-station-electorate-and-winner-links.json",
+              "blob": "0fe6823b95765351fbf340cd4821e9f3b96aee97"
+            }
+          ]
+        }
+      ],
+      "previousActualRuntimeEvidenceReused": true,
+      "onlyScopedProductionChanges": "Nantou 2026-only coverage appender; Yilan 2 by-election metadata additions; six 2004/2005 map shards; Penghu 1989 actual early map correction. No overlapping earlier closed formal candidate field scope changes."
+    },
+    "combinedIndependentNative": {
+      "fixedHead": "48dcd02e5d02d44581e319f20d146f9f3b30ba68",
+      "dataAndOtherBusinessPassed": 23,
+      "mapSpecializedPassed": 1,
+      "strictCachePassed": 18,
+      "reportingAgent": "rebase_data",
+      "note": "Agent executed exact combined head; local V8 independent runtime evidence above."
+    }
+  },
+  "sixScopes": [
+    {
+      "number": 163,
+      "head": "4f3bc0266fcc39fc2643f410d97b2622411858b3",
+      "remaining": [
+        "e6c3dc77f9e355dc7d707993",
+        "120835fc382a0ac8ba4cfe94",
+        "1d3cc710aca72b7fc40509fd",
+        "237d55ea16490a8e0a7a9df5",
+        "342ad00bd76267d628d11ca5",
+        "48beca3b8e91eb42d5facf63",
+        "4b21d2f28d3ad40b5e47b11e",
+        "4ec076f7d1d0bdf5abb86f8e",
+        "57b00d6eb6c7525863880ec8",
+        "5da4962e371964a8d1a7a123",
+        "79a0e72263afcaa162a59cb8",
+        "83f4d097ae5cf4c8afb5a747",
+        "9ee73164966557b515b59a44",
+        "ad056beb7d4817057800b535",
+        "ddffaa8ccf60fdbfb9951bcc",
+        "f55eb3adbde525628830adb7",
+        "f928065716f7d65a22747c04"
+      ],
+      "scope": "56 candidate genders and ten positive same-office incumbent fields actual 1992 runtime; formal values already present, #957 archived source. No inferred false or recommendation.",
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 202,
+      "head": "dc07b45fabff431eddfcd51a6e2a17a3ceda8980",
+      "remaining": [
+        "16628a0b2fa549ddab88212a",
+        "1d24cab93e7349f29a871ab0",
+        "20f4f395c68ab5030b4a2183",
+        "32212d3b36090b91ee410c0a",
+        "35399ada887a1e9e30febe78",
+        "3c8c5dbd3baf6f0964ef6ae4",
+        "3e792eeb88f35747fdba27aa",
+        "55ffed6895e17c0a12c24ebe",
+        "57bd04430a9c6fb8e2fe24db",
+        "5c5edee80fca072dc7c082e7",
+        "6b6273eeb8cb415b11aa5c81",
+        "718bd71d45c374d921b7d059",
+        "830b5ad66dbbf1b499267411",
+        "98c6d148233d6c5e99020e9e",
+        "aa8606f92d8de7c6cba19753",
+        "ad2715e9e6e55351135966eb",
+        "b7910579332331a0d450942e",
+        "c20e4d51c3f6a2b3e6a3e185",
+        "c7b3830d69a050b22d35889a",
+        "c9988bf78ef0b9203ceb4595",
+        "da97460873eaefd22f3cbf8a",
+        "dc3bfe95d617c73e0d7dffd4",
+        "e4a156faf60c57b8155ae386",
+        "efeff8b5c406e0825744003c",
+        "f99e5d15cd22777e30e735ed",
+        "fd8c0dfa67872ea91314e9ed"
+      ],
+      "scope": "386 unique 2004 gender matches, 270 printed recommendation matches, 116 blanks preserved; Wu Wen Zhong qualification excluded and no new candidate.",
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 198,
+      "head": "90d61c7d81b69be2cd61e814fcf1f812ff7678bb",
+      "remaining": [
+        "04c05819b5233da3994fef68",
+        "13ff77e2239eab9f4cf67df5",
+        "5592f282d8fb9f180be8d78f",
+        "082099c7808a182476f98326",
+        "556cd9d25c1c6fedc6dedb8e"
+      ],
+      "scope": "1997 mayor two +24 town votes and 1998 township31 candidates unchanged, 12 1998 council written geography scope matches; no legal boundary.",
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 259,
+      "head": "735908bc2577794878f597c9f4b5759e2a2e8210",
+      "remaining": [
+        "0c917d48f563521135ff066a",
+        "0dd4fd7b71c8028055f0c36e",
+        "22485ed9a7505213d47dfb18",
+        "ad545efd231dfd76b17a9cac",
+        "e0b56568415880ea8260d878",
+        "by:council:2004-02-21:宜兰县:2#turnout",
+        "by:council:2004-02-21:宜兰县:2#town",
+        "by:council:2004-02-21:宜兰县:2#party",
+        "village:by:council:2004-02-21:宜兰县:2"
+      ],
+      "scope": "2002 98 formal candidate rows/12 written scopes, 2004 Toucheng one existing event/three candidates 12660 votes, one winner. Blank ballot and recommendation preserved; no independent turnout.",
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 260,
+      "head": "f46c0b23bba663b051f6652071aeca2b6aec049a",
+      "remaining": [
+        "village:by:township:2012-11-10:宜兰县:三星鄉",
+        "village:by:township:2012-09-08:宜兰县:礁溪鄉"
+      ],
+      "scope": "已上线既有候选票/统计与2012公告原件44注册所证据；本候选新增实际4来源链接、44公告所名义注册元数据，未验投票日对应/正式所票/村里或法定界；1998省议员补选仍为独立已有archive范围。",
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 186,
+      "head": "ed3f3512d4810cce45f2492393b0d65e430c9217",
+      "remaining": [
+        "e5a09525aed150939e1c8066",
+        "ba1c46bd2b02c53f5c2dabfd",
+        "7a427563f673de559c07163f",
+        "ef4c5d84be772fdc4103dc4c",
+        "1d9ad01d451017cb026c81a2",
+        "51df2e9fcf8f97d031a7ae80"
+      ],
+      "scope": "既有staging原件六格在实际地图/下载中使用修复，原县数据、范围、地图不变；不是新正式票/新增地图。",
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "remainingProof": {
+    "fiveExistingProof": "reports/research-handoffs/20261228-closed-pr-163-198-202-259-260-adoption-replay.json",
+    "oldCoreActualBlob": "79806c2d042c63f193b2bafabc519d29c46ab508",
+    "open186ActualSixRows": [
+      {
+        "taskId": "7a427563f673de559c07163f",
+        "year": 1989,
+        "office": "provincial-council",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "source_conflict",
+        "name": "",
+        "field": "source_conflict",
+        "auditStatus": "conflict",
+        "collectionState": "not_determined",
+        "verificationState": "conflict",
+        "sources": [
+          "sources/history-expansion/provincial-council-1989-secondary-staging.json"
+        ],
+        "notes": [
+          "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；澎湖县 · 许素叶：25657／25647票（来源异文，待原件裁定）；上届任期名录及已知异动：现任线索 0 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 0 人。未核当届原件，不将未匹配者标为非现任。；1989澎湖五乡64所同期报载省议员候选票，10个乡级票格，马公未补。许素叶25,657／25,647异文未裁定，四项乡镇投票统计及原始清册待核；跨届公开性别资料不代替当届登记。；同期学术文献所引选委会名额分配表；非公告原件；全省21区域选区9个名额。已核初次公告原印正数 0／1 项；空白不算原印零，仍待后续公告，少数民族名额不推定，票表与冲突状态不改。；初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。"
+        ],
+        "conflictScope": "core",
+        "priority": "P0",
+        "research": null,
+        "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
+      },
+      {
+        "taskId": "e5a09525aed150939e1c8066",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "新增分乡镇候选票格（部分档案）",
+        "name": "",
+        "field": "town_returns",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/legislative-1989-secondary-staging.json"
+        ],
+        "notes": [
+          "新增分乡镇候选票格（部分档案）：10 / 待核"
+        ],
+        "priority": "P2",
+        "research": {
+          "checkedAt": "2026-12-09",
+          "state": "unresolved",
+          "researchPRs": [
+            569,
+            570,
+            571,
+            572
+          ],
+          "checkedSources": [
+            {
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+              "locator": "1989-12-03 第7版，42–105號；PR #569–571",
+              "access": "研究轉錄已重算，主聊天未能獨立重取掃描",
+              "evidenceReport": "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/evidence.json"
+            },
+            {
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+              "locator": "马公第1–41所复审；六乡105所汇总差异",
+              "access": "研究转录复算；未重新取得扫描；禁止正式入库",
+              "evidenceReport": "sources/history-expansion/research/20261209-penghu-1989-magong-reconciliation/evidence.json"
+            }
+          ],
+          "decision": "5乡镇两类选举各10个候选票格已暂存；64所256原始格留档。马公41所、四项统计及正式原表仍缺；省议员许素叶25657/25647异文保留，未裁定。；#572已取得马公41所164格复审读数，未闭合，归档不入库，不新增候选票或改变完整度。",
+          "acceptance": "补齐马公市并取得正式计票清册、分乡镇统计；逐项核对异文后重审，不关闭。"
+        },
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "ba1c46bd2b02c53f5c2dabfd",
+        "year": 1989,
+        "office": "provincial-council",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "town_returns",
+        "name": "",
+        "field": "town_returns",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/provincial-council-1989-secondary-staging.json"
+        ],
+        "notes": [
+          "分乡镇完整得票：0 / 待确认分母；专项统计及来源核查，不等同缺失候选人数。"
+        ],
+        "priority": "P2",
+        "research": {
+          "checkedAt": "2026-12-09",
+          "state": "unresolved",
+          "researchPRs": [
+            569,
+            570,
+            571,
+            572
+          ],
+          "checkedSources": [
+            {
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+              "locator": "1989-12-03 第7版，42–105號；PR #569–571",
+              "access": "研究轉錄已重算，主聊天未能獨立重取掃描",
+              "evidenceReport": "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/evidence.json"
+            },
+            {
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+              "locator": "马公第1–41所复审；六乡105所汇总差异",
+              "access": "研究转录复算；未重新取得扫描；禁止正式入库",
+              "evidenceReport": "sources/history-expansion/research/20261209-penghu-1989-magong-reconciliation/evidence.json"
+            }
+          ],
+          "decision": "5乡镇两类选举各10个候选票格已暂存；64所256原始格留档。马公41所、四项统计及正式原表仍缺；省议员许素叶25657/25647异文保留，未裁定。；#572已取得马公41所164格复审读数，未闭合，归档不入库，不新增候选票或改变完整度。",
+          "acceptance": "补齐马公市并取得正式计票清册、分乡镇统计；逐项核对异文后重审，不关闭。"
+        },
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      {
+        "taskId": "ef4c5d84be772fdc4103dc4c",
+        "year": 1989,
+        "office": "legislative",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "source_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": {
+          "checkedAt": "2026-12-09",
+          "state": "unresolved",
+          "researchPRs": [
+            569,
+            570,
+            571
+          ],
+          "checkedSources": [
+            {
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+              "locator": "1989-12-03 第7版，42–105號；PR #569–571",
+              "access": "研究轉錄已重算，主聊天未能獨立重取掃描",
+              "evidenceReport": "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/evidence.json"
+            }
+          ],
+          "decision": "5乡镇两类选举各10个候选票格已暂存；64所256原始格留档。马公41所、四项统计及正式原表仍缺；省议员许素叶25657/25647异文保留，未裁定。",
+          "acceptance": "补齐马公市并取得正式计票清册、分乡镇统计；逐项核对异文后重审，不关闭。"
+        },
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "1d9ad01d451017cb026c81a2",
+        "year": 1989,
+        "office": "provincial-council",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "source_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "依当届原件独立核实；已收录、暂存和已核实分别记录。",
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": {
+          "checkedAt": "2026-12-09",
+          "state": "unresolved",
+          "researchPRs": [
+            569,
+            570,
+            571
+          ],
+          "checkedSources": [
+            {
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+              "locator": "1989-12-03 第7版，42–105號；PR #569–571",
+              "access": "研究轉錄已重算，主聊天未能獨立重取掃描",
+              "evidenceReport": "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/evidence.json"
+            }
+          ],
+          "decision": "5乡镇两类选举各10个候选票格已暂存；64所256原始格留档。马公41所、四项统计及正式原表仍缺；省议员许素叶25657/25647异文保留，未裁定。",
+          "acceptance": "补齐马公市并取得正式计票清册、分乡镇统计；逐项核对异文后重审，不关闭。"
+        },
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "51df2e9fcf8f97d031a7ae80",
+        "year": 1989,
+        "office": "provincial-council",
+        "electorate": "",
+        "level": "county",
+        "county": "澎湖县",
+        "district": "",
+        "recordId": "incumbent_at_election",
+        "name": "",
+        "field": "incumbent_at_election",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "sources/history-expansion/provincial-council-1989-secondary-staging.json"
+        ],
+        "notes": [
+          "当届现任身份：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+        ],
+        "priority": "P4",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      }
+    ],
+    "open186PriorOriginals": [
+      {
+        "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+        "bytes": 1514686,
+        "sha256": "1a5e21539c97b4c28b3cb90ab602c4dbc5c0c313aeaa83175629cdfc52332c81",
+        "exactPriorFingerprint": true
+      },
+      {
+        "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891225_89/rb19891225_20.jpg",
+        "bytes": 936269,
+        "sha256": "37172ad535e4ddeca1419bbadda441893a885eaa8c0b1448b58944b81255bb6f",
+        "exactPriorFingerprint": true
+      }
+    ],
+    "newScopeRemainingKeys": [
+      "e6c3dc77f9e355dc7d707993",
+      "120835fc382a0ac8ba4cfe94",
+      "1d3cc710aca72b7fc40509fd",
+      "237d55ea16490a8e0a7a9df5",
+      "342ad00bd76267d628d11ca5",
+      "48beca3b8e91eb42d5facf63",
+      "4b21d2f28d3ad40b5e47b11e",
+      "4ec076f7d1d0bdf5abb86f8e",
+      "57b00d6eb6c7525863880ec8",
+      "5da4962e371964a8d1a7a123",
+      "79a0e72263afcaa162a59cb8",
+      "83f4d097ae5cf4c8afb5a747",
+      "9ee73164966557b515b59a44",
+      "ad056beb7d4817057800b535",
+      "ddffaa8ccf60fdbfb9951bcc",
+      "f55eb3adbde525628830adb7",
+      "f928065716f7d65a22747c04",
+      "16628a0b2fa549ddab88212a",
+      "1d24cab93e7349f29a871ab0",
+      "20f4f395c68ab5030b4a2183",
+      "32212d3b36090b91ee410c0a",
+      "35399ada887a1e9e30febe78",
+      "3c8c5dbd3baf6f0964ef6ae4",
+      "3e792eeb88f35747fdba27aa",
+      "55ffed6895e17c0a12c24ebe",
+      "57bd04430a9c6fb8e2fe24db",
+      "5c5edee80fca072dc7c082e7",
+      "6b6273eeb8cb415b11aa5c81",
+      "718bd71d45c374d921b7d059",
+      "830b5ad66dbbf1b499267411",
+      "98c6d148233d6c5e99020e9e",
+      "aa8606f92d8de7c6cba19753",
+      "ad2715e9e6e55351135966eb",
+      "b7910579332331a0d450942e",
+      "c20e4d51c3f6a2b3e6a3e185",
+      "c7b3830d69a050b22d35889a",
+      "c9988bf78ef0b9203ceb4595",
+      "da97460873eaefd22f3cbf8a",
+      "dc3bfe95d617c73e0d7dffd4",
+      "e4a156faf60c57b8155ae386",
+      "efeff8b5c406e0825744003c",
+      "f99e5d15cd22777e30e735ed",
+      "fd8c0dfa67872ea91314e9ed",
+      "04c05819b5233da3994fef68",
+      "13ff77e2239eab9f4cf67df5",
+      "5592f282d8fb9f180be8d78f",
+      "082099c7808a182476f98326",
+      "556cd9d25c1c6fedc6dedb8e",
+      "0c917d48f563521135ff066a",
+      "0dd4fd7b71c8028055f0c36e",
+      "22485ed9a7505213d47dfb18",
+      "ad545efd231dfd76b17a9cac",
+      "e0b56568415880ea8260d878",
+      "by:council:2004-02-21:宜兰县:2#turnout",
+      "by:council:2004-02-21:宜兰县:2#town",
+      "by:council:2004-02-21:宜兰县:2#party",
+      "village:by:council:2004-02-21:宜兰县:2",
+      "village:by:township:2012-11-10:宜兰县:三星鄉",
+      "village:by:township:2012-09-08:宜兰县:礁溪鄉",
+      "e5a09525aed150939e1c8066",
+      "ba1c46bd2b02c53f5c2dabfd",
+      "7a427563f673de559c07163f",
+      "ef4c5d84be772fdc4103dc4c",
+      "1d9ad01d451017cb026c81a2",
+      "51df2e9fcf8f97d031a7ae80"
+    ],
+    "coreNantouProposedRemoved": "eb79aa34b5984645e6797727",
+    "coreNantouOtherRetained": [
+      "bd4171b5d2468803a9541e0b",
+      "da0570bf9ed7a0f9577fbf95"
+    ],
+    "priorSharingReceipts": [
+      358,
+      158
+    ],
+    "generationRule": "Only remove above key if exact generated raw diff confirms. All 65 new scoped remaining keys and previous real keys must persist unless data supports exact change. No task reductions for #186 or #260."
+  },
+  "limits": [
+    "This is an unreleased detached candidate, candidate counts not actual online yet.",
+    "No old stale object may change or be revived.",
+    "No formal ledger update before actual generated queue keys verified.",
+    "Source verified is separate from geography and legal boundary; 12 historical references do not certify legal boundary.",
+    "Six #186 corrected display/download cells already existing staging values; no new formal vote count.",
+    "#260 announced 44 station electorates are nominal pre-election notices, not actual polling-day mapping or new ballots."
+  ]
+}

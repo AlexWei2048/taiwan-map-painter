@@ -384,7 +384,7 @@
       "scope": "polling-place-only",
       "votes": [
         232,
-        216
+        226
       ]
     },
     {
@@ -401,7 +401,7 @@
       "townAsPrinted": "西嶼鄉",
       "scope": "polling-place-only",
       "votes": [
-        223,
+        233,
         86
       ]
     },
@@ -419,7 +419,7 @@
       "townAsPrinted": "西嶼鄉",
       "scope": "polling-place-only",
       "votes": [
-        210,
+        220,
         108
       ]
     },
@@ -438,7 +438,7 @@
       "scope": "polling-place-only",
       "votes": [
         165,
-        131
+        132
       ]
     },
     {
@@ -603,5 +603,51 @@
         169
       ]
     }
-  ]
+  ],
+  "sourceCorrectionEvidence": {
+    "sourcePR": 186,
+    "researchHead": "ed3f3512d4810cce45f2492393b0d65e430c9217",
+    "proofPath": "reports/research-handoffs/20261227-186-penghu-1989-printed-town-corrections/proof.json",
+    "oldArchiveBlob": "6f04d8ebdfedf9c0fce79fdd4e1b44c32d5f9fff",
+    "scope": "contemporary-press-transcription-correction-only",
+    "independentOfficialReturn": false,
+    "cells": [
+      {
+        "town": "西嶼鄉",
+        "station": 81,
+        "number": 2,
+        "name": "許麗音",
+        "old": 216,
+        "next": 226,
+        "printed": "二二六"
+      },
+      {
+        "town": "西嶼鄉",
+        "station": 83,
+        "number": 1,
+        "name": "許素葉",
+        "old": 223,
+        "next": 233,
+        "printed": "二三三"
+      },
+      {
+        "town": "西嶼鄉",
+        "station": 85,
+        "number": 1,
+        "name": "許素葉",
+        "old": 210,
+        "next": 220,
+        "printed": "二二〇"
+      },
+      {
+        "town": "西嶼鄉",
+        "station": 87,
+        "number": 2,
+        "name": "許麗音",
+        "old": 131,
+        "next": 132,
+        "printed": "一三二"
+      }
+    ]
+  }
 }

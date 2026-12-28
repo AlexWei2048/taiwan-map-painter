@@ -187,7 +187,7 @@
  versions['history-villages.js']+='-sanhe2024-tv63-v1';
  versions['history-villages.js']+='-town13-source1';
  versions['history-villages.js']+='-council-rows1-lanyu-partial-count-v1';
- versions['history-early-workspace.js']+='-penghu1989-station92-v1';
+ versions['history-early-workspace.js']+='-penghu1989-station92-v1-penghu1989-printed-replay-v1';
  versions['history-villages.js']+='-township-unknown-candidate-v1';
  versions['history-candidate-archive.js']+='-pr291-chen-incumbent-v1-legislative1989-pr295-liu-incumbent-v1';
  for(const file of ['history-2022.js','history-coverage.js','history-local.js','history-workspace.js'])versions[file]+='-jianshi1998-final-partial-v1';
@@ -202,8 +202,8 @@
  versions['history-villages.js']+='-taipei-newtaipei2020-stable5-v1';
  versions['history-assembly-1996.js']+='-kh96-term-v1';
  versions['history-local.js']+='-hsinchu1994-bridged-tenure6-v1-keelung1994-nonincumbent2-v1';
- versions['history-village-core.js']+='-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1';
- versions['history-villages.js']+='-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1';
+ versions['history-village-core.js']+='-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1';
+ versions['history-villages.js']+='-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1';
  versions['history-coverage.js']+='-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-mltn89-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1';
  versions['history-local.js']+='-yunlin1994-liao-career-v1-tainan1994-four-biographies-v1';
  versions['history-local.js']+='-dongshi-single-candidate-v1-quota-provenance-v8';
@@ -238,7 +238,7 @@
  for(const file of ['history-assembly-1996.js','history-coverage.js'])versions[file]+='-assembly96-taipei-county-lin-service-v1';
  for(const file of ['history-assembly-1996.js','history-coverage.js'])versions[file]+='-assembly96-taipei-green-newcomers5-v1';
  versions['history-coverage.js']+='-miaoli2026-complete-original-source-v1';
- versions['history-coverage.js']+='-hualien2026-complete-original-source-v1-county-source-display-v1-keelung2026-complete-original-source-v1-hualien2026-protected-zheng-name-v1';
+ versions['history-coverage.js']+='-hualien2026-complete-original-source-v1-county-source-display-v1-keelung2026-complete-original-source-v1-hualien2026-protected-zheng-name-v1-nantou2026-complete-original-source-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
@@ -276,7 +276,7 @@
    if(refresh)byDataPending=null;
    if(!byDataPending){
     const promise=Promise.all([loadByElectionCore(),(async()=>{
-     const r=await fetchByElection('assets/history-by-elections.json?v=20261224-wanli-zhongpu-notices-v1-pingtung-by-winners-v1-taitung-lugu-winners-v1-penghu1993-pingtung1999-source-replay-v1-kinhu2003-notice-report-v1-nanzhuang2020-station-notice-v1',{cache:refresh?'reload':'no-cache'});
+     const r=await fetchByElection('assets/history-by-elections.json?v=20261224-wanli-zhongpu-notices-v1-pingtung-by-winners-v1-taitung-lugu-winners-v1-penghu1993-pingtung1999-source-replay-v1-kinhu2003-notice-report-v1-nanzhuang2020-station-notice-v1-yilan2012-notice-v1',{cache:refresh?'reload':'no-cache'});
      if(!r.ok)throw Error('补选资料 HTTP '+r.status);
      return r.json();
     })()]).then(([core,manifest])=>{const errors=core.validate(manifest);if(errors.length)throw Error(errors[0]);return core.activeManifest(manifest)});
