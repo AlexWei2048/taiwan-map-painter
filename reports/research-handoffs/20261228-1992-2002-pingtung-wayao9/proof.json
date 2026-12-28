@@ -1,0 +1,2047 @@
+{
+  "schemaVersion": 1,
+  "base": "ab348040fd03e2b36d06f9c8025218af835191ca",
+  "exactElectionDayBoundary": false,
+  "interpretation": "新園鄉瓦窯村係瓦磘村歷史名稱；2011歷史參考形狀，非當屆法定界。原始得票、統計、名稱、報表碼均保留。",
+  "aliasEvidence": {
+    "url": "https://lcss.moenv.gov.tw/LcssViewPage/ab/History/Activities/111Activity/Lists.aspx",
+    "httpStatus": 200,
+    "sha256": "a82160071bcc44750c20243c01f1038b95fc4468c86a4ee1b34bc78a8b23cf12",
+    "bytes": 226302,
+    "quote": "瓦磘舊地名為「瓦窯」",
+    "county": "屏東縣",
+    "town": "新園鄉",
+    "oldName": "瓦窯村",
+    "referenceName": "瓦磘村",
+    "geometryId": "10013170001"
+  },
+  "priorGeometryEvidence": {
+    "file": "reports/research-handoffs/20261227-1995-2000-historical-glyph24/proof.json",
+    "sha256": "4e09c8ed96615bdbab2e554d95e04a7a55370ce8418648def545e6b29bf16eca",
+    "topology": {
+      "valid": true,
+      "area": 6.379384262254998,
+      "oldShapeExists": false,
+      "oldPathExact": false,
+      "oldSymDiff": null,
+      "positiveOverlap": [],
+      "sourceSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "sourceExact": true,
+      "invalid": [],
+      "pairOverlap": []
+    },
+    "historicalCodebook": [
+      [
+        "1317001",
+        "L6939@P66: 1317001 屏東縣新園鄉 瓦　村"
+      ]
+    ]
+  },
+  "topology": {
+    "10013": {
+      "10013170001": {
+        "valid": true,
+        "invalid": [],
+        "positiveOverlap": [],
+        "sourceExact": true,
+        "existing": false,
+        "oldSHA256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d"
+      }
+    }
+  },
+  "shards": {
+    "10013:1997-mayor-regional": {
+      "electionDate": "1997-11-29",
+      "version": "atlas-segis-201101-1997-mayor-nccu-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1997-mayor-nccu-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1997年县市长历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "nccu:1997:10013:source:10013170:33bd97f477d8be07",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "source:10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": [
+              "01",
+              "013",
+              "0",
+              "017",
+              "0000"
+            ],
+            "districtCode": "00",
+            "contestId": "1997-mayor:屏东县:regional:屏东县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1543,
+              "ballots_cast": 1046,
+              "valid_votes": 1035,
+              "invalid_votes": 11
+            },
+            "votes": [
+              [
+                "1997-mayor:屏东县:regional:屏东县:1",
+                622
+              ],
+              [
+                "1997-mayor:屏东县:regional:屏东县:2",
+                33
+              ],
+              [
+                "1997-mayor:屏东县:regional:屏东县:3",
+                380
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-votes",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 272,
+        "g": 0,
+        "l": 157,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "pv",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E7%B8%A3%28%E5%B8%82%29%E9%95%B7/%E7%AC%AC13%E5%B1%86%E7%B8%A3%28%E5%B8%82%29%E9%95%B7%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 3422096,
+            "hash": "dd7a06a57f254a06ed1d854a930110efe0698331e4a43a3a1d14859b9975a2a2",
+            "pin": "dd7a06a57f254a06ed1d854a930110efe0698331e4a43a3a1d14859b9975a2a2"
+          },
+          {
+            "k": "ps",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E7%B8%A3%28%E5%B8%82%29%E9%95%B7/%E7%AC%AC13%E5%B1%86%E7%B8%A3%28%E5%B8%82%29%E9%95%B7%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 1124042,
+            "hash": "39153985697f70c6b6ee9ebc2cfa942080f1fc21fedb4f4cf7f4d7e6e72cc94b",
+            "pin": "39153985697f70c6b6ee9ebc2cfa942080f1fc21fedb4f4cf7f4d7e6e72cc94b"
+          },
+          {
+            "k": "cv",
+            "href": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/8a062c6eb5089dceb912a02713b136d8/D/10_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 50439,
+            "hash": "ee71515703a3ce95bda73382e4eaf162c8a7eea8ea10ee7966b3054eaed86521",
+            "pin": "ee71515703a3ce95bda73382e4eaf162c8a7eea8ea10ee7966b3054eaed86521"
+          },
+          {
+            "k": "cs",
+            "href": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C2/00/8a062c6eb5089dceb912a02713b136d8/D/10_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 18309,
+            "hash": "51ab9e964c46dcaab4e8fd161a2c060994e98757d2cfdba1ddc5e16ee7e9d736",
+            "pin": "51ab9e964c46dcaab4e8fd161a2c060994e98757d2cfdba1ddc5e16ee7e9d736"
+          }
+        ],
+        "units": 15,
+        "n": 45,
+        "t": 60,
+        "errorN": 0,
+        "errors": [],
+        "prefix": "屏東縣新園鄉",
+        "parentStats": [
+          [
+            28013,
+            19141,
+            18975,
+            166
+          ]
+        ],
+        "parentVotes": [
+          [
+            1,
+            11769
+          ],
+          [
+            2,
+            499
+          ],
+          [
+            3,
+            6707
+          ]
+        ],
+        "sumstats": [
+          28013,
+          19141,
+          18975,
+          166
+        ],
+        "sumvotes": [
+          [
+            1,
+            11769
+          ],
+          [
+            2,
+            499
+          ],
+          [
+            3,
+            6707
+          ]
+        ],
+        "parentOK": true,
+        "sourceBasis": "NCCU archived original votes and statistics, independent CEC official D-level parent",
+        "townOfficial": "新園鄉",
+        "contestId": "1997-mayor:屏东县:regional:屏东县"
+      }
+    },
+    "10013:1998-council-regional": {
+      "electionDate": "1998-01-24",
+      "version": "atlas-segis-201101-1998-county-council-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1998-county-council-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1998县市议员历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "01:013:04:022:33bd97f477d8be",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": [
+              "01",
+              "013",
+              "04",
+              "022",
+              "0000"
+            ],
+            "districtCode": "4",
+            "contestId": "1998-council:屏东县:regional:第4选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1526,
+              "ballots_cast": 1294,
+              "valid_votes": 1275,
+              "invalid_votes": 19
+            },
+            "votes": [
+              [
+                "1998-council:屏东县:regional:第4选举区:1",
+                49
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:2",
+                221
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:3",
+                66
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:4",
+                26
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:5",
+                90
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:6",
+                50
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:7",
+                52
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:8",
+                51
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:9",
+                105
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:10",
+                454
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:11",
+                19
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:12",
+                1
+              ],
+              [
+                "1998-council:屏东县:regional:第4选举区:13",
+                91
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-votes",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed",
+            "derivedVoteZeros": []
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 256,
+        "g": 0,
+        "l": 173,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "pv",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E7%B8%A3%28%E5%B8%82%29%E8%AD%B0%E5%93%A1/%E7%AC%AC14%E5%B1%86%E7%B8%A3%28%E5%B8%82%29%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 22200316,
+            "hash": "984979bb9c2f1298e3172b3a37f2dc743f8211af908ead38233d2b678eb5939e",
+            "pin": "984979bb9c2f1298e3172b3a37f2dc743f8211af908ead38233d2b678eb5939e"
+          },
+          {
+            "k": "ps",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E7%B8%A3%28%E5%B8%82%29%E8%AD%B0%E5%93%A1/%E7%AC%AC14%E5%B1%86%E7%B8%A3%28%E5%B8%82%29%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 3778399,
+            "hash": "2b715bd09a30ff16e745766c3948289e1436319e3e2312c6e5554f76dd559640",
+            "pin": "2b715bd09a30ff16e745766c3948289e1436319e3e2312c6e5554f76dd559640"
+          },
+          {
+            "k": "cv",
+            "href": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/D/01_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 275912,
+            "hash": "85e3649ce4e14fb77f7b2ef84bc805daa435bf663f55092c98452a549fa25ca9",
+            "pin": "85e3649ce4e14fb77f7b2ef84bc805daa435bf663f55092c98452a549fa25ca9"
+          },
+          {
+            "k": "cs",
+            "href": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/D/01_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 18398,
+            "hash": "45c8ee7dec9ebe439cd1ebc22f733d57da2dbfca04e87833dcf4296ebe912316",
+            "pin": "45c8ee7dec9ebe439cd1ebc22f733d57da2dbfca04e87833dcf4296ebe912316"
+          }
+        ],
+        "units": 15,
+        "n": 195,
+        "t": 60,
+        "errorN": 0,
+        "errors": [],
+        "prefix": "屏東縣第四選區新園鄉",
+        "parentStats": [
+          [
+            27982,
+            23440,
+            23035,
+            405
+          ]
+        ],
+        "parentVotes": [
+          [
+            1,
+            595
+          ],
+          [
+            2,
+            3942
+          ],
+          [
+            3,
+            386
+          ],
+          [
+            4,
+            191
+          ],
+          [
+            5,
+            5546
+          ],
+          [
+            6,
+            612
+          ],
+          [
+            7,
+            1548
+          ],
+          [
+            8,
+            1466
+          ],
+          [
+            9,
+            1507
+          ],
+          [
+            10,
+            4125
+          ],
+          [
+            11,
+            378
+          ],
+          [
+            12,
+            36
+          ],
+          [
+            13,
+            2703
+          ]
+        ],
+        "sumstats": [
+          27982,
+          23440,
+          23035,
+          405
+        ],
+        "sumvotes": [
+          [
+            1,
+            595
+          ],
+          [
+            2,
+            3942
+          ],
+          [
+            3,
+            386
+          ],
+          [
+            4,
+            191
+          ],
+          [
+            5,
+            5546
+          ],
+          [
+            6,
+            612
+          ],
+          [
+            7,
+            1548
+          ],
+          [
+            8,
+            1466
+          ],
+          [
+            9,
+            1507
+          ],
+          [
+            10,
+            4125
+          ],
+          [
+            11,
+            378
+          ],
+          [
+            12,
+            36
+          ],
+          [
+            13,
+            2703
+          ]
+        ],
+        "parentOK": true,
+        "sourceBasis": "NCCU archived original votes and statistics, independent CEC official D-level parent",
+        "townOfficial": "新園鄉",
+        "contestId": "1998-council:屏东县:regional:第4选举区"
+      }
+    },
+    "10013:1994-provincial-council-regional": {
+      "electionDate": "1994-12-03",
+      "version": "atlas-segis-201101-1994-provincial-council-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1994-provincial-council-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1994省议员历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "01:013:00:017:33bd97f477d8be",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "formalParentTown": "新園乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": [
+              "01",
+              "013",
+              "00",
+              "017",
+              "0000"
+            ],
+            "contestId": "provincial-council:1994:regional:01|013",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1483,
+              "ballots_cast": 1148,
+              "valid_votes": 1126,
+              "invalid_votes": 22
+            },
+            "votes": [
+              [
+                "provincial-council:1994:regional:01|013:1",
+                147
+              ],
+              [
+                "provincial-council:1994:regional:01|013:2",
+                134
+              ],
+              [
+                "provincial-council:1994:regional:01|013:3",
+                28
+              ],
+              [
+                "provincial-council:1994:regional:01|013:4",
+                416
+              ],
+              [
+                "provincial-council:1994:regional:01|013:5",
+                27
+              ],
+              [
+                "provincial-council:1994:regional:01|013:6",
+                82
+              ],
+              [
+                "provincial-council:1994:regional:01|013:7",
+                34
+              ],
+              [
+                "provincial-council:1994:regional:01|013:8",
+                236
+              ],
+              [
+                "provincial-council:1994:regional:01|013:9",
+                22
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-votes",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed",
+            "derivedVoteZeros": []
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 256,
+        "g": 0,
+        "l": 172,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "pv",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E5%9C%8B%E5%A4%A7%26%E7%9C%81%E9%95%B7%E8%88%87%E8%AD%B0%E5%93%A1/%E7%AC%AC10%E5%B1%86%E5%8F%B0%E7%81%A3%E7%9C%81%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 9849196,
+            "hash": "1de829da623af0131847dc7e3c525e9b1aeba54e42561c1ca35c5512d46a33a8",
+            "pin": "1de829da623af0131847dc7e3c525e9b1aeba54e42561c1ca35c5512d46a33a8"
+          },
+          {
+            "k": "ps",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E5%9C%8B%E5%A4%A7%26%E7%9C%81%E9%95%B7%E8%88%87%E8%AD%B0%E5%93%A1/%E7%AC%AC10%E5%B1%86%E5%8F%B0%E7%81%A3%E7%9C%81%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 1704799,
+            "hash": "40827f1573cfca29a4d05760f1cb48ac9b29c064facaf4abbfd6f5243abcdcce",
+            "pin": "40827f1573cfca29a4d05760f1cb48ac9b29c064facaf4abbfd6f5243abcdcce"
+          },
+          {
+            "k": "cv",
+            "href": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T9/T1/965dd1723f99ad9dfd4ab25c946533d0/D/01_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 148069,
+            "hash": "853492fca7c9c8e6442e127fe7b26c673c5e5a2a08e889de1c3feb0a29076991",
+            "pin": "853492fca7c9c8e6442e127fe7b26c673c5e5a2a08e889de1c3feb0a29076991"
+          },
+          {
+            "k": "cs",
+            "href": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T9/T1/965dd1723f99ad9dfd4ab25c946533d0/D/01_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 18253,
+            "hash": "f50fb865e9c5a3e7b10322b33986c1a75cd1291eebaf91d07f8929d5b436f276",
+            "pin": "f50fb865e9c5a3e7b10322b33986c1a75cd1291eebaf91d07f8929d5b436f276"
+          }
+        ],
+        "units": 15,
+        "n": 135,
+        "t": 60,
+        "errorN": 0,
+        "errors": [],
+        "prefix": "屏東縣新園鄉",
+        "parentStats": [
+          [
+            27254,
+            20321,
+            20010,
+            311
+          ]
+        ],
+        "parentVotes": [
+          [
+            1,
+            2790
+          ],
+          [
+            2,
+            4376
+          ],
+          [
+            3,
+            357
+          ],
+          [
+            4,
+            4772
+          ],
+          [
+            5,
+            696
+          ],
+          [
+            6,
+            1440
+          ],
+          [
+            7,
+            399
+          ],
+          [
+            8,
+            4808
+          ],
+          [
+            9,
+            372
+          ]
+        ],
+        "sumstats": [
+          27254,
+          20321,
+          20010,
+          311
+        ],
+        "sumvotes": [
+          [
+            1,
+            2790
+          ],
+          [
+            2,
+            4376
+          ],
+          [
+            3,
+            357
+          ],
+          [
+            4,
+            4772
+          ],
+          [
+            5,
+            696
+          ],
+          [
+            6,
+            1440
+          ],
+          [
+            7,
+            399
+          ],
+          [
+            8,
+            4808
+          ],
+          [
+            9,
+            372
+          ]
+        ],
+        "parentOK": true,
+        "sourceBasis": "NCCU archived original votes and statistics, independent CEC official D-level parent",
+        "townOfficial": "新園鄉",
+        "contestId": "provincial-council:1994:regional:01|013"
+      }
+    },
+    "10013:1994-governor-regional": {
+      "electionDate": "1994-12-03",
+      "version": "atlas-segis-201101-1994-governor-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1994-governor-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1994省长历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "01:004:00:024:33bd97f477d8be",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "formalParentTown": "新园乡",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": [
+              "01",
+              "004",
+              "00",
+              "024",
+              "0000"
+            ],
+            "districtCode": "00",
+            "contestId": "governor:1994:province",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1492,
+              "ballots_cast": 1151,
+              "valid_votes": 1141,
+              "invalid_votes": 10
+            },
+            "votes": [
+              [
+                "governor:1994:province:1",
+                18
+              ],
+              [
+                "governor:1994:province:2",
+                16
+              ],
+              [
+                "governor:1994:province:3",
+                608
+              ],
+              [
+                "governor:1994:province:4",
+                15
+              ],
+              [
+                "governor:1994:province:5",
+                484
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-votes",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed",
+            "derivedVoteZeros": []
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 256,
+        "g": 0,
+        "l": 172,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "pv",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E5%9C%8B%E5%A4%A7%26%E7%9C%81%E9%95%B7%E8%88%87%E8%AD%B0%E5%93%A1/%E7%AC%AC01%E5%B1%86%E5%8F%B0%E7%81%A3%E7%9C%81%E9%95%B7%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 4375653,
+            "hash": "d1c34d1c9b7b62da93da458b8c70e382752e8ba90309cb6775e2d1ce9c957e6d",
+            "pin": "d1c34d1c9b7b62da93da458b8c70e382752e8ba90309cb6775e2d1ce9c957e6d"
+          },
+          {
+            "k": "ps",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E5%9C%8B%E5%A4%A7%26%E7%9C%81%E9%95%B7%E8%88%87%E8%AD%B0%E5%93%A1/%E7%AC%AC01%E5%B1%86%E5%8F%B0%E7%81%A3%E7%9C%81%E9%95%B7%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 1423413,
+            "hash": "1bb6e4f8a3ca66522582b76bc7abc693ab0716ba09faec85c3713c106c1a608a",
+            "pin": "1bb6e4f8a3ca66522582b76bc7abc693ab0716ba09faec85c3713c106c1a608a"
+          },
+          {
+            "k": "cv",
+            "href": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P9/00/d481d94fcff52489444d1c90a0dd304c/D/01_004_00_000_0000.json",
+            "status": 200,
+            "bytes": 83369,
+            "hash": "646b1d177fc8934f4c3a75771e9a8dc617113774feae5ab197246d69fbeebb78",
+            "pin": "646b1d177fc8934f4c3a75771e9a8dc617113774feae5ab197246d69fbeebb78"
+          },
+          {
+            "k": "cs",
+            "href": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P9/00/d481d94fcff52489444d1c90a0dd304c/D/01_004_00_000_0000.json",
+            "status": 200,
+            "bytes": 18329,
+            "hash": "66b0b2a5293e4c3b8f15707712f89a1535f59b4ad0258778413226d3371e7b18",
+            "pin": "66b0b2a5293e4c3b8f15707712f89a1535f59b4ad0258778413226d3371e7b18"
+          }
+        ],
+        "units": 15,
+        "n": 75,
+        "t": 60,
+        "errorN": 0,
+        "errors": [],
+        "prefix": "屏東縣新園鄉",
+        "parentStats": [
+          [
+            27359,
+            20375,
+            20107,
+            268
+          ]
+        ],
+        "parentVotes": [
+          [
+            1,
+            183
+          ],
+          [
+            2,
+            370
+          ],
+          [
+            3,
+            9719
+          ],
+          [
+            4,
+            175
+          ],
+          [
+            5,
+            9660
+          ]
+        ],
+        "sumstats": [
+          27359,
+          20375,
+          20107,
+          268
+        ],
+        "sumvotes": [
+          [
+            1,
+            183
+          ],
+          [
+            2,
+            370
+          ],
+          [
+            3,
+            9719
+          ],
+          [
+            4,
+            175
+          ],
+          [
+            5,
+            9660
+          ]
+        ],
+        "parentOK": true,
+        "sourceBasis": "NCCU archived original votes and statistics, independent CEC official D-level parent",
+        "townOfficial": "新園鄉",
+        "contestId": "governor:1994:province"
+      }
+    },
+    "10013:2002-council-regional": {
+      "electionDate": "2002-01-26",
+      "version": "atlas-segis-201101-2002-county-council-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2002-county-council-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2002县市议员历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "01:013:04:017:0313",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": "0313",
+            "originalReportingKey": "01:013:04:017:0313",
+            "originalTownKey": [
+              "01",
+              "013",
+              "04",
+              "017",
+              "0000"
+            ],
+            "originalCECRISTownCode": "10013170",
+            "districtCode": "4",
+            "contestId": "2002-council:屏东县:regional:第4选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1602,
+              "ballots_cast": 1287,
+              "valid_votes": 1278,
+              "invalid_votes": 9
+            },
+            "votes": [
+              [
+                "2002-council:屏东县:regional:第4选举区:1",
+                5
+              ],
+              [
+                "2002-council:屏东县:regional:第4选举区:2",
+                8
+              ],
+              [
+                "2002-council:屏东县:regional:第4选举区:3",
+                28
+              ],
+              [
+                "2002-council:屏东县:regional:第4选举区:4",
+                29
+              ],
+              [
+                "2002-council:屏东县:regional:第4选举区:5",
+                30
+              ],
+              [
+                "2002-council:屏东县:regional:第4选举区:6",
+                26
+              ],
+              [
+                "2002-council:屏东县:regional:第4选举区:7",
+                20
+              ],
+              [
+                "2002-council:屏东县:regional:第4选举区:8",
+                31
+              ],
+              [
+                "2002-council:屏东县:regional:第4选举区:9",
+                971
+              ],
+              [
+                "2002-council:屏东县:regional:第4选举区:10",
+                19
+              ],
+              [
+                "2002-council:屏东县:regional:第4选举区:11",
+                100
+              ],
+              [
+                "2002-council:屏东县:regional:第4选举区:12",
+                11
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "sourceId": "nccu-votes",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed",
+            "derivedVoteZeros": [],
+            "directCECOriginalVillageVotesCrosschecked": true
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 256,
+        "g": 0,
+        "l": 83,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "pv",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E7%B8%A3%28%E5%B8%82%29%E8%AD%B0%E5%93%A1/%E7%AC%AC15%E5%B1%86%E7%B8%A3%28%E5%B8%82%29%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 26277039,
+            "hash": "91470a91ad69a2fc99a851460593d5cf9b3df521561f79f7b9d3ce36564baffe",
+            "pin": "91470a91ad69a2fc99a851460593d5cf9b3df521561f79f7b9d3ce36564baffe"
+          },
+          {
+            "k": "ps",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E7%B8%A3%28%E5%B8%82%29%E8%AD%B0%E5%93%A1/%E7%AC%AC15%E5%B1%86%E7%B8%A3%28%E5%B8%82%29%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 4514086,
+            "hash": "63da8aa1cf8e4464b11ce9186b78936df30c773895d883f2d8948de323adfafe",
+            "pin": "63da8aa1cf8e4464b11ce9186b78936df30c773895d883f2d8948de323adfafe"
+          },
+          {
+            "k": "cv",
+            "href": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 242106,
+            "hash": "d85b85ee341c243fbd9bb49e74e653b53a9ea13751ca1a479688814b1c7a10e6",
+            "pin": "d85b85ee341c243fbd9bb49e74e653b53a9ea13751ca1a479688814b1c7a10e6"
+          },
+          {
+            "k": "cs",
+            "href": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 18395,
+            "hash": "e379c07b166b011e9e76a8c9a00e9ddba8d4d86a49886d35f3d7d82c3342235e",
+            "pin": "e379c07b166b011e9e76a8c9a00e9ddba8d4d86a49886d35f3d7d82c3342235e"
+          }
+        ],
+        "units": 15,
+        "n": 180,
+        "t": 60,
+        "errorN": 0,
+        "errors": [],
+        "prefix": "屏東縣第四選區新園鄉",
+        "parentStats": [
+          [
+            29197,
+            21262,
+            21018,
+            244
+          ]
+        ],
+        "parentVotes": [
+          [
+            1,
+            1236
+          ],
+          [
+            2,
+            187
+          ],
+          [
+            3,
+            2407
+          ],
+          [
+            4,
+            458
+          ],
+          [
+            5,
+            404
+          ],
+          [
+            6,
+            594
+          ],
+          [
+            7,
+            1346
+          ],
+          [
+            8,
+            3780
+          ],
+          [
+            9,
+            4797
+          ],
+          [
+            10,
+            729
+          ],
+          [
+            11,
+            4314
+          ],
+          [
+            12,
+            766
+          ]
+        ],
+        "sumstats": [
+          29197,
+          21262,
+          21018,
+          244
+        ],
+        "sumvotes": [
+          [
+            1,
+            1236
+          ],
+          [
+            2,
+            187
+          ],
+          [
+            3,
+            2407
+          ],
+          [
+            4,
+            458
+          ],
+          [
+            5,
+            404
+          ],
+          [
+            6,
+            594
+          ],
+          [
+            7,
+            1346
+          ],
+          [
+            8,
+            3780
+          ],
+          [
+            9,
+            4797
+          ],
+          [
+            10,
+            729
+          ],
+          [
+            11,
+            4314
+          ],
+          [
+            12,
+            766
+          ]
+        ],
+        "parentOK": true,
+        "sourceBasis": "NCCU archived original votes and statistics, independent CEC official D-level parent",
+        "townOfficial": "新園鄉",
+        "contestId": "2002-council:屏东县:regional:第4选举区"
+      }
+    },
+    "10013:1996-national-assembly-regional": {
+      "electionDate": "1996-03-23",
+      "version": "atlas-segis-201101-1996-national-assembly-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1996-national-assembly-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1996国大代表历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:013:02:020:33bd97f477d8be",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": [
+              "03",
+              "013",
+              "02",
+              "020",
+              "0000"
+            ],
+            "districtCode": "02",
+            "contestId": "national-assembly:1996:regional:03|013|02",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1503,
+              "ballots_cast": 1238,
+              "valid_votes": 1216,
+              "invalid_votes": 22
+            },
+            "votes": [
+              [
+                "national-assembly:1996:regional:03|013|02:1",
+                20
+              ],
+              [
+                "national-assembly:1996:regional:03|013|02:2",
+                56
+              ],
+              [
+                "national-assembly:1996:regional:03|013|02:3",
+                83
+              ],
+              [
+                "national-assembly:1996:regional:03|013|02:4",
+                25
+              ],
+              [
+                "national-assembly:1996:regional:03|013|02:5",
+                640
+              ],
+              [
+                "national-assembly:1996:regional:03|013|02:6",
+                15
+              ],
+              [
+                "national-assembly:1996:regional:03|013|02:7",
+                100
+              ],
+              [
+                "national-assembly:1996:regional:03|013|02:8",
+                277
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-votes",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed",
+            "derivedVoteZeros": []
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 267,
+        "g": 0,
+        "l": 152,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "pv",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E5%9C%8B%E5%A4%A7%26%E7%9C%81%E9%95%B7%E8%88%87%E8%AD%B0%E5%93%A1/%E7%AC%AC03%E5%B1%86%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 10614131,
+            "hash": "c92104aaf84c84c36564895302782b58f275d3ad3f4be99b70060658c4f8b97c",
+            "pin": "c92104aaf84c84c36564895302782b58f275d3ad3f4be99b70060658c4f8b97c"
+          },
+          {
+            "k": "ps",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E5%9C%8B%E5%A4%A7%26%E7%9C%81%E9%95%B7%E8%88%87%E8%AD%B0%E5%93%A1/%E7%AC%AC03%E5%B1%86%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 2201416,
+            "hash": "80bbe0e16aab7a59cfb1e8971b399ccbfe59e2794279a507a431db0e66c59671",
+            "pin": "80bbe0e16aab7a59cfb1e8971b399ccbfe59e2794279a507a431db0e66c59671"
+          },
+          {
+            "k": "cv",
+            "href": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/N1/040a6f261826dc8c7f3a8c15c679e4ef/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 130956,
+            "hash": "898a321c76bd44dd2f332fc4e38e54b8a4691a523c2490b8d72f9b887ebd87a8",
+            "pin": "898a321c76bd44dd2f332fc4e38e54b8a4691a523c2490b8d72f9b887ebd87a8"
+          },
+          {
+            "k": "cs",
+            "href": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/N0/N1/040a6f261826dc8c7f3a8c15c679e4ef/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 18301,
+            "hash": "a5a6dd46243e9df7897834ff4ef96f8bb14db68eadb93eb650b170b423aadb44",
+            "pin": "a5a6dd46243e9df7897834ff4ef96f8bb14db68eadb93eb650b170b423aadb44"
+          }
+        ],
+        "units": 15,
+        "n": 120,
+        "t": 60,
+        "errorN": 0,
+        "errors": [],
+        "prefix": "屏東縣第二選區新園鄉",
+        "parentStats": [
+          [
+            27515,
+            22014,
+            21661,
+            353
+          ]
+        ],
+        "parentVotes": [
+          [
+            1,
+            457
+          ],
+          [
+            2,
+            529
+          ],
+          [
+            3,
+            1720
+          ],
+          [
+            4,
+            363
+          ],
+          [
+            5,
+            9748
+          ],
+          [
+            6,
+            436
+          ],
+          [
+            7,
+            1897
+          ],
+          [
+            8,
+            6511
+          ]
+        ],
+        "sumstats": [
+          27515,
+          22014,
+          21661,
+          353
+        ],
+        "sumvotes": [
+          [
+            1,
+            457
+          ],
+          [
+            2,
+            529
+          ],
+          [
+            3,
+            1720
+          ],
+          [
+            4,
+            363
+          ],
+          [
+            5,
+            9748
+          ],
+          [
+            6,
+            436
+          ],
+          [
+            7,
+            1897
+          ],
+          [
+            8,
+            6511
+          ]
+        ],
+        "parentOK": true,
+        "sourceBasis": "NCCU archived original votes and statistics, independent CEC official D-level parent",
+        "townOfficial": "新園鄉",
+        "contestId": "national-assembly:1996:regional:03|013|02"
+      }
+    },
+    "10013:1998-township-regional": {
+      "electionDate": "1998-01-24",
+      "version": "atlas-segis-201101-1998-township-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1998-township-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1998乡镇市长历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:013:00:017:33bd97f477d8be",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": [
+              "03",
+              "013",
+              "00",
+              "017",
+              "0000"
+            ],
+            "districtCode": "00",
+            "contestId": "1998-township:屏东县:regional:新园乡",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1523,
+              "ballots_cast": 1294,
+              "valid_votes": 1267,
+              "invalid_votes": 27
+            },
+            "votes": [
+              [
+                "1998-township:屏东县:regional:新园乡:1",
+                571
+              ],
+              [
+                "1998-township:屏东县:regional:新园乡:2",
+                696
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-votes",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 256,
+        "g": 0,
+        "l": 173,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "pv",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/%E7%AC%AC13%E5%B1%86%E9%84%89%E9%8E%AE%28%E7%B8%A3%E8%BD%84%E5%B8%82%29%E9%95%B7%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 2218179,
+            "hash": "fef6cdfbfe3f235d3be237ee4b6c066f0faa936d05d7ec0bdd70979501ddbd07",
+            "pin": "fef6cdfbfe3f235d3be237ee4b6c066f0faa936d05d7ec0bdd70979501ddbd07"
+          },
+          {
+            "k": "ps",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E9%84%89%E9%8E%AE/%E7%AC%AC13%E5%B1%86%E9%84%89%E9%8E%AE%28%E7%B8%A3%E8%BD%84%E5%B8%82%29%E9%95%B7%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 1228231,
+            "hash": "08940226b6cf81be66c23d2963e40de2ec6141c18e9e7cc4fb822763c140502d",
+            "pin": "08940226b6cf81be66c23d2963e40de2ec6141c18e9e7cc4fb822763c140502d"
+          },
+          {
+            "k": "cv",
+            "href": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/1ede7a634ea2fcf6732faa49a71c5af8/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 42236,
+            "hash": "4c46e8fefcfacb8a1c7da8370be4253a433213f01e8593f35d5f7eeaea93c717",
+            "pin": "4c46e8fefcfacb8a1c7da8370be4253a433213f01e8593f35d5f7eeaea93c717"
+          },
+          {
+            "k": "cs",
+            "href": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/1ede7a634ea2fcf6732faa49a71c5af8/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 18315,
+            "hash": "c11a7216a112caa9a912cfc8ab1b4e12032fdc522ebac5e52b086b35ff524d83",
+            "pin": "c11a7216a112caa9a912cfc8ab1b4e12032fdc522ebac5e52b086b35ff524d83"
+          }
+        ],
+        "units": 15,
+        "n": 30,
+        "t": 60,
+        "errorN": 0,
+        "errors": [],
+        "prefix": "屏東縣新園鄉",
+        "parentStats": [
+          [
+            27938,
+            23409,
+            22934,
+            475
+          ]
+        ],
+        "parentVotes": [
+          [
+            1,
+            10077
+          ],
+          [
+            2,
+            12857
+          ]
+        ],
+        "sumstats": [
+          27938,
+          23409,
+          22934,
+          475
+        ],
+        "sumvotes": [
+          [
+            1,
+            10077
+          ],
+          [
+            2,
+            12857
+          ]
+        ],
+        "parentOK": true,
+        "sourceBasis": "NCCU archived original votes and statistics, independent CEC official D-level parent",
+        "townOfficial": "新園鄉",
+        "contestId": "1998-township:屏东县:regional:新园乡"
+      }
+    },
+    "10013:2002-township-regional": {
+      "electionDate": "2002-01-26",
+      "version": "atlas-segis-201101-2002-township-regional-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2002-township-regional-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2002乡镇市长历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:013:00:017:0313",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": "0313",
+            "originalReportingKey": "03:013:017:0313",
+            "districtCode": "00",
+            "contestId": "2002-township:屏东县:regional:新园乡",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1595,
+              "ballots_cast": 1283,
+              "valid_votes": 1222,
+              "invalid_votes": 61
+            },
+            "votes": [
+              [
+                "2002-township:屏东县:regional:新园乡:1",
+                644
+              ],
+              [
+                "2002-township:屏东县:regional:新园乡:2",
+                578
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "statisticsSource": "NCCU publicly mirrored original village statistics",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 256,
+        "g": 0,
+        "l": 168,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "pv",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/%E7%AC%AC14%E5%B1%86%E9%84%89%E9%8E%AE%28%E7%B8%A3%E8%BD%84%E5%B8%82%29%E9%95%B7%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 2512455,
+            "hash": "0b8ef8e9710f9c80f1318f0d7b0f7e76159a8a8b736d77fe187adca4fd896df7",
+            "pin": "0b8ef8e9710f9c80f1318f0d7b0f7e76159a8a8b736d77fe187adca4fd896df7"
+          },
+          {
+            "k": "ps",
+            "href": "https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E9%84%89%E9%8E%AE/%E7%AC%AC14%E5%B1%86%E9%84%89%E9%8E%AE%28%E7%B8%A3%E8%BD%84%E5%B8%82%29%E9%95%B7%E9%81%B8%E8%88%89.csv",
+            "status": 200,
+            "bytes": 1345903,
+            "hash": "dc3dc86864656058447cf73a03bc2977e8acce57f9f6bf6810f62d86c6932b3c",
+            "pin": "dc3dc86864656058447cf73a03bc2977e8acce57f9f6bf6810f62d86c6932b3c"
+          },
+          {
+            "k": "cv",
+            "href": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/32b6dc971e2bcdd8d865fbb37c44012b/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 44875,
+            "hash": "091677e6efe82b1da3457072a858942e26e86c9566425748f87fd338e88ac2de",
+            "pin": "091677e6efe82b1da3457072a858942e26e86c9566425748f87fd338e88ac2de"
+          },
+          {
+            "k": "cs",
+            "href": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/32b6dc971e2bcdd8d865fbb37c44012b/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 18311,
+            "hash": "1e08bcc35e4c5a0754e539b28214ef2adb1a3e90a8f3f48fa425a547aae7acb6",
+            "pin": "1e08bcc35e4c5a0754e539b28214ef2adb1a3e90a8f3f48fa425a547aae7acb6"
+          }
+        ],
+        "units": 15,
+        "n": 30,
+        "t": 60,
+        "errorN": 0,
+        "errors": [],
+        "prefix": "屏東縣新園鄉",
+        "parentStats": [
+          [
+            29137,
+            21230,
+            20558,
+            672
+          ]
+        ],
+        "parentVotes": [
+          [
+            1,
+            8797
+          ],
+          [
+            2,
+            11761
+          ]
+        ],
+        "sumstats": [
+          29137,
+          21230,
+          20558,
+          672
+        ],
+        "sumvotes": [
+          [
+            1,
+            8797
+          ],
+          [
+            2,
+            11761
+          ]
+        ],
+        "parentOK": true,
+        "sourceBasis": "NCCU archived original votes and statistics, independent CEC official D-level parent",
+        "townOfficial": "新園鄉",
+        "contestId": "2002-township:屏东县:regional:新园乡"
+      }
+    },
+    "10013:1992-legislative-regional": {
+      "electionDate": "1992-12-19",
+      "version": "atlas-segis-201101-1992-legislative-regional-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1992-legislative-regional-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1992区域民代历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "source:1992:c98a161ce8bdbb79ed78",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "屏东县|屏东县|新园乡",
+            "contestId": "legislative:1992:regional:屏东县:屏东县",
+            "districtCode": "1",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1492,
+              "ballots_cast": 1139,
+              "valid_votes": 1121,
+              "invalid_votes": 18
+            },
+            "votes": [
+              [
+                "legislative:1992:regional:屏东县:屏东县:01:王树围",
+                85
+              ],
+              [
+                "legislative:1992:regional:屏东县:屏东县:02:李西唐",
+                4
+              ],
+              [
+                "legislative:1992:regional:屏东县:屏东县:03:沈建德",
+                0
+              ],
+              [
+                "legislative:1992:regional:屏东县:屏东县:04:余慎",
+                158
+              ],
+              [
+                "legislative:1992:regional:屏东县:屏东县:05:苏嘉全",
+                287
+              ],
+              [
+                "legislative:1992:regional:屏东县:屏东县:06:涂顺振",
+                4
+              ],
+              [
+                "legislative:1992:regional:屏东县:屏东县:07:郭廷才",
+                236
+              ],
+              [
+                "legislative:1992:regional:屏东县:屏东县:08:林国龙",
+                102
+              ],
+              [
+                "legislative:1992:regional:屏东县:屏东县:09:曾永权",
+                156
+              ],
+              [
+                "legislative:1992:regional:屏东县:屏东县:10:邱连辉",
+                65
+              ],
+              [
+                "legislative:1992:regional:屏东县:屏东县:11:李景雯",
+                24
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "tv-votes",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed",
+            "derivedVoteZeros": [],
+            "officialVillageProfilePages": [
+              "village-profile-16-23.html"
+            ]
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 246,
+        "g": 0,
+        "l": 0,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "tv",
+            "href": "https://www.taiwanvotes.tw/data/csv/%E5%8D%80%E5%9F%9F%E7%AB%8B%E5%A7%94_1992_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv?v=20261222132123",
+            "status": 200,
+            "bytes": 639622,
+            "hash": "38baf025249e18f115f7fe3de48afc360a218cc5312418c077e6f3bda869a9a3",
+            "pin": "38baf025249e18f115f7fe3de48afc360a218cc5312418c077e6f3bda869a9a3"
+          },
+          {
+            "k": "nccu",
+            "href": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=J9AA%3AI%3E%3A9%3B889%3B9%3F",
+            "status": 200,
+            "bytes": 5261,
+            "hash": "d07df38b3eb5cfbb0d866ec39c70a81aa9249701bd390828ae08934b97b00b07",
+            "pin": "d07df38b3eb5cfbb0d866ec39c70a81aa9249701bd390828ae08934b97b00b07"
+          }
+        ],
+        "units": 15,
+        "n": 165,
+        "t": 60,
+        "errorN": 0,
+        "errors": [],
+        "prefix": "屏東縣新園鄉",
+        "parentStats": [
+          [
+            26593,
+            20035,
+            19725,
+            310
+          ]
+        ],
+        "parentVotes": [
+          [
+            1,
+            842
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            38
+          ],
+          [
+            4,
+            2496
+          ],
+          [
+            5,
+            5505
+          ],
+          [
+            6,
+            50
+          ],
+          [
+            7,
+            3217
+          ],
+          [
+            8,
+            3569
+          ],
+          [
+            9,
+            2248
+          ],
+          [
+            10,
+            1537
+          ],
+          [
+            11,
+            193
+          ]
+        ],
+        "sumstats": [
+          26593,
+          20035,
+          19725,
+          310
+        ],
+        "sumvotes": [
+          [
+            1,
+            842
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            38
+          ],
+          [
+            4,
+            2496
+          ],
+          [
+            5,
+            5505
+          ],
+          [
+            6,
+            50
+          ],
+          [
+            7,
+            3217
+          ],
+          [
+            8,
+            3569
+          ],
+          [
+            9,
+            2248
+          ],
+          [
+            10,
+            1537
+          ],
+          [
+            11,
+            193
+          ]
+        ],
+        "parentOK": true,
+        "sourceBasis": "TaiwanVotes candidate rows and direct NCCU village profile; formal parent assets/history-legislative-1992-local.json, no separate direct 1992 CEC file",
+        "townOfficial": "新園鄉",
+        "contestId": "legislative:1992:regional:屏东县:屏东县"
+      }
+    }
+  },
+  "summary": {
+    "maps": 9,
+    "units": 135,
+    "cells": 975,
+    "statistics": 540
+  }
+}

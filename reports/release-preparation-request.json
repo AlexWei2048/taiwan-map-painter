@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261228-miaoli-source-glyph6-reuse-v1",
-  "release": "release/20261228-miaoli-source-glyph6-reuse",
-  "base": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+  "reviewRevision": "20261228-hualien-source-glyph9-reuse-v2",
+  "release": "release/20261228-hualien-source-glyph9-reuse",
+  "base": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
   "acceptedCandidates": [
-    "2bbdf2f1401cacd72c2c27bc5c23a6993f8318b7"
+    "6e067770d3b434e6317051feecf8acc68708dacd"
   ],
   "remaining": [
-    "1995/1998/2004区域民代、1996/2004领导人、2005国大政党票屏东新园瓦窯→瓦磘6个历史参考关联；90村795票格360统计原值闭合，原候选联名副候选明确逐票配对，非猜测去重。旧源字节与旧map/group/displayOnly深等，非当届法定边界。",
-    "2026苗栗议员原CEC3类XLSX 56候选及8区32四统计+38正式当选人，县选委会登记/正式公告、原XLS8表54小计逐值一致。源核验仅县scope false→true，旧票/候选/现任字段 unchanged；地理、历史边界仍待核；唯一source任务53120929cfb0e527c3f5bdc6预期由正式生成实际核实。",
-    "五已结案PR #160/#212/#213/#214/#215 的真实采用范围原件/线上运行时复验，105真实任务键保留；仅历史已有成果追踪，不重复计新数据。117旧有效scope兼容验证，164 stale 不复活，最终生成后严格核键及pin。"
+    "1992区域民代、1994省长/省议员、1996国大区域、1997县长、1998/2002议员与乡镇长屏东新园瓦窯→瓦磘9个历史参考关联，135村975票格540统计原值闭合；旧map/group/displayLocation深等，非当届法定边界；2002不相关3个原缺口保持。",
+    "2026花莲议员原CEC3类XLSX55候选、10区40统计、33正式当选人、39乡镇小计，县选委会登记/正式原件；五既有现任字段获独立证据，11仍未知。仅source false→true，候选/原票 unchanged，地理边界保持；唯一source task f17d9d0aa0b8aefce41dd482 预期正式生成移除。",
+    "县级来源详情显示纠正：仅本县市原件独立审核、名录已核、专项全过、无冲突时明确本县源已核验，全台仍待完整核验；不改变 analyze/matrix/verificationStatus、任务口径或地理边界状态。",
+    "五已结案PR #205/#207/#208/#209/#210 原成果实际采用及在线原件回放，50真实剩余任务保留；开放#162窄范围原件复验，13真实剩余任务保留，0真实新增得票或身份、不关闭。120有效旧scope兼容，33无影响，164 stale不复活；生成后严格核实新旧任务和323回执。"
   ]
 }

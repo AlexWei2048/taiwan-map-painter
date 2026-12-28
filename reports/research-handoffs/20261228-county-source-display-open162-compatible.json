@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "scope": "Display-only compatibility delta and one new bounded open research receipt; no generated task or formal deployment",
+  "parent": "3fb485c2183f5e1d11248fda7df50c90095c3b78",
+  "candidate": "7f32de535b83c4987e929cf8e293912a2675c1d4",
+  "candidateTree": "15cdfb8633dfbdbd68f0f26bcfc65f09219c8533",
+  "previousCompatibilityProof": {
+    "path": "reports/research-handoffs/20261228-next-120-scope-hualien-nine-maps-five-closed-compatibility.json",
+    "blob": "750265091fb7357f70707271871deecc07a0737a",
+    "counts": {
+      "ledger": 317,
+      "valid": 153,
+      "affected": 120,
+      "untouched": 33,
+      "stale": 164,
+      "newDrafts": 5
+    }
+  },
+  "display": {
+    "old": "5e3187e2f1fde187cf9e3b50cca75bd8f3b3f29e",
+    "new": "57bec2cfba557c35bb11ac3c277bc5e20258ee4a",
+    "prefixExact": true,
+    "prefixLength": 1013423,
+    "guards": [
+      {
+        "name": "county exact",
+        "observed": "已核验（本县市；全台仍待完整核验）",
+        "expected": true,
+        "pass": true
+      },
+      {
+        "name": "all county",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "other county",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "no roster",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "source false",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "conflict check",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "unread check",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "partial check",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "zero check",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "source declared conflict",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "byElection",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "status conflict",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "dataStatus conflict",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      },
+      {
+        "name": "verificationStatus conflict",
+        "observed": "正式资料待完整核验",
+        "expected": false,
+        "pass": true
+      }
+    ],
+    "note": "本县市来源已独立核验；全台及其他适用证据仍分别核验。",
+    "otherNote": "本站仍需逐项核对正式公告及原始票表；数据收录和来源核验分别统计。"
+  },
+  "open162": {
+    "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+    "proof": {
+      "path": "reports/research-handoffs/20261228-open-pr-162-adoption-replay.json",
+      "blob": "0e99f3aa6b954d1ea58681ff018f984d8755a89c",
+      "kind": "audit"
+    },
+    "actualPins": [
+      {
+        "path": "AGENTS.md",
+        "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+        "kind": "rule",
+        "actual": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "path": "docs/election-data-standard.md",
+        "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+        "kind": "rule",
+        "actual": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "path": "config/election-data-requirements.json",
+        "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+        "kind": "rule",
+        "actual": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "path": "docs/collaboration-v2.md",
+        "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+        "kind": "rule",
+        "actual": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "path": "docs/release-process.md",
+        "blob": "5c25a32088775c46af8451c880e0115337442b66",
+        "kind": "rule",
+        "actual": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "path": "docs/village-elections.md",
+        "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+        "kind": "rule",
+        "actual": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+      },
+      {
+        "path": "scripts/pr_review_cache.py",
+        "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+        "kind": "rule",
+        "actual": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "path": "reports/history-expansion-taoyuan-1989-1990-tasks.json",
+        "blob": "11fe7d22a045612d170c16d8e187266e018691f7",
+        "kind": "audit",
+        "actual": "11fe7d22a045612d170c16d8e187266e018691f7"
+      },
+      {
+        "path": "reports/backfill-task-library.json",
+        "blob": "421fb918bb9e9ebdee6f1a85a76d91b760857679",
+        "kind": "audit",
+        "actual": "421fb918bb9e9ebdee6f1a85a76d91b760857679"
+      },
+      {
+        "path": "assets/history-legislative-1992.json",
+        "blob": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e",
+        "kind": "production",
+        "actual": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e"
+      },
+      {
+        "path": "assets/history-legislative-1995.json",
+        "blob": "7e6803b0a0f16fe267a67a245500f96ae1b4820e",
+        "kind": "production",
+        "actual": "7e6803b0a0f16fe267a67a245500f96ae1b4820e"
+      },
+      {
+        "path": "assets/history-legislative-1998.json",
+        "blob": "0271246eda49bf9448249ecfd5877be89326eaa6",
+        "kind": "production",
+        "actual": "0271246eda49bf9448249ecfd5877be89326eaa6"
+      },
+      {
+        "path": "assets/history-legislative-2001.json",
+        "blob": "cba535785d1ab2b5e6b5ab66a6377714adb70721",
+        "kind": "production",
+        "actual": "cba535785d1ab2b5e6b5ab66a6377714adb70721"
+      },
+      {
+        "path": "assets/history-legislative-1992-local.json",
+        "blob": "8213099b14b8381f8547a75319a14a5ad727775d",
+        "kind": "production",
+        "actual": "8213099b14b8381f8547a75319a14a5ad727775d"
+      },
+      {
+        "path": "assets/history-legislative-2001-local.json",
+        "blob": "4c1bb771b87d582fc37430813ca74047022ae52d",
+        "kind": "production",
+        "actual": "4c1bb771b87d582fc37430813ca74047022ae52d"
+      },
+      {
+        "path": "assets/history-legislative-candidates.js",
+        "blob": "f6815c1834737a36dd535781680af6d9c54bf596",
+        "kind": "runtime",
+        "actual": "f6815c1834737a36dd535781680af6d9c54bf596"
+      },
+      {
+        "path": "history-query-cache.js",
+        "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+        "kind": "runtime",
+        "actual": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+      },
+      {
+        "path": "history-legislative.js",
+        "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e",
+        "kind": "runtime",
+        "actual": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+      },
+      {
+        "path": "assets/history-local-1993.json",
+        "blob": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+        "kind": "production",
+        "actual": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/hsinchu-regional.csv",
+        "blob": "d1f68238761440b92b57ada935b9a110631b0392",
+        "kind": "evidence",
+        "actual": "d1f68238761440b92b57ada935b9a110631b0392"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/raw/yangmei.ods",
+        "blob": "87dad2a144dcfea7ec30ef66cb0669c38a405407",
+        "kind": "evidence",
+        "actual": "87dad2a144dcfea7ec30ef66cb0669c38a405407"
+      },
+      {
+        "path": "reports/research-handoffs/1990-taoyuan-and-1992-2001-hsinchu-evidence.md",
+        "blob": "b2038b573c1fbdb688561225076c0fc1041ee317",
+        "kind": "evidence",
+        "actual": "b2038b573c1fbdb688561225076c0fc1041ee317"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/evidence.json",
+        "blob": "c167acbee8854d9d85e060015ca8bf77a183a7f1",
+        "kind": "evidence",
+        "actual": "c167acbee8854d9d85e060015ca8bf77a183a7f1"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/remaining.json",
+        "blob": "86122fece27c81d48c8b6eda7011fdfaec2bdd83",
+        "kind": "evidence",
+        "actual": "86122fece27c81d48c8b6eda7011fdfaec2bdd83"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/replay-yangmei-intake.py",
+        "blob": "a60459de0e72aa36c5785774006c065009662ab0",
+        "kind": "evidence",
+        "actual": "a60459de0e72aa36c5785774006c065009662ab0"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/research-package.json",
+        "blob": "4b9ff604bf210616a9f26d3c7e1d5e1dff7a494e",
+        "kind": "evidence",
+        "actual": "4b9ff604bf210616a9f26d3c7e1d5e1dff7a494e"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/source-current.json",
+        "blob": "23c0fdc6c98626f61ed5fd04c94ef6a864a585d8",
+        "kind": "evidence",
+        "actual": "23c0fdc6c98626f61ed5fd04c94ef6a864a585d8"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/yangmei-intake.json",
+        "blob": "d0f5e441712a268d53ccdccf82f80b4cf410bd29",
+        "kind": "evidence",
+        "actual": "d0f5e441712a268d53ccdccf82f80b4cf410bd29"
+      },
+      {
+        "path": "reports/research-handoffs/20261228-open-pr-162-adoption-replay.json",
+        "blob": "0e99f3aa6b954d1ea58681ff018f984d8755a89c",
+        "kind": "audit",
+        "actual": null
+      }
+    ],
+    "actualBeforeQueue": {
+      "blob": "421fb918bb9e9ebdee6f1a85a76d91b760857679",
+      "present": [
+        {
+          "taskId": "2b65d747efff9a799d1e80ef",
+          "year": 1992,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "geography_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "851521a3c4e4be2591a07df4",
+          "year": 1992,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "source_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "8fb83eb49aafea6d8ef3843c",
+          "year": 1992,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "f01a13d7a761a99a7c2f0119",
+          "year": 1994,
+          "office": "mayor",
+          "electorate": "",
+          "level": "county",
+          "county": "桃园市／桃园县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "source_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "63c7ab5b14e10cfed38af2f6",
+          "year": 1995,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "7e191e1466bbf2f7a34a6cc3",
+          "year": 1995,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "source_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "db6d526b225aa69bfd1fc6d8",
+          "year": 1995,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "geography_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "a3e6bfd8a5d89dd883838424",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "source_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "aea2de2925201faaa397a048",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "geography_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "b995eea57854b8b7a88e95bc",
+          "year": 1998,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "4eb3737bf0b9871a2654ee79",
+          "year": 2001,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "source_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "57fef3bae48408043bcfd182",
+          "year": 2001,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "geography_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "82c6ae456feb5b606405a451",
+          "year": 2001,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹县",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        }
+      ]
+    },
+    "closed": false,
+    "sharedKeys": [
+      "b995eea57854b8b7a88e95bc",
+      "4eb3737bf0b9871a2654ee79",
+      "57fef3bae48408043bcfd182",
+      "82c6ae456feb5b606405a451"
+    ],
+    "sharedReceipts": [
+      350,
+      203
+    ],
+    "uniqueTaskKeysNoDoubleCount": true
+  },
+  "ledgerBeforeGeneration": {
+    "current": 317,
+    "oldAffected": 120,
+    "oldUnaffected": 33,
+    "stale": 164,
+    "newClosed": 5,
+    "newOpen": 1,
+    "expectedFinal": 323
+  },
+  "limits": [
+    "Display prefix through all analyzer/coverage logic byte-identical; new helper guard tests executed using actual module. Formal browser CI separately owned.",
+    "Only coverage output label/note presentation changes, no dataStatus/verificationStatus/evidenceDimensions mutation or new actual data. No new claim of county source completeness for whole nation or legal boundary.",
+    "The #162 original proof is absent only because this commit adds exact original proof blob; no existing dependency mismatch. Actual generated queue must separately replay all 13 keys and original 50 keys after generation."
+  ]
+}

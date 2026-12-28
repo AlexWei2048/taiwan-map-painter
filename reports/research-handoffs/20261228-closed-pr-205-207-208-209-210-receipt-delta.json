@@ -1,0 +1,901 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+  "status": "Draft; five prior adoption tracking scopes, not new formal data/closure action. Re-pin after next generated head and runtime compatibility.",
+  "proofPath": "reports/research-handoffs/20261228-closed-pr-205-207-208-209-210-adoption-replay.json",
+  "proofBlob": "5c4e2cb82e0938fa9fc87f48230a71e1a47b957f",
+  "receiptDrafts": [
+    {
+      "number": 205,
+      "head": "403ad24bc75310a35a0fd8fb662bc44964b159e7",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-205-actual-legislative-adoption-replay",
+      "reviewedAtMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:205:original-delivery"
+      ],
+      "remaining": [
+        "abad904b0cb19d29c84f2e6f",
+        "57eaf2006a93bd1e66e157b2",
+        "c2105709d2aca087dd1cc79b",
+        "8606ddc315c5b04495e31503",
+        "30ab53e6d7fb4969afcedeed",
+        "58560fff7f008006f8f3a4a1",
+        "c5a29f8fd68540e7664a0ba4"
+      ],
+      "retainedTaskKeys": [
+        "abad904b0cb19d29c84f2e6f",
+        "57eaf2006a93bd1e66e157b2",
+        "c2105709d2aca087dd1cc79b",
+        "8606ddc315c5b04495e31503",
+        "30ab53e6d7fb4969afcedeed",
+        "58560fff7f008006f8f3a4a1",
+        "c5a29f8fd68540e7664a0ba4"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/history-legislative-candidates.js",
+          "blob": "f6815c1834737a36dd535781680af6d9c54bf596"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-1995.json",
+          "blob": "7e6803b0a0f16fe267a67a245500f96ae1b4820e"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-1998.json",
+          "blob": "0271246eda49bf9448249ecfd5877be89326eaa6"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-2001.json",
+          "blob": "cba535785d1ab2b5e6b5ab66a6377714adb70721"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-2004.json",
+          "blob": "2de620dc399719d387c38f4c6b668fc5329ff984"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-2001-local.json",
+          "blob": "4c1bb771b87d582fc37430813ca74047022ae52d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1995-2004-legislative-runtime-incumbency.md",
+          "blob": "b09b0f2202fd1347bf9f5aa5b4fd134e7bc307dc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1995-2004-legislative-runtime-cec/differences-do-not-import.csv",
+          "blob": "c9c8c2de96ce9e46d7cb51d634da24451c3a2e59"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1995-2004-legislative-runtime-cec/incumbency-review.csv",
+          "blob": "1913d3e3d24ff5b63f91687e1c6b0bcd2229507e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1995-2004-legislative-runtime-cec/reconcile.py",
+          "blob": "c299d08ba2da119e7a05e7ed94c1604be153bc0b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1995-2004-legislative-runtime-cec/reconciliation.json",
+          "blob": "d817387ef974e48f196060e3b5535f94e9813100"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "c6892ceb367579493f11e76505af59b52779c095"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-205-207-208-209-210-adoption-replay.json",
+          "blob": "5c4e2cb82e0938fa9fc87f48230a71e1a47b957f"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-205-207-208-209-210-adoption-replay.json",
+      "release": {
+        "releasePR": 1417,
+        "releaseHead": "6f40e87971dba263205f67969a39a8c208dd9307",
+        "mergeSha": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+        "regressionRun": 52216932017,
+        "visualRun": 52216932040,
+        "pagesRun": 52220430141,
+        "verifyLiveRun": 52220431572,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 206,
+        "mergeSha": "568f5a5a8248b2f803ce32199425fa1694750c49"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "Earlier #206 adoption eight election-day incumbent corrections (all8 true), 1,570 names/genders/party/winner duplicated original fields not new. Current source ZIP 1,568 incumbent matches; two raw CEC0 unknown remain explicit, not false. Seven later research decisions distinct #207."
+      },
+      "exclusions": [
+        "No new votes/statistics/candidates/maps; historical prior adoption only.",
+        "No full-source or legal-boundary acceptance; all retained actual task keys remain. CEC0 unknown, original old Qijin lower-level discrepancy and original issued-not-cast controls retained."
+      ]
+    },
+    {
+      "number": 207,
+      "head": "06bf0cc8324981162a36287b168b13b138ff6f5a",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-207-actual-legislative-adoption-replay",
+      "reviewedAtMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:207:original-delivery"
+      ],
+      "remaining": [
+        "c2105709d2aca087dd1cc79b",
+        "8606ddc315c5b04495e31503",
+        "30ab53e6d7fb4969afcedeed",
+        "58560fff7f008006f8f3a4a1",
+        "c5a29f8fd68540e7664a0ba4"
+      ],
+      "retainedTaskKeys": [
+        "c2105709d2aca087dd1cc79b",
+        "8606ddc315c5b04495e31503",
+        "30ab53e6d7fb4969afcedeed",
+        "58560fff7f008006f8f3a4a1",
+        "c5a29f8fd68540e7664a0ba4"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/history-legislative-candidates.js",
+          "blob": "f6815c1834737a36dd535781680af6d9c54bf596"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-1995.json",
+          "blob": "7e6803b0a0f16fe267a67a245500f96ae1b4820e"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-2001.json",
+          "blob": "cba535785d1ab2b5e6b5ab66a6377714adb70721"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-2001-local.json",
+          "blob": "4c1bb771b87d582fc37430813ca74047022ae52d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1995-2001-legislative-incumbency-followup.md",
+          "blob": "73f68892415a806fc8bd9860e22688e7ec15e68e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1995-2001-legislative-incumbency-followup/review.json",
+          "blob": "dde8468d95ebea3dd2e558669ebc02e17f5cbaa2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1995-2001-legislative-incumbency-followup/verify.py",
+          "blob": "b98789956c7ddbdc7429f81937c96997d86ce454"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "c6892ceb367579493f11e76505af59b52779c095"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-205-207-208-209-210-adoption-replay.json",
+          "blob": "5c4e2cb82e0938fa9fc87f48230a71e1a47b957f"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-205-207-208-209-210-adoption-replay.json",
+      "release": {
+        "releasePR": 1417,
+        "releaseHead": "6f40e87971dba263205f67969a39a8c208dd9307",
+        "mergeSha": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+        "regressionRun": 52216932017,
+        "visualRun": 52216932040,
+        "pagesRun": 52220430141,
+        "verifyLiveRun": 52220431572,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 211,
+        "mergeSha": "417b414e1e01a32077ce9ac4cf0e92809e30db72"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "Earlier #211 five corrected incumbent values and two previously false retained by independent evidence; current 7/7 exact all display rows, CEC0 remains unknown. Direct six bulletins and chronology exact, three downstream term snapshots exact. No new votes or identities."
+      },
+      "exclusions": [
+        "No new votes/statistics/candidates/maps; historical prior adoption only.",
+        "No full-source or legal-boundary acceptance; all retained actual task keys remain. CEC0 unknown, original old Qijin lower-level discrepancy and original issued-not-cast controls retained."
+      ]
+    },
+    {
+      "number": 208,
+      "head": "98f598abfaaea934898b5ec44fb8160b42414190",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-208-actual-legislative-adoption-replay",
+      "reviewedAtMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:208:original-delivery"
+      ],
+      "remaining": [
+        "1136584986528edf6487b02f",
+        "11a42023f2c3443e109d90f3",
+        "1ccbb2eb7bbc64e27a3f44b7",
+        "2775811f134df88e9a7def20",
+        "2e11c53e015391e88bfc369e",
+        "3c46a9be0a7e6e19ae6615e2",
+        "4bcde8a01eebbb3658fc2968",
+        "51db83a3b589c3cacd1b7763",
+        "5ec13c8231a453f123491cdd",
+        "672c2fa1e812a167a96d039d",
+        "67e61c29b7771be916bcd94f",
+        "80d1e9fa2668b287560aaf4b",
+        "8a93d1a2b44a6321000209dd",
+        "998f9213cd59bfd562266d03",
+        "abb1dc5f687f2a9511c13666",
+        "acc2cffa76f253aa7a67844b",
+        "ae312873f875e37fb153ec70",
+        "ae93e88277a7a40ee3ff754b",
+        "b240ffc10785123b9cf9dcf7",
+        "b5a6efbe8d2663ecc3cf5222",
+        "c35bef2802dc2fc19da8f9e0",
+        "ee6301c12cf88bb0cc1373fe",
+        "1a0aa10bb28f0dca42d0ff33",
+        "20a687c2085857dab696c326",
+        "fe7c318af8206d3b9ebca14b",
+        "58560fff7f008006f8f3a4a1",
+        "eb8d504bc1cdef56bed60acf",
+        "f5a674ef71e8753beeb3b760",
+        "056252e4a78e6a03f9f02040",
+        "6fc89f11d669be139a4bff00",
+        "7243606cc67f0d467b485cb7",
+        "a613d0daa8630f3111dd5b9d",
+        "ccd73e3cbca0a2609852a5bf",
+        "d5f65c1ac4ded03089355f3d",
+        "6eb4b3e5d9caa62fbc5bd40c",
+        "dc3bfe95d617c73e0d7dffd4",
+        "e3dc8b72c3b3c1b8393395d1"
+      ],
+      "retainedTaskKeys": [
+        "1136584986528edf6487b02f",
+        "11a42023f2c3443e109d90f3",
+        "1ccbb2eb7bbc64e27a3f44b7",
+        "2775811f134df88e9a7def20",
+        "2e11c53e015391e88bfc369e",
+        "3c46a9be0a7e6e19ae6615e2",
+        "4bcde8a01eebbb3658fc2968",
+        "51db83a3b589c3cacd1b7763",
+        "5ec13c8231a453f123491cdd",
+        "672c2fa1e812a167a96d039d",
+        "67e61c29b7771be916bcd94f",
+        "80d1e9fa2668b287560aaf4b",
+        "8a93d1a2b44a6321000209dd",
+        "998f9213cd59bfd562266d03",
+        "abb1dc5f687f2a9511c13666",
+        "acc2cffa76f253aa7a67844b",
+        "ae312873f875e37fb153ec70",
+        "ae93e88277a7a40ee3ff754b",
+        "b240ffc10785123b9cf9dcf7",
+        "b5a6efbe8d2663ecc3cf5222",
+        "c35bef2802dc2fc19da8f9e0",
+        "ee6301c12cf88bb0cc1373fe",
+        "1a0aa10bb28f0dca42d0ff33",
+        "20a687c2085857dab696c326",
+        "fe7c318af8206d3b9ebca14b",
+        "58560fff7f008006f8f3a4a1",
+        "eb8d504bc1cdef56bed60acf",
+        "f5a674ef71e8753beeb3b760",
+        "056252e4a78e6a03f9f02040",
+        "6fc89f11d669be139a4bff00",
+        "7243606cc67f0d467b485cb7",
+        "a613d0daa8630f3111dd5b9d",
+        "ccd73e3cbca0a2609852a5bf",
+        "d5f65c1ac4ded03089355f3d",
+        "6eb4b3e5d9caa62fbc5bd40c",
+        "dc3bfe95d617c73e0d7dffd4",
+        "e3dc8b72c3b3c1b8393395d1"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/history-legislative-candidates.js",
+          "blob": "f6815c1834737a36dd535781680af6d9c54bf596"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-1992.json",
+          "blob": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-1995.json",
+          "blob": "7e6803b0a0f16fe267a67a245500f96ae1b4820e"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-1998.json",
+          "blob": "0271246eda49bf9448249ecfd5877be89326eaa6"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-2001.json",
+          "blob": "cba535785d1ab2b5e6b5ab66a6377714adb70721"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-2004.json",
+          "blob": "2de620dc399719d387c38f4c6b668fc5329ff984"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-1992-local.json",
+          "blob": "8213099b14b8381f8547a75319a14a5ad727775d"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-2001-local.json",
+          "blob": "4c1bb771b87d582fc37430813ca74047022ae52d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1992-2004-kaohsiung-city-district-scope.md",
+          "blob": "8f95a953834e9a1a88a732c2e8556647fe54dd98"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-2004-kaohsiung-city-district-scope/district-scope.json",
+          "blob": "8139feea56bb734a21fedfe81ee9ba292c2fe925"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-2004-kaohsiung-city-district-scope/official-1998-regional-results.csv",
+          "blob": "417458df70ffcf5d22b32d5d07633f30ca4c9b04"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-2004-kaohsiung-city-district-scope/verify.cjs",
+          "blob": "92df77a0fd3fd077410f7fc8faad4b417121aeb2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "c6892ceb367579493f11e76505af59b52779c095"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-205-207-208-209-210-adoption-replay.json",
+          "blob": "5c4e2cb82e0938fa9fc87f48230a71e1a47b957f"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-205-207-208-209-210-adoption-replay.json",
+      "release": {
+        "releasePR": 1417,
+        "releaseHead": "6f40e87971dba263205f67969a39a8c208dd9307",
+        "mergeSha": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+        "regressionRun": 52216932017,
+        "visualRun": 52216932040,
+        "pagesRun": 52220430141,
+        "verifyLiveRun": 52220431572,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 211,
+        "mergeSha": "417b414e1e01a32077ce9ac4cf0e92809e30db72"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "Earlier #211 historical written geography membership 55/55 across10 district scopes and 25 candidate rows/11 winners in 1998; no legal vector boundary. 1992 22 cast/invalid tasks remain; 2001 9-vote difference not resolved by this winner roster proof. Prior documented correction 1998 PDF physical1/2 printed770/771, old source locator70/71 preserved with correction."
+      },
+      "exclusions": [
+        "No new votes/statistics/candidates/maps; historical prior adoption only.",
+        "No full-source or legal-boundary acceptance; all retained actual task keys remain. CEC0 unknown, original old Qijin lower-level discrepancy and original issued-not-cast controls retained."
+      ]
+    },
+    {
+      "number": 209,
+      "head": "285b8874f6102a66ec4539807e3c0b8abf9bde9a",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-209-actual-legislative-adoption-replay",
+      "reviewedAtMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:209:original-delivery"
+      ],
+      "remaining": [
+        "a613d0daa8630f3111dd5b9d",
+        "ccd73e3cbca0a2609852a5bf",
+        "d5f65c1ac4ded03089355f3d",
+        "3b9d3d25d23f08609291eb5e",
+        "5e2e46fa86a1432240b99041",
+        "8606ddc315c5b04495e31503"
+      ],
+      "retainedTaskKeys": [
+        "a613d0daa8630f3111dd5b9d",
+        "ccd73e3cbca0a2609852a5bf",
+        "d5f65c1ac4ded03089355f3d",
+        "3b9d3d25d23f08609291eb5e",
+        "5e2e46fa86a1432240b99041",
+        "8606ddc315c5b04495e31503"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/history-legislative-candidates.js",
+          "blob": "f6815c1834737a36dd535781680af6d9c54bf596"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-2001.json",
+          "blob": "cba535785d1ab2b5e6b5ab66a6377714adb70721"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-turnout-2001.json",
+          "blob": "111fbc6ccf8441db332f500c4ed63ecbfdf66b0d"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-2001-local.json",
+          "blob": "4c1bb771b87d582fc37430813ca74047022ae52d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2001-kaohsiung-regional-counting-sources.md",
+          "blob": "393076488ce83f7df807a6f8accd759502573311"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2001-kaohsiung-regional-counting-sources/county-printed-p8.csv",
+          "blob": "17ce733705a5f3b4496c3872ccf98670b1f71d9d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2001-kaohsiung-regional-counting-sources/verify.py",
+          "blob": "1c70ae707e864e7e0d7e1d5c49f70d12d6031b18"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "c6892ceb367579493f11e76505af59b52779c095"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-205-207-208-209-210-adoption-replay.json",
+          "blob": "5c4e2cb82e0938fa9fc87f48230a71e1a47b957f"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-205-207-208-209-210-adoption-replay.json",
+      "release": {
+        "releasePR": 1417,
+        "releaseHead": "6f40e87971dba263205f67969a39a8c208dd9307",
+        "mergeSha": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+        "regressionRun": 52216932017,
+        "visualRun": 52216932040,
+        "pagesRun": 52220430141,
+        "verifyLiveRun": 52220431572,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 211,
+        "mergeSha": "417b414e1e01a32077ce9ac4cf0e92809e30db72"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "Earlier #211 28 source rows,112 core values and84 selected candidate votes match; CEC actual 434/434 regional election totals, no candidate import. 428 station proof confirms already adopted runtime correction without losing original lower-resolution discrepancy. Original paper partial county candidate coverage only, other 16 candidates not certified by that paper."
+      },
+      "exclusions": [
+        "No new votes/statistics/candidates/maps; historical prior adoption only.",
+        "No full-source or legal-boundary acceptance; all retained actual task keys remain. CEC0 unknown, original old Qijin lower-level discrepancy and original issued-not-cast controls retained."
+      ]
+    },
+    {
+      "number": 210,
+      "head": "d9f070c512f34898649070912bbc05314d153618",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-210-actual-legislative-adoption-replay",
+      "reviewedAtMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:210:original-delivery"
+      ],
+      "remaining": [
+        "06591d0bff1531b5936102c1",
+        "ad6f5fe0e60549b033086bab",
+        "c5a29f8fd68540e7664a0ba4",
+        "b4c6a4717c8ce776672d8b88",
+        "b774e67a442bfc92ced32ae7",
+        "cd59c2bab7c6fc758e71722c"
+      ],
+      "retainedTaskKeys": [
+        "06591d0bff1531b5936102c1",
+        "ad6f5fe0e60549b033086bab",
+        "c5a29f8fd68540e7664a0ba4",
+        "b4c6a4717c8ce776672d8b88",
+        "b774e67a442bfc92ced32ae7",
+        "cd59c2bab7c6fc758e71722c"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/history-legislative-candidates.js",
+          "blob": "f6815c1834737a36dd535781680af6d9c54bf596"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-1995.json",
+          "blob": "7e6803b0a0f16fe267a67a245500f96ae1b4820e"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-1998.json",
+          "blob": "0271246eda49bf9448249ecfd5877be89326eaa6"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-turnout-1995.json",
+          "blob": "ab2a5fdec5cc503bc8b07f8c9e44d9fa793e6259"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-turnout-1998.json",
+          "blob": "24734541d60fcfcc98f8d157a0c2d537d4d83c6f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1995-1998-kaohsiung-county-turnout.md",
+          "blob": "346d825b87b577a9a4113f872531d3f6daab1d8e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1995-1998-kaohsiung-county-turnout/official-town-profiles.csv",
+          "blob": "a29733d8d900b77495f86d35f4f8211a141f3f85"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1995-1998-kaohsiung-county-turnout/verify.cjs",
+          "blob": "4c2035af4f064950d03d8d0bd351084962f81f68"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "c6892ceb367579493f11e76505af59b52779c095"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-205-207-208-209-210-adoption-replay.json",
+          "blob": "5c4e2cb82e0938fa9fc87f48230a71e1a47b957f"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-205-207-208-209-210-adoption-replay.json",
+      "release": {
+        "releasePR": 1417,
+        "releaseHead": "6f40e87971dba263205f67969a39a8c208dd9307",
+        "mergeSha": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+        "regressionRun": 52216932017,
+        "visualRun": 52216932040,
+        "pagesRun": 52220430141,
+        "verifyLiveRun": 52220431572,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 211,
+        "mergeSha": "417b414e1e01a32077ce9ac4cf0e92809e30db72"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "Earlier #211 56 rows 224/224 core statistics, each candidate sum=valid, issued and cast separate, 27 towns close county each year. Printed 1998 physical2 actual printed5, old locator4 known typo; no legal vector certification."
+      },
+      "exclusions": [
+        "No new votes/statistics/candidates/maps; historical prior adoption only.",
+        "No full-source or legal-boundary acceptance; all retained actual task keys remain. CEC0 unknown, original old Qijin lower-level discrepancy and original issued-not-cast controls retained."
+      ]
+    }
+  ]
+}
